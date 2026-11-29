@@ -873,7 +873,7 @@ function applyExamBlurMask(isBlur) {
             Kursoringiz test maydonidan tashqariga (Google Gemini, boshqa oyna yoki yon panelga) o'tdi!<br>
             <b>Xavfsizlik maqsadida savollar xotiradan yashirildi va vaqt hisoblanmoqda.</b>
           </p>
-          <div style="background: #fef2f2; border: 1px solid #fecaca; color: #b91c1c; padding: 0.75rem 1rem; border-radius: 8px; font-weight: 700; font-size: 0.88rem; margin-bottom: 1.25rem;">
+          <div class="um-light" style="background: #fef2f2; border: 1px solid #fecaca; color: #b91c1c; padding: 0.75rem 1rem; border-radius: 8px; font-weight: 700; font-size: 0.88rem; margin-bottom: 1.25rem;">
             ⚠️ 4 marta takrorlansa, test avtomatik ravishda 0 ball bilan BLOKLANADI!
           </div>
           <button type="button" class="btn btn-primary" onclick="window.focus(); applyExamBlurMask(false);" style="padding: 0.75rem 2rem; font-weight: 800; font-size: 0.95rem;">
@@ -3861,7 +3861,8 @@ async function downloadMonitoringA4Jpg() {
   container.style.padding = '36px 40px';
   container.style.boxSizing = 'border-box';
   container.style.color = '#1e293b';
-  container.style.fontFamily = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
+  container.style.fontFamily = '"Times New Roman", Tinos, Times, serif';
+  container.className = 'um-light';
 
   // Joriy ko'rsatkichlarni olish
   const total = document.getElementById('kpiTotalTeachers')?.textContent || '3 088';

@@ -26,7 +26,7 @@
   --radius-md: 12px;
   --radius-lg: 18px;
   --radius-full: 9999px;
-  --font: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font: "Times New Roman", Tinos, Times, serif;
 }
 
 * {
@@ -2521,7 +2521,7 @@ body.exam-active-mode .exam-live-indicator {
   border-radius: 4px;
   box-sizing: border-box;
   color: #1e293b;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Times New Roman", Tinos, Times, serif;
   position: relative;
 }
 
