@@ -1931,6 +1931,27 @@ function updateNavigatorButtons() {
   });
 }
 
+function formatCleanMath(val) {
+  if (!val) return '';
+  let s = String(val);
+  const sups = {'0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹','+':'⁺','-':'⁻','=':'⁼','(':'⁽',')':'⁾','n':'ⁿ','x':'ˣ','y':'ʸ'};
+  s = s.replace(/\^\{([0-9\+\-nxy]+)\}/g, (_, inner) => inner.split('').map(c => sups[c] || c).join(''));
+  s = s.replace(/\^([0-9])/g, (_, c) => sups[c] || c);
+  s = s.replace(/\\cdot/g, '·').replace(/\\times/g, '×').replace(/\\le/g, '≤').replace(/\\ge/g, '≥').replace(/\\ne/g, '≠').replace(/\\pm/g, '±').replace(/\\pi/g, 'π').replace(/\\alpha/g, 'α').replace(/\\beta/g, 'β');
+  for (let i = 0; i < 3; i++) {
+    s = s.replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, (_, num, den) => {
+      num = num.trim(); den = den.trim();
+      if (/[\+\-\s·]/.test(num) && !num.startsWith('(')) num = `(${num})`;
+      if (/[\+\-\s·]/.test(den) && !den.startsWith('(')) den = `(${den})`;
+      return `${num}/${den}`;
+    });
+  }
+  s = s.replace(/\\sqrt\{([^{}]+)\}/g, '√($1)');
+  s = s.replace(/\$([^\$]+)\$/g, '$1');
+  s = s.replace(/\$/g, '');
+  return s.trim();
+}
+
 function renderQuestion() {
   const q = state.activeQuestions[state.currentIndex];
   if (!q) return;
@@ -1938,7 +1959,7 @@ function renderQuestion() {
   document.getElementById('currentQGrade').textContent = `${q.grade || q.grade_span || '1-4'}-sinf`;
   document.getElementById('currentQTopic').textContent = `Mavzu: ${q.topic || 'Darslik bo\'yicha'}`;
   document.getElementById('qProgressText').textContent = `${state.currentIndex + 1} / ${state.activeQuestions.length}`;
-  document.getElementById('questionText').textContent = `${state.currentIndex + 1}. ${q.question}`;
+  document.getElementById('questionText').textContent = `${state.currentIndex + 1}. ${formatCleanMath(q.question)}`;
 
   const imgBox = document.getElementById('questionImageBox');
   const imgTag = document.getElementById('questionImage');
@@ -1969,7 +1990,7 @@ function renderQuestion() {
 
     const textEl = document.createElement('div');
     textEl.className = 'option-text';
-    textEl.textContent = String(text); // textContent renders <a>, <h1>, <link>, <href> safely as text without HTML disappearance!
+    textEl.textContent = formatCleanMath(String(text)); // textContent renders <a>, <h1>, <link>, <href> safely as text without HTML disappearance!
 
     card.appendChild(letterEl);
     card.appendChild(textEl);
@@ -2265,9 +2286,9 @@ function renderReviewList() {
     item.className = `review-item ${isCorrect ? 'correct' : 'wrong'}`;
 
     const userAnsText = userChoice 
-      ? `${userChoice}) ${q.options[userChoice] || ''}`
+      ? `${userChoice}) ${formatCleanMath(q.options[userChoice] || '')}`
       : "Belgilanmagan (Javob berilmadi)";
-    const correctAnsText = `${q.answer}) ${q.options[q.answer] || ''}`;
+    const correctAnsText = `${q.answer}) ${formatCleanMath(q.options[q.answer] || '')}`;
 
     item.innerHTML = `
       <div class="review-q-header">
@@ -2276,7 +2297,7 @@ function renderReviewList() {
           ${isCorrect ? '✓ To\'g\'ri' : '✗ Noto\'g\'ri'}
         </span>
       </div>
-      <div class="review-q-text">${escapeHtml(q.question)}</div>
+      <div class="review-q-text">${escapeHtml(formatCleanMath(q.question))}</div>
       ${q.image ? `<div style="margin: 0.5rem 0;"><img src="${q.image}" style="max-width: 100%; max-height: 220px; border-radius: 6px;"></div>` : ''}
       <div class="review-ans-row">
         <div>

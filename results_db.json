@@ -17446,5 +17446,17 @@
     "percent": 85.0,
     "switches": 0,
     "status": "Muvaffaqiyatli topshirdi"
+  },
+  {
+    "date": "2026-11-30 17:16:10",
+    "name": "JUMANIYOZOV SHUHRAT KOMULOVICH",
+    "school": "1-sonli maktab",
+    "subject": "Matematika (5-mashg'ulot)",
+    "grade_or_session": "5",
+    "score": 1.0,
+    "total": 40,
+    "percent": 3.0,
+    "switches": 1,
+    "status": "Muvaffaqiyatli topshirdi"
   }
 ]

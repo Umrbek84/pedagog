@@ -1,4 +1,4 @@
-// pedagog.umamatov.uz - Rasmiy Savollar Bazasi (BMBA 2026/2027 Attestatsiya qo'shildi)
+// pedagog.umamatov.uz - Rasmiy Savollar Bazasi (Tozalangan va akkurat formatlangan)
 window.QUESTIONS_DB = [
   {
     "id": "bio-1-s4",
@@ -5178,7 +5178,7 @@ window.QUESTIONS_DB = [
       "D": "Tenglik belgisi (=)",
       "A": "Qo'shish belgisi (+)",
       "B": "Panjara belgisi (#)",
-      "C": "Dollar belgisi ($)"
+      "C": "Dollar belgisi ()"
     },
     "answer": "D",
     "explanation": "8-sinf Informatika: Excelda har qanday formula '=' belgisi bilan yoziladi.",
@@ -5588,7 +5588,7 @@ window.QUESTIONS_DB = [
       "C": "Tenglik belgisi (=)",
       "A": "Qo'shish belgisi (+)",
       "B": "Panjara belgisi (#)",
-      "D": "Dollar belgisi ($)"
+      "D": "Dollar belgisi ()"
     },
     "answer": "C",
     "explanation": "Excel katakchasida har qanday formula doimo tenglik (=) belgisi bilan boshlanadi."
@@ -5702,7 +5702,7 @@ window.QUESTIONS_DB = [
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "9-sinf Informatika. Python shart operatori",
-    "question": "Python dasturida:\na = 12\nif a % 2 == 0:\n    print('Juft')\nelse:\n    print('Toq')\nNatija nima chiqadi?",
+    "question": "Python dasturida: a = 12 if a % 2 == 0: print('Juft') else: print('Toq') Natija nima chiqadi?",
     "options": {
       "D": "Juft",
       "A": "Toq",
@@ -5753,7 +5753,7 @@ window.QUESTIONS_DB = [
     "difficulty": "hard",
     "grade_span": "5-11",
     "topic": "10-sinf Informatika. Python takrorlanish (tsikl)",
-    "question": "Quyidagi Python kodining natijasi nima bo'ladi?\ns = 0\nfor i in range(1, 5):\n    s += i\nprint(s)",
+    "question": "Quyidagi Python kodining natijasi nima bo'ladi? s = 0 for i in range(1, 5): s += i print(s)",
     "options": {
       "C": "10",
       "A": "15",
@@ -6028,7 +6028,7 @@ window.QUESTIONS_DB = [
     "question": "Elektron pochta manzilida foydalanuvchi nomi va pochta serveri domenini ajratib turuvchi maxsus belgi qaysi?",
     "options": {
       "D": "@ (tijorat 'et' belgisi)",
-      "A": "$ (dollar)",
+      "A": "(dollar)",
       "B": "& (ampersand)",
       "C": "# (panjara)"
     },
@@ -6178,7 +6178,7 @@ window.QUESTIONS_DB = [
     "difficulty": "hard",
     "grade_span": "5-11",
     "topic": "11-sinf Dasturlash. Python rekursiv funksiyasi",
-    "question": "Quyidagi rekursiv Python funksiyasining f(4) chaqiruvidagi natijasini toping:\ndef f(n):\n    if n <= 1: return 1\n    return n * f(n - 1)",
+    "question": "Quyidagi rekursiv Python funksiyasining f(4) chaqiruvidagi natijasini toping: def f(n): if n <= 1: return 1 return n * f(n - 1)",
     "options": {
       "C": "24",
       "A": "12",
@@ -7102,7 +7102,7 @@ window.QUESTIONS_DB = [
       "D": "24"
     },
     "answer": "B",
-    "explanation": "5-sinf Matematika: 24 = 2^3 × 3, 36 = 2^2 × 3^2. EKUB = 2^2 × 3 = 12.",
+    "explanation": "5-sinf Matematika: 24 = 2³ × 3, 36 = 2² × 3². EKUB = 2² × 3 = 12.",
     "session": 4,
     "difficulty": "easy"
   },
@@ -7289,7 +7289,7 @@ window.QUESTIONS_DB = [
       "C": "2"
     },
     "answer": "D",
-    "explanation": "10-sinf Algebra: 64 = 2^6, demak x + 3 = 6 => x = 3.",
+    "explanation": "10-sinf Algebra: 64 = 2⁶, demak x + 3 = 6 => x = 3.",
     "session": 4,
     "difficulty": "medium"
   },
@@ -20490,15 +20490,15 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
-    "question": "$\\frac{5}{7} - \\frac{2}{9} + \\frac{1}{63}$ ni hisoblang.",
+    "question": "5/7 - 2/9 + 1/63 ni hisoblang.",
     "options": {
-      "A": "$\\frac{1}{2}$",
-      "B": "$\\frac{32}{63}$",
-      "C": "$\\frac{34}{63}$",
-      "D": "$\\frac{31}{63}$"
+      "A": "1/2",
+      "B": "32/63",
+      "C": "34/63",
+      "D": "31/63"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar). To'g'ri javob: To'g'ri javob: $\\frac{32}{63}$",
+    "explanation": "Davlat ta'lim standarti va DTM namunasi: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar). To'g'ri javob: To'g'ri javob: 32/63",
     "session": 5,
     "difficulty": "medium"
   },
@@ -20507,15 +20507,15 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
-    "question": "$3\\frac{1}{4} - 1\\frac{3}{4}$ ni hisoblang.",
+    "question": "31/4 - 13/4 ni hisoblang.",
     "options": {
-      "A": "$2\\frac{1}{2}$",
-      "B": "$2$",
-      "C": "$1\\frac{1}{4}$",
-      "D": "$1\\frac{1}{2}$"
+      "A": "21/2",
+      "B": "2",
+      "C": "11/4",
+      "D": "11/2"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar). To'g'ri javob: To'g'ri javob: $1\\frac{1}{2}$",
+    "explanation": "Davlat ta'lim standarti va DTM namunasi: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar). To'g'ri javob: To'g'ri javob: 11/2",
     "session": 5,
     "difficulty": "medium"
   },
@@ -20524,15 +20524,15 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
-    "question": "Teskari proporsiya: $xy = k$. Agar $x = 8$ da $y = 15$ bo'lsa, $x = 12$ da $y$ ni toping.",
+    "question": "Teskari proporsiya: xy = k. Agar x = 8 da y = 15 bo'lsa, x = 12 da y ni toping.",
     "options": {
-      "A": "$15$",
-      "B": "$10$",
-      "C": "$8$",
-      "D": "$12$"
+      "A": "15",
+      "B": "10",
+      "C": "8",
+      "D": "12"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar). To'g'ri javob: To'g'ri javob: $10$",
+    "explanation": "Davlat ta'lim standarti va DTM namunasi: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar). To'g'ri javob: To'g'ri javob: 10",
     "session": 5,
     "difficulty": "medium"
   },
@@ -20541,15 +20541,15 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
-    "question": "$a : b = 3 : 4$, $c : d = 5 : 6$ va $b : c = 2 : 3$ bo'lsa, $a : d$ ni toping.",
+    "question": "a : b = 3 : 4, c : d = 5 : 6 va b : c = 2 : 3 bo'lsa, a : d ni toping.",
     "options": {
-      "A": "$1 : 2$",
-      "B": "$3 : 8$",
-      "C": "$1 : 4$",
-      "D": "$5 : 12$"
+      "A": "1 : 2",
+      "B": "3 : 8",
+      "C": "1 : 4",
+      "D": "5 : 12"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar). To'g'ri javob: To'g'ri javob: $5 : 12$",
+    "explanation": "Davlat ta'lim standarti va DTM namunasi: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar). To'g'ri javob: To'g'ri javob: 5 : 12",
     "session": 5,
     "difficulty": "medium"
   },
@@ -20575,15 +20575,15 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "$2x^3 - 3x^2 - 11x + 6$ ni ko'paytuvchilarga ajrating.",
+    "question": "2x³ - 3x² - 11x + 6 ni ko'paytuvchilarga ajrating.",
     "options": {
-      "A": "$(x - 3)(x + 2)(2x + 1)$",
-      "B": "$(x - 3)(2x - 1)(x + 2)$",
-      "C": "$(x - 3)(2x + 1)(x - 2)$",
-      "D": "$(x + 3)(2x + 1)(x - 2)$"
+      "A": "(x - 3)(x + 2)(2x + 1)",
+      "B": "(x - 3)(2x - 1)(x + 2)",
+      "C": "(x - 3)(2x + 1)(x - 2)",
+      "D": "(x + 3)(2x + 1)(x - 2)"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: To'g'ri javob: $(x - 3)(2x - 1)(x + 2)$",
+    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: To'g'ri javob: (x - 3)(2x - 1)(x + 2)",
     "session": 6,
     "difficulty": "medium"
   },
@@ -20592,15 +20592,15 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "$\\frac{a}{b} = \\frac{2}{3}$, $\\frac{c}{d} = \\frac{5}{7}$ va $b = 2d$ bo'lsa, $\\frac{3a + 2c}{3b + 2d}$ ni toping.",
+    "question": "a/b = 2/3, c/d = 5/7 va b = 2d bo'lsa, (3a + 2c)/(3b + 2d) ni toping.",
     "options": {
-      "A": "$\\frac{7}{10}$",
-      "B": "$\\frac{16}{23}$",
-      "C": "$\\frac{19}{28}$",
-      "D": "$\\frac{34}{49}$"
+      "A": "7/10",
+      "B": "16/23",
+      "C": "19/28",
+      "D": "34/49"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: To'g'ri javob: $\\frac{19}{28}$",
+    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: To'g'ri javob: 19/28",
     "session": 6,
     "difficulty": "medium"
   },
@@ -20609,15 +20609,15 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "$(a + b)^3$ ni yoying.",
+    "question": "(a + b)³ ni yoying.",
     "options": {
-      "A": "$a^3 + 3ab + b^3$",
-      "B": "$a^3 + 3a^2b + 3ab^2 + b^3$",
-      "C": "$a^3 + b^3$",
-      "D": "$a^3 + 2a^2b + 2ab^2 + b^3$"
+      "A": "a³ + 3ab + b³",
+      "B": "a³ + 3a²b + 3ab² + b³",
+      "C": "a³ + b³",
+      "D": "a³ + 2a²b + 2ab² + b³"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: To'g'ri javob: $a^3 + 3a^2b + 3ab^2 + b^3$",
+    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: To'g'ri javob: a³ + 3a²b + 3ab² + b³",
     "session": 6,
     "difficulty": "medium"
   },
@@ -20626,15 +20626,15 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "$(5 + x)(5 - x)$ ni soddalashtiring.",
+    "question": "(5 + x)(5 - x) ni soddalashtiring.",
     "options": {
-      "A": "$10 - x^2$",
-      "B": "$25 - x^2$",
-      "C": "$x^2 - 25$",
-      "D": "$25 + x^2$"
+      "A": "10 - x²",
+      "B": "25 - x²",
+      "C": "x² - 25",
+      "D": "25 + x²"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: To'g'ri javob: $25 - x^2$",
+    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: To'g'ri javob: 25 - x²",
     "session": 6,
     "difficulty": "medium"
   },
@@ -20643,15 +20643,15 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "$(2a - 3b)^3$ dagi $a^2b$ ning koeffitsientini toping.",
+    "question": "(2a - 3b)³ dagi a²b ning koeffitsientini toping.",
     "options": {
-      "A": "$-36$",
-      "B": "$-12$",
-      "C": "$36$",
-      "D": "$12$"
+      "A": "-36",
+      "B": "-12",
+      "C": "36",
+      "D": "12"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: To'g'ri javob: $-36$",
+    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: To'g'ri javob: -36",
     "session": 6,
     "difficulty": "medium"
   },
