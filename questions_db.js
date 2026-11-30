@@ -25459,7 +25459,7 @@ window.QUESTIONS_DB = [
     "topic": "DTM va Milliy standart: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
     "question": "Mohinur 1 dan 31 gacha sonlarni yozib chiqdi. U 1 raqamini 3 raqamiga qaraganda qancha ko‘p yozgan?",
     "options": {
-      "A": "teng",
+      "A": "0",
       "B": "8",
       "C": "10",
       "D": "9"
