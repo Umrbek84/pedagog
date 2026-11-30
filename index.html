@@ -6,13 +6,13 @@
   <title>Pedagog.umamatov.uz — Maktab Darsliklari Asosida Pedagoglar Test Tizimi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261129_2200">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261130_1120">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
   
 
 <!-- um-theme-fonts -->
-<meta name="theme-color" content="#090e1f">
+<meta name="theme-color" content="#dcfce7">
 </head>
 <body>
 
@@ -1460,285 +1460,413 @@ function umReturnToPortal(e) {
 <style id="um-theme">
 @media screen {
   :root {
-    --um-bg: #080e1e;
-    --um-card-bg: rgba(15, 23, 42, 0.75);
-    --um-card-border: rgba(255, 255, 255, 0.08);
-    --um-text: #f1f5f9;
-    --um-text-muted: #94a3b8;
-    --um-gold: #f59e0b;
-    --um-gold-hover: #d97706;
+    /* TestMakon Light, Fresh & Eye-Friendly Palette */
+    --um-bg-top: #dcfce7;
+    --um-bg-mid: #edf9f1;
+    --um-bg-light: #f7fbf8;
+    --um-bg-bottom: #ffffff;
+    --um-card-bg: #ffffff;
+    --um-card-border: #e2ebe3;
+    --um-text-dark: #0f172a;
+    --um-text-body: #334155;
+    --um-text-muted: #64748b;
+    --um-text-light: #94a3b8;
+    --um-green: #10b981;
+    --um-green-dark: #059669;
+    --um-green-soft: #ecfdf5;
+    --um-green-border: #a7f3d0;
 
-    /* Override subdomain root variables */
-    --bg: #080e1e !important;
-    --card: rgba(15, 23, 42, 0.75) !important;
-    --surface: rgba(15, 23, 42, 0.75) !important;
-    --ink: #f1f5f9 !important;
-    --ink-2: #94a3b8 !important;
-    --text-main: #f1f5f9 !important;
-    --text-muted: #94a3b8 !important;
+    /* Override subdomain variables to match TestMakon */
+    --bg: #ffffff !important;
+    --card: #ffffff !important;
+    --surface: #ffffff !important;
+    --ink: #0f172a !important;
+    --ink-2: #334155 !important;
+    --text-main: #0f172a !important;
+    --text-muted: #475569 !important;
     --text-light: #64748b !important;
-    --line: rgba(255, 255, 255, 0.08) !important;
-    --border: rgba(255, 255, 255, 0.08) !important;
+    --line: #e2e8f0 !important;
+    --border: #e2e8f0 !important;
+    --primary: #10b981 !important;
+    --primary-light: #34d399 !important;
+    --primary-dark: #059669 !important;
+    --primary-subtle: #ecfdf5 !important;
     --gold: #f59e0b !important;
-    --navy: #090e1f !important;
-    --navy2: #1e293b !important;
-    --teal: #38bdf8 !important;
-    --teal2: #0284c7 !important;
-    --brand: #6366f1 !important;
-    --brand-2: #818cf8 !important;
-    --primary: #3b82f6 !important;
-    --primary-light: #60a5fa !important;
-    --primary-dark: #1d4ed8 !important;
-    --primary-subtle: rgba(30, 58, 138, 0.35) !important;
+    --navy: #0f172a !important;
   }
 
-  /* Global typography & background */
+  /* Global background: Soft fresh green at the top, fading seamlessly to white at the bottom (TestMakon style) */
   html, body {
-    background-color: #080e1e !important;
-    background-image: 
-      radial-gradient(1000px 500px at 80% -10%, #1e40af 0%, transparent 60%),
-      radial-gradient(900px 500px at 15% 100%, #0369a1 0%, transparent 55%),
-      radial-gradient(600px 400px at 50% 50%, rgba(124, 58, 237, 0.15) 0%, transparent 70%),
-      radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px) !important;
-    background-size: auto, auto, auto, 32px 32px !important;
+    background-color: #ffffff !important;
+    background-image: linear-gradient(180deg, #dcfce7 0%, #edf9f1 180px, #f7fbf8 420px, #ffffff 750px) !important;
+    background-size: 100% 100% !important;
     background-attachment: fixed !important;
-    color: #f1f5f9 !important;
-    font-family: "Times New Roman", Tinos, Times, serif !important;
+    background-repeat: no-repeat !important;
+    color: #334155 !important;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
   }
-  /* fa-* ikonkalariga hech qachon font-family berilmaydi (* va *::before ishlatilmaydi) */
-  p, span, a, button, input, select, textarea, li, div, b, strong, small {
-    font-family: "Times New Roman", Tinos, Times, serif;
+
+  p, span, a, button, input, select, textarea, li, div, b, strong, small, label {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   }
+
   [class*="fa-"], [class*="fa-"]::before, [class*="fa-"]::after {
     font-family: var(--fa-style-family, "Font Awesome 6 Free"), "Font Awesome 6 Brands" !important;
   }
 
-  /* Headings */
-  :is(h1, h2, h3, h4, h5, h6):not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)),
-  :is(.brand, .brand-text, .title, .section-title, .modal-title, .krs-card-title):not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)),
-  .brand-text h1:not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)),
-  .brand-text h2:not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)),
-  .hero h1:not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)),
-  .banner h1:not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)),
-  .section-head h2:not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)) {
-    font-family: "Times New Roman", Tinos, Times, serif !important;
-    color: #ffffff !important;
+  /* Headings: Deep dark slate with high readability (TestMakon font & style) */
+  h1, h2, h3, h4, h5, h6,
+  .brand, .brand-text, .title, .hero h1, .section-title, .banner h1, .modal-title, .section-head h2,
+  .krs-card-title {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif !important;
+    color: #0f172a !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.02em !important;
   }
 
-  /* Gradient Heading Accent (#38bdf8 -> #818cf8 -> #c084fc) */
+  /* Gradient Heading Accent */
   .hero h1, .hero-title, .banner h1, .section-head h2, .glow-title, 
-  .hero .glow-text, .nx-glow-text, .app-header .brand-text h1,
-  .c-fan, .highlight-title {
-    background: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #c084fc 100%) !important;
-    -webkit-background-clip: text !important;
-    -webkit-text-fill-color: transparent !important;
-    display: inline-block;
+  .hero .glow-text, .nx-glow-text, .c-fan, .highlight-title {
+    color: #0f172a !important;
+    background: none !important;
+    -webkit-text-fill-color: initial !important;
   }
 
-  /* Eyebrows, kickers & badges */
-  .eyebrow, .kicker, .badge, .pill, .chip, .tag, .bhead {
-    background: rgba(30, 58, 138, 0.45) !important;
-    border: 1px solid rgba(147, 197, 253, 0.25) !important;
-    color: #93c5fd !important;
-    border-radius: 50px !important;
-    font-weight: 600 !important;
+  /* Brand / Logo */
+  .app-header .brand-text h1, .brand-title {
+    color: #0f172a !important;
+    font-weight: 800 !important;
+    background: none !important;
+    -webkit-text-fill-color: initial !important;
+  }
+  .app-header .brand-text p, .brand-subtitle {
+    color: #64748b !important;
   }
 
   /* Header & Navigation */
   header, .app-header, .header, .nav-wrap, .bbar {
-    background: rgba(9, 14, 31, 0.85) !important;
-    backdrop-filter: blur(12px) !important;
-    -webkit-backdrop-filter: blur(12px) !important;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
-    color: #f1f5f9 !important;
-  }
-  .nav a, .nav-link, .nav a.link, .brand, .brand-text p {
-    color: #cbd5e1 !important;
-  }
-  .nav a:hover, .nav-link:hover, .nav a.link:hover {
-    color: #38bdf8 !important;
-  }
-
-  /* Cards & Semi-transparent Containers */
-  .card, .test-card, .box, .cbox, .filter-bar, .info-box, .stat-card, 
-  .a4-preview-card, .proctor-notice, .system-status-banner, .section-card,
-  .hero-box, .subject-card, .q-card, .board, .brow, .result-card,
-  .item-card, .grade-card, .setup-box, .exam-box, .rules-box,
-  .fcard, .gc, .krs-card, .krs-section, .step-card, .krs-grid, .content-box,
-  .tab-pane, .card-center, .exam-view-card {
-    background: rgba(15, 23, 42, 0.75) !important;
+    background: rgba(255, 255, 255, 0.94) !important;
     backdrop-filter: blur(14px) !important;
     -webkit-backdrop-filter: blur(14px) !important;
-    border: 1px solid rgba(255, 255, 255, 0.08) !important;
-    border-radius: 16px !important;
-    color: #f1f5f9 !important;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35) !important;
+    border-bottom: 1.5px solid rgba(16, 185, 129, 0.15) !important;
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.03) !important;
+    color: #0f172a !important;
   }
 
-  /* Text & Labels (Legibility - No dark on dark) */
-  :is(p, span, li, label):not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)),
-  :is(.desc, .section-desc, .sub, .mut, .text-muted, .text-light, .c-school, .c-date):not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)),
-  .krs-card p:not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)),
-  .krs-card span:not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)),
-  .proctor-notice div:not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)),
-  .proctor-notice span:not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)) {
-    color: #cbd5e1 !important;
+  /* Navigation Pills / Buttons */
+  .nav-btn, .btn-nav, .header-actions a, .header-actions button, .nav-link {
+    background: #ffffff !important;
+    border: 1.5px solid #cbd5e1 !important;
+    color: #334155 !important;
+    border-radius: 50px !important;
+    font-weight: 600 !important;
+    padding: 0.45rem 0.95rem !important;
+    transition: all 0.2s ease !important;
   }
-  :is(strong, b):not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)),
-  :is(.val, .name, .f-name):not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)) {
+  .nav-btn:hover, .btn-nav:hover, .header-actions a:hover, .header-actions button:hover, .nav-link:hover {
+    background: #ecfdf5 !important;
+    color: #059669 !important;
+    border-color: #a7f3d0 !important;
+    transform: translateY(-1px) !important;
+  }
+  .nav-btn.active, .btn-nav.active, .nav-link.active, .nav-link-highlight,
+  .nav-btn[style*="background: #059669"], .nav-btn[style*="background:#059669"] {
+    background: #10b981 !important;
+    border-color: #059669 !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25) !important;
+  }
+  .nav-link-highlight span, .nav-link-highlight * {
     color: #ffffff !important;
   }
 
-  /* Form Elements: Inputs, Selects, Options */
-  input[type="text"], input[type="password"], input[type="number"], input[type="search"], 
-  input[type="tel"], select, textarea, .form-control, .input-field, .search-box input {
-    background: rgba(15, 23, 42, 0.85) !important;
-    border: 1px solid rgba(255, 255, 255, 0.16) !important;
-    color: #ffffff !important;
+  /* Cards & Containers (Pure white, rounded, gentle shadow like TestMakon) */
+  .card, .container-card, .panel, .box, .widget, .card-center, .card-full,
+  .krs-card, .sheet-wrap, .setup-card, .mon-header-card, .kpi-card,
+  .davomat-controls-card, .modal-content, .question-card, .exam-card, .stat-cat-card {
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border: 1.5px solid #e2ebe3 !important;
+    border-radius: 20px !important;
+    box-shadow: 0 8px 30px -4px rgba(0, 0, 0, 0.04), 0 2px 8px -2px rgba(16, 185, 129, 0.04) !important;
+    color: #1e293b !important;
+  }
+
+  /* Setup View Specific Card */
+  .card-center {
+    max-width: 820px !important;
+    margin: 1.5rem auto !important;
+    padding: 2.25rem 2.5rem !important;
+    border: 1.5px solid #dcf2e3 !important;
+    box-shadow: 0 12px 35px -5px rgba(16, 185, 129, 0.08), 0 4px 12px -2px rgba(0, 0, 0, 0.03) !important;
+  }
+
+  .section-head .section-title {
+    color: #0f172a !important;
+    font-size: 1.5rem !important;
+    font-weight: 800 !important;
+    margin-bottom: 0.4rem !important;
+  }
+  .section-head .section-desc {
+    color: #475569 !important;
+    font-size: 0.95rem !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
+  }
+
+  /* Live System Status Banner */
+  #systemStatusBanner, .system-status-banner {
+    background: #ecfdf5 !important;
+    border: 1.5px solid #a7f3d0 !important;
+    color: #065f46 !important;
+    border-radius: 12px !important;
+    font-weight: 600 !important;
+    padding: 10px 16px !important;
+    margin-bottom: 1.25rem !important;
+  }
+  .status-indicator-dot {
+    background: #10b981 !important;
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.25) !important;
+  }
+
+  /* Proctor / Rule Notice */
+  .proctor-notice {
+    background: #f8fafc !important;
+    border: 1.5px solid #e2e8f0 !important;
+    border-left: 4px solid #10b981 !important;
+    border-radius: 12px !important;
+    color: #334155 !important;
+    padding: 1rem 1.25rem !important;
+    margin-bottom: 1.5rem !important;
+    line-height: 1.55 !important;
+  }
+  .proctor-notice b {
+    color: #0f172a !important;
+  }
+
+  /* Form Labels */
+  .form-group label, label, .form-label {
+    color: #1e293b !important;
+    font-weight: 700 !important;
+    font-size: 0.93rem !important;
+    margin-bottom: 0.5rem !important;
+    display: inline-block !important;
+  }
+
+  /* Form Inputs & Selects: Crisp white, clear border, dark readable text */
+  input, select, textarea, .form-control {
+    background: #ffffff !important;
+    border: 1.5px solid #cbd5e1 !important;
+    color: #0f172a !important;
     border-radius: 10px !important;
+    font-size: 0.95rem !important;
+    font-weight: 600 !important;
+    padding: 11px 14px !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03) !important;
+    transition: all 0.2s ease !important;
   }
-  input::placeholder, textarea::placeholder {
-    color: #64748b !important;
-  }
-  input:focus, select:focus, textarea:focus {
-    border-color: #38bdf8 !important;
+  input:focus, select:focus, textarea:focus, .form-control:focus {
+    border-color: #10b981 !important;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.16) !important;
     outline: none !important;
-    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25) !important;
   }
   select option {
-    background: #0f172a !important;
-    color: #ffffff !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
   }
 
-  /* Primary Button (#f59e0b) */
-  .btn-gold, .btn.gold, .btn-primary, .btn.primary, .btn-main, 
-  .btn:not(.btn-ghost):not(.btn-danger):not(.ghost):not(.danger):not(.cquit):not(.cstay),
-  button.submit-btn, button.start-btn {
-    background: #f59e0b !important;
-    color: #0b1120 !important;
+  /* Settings Grid (Questions count & time) */
+  .settings-grid {
+    background: #f8fafc !important;
+    border: 1.5px solid #e2e8f0 !important;
+    border-radius: 14px !important;
+    padding: 1.25rem !important;
+    margin-bottom: 1.5rem !important;
+    color: #334155 !important;
+  }
+  .settings-grid label {
+    color: #64748b !important;
+    font-weight: 600 !important;
+  }
+  .settings-grid select {
+    background: #ffffff !important;
+    border: 1.5px solid #cbd5e1 !important;
+    color: #0f172a !important;
+  }
+
+  /* CTA Start Button */
+  #btnStartTest, .btn-primary, button.btn-primary {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 14px !important;
+    font-size: 1.08rem !important;
+    font-weight: 800 !important;
+    padding: 14px 28px !important;
+    box-shadow: 0 8px 20px -4px rgba(16, 185, 129, 0.42) !important;
+    cursor: pointer !important;
+    transition: all 0.25s ease !important;
+  }
+  #btnStartTest:hover, .btn-primary:hover, button.btn-primary:hover {
+    background: linear-gradient(135deg, #059669 0%, #047857 100%) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 12px 25px -4px rgba(16, 185, 129, 0.52) !important;
+  }
+
+  /* Subject Cards (Fan kartochkalari - TestMakon kutubxona uslubida) */
+  .fan-card-item {
+    background: #ffffff !important;
+    border: 1.5px solid #e2ebe3 !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03) !important;
+    color: #1e293b !important;
+    transition: all 0.25s ease !important;
+  }
+  .fan-card-item:hover {
+    border-color: #10b981 !important;
+    transform: translateY(-3px) !important;
+    box-shadow: 0 10px 25px -4px rgba(16, 185, 129, 0.15) !important;
+  }
+  .fan-card-name {
+    color: #0f172a !important;
     font-weight: 700 !important;
-    border: none !important;
-    border-radius: 12px !important;
-    box-shadow: 0 4px 14px rgba(245, 158, 11, 0.25) !important;
+  }
+  .fan-card-count {
+    color: #64748b !important;
+  }
+  .fan-card-tag {
+    background: #ecfdf5 !important;
+    color: #065f46 !important;
+    border: 1px solid #a7f3d0 !important;
+    border-radius: 20px !important;
+  }
+
+  /* KRS Schedule Section */
+  .krs-filter-btn {
+    background: #ffffff !important;
+    border: 1.5px solid #cbd5e1 !important;
+    color: #334155 !important;
+    border-radius: 50px !important;
+    font-weight: 600 !important;
     transition: all 0.2s ease !important;
   }
-  .btn-gold:hover, .btn.gold:hover, .btn-primary:hover, .btn.primary:hover, .btn-main:hover,
-  .btn:not(.btn-ghost):not(.btn-danger):not(.ghost):not(.danger):not(.cquit):not(.cstay):hover,
-  button.submit-btn:hover, button.start-btn:hover {
-    background: #d97706 !important;
-    transform: translateY(-1px) !important;
-    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.4) !important;
-    color: #000000 !important;
+  .krs-filter-btn:hover {
+    background: #ecfdf5 !important;
+    color: #059669 !important;
+    border-color: #a7f3d0 !important;
   }
-
-  /* Ghost / Secondary Button */
-  .btn-ghost, .btn.ghost, .cstay {
-    background: rgba(255, 255, 255, 0.06) !important;
-    color: #e2e8f0 !important;
-    border: 1px solid rgba(255, 255, 255, 0.16) !important;
-    border-radius: 12px !important;
-  }
-  .btn-ghost:hover, .btn.ghost:hover, .cstay:hover {
-    background: rgba(255, 255, 255, 0.12) !important;
+  .krs-filter-btn.active {
+    background: #10b981 !important;
     color: #ffffff !important;
+    border-color: #059669 !important;
+  }
+  .krs-filter-btn.btn-today-highlight {
+    background: #fef3c7 !important;
+    color: #92400e !important;
+    border-color: #fcd34d !important;
   }
 
-  /* Danger Button */
-  .btn.danger, .btn-danger, .cquit {
-    background: #ef4444 !important;
-    color: #ffffff !important;
-    border: none !important;
+  /* Badges & Pills */
+  .badge, .pill, .chip, .tag {
+    background: #ecfdf5 !important;
+    border: 1px solid #a7f3d0 !important;
+    color: #065f46 !important;
+    border-radius: 50px !important;
+    font-weight: 600 !important;
+  }
+
+  /* Tables (Monitoring, Davomat) */
+  table {
+    background: #ffffff !important;
+    color: #1e293b !important;
+    border-color: #e2e8f0 !important;
+  }
+  th {
+    background: #f1f8f3 !important;
+    color: #166534 !important;
+    border-color: #e2e8f0 !important;
+    font-weight: 700 !important;
+  }
+  td {
+    background: #ffffff !important;
+    border-color: #f1f5f9 !important;
+    color: #1e293b !important;
+  }
+  tr:hover td {
+    background: #f0fdf4 !important;
+  }
+  .mon-table th {
+    background: #f1f8f3 !important;
+    color: #166534 !important;
+  }
+  .mon-table tbody tr td:nth-child(1), .mon-table tbody tr td:nth-child(2),
+  .mon-table tbody tr:nth-child(even) td:nth-child(1), .mon-table tbody tr:nth-child(even) td:nth-child(2) {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-weight: 600 !important;
+  }
+  .mon-table tr:hover td:nth-child(1), .mon-table tr:hover td:nth-child(2) {
+    background: #f0fdf4 !important;
+  }
+
+  /* Question & Options in Exam */
+  .option-btn, .choice-btn, .answer-option {
+    background: #ffffff !important;
+    border: 1.5px solid #e2e8f0 !important;
+    color: #1e293b !important;
     border-radius: 12px !important;
+    transition: all 0.15s ease !important;
   }
-
-  /* Modals, Popups, Dialogs */
-  .modal, .modal-backdrop, .overlay, .popup-overlay, #confirmModal, #pinModal, .modal-wrap {
-    background: rgba(5, 10, 24, 0.8) !important;
-    backdrop-filter: blur(12px) !important;
-    -webkit-backdrop-filter: blur(12px) !important;
+  .option-btn:hover, .choice-btn:hover, .answer-option:hover {
+    background: #f0fdf4 !important;
+    border-color: #86efac !important;
   }
-  .modal-dialog, .modal-content, .dialog-box, .popup-content, .cbox, .confirm-box {
-    background: #0d152a !important;
-    border: 1px solid rgba(255, 255, 255, 0.12) !important;
-    border-radius: 18px !important;
-    color: #f1f5f9 !important;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6) !important;
-  }
-
-  /* Test Questions & Answer Choices (olimpiada, test, pedagog, krk) */
-  .option, .variant, .answer-label, .q-option, .choice, .test-option {
-    background: rgba(15, 23, 42, 0.65) !important;
-    border: 1px solid rgba(255, 255, 255, 0.1) !important;
-    border-radius: 12px !important;
-    color: #e2e8f0 !important;
-    transition: all 0.2s ease !important;
-  }
-  .option:hover, .variant:hover, .answer-label:hover, .q-option:hover, .choice:hover, .test-option:hover {
-    background: rgba(30, 58, 138, 0.35) !important;
-    border-color: #38bdf8 !important;
-  }
-  .option.selected, .variant.selected, .choice.active, .test-option.selected {
-    background: rgba(37, 99, 235, 0.3) !important;
-    border-color: #38bdf8 !important;
-    color: #ffffff !important;
-    box-shadow: 0 0 15px rgba(56, 189, 248, 0.2) !important;
-  }
-
-  /* Tables & Lists */
-  table:not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)) {
-    color: #e2e8f0 !important;
-    border-color: rgba(255, 255, 255, 0.08) !important;
-  }
-  th:not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)) {
-    background: rgba(30, 41, 59, 0.8) !important;
-    color: #93c5fd !important;
-    border-color: rgba(255, 255, 255, 0.08) !important;
-  }
-  td:not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)) {
-    border-color: rgba(255, 255, 255, 0.06) !important;
-    color: #cbd5e1 !important;
-  }
-  tr:hover td:not(:where(:is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box), :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) *)) {
-    background: rgba(255, 255, 255, 0.04) !important;
+  .option-btn.selected, .choice-btn.selected, .answer-option.selected {
+    background: #ecfdf5 !important;
+    border-color: #10b981 !important;
+    color: #065f46 !important;
+    font-weight: 700 !important;
   }
 
   /* Footer */
   footer, .app-footer, .f-top, .footer {
-    background: rgba(6, 10, 22, 0.95) !important;
-    border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
-    color: #94a3b8 !important;
+    background: #ffffff !important;
+    border-top: 1.5px solid #e2ebe3 !important;
+    color: #64748b !important;
   }
   footer a, .f-links a {
-    color: #cbd5e1 !important;
+    color: #475569 !important;
   }
   footer a:hover, .f-links a:hover {
-    color: #38bdf8 !important;
+    color: #10b981 !important;
   }
 
-  /* Oq fondagi bloklar: yozuv töq rangda qoladi */
-  :is(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) {
-    --bg: #f8fafc !important; --surface: #ffffff !important; --border: #e2e8f0 !important;
-    --text-main: #1e293b !important; --text-muted: #475569 !important; --text-light: #64748b !important;
-    --primary: #1e3a8a !important; --primary-light: #2563eb !important; --primary-dark: #0f172a !important;
-    --primary-subtle: #eff6ff !important;
+  /* Portal Back Button */
+  #um-portal-back {
+    background: rgba(255, 255, 255, 0.96) !important;
+    border: 1.5px solid #cbd5e1 !important;
+    color: #1e293b !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08) !important;
   }
-  :where(.um-light, .navigator-card, .question-card, .exam-header, .anti-cheat-pill, .review-item, .stat-cat-card, .settings-grid, .fan-card-item, .fanlar-badge, .krs-filter-btn, .krs-pill, .krs-status-tag, .subject-krs-notice, .davomat-controls-card, .davomat-a4-sheet, .davomat-mobile-sticky-bar, .mobile-scroll-hint, .mon-header-card, .mon-live-badge, .kpi-card, .rank-badge, .status-badge, .pin-contact-box) { color: #1e293b; }
-  .settings-grid { background: #f1f5f9 !important; }
-  .krs-pill.krs-pill-past { opacity: 1 !important; background: #e2e8f0 !important; }
-  .krs-pill.krs-pill-past span { color: #475569 !important; }
-  .nav-link-highlight, .nav-link-highlight * { color: #ffffff !important; }
+  #um-portal-back:hover {
+    background: #10b981 !important;
+    color: #ffffff !important;
+    border-color: #059669 !important;
+    box-shadow: 0 10px 25px rgba(16, 185, 129, 0.35) !important;
+  }
 
-  /* Monitoring jadvallari: qotirilgan ustunlar ham qoronği fonda */
-  .mon-table th { background: #1e293b !important; }
-  .mon-table tbody tr td:nth-child(1), .mon-table tbody tr td:nth-child(2),
-  .mon-table tbody tr:nth-child(even) td:nth-child(1), .mon-table tbody tr:nth-child(even) td:nth-child(2),
-  .mon-table tr:hover td { background: #0f172a !important; }
-  .mon-table tr[style*="background"] { background: rgba(239, 68, 68, 0.15) !important; }
-  .mon-table td[style*="background"] { background: rgba(255, 255, 255, 0.04) !important; }
-  .mon-table td div[style*="#b91c1c"] { color: #fca5a5 !important; }
-
-  /* Barça yozuvlar Times New Roman (belgi-ikonkalar bundan mustasno) */
-  body, body *:not(i):not([class*="fa-"]) { font-family: "Times New Roman", Tinos, Times, serif !important; }
+  /* Modals */
+  .modal-overlay {
+    background: rgba(15, 23, 42, 0.45) !important;
+    backdrop-filter: blur(4px) !important;
+  }
+  .modal-content {
+    background: #ffffff !important;
+    color: #1e293b !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12) !important;
+  }
 }
 </style>
 </body>
