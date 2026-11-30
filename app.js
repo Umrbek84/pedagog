@@ -49,7 +49,13 @@ let remoteControl = {
   masterPin: "1984"
 };
 
-const SESSION_STORAGE_KEY = 'pedagog_active_session_2026';
+const SESSION_STORAGE_KEY = 'pedagog_active_session_v3';
+try {
+  // Avvalgi eski/buzilgan seans keshini avtomatik tozalash
+  if (localStorage.getItem('pedagog_active_session_2026')) {
+    localStorage.removeItem('pedagog_active_session_2026');
+  }
+} catch (e) {}
 const RESULTS_STORAGE_KEY = 'pedagog_results_archive_2026';
 const BLOCKED_STORAGE_KEY = 'pedagog_blocked_users_2026';
 

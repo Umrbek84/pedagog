@@ -17458,5 +17458,17 @@
     "percent": 3.0,
     "switches": 1,
     "status": "Muvaffaqiyatli topshirdi"
+  },
+  {
+    "date": "2026-11-30 17:41:01",
+    "name": "MAYLIYEVA ZUBAYDA SAFAYOZOVNA",
+    "school": "6-sonli maktab",
+    "subject": "Matematika (5-mashg'ulot)",
+    "grade_or_session": "5",
+    "score": 0.0,
+    "total": 23,
+    "percent": 0.0,
+    "switches": 0,
+    "status": "Muvaffaqiyatli topshirdi"
   }
 ]
