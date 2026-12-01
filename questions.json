@@ -37939,20 +37939,20 @@
     "difficulty": "medium"
   },
   {
-    "id": "tmk-ona-4635-s7",
+    "id": "auth-ona-x-1-s7",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Leksikologiya va frazeologiya",
-    "question": "Quyidagi so'zlar ichida urg'u o'zgarishi bilan ma'nosi o'zgaradigan juft qaysi?",
+    "topic": "Darslik asosida",
+    "question": "Qaysi so‘zdagi barcha undosh tovushlar jarangli?",
     "image": null,
     "options": {
-      "A": "gul — daraxt",
-      "B": "maktab — o'quvchi",
-      "C": "kitob — daftar",
-      "D": "atlas (matо) — atlas (geografik xarita to'plami)"
+      "A": "paxta",
+      "B": "bodom",
+      "C": "stol",
+      "D": "kitob"
     },
-    "answer": "D",
-    "explanation": "To'g'ri javob: atlas (matо) — atlas (geografik xarita to'plami)",
+    "answer": "B",
+    "explanation": "Bodom: b, d, m – jarangli va sonor undoshlar.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -37966,29 +37966,29 @@
     "options": {
       "A": "Faqat jarangli va jarangsizga",
       "B": "Faqat qattiq va yumshoqqa",
-      "C": "Hosil bo'lish o'rniga (lab, til, bo'g'iz) va hosil bo'lish usuliga (portlovchi, sirg'aluvchi, affrikat, burun, qoqiluvchi) ko'ra",
+      "C": "Hosil bo'lish o'rniga (lab, til, bo'g'iz) va hosil bo'lish usuliga (portlovchi, sirg'aluvchi, affrikat, burun, titroq) ko'ra",
       "D": "Faqat oddiy va murakkabga"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: Hosil bo'lish o'rniga (lab, til, bo'g'iz) va hosil bo'lish usuliga (portlovchi, sirg'aluvchi, affrikat, burun, qoqiluvchi) ko'ra",
+    "explanation": "To'g'ri javob: Hosil bo'lish o'rniga (lab, til, bo'g'iz) va hosil bo'lish usuliga (portlovchi, sirg'aluvchi, affrikat, burun, titroq) ko'ra",
     "session": 7,
     "difficulty": "medium"
   },
   {
-    "id": "tmk-ona-4637-s7",
+    "id": "auth-ona-x-2-s7",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "\"Sang'iroq\" so'zidagi \"ng'\" harflari nechta tovushni ifodalaydi?",
+    "topic": "Darslik asosida",
+    "question": "«Ko‘ngil» so‘zida nechta tovush bor?",
     "image": null,
     "options": {
-      "A": "1 ta",
-      "B": "0 ta",
-      "C": "2 ta",
-      "D": "3 ta"
+      "A": "5 ta",
+      "B": "6 ta",
+      "C": "4 ta",
+      "D": "7 ta"
     },
-    "answer": "C",
-    "explanation": "To'g'ri javob: 2 ta",
+    "answer": "A",
+    "explanation": "k, o‘, ng, i, l – 5 ta tovush (ng bitta tovush).",
     "session": 7,
     "difficulty": "medium"
   },
@@ -37997,16 +37997,16 @@
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Grafika va orfografiya (imlo qoidalari)",
-    "question": "Bo'g'in ko'chirish qoidasiga ko'ra \"toshkent\" so'zini qanday ko'chirish to'g'ri?",
+    "question": "Bo'g'in ko'chirish qoidasiga ko'ra \"Toshkent\" so'zini qanday ko'chirish to'g'ri?",
     "image": null,
     "options": {
-      "A": "tosh-kent",
-      "B": "t-oshkent",
-      "C": "toshk-ent",
-      "D": "to-shkent"
+      "A": "Tosh-kent",
+      "B": "T-oshkent",
+      "C": "Toshk-ent",
+      "D": "To-shkent"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: tosh-kent",
+    "explanation": "To'g'ri javob: Tosh-kent",
     "session": 7,
     "difficulty": "medium"
   },
@@ -38411,7 +38411,7 @@
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
-    "question": "Eski soat har soatda 20 sekund orqada qoladi. Agar uni soat 12:00 to‘g‘irlab ishlashga qo‘yib yuborib bir kundan keyin qaralsa u nechani ko‘rsatayotgan bo‘ladi?",
+    "question": "Eski soat har soatda 20 sekund orqada qoladi. Agar uni soat 12:00 ga to‘g‘rilab ishga tushirib bir kundan keyin qaralsa u nechani ko‘rsatayotgan bo‘ladi?",
     "image": null,
     "options": {
       "A": "11:52",
@@ -38447,10 +38447,10 @@
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Kombinatorika, ehtimollar va statistika",
-    "question": "Tergov qilish uchun Braun, Jon va Smit olib kelindi. Ulardan biri jinoyat qilgan. Ularning har biri ikkitadan ko'rsatma berdi.Braun: \"Buni men qilganim yo'q. Buni Smit qildi.\"Jon: \"Smit aybdor emas. Buni Braun qilgan.\"Smit: \"Buni men qilmadim. Jon ham qilgani yo'q.\"Sud xulosasiga ko'ra, ko'rsatma berganlardan birining har ikki gapi to'g'ri, ikkinchisining bir gapi to'g'ri, bir gapi yolg'on, uchinchisining har ikki gapi yolg'on ekani isbotlandi. Jinoyatni kim qilganini aniqlang.",
+    "question": "Tergov qilish uchun Braun, Jon va Smit olib kelindi. Ulardan biri jinoyat qilgan. Ularning har biri ikkitadan ko'rsatma berdi. Braun: \" Buni men qilganim yo'q. Buni Smit qildi.\" Jon: \" Smit aybdor emas. Buni Braun qilgan.\" Smit: \" Buni men qilmadim. Jon ham qilgani yo'q.\" Sud xulosasiga ko'ra, ko'rsatma berganlardan birining har ikki gapi to'g'ri, ikkinchisining bir gapi to'g'ri, bir gapi yolg'on, uchinchisining har ikki gapi yolg'on ekani isbotlandi. Jinoyatni kim qilganini aniqlang.",
     "image": null,
     "options": {
-      "A": "Hech biri jinoyat qilmagan",
+      "A": "Aniqlab bo‘lmaydi",
       "B": "Braun",
       "C": "Jon",
       "D": "Smit"
@@ -38483,7 +38483,7 @@
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
-    "question": "Avtobusda 30 nafar yo‘lovchi bor edi. A bekatda avtobusga 2 kishi chiqdi. Avtobus A bekatdan B bekatga bordi, u yerda esa 8 kishi avtobusdan tushdi va 7 kishi avtobusga chiqdi. Ayni paytda avtobusdagi odamlar soni jami tushib ketganlar sonidan qancha ko‘p.",
+    "question": "Avtobusda 30 nafar yo‘lovchi bor edi. A bekatda avtobusga 2 kishi chiqdi. Avtobus A bekatdan B bekatga bordi, u yerda esa 8 kishi avtobusdan tushdi va 7 kishi avtobusga chiqdi. Ayni paytda avtobusdagi odamlar soni jami tushib ketganlar sonidan qancha ko‘p?",
     "image": null,
     "options": {
       "A": "23",
@@ -38501,7 +38501,7 @@
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Kombinatorika, ehtimollar va statistika",
-    "question": "0 dan 109 gacha sonlarni hosil qilishda qaysi raqam ko‘p ishlatilad?",
+    "question": "0 dan 109 gacha sonlarni yozishda qaysi raqam eng ko‘p ishlatiladi?",
     "image": null,
     "options": {
       "A": "0",
@@ -38591,13 +38591,13 @@
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
-    "question": "Agar kamayuvchini 16ta va ayriluvchini 20 ta orttirilsa, ayirma qanday o‘zgaradi?",
+    "question": "Agar kamayuvchi 16 ga, ayriluvchi 20 ga orttirilsa, ayirma qanday o‘zgaradi?",
     "image": null,
     "options": {
-      "A": "4 ta kamayadi",
-      "B": "36 ta kamayadi",
-      "C": "36 ta ortadi",
-      "D": "26 ta kamayadi"
+      "A": "4 ga kamayadi",
+      "B": "36 ga kamayadi",
+      "C": "36 ga ortadi",
+      "D": "26 ga kamayadi"
     },
     "answer": "A",
     "explanation": "To'g'ri javob: 4 ta kamayadi",
@@ -38630,7 +38630,7 @@
     "question": "Tushib qoldirilgan sonni aniqlang: 1, 2, 5, 10, 13, ?, 29, 58",
     "image": null,
     "options": {
-      "A": "To‘g‘ri javob yo‘q",
+      "A": "28",
       "B": "25",
       "C": "26",
       "D": "21"
@@ -38843,7 +38843,7 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Geterozigota (Aa) ota-onalar chatishtirilganda (Aa × Aa) avlodda fenotip bo'yicha qanday nisbat kuzatiladi?",
+    "question": "Geterozigota (Aa) ota-onalar chatishtirilganda (Aa × Aa, to‘liq dominantlik holatida) avlodda fenotip bo'yicha qanday nisbat kuzatiladi?",
     "image": null,
     "options": {
       "A": "3 : 1",
@@ -39011,10 +39011,10 @@
       "A": "Kit",
       "B": "Akula",
       "C": "Toshbaqa",
-      "D": "Sakkizoyoq (Osminog)"
+      "D": "Sakkizoyoq"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: Sakkizoyoq (Osminog)",
+    "explanation": "To'g'ri javob: Sakkizoyoq",
     "session": 7,
     "difficulty": "hard"
   },
@@ -39095,7 +39095,7 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Odam anatomiyasi va fiziologiyasi",
-    "question": "Qonning ivishini ta’minlovchi hujayralar qaysilar?",
+    "question": "Qonning ivishini ta’minlovchi shaklli elementlar (qon plastinkalari) qaysilar?",
     "image": null,
     "options": {
       "A": "Leykotsitlar",
@@ -39131,7 +39131,7 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Sog'liq, gigiyena va kasalliklar",
-    "question": "Qaysi vitamin yetishmasligi 'Shapko‘rlik' (tovuqko‘zlik) kasalligini keltirib chiqaradi?",
+    "question": "Qaysi vitamin yetishmasligi «shabko‘rlik» (tovuqko‘zlik) kasalligini keltirib chiqaradi?",
     "image": null,
     "options": {
       "A": "Vitamin B",
@@ -39191,30 +39191,30 @@
       "A": "Jirafa",
       "B": "Delfin",
       "C": "Fil",
-      "D": "Sakkizoyoq (Osminog)"
+      "D": "Sakkizoyoq"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: Sakkizoyoq (Osminog)",
+    "explanation": "To'g'ri javob: Sakkizoyoq",
     "session": 7,
     "difficulty": "hard"
   },
   {
-    "id": "tmk-bio-315-s7",
+    "id": "auth-bio-x-3-s7",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Odam anatomiyasi va fiziologiyasi",
-    "question": "Insulin gormoni qaysi bezdan ajralib chiqadi?",
+    "topic": "Darslik asosida",
+    "question": "Adrenalin gormoni qaysi bezda ishlab chiqariladi?",
     "image": null,
     "options": {
-      "A": "Buyrak usti bezi",
-      "B": "Oshqozon osti bezi",
-      "C": "Qalqonsimon bez",
-      "D": "Jigar"
+      "A": "Gipofizda",
+      "B": "Oshqozon osti bezida",
+      "C": "Qalqonsimon bezda",
+      "D": "Buyrak usti bezida"
     },
-    "answer": "B",
-    "explanation": "To'g'ri javob: Oshqozon osti bezi",
+    "answer": "D",
+    "explanation": "Adrenalin buyrak usti bezining mag‘iz qavatida hosil bo‘ladi.",
     "session": 7,
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "tmk-bio-316-s7",
@@ -39235,20 +39235,20 @@
     "difficulty": "medium"
   },
   {
-    "id": "tmk-bio-317-s7",
+    "id": "auth-bio-x-1-s7",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Umurtqali hayvonlar zoologiyasi",
-    "question": "Qaysi hayvon umrida umuman suv ichmaydi (suvni ovqatdan oladi)?",
+    "topic": "Darslik asosida",
+    "question": "Qonning ivishida fibrinogen oqsili qaysi oqsilga aylanadi?",
     "image": null,
     "options": {
-      "A": "Kenguru",
-      "B": "Tuya",
-      "C": "Oq ayiq",
-      "D": "Koala"
+      "A": "Insulin",
+      "B": "Albumin",
+      "C": "Fibrin",
+      "D": "Gemoglobin"
     },
-    "answer": "D",
-    "explanation": "To'g'ri javob: Koala",
+    "answer": "C",
+    "explanation": "Qon ivishida eruvchan fibrinogen erimaydigan fibringa aylanadi.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -39262,11 +39262,11 @@
     "options": {
       "A": "Burunda",
       "B": "Barmoqda",
-      "C": "Quloqda (Uzangi)",
+      "C": "Quloqda",
       "D": "Ko‘zda"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: Quloqda (Uzangi)",
+    "explanation": "To'g'ri javob: Quloqda",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39279,32 +39279,32 @@
     "image": null,
     "options": {
       "A": "Viruslardan",
-      "B": "Zamburug‘lardan (Mog‘or)",
+      "B": "Zamburug‘lardan",
       "C": "O‘simliklardan",
       "D": "Bakteriyalardan"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: Zamburug‘lardan (Mog‘or)",
+    "explanation": "To'g'ri javob: Zamburug‘lardan",
     "session": 7,
     "difficulty": "medium"
   },
   {
-    "id": "tmk-bio-321-s7",
+    "id": "auth-bio-x-2-s7",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "O'simliklar tuzilishi va fiziologiyasi (botanika)",
-    "question": "Banan o‘simlikshunoslik nuqtai nazaridan nima hisoblanadi?",
+    "topic": "Darslik asosida",
+    "question": "Hujayra devori sellyulozadan iborat bo‘lgan organizmlar qaysi?",
     "image": null,
     "options": {
-      "A": "Sabzavot",
-      "B": "Meva",
-      "C": "Rezavor (Yagoda)",
-      "D": "Yong‘oq"
+      "A": "Hayvonlar",
+      "B": "Bakteriyalar",
+      "C": "Odam",
+      "D": "O‘simliklar"
     },
-    "answer": "C",
-    "explanation": "To'g'ri javob: Rezavor (Yagoda)",
+    "answer": "D",
+    "explanation": "O‘simlik hujayralari devori sellyulozadan iborat.",
     "session": 7,
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "tmk-bio-323-s7",
@@ -39325,20 +39325,20 @@
     "difficulty": "medium"
   },
   {
-    "id": "tmk-bio-324-s7",
+    "id": "auth-bio-x-4-s7",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Odam anatomiyasi va fiziologiyasi",
-    "question": "Qaysi qon guruhi 'universal donor' (hammaga tushadigan) hisoblanadi?",
+    "topic": "Darslik asosida",
+    "question": "Fotosintezning yorug‘lik fazasida qaysi gaz ajralib chiqadi?",
     "image": null,
     "options": {
-      "A": "I guruh (O)",
-      "B": "IV guruh (AB)",
-      "C": "III guruh (B)",
-      "D": "II guruh (A)"
+      "A": "Azot",
+      "B": "Kislorod",
+      "C": "Vodorod",
+      "D": "Karbonat angidrid"
     },
-    "answer": "A",
-    "explanation": "To'g'ri javob: I guruh (O)",
+    "answer": "B",
+    "explanation": "Yorug‘lik fazasida suvning parchalanishidan kislorod ajraladi.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39802,11 +39802,11 @@
     "options": {
       "A": "F = kx",
       "B": "F = ma",
-      "C": "F = ρgv",
+      "C": "F = ρgV",
       "D": "F = mg"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: F = ρgv",
+    "explanation": "To'g'ri javob: F = ρgV",
     "session": 7,
     "difficulty": "hard"
   },
@@ -39873,12 +39873,12 @@
     "image": null,
     "options": {
       "A": "300 m/s",
-      "B": "300,000 km/s",
-      "C": "30,000 km/s",
-      "D": "3,000 km/s"
+      "B": "300 000 km/s",
+      "C": "30 000 km/s",
+      "D": "3 000 km/s"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: 300,000 km/s",
+    "explanation": "To'g'ri javob: 300 000 km/s",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39941,7 +39941,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Magnit maydon va elektromagnit induksiya",
-    "question": "Magnit maydon kuch chiziqlari qayerdan chiqadi?",
+    "question": "Magnitdan tashqarida magnit maydon kuch chiziqlari qaysi qutbdan chiqadi?",
     "image": null,
     "options": {
       "A": "Shimoliy qutbdan",
@@ -40067,7 +40067,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Statika, bosim va gidrostatika (Arximed, suyuqlik)",
-    "question": "Suyuqlikda suzib yurgan jismga ta’sir qiluvchi kuch?",
+    "question": "Suyuqlikda suzib yurgan jismni yuqoriga itaruvchi kuch qanday ataladi?",
     "image": null,
     "options": {
       "A": "Kulon kuchi",
@@ -40211,7 +40211,7 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "2 MB necha kilobaytga (KB) teng?",
+    "question": "Ikkilik hisobda (1 MB = 1024 KB) 2 MB necha kilobaytga (KB) teng?",
     "image": null,
     "options": {
       "A": "4096",
@@ -40283,7 +40283,7 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "s = 0; for i in range(1, 5): s += i * i; print(s) dasturi natijasi qaysi?",
+    "question": "s = 0 deb olinib, for i in range(1, 5): s += i * i sikli tugagach print(s) bajarilsa, ekranda nima chiqadi?",
     "image": null,
     "options": {
       "A": "55",
@@ -40463,7 +40463,7 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Axborot va kompyuter asoslari",
-    "question": "1 Gigabayt (GB) necha Megabaytga (MB) teng?",
+    "question": "Ikkilik hisobda 1 Gigabayt (GB) necha Megabaytga (MB) teng?",
     "image": null,
     "options": {
       "A": "1024 MB",
@@ -40667,7 +40667,7 @@
       "A": "Maxfiylik (Confidentiality), yaxlitlik (Integrity), mavjudlik (Availability) — CIA triad",
       "B": "Kirish, chiqish, qayta ishlash",
       "C": "Saqlash, uzatish, ko'rsatish",
-      "D": "Tezlik, kattahat, narx"
+      "D": "Tezlik, hajm, narx"
     },
     "answer": "A",
     "explanation": "To'g'ri javob: Maxfiylik (Confidentiality), yaxlitlik (Integrity), mavjudlik (Availability) — CIA triad",
@@ -40715,16 +40715,16 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Axborot va kompyuter asoslari",
-    "question": "Von Neumann arxitekturasida saqlangan dastur konsepsiyasi (stored-program concept) nima ekanligini, uning zamonaviy protsessor dizayniga ta'sirini va Harvard arxitekturasidan farqini tushuntiring. Quyidagi to'g'ri juft qaysi?",
+    "question": "Von Neumann arxitekturasida saqlangan dastur konsepsiyasi (stored-program concept) nima, u Harvard arxitekturasidan qanday farq qiladi? To'g'ri javobni tanlang.",
     "image": null,
     "options": {
-      "A": "Von Neumann — ma'lumot va dastur bir xotirada; Harvard — alohida xotira shinalari; zamonaviy CPU lar ko'pincha kesh darajasida Harvard printsipidan foydalanadi",
+      "A": "Von Neumann — ma'lumot va dastur bir xotirada; Harvard — alohida xotira shinalari; zamonaviy CPU lar ko'pincha kesh darajasida Harvard prinsipidan foydalanadi",
       "B": "Von Neumann — faqat ma'lumot xotirasi; Harvard — faqat dastur xotirasi; zamonaviy CPU lar Harvarddan foydalanmaydi",
       "C": "Ikkisi o'rtasida hech qanday farq yo'q; zamonaviy CPU lar ikkisini ham qo'llamaydi",
       "D": "Von Neumann — alohida xotira; Harvard — birlashtirilgan xotira; zamonaviy CPU lar faqat Von Neumann dan foydalanadi"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: Von Neumann — ma'lumot va dastur bir xotirada; Harvard — alohida xotira shinalari; zamonaviy CPU lar ko'pincha kesh darajasida Harvard printsipidan foydalanadi",
+    "explanation": "To'g'ri javob: Von Neumann — ma'lumot va dastur bir xotirada; Harvard — alohida xotira shinalari; zamonaviy CPU lar ko'pincha kesh darajasida Harvard prinsipidan foydalanadi",
     "session": 7,
     "difficulty": "hard"
   },
@@ -40733,7 +40733,7 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Axborot va kompyuter asoslari",
-    "question": "Virtual xotira (virtual memory) mexanizmi qanday ishlaydi va u real operativ xotira (RAM) etishmasligini qanday muammo sifatida hal qiladi?",
+    "question": "Virtual xotira (virtual memory) mexanizmi RAM yetishmasligi muammosini qanday hal qiladi?",
     "image": null,
     "options": {
       "A": "Keraksiz dasturlarni avtomatik o'chirib, xotira bo'shatadi",
@@ -40868,7 +40868,7 @@
       "D": "125°"
     },
     "answer": "B",
-    "explanation": "Parallel to'g'ri chiziqlarda x va 65° burchaklar ichki bir tomonli: x = 180° − 65° = 115°.",
+    "explanation": "Rasmda 65° va x burchaklar a va b to‘g‘ri chiziqlarning tashqarisida, c kesuvchining bir tomonida joylashgan (tashqi bir tomonli burchaklar): x = 180° − 65° = 115°.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -41045,7 +41045,7 @@
       "A": "0,3 km",
       "B": "3 km",
       "C": "30 km",
-      "D": "300 m"
+      "D": "300 km"
     },
     "answer": "B",
     "explanation": "1 sm da 1 km; 3 sm = 3 km.",
@@ -41201,7 +41201,7 @@
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekiston hududidan oqib o'tuvchi eng uzun daryo(lar) qaysi?",
+    "question": "O‘zbekiston hududidan oqib o‘tib, Orol dengiziga quyiluvchi daryolar qaysilar?",
     "image": null,
     "options": {
       "A": "Surxondaryo",
@@ -41309,7 +41309,7 @@
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Kartografiya va geografik koordinatalar",
-    "question": "Shimoliy kenglik 40° va Sharqiy uzunlik 69° koordinatalari qaysi shaharga mos keladi?",
+    "question": "Shimoliy kenglik 41° va Sharqiy uzunlik 69° koordinatalari qaysi shaharga mos keladi?",
     "image": null,
     "options": {
       "A": "Toshkent",
@@ -41507,11 +41507,11 @@
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Kartografiya va geografik koordinatalar",
-    "question": "Datum (koordinataviy tizim asosi) nima va xaritachilikdagi ahamiyati?",
+    "question": "Datum (koordinatalar tizimining asosi) nima va kartografiyadagi ahamiyati nimada?",
     "image": null,
     "options": {
       "A": "Ma'lum bir xaritadagi shartli belgilar to'plami",
-      "B": "Xaritani digital formatga o'tkazish jarayoni",
+      "B": "Xaritani raqamli formatga o'tkazish jarayoni",
       "C": "Xaritadagi masshtab o'zgarish koeffitsienti",
       "D": "Koordinata tizimining referans nuqtasi va parametrlar to'plami bo'lib, u xaritalar o'rtasidagi muvofiqlikni ta'minlaydi"
     },
@@ -41543,7 +41543,7 @@
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Kartografiya va geografik koordinatalar",
-    "question": "Ekvivalent (ekvalansial) proyeksiyada qanday geometrik xususiyat saqlanadi?",
+    "question": "Ekvivalent (teng maydonli) proyeksiyada qanday geometrik xususiyat saqlanadi?",
     "image": null,
     "options": {
       "A": "Masofalar",
@@ -41597,13 +41597,13 @@
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Kartografiya va geografik koordinatalar",
-    "question": "GIS'da \"vektoral\" va \"rastrli\" ma'lumotlar modellarining asosiy farqi nima?",
+    "question": "GISda \"vektorli\" va \"rastrli\" ma'lumotlar modellarining asosiy farqi nima?",
     "image": null,
     "options": {
-      "A": "Vektoral model geometrik shakllar (nuqta, chiziq, ko'pburchak) bilan ifodalanadi; rastrli model esa piksellar to'ri bilan",
+      "A": "Vektorli model geometrik shakllar (nuqta, chiziq, ko'pburchak) bilan ifodalanadi; rastrli model esa piksellar to'ri bilan",
       "B": "Rastrli model faqat sun'iy yo'ldosh suratlarini saqlaydi",
-      "C": "Vektoral model rangli, rastrli model rangsiz bo'ladi",
-      "D": "Vektoral model faqat ko'chalar uchun ishlatiladi"
+      "C": "Vektorli model rangli, rastrli model rangsiz bo'ladi",
+      "D": "Vektorli model faqat ko'chalar uchun ishlatiladi"
     },
     "answer": "A",
     "explanation": "To'g'ri javob: Vektoral model geometrik shakllar (nuqta, chiziq, ko'pburchak) bilan ifodalanadi; rastrli model esa piksellar to'ri bilan",
@@ -41777,7 +41777,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ishqoriy metallar jadvalning qaysi guruhida joylashgan?",
+    "question": "Ishqoriy metallar Davriy jadvalning qaysi guruhida joylashgan?",
     "image": null,
     "options": {
       "A": "I A guruhda",
@@ -41813,7 +41813,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Kislorodning laboratoriyada olinishida qaysi modda parchalanadi?",
+    "question": "Kislorodning laboratoriyada qizdirish yo‘li bilan olinishida qaysi modda parchalanadi?",
     "image": null,
     "options": {
       "A": "Kaliy permanganat KMnO₄",
@@ -41849,7 +41849,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Pereodik sistemada elementning davr raqami nimani ko'rsatadi?",
+    "question": "Davriy sistemada elementning davr raqami nimani ko'rsatadi?",
     "image": null,
     "options": {
       "A": "Yadro zaryadini",
@@ -42011,16 +42011,16 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Elektrolitik dissotsiatsiya va ionlar",
-    "question": "Labaratoriyada 4 ta (1 dan 4 gacha raqamlangan) probirkalarda 4 xil moddaning alohida – alohida eritmalari mavjud.Moddalar:I ) Bariy nitrat eritmasi;II) Ammoniy xlorid eritmasi;III) Nitrat kislotaning eritmasi (suyul);IV) Natriy gidroksid eritmasi.Quyidagilar ma’lum bo‘lsa:a) № 2 va № 4 probirkadagi moddalar bir-birini neytrallaydi;b) № 3 va № 4 probirkadagi moddalar o‘zaro ta’sirlashib, o‘tkir hidli (n,sh) tibbiyotda qo‘llaniladigan gaz hosil qiladi.№ 1 da qanday modda eritmasi mavjudligini aniqlang.",
+    "question": "Laboratoriyada 4 ta (1 dan 4 gacha raqamlangan) probirkalarda 4 xil moddaning alohida – alohida eritmalari mavjud. Moddalar: I ) Bariy nitrat eritmasi; II) Ammoniy xlorid eritmasi; III) Nitrat kislotaning eritmasi (suyultirilgan); IV) Natriy gidroksid eritmasi.Quyidagilar ma’lum bo‘lsa: a)  № 2 va № 4 probirkadagi moddalar bir-birini neytrallaydi; b)  № 3 va № 4 probirkadagi moddalar o‘zaro ta’sirlashib, o‘tkir hidli (n.sh.) tibbiyotda qo‘llaniladigan gaz hosil qiladi. № 1 da qanday modda eritmasi mavjudligini aniqlang.",
     "image": null,
     "options": {
-      "A": "NH4Cl",
-      "B": "Ba(NO3)2",
-      "C": "HNO3",
+      "A": "NH₄Cl",
+      "B": "Ba(NO₃)₂",
+      "C": "HNO₃",
       "D": "NaOH"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: Ba(NO3)2",
+    "explanation": "To'g'ri javob: Ba(NO₃)₂",
     "session": 7,
     "difficulty": "medium"
   },
@@ -42032,10 +42032,10 @@
     "question": "Teng mol nisbatda olingan He va X gazlardan iborat aralashmaning o'rtacha molyar massasi qaldiroq gazning (H₂ va O₂ ning 2 : 1 mol nisbatdagi aralashmasi) o'rtacha molyar massasiga teng bo'lsa, X ni aniqlang.",
     "image": null,
     "options": {
-      "A": "CH4",
+      "A": "CH₄",
       "B": "Ar",
       "C": "Ne",
-      "D": "O2"
+      "D": "O₂"
     },
     "answer": "C",
     "explanation": "To'g'ri javob: Ne",
@@ -42083,7 +42083,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
-    "question": "Metall nitrat dissotsilanishidan hosil bo‘lgan ionlar soni 4,5 mol, dissotsilanmagan molekulalar soni 3,01 ∙ 1023 ta ekanligi ma’lum. Eritmadagi kationning massasi 60 g bo‘lsa, necha gramm tuz suvda eritilganligini aniqlang. (α = 75 %)",
+    "question": "Metall nitrat dissotsilanishidan hosil bo‘lgan ionlar soni 4,5 mol, dissotsilanmagan molekulalar soni 3,01·10²³ ta ekanligi ma’lum. Eritmadagi kationning massasi 60 g bo‘lsa, necha gramm tuz suvda eritilganligini aniqlang. (α = 75 %)",
     "image": null,
     "options": {
       "A": "170",
@@ -42101,7 +42101,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Oksidlanish-qaytarilish reaksiyalari",
-    "question": "NaXOn––––+5e––––> X2+ oksidlanish qaytarilish reaksiyasi asosida n ning qiymatini aniqlang.",
+    "question": "NaXOₙ + 5e⁻ → X²⁺ oksidlanish-qaytarilish sxemasi asosida n ning qiymatini aniqlang.",
     "image": null,
     "options": {
       "A": "3",
@@ -42227,12 +42227,12 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Oksidlanish-qaytarilish reaksiyalari",
-    "question": "Cu + H+ + NO3– → Cu2+ + NO + H2O reaksiya tenglamasiga ko‘ra qaytarilish mahsulotini ko‘rsating.",
+    "question": "Cu + H⁺ + NO₃⁻ → Cu²⁺ + NO + H₂O reaksiya sxemasiga ko‘ra qaytarilish mahsulotini ko‘rsating.",
     "image": null,
     "options": {
-      "A": "NO3–",
+      "A": "NO₃⁻",
       "B": "Cu",
-      "C": "Cu2+",
+      "C": "Cu²⁺",
       "D": "NO"
     },
     "answer": "D",
@@ -42281,7 +42281,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Metallar va ularning birikmalari",
-    "question": "Magnezit, karnalit, olivin tarkibiga kiruvchi metallni aniqlang.",
+    "question": "Magnezit, karnallit, olivin tarkibiga kiruvchi metallni aniqlang.",
     "image": null,
     "options": {
       "A": "Mg",
@@ -42482,7 +42482,7 @@
     "question": "Buyuk ipak yo'li qaysi qit'alarni bog'lagan?",
     "image": null,
     "options": {
-      "A": "Sharq (Xitoy) va G'arb (Yevropa) ni",
+      "A": "Osiyo va Yevropani",
       "B": "Amerika va Afrikani",
       "C": "Avstraliya va Osiyoni",
       "D": "Faqat Hindiston va Eronni"
@@ -42497,7 +42497,7 @@
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ibn Sino (Avitsenna) ning mashhur tibbiy asari qaysi?",
+    "question": "Ibn Sino (Avitsenna)ning mashhur tibbiy asari qaysi?",
     "image": null,
     "options": {
       "A": "Tib qonunlari",
@@ -42506,7 +42506,7 @@
       "D": "Zij"
     },
     "answer": "A",
-    "explanation": "«Tib qonunlari» asri tibbiyotning asosiy qo'llanmasi bo'lgan.",
+    "explanation": "«Tib qonunlari» asari tibbiyotning asosiy qo'llanmasi bo'lgan.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -42518,7 +42518,7 @@
     "question": "Xorazmiy qaysi fan asoschilaridan biri hisoblanadi?",
     "image": null,
     "options": {
-      "A": "Geografiya",
+      "A": "Fizika",
       "B": "Algebra",
       "C": "Kimyo",
       "D": "Biologiya"
@@ -42610,7 +42610,7 @@
     "options": {
       "A": "Xorazmshohlar davlati",
       "B": "Temuriylar davlati",
-      "C": "Samoniylar davlati",
+      "C": "Somoniylar davlati",
       "D": "Qoraxoniylar davlati"
     },
     "answer": "A",
@@ -42623,7 +42623,7 @@
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Samoniylar davlati poytaxti qaysi shahar edi?",
+    "question": "Ismoil Somoniy davridan boshlab Somoniylar davlatining asosiy poytaxti qaysi shahar edi?",
     "image": null,
     "options": {
       "A": "Samarqand",
@@ -42632,7 +42632,7 @@
       "D": "Urganch"
     },
     "answer": "B",
-    "explanation": "Samoniylar (875–999) poytaxti Buxoro bo'lgan.",
+    "explanation": "Somoniylar (875–999) davlatining poytaxti Ismoil Somoniy davridan Buxoro bo‘lgan.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -42659,18 +42659,18 @@
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Xiva xonligi poytaxti qaysi shahar bo'lgan?",
+    "question": "Xiva shahri qaysi xonlikning poytaxti bo‘lgan?",
     "image": null,
     "options": {
-      "A": "Qo'qon",
-      "B": "Buxoro",
-      "C": "Shahrisabz",
-      "D": "Xiva (Xorazm)"
+      "A": "Qo‘qon xonligi",
+      "B": "Buxoro amirligi",
+      "C": "Eron shohligi",
+      "D": "Xiva xonligi"
     },
     "answer": "D",
-    "explanation": "Xiva xonligi 1512–1920 yillarda mavjud bo'lgan.",
+    "explanation": "Xiva xonligi 1511–1920-yillarda mavjud bo‘lgan, poytaxti Xiva.",
     "session": 7,
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "auth-tar-d7-15-s7",
@@ -42893,7 +42893,7 @@
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Mustaqillik davri (1991-hozir)",
-    "question": "Toshkent shahri necha yoshda (yubiley sanasi bo‘yicha)?",
+    "question": "2009-yilda Toshkent shahrining necha yillik yubileyi nishonlangan?",
     "image": null,
     "options": {
       "A": "2000 yil",
@@ -43145,7 +43145,7 @@
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekiston Respublikasi Konstitutsiyasi qachon qabul qilingan?",
+    "question": "O'zbekiston Respublikasi Konstitutsiyasi ilk bor qachon qabul qilingan?",
     "image": null,
     "options": {
       "A": "1992-yil 8-dekabr",
@@ -43199,7 +43199,7 @@
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekistonda fuqarolik yoshi (to'liq muomala layoqati) necha yoshdan boshlanadi?",
+    "question": "O'zbekistonda voyaga yetish yoshi (to'liq muomala layoqati) necha yoshdan boshlanadi?",
     "image": null,
     "options": {
       "A": "14 yoshdan",
@@ -43325,16 +43325,16 @@
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Sud hokimiyati kimga bo'ysunadi?",
+    "question": "Sudyalar faqat nimaga bo‘ysunadi?",
     "image": null,
     "options": {
       "A": "Prokurorga",
-      "B": "Faqat qonunga",
+      "B": "Faqat Konstitutsiya va qonunga",
       "C": "Prezidentga",
       "D": "Hokimga"
     },
     "answer": "B",
-    "explanation": "Sudyalar mustaqil va faqat qonunga bo'ysunadi.",
+    "explanation": "Sudyalar mustaqil va faqat Konstitutsiya va qonunga bo‘ysunadi.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -43421,7 +43421,7 @@
       "A": "odamning hayoti",
       "B": "odamning sog‘lig‘i",
       "C": "odamning erkinligi",
-      "D": "to‘g‘ri javob yo‘q"
+      "D": "jamoat tartibi"
     },
     "answer": "C",
     "explanation": "To'g'ri javob: odamning erkinligi",
@@ -43487,7 +43487,7 @@
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Inson huquqlari va erkinliklari",
-    "question": "Xalq vakilligiga arizalar, shikoyatlar va takliflar bilan murojaat qilish fuqarolarning qaysi huquqlari sirasiga kiradi?",
+    "question": "Xalq vakillariga arizalar, shikoyatlar va takliflar bilan murojaat qilish fuqarolarning qaysi huquqlari sirasiga kiradi?",
     "image": null,
     "options": {
       "A": "Iqtisodiy huquqlar",
@@ -43546,8 +43546,8 @@
     "options": {
       "A": "Bosh vazir",
       "B": "Prezident",
-      "C": "Oliy Majlis Raisi",
-      "D": "barchasi"
+      "C": "Oliy Majlis Senati Raisi",
+      "D": "Konstitutsiyaviy sud raisi"
     },
     "answer": "B",
     "explanation": "To'g'ri javob: Prezident",
@@ -43706,10 +43706,10 @@
     "question": "Ma’lumki, 16 yoshga to‘lgan voyaga yetmagan shaxs qonunda ko‘rsatilgan shartlar asosida ishlayotgan yoki tadbirkorlik faoliyati bilan shug‘ullanayotgan bo‘lsa, u sud qarori bilan to‘la muomalaga layoqatli deb e’lon qilinishi mumkin. Ushbu fuqaroviy huquq nima deb yuritiladi?",
     "image": null,
     "options": {
-      "A": "amnissiya",
+      "A": "amnistiya",
       "B": "emansipatsiya",
       "C": "adjuster",
-      "D": "embrissiya"
+      "D": "emissiya"
     },
     "answer": "B",
     "explanation": "To'g'ri javob: emansipatsiya",
@@ -43739,16 +43739,16 @@
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Konstitutsiya asoslari",
-    "question": "Konstitutsiyaviy huquqning asosiy manbai qaysi javobda berilgan ?",
+    "question": "Konstitutsiyaviy huquqning asosiy manbai qaysi?",
     "image": null,
     "options": {
-      "A": "konstitutsiya",
-      "B": "fuqarolik huquqi",
-      "C": "oila huquqi",
-      "D": "ma’muriy huquq"
+      "A": "Konstitutsiya",
+      "B": "Fuqarolik kodeksi",
+      "C": "Oila kodeksi",
+      "D": "Jinoyat kodeksi"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: konstitutsiya",
+    "explanation": "To'g'ri javob: Konstitutsiya",
     "session": 7,
     "difficulty": "medium"
   },
@@ -43757,7 +43757,7 @@
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Fuqarolik huquqi",
-    "question": "Ishonchnoma ko‘pi bilan nechi yil muddatga berilishi mumkin ?",
+    "question": "Ishonchnoma ko‘pi bilan necha yil muddatga berilishi mumkin?",
     "image": null,
     "options": {
       "A": "o‘n yil",
@@ -43943,7 +43943,7 @@
       "A": "She said that she has been tired.",
       "B": "She said that she was tired.",
       "C": "She said that I was tired.",
-      "D": "She said that she is tired."
+      "D": "She said that I am tired."
     },
     "answer": "B",
     "explanation": "In reported speech present simple shifts to past simple.",
@@ -44009,7 +44009,7 @@
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Choose the correct form: Neither of the students ___ the answer.",
+    "question": "Choose the correct form: (Formal English) Neither of the students ___ the answer.",
     "image": null,
     "options": {
       "A": "knows",
@@ -44153,7 +44153,7 @@
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Vocabulary and word formation",
-    "question": "Which underlined word is an INTERJECTION? 'Well, I didn't expect that outcome.'",
+    "question": "Which word in the sentence 'Well, I didn't expect that outcome.' is an INTERJECTION?",
     "image": null,
     "options": {
       "A": "well",
@@ -44189,7 +44189,7 @@
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Adjectives, adverbs and comparison",
-    "question": "Identify the part of speech for 'fast' in: 'He is a **fast** driver.'",
+    "question": "Identify the part of speech for 'fast' in: 'He is a fast driver.'",
     "image": null,
     "options": {
       "A": "Verb",
@@ -44228,7 +44228,7 @@
     "question": "What type of noun is 'audience' in 'The audience cheered'?",
     "image": null,
     "options": {
-      "A": "Common Noun",
+      "A": "Material Noun",
       "B": "Abstract Noun",
       "C": "Proper Noun",
       "D": "Collective Noun"
@@ -44261,7 +44261,7 @@
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Prepositions and linking words",
-    "question": "Identify the part of speech: 'Neither the teacher **nor** the students were here.'",
+    "question": "Identify the part of speech of the word 'nor' in: 'Neither the teacher nor the students were here.'",
     "image": null,
     "options": {
       "A": "Subordinating Conjunction",
@@ -44279,7 +44279,7 @@
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Adjectives, adverbs and comparison",
-    "question": "What is 'hard' in 'This is a **hard** task'?",
+    "question": "What is 'hard' in 'This is a hard task'?",
     "image": null,
     "options": {
       "A": "Noun",
@@ -44318,7 +44318,7 @@
     "question": "Identify the PRONOUN: 'They themselves did the work.'",
     "image": null,
     "options": {
-      "A": "Done",
+      "A": "The",
       "B": "Themselves",
       "C": "Did",
       "D": "Work"
@@ -44333,7 +44333,7 @@
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Prepositions and linking words",
-    "question": "What part of speech is the word 'since' in 'I haven't seen him **since** Monday'?",
+    "question": "What part of speech is the word 'since' in 'I haven't seen him since Monday'?",
     "image": null,
     "options": {
       "A": "Adjective",
@@ -44351,7 +44351,7 @@
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Prepositions and linking words",
-    "question": "What part of speech is 'since' in 'I haven't seen him **since** he left'?",
+    "question": "What part of speech is 'since' in 'I haven't seen him since he left'?",
     "image": null,
     "options": {
       "A": "Conjunction",
@@ -44373,7 +44373,7 @@
     "image": null,
     "options": {
       "A": "Best",
-      "B": "Policy",
+      "B": "The",
       "C": "Is",
       "D": "Honesty"
     },
@@ -44429,10 +44429,10 @@
       "A": "Gerund",
       "B": "Verb",
       "C": "Noun",
-      "D": "Participle (used as an adjective)"
+      "D": "Participle"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: Participle (used as an adjective)",
+    "explanation": "To'g'ri javob: Participle",
     "session": 7,
     "difficulty": "medium"
   },
@@ -44441,7 +44441,7 @@
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Prepositions and linking words",
-    "question": "Identify the part of speech: 'He walked **along** the river.'",
+    "question": "Identify the part of speech of the word 'along' in: 'He walked along the river.'",
     "image": null,
     "options": {
       "A": "Adverb",
@@ -44477,16 +44477,16 @@
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Adjectives, adverbs and comparison",
-    "question": "What is 'well' in 'She is **well** today'?",
+    "question": "What is 'well' in 'She is well today'?",
     "image": null,
     "options": {
-      "A": "Adjective (meaning healthy)",
+      "A": "Adjective",
       "B": "Verb",
       "C": "Adverb",
       "D": "Noun"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: Adjective (meaning healthy)",
+    "explanation": "To'g'ri javob: Adjective",
     "session": 7,
     "difficulty": "medium"
   },
@@ -44585,16 +44585,16 @@
     "subject": "Rus tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "В каком слове на конце пишется мягкий знак?",
+    "question": "Укажите имя существительное 3-го склонения.",
     "image": null,
     "options": {
-      "A": "мяч",
+      "A": "ночь",
       "B": "плащ",
-      "C": "луч",
-      "D": "ночь"
+      "C": "мяч",
+      "D": "луч"
     },
-    "answer": "D",
-    "explanation": "Существительные 3-го склонения женского рода с шипящей на конце пишутся с ь: ночь; в мужском роде ь не пишется (плащ, мяч, луч).",
+    "answer": "A",
+    "explanation": "К 3-му склонению относятся существительные женского рода с нулевым окончанием: ночь. Слова плащ, мяч, луч – мужского рода, 2-е склонение.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -44606,13 +44606,13 @@
     "question": "Укажите слово с безударной гласной, проверяемой ударением.",
     "image": null,
     "options": {
-      "A": "корова",
-      "B": "собака",
-      "C": "молоко",
-      "D": "весна (вёсны)"
+      "A": "весна",
+      "B": "корова",
+      "C": "капуста",
+      "D": "собака"
     },
-    "answer": "D",
-    "explanation": "Гласная в слове «весна» проверяется формой «вёсны»; в остальных словах – словарные слова.",
+    "answer": "A",
+    "explanation": "Гласную в слове «весна» проверяют формой «вёсны»; остальные слова – словарные.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -44657,7 +44657,7 @@
     "subject": "Rus tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Определите падеж: «Я иду к другу».",
+    "question": "Определите падеж существительного «другу» в предложении «Я иду к другу».",
     "image": null,
     "options": {
       "A": "дательный",
@@ -44734,11 +44734,11 @@
     "options": {
       "A": "I спряжение",
       "B": "разноспрягаемый",
-      "C": "непонятно",
+      "C": "особоспрягаемый",
       "D": "II спряжение"
     },
     "answer": "D",
-    "explanation": "Глаголы на -еть (кроме брить, стелить) – II спряжение: смотрят.",
+    "explanation": "Глагол «смотреть» – исключение на -еть, относится ко II спряжению (смотрят).",
     "session": 7,
     "difficulty": "hard"
   },
@@ -44750,7 +44750,7 @@
     "question": "Выберите правильное написание: «Он ... пришёл вовремя».",
     "image": null,
     "options": {
-      "A": "не – ни",
+      "A": "ни ... не",
       "B": "не",
       "C": "ни",
       "D": "нет"
@@ -44891,7 +44891,7 @@
     "subject": "Rus tili",
     "grade_span": "5-11",
     "topic": "Морфология (части речи)",
-    "question": "Укажите неодушёвлённое существительное.",
+    "question": "Укажите неодушевлённое существительное.",
     "image": null,
     "options": {
       "A": "воробей",
@@ -45017,7 +45017,7 @@
     "subject": "Rus tili",
     "grade_span": "5-11",
     "topic": "Фонетика и орфография",
-    "question": "Объясните дефисное написание следующих слов. «Река-царица», «берёза-свечка».",
+    "question": "Объясните дефисное написание следующих слов: «река-царица», «берёза-свечка».",
     "image": null,
     "options": {
       "A": "приложения с определяемыми словами.",
@@ -45508,7 +45508,7 @@
     "options": {
       "A": "Nafas olish",
       "B": "Ko'payish",
-      "C": "Chang bo'lish",
+      "C": "Changlanish",
       "D": "Fotosintez"
     },
     "answer": "D",
@@ -45629,7 +45629,7 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ochiq turdagi topshiriqqa qaysi misol to'g'ri?",
+    "question": "Kengaytirilgan javobli ochiq topshiriqqa qaysi misol to'g'ri?",
     "image": null,
     "options": {
       "A": "«To'g'ri javob – ha yoki yo'q»",
@@ -45760,7 +45760,7 @@
     "options": {
       "A": "Salom berish va o'rnidan turib joy berish",
       "B": "Oldinroq o'tib ketish",
-      "C": "Gap bo'lib so'zlash",
+      "C": "Kattalar gapini bo'lish",
       "D": "E'tibor bermaslik"
     },
     "answer": "A",
@@ -45866,7 +45866,7 @@
     "question": "Ziddiyatli vaziyatda o'quvchi qanday yo'l tutishi to'g'ri?",
     "image": null,
     "options": {
-      "A": "Mojarodan qochib, boshqalarga ayblash",
+      "A": "Mojarodan qochib, boshqalarni ayblash",
       "B": "Tinchlanib, fikrini hurmat bilan bayon qilish",
       "C": "Baqirib javob qaytarish",
       "D": "Jismoniy zo'ravonlik"
@@ -46061,7 +46061,7 @@
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Axloqiy tanlov vaziyatida «To'g'ri qaror» qaysi javobda?",
+    "question": "Ko‘chada egasiz qimmatbaho buyum topib olgan o‘quvchi uchun qaysi qaror to‘g‘ri?",
     "image": null,
     "options": {
       "A": "Yashirib qo'yish",
@@ -46259,7 +46259,7 @@
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Mato tikishda ip uzilmasligi uchun nimaga e'tibor beriladi?",
+    "question": "Tikuv mashinasida tikishda ip uzilmasligi uchun nimaga e'tibor beriladi?",
     "image": null,
     "options": {
       "A": "Ip uzunligiga",
@@ -46277,12 +46277,12 @@
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Yog'ochni kesishda qaysi asbob ishlatiladi?",
+    "question": "Yog‘ochni arralab kesishda qaysi asbob ishlatiladi?",
     "image": null,
     "options": {
       "A": "Reysmus",
       "B": "Bolg'a",
-      "C": "Pichoq-kesgich",
+      "C": "Ombur",
       "D": "Arra"
     },
     "answer": "D",
@@ -46331,7 +46331,7 @@
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi material qayta ishlanadigan (qayta tiklanadigan) hisoblanadi?",
+    "question": "Quyidagilardan qaysi biri qayta ishlanishi (makulatura sifatida) mumkin bo‘lgan material?",
     "image": null,
     "options": {
       "A": "Tabiiy gaz",
@@ -46425,12 +46425,12 @@
     "image": null,
     "options": {
       "A": "Bo'yoq",
-      "B": "Zimpara (shliflash qog'ozi)",
+      "B": "Jilvir qog‘oz (shliflash qog'ozi)",
       "C": "Yelim",
       "D": "Mix"
     },
     "answer": "B",
-    "explanation": "Zimpara g'adir-budurlikni tekislaydi.",
+    "explanation": "Jilvir qog‘oz g'adir-budurlikni tekislaydi.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -46822,7 +46822,7 @@
     "options": {
       "A": "Binoni",
       "B": "Manzarani",
-      "C": "Odam (yoki hayvon)ning yuzi va siymosini",
+      "C": "Insonning tashqi qiyofasi va ichki ruhiy olamini",
       "D": "Faqat gul"
     },
     "answer": "C",
@@ -46907,7 +46907,7 @@
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Miniatura san'ati qaysi kitob tasvirlari bilan bog'liq?",
+    "question": "Miniatyura san'ati qaysi kitob tasvirlari bilan bog'liq?",
     "image": null,
     "options": {
       "A": "Qo'lyozma kitoblar tasvirlari",
@@ -46916,7 +46916,7 @@
       "D": "Haykaltaroshlik"
     },
     "answer": "A",
-    "explanation": "Miniatura – qo'lyozma bezagi.",
+    "explanation": "Miniatyura – qo'lyozma bezagi.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -46925,12 +46925,12 @@
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Kamolidin Behzod qaysi san'at turining mashhur ustasi?",
+    "question": "Kamoliddin Behzod qaysi san'at turining mashhur ustasi?",
     "image": null,
     "options": {
       "A": "Raqs",
       "B": "Musiqa",
-      "C": "Miniatura",
+      "C": "Miniatyura",
       "D": "Haykaltaroshlik"
     },
     "answer": "C",
@@ -47108,13 +47108,13 @@
     "question": "Nota yozuvi qaysi chiziqlar tizimida yoziladi?",
     "image": null,
     "options": {
-      "A": "Besh chiziqli notaxatda",
+      "A": "Besh chiziqli nota yo‘lida",
       "B": "Uch chiziqda",
       "C": "Ikki chiziqda",
       "D": "To'rt chiziqli jadvalda"
     },
     "answer": "A",
-    "explanation": "Notaxat besh chiziqdan iborat.",
+    "explanation": "Nota yo‘li besh chiziqdan iborat.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -47357,7 +47357,7 @@
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Hamroh bilan ijro etiladigan yakka qo'shiq nima deyiladi?",
+    "question": "Bir ijrochi tomonidan yakka tartibda ijro etiladigan musiqiy chiqish nima deyiladi?",
     "image": null,
     "options": {
       "A": "Orkestr",
@@ -47465,16 +47465,16 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
-    "question": "Tabiiy fanlarda tadqiqotchilik jarayonining to'g'ri ketma-ketligi qaysi?",
+    "question": "Iqtisodiy tadqiqotni tashkil etishning to‘g‘ri ketma-ketligi qaysi?",
     "image": null,
     "options": {
-      "A": "Faqat nazariyani yodlash",
-      "B": "Xulosa chiqarish, so'ng gipoteza, so'ng muammo aniqlash",
-      "C": "Muammoni aniqlash, savol va gipoteza, tajribani rejalashtirish, ma'lumot to'plash, tahlil va xulosa",
-      "D": "Faqat ma'lumot to'plash, xulosasiz"
+      "A": "Ma’lumotsiz gipoteza tuzish",
+      "B": "Xulosa chiqarib, keyin ma’lumot yig‘ish",
+      "C": "Muammoni aniqlash, gipoteza, ma’lumot yig‘ish, tahlil va xulosa",
+      "D": "Faqat taxmin qilish"
     },
     "answer": "C",
-    "explanation": "Tadqiqot: muammo → savol/gipoteza → rejalashtirish → kuzatish/o'lchash → tahlil → xulosa.",
+    "explanation": "Tadqiqot muammodan boshlanib, dalillarga asoslangan xulosa bilan tugaydi.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -47483,16 +47483,16 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
-    "question": "Tajribada o'zgaruvchilarni boshqarish nimani anglatadi?",
+    "question": "Iqtisodiy tahlilda «boshqa sharoitlar teng bo‘lganda» (ceteris paribus) sharti nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Barcha omillarni bir vaqtda o'zgartirish",
-      "B": "Faqat tekshirilayotgan omilni o'zgartirib, qolganlarini doimiy saqlash",
-      "C": "O'lchovlarni o'tkazmaslik",
-      "D": "Natijani oldindan belgilab qo'yish"
+      "A": "Barcha omillar bir vaqtda o‘zgaradi",
+      "B": "Faqat bitta omil o‘zgaradi, qolganlari o‘zgarmas deb olinadi",
+      "C": "Ma’lumot to‘planmaydi",
+      "D": "Natija oldindan ma’lum bo‘ladi"
     },
     "answer": "B",
-    "explanation": "Adolatli tajribada bitta omil o'zgartiriladi, boshqalari doimiy saqlanadi.",
+    "explanation": "Bu shart omillarning ta’sirini ajratib o‘rganishga imkon beradi.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -47501,16 +47501,16 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
-    "question": "Gipoteza nima?",
+    "question": "Iqtisodiy gipoteza nima?",
     "image": null,
     "options": {
-      "A": "Tajriba natijasi",
-      "B": "Tasodifiy fikr",
-      "C": "Isbotlangan qonun",
-      "D": "Tajriba orqali tekshiriladigan ilmiy taxmin"
+      "A": "Narxlar ro‘yxati",
+      "B": "Davlat qarori",
+      "C": "Isbotlangan iqtisodiy qonun",
+      "D": "Statistik ma’lumotlar yoki kuzatuv bilan tekshiriladigan taxmin"
     },
     "answer": "D",
-    "explanation": "Gipoteza – tekshiriladigan ilmiy taxmin.",
+    "explanation": "Gipoteza ma’lumotlar bilan tekshiriladi.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -47519,16 +47519,16 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
-    "question": "PISA va TIMSS mezonlari asosida tadqiqotchilik ko'nikmalarini rivojlantirishda o'qituvchi nimaga e'tibor qaratadi?",
+    "question": "Moliyaviy savodxonlikni baholovchi xalqaro tadqiqotda (PISA) nimaga e’tibor qaratiladi?",
     "image": null,
     "options": {
-      "A": "Faqat tayyor javobni ko'chirishga",
-      "B": "Faqat ta'rifni yodlashga",
-      "C": "Faqat test ballariga",
-      "D": "Dalillarga asoslangan ilmiy xulosa chiqarish ko'nikmasiga"
+      "A": "Faqat hisoblash tezligiga",
+      "B": "Faqat atamalarni yodlashga",
+      "C": "Faqat bank nomlarini bilishga",
+      "D": "Real moliyaviy vaziyatlarda to‘g‘ri qaror qabul qilish ko‘nikmasiga"
     },
     "answer": "D",
-    "explanation": "Dalillarga asoslangan xulosa chiqarish tadqiqotchilikning asosi.",
+    "explanation": "PISA bilimni real vaziyatda qo‘llashni o‘lchaydi.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -47537,16 +47537,16 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
-    "question": "Tadqiqot natijalarini baholashda qaysi yondashuv to'g'ri?",
+    "question": "Iqtisodiy ma’lumotni tahlil qilishda qaysi yondashuv to‘g‘ri?",
     "image": null,
     "options": {
-      "A": "Natijani gipotezaga moslab o'zgartirish",
-      "B": "Ma'lumotlarni tahlil qilib, xulosaning dalillarga mosligini tekshirish",
-      "C": "Faqat birinchi o'lchovga ishonish",
-      "D": "Kutilmagan natijani tashlab yuborish"
+      "A": "Faqat bitta oy ma’lumotiga tayanish",
+      "B": "Bir necha manba va davr ma’lumotlarini solishtirib xulosa chiqarish",
+      "C": "Hisob-kitobsiz xulosa qilish",
+      "D": "Gipotezaga mos kelmagan ma’lumotni tashlab yuborish"
     },
     "answer": "B",
-    "explanation": "Xulosa to'plangan ma'lumotlarga mos bo'lishi kerak.",
+    "explanation": "Xulosa yetarli va ishonchli ma’lumotga tayanishi kerak.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -47555,7 +47555,7 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Talab qonuniga ko'ra narx oshganda talab qanday o'zgaradi (boshqa omillar o'zgarmasa)?",
+    "question": "Talab qonuniga ko'ra narx oshganda talab miqdori qanday o'zgaradi (boshqa omillar o'zgarmasa)?",
     "image": null,
     "options": {
       "A": "Kamayadi",
@@ -47573,7 +47573,7 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Taklif qonuniga ko'ra narx oshganda taklif qanday o'zgaradi?",
+    "question": "Taklif qonuniga ko'ra narx oshganda taklif miqdori qanday o'zgaradi (boshqa omillar o'zgarmasa)?",
     "image": null,
     "options": {
       "A": "Nolga teng bo'ladi",
@@ -47861,7 +47861,7 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Grafikdagi talab egri chizig'i qanday yo'nalishga ega?",
+    "question": "Odatiy talab egri chizig‘i (narx–miqdor koordinatalarida) chapdan o‘ngga qanday yo‘nalishga ega?",
     "image": null,
     "options": {
       "A": "Yuqoridan pastga (pasayuvchi)",
@@ -47915,16 +47915,16 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
-    "question": "Tabiiy fanlarda tadqiqotchilik jarayonining to'g'ri ketma-ketligi qaysi?",
+    "question": "Bozorni tadqiq qilishning to‘g‘ri tartibi qaysi?",
     "image": null,
     "options": {
-      "A": "Xulosa chiqarish, so'ng gipoteza, so'ng muammo aniqlash",
-      "B": "Faqat ma'lumot to'plash, xulosasiz",
-      "C": "Faqat nazariyani yodlash",
-      "D": "Muammoni aniqlash, savol va gipoteza, tajribani rejalashtirish, ma'lumot to'plash, tahlil va xulosa"
+      "A": "Xulosa chiqarib, keyin so‘rov o‘tkazish",
+      "B": "Faqat reklama berish",
+      "C": "Mijozdan so‘ramay taxmin qilish",
+      "D": "Maqsad, usulni tanlash, ma’lumot yig‘ish, tahlil va xulosa"
     },
     "answer": "D",
-    "explanation": "Tadqiqot: muammo → savol/gipoteza → rejalashtirish → kuzatish/o'lchash → tahlil → xulosa.",
+    "explanation": "Tadqiqot maqsad va ma’lumotga tayanadi.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -47933,16 +47933,16 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
-    "question": "Tajribada o'zgaruvchilarni boshqarish nimani anglatadi?",
+    "question": "A/B sinovida (ikki variantni solishtirish) natija adolatli bo‘lishi uchun nima kerak?",
     "image": null,
     "options": {
-      "A": "Faqat tekshirilayotgan omilni o'zgartirib, qolganlarini doimiy saqlash",
-      "B": "O'lchovlarni o'tkazmaslik",
-      "C": "Barcha omillarni bir vaqtda o'zgartirish",
-      "D": "Natijani oldindan belgilab qo'yish"
+      "A": "Faqat bitta element o‘zgartirilib, qolgan sharoit bir xil bo‘lishi",
+      "B": "Natijani oldindan belgilash",
+      "C": "Ikkala variantni butunlay boshqacha qilish",
+      "D": "Faqat bitta mijozda sinash"
     },
     "answer": "A",
-    "explanation": "Adolatli tajribada bitta omil o'zgartiriladi, boshqalari doimiy saqlanadi.",
+    "explanation": "Bitta omil o‘zgartirilganda ta’sirni aniq ko‘rish mumkin.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -47951,16 +47951,16 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
-    "question": "Gipoteza nima?",
+    "question": "Biznes-gipoteza nima?",
     "image": null,
     "options": {
-      "A": "Tasodifiy fikr",
-      "B": "Tajriba orqali tekshiriladigan ilmiy taxmin",
-      "C": "Tajriba natijasi",
-      "D": "Isbotlangan qonun"
+      "A": "Tayyor foyda",
+      "B": "Mijoz talabi haqida tekshirilishi mumkin bo‘lgan taxmin",
+      "C": "Ro‘yxatdan o‘tish hujjati",
+      "D": "Soliq hisoboti"
     },
     "answer": "B",
-    "explanation": "Gipoteza – tekshiriladigan ilmiy taxmin.",
+    "explanation": "Biznes-gipoteza bozorda sinab ko‘riladi.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -47969,16 +47969,16 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
-    "question": "PISA va TIMSS mezonlari asosida tadqiqotchilik ko'nikmalarini rivojlantirishda o'qituvchi nimaga e'tibor qaratadi?",
+    "question": "Tadbirkorlik kompetensiyasini rivojlantirishda o‘quvchi nimani o‘rganadi?",
     "image": null,
     "options": {
-      "A": "Faqat tayyor javobni ko'chirishga",
-      "B": "Faqat test ballariga",
-      "C": "Dalillarga asoslangan ilmiy xulosa chiqarish ko'nikmasiga",
-      "D": "Faqat ta'rifni yodlashga"
+      "A": "Faqat reklama tuzishni",
+      "B": "Faqat hisob yuritishni",
+      "C": "G‘oyani tadqiq qilib, reja tuzish va natijani baholashni",
+      "D": "Faqat tayyor biznes-rejani ko‘chirishni"
     },
     "answer": "C",
-    "explanation": "Dalillarga asoslangan xulosa chiqarish tadqiqotchilikning asosi.",
+    "explanation": "Tadbirkorlik tadqiqot, rejalash va baholashni qamrab oladi.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -47987,16 +47987,16 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
-    "question": "Tadqiqot natijalarini baholashda qaysi yondashuv to'g'ri?",
+    "question": "Bozor tadqiqoti natijalarini baholashda qaysi qaror to‘g‘ri?",
     "image": null,
     "options": {
-      "A": "Ma'lumotlarni tahlil qilib, xulosaning dalillarga mosligini tekshirish",
-      "B": "Natijani gipotezaga moslab o'zgartirish",
-      "C": "Kutilmagan natijani tashlab yuborish",
-      "D": "Faqat birinchi o'lchovga ishonish"
+      "A": "Xulosani to‘plangan ma’lumotlarga tayanib chiqarish",
+      "B": "Kutilmagan natijani e’tiborsiz qoldirish",
+      "C": "Faqat birinchi mijoz fikriga tayanish",
+      "D": "Natijani gipotezaga moslab o‘zgartirish"
     },
     "answer": "A",
-    "explanation": "Xulosa to'plangan ma'lumotlarga mos bo'lishi kerak.",
+    "explanation": "Xulosa dalillarga mos bo‘lishi kerak.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -48491,16 +48491,16 @@
     "subject": "Nemis tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ergänzen Sie: Er ___ nach Berlin gefahren.",
+    "question": "Ergänzen Sie: Er ___ nach Hause gegangen.",
     "image": null,
     "options": {
       "A": "ist",
-      "B": "wird",
-      "C": "war hat",
-      "D": "hat"
+      "B": "hat",
+      "C": "hatte",
+      "D": "wird"
     },
     "answer": "A",
-    "explanation": "fahren bilan Perfekt «sein» yordamchi fe'li.",
+    "explanation": "gehen bilan Perfekt «sein» yordamchi fe’li bilan tuziladi: ist gegangen.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -48617,7 +48617,7 @@
     "subject": "Nemis tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Wie sagt man «Soat nechchi?» auf Deutsch?",
+    "question": "Wie sagt man «Soat necha?» auf Deutsch?",
     "image": null,
     "options": {
       "A": "Wie heißt du?",
@@ -48743,7 +48743,7 @@
     "subject": "Nemis tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Wie bildet man Imperativ von «kommen» (du)?",
+    "question": "Wie bildet man den Imperativ von «kommen» (du)?",
     "image": null,
     "options": {
       "A": "Kommt du!",
@@ -48797,13 +48797,13 @@
     "subject": "Nemis tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Der Unterricht «kompetenzorientiert» bedeutet:",
+    "question": "«Kompetenzorientierter Unterricht» bedeutet:",
     "image": null,
     "options": {
       "A": "Lernziele orientieren sich an Fähigkeiten",
-      "B": "Nur Übersetzen",
-      "C": "Nur Diktate schreiben",
-      "D": "Nur Grammatik auswendig lernen"
+      "B": "Übersetzen als einziges Ziel",
+      "C": "Diktate als Hauptform der Bewertung",
+      "D": "Auswendiglernen von Regeln"
     },
     "answer": "A",
     "explanation": "Kompetensiyaviy ta'lim – ko'nikmalarga yo'naltirilgan.",
@@ -49031,13 +49031,13 @@
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Complétez au passé composé: Hier, j'___ un film.",
+    "question": "Complétez au passé composé: Hier, ___ un film.",
     "image": null,
     "options": {
-      "A": "ai vu",
-      "B": "voyais",
-      "C": "vois",
-      "D": "verrai"
+      "A": "j'ai vu",
+      "B": "je voyais",
+      "C": "je vois",
+      "D": "je verrai"
     },
     "answer": "A",
     "explanation": "passé composé: avoir + participe passé.",
@@ -49085,7 +49085,7 @@
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Comment dit-on «Qanday ahvolingiz?» en français?",
+    "question": "Comment dit-on «Ahvolingiz qanday?» en français?",
     "image": null,
     "options": {
       "A": "Quel âge avez-vous ?",
@@ -49157,7 +49157,7 @@
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Complétez: Si j'avais du temps, je ___ voyager.",
+    "question": "Complétez: Si j'avais du temps aujourd'hui, je ___ voyager.",
     "image": null,
     "options": {
       "A": "peux",
