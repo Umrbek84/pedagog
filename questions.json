@@ -36785,5 +36785,41 @@
     "explanation": "Asosiy bilim: to'g'ri javob — Jonsiz narsalar (meva, gul, idish va hokazo)",
     "session": 6,
     "difficulty": "medium"
+  },
+  {
+    "id": "tad-49-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Daromad 900 000 so'm, xarajat 650 000 so'm bo'lsa, foyda qancha?",
+    "image": null,
+    "options": {
+      "A": "1 550 000 so'm",
+      "B": "250 000 so'm",
+      "C": "650 000 so'm",
+      "D": "350 000 so'm"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob — 250 000 so'm",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-50-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Biznes-rejaning asosiy vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Faqat reklama matnini yozish",
+      "B": "Faoliyat maqsadlari, resurslari va kutilayotgan natijalarni oldindan asoslab berish",
+      "C": "Faqat soliq to'lashni hisoblash",
+      "D": "Xodimlarni ishdan bo'shatish"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob — Faoliyat maqsadlari, resurslari va kutilayotgan natijalarni oldindan asoslab berish",
+    "session": 6,
+    "difficulty": "medium"
   }
 ]
