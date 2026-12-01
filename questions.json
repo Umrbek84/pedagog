@@ -40889,5 +40889,2885 @@
     "explanation": "S = (8 + 14) : 2 · 5 = 55 sm².",
     "session": 7,
     "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-m7-1-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tabiiy fanlarda tadqiqotchilik jarayonining to'g'ri ketma-ketligi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Xulosa chiqarish, so'ng gipoteza, so'ng muammo aniqlash",
+      "B": "Faqat nazariyani yodlash",
+      "C": "Faqat ma'lumot to'plash, xulosasiz",
+      "D": "Muammoni aniqlash, savol va gipoteza, tajribani rejalashtirish, ma'lumot to'plash, tahlil va xulosa"
+    },
+    "answer": "D",
+    "explanation": "Tadqiqot: muammo → savol/gipoteza → rejalashtirish → kuzatish/o'lchash → tahlil → xulosa.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-m7-2-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tajribada o'zgaruvchilarni boshqarish nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Natijani oldindan belgilab qo'yish",
+      "B": "Barcha omillarni bir vaqtda o'zgartirish",
+      "C": "O'lchovlarni o'tkazmaslik",
+      "D": "Faqat tekshirilayotgan omilni o'zgartirib, qolganlarini doimiy saqlash"
+    },
+    "answer": "D",
+    "explanation": "Adolatli tajribada bitta omil o'zgartiriladi, boshqalari doimiy saqlanadi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-m7-3-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Gipoteza nima?",
+    "image": null,
+    "options": {
+      "A": "Tasodifiy fikr",
+      "B": "Isbotlangan qonun",
+      "C": "Tajriba orqali tekshiriladigan ilmiy taxmin",
+      "D": "Tajriba natijasi"
+    },
+    "answer": "C",
+    "explanation": "Gipoteza – tekshiriladigan ilmiy taxmin.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-m7-4-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "PISA va TIMSS mezonlari asosida tadqiqotchilik ko'nikmalarini rivojlantirishda o'qituvchi nimaga e'tibor qaratadi?",
+    "image": null,
+    "options": {
+      "A": "Dalillarga asoslangan ilmiy xulosa chiqarish ko'nikmasiga",
+      "B": "Faqat tayyor javobni ko'chirishga",
+      "C": "Faqat ta'rifni yodlashga",
+      "D": "Faqat test ballariga"
+    },
+    "answer": "A",
+    "explanation": "Dalillarga asoslangan xulosa chiqarish tadqiqotchilikning asosi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-m7-5-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tadqiqot natijalarini baholashda qaysi yondashuv to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Ma'lumotlarni tahlil qilib, xulosaning dalillarga mosligini tekshirish",
+      "B": "Natijani gipotezaga moslab o'zgartirish",
+      "C": "Kutilmagan natijani tashlab yuborish",
+      "D": "Faqat birinchi o'lchovga ishonish"
+    },
+    "answer": "A",
+    "explanation": "Xulosa to'plangan ma'lumotlarga mos bo'lishi kerak.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-d7-1-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yer sharining ekvator bo'ylab uzunligi taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "12 700 km",
+      "B": "6 400 km",
+      "C": "40 000 km",
+      "D": "20 000 km"
+    },
+    "answer": "C",
+    "explanation": "Ekvator uzunligi taxminan 40 075 km.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d7-2-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Geografik kenglik qaysi chiziqdan boshlab hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Tropikdan",
+      "B": "Shimoliy qutb doirasidan",
+      "C": "Grinvich meridianidan",
+      "D": "Ekvatordan"
+    },
+    "answer": "D",
+    "explanation": "Kenglik ekvatordan (0°) shimol va janubga qarab hisoblanadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d7-3-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Geografik uzunlik qaysi meridiandan hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Ekvatordan",
+      "B": "Grinvich (bosh) meridianidan",
+      "C": "Qutb doirasidan",
+      "D": "180° meridiandan"
+    },
+    "answer": "B",
+    "explanation": "Bosh meridian – Grinvich, 0°.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d7-4-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Masshtab 1 : 100 000 bo'lsa, xaritada 3 sm yerda necha kilometrga mos keladi?",
+    "image": null,
+    "options": {
+      "A": "0,3 km",
+      "B": "3 km",
+      "C": "30 km",
+      "D": "300 m"
+    },
+    "answer": "B",
+    "explanation": "1 sm da 1 km; 3 sm = 3 km.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d7-5-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yer o'z o'qi atrofida bir marta aylanib chiqishiga qancha vaqt ketadi?",
+    "image": null,
+    "options": {
+      "A": "Taxminan 365 kun",
+      "B": "Taxminan 12 soat",
+      "C": "Taxminan 30 kun",
+      "D": "Taxminan 24 soat"
+    },
+    "answer": "D",
+    "explanation": "Sutka – Yerning o'z o'qi atrofida aylanishi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d7-6-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yer Quyosh atrofida bir marta to'liq aylanib chiqishiga qancha vaqt ketadi?",
+    "image": null,
+    "options": {
+      "A": "Taxminan 24 soat",
+      "B": "Taxminan 30 kun",
+      "C": "Taxminan 12 oy 10 kun",
+      "D": "Taxminan 365 kun 6 soat"
+    },
+    "answer": "D",
+    "explanation": "Bu davr – bir yil, taxminan 365,25 sutka.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d7-7-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Dunyodagi eng baland tog' cho'qqisi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Chomolungma (Everest)",
+      "B": "Elbrus",
+      "C": "Monblan",
+      "D": "Kilimanjaro"
+    },
+    "answer": "A",
+    "explanation": "Chomolungma – 8848 m.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d7-8-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Dunyodagi eng katta okean qaysi?",
+    "image": null,
+    "options": {
+      "A": "Tinch okean",
+      "B": "Shimoliy Muz okeani",
+      "C": "Atlantika okeani",
+      "D": "Hind okeani"
+    },
+    "answer": "A",
+    "explanation": "Tinch okean yer yuzining uchdan bir qismini egallaydi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d7-9-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Atmosfera havosining asosiy qismini qaysi gaz tashkil etadi?",
+    "image": null,
+    "options": {
+      "A": "Kislorod (taxminan 78 %)",
+      "B": "Argon",
+      "C": "Karbonat angidrid",
+      "D": "Azot (taxminan 78 %)"
+    },
+    "answer": "D",
+    "explanation": "Havoning ~78 % azot, ~21 % kislorod.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d7-10-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Troposferada balandlikka ko'tarilgan sari harorat qanday o'zgaradi?",
+    "image": null,
+    "options": {
+      "A": "Har 1 km da 1 °C pasayadi",
+      "B": "O'zgarmaydi",
+      "C": "Har 1 km da taxminan 6 °C ko'tariladi",
+      "D": "Har 1 km da taxminan 6 °C pasayadi"
+    },
+    "answer": "D",
+    "explanation": "Troposferada harorat har 1000 m da o'rtacha 6 °C ga pasayadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d7-11-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Dengiz sathidan 2000 m balandlikda harorat dengiz sathida +20 °C bo'lganda taxminan necha °C bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "+14 °C",
+      "B": "0 °C",
+      "C": "+32 °C",
+      "D": "+8 °C"
+    },
+    "answer": "D",
+    "explanation": "20 − 2·6 = 8 °C.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d7-12-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekistonning eng baland nuqtasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Chimyon",
+      "B": "Zarafshon tog'i",
+      "C": "Hazrati Sulton cho'qqisi",
+      "D": "Beltov"
+    },
+    "answer": "C",
+    "explanation": "Hazrati Sulton – 4643 m, Hisor tizmasida.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d7-13-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston hududidan oqib o'tuvchi eng uzun daryo(lar) qaysi?",
+    "image": null,
+    "options": {
+      "A": "Surxondaryo",
+      "B": "Zarafshon",
+      "C": "Chirchiq",
+      "D": "Amudaryo va Sirdaryo"
+    },
+    "answer": "D",
+    "explanation": "Amudaryo va Sirdaryo Orol dengiziga quyiladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d7-14-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekistonning poytaxti Toshkent qaysi daryo vodiysida joylashgan?",
+    "image": null,
+    "options": {
+      "A": "Qashqadaryo",
+      "B": "Zarafshon daryosi",
+      "C": "Chirchiq daryosi",
+      "D": "Amudaryo"
+    },
+    "answer": "C",
+    "explanation": "Toshkent Chirchiq daryosi vodiysida joylashgan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d7-15-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Materiklar orasida eng katta maydonga ega bo'lgani qaysi?",
+    "image": null,
+    "options": {
+      "A": "Yevroosiyo",
+      "B": "Afrika",
+      "C": "Shimoliy Amerika",
+      "D": "Antarktida"
+    },
+    "answer": "A",
+    "explanation": "Yevroosiyo – eng katta materik.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-geo-3317-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Masshtab 1:100 000 bo'lsa, xaritadagi 1 sm haqiqatda qancha?",
+    "image": null,
+    "options": {
+      "A": "10 km",
+      "B": "100 km",
+      "C": "0,1 km",
+      "D": "1 km"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 1 km",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3330-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Masshtabi 1 : 25 000 bo'lgan xaritada 4 sm uzunlikdagi kesma joyda necha metrga teng?",
+    "image": null,
+    "options": {
+      "A": "100 000 m",
+      "B": "1000 m",
+      "C": "100 m",
+      "D": "10 000 m"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 1000 m",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3333-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Xaritada proyeksiya nima?",
+    "image": null,
+    "options": {
+      "A": "Koordinatalarni hisoblash usuli",
+      "B": "Masshtabni kattalashtirish usuli",
+      "C": "Yer shari yuzasini tekis sirtga o'tkazish matematik usuli",
+      "D": "Xaritani chop etish usuli"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Yer shari yuzasini tekis sirtga o'tkazish matematik usuli",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3334-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Shimoliy kenglik 40° va Sharqiy uzunlik 69° koordinatalari qaysi shaharga mos keladi?",
+    "image": null,
+    "options": {
+      "A": "Toshkent",
+      "B": "Moskva",
+      "C": "Parij",
+      "D": "Dubay"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Toshkent",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3336-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Azimut nima?",
+    "image": null,
+    "options": {
+      "A": "Ekvatordan masofa",
+      "B": "Xaritadagi masofa",
+      "C": "Meridianlar orasidagi burchak",
+      "D": "Shimol yo'nalishi bilan ob'yektga ketayotgan yo'nalish o'rtasidagi burchak"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Shimol yo'nalishi bilan ob'yektga ketayotgan yo'nalish o'rtasidagi burchak",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3338-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Izoxron (izoxronlar) xaritasi qanday ma’lumotni ko‘rsatadi?",
+    "image": null,
+    "options": {
+      "A": "Bir xil balandlikdagi nuqtalarni",
+      "B": "Bir xil vaqt (masalan, borish vaqti) bilan bog‘langan nuqtalarni",
+      "C": "Bir xil haroratli nuqtalarni",
+      "D": "Bir xil yog‘in miqdorli nuqtalarni"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Bir xil vaqt (masalan, borish vaqti) bilan bog‘langan nuqtalarni",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3340-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Xaritaning rejadan farqi nimada?",
+    "image": null,
+    "options": {
+      "A": "Rejada shartli belgilar yo'q",
+      "B": "Xarita katta maydonni, reja kichik maydonni tasvirlaydi va xaritada proyeksiya ishlatiladi",
+      "C": "Xaritada faqat tabiiy ob'yektlar ko'rsatiladi",
+      "D": "Rejada masshtab bo'lmaydi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Xarita katta maydonni, reja kichik maydonni tasvirlaydi va xaritada proyeksiya ishlatiladi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3343-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Batimetrik xarita nimani ko'rsatadi?",
+    "image": null,
+    "options": {
+      "A": "Atmosfera bosimini",
+      "B": "Aholi zichligini",
+      "C": "Suv havzalarining chuqurligini",
+      "D": "Tog' balandliklarini"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Suv havzalarining chuqurligini",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3344-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Quyidagi masshtablardan qaysi biri eng kichik masshtab hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "1 : 50 000",
+      "B": "1 : 500",
+      "C": "1 : 5 000 000",
+      "D": "1 : 500 000"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 1 : 5 000 000",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3347-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Xaritada izogips oralig'i 25 m. 100 m va 300 m izogipslar orasida (ularning o'zini hisobga olmasdan) nechta izogips bor?",
+    "image": null,
+    "options": {
+      "A": "8 ta",
+      "B": "6 ta",
+      "C": "7 ta",
+      "D": "9 ta"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 7 ta",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3348-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "\"Remote sensing\" (masofaviy zondlash) nima?",
+    "image": null,
+    "options": {
+      "A": "Yer yuzasini bevosita o'lchash",
+      "B": "Sun'iy yo'ldosh yoki samolyotdan Yer yuzasini kuzatish va ma'lumot to'plash",
+      "C": "Meteorologik ma'lumot yig'ish",
+      "D": "Dengiz tubini o'rganish"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Sun'iy yo'ldosh yoki samolyotdan Yer yuzasini kuzatish va ma'lumot to'plash",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3351-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Proyeksiyalardagi \"konform\" xususiyat nima?",
+    "image": null,
+    "options": {
+      "A": "Proyeksiyada maydonlar o'zgarmay saqlanishi",
+      "B": "Proyeksiyada masofalar o'zgarmay saqlanishi",
+      "C": "Proyeksiyada burchaklar (shakllar) o'zgarmay saqlanishi",
+      "D": "Proyeksiyada yo'nalishlar o'zgarmay saqlanishi"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Proyeksiyada burchaklar (shakllar) o'zgarmay saqlanishi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3352-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Merkator proyeksiyasining asosiy kamchiligi nima?",
+    "image": null,
+    "options": {
+      "A": "Meridianlar parallel chizilmaydi",
+      "B": "Qutblarga yaqinlashganda maydonlar haddan tashqari kattalashib ko'rinadi",
+      "C": "Burchaklarni to'g'ri ko'rsatmaydi",
+      "D": "Tropik zonalarni noto'g'ri ko'rsatadi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Qutblarga yaqinlashganda maydonlar haddan tashqari kattalashib ko'rinadi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3354-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Geoid nima va u nima uchun muhim?",
+    "image": null,
+    "options": {
+      "A": "Yer yadrosining shakli; seysmologiyada ishlatiladi",
+      "B": "Yer shaklining ideal sferasi; navigatsiya uchun ishlatiladi",
+      "C": "Atmosferaning tashqi chegarasi; meteorologiyada ishlatiladi",
+      "D": "Yer o'rtacha dengiz sathi bilan aniqlangan haqiqiy shakli; geodezik o'lchashlar uchun asos bo'lib xizmat qiladi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Yer o'rtacha dengiz sathi bilan aniqlangan haqiqiy shakli; geodezik o'lchashlar uchun asos bo'lib xizmat qiladi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3355-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Datum (koordinataviy tizim asosi) nima va xaritachilikdagi ahamiyati?",
+    "image": null,
+    "options": {
+      "A": "Ma'lum bir xaritadagi shartli belgilar to'plami",
+      "B": "Xaritani digital formatga o'tkazish jarayoni",
+      "C": "Xaritadagi masshtab o'zgarish koeffitsienti",
+      "D": "Koordinata tizimining referans nuqtasi va parametrlar to'plami bo'lib, u xaritalar o'rtasidagi muvofiqlikni ta'minlaydi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Koordinata tizimining referans nuqtasi va parametrlar to'plami bo'lib, u xaritalar o'rtasidagi muvofiqlikni ta'minlaydi",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-geo-3356-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "WGS-84 nima va u qayerda qo'llaniladi?",
+    "image": null,
+    "options": {
+      "A": "GPS tizimlari va zamonaviy xaritalarda ishlatiladigan global koordinata tizimi va datum",
+      "B": "Xarita tuzish dasturining versiyasi",
+      "C": "Gidrologik o'lchov standarti",
+      "D": "1984-yilda tuzilgan Atlas"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: GPS tizimlari va zamonaviy xaritalarda ishlatiladigan global koordinata tizimi va datum",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3357-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Ekvivalent (ekvalansial) proyeksiyada qanday geometrik xususiyat saqlanadi?",
+    "image": null,
+    "options": {
+      "A": "Masofalar",
+      "B": "Burchaklar",
+      "C": "Yo'nalishlar",
+      "D": "Maydonlar"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Maydonlar",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3360-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Geoinformatika (GIS) klassik kartografiyadan qanday ustunliklarga ega?",
+    "image": null,
+    "options": {
+      "A": "GIS faqat shahar rejalashtirishda ishlaydi",
+      "B": "GIS faqat harbiy maqsadlarda qo'llaniladi",
+      "C": "GIS faqat vizual xaritalar yaratadi, kartografiya esa tahlil qiladi",
+      "D": "GIS ko'p qavatli ma'lumotlar bazasini saqlaydi, fazoviy tahlil qiladi va dinamik yangilanishga imkon beradi; klassik xaritalar esa statik"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: GIS ko'p qavatli ma'lumotlar bazasini saqlaydi, fazoviy tahlil qiladi va dinamik yangilanishga imkon beradi; klassik xaritalar esa statik",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3361-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Sharqdan g'arbga cho'zilgan hududlar (masalan, AQSh, Rossiya) xaritasi uchun eng kam buzilish beradigan konus proyeksiyasi qaysi kengliklarda eng mos keladi?",
+    "image": null,
+    "options": {
+      "A": "O'rta kengliklar (30°-60°)",
+      "B": "Qutb hududlari (75°-90°)",
+      "C": "Butun dunyo (0°-90°)",
+      "D": "Ekvator atrofi (0°-15°)"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: O'rta kengliklar (30°-60°)",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-geo-3364-s7",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "GIS'da \"vektoral\" va \"rastrli\" ma'lumotlar modellarining asosiy farqi nima?",
+    "image": null,
+    "options": {
+      "A": "Vektoral model geometrik shakllar (nuqta, chiziq, ko'pburchak) bilan ifodalanadi; rastrli model esa piksellar to'ri bilan",
+      "B": "Rastrli model faqat sun'iy yo'ldosh suratlarini saqlaydi",
+      "C": "Vektoral model rangli, rastrli model rangsiz bo'ladi",
+      "D": "Vektoral model faqat ko'chalar uchun ishlatiladi"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Vektoral model geometrik shakllar (nuqta, chiziq, ko'pburchak) bilan ifodalanadi; rastrli model esa piksellar to'ri bilan",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-m7-1-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tabiiy fanlarda tadqiqotchilik jarayonining to'g'ri ketma-ketligi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Faqat ma'lumot to'plash, xulosasiz",
+      "B": "Muammoni aniqlash, savol va gipoteza, tajribani rejalashtirish, ma'lumot to'plash, tahlil va xulosa",
+      "C": "Xulosa chiqarish, so'ng gipoteza, so'ng muammo aniqlash",
+      "D": "Faqat nazariyani yodlash"
+    },
+    "answer": "B",
+    "explanation": "Tadqiqot: muammo → savol/gipoteza → rejalashtirish → kuzatish/o'lchash → tahlil → xulosa.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-m7-2-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tajribada o'zgaruvchilarni boshqarish nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Barcha omillarni bir vaqtda o'zgartirish",
+      "B": "Natijani oldindan belgilab qo'yish",
+      "C": "Faqat tekshirilayotgan omilni o'zgartirib, qolganlarini doimiy saqlash",
+      "D": "O'lchovlarni o'tkazmaslik"
+    },
+    "answer": "C",
+    "explanation": "Adolatli tajribada bitta omil o'zgartiriladi, boshqalari doimiy saqlanadi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-m7-3-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Gipoteza nima?",
+    "image": null,
+    "options": {
+      "A": "Tajriba natijasi",
+      "B": "Tajriba orqali tekshiriladigan ilmiy taxmin",
+      "C": "Tasodifiy fikr",
+      "D": "Isbotlangan qonun"
+    },
+    "answer": "B",
+    "explanation": "Gipoteza – tekshiriladigan ilmiy taxmin.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-m7-4-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "PISA va TIMSS mezonlari asosida tadqiqotchilik ko'nikmalarini rivojlantirishda o'qituvchi nimaga e'tibor qaratadi?",
+    "image": null,
+    "options": {
+      "A": "Dalillarga asoslangan ilmiy xulosa chiqarish ko'nikmasiga",
+      "B": "Faqat ta'rifni yodlashga",
+      "C": "Faqat test ballariga",
+      "D": "Faqat tayyor javobni ko'chirishga"
+    },
+    "answer": "A",
+    "explanation": "Dalillarga asoslangan xulosa chiqarish tadqiqotchilikning asosi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-m7-5-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tadqiqot natijalarini baholashda qaysi yondashuv to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Faqat birinchi o'lchovga ishonish",
+      "B": "Kutilmagan natijani tashlab yuborish",
+      "C": "Ma'lumotlarni tahlil qilib, xulosaning dalillarga mosligini tekshirish",
+      "D": "Natijani gipotezaga moslab o'zgartirish"
+    },
+    "answer": "C",
+    "explanation": "Xulosa to'plangan ma'lumotlarga mos bo'lishi kerak.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-d7-1-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Natriy gidroksid (NaOH) ning nisbiy molekulyar massasi nechaga teng (Ar: Na = 23, O = 16, H = 1)?",
+    "image": null,
+    "options": {
+      "A": "56",
+      "B": "24",
+      "C": "40",
+      "D": "39"
+    },
+    "answer": "C",
+    "explanation": "23 + 16 + 1 = 40.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d7-2-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sulfat kislota (H₂SO₄) ning nisbiy molekulyar massasi nechaga teng (Ar: H = 1, S = 32, O = 16)?",
+    "image": null,
+    "options": {
+      "A": "98",
+      "B": "64",
+      "C": "82",
+      "D": "96"
+    },
+    "answer": "A",
+    "explanation": "2·1 + 32 + 4·16 = 98.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d7-3-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kalsiy karbonat (CaCO₃) tarkibida kalsiyning massa ulushi necha foiz (Ar: Ca = 40, C = 12, O = 16)?",
+    "image": null,
+    "options": {
+      "A": "40 %",
+      "B": "12 %",
+      "C": "60 %",
+      "D": "48 %"
+    },
+    "answer": "A",
+    "explanation": "Mr = 100; w(Ca) = 40 : 100 = 40 %.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d7-4-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi reaksiya tenglamasi to'g'ri tenglashtirilgan?",
+    "image": null,
+    "options": {
+      "A": "H₂ + O₂ → H₂O",
+      "B": "H₂ + 2O₂ → 2H₂O",
+      "C": "2H₂ + 2O₂ → 2H₂O",
+      "D": "2H₂ + O₂ → 2H₂O"
+    },
+    "answer": "D",
+    "explanation": "Chap va o'ng tomonda atomlar soni teng bo'lishi kerak: 4H va 2O.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d7-5-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ishqoriy metallar jadvalning qaysi guruhida joylashgan?",
+    "image": null,
+    "options": {
+      "A": "I A guruhda",
+      "B": "VIII A guruhda",
+      "C": "VII A guruhda",
+      "D": "II A guruhda"
+    },
+    "answer": "A",
+    "explanation": "Li, Na, K, Rb, Cs, Fr – I A guruh metallari.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d7-6-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Lakmus qog'ozi ishqor eritmasida qanday rangga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Qizil",
+      "B": "Ko'k",
+      "C": "Sariq",
+      "D": "Rangsiz bo'ladi"
+    },
+    "answer": "B",
+    "explanation": "Lakmus kislotada qizil, ishqorda ko'k rangga kiradi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d7-7-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kislorodning laboratoriyada olinishida qaysi modda parchalanadi?",
+    "image": null,
+    "options": {
+      "A": "Kaliy permanganat KMnO₄",
+      "B": "Natriy xlorid NaCl",
+      "C": "Kalsiy oksid CaO",
+      "D": "Suv H₂O"
+    },
+    "answer": "A",
+    "explanation": "2KMnO₄ → K₂MnO₄ + MnO₂ + O₂ (qizdirilganda).",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d7-8-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Normal sharoitda 1 mol har qanday gaz qancha hajm egallaydi?",
+    "image": null,
+    "options": {
+      "A": "22,4 l",
+      "B": "22,4 ml",
+      "C": "44,8 l",
+      "D": "11,2 l"
+    },
+    "answer": "A",
+    "explanation": "Avogadro qonunining natijasi: Vm = 22,4 l/mol.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d7-9-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Pereodik sistemada elementning davr raqami nimani ko'rsatadi?",
+    "image": null,
+    "options": {
+      "A": "Yadro zaryadini",
+      "B": "Valent elektronlar sonini",
+      "C": "Atomdagi elektron qavatlar sonini",
+      "D": "Neytronlar sonini"
+    },
+    "answer": "C",
+    "explanation": "Davr raqami elektron qavatlar soniga teng.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d7-10-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kimyoviy bog'lanishlardan qaysi biri natriy xlorid (NaCl) uchun xos?",
+    "image": null,
+    "options": {
+      "A": "Kovalent qutbsiz bog'lanish",
+      "B": "Metall bog'lanish",
+      "C": "Kovalent qutbli bog'lanish",
+      "D": "Ionli bog'lanish"
+    },
+    "answer": "D",
+    "explanation": "Metall va nometall o'rtasida ionli bog'lanish hosil bo'ladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d7-11-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "200 g eritmada 20 g tuz erigan bo'lsa, eritmadagi tuzning massa ulushi necha foiz?",
+    "image": null,
+    "options": {
+      "A": "20 %",
+      "B": "40 %",
+      "C": "1 %",
+      "D": "10 %"
+    },
+    "answer": "D",
+    "explanation": "w = 20 : 200 · 100 = 10 %.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d7-12-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi modda kislotali oksid hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "CaO",
+      "B": "Na₂O",
+      "C": "MgO",
+      "D": "CO₂"
+    },
+    "answer": "D",
+    "explanation": "Nometall oksidi CO₂ suv bilan kislota (H₂CO₃) hosil qiladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d7-13-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Neytrallanish reaksiyasi natijasida qanday moddalar hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Oksid va vodorod",
+      "B": "Faqat tuz",
+      "C": "Tuz va suv",
+      "D": "Asos va kislorod"
+    },
+    "answer": "C",
+    "explanation": "Kislota + asos → tuz + suv.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d7-14-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mis(II) oksid vodorod bilan qizdirilganda qanday mahsulotlar hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Mis(II) gidroksid",
+      "B": "Mis va suv",
+      "C": "Mis va kislorod",
+      "D": "Mis(I) oksid va vodorod"
+    },
+    "answer": "B",
+    "explanation": "CuO + H₂ → Cu + H₂O.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d7-15-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "pH = 3 bo'lgan eritma qanday muhitga ega?",
+    "image": null,
+    "options": {
+      "A": "Kislotali",
+      "B": "Aniqlab bo'lmaydi",
+      "C": "Neytral",
+      "D": "Ishqoriy"
+    },
+    "answer": "A",
+    "explanation": "pH < 7 – kislotali, pH = 7 – neytral, pH > 7 – ishqoriy muhit.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-kim-200638-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Anorganik birikmalar sinflari (oksid, kislota, asos, tuz)",
+    "question": "Metall kationi va sulfat anionidan tarkib topgan tuz tarkibida massa jihatidan 32,4% metall, 22,53% oltingugurt va 45,07% kislorod saqlaydi. Metallni aniqlang",
+    "image": null,
+    "options": {
+      "A": "Ca",
+      "B": "Fe",
+      "C": "K",
+      "D": "Na"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Na",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200639-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Kimyoviy bog'lanish va molekula tuzilishi",
+    "question": "Markaziy atomi sp³-gibridlangan, qutbli kovalent bog'lanishli, lekin qutbsiz molekulani aniqlang.",
+    "image": null,
+    "options": {
+      "A": "SF₄",
+      "B": "NH₃",
+      "C": "CCl₄",
+      "D": "H₂O"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: CCl₄",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200640-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Elektrolitik dissotsiatsiya va ionlar",
+    "question": "Labaratoriyada 4 ta (1 dan 4 gacha raqamlangan) probirkalarda 4 xil moddaning alohida – alohida eritmalari mavjud.Moddalar:I ) Bariy nitrat eritmasi;II) Ammoniy xlorid eritmasi;III) Nitrat kislotaning eritmasi (suyul);IV) Natriy gidroksid eritmasi.Quyidagilar ma’lum bo‘lsa:a) № 2 va № 4 probirkadagi moddalar bir-birini neytrallaydi;b) № 3 va № 4 probirkadagi moddalar o‘zaro ta’sirlashib, o‘tkir hidli (n,sh) tibbiyotda qo‘llaniladigan gaz hosil qiladi.№ 1 da qanday modda eritmasi mavjudligini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "NH4Cl",
+      "B": "Ba(NO3)2",
+      "C": "HNO3",
+      "D": "NaOH"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Ba(NO3)2",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200645-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
+    "question": "Teng mol nisbatda olingan He va X gazlardan iborat aralashmaning o'rtacha molyar massasi qaldiroq gazning (H₂ va O₂ ning 2 : 1 mol nisbatdagi aralashmasi) o'rtacha molyar massasiga teng bo'lsa, X ni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "CH4",
+      "B": "Ar",
+      "C": "Ne",
+      "D": "O2"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Ne",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-kim-200647-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Anorganik birikmalar sinflari (oksid, kislota, asos, tuz)",
+    "question": "IIA guruhga kiruvchi metall oksidi namunasida atomlar soni 3,01·10²¹ ga teng. Oksid tarkibida kislorodning massa ulushi metallnikidan katta bo'lsa, oksid namunasining massasini hisoblang va oksidni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "0,0625 g, MgO",
+      "B": "0,0625 g, BeO",
+      "C": "0,625 g, BeO",
+      "D": "0,0625 g, CaO"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 0,0625 g, BeO",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200648-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Metallar va ularning birikmalari",
+    "question": "Metall (III) xloridi suyuqlanmasi elektroliz qilinganda anodda 336 ml gaz (n.sh.), katodda esa 0,52 g metall ajralib chiqdi. Qaysi metall xloridi olingan?",
+    "image": null,
+    "options": {
+      "A": "Mn",
+      "B": "Cr",
+      "C": "Fe",
+      "D": "Al"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Cr",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-kim-200649-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
+    "question": "Metall nitrat dissotsilanishidan hosil bo‘lgan ionlar soni 4,5 mol, dissotsilanmagan molekulalar soni 3,01 ∙ 1023 ta ekanligi ma’lum. Eritmadagi kationning massasi 60 g bo‘lsa, necha gramm tuz suvda eritilganligini aniqlang. (α = 75 %)",
+    "image": null,
+    "options": {
+      "A": "170",
+      "B": "296",
+      "C": "328",
+      "D": "202"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 328",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200652-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Oksidlanish-qaytarilish reaksiyalari",
+    "question": "NaXOn––––+5e––––> X2+ oksidlanish qaytarilish reaksiyasi asosida n ning qiymatini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "1",
+      "C": "2",
+      "D": "4"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 4",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200653-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Organik kimyo: kislorodli va azotli birikmalar",
+    "question": "Izopropil formiat HCOOCH(CH₃)₂ tarkibidagi uglerod atomlarining oksidlanish darajalari yig'indisini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "+4",
+      "B": "-4",
+      "C": "-2",
+      "D": "+6"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: -4",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-kim-200654-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Organik kimyo: kislorodli va azotli birikmalar",
+    "question": "17,1 g maltozaning gidrolizidan olingan glukoza spirtli bijg'itildi. Hosil bo'lgan gaz 0,5 M li 400 ml natriy gidroksid eritmasiga yuttirilganda necha gramm tuz hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "8,4",
+      "B": "16,8",
+      "C": "10,6",
+      "D": "21,2"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 16,8",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200655-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Organik kimyo: kislorodli va azotli birikmalar",
+    "question": "Birlamchi spirtlar CuO ta'sirida (yumshoq sharoitda) oksidlanganda qanday organik birikma sinfi hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "aldegid",
+      "B": "keton",
+      "C": "alkadiyen",
+      "D": "alkan"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: aldegid",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200656-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Metallar va ularning birikmalari",
+    "question": "Teng massada olingan ishqoriy metall va suv reaksiyasidan 1 g suv ortib qoldi va 2,24 litr (n.sh.) gaz ajraldi. Metallni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "seziy",
+      "B": "rubidiy",
+      "C": "kaliy",
+      "D": "natriy"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: natriy",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200658-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Kimyoviy kinetika va muvozanat",
+    "question": "Reaksiyaning o'rtacha tezligi 0,2 mol/(l·s) ga teng. Reaksiya boshlanganidan 20 s keyin reagent konsentratsiyasi 2 mol/l ga tushdi. Reagentning boshlang'ich konsentratsiyasini (mol/l) aniqlang (V = 1 l).",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "6",
+      "C": "4",
+      "D": "12"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 6",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200659-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Anorganik birikmalar sinflari (oksid, kislota, asos, tuz)",
+    "question": "X g temir(II) oksidi C yordamida to'liq qaytarilganda, CO va CO₂ dan iborat massasi 23,2 g bo'lgan 0,6 mol gazlar aralashmasi olindi. X ni toping.",
+    "image": null,
+    "options": {
+      "A": "54",
+      "B": "18",
+      "C": "36",
+      "D": "72"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 72",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200661-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Oksidlanish-qaytarilish reaksiyalari",
+    "question": "Cu + H+ + NO3– → Cu2+ + NO + H2O reaksiya tenglamasiga ko‘ra qaytarilish mahsulotini ko‘rsating.",
+    "image": null,
+    "options": {
+      "A": "NO3–",
+      "B": "Cu",
+      "C": "Cu2+",
+      "D": "NO"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: NO",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200663-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Oksidlanish-qaytarilish reaksiyalari",
+    "question": "7,5 g azot oksidi tarkibida 0,25 Nₐ ta molekula bo'lsa, oksid tarkibidagi azotning oksidlanish darajasini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "+4",
+      "B": "+2",
+      "C": "+1",
+      "D": "+3"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: +2",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200664-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Atom tuzilishi va davriy qonun",
+    "question": "Qaysi atomning (eng ko'p tarqalgan izotopi) nuklonlarining 45 % ini protonlar tashkil etadi?",
+    "image": null,
+    "options": {
+      "A": "O",
+      "B": "Ar",
+      "C": "Ca",
+      "D": "Fe"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Ar",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200666-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Metallar va ularning birikmalari",
+    "question": "Magnezit, karnalit, olivin tarkibiga kiruvchi metallni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Mg",
+      "B": "Cu",
+      "C": "Au",
+      "D": "Hg"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Mg",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200667-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Atom tuzilishi va davriy qonun",
+    "question": "Massa soni 80 bo'lgan element atomi +5 oksidlanish darajasiga ega bo'lganda uning ionida 30 ta elektron bor. Nuklonlar (p va n) sonining elektronlar soniga nisbatini aniqlang (ionning elektronlari soniga nisbatan).",
+    "image": null,
+    "options": {
+      "A": "16 : 7",
+      "B": "7 : 6",
+      "C": "7 : 3",
+      "D": "8 : 3"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 8 : 3",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200668-s7",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Atom tuzilishi va davriy qonun",
+    "question": "Neytral atomda barcha zarrachalarning yig'indisi 82 ga teng. Neytronlar soni protonlar sonidan 4 taga ko'p bo'lsa, elementni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Cr",
+      "B": "Fe",
+      "C": "S",
+      "D": "Al"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Fe",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-m7-1-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Samarali baholashning asosiy tamoyillari qaysi qatorda to'g'ri ko'rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Validlik, ishonchlilik, adolatlilik va shaffoflik",
+      "B": "Qat'iylik, yodlash, takrorlash va nazorat",
+      "C": "Ommaviylik, raqobat, reyting va mukofot",
+      "D": "Tezkorlik, jazolash, taqqoslash va yashirinlik"
+    },
+    "answer": "A",
+    "explanation": "Baholashning asosiy tamoyillari: validlik, ishonchlilik, adolatlilik, shaffoflik.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-m7-2-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash topshirig'i aynan o'lchanishi kerak bo'lgan kompetensiyani o'lchasa, bu baholashning qaysi tamoyiliga mos keladi?",
+    "image": null,
+    "options": {
+      "A": "Validlik",
+      "B": "Shaffoflik",
+      "C": "Ishonchlilik",
+      "D": "Qat'iylik"
+    },
+    "answer": "A",
+    "explanation": "Validlik – baholash vositasi o'lchanishi lozim bo'lgan natijani aniq o'lchashi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-m7-3-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Bir xil ishni turli o'qituvchilar tekshirganda ham deyarli bir xil natija chiqishi baholashning qaysi tamoyilini ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "Validlik",
+      "B": "Ishonchlilik",
+      "C": "Tezkorlik",
+      "D": "Shaffoflik"
+    },
+    "answer": "B",
+    "explanation": "Ishonchlilik – natijalarning barqaror va takrorlanuvchan bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-m7-4-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash mezonlari va ball berish tartibining topshiriq boshlanmasdan oldin o'quvchilarga ma'lum qilinishi qaysi tamoyilga tegishli?",
+    "image": null,
+    "options": {
+      "A": "Taqqoslash",
+      "B": "Shaffoflik",
+      "C": "Validlik",
+      "D": "Ishonchlilik"
+    },
+    "answer": "B",
+    "explanation": "Shaffoflik – mezonlar o'quvchiga oldindan ochiq bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-m7-5-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Quyidagilardan qaysi biri o'quvchi rivojlanishiga qaratilgan samarali fikr-mulohazaga (feedback) xos?",
+    "image": null,
+    "options": {
+      "A": "Xatolarni sinf oldida muhokama qilish",
+      "B": "Faqat umumiy baho qo'yish bilan cheklanishi",
+      "C": "Natijani eng so'nggi imtihondan keyin aytish",
+      "D": "Aniq, o'z vaqtida berilgan va o'quvchini keyingi qadamga yo'naltiruvchi bo'lishi"
+    },
+    "answer": "D",
+    "explanation": "Samarali feedback aniq, o'z vaqtida va yo'naltiruvchi bo'ladi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-d7-1-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Amir Temur qachon tug'ilgan va qaysi viloyatda dunyoga kelgan?",
+    "image": null,
+    "options": {
+      "A": "1336-yil, Kesh (Shahrisabz) atrofida",
+      "B": "1370-yil, Samarqandda",
+      "C": "1220-yil, Buxoroda",
+      "D": "1405-yil, O'tror shahrida"
+    },
+    "answer": "A",
+    "explanation": "Amir Temur 1336-yil 9-aprelda Kesh yaqinidagi Xo'ja Ilg'or qishlog'ida tug'ilgan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d7-2-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Amir Temur Movarounnahr hukmdori deb qachon e'lon qilingan?",
+    "image": null,
+    "options": {
+      "A": "1336-yil",
+      "B": "1389-yil",
+      "C": "1405-yil",
+      "D": "1370-yil"
+    },
+    "answer": "D",
+    "explanation": "1370-yil aprelda Balxda qurultoyda amir etib saylangan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d7-3-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mirzo Ulug'bek rasadxonasi qaysi shaharda qurilgan?",
+    "image": null,
+    "options": {
+      "A": "Toshkentda",
+      "B": "Samarqandda",
+      "C": "Xivada",
+      "D": "Buxoroda"
+    },
+    "answer": "B",
+    "explanation": "Ulug'bek rasadxonasi 1424–1429-yillarda Samarqandda barpo etilgan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d7-4-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Buyuk ipak yo'li qaysi qit'alarni bog'lagan?",
+    "image": null,
+    "options": {
+      "A": "Sharq (Xitoy) va G'arb (Yevropa) ni",
+      "B": "Amerika va Afrikani",
+      "C": "Avstraliya va Osiyoni",
+      "D": "Faqat Hindiston va Eronni"
+    },
+    "answer": "A",
+    "explanation": "Ipak yo'li Xitoydan O'rta dengizgacha cho'zilgan savdo yo'llari tizimi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d7-5-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ibn Sino (Avitsenna) ning mashhur tibbiy asari qaysi?",
+    "image": null,
+    "options": {
+      "A": "Tib qonunlari",
+      "B": "Al-Jabr",
+      "C": "Mantiq ut-tayr",
+      "D": "Zij"
+    },
+    "answer": "A",
+    "explanation": "«Tib qonunlari» asri tibbiyotning asosiy qo'llanmasi bo'lgan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d7-6-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xorazmiy qaysi fan asoschilaridan biri hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Geografiya",
+      "B": "Algebra",
+      "C": "Kimyo",
+      "D": "Biologiya"
+    },
+    "answer": "B",
+    "explanation": "«Al-jabr val-muqobala» asari algebra faniga nom bergan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d7-7-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Birinchi jahon urushi qaysi yillarda bo'lgan?",
+    "image": null,
+    "options": {
+      "A": "1905–1907",
+      "B": "1917–1922",
+      "C": "1939–1945",
+      "D": "1914–1918"
+    },
+    "answer": "D",
+    "explanation": "Birinchi jahon urushi 1914-yil iyuldan 1918-yil noyabrgacha davom etgan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d7-8-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ikkinchi jahon urushi qachon boshlangan?",
+    "image": null,
+    "options": {
+      "A": "1945-yil 9-may",
+      "B": "1914-yil 28-iyul",
+      "C": "1941-yil 22-iyun",
+      "D": "1939-yil 1-sentabr"
+    },
+    "answer": "D",
+    "explanation": "Germaniyaning Polshaga hujumi bilan boshlangan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d7-9-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston Respublikasi mustaqilligi qachon e'lon qilingan?",
+    "image": null,
+    "options": {
+      "A": "1990-yil 20-iyun",
+      "B": "1991-yil 31-avgust",
+      "C": "1991-yil 1-sentabr",
+      "D": "1992-yil 8-dekabr"
+    },
+    "answer": "B",
+    "explanation": "Mustaqillik 1991-yil 31-avgustda e'lon qilingan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d7-10-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston Respublikasi Konstitutsiyasi qachon qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "1993-yil 1-sentabr",
+      "B": "1992-yil 8-dekabr",
+      "C": "1995-yil 5-mart",
+      "D": "1991-yil 31-avgust"
+    },
+    "answer": "B",
+    "explanation": "8-dekabr – Konstitutsiya kuni.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d7-11-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jaloliddin Manguberdi qaysi davlat hukmdori bo'lgan?",
+    "image": null,
+    "options": {
+      "A": "Xorazmshohlar davlati",
+      "B": "Temuriylar davlati",
+      "C": "Samoniylar davlati",
+      "D": "Qoraxoniylar davlati"
+    },
+    "answer": "A",
+    "explanation": "U Xorazmshohlar davlatining so'nggi hukmdori, mo'g'ullarga qarshi kurash olib borgan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d7-12-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Samoniylar davlati poytaxti qaysi shahar edi?",
+    "image": null,
+    "options": {
+      "A": "Samarqand",
+      "B": "Buxoro",
+      "C": "Toshkent",
+      "D": "Urganch"
+    },
+    "answer": "B",
+    "explanation": "Samoniylar (875–999) poytaxti Buxoro bo'lgan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d7-13-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi hukmdor Boburiylar sulolasiga asos solgan?",
+    "image": null,
+    "options": {
+      "A": "Zahiriddin Muhammad Bobur",
+      "B": "Akbarshoh",
+      "C": "Shoh Jahon",
+      "D": "Humoyun"
+    },
+    "answer": "A",
+    "explanation": "Bobur 1526-yilda Hindistonda Boburiylar davlatiga asos solgan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d7-14-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xiva xonligi poytaxti qaysi shahar bo'lgan?",
+    "image": null,
+    "options": {
+      "A": "Qo'qon",
+      "B": "Buxoro",
+      "C": "Shahrisabz",
+      "D": "Xiva (Xorazm)"
+    },
+    "answer": "D",
+    "explanation": "Xiva xonligi 1512–1920 yillarda mavjud bo'lgan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d7-15-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston davlat bayrog'ida nechta yulduz tasvirlangan?",
+    "image": null,
+    "options": {
+      "A": "12 ta",
+      "B": "8 ta",
+      "C": "10 ta",
+      "D": "15 ta"
+    },
+    "answer": "A",
+    "explanation": "Bayroqda yarim oy va 12 ta yulduz tasvirlangan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-tar-451-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Madaniyat, me'morchilik va allomalar",
+    "question": "Zahiriddin Muhammad Bobur qaysi asarda o'z hayoti va davri haqida yozgan?",
+    "image": null,
+    "options": {
+      "A": "Humoyunnoma",
+      "B": "Temur tuzuklari",
+      "C": "Boburnoma",
+      "D": "Zafarnoma"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Boburnoma",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-455-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Sharq (Misr, Mesopotamiya, Hindiston, Xitoy)",
+    "question": "Buyuk Ipak yo‘li qaysi davlatdan boshlangan?",
+    "image": null,
+    "options": {
+      "A": "Rim",
+      "B": "Xitoy",
+      "C": "Eron",
+      "D": "Hindiston"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Xitoy",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-458-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "O'rta asrlar va Uyg'onish davri (Jahon)",
+    "question": "Qadimgi Yunonistonda Olimpiada o‘yinlari kimning sharafiga o‘tkazilgan?",
+    "image": null,
+    "options": {
+      "A": "Poseydon",
+      "B": "Apollon",
+      "C": "Gerkules",
+      "D": "Zevs"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Zevs",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-459-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Sharq (Misr, Mesopotamiya, Hindiston, Xitoy)",
+    "question": "Islom dini qachon va qayerda paydo bo‘lgan?",
+    "image": null,
+    "options": {
+      "A": "VI asr, Eron",
+      "B": "VIII asr, Shom",
+      "C": "V asr, Misr",
+      "D": "VII asr, Arabiston"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: VII asr, Arabiston",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-460-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Mo'g'ullar istilosi va Temuriylar davri",
+    "question": "Jaloliddin Manguberdi kimga qarshi kurashgan?",
+    "image": null,
+    "options": {
+      "A": "Aleksandr Makedonskiy",
+      "B": "Amir Temur",
+      "C": "Chingizxon",
+      "D": "Kir II"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Chingizxon",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-461-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Madaniyat, me'morchilik va allomalar",
+    "question": "'Avesto' qaysi dinning muqaddas kitobi?",
+    "image": null,
+    "options": {
+      "A": "Zardushtiylik",
+      "B": "Yahudiylik",
+      "C": "Buddaviylik",
+      "D": "Xristianlik"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Zardushtiylik",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-465-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Madaniyat, me'morchilik va allomalar",
+    "question": "Alisher Navoiy qaysi yilda tug‘ilgan?",
+    "image": null,
+    "options": {
+      "A": "1441-yil",
+      "B": "1483-yil",
+      "C": "1336-yil",
+      "D": "1500-yil"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 1441-yil",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-466-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Mustaqillik davri (1991-hozir)",
+    "question": "O‘zbekiston BMTga qachon a'zo bo‘lgan?",
+    "image": null,
+    "options": {
+      "A": "1991-yil 1-sentyabr",
+      "B": "1992-yil 2-mart",
+      "C": "1992-yil 8-dekabr",
+      "D": "1991-yil 2-mart"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 1992-yil 2-mart",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-468-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Sharq (Misr, Mesopotamiya, Hindiston, Xitoy)",
+    "question": "Spitamen kimga qarshi qo‘zg‘olon ko‘targan?",
+    "image": null,
+    "options": {
+      "A": "Chingizxon",
+      "B": "Aleksandr Makedonskiy",
+      "C": "Doro I",
+      "D": "Kserks"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Aleksandr Makedonskiy",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-470-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Rim imperiyasi qachon ikkiga bo‘linib ketgan?",
+    "image": null,
+    "options": {
+      "A": "395-yil",
+      "B": "313-yil",
+      "C": "410-yil",
+      "D": "476-yil"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 395-yil",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-tar-471-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Boburiylar va O'zbek xonliklari (Buxoro, Xiva, Qo'qon)",
+    "question": "Xiva xonligida asosiy aholi kimlar edi?",
+    "image": null,
+    "options": {
+      "A": "Tojiklar, forslar",
+      "B": "Qozoqlar, qirg‘izlar",
+      "C": "O‘zbeklar, turkmanlar, qoraqalpoqlar",
+      "D": "Afg‘onlar"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: O‘zbeklar, turkmanlar, qoraqalpoqlar",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-474-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Mustaqillik davri (1991-hozir)",
+    "question": "Toshkent shahri necha yoshda (yubiley sanasi bo‘yicha)?",
+    "image": null,
+    "options": {
+      "A": "2000 yil",
+      "B": "2500 yil",
+      "C": "2200 yil",
+      "D": "2700 yil"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 2200 yil",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-479-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Sanoat to'ntarishi va imperiyalar",
+    "question": "Buyuk Britaniya qirolichasi Viktoriya davri qaysi asrga to‘g‘ri keladi?",
+    "image": null,
+    "options": {
+      "A": "XVII asr",
+      "B": "XIX asr",
+      "C": "XX asr",
+      "D": "XVIII asr"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: XIX asr",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-480-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Mo'g'ullar istilosi va Temuriylar davri",
+    "question": "Sohibqiron Amir Temur necha marta Xorazmga yurish qilgan?",
+    "image": null,
+    "options": {
+      "A": "2 marta",
+      "B": "4 marta",
+      "C": "5 marta",
+      "D": "3 marta"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 5 marta",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-tar-481-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Mustaqillik davri (1991-hozir)",
+    "question": "O‘zbekiston hududida islom dini qaysi asrda keng tarqala boshladi?",
+    "image": null,
+    "options": {
+      "A": "IX-X asrlarda",
+      "B": "XI-XII asrlarda",
+      "C": "VI-VII asrlarda",
+      "D": "VII-VIII asrlarda"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: VII-VIII asrlarda",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-482-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Arximed qaysi shaharda yashagan?",
+    "image": null,
+    "options": {
+      "A": "Iskandariya",
+      "B": "Afina",
+      "C": "Rim",
+      "D": "Sirakuza"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Sirakuza",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-485-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Eng yangi tarix va xalqaro munosabatlar",
+    "question": "Fashizm qaysi davlatda paydo bo‘lgan (birinchi marta)?",
+    "image": null,
+    "options": {
+      "A": "Germaniya",
+      "B": "Ispaniya",
+      "C": "Yaponiya",
+      "D": "Italiya"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Italiya",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-489-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Turkiston mustamlaka davri va Jadidchilik",
+    "question": "O‘rta Osiyoda 'Jadidchilik' harakati qachon paydo bo‘ldi?",
+    "image": null,
+    "options": {
+      "A": "XVIII asr oxiri",
+      "B": "XVI asr",
+      "C": "XX asr o‘rtalari",
+      "D": "XIX asr oxiri - XX asr boshi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: XIX asr oxiri - XX asr boshi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-490-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Mustaqillik davri (1991-hozir)",
+    "question": "Mahmudxo‘ja Behbudiy qaysi shaharda yashagan?",
+    "image": null,
+    "options": {
+      "A": "Qo‘qon",
+      "B": "Buxoro",
+      "C": "Samarqand",
+      "D": "Toshkent"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Samarqand",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-493-s7",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Turkiston mustamlaka davri va Jadidchilik",
+    "question": "Turkiston general-gubernatorligi qachon tashkil etilgan?",
+    "image": null,
+    "options": {
+      "A": "1876-yil",
+      "B": "1865-yil",
+      "C": "1881-yil",
+      "D": "1867-yil"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 1867-yil",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-m7-1-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Samarali baholashning asosiy tamoyillari qaysi qatorda to'g'ri ko'rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Qat'iylik, yodlash, takrorlash va nazorat",
+      "B": "Tezkorlik, jazolash, taqqoslash va yashirinlik",
+      "C": "Validlik, ishonchlilik, adolatlilik va shaffoflik",
+      "D": "Ommaviylik, raqobat, reyting va mukofot"
+    },
+    "answer": "C",
+    "explanation": "Baholashning asosiy tamoyillari: validlik, ishonchlilik, adolatlilik, shaffoflik.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-m7-2-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash topshirig'i aynan o'lchanishi kerak bo'lgan kompetensiyani o'lchasa, bu baholashning qaysi tamoyiliga mos keladi?",
+    "image": null,
+    "options": {
+      "A": "Shaffoflik",
+      "B": "Ishonchlilik",
+      "C": "Qat'iylik",
+      "D": "Validlik"
+    },
+    "answer": "D",
+    "explanation": "Validlik – baholash vositasi o'lchanishi lozim bo'lgan natijani aniq o'lchashi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-m7-3-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Bir xil ishni turli o'qituvchilar tekshirganda ham deyarli bir xil natija chiqishi baholashning qaysi tamoyilini ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "Tezkorlik",
+      "B": "Validlik",
+      "C": "Ishonchlilik",
+      "D": "Shaffoflik"
+    },
+    "answer": "C",
+    "explanation": "Ishonchlilik – natijalarning barqaror va takrorlanuvchan bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-m7-4-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash mezonlari va ball berish tartibining topshiriq boshlanmasdan oldin o'quvchilarga ma'lum qilinishi qaysi tamoyilga tegishli?",
+    "image": null,
+    "options": {
+      "A": "Validlik",
+      "B": "Taqqoslash",
+      "C": "Shaffoflik",
+      "D": "Ishonchlilik"
+    },
+    "answer": "C",
+    "explanation": "Shaffoflik – mezonlar o'quvchiga oldindan ochiq bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-m7-5-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Quyidagilardan qaysi biri o'quvchi rivojlanishiga qaratilgan samarali fikr-mulohazaga (feedback) xos?",
+    "image": null,
+    "options": {
+      "A": "Xatolarni sinf oldida muhokama qilish",
+      "B": "Aniq, o'z vaqtida berilgan va o'quvchini keyingi qadamga yo'naltiruvchi bo'lishi",
+      "C": "Natijani eng so'nggi imtihondan keyin aytish",
+      "D": "Faqat umumiy baho qo'yish bilan cheklanishi"
+    },
+    "answer": "B",
+    "explanation": "Samarali feedback aniq, o'z vaqtida va yo'naltiruvchi bo'ladi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-d7-1-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston Respublikasi Konstitutsiyasi qachon qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "1992-yil 8-dekabr",
+      "B": "2023-yil 30-aprel",
+      "C": "1991-yil 31-avgust",
+      "D": "1995-yil 5-mart"
+    },
+    "answer": "A",
+    "explanation": "Konstitutsiya 1992-yil 8-dekabrda qabul qilingan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d7-2-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Davlat hokimiyati nechta tarmoqqa bo'linadi?",
+    "image": null,
+    "options": {
+      "A": "5 ta",
+      "B": "4 ta",
+      "C": "2 ta",
+      "D": "3 ta: qonun chiqaruvchi, ijro etuvchi va sud"
+    },
+    "answer": "D",
+    "explanation": "Hokimiyatlar bo'linishi tamoyili.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d7-3-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qonun chiqaruvchi hokimiyat organi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Prokuratura",
+      "B": "Oliy Majlis (Qonunchilik palatasi va Senat)",
+      "C": "Vazirlar Mahkamasi",
+      "D": "Oliy sud"
+    },
+    "answer": "B",
+    "explanation": "Oliy Majlis – parlament.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d7-4-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekistonda fuqarolik yoshi (to'liq muomala layoqati) necha yoshdan boshlanadi?",
+    "image": null,
+    "options": {
+      "A": "14 yoshdan",
+      "B": "18 yoshdan",
+      "C": "21 yoshdan",
+      "D": "16 yoshdan"
+    },
+    "answer": "B",
+    "explanation": "To'liq muomalaga layoqatlilik 18 yoshdan boshlanadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d7-5-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Huquqning asosiy belgisi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Odatlar",
+      "B": "Davlat tomonidan o'rnatilgan va majburiy kuchga ega umumiy qoidalar",
+      "C": "Diniy ko'rsatmalar",
+      "D": "Axloq qoidalari"
+    },
+    "answer": "B",
+    "explanation": "Huquq normalari davlat majburlovi bilan ta'minlanadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d7-6-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Huquqbuzarlikning turlari qaysilar?",
+    "image": null,
+    "options": {
+      "A": "Faqat ma'muriy huquqbuzarlik",
+      "B": "Faqat axloqiy xato",
+      "C": "Jinoyat va ma'muriy huquqbuzarlik, intizomiy va fuqarolik-huquqiy huquqbuzarlik",
+      "D": "Faqat jinoyat"
+    },
+    "answer": "C",
+    "explanation": "Huquqbuzarlik jinoyat va g'ayriqonuniy xatti-harakatlarga bo'linadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d7-7-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jinoiy javobgarlik O'zbekistonda necha yoshdan boshlanadi?",
+    "image": null,
+    "options": {
+      "A": "18 yoshdan",
+      "B": "10 yoshdan",
+      "C": "16 yoshdan (ayrim og'ir jinoyatlar uchun 14 yoshdan)",
+      "D": "12 yoshdan"
+    },
+    "answer": "C",
+    "explanation": "Jinoyat kodeksiga ko'ra umumiy yosh – 16.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d7-8-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mehnat shartnomasi kimlar o'rtasida tuziladi?",
+    "image": null,
+    "options": {
+      "A": "Xodim va ish beruvchi o'rtasida",
+      "B": "Faqat ikki ish beruvchi o'rtasida",
+      "C": "Ikki xodim o'rtasida",
+      "D": "Davlat va fuqaro o'rtasida"
+    },
+    "answer": "A",
+    "explanation": "Mehnat shartnomasi – xodim va ish beruvchi kelishuvi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d7-9-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qonunga ko'ra eng yuqori yuridik kuchga ega hujjat qaysi?",
+    "image": null,
+    "options": {
+      "A": "Qonun",
+      "B": "Vazirlar Mahkamasi qarori",
+      "C": "Prezident farmoni",
+      "D": "Konstitutsiya"
+    },
+    "answer": "D",
+    "explanation": "Konstitutsiya – asosiy qonun.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d7-10-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mulk huquqi nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat ijaraga berish huquqini",
+      "B": "Faqat meros olish huquqini",
+      "C": "Faqat sotib olish huquqini",
+      "D": "Egalik qilish, foydalanish va tasarruf etish huquqini"
+    },
+    "answer": "D",
+    "explanation": "Mulk huquqi – egalik, foydalanish, tasarruf qilish.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d7-11-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sud hokimiyati kimga bo'ysunadi?",
+    "image": null,
+    "options": {
+      "A": "Prokurorga",
+      "B": "Faqat qonunga",
+      "C": "Prezidentga",
+      "D": "Hokimga"
+    },
+    "answer": "B",
+    "explanation": "Sudyalar mustaqil va faqat qonunga bo'ysunadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d7-12-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Aybsizlik prezumpsiyasi» nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Har bir shaxs aybdor hisoblanadi",
+      "B": "Faqat tergovchi aybni belgilaydi",
+      "C": "Aybsizlikni shaxsning o'zi isbotlashi shart",
+      "D": "Shaxs sud hukmi bilan aybi isbotlanmaguncha aybsiz hisoblanadi"
+    },
+    "answer": "D",
+    "explanation": "Konstitutsiyaviy tamoyil.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d7-13-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Saylov huquqi (faol) O'zbekistonda necha yoshdan beriladi?",
+    "image": null,
+    "options": {
+      "A": "18 yoshdan",
+      "B": "25 yoshdan",
+      "C": "21 yoshdan",
+      "D": "16 yoshdan"
+    },
+    "answer": "A",
+    "explanation": "18 yoshga to'lgan fuqarolar saylash huquqiga ega.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d7-14-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Nikoh yoshi O'zbekistonda necha yoshdan belgilangan?",
+    "image": null,
+    "options": {
+      "A": "16 yoshdan",
+      "B": "18 yoshdan",
+      "C": "21 yoshdan",
+      "D": "20 yoshdan"
+    },
+    "answer": "B",
+    "explanation": "Oila kodeksiga ko'ra nikoh yoshi 18.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d7-15-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Korrupsiya nima?",
+    "image": null,
+    "options": {
+      "A": "Faqat pora olish",
+      "B": "Faqat soliq to'lamaslik",
+      "C": "Mansabdor shaxsning o'z mavqeidan shaxsiy manfaat yo'lida foydalanishi",
+      "D": "Faqat qonunbuzarlik"
+    },
+    "answer": "C",
+    "explanation": "Korrupsiya – xizmat mavqeidan shaxsiy manfaat uchun suiiste'mol qilish.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-huq-226299-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Jinoyat va ma'muriy huquq",
+    "question": "Odam o‘g‘rilash jinoyatining obyekti qaysi variantda berilgan?",
+    "image": null,
+    "options": {
+      "A": "odamning hayoti",
+      "B": "odamning sog‘lig‘i",
+      "C": "odamning erkinligi",
+      "D": "to‘g‘ri javob yo‘q"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: odamning erkinligi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226300-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Fuqarolik huquqi",
+    "question": "Asosiy ish faoliyati pul mablag‘larini jalb etish va joylashtirish hamda hisob-kitoblarni amalga oshirish bo‘lgan moliya tashkiloti?",
+    "image": null,
+    "options": {
+      "A": "Bank",
+      "B": "Moliya",
+      "C": "So‘m",
+      "D": "Kredit"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Bank",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226303-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Inson huquqlari va erkinliklari",
+    "question": "Xalqaro sud nechta sudyadan iborat bo‘lib, davlatlar o‘rtasidagi nizolarni ko‘rib chiqadi va xalqaro masalalar bo‘yicha konsultativ xulosalar beradi?",
+    "image": null,
+    "options": {
+      "A": "15 ta",
+      "B": "17 ta",
+      "C": "18 ta",
+      "D": "13 ta"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 15 ta",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226305-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "O‘zbekiston Respublikasining bank tizimi qaysi davlat organi tomonidan boshqariladi?",
+    "image": null,
+    "options": {
+      "A": "Oliy Majlis",
+      "B": "Prezident",
+      "C": "Vazirlar Mahkamasi",
+      "D": "Markaziy Bank"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Markaziy Bank",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226306-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Inson huquqlari va erkinliklari",
+    "question": "Xalq vakilligiga arizalar, shikoyatlar va takliflar bilan murojaat qilish fuqarolarning qaysi huquqlari sirasiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Iqtisodiy huquqlar",
+      "B": "Madaniy huquqlar",
+      "C": "Siyosiy huquqlar",
+      "D": "Shaxsiy huquqlar"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Siyosiy huquqlar",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226307-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Konstitutsiya asoslari",
+    "question": "«O‘zbekiston Respublikasining davlat mustaqilligi asoslari to‘g‘risida»gi Qonun qachon qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "1991-yil 1-sentabr",
+      "B": "1992-yil 31-avgust",
+      "C": "1991-yil 29-yanvar",
+      "D": "1991-yil 31-avgust"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 1991-yil 31-avgust",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226308-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Jinoyat va ma'muriy huquq",
+    "question": "Fuqarolar teng huquqliligining buzilishi konstitutsiyaviy huquq va erkinliklarga qarshi jinoyat deb tan olinadi va qaysi qonunchilik bilan tartibga solinadi?",
+    "image": null,
+    "options": {
+      "A": "Konstitutsiya",
+      "B": "Jinoyat kodeksi",
+      "C": "Ma’muriy javobgarlik to‘g‘risidagi kodeks",
+      "D": "Fuqarolik kodeksi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Jinoyat kodeksi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226310-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "Kim davlat hokimiyati organlarining kelishilgan holda faoliyat yuritishini hamda hamkorligini ta’minlaydi?",
+    "image": null,
+    "options": {
+      "A": "Bosh vazir",
+      "B": "Prezident",
+      "C": "Oliy Majlis Raisi",
+      "D": "barchasi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Prezident",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226311-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Inson huquqlari va erkinliklari",
+    "question": "Hibsga olishga va qamoqda saqlashga faqat sud qaroriga ko‘ra yo‘l qo‘yiladi. Shaxs sud qarorisiz necha soatdan ortiq ushlab turilishi mumkin emas?",
+    "image": null,
+    "options": {
+      "A": "48 soat",
+      "B": "40 soat",
+      "C": "24 soat",
+      "D": "52 soat"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 48 soat",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226312-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Mehnat va oila huquqi",
+    "question": "Ishga mast holda, spirtli ichimliklar yoki narkotik moddalar iste’mol qilgan holda kelish huquqbuzarlikning qaysi guruhiga mansub?",
+    "image": null,
+    "options": {
+      "A": "fuqarolik huquqbuzarlik",
+      "B": "jinoiy huquqbuzarlik",
+      "C": "intizomiy huquqbuzarlik",
+      "D": "ma’muriy huquqbuzarlik"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: intizomiy huquqbuzarlik",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226313-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Fuqarolik huquqi",
+    "question": "Adabiy va badiiy asarlarni muhofaza qilish to‘g‘risidagi (1971-yil tahriri) konvensiya qaysi?",
+    "image": null,
+    "options": {
+      "A": "Yevropa konvensiyasi",
+      "B": "Bern konvensiyasi",
+      "C": "Kasb ta’limi bo‘yicha konvensiya",
+      "D": "Butunjahon konvensiyasi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Bern konvensiyasi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226317-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "Davlat faoliyatining asosiy yo‘nalishlari nima deb ataladi?",
+    "image": null,
+    "options": {
+      "A": "davlat funksiyalari",
+      "B": "davlat belgilari",
+      "C": "davlat shakllari",
+      "D": "davlat prinsiplari"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: davlat funksiyalari",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226318-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Fuqarolik huquqi",
+    "question": "Qaysi protsessual huquq sohasida xo‘jaliklararo mulkiy nizolarni hal etish nazarda tutilgan?",
+    "image": null,
+    "options": {
+      "A": "Ekologik-protsessual",
+      "B": "Fuqarolik-protsessual",
+      "C": "Jinoyat-protsessual",
+      "D": "Iqtisodiy protsessual"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Iqtisodiy protsessual",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226319-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "Quyidagilardan qaysi biri O‘zbekiston Respublikasi Konstitutsiyasiga muvofiq qonunchilik tashabbusi huquqiga ega EMAS?",
+    "image": null,
+    "options": {
+      "A": "Konstitutsiyaviy sud",
+      "B": "Vazirlar Mahkamasi",
+      "C": "O‘zbekiston Respublikasi Bosh prokurori",
+      "D": "Adliya vaziri"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Adliya vaziri",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226322-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "Quyidagi belgilar davlat tuzilishining qanday shaklini tasvirlaydi? Muayyan maqsad yo'lida ixtiyoriy birlashish; yagona hududning yo'qligi; ittifoq organlari vakolatining cheklanganligi; a'zo davlatlarning suverenitetini to'liq saqlab qolishi.",
+    "image": null,
+    "options": {
+      "A": "federativ",
+      "B": "respublika",
+      "C": "konfederativ",
+      "D": "monarxiya"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: konfederativ",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226323-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "Federativ davlatga to‘g‘ri berilgan ta’rifni toping.",
+    "image": null,
+    "options": {
+      "A": "muayyan maqsadlarga erishish (mamlakatlarning birgalikdagi mudofaasi, bojxona ishlarini, tashqi savdo aloqalarini tashkillashtirish va hokazo) uchun birlashgan suveren davlatlar muvaqqat ittifoqi;",
+      "B": "yagona partiyaning hukmronligi, huquq va erkinliklarning poymol etilishi kabi salbiy xususiyatga ega bo‘lgan tartibot;",
+      "C": "bir necha subyektlar respublikalar, shtatlar va h.k. birlashmasini o‘zida ifoda etuvchi ittifoqdosh davlat;",
+      "D": "yagona davlat bo‘lib, uning alohida ma’muriy-hududiy birliklari bir xildagi huquqlarga ega, butun davlat hududida yagona konstitutsiya, yagona hukumat va yagona qonun hujjatlari amal qiladi;"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: bir necha subyektlar respublikalar, shtatlar va h.k. birlashmasini o‘zida ifoda etuvchi ittifoqdosh davlat;",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226324-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Fuqarolik huquqi",
+    "question": "Ma’lumki, 16 yoshga to‘lgan voyaga yetmagan shaxs qonunda ko‘rsatilgan shartlar asosida ishlayotgan yoki tadbirkorlik faoliyati bilan shug‘ullanayotgan bo‘lsa, u sud qarori bilan to‘la muomalaga layoqatli deb e’lon qilinishi mumkin. Ushbu fuqaroviy huquq nima deb yuritiladi?",
+    "image": null,
+    "options": {
+      "A": "amnissiya",
+      "B": "emansipatsiya",
+      "C": "adjuster",
+      "D": "embrissiya"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: emansipatsiya",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226327-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "«Parlament» so'zining lug'aviy ma'nosini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "“so‘zlamoq”",
+      "B": "“so‘z boshi”",
+      "C": "\"shaxsning manfaatlari vakili\"",
+      "D": "“oldinda o‘tiruvchi”"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: “so‘zlamoq”",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226329-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Konstitutsiya asoslari",
+    "question": "Konstitutsiyaviy huquqning asosiy manbai qaysi javobda berilgan ?",
+    "image": null,
+    "options": {
+      "A": "konstitutsiya",
+      "B": "fuqarolik huquqi",
+      "C": "oila huquqi",
+      "D": "ma’muriy huquq"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: konstitutsiya",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226330-s7",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Fuqarolik huquqi",
+    "question": "Ishonchnoma ko‘pi bilan nechi yil muddatga berilishi mumkin ?",
+    "image": null,
+    "options": {
+      "A": "o‘n yil",
+      "B": "besh yil",
+      "C": "to‘rt yil",
+      "D": "uch yil"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: uch yil",
+    "session": 7,
+    "difficulty": "medium"
   }
 ]
