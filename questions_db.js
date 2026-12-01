@@ -37290,5 +37290,725 @@ window.QUESTIONS_DB = [
     "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: применение",
     "session": 6,
     "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-m7-1-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Samarali baholashning asosiy tamoyillari qaysi qatorda to'g'ri ko'rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Qat'iylik, yodlash, takrorlash va nazorat",
+      "B": "Ommaviylik, raqobat, reyting va mukofot",
+      "C": "Validlik, ishonchlilik, adolatlilik va shaffoflik",
+      "D": "Tezkorlik, jazolash, taqqoslash va yashirinlik"
+    },
+    "answer": "C",
+    "explanation": "Baholashning asosiy tamoyillari: validlik, ishonchlilik, adolatlilik, shaffoflik.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-m7-2-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash topshirig'i aynan o'lchanishi kerak bo'lgan kompetensiyani o'lchasa, bu baholashning qaysi tamoyiliga mos keladi?",
+    "image": null,
+    "options": {
+      "A": "Ishonchlilik",
+      "B": "Shaffoflik",
+      "C": "Qat'iylik",
+      "D": "Validlik"
+    },
+    "answer": "D",
+    "explanation": "Validlik – baholash vositasi o'lchanishi lozim bo'lgan natijani aniq o'lchashi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-m7-3-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Bir xil ishni turli o'qituvchilar tekshirganda ham deyarli bir xil natija chiqishi baholashning qaysi tamoyilini ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "Tezkorlik",
+      "B": "Shaffoflik",
+      "C": "Validlik",
+      "D": "Ishonchlilik"
+    },
+    "answer": "D",
+    "explanation": "Ishonchlilik – natijalarning barqaror va takrorlanuvchan bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-m7-4-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash mezonlari va ball berish tartibining topshiriq boshlanmasdan oldin o'quvchilarga ma'lum qilinishi qaysi tamoyilga tegishli?",
+    "image": null,
+    "options": {
+      "A": "Taqqoslash",
+      "B": "Shaffoflik",
+      "C": "Validlik",
+      "D": "Ishonchlilik"
+    },
+    "answer": "B",
+    "explanation": "Shaffoflik – mezonlar o'quvchiga oldindan ochiq bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-m7-5-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Quyidagilardan qaysi biri o'quvchi rivojlanishiga qaratilgan samarali fikr-mulohazaga (feedback) xos?",
+    "image": null,
+    "options": {
+      "A": "Xatolarni sinf oldida muhokama qilish",
+      "B": "Faqat umumiy baho qo'yish bilan cheklanishi",
+      "C": "Aniq, o'z vaqtida berilgan va o'quvchini keyingi qadamga yo'naltiruvchi bo'lishi",
+      "D": "Natijani eng so'nggi imtihondan keyin aytish"
+    },
+    "answer": "C",
+    "explanation": "Samarali feedback aniq, o'z vaqtida va yo'naltiruvchi bo'ladi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-d7-1-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (5-11-sinf Ona tili)",
+    "question": "Qaysi qatorda tovush ortishi hodisasi yozuvda aks etgan so'zlar berilgan? (5-sinf Ona tili)",
+    "image": null,
+    "options": {
+      "A": "kitob, daftar, qalam",
+      "B": "bunga, shundan, mavzuying",
+      "C": "orzum, material, tabiat",
+      "D": "ko'ngli, o'rni, burni"
+    },
+    "answer": "B",
+    "explanation": "Bu, shu + -ga, -dan → bunga, shundan (n ortadi), mavzu + -ing → mavzuying (y ortadi). Orzum, material, tabiat kabilarda y faqat talaffuzda aytiladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d7-2-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (5-11-sinf Ona tili)",
+    "question": "5-sinf darsligiga ko'ra, orzu, insho kabi so'zlarga egalik qo'shimchasi qo'shilganda qanday holat kuzatiladi?",
+    "image": null,
+    "options": {
+      "A": "y tovushi talaffuzda qo'shib aytiladi, ammo yozilmaydi",
+      "B": "y tovushi yozuvda ham aks etadi (orzuyim)",
+      "C": "n tovushi qo'shiladi",
+      "D": "so'z oxiridagi unli tushib qoladi"
+    },
+    "answer": "A",
+    "explanation": "Orzuyim emas, orzum deb yoziladi; y faqat talaffuzda aytiladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d7-3-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (5-11-sinf Ona tili)",
+    "question": "Quyidagi qo'shimchalardan qaysi qatorning barchasi so'z yasovchi qo'shimchalardir? (6-sinf Ona tili)",
+    "image": null,
+    "options": {
+      "A": "-lar, -imiz, -ga, -ni",
+      "B": "-bon, -lar, -soz, -ga",
+      "C": "-ib, -guncha, -ga, -lar",
+      "D": "-bon, -shunos, -soz, -paz"
+    },
+    "answer": "D",
+    "explanation": "-bon, -shunos, -soz, -paz yangi ma'noli so'z yasaydi; -lar, -imiz, -ga, -ni shakl yasovchi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d7-4-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (5-11-sinf Ona tili)",
+    "question": "-zor, -iston, -li qo'shimchalari yordamida olcha, o'zbek, iroda asoslaridan hosil bo'lgan so'zlar qaysi qatorda to'g'ri berilgan?",
+    "image": null,
+    "options": {
+      "A": "olchazor, O'zbekiston, irodali",
+      "B": "olchaiston, o'zbekli, irodazor",
+      "C": "olchazor, O'zbekli, irodaiston",
+      "D": "olchali, O'zbekzor, irodaiston"
+    },
+    "answer": "A",
+    "explanation": "olcha+zor, o'zbek+iston, iroda+li.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d7-5-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (5-11-sinf Ona tili)",
+    "question": "'Hech kim', 'hech nima' olmoshlari ma'no turiga ko'ra qaysi guruhga kiradi? (7-sinf Ona tili)",
+    "image": null,
+    "options": {
+      "A": "O'zlik olmoshlari",
+      "B": "Ko'rsatish olmoshlari",
+      "C": "So'roq olmoshlari",
+      "D": "Bo'lishsizlik olmoshlari"
+    },
+    "answer": "D",
+    "explanation": "Hech kim, hech nima – bo'lishsizlik olmoshlari.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d7-6-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (5-11-sinf Ona tili)",
+    "question": "'Men fikrimni jamlab, hikoyamni boshladim' gapidagi 'Men' so'zi qaysi turdagi olmosh?",
+    "image": null,
+    "options": {
+      "A": "O'zlik olmoshi",
+      "B": "Kishilik olmoshi",
+      "C": "Belgilash olmoshi",
+      "D": "Gumon olmoshi"
+    },
+    "answer": "B",
+    "explanation": "Men – I shaxs birlik kishilik olmoshi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d7-7-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (5-11-sinf Ona tili)",
+    "question": "Sinov inshosining ta'limiy (joriy) inshodan asosiy farqi nimada? (8-sinf Ona tili)",
+    "image": null,
+    "options": {
+      "A": "Uyda yoziladi va manbalardan foydalanish shart",
+      "B": "Hajmi har doim bir sahifadan oshmaydi",
+      "C": "Faqat she'riy shaklda yoziladi",
+      "D": "Sinfda o'qituvchi nazorati ostida yoziladi va manbalardan izlanishga ruxsat berilmaydi"
+    },
+    "answer": "D",
+    "explanation": "Sinov inshosida manbalardan foydalanish mumkin emas, u nazorat ostida yoziladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d7-8-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (5-11-sinf Ona tili)",
+    "question": "Sinov insholari odatda qachon olinadi?",
+    "image": null,
+    "options": {
+      "A": "Yangi mavzu boshlanishida",
+      "B": "Har bir darsdan oldin",
+      "C": "Chorak yoki o'quv yili oxirida",
+      "D": "Faqat yozgi ta'tilda"
+    },
+    "answer": "C",
+    "explanation": "Sinov insholari chorak yoki o'quv yili oxirida olinadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d7-9-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (5-11-sinf Ona tili)",
+    "question": "Ilmiy inshoga xos xususiyat qaysi javobda to'g'ri ko'rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Bo'yoqdorlik va ta'sirchanlik asosiy o'rin tutadi",
+      "B": "Muallif xulosa chiqarmaydi",
+      "C": "Ko'chma ma'noli so'z va maqollar ko'p qo'llanadi",
+      "D": "Terminlar va ilmiy dalillardan keng foydalaniladi, tasviriy vositalar deyarli ishlatilmaydi"
+    },
+    "answer": "D",
+    "explanation": "Ilmiy insho tili bo'yoqdorlikdan xoli, aniq va lo'nda.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d7-10-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (5-11-sinf Ona tili)",
+    "question": "Quyidagi gaplardan qaysi birida qo'shma gap qismlari zidlov bog'lovchisi yordamida bog'langan? (9-sinf Ona tili)",
+    "image": null,
+    "options": {
+      "A": "Kechqurun otam keldi va unga voqeani aytib berdim.",
+      "B": "Bu sohaning ustasi o'z so'zini aytar, lekin biz o'ylagan imorat shu shaklda bo'ladi.",
+      "C": "Nuri goh sevinib xayollarga botadi, goh vujudini titroq bosadi.",
+      "D": "Na turmushida halovat bor, na yemishida rohat bor."
+    },
+    "answer": "B",
+    "explanation": "Lekin – zidlov bog'lovchisi; goh..goh – ayiruv, va – biriktiruv, na..na – inkor.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d7-11-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (5-11-sinf Ona tili)",
+    "question": "'Shuni bilingki, kengga keng, torga tor dunyo' ergashgan qo'shma gapining ma'nodosh sodda gap shakli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Dunyoning kengga keng, torga torligini bilib oling.",
+      "B": "Kengga keng dunyo, torga tor dunyoni bilmang.",
+      "C": "Shuni bilgan dunyo kenglikka intiladi.",
+      "D": "Dunyo keng ham tor ham bo'lsin."
+    },
+    "answer": "A",
+    "explanation": "Ergash gap bosh gapdagi ko'rsatish olmoshi o'rniga qo'yilib, sodda gapga aylantiriladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d7-12-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (5-11-sinf Ona tili)",
+    "question": "Hissiy va mantiqiy bilish natijalari to'g'ri ko'rsatilgan qatorni toping. (10-sinf Ona tili)",
+    "image": null,
+    "options": {
+      "A": "Hissiy bilishdan tushuncha, mantiqiy bilishdan tasavvur hosil bo'ladi",
+      "B": "Hissiy bilishdan tasavvur, mantiqiy bilishdan bilim va tushuncha hosil bo'ladi",
+      "C": "Ikkalasidan ham faqat tasavvur hosil bo'ladi",
+      "D": "Ikkalasi ham faqat bilim hosil qiladi"
+    },
+    "answer": "B",
+    "explanation": "Hissiy bilish → tasavvur; mantiqiy bilish → bilim va tushuncha.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d7-13-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (5-11-sinf Ona tili)",
+    "question": "Shayx Azizuddin Nasafiyning 'Komil inson' kitobiga ko'ra odamiylik alomati bo'lgan to'rt sifat qaysi? (5-sinf Ona tili)",
+    "image": null,
+    "options": {
+      "A": "Jasorat, sabr, tejamkorlik va tezkorlik",
+      "B": "Boylik, kuch, mansab va shuhrat",
+      "C": "Ilm, hunar, savdo va dehqonchilik",
+      "D": "Yaxshi so'z, yaxshi ish, yaxshi xulq va ma'rifat"
+    },
+    "answer": "D",
+    "explanation": "Nasafiyga ko'ra odamiylik alomati: yaxshi so'z, yaxshi ish, yaxshi xulq va ma'rifat.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d7-14-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (5-11-sinf Ona tili)",
+    "question": "Hikmatli so'zlar va ularning mualliflari to'g'ri juftlangan qatorni toping. (5-sinf Ona tili)",
+    "image": null,
+    "options": {
+      "A": "'Aql yomonlikka qaratilsa, inson razil bo'lib qoladi' – Abdurauf Fitrat",
+      "B": "'Tabiat kimga aql bersa, ezgu ishlar qiladi' – Abu Ali ibn Sino",
+      "C": "'Insonning eng sharafli darajasi uning aqlidir' – Abu Nasr Forobiy",
+      "D": "'Aql tarozisida tortib ko'rilmagan har qanday bilim asossizdir' – Abu Ali ibn Sino"
+    },
+    "answer": "D",
+    "explanation": "Ibn Sino – aql tarozisi; Fitrat – inson sharafi aqlda; Forobiy – aql yomonlikka qaratilsa; Yusuf Xos Hojib – tabiat aql bersa.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d7-15-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (5-11-sinf Ona tili)",
+    "question": "6-sinf darsligiga ko'ra, asosga qo'shilib yangi ma'no hosil qiluvchi qo'shimchalar nima deyiladi?",
+    "image": null,
+    "options": {
+      "A": "So'z yasovchi qo'shimchalar",
+      "B": "Kelishik qo'shimchalari",
+      "C": "Egalik qo'shimchalari",
+      "D": "Shakl yasovchi qo'shimchalar"
+    },
+    "answer": "A",
+    "explanation": "Asosga qo'shilib yangi ma'no hosil qiluvchi qo'shimchalar so'z yasovchi deyiladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-ona-399-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Morfologiya: ot, sifat, son, olmosh",
+    "question": "Qaysi so‘z turkumi narsa va buyumlarning nomini bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Ot",
+      "B": "Fe'l",
+      "C": "Sifat",
+      "D": "Son"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Ot",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-400-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Sintaksis: so'z birikmasi va sodda gap",
+    "question": "Gapning egasi qaysi so‘roqqa javob bo‘ladi?",
+    "image": null,
+    "options": {
+      "A": "Kim? Nima?",
+      "B": "Qayerda?",
+      "C": "Qanday? Qanaqa?",
+      "D": "Kimni? Nimani?"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Kim? Nima?",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-401-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Grafika va orfografiya (imlo qoidalari)",
+    "question": "Qaysi so‘zda imlo xatosi bor?",
+    "image": null,
+    "options": {
+      "A": "Hosil",
+      "B": "Tadbirkor",
+      "C": "Vatanparvar",
+      "D": "Tanafus"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Tanafus",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-402-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "Jarangli undoshlarni toping.",
+    "image": null,
+    "options": {
+      "A": "x, q, f",
+      "B": "s, h, sh",
+      "C": "b, d, g",
+      "D": "p, t, k"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: b, d, g",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-403-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Gap bo'laklari va punktuatsiya (tinish belgilari)",
+    "question": "Kelishiklar nechta?",
+    "image": null,
+    "options": {
+      "A": "7 ta",
+      "B": "4 ta",
+      "C": "5 ta",
+      "D": "6 ta"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 6 ta",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-404-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Morfologiya: ot, sifat, son, olmosh",
+    "question": "'Kitobni' so‘zi qaysi kelishikda?",
+    "image": null,
+    "options": {
+      "A": "Tushum kelishigi",
+      "B": "Qaratqich kelishigi",
+      "C": "O‘rin-payt kelishigi",
+      "D": "Bosh kelishik"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Tushum kelishigi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-405-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Morfologiya: ot, sifat, son, olmosh",
+    "question": "Qaysi gapda sifat ishtirok etgan?",
+    "image": null,
+    "options": {
+      "A": "Chiroyli gul ochildi.",
+      "B": "Kitob javonda turibdi.",
+      "C": "Biz maktabga bordik.",
+      "D": "U tez yugurdi."
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Chiroyli gul ochildi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-406-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Morfologiya: fe'l va uning shakllari",
+    "question": "Fe'lning zamonlari nechta?",
+    "image": null,
+    "options": {
+      "A": "4 ta",
+      "B": "5 ta",
+      "C": "2 ta",
+      "D": "3 ta"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 3 ta",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-407-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Morfologiya: fe'l va uning shakllari",
+    "question": "'Men kelmoqchiman' - qaysi zamonda?",
+    "image": null,
+    "options": {
+      "A": "Noma'lum zamon",
+      "B": "Hozirgi zamon",
+      "C": "Kelasi zamon (maqsad)",
+      "D": "O‘tgan zamon"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Kelasi zamon (maqsad)",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-410-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Gap bo'laklari va punktuatsiya (tinish belgilari)",
+    "question": "Qaysi so‘zda tutuq belgisi noto‘g‘ri qo‘yilgan?",
+    "image": null,
+    "options": {
+      "A": "Mo'jiza",
+      "B": "Ta'lim",
+      "C": "She'r",
+      "D": "Ma'no"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Mo'jiza",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-411-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Sintaksis: qo'shma gap",
+    "question": "Qo‘shma gapni toping.",
+    "image": null,
+    "options": {
+      "A": "Men maktabga bordim.",
+      "B": "Bahor keldi, gullar ochildi.",
+      "C": "Salim yaxshi o‘qiydi.",
+      "D": "Qizil va sariq gullar."
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Bahor keldi, gullar ochildi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-412-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Gap bo'laklari va punktuatsiya (tinish belgilari)",
+    "question": "Ega va kesim o‘rtasida qachon tire qo‘yiladi?",
+    "image": null,
+    "options": {
+      "A": "Ega ham, kesim ham ot bo‘lsa",
+      "B": "Ega olmosh bo‘lsa",
+      "C": "Kesim fe'l bo‘lsa",
+      "D": "Hech qachon"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Ega ham, kesim ham ot bo‘lsa",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-413-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "So'z yasalishi va so'z tarkibi",
+    "question": "Qaysi qatorda yasama so‘z bor?",
+    "image": null,
+    "options": {
+      "A": "Gul",
+      "B": "Suv",
+      "C": "Gulzor",
+      "D": "Tog‘"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Gulzor",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-414-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Morfologiya: ot, sifat, son, olmosh",
+    "question": "Mavhum otni toping.",
+    "image": null,
+    "options": {
+      "A": "Daftar",
+      "B": "Tosh",
+      "C": "Qalam",
+      "D": "Baxt"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Baxt",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-415-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Morfologiya: ot, sifat, son, olmosh",
+    "question": "Sifat darajalari nechta?",
+    "image": null,
+    "options": {
+      "A": "5",
+      "B": "2",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 4",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-416-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Morfologiya: ot, sifat, son, olmosh",
+    "question": "'Beshinchi' so‘zi qaysi so‘z turkumiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Tartib son",
+      "B": "Chama son",
+      "C": "Dona son",
+      "D": "Sanoq son"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Tartib son",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-417-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Leksikologiya va frazeologiya",
+    "question": "Undov so‘z qaysi qatorda berilgan?",
+    "image": null,
+    "options": {
+      "A": "Yaxshi bola.",
+      "B": "Oh, qanday go‘zal!",
+      "C": "Men bordim.",
+      "D": "Kitobni o‘qi."
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Oh, qanday go‘zal!",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-418-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Morfologiya: ot, sifat, son, olmosh",
+    "question": "Qaratqich kelishigi qo‘shimchasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "-ni",
+      "B": "-ga",
+      "C": "-da",
+      "D": "-ning"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: -ning",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-434-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Morfologiya: ot, sifat, son, olmosh",
+    "question": "Mustaqil so‘z turkumlari nechta?",
+    "image": null,
+    "options": {
+      "A": "5 ta",
+      "B": "7 ta",
+      "C": "6 ta",
+      "D": "3 ta"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 6 ta",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-438-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Gap bo'laklari va punktuatsiya (tinish belgilari)",
+    "question": "Ko‘chirma gapli qo‘shma gapda qaysi tinish belgisi ishlatiladi?",
+    "image": null,
+    "options": {
+      "A": "Ko‘p nuqta",
+      "B": "Qavs",
+      "C": "Qo‘shtirnoq",
+      "D": "Undov"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Qo‘shtirnoq",
+    "session": 7,
+    "difficulty": "medium"
   }
 ];
