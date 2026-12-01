@@ -688,7 +688,7 @@ function refreshSessionDropdown(subjectVal) {
         opt.selected = true;
       }
     } else {
-      const needQ = is12 ? 40 : 25;
+      const needQ = (is12 && !/nemis|fransuz/i.test(subjectVal)) ? 40 : 25;
       const haveQ = (window.QUESTIONS_DB || []).filter(q => q.subject === subjectVal && Number(q.session) === num).length;
       if (haveQ >= needQ) {
         opt.disabled = false;

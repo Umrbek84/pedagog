@@ -47010,5 +47010,2255 @@ window.QUESTIONS_DB = [
     "explanation": "Ijodiy ish mezonlari oldindan ma'lum bo'lishi kerak.",
     "session": 7,
     "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-m7-1-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Samarali baholashning asosiy tamoyillari qaysi qatorda to'g'ri ko'rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Tezkorlik, jazolash, taqqoslash va yashirinlik",
+      "B": "Ommaviylik, raqobat, reyting va mukofot",
+      "C": "Validlik, ishonchlilik, adolatlilik va shaffoflik",
+      "D": "Qat'iylik, yodlash, takrorlash va nazorat"
+    },
+    "answer": "C",
+    "explanation": "Baholashning asosiy tamoyillari: validlik, ishonchlilik, adolatlilik, shaffoflik.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mus-m7-2-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash topshirig'i aynan o'lchanishi kerak bo'lgan kompetensiyani o'lchasa, bu baholashning qaysi tamoyiliga mos keladi?",
+    "image": null,
+    "options": {
+      "A": "Validlik",
+      "B": "Shaffoflik",
+      "C": "Qat'iylik",
+      "D": "Ishonchlilik"
+    },
+    "answer": "A",
+    "explanation": "Validlik – baholash vositasi o'lchanishi lozim bo'lgan natijani aniq o'lchashi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mus-m7-3-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Bir xil ishni turli o'qituvchilar tekshirganda ham deyarli bir xil natija chiqishi baholashning qaysi tamoyilini ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "Validlik",
+      "B": "Tezkorlik",
+      "C": "Shaffoflik",
+      "D": "Ishonchlilik"
+    },
+    "answer": "D",
+    "explanation": "Ishonchlilik – natijalarning barqaror va takrorlanuvchan bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mus-m7-4-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash mezonlari va ball berish tartibining topshiriq boshlanmasdan oldin o'quvchilarga ma'lum qilinishi qaysi tamoyilga tegishli?",
+    "image": null,
+    "options": {
+      "A": "Ishonchlilik",
+      "B": "Validlik",
+      "C": "Taqqoslash",
+      "D": "Shaffoflik"
+    },
+    "answer": "D",
+    "explanation": "Shaffoflik – mezonlar o'quvchiga oldindan ochiq bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mus-m7-5-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Quyidagilardan qaysi biri o'quvchi rivojlanishiga qaratilgan samarali fikr-mulohazaga (feedback) xos?",
+    "image": null,
+    "options": {
+      "A": "Faqat umumiy baho qo'yish bilan cheklanishi",
+      "B": "Xatolarni sinf oldida muhokama qilish",
+      "C": "Aniq, o'z vaqtida berilgan va o'quvchini keyingi qadamga yo'naltiruvchi bo'lishi",
+      "D": "Natijani eng so'nggi imtihondan keyin aytish"
+    },
+    "answer": "C",
+    "explanation": "Samarali feedback aniq, o'z vaqtida va yo'naltiruvchi bo'ladi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mus-d7-1-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Nota yozuvi qaysi chiziqlar tizimida yoziladi?",
+    "image": null,
+    "options": {
+      "A": "Besh chiziqli notaxatda",
+      "B": "Uch chiziqda",
+      "C": "Ikki chiziqda",
+      "D": "To'rt chiziqli jadvalda"
+    },
+    "answer": "A",
+    "explanation": "Notaxat besh chiziqdan iborat.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-2-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Skripka kaliti (sol kaliti) qaysi notani belgilaydi?",
+    "image": null,
+    "options": {
+      "A": "Re notasini uchinchi chiziqda",
+      "B": "Fa notasini to'rtinchi chiziqda",
+      "C": "Do notasini birinchi chiziqda",
+      "D": "Sol notasini ikkinchi chiziqda"
+    },
+    "answer": "D",
+    "explanation": "Sol kaliti sol notasini 2-chiziqda ko'rsatadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-3-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Oktavada nechta asosiy tovush bor?",
+    "image": null,
+    "options": {
+      "A": "7",
+      "B": "12",
+      "C": "8",
+      "D": "5"
+    },
+    "answer": "A",
+    "explanation": "Do, re, mi, fa, sol, lya, si – 7 ta.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-4-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Musiqada «tempo» nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Tovush balandligini",
+      "B": "Tembrini",
+      "C": "Tovush kuchini",
+      "D": "Asarning ijro tezligini"
+    },
+    "answer": "D",
+    "explanation": "Tempo – ijro tezligi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-5-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Forte» belgisi nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Tez ijro",
+      "B": "Past ijro",
+      "C": "Baland (kuchli) ijro",
+      "D": "Sekin ijro"
+    },
+    "answer": "C",
+    "explanation": "f – forte, kuchli.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-6-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Dutor nechta torli cholg'u?",
+    "image": null,
+    "options": {
+      "A": "4 ta",
+      "B": "3 ta",
+      "C": "2 ta",
+      "D": "6 ta"
+    },
+    "answer": "C",
+    "explanation": "Dutor – ikki torli cholg'u.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-7-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi cholg'u urma cholg'ular guruhiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Tanbur",
+      "B": "Nay",
+      "C": "Doira",
+      "D": "Rubob"
+    },
+    "answer": "C",
+    "explanation": "Doira – urma cholg'u.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-8-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi cholg'u puflama cholg'ularga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Dutor",
+      "B": "Doira",
+      "C": "Chang",
+      "D": "Nay"
+    },
+    "answer": "D",
+    "explanation": "Nay – puflama cholg'u.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-9-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston davlat madhiyasi musiqasining muallifi kim?",
+    "image": null,
+    "options": {
+      "A": "Muhammad Yusuf",
+      "B": "Mutal Burhonov",
+      "C": "Mustafo Bafoyev",
+      "D": "Yunus Rajabiy"
+    },
+    "answer": "B",
+    "explanation": "Madhiya musiqasi – M. Burhonov, so'zlari – A. Oripov.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-10-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Shashmaqom nima?",
+    "image": null,
+    "options": {
+      "A": "Bolalar qo'shiqlari",
+      "B": "Xalq qo'shiqlari turkumi",
+      "C": "Raqs turi",
+      "D": "O'zbek va tojik xalqlarining olti maqomdan iborat klassik musiqa turkumi"
+    },
+    "answer": "D",
+    "explanation": "Shashmaqom – olti maqom.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-11-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Musiqada «ritm» nima?",
+    "image": null,
+    "options": {
+      "A": "Tovushning balandligi",
+      "B": "Ijro tezligi",
+      "C": "Tovush rangi",
+      "D": "Tovushlar davomiyligining tartibli almashinuvi"
+    },
+    "answer": "D",
+    "explanation": "Ritm – cho'zim nisbati.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-12-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Do major gammasida nechta bemol yoki diyez bor?",
+    "image": null,
+    "options": {
+      "A": "1 ta bemol",
+      "B": "2 ta diyez",
+      "C": "1 ta diyez",
+      "D": "Yo'q (belgisiz)"
+    },
+    "answer": "D",
+    "explanation": "Do major – oq tugmalarda, belgisiz.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-13-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Uch ovozdan iborat akkord nima deyiladi?",
+    "image": null,
+    "options": {
+      "A": "Oktava",
+      "B": "Triada",
+      "C": "Duet",
+      "D": "Gamma"
+    },
+    "answer": "B",
+    "explanation": "Triada – uch tovushli akkord.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-14-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xor nima?",
+    "image": null,
+    "options": {
+      "A": "Ko'p ovozli jamoa ijrosi",
+      "B": "Cholg'u asbobi",
+      "C": "Yakka ijro",
+      "D": "Raqs"
+    },
+    "answer": "A",
+    "explanation": "Xor – qo'shiqchilar jamoasi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-15-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hamroh bilan ijro etiladigan yakka qo'shiq nima deyiladi?",
+    "image": null,
+    "options": {
+      "A": "Orkestr",
+      "B": "Solo",
+      "C": "Ansambl",
+      "D": "Xor"
+    },
+    "answer": "B",
+    "explanation": "Solo – yakka ijro.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-16-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Simfonik orkestr tarkibiga qaysi guruh kiradi?",
+    "image": null,
+    "options": {
+      "A": "Faqat doira",
+      "B": "Faqat nay",
+      "C": "Torli-kamonli, puflama va urma cholg'ular",
+      "D": "Faqat dutor"
+    },
+    "answer": "C",
+    "explanation": "Simfonik orkestr turli guruh cholg'ulardan iborat.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-17-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Musiqiy asarning bosh g'oyasini ifodalovchi kuy nima deyiladi?",
+    "image": null,
+    "options": {
+      "A": "Mavzu (leytmotiv)",
+      "B": "Pauza",
+      "C": "Akkord",
+      "D": "Tempo"
+    },
+    "answer": "A",
+    "explanation": "Asosiy kuy – mavzu.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-18-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Pauza nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Tovush to'xtashini (sukut)",
+      "B": "Tovush kuchayishini",
+      "C": "Yuqoriga ko'tarilishni",
+      "D": "Tezlashishni"
+    },
+    "answer": "A",
+    "explanation": "Pauza – sukut belgisi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-19-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'quvchining qo'shiq ijrosini baholashda qaysi mezon musiqa fanining mazmuniga mos?",
+    "image": null,
+    "options": {
+      "A": "Faqat qo'shiq uzunligi",
+      "B": "Faqat ovoz balandligi",
+      "C": "Intonatsiya aniqligi, ritm va ifodalilik",
+      "D": "Faqat tashqi ko'rinish"
+    },
+    "answer": "C",
+    "explanation": "Mezonlar fan mazmuniga (validlik) mos bo'lishi kerak.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d7-20-s7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Alisher Navoiy asarlariga yaratilgan musiqa qaysi janrga mansub bo'lishi mumkin?",
+    "image": null,
+    "options": {
+      "A": "G'azal ijrosi (ashula)",
+      "B": "Faqat marsh",
+      "C": "Faqat opera",
+      "D": "Faqat vals"
+    },
+    "answer": "A",
+    "explanation": "Navoiy g'azallari ashula sifatida ijro etiladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-m7-1-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tabiiy fanlarda tadqiqotchilik jarayonining to'g'ri ketma-ketligi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Faqat nazariyani yodlash",
+      "B": "Xulosa chiqarish, so'ng gipoteza, so'ng muammo aniqlash",
+      "C": "Muammoni aniqlash, savol va gipoteza, tajribani rejalashtirish, ma'lumot to'plash, tahlil va xulosa",
+      "D": "Faqat ma'lumot to'plash, xulosasiz"
+    },
+    "answer": "C",
+    "explanation": "Tadqiqot: muammo → savol/gipoteza → rejalashtirish → kuzatish/o'lchash → tahlil → xulosa.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-iqt-m7-2-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tajribada o'zgaruvchilarni boshqarish nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Barcha omillarni bir vaqtda o'zgartirish",
+      "B": "Faqat tekshirilayotgan omilni o'zgartirib, qolganlarini doimiy saqlash",
+      "C": "O'lchovlarni o'tkazmaslik",
+      "D": "Natijani oldindan belgilab qo'yish"
+    },
+    "answer": "B",
+    "explanation": "Adolatli tajribada bitta omil o'zgartiriladi, boshqalari doimiy saqlanadi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-iqt-m7-3-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Gipoteza nima?",
+    "image": null,
+    "options": {
+      "A": "Tajriba natijasi",
+      "B": "Tasodifiy fikr",
+      "C": "Isbotlangan qonun",
+      "D": "Tajriba orqali tekshiriladigan ilmiy taxmin"
+    },
+    "answer": "D",
+    "explanation": "Gipoteza – tekshiriladigan ilmiy taxmin.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-iqt-m7-4-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "PISA va TIMSS mezonlari asosida tadqiqotchilik ko'nikmalarini rivojlantirishda o'qituvchi nimaga e'tibor qaratadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat tayyor javobni ko'chirishga",
+      "B": "Faqat ta'rifni yodlashga",
+      "C": "Faqat test ballariga",
+      "D": "Dalillarga asoslangan ilmiy xulosa chiqarish ko'nikmasiga"
+    },
+    "answer": "D",
+    "explanation": "Dalillarga asoslangan xulosa chiqarish tadqiqotchilikning asosi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-iqt-m7-5-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tadqiqot natijalarini baholashda qaysi yondashuv to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Natijani gipotezaga moslab o'zgartirish",
+      "B": "Ma'lumotlarni tahlil qilib, xulosaning dalillarga mosligini tekshirish",
+      "C": "Faqat birinchi o'lchovga ishonish",
+      "D": "Kutilmagan natijani tashlab yuborish"
+    },
+    "answer": "B",
+    "explanation": "Xulosa to'plangan ma'lumotlarga mos bo'lishi kerak.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-iqt-d7-1-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Talab qonuniga ko'ra narx oshganda talab qanday o'zgaradi (boshqa omillar o'zgarmasa)?",
+    "image": null,
+    "options": {
+      "A": "Kamayadi",
+      "B": "Ikki baravar oshadi",
+      "C": "Oshadi",
+      "D": "O'zgarmaydi"
+    },
+    "answer": "A",
+    "explanation": "Narx va talab teskari bog'liq.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-2-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Taklif qonuniga ko'ra narx oshganda taklif qanday o'zgaradi?",
+    "image": null,
+    "options": {
+      "A": "Nolga teng bo'ladi",
+      "B": "Oshadi",
+      "C": "Kamayadi",
+      "D": "O'zgarmaydi"
+    },
+    "answer": "B",
+    "explanation": "Narx va taklif to'g'ri bog'liq.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-3-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bozor muvozanati qachon yuzaga keladi?",
+    "image": null,
+    "options": {
+      "A": "Narx nolga teng bo'lganda",
+      "B": "Talab va taklif miqdori teng bo'lganda",
+      "C": "Taklif talabdan ko'p bo'lganda",
+      "D": "Talab taklifdan ko'p bo'lganda"
+    },
+    "answer": "B",
+    "explanation": "Muvozanat narxda talab = taklif.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-4-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Inflyatsiya nima?",
+    "image": null,
+    "options": {
+      "A": "Ishlab chiqarish to'xtashi",
+      "B": "Ish haqi kamayishi",
+      "C": "Narxlarning umumiy darajasi oshishi",
+      "D": "Narxlar tushishi"
+    },
+    "answer": "C",
+    "explanation": "Inflyatsiya – pul qadrsizlanishi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-5-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "YaIM (yalpi ichki mahsulot) nimani ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "Aholi daromadini",
+      "B": "Mamlakat hududida bir yilda ishlab chiqarilgan tovar va xizmatlar umumiy qiymatini",
+      "C": "Faqat eksport hajmini",
+      "D": "Faqat davlat byudjetini"
+    },
+    "answer": "B",
+    "explanation": "YaIM – ishlab chiqarilgan yakuniy mahsulot qiymati.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-6-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Byudjet daromadlarining asosiy manbai nima?",
+    "image": null,
+    "options": {
+      "A": "Ijara",
+      "B": "Sovg'alar",
+      "C": "Lotereya",
+      "D": "Soliqlar"
+    },
+    "answer": "D",
+    "explanation": "Davlat byudjeti asosan soliqlardan shakllanadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-7-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ishlab chiqarish omillariga qaysi biri kiradi?",
+    "image": null,
+    "options": {
+      "A": "Faqat mehnat",
+      "B": "Faqat pul",
+      "C": "Faqat texnika",
+      "D": "Yer, mehnat, kapital, tadbirkorlik qobiliyati"
+    },
+    "answer": "D",
+    "explanation": "To'rt omil.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-8-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Muqobil xarajat (alternativ qiymat) nima?",
+    "image": null,
+    "options": {
+      "A": "Foyda",
+      "B": "Soliq miqdori",
+      "C": "Haqiqiy to'langan narx",
+      "D": "Tanlangan variant uchun voz kechilgan eng yaxshi muqobilning qiymati"
+    },
+    "answer": "D",
+    "explanation": "Tanlov – voz kechishni anglatadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-9-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Oila byudjeti taqchilligi (defitsit) qachon yuzaga keladi?",
+    "image": null,
+    "options": {
+      "A": "Jamg'arma bo'lganda",
+      "B": "Daromad xarajatdan ko'p bo'lganda",
+      "C": "Xarajatlar daromaddan ko'p bo'lganda",
+      "D": "Daromad xarajatga teng bo'lganda"
+    },
+    "answer": "C",
+    "explanation": "Defitsit – xarajat > daromad.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-10-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Foiz (kredit foizi) nima?",
+    "image": null,
+    "options": {
+      "A": "Narx chegirmasi",
+      "B": "Soliq",
+      "C": "Ish haqi",
+      "D": "Qarz olingan pul uchun to'lanadigan haq"
+    },
+    "answer": "D",
+    "explanation": "Foiz – kredit narxi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-11-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi mulk shakli davlatga tegishli?",
+    "image": null,
+    "options": {
+      "A": "Xususiy mulk",
+      "B": "Jamoa mulki",
+      "C": "Davlat mulki",
+      "D": "Shaxsiy mulk"
+    },
+    "answer": "C",
+    "explanation": "Davlat mulki – umumxalq mulki.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-12-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Monopoliya nima?",
+    "image": null,
+    "options": {
+      "A": "Faqat xaridorlar",
+      "B": "Ko'p sotuvchilar raqobati",
+      "C": "Davlat nazorati yo'qligi",
+      "D": "Bozorda bitta sotuvchining hukmronligi"
+    },
+    "answer": "D",
+    "explanation": "Monopoliya – yagona sotuvchi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-13-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Pul funksiyalaridan biri qaysi?",
+    "image": null,
+    "options": {
+      "A": "Soliq to'lash",
+      "B": "Qiymat o'lchovi",
+      "C": "Ishlab chiqarish",
+      "D": "Reklama"
+    },
+    "answer": "B",
+    "explanation": "Pul: qiymat o'lchovi, ayirboshlash vositasi, jamg'arma vositasi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-14-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ish haqi nimaning evaziga to'lanadi?",
+    "image": null,
+    "options": {
+      "A": "Mehnat evaziga",
+      "B": "Kapital evaziga",
+      "C": "Soliq evaziga",
+      "D": "Yer evaziga"
+    },
+    "answer": "A",
+    "explanation": "Ish haqi – mehnat narxi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-15-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Eksport nima?",
+    "image": null,
+    "options": {
+      "A": "Tovarlarni xorijga sotish",
+      "B": "Ichki savdo",
+      "C": "Soliq turi",
+      "D": "Tovarlarni xorijdan sotib olish"
+    },
+    "answer": "A",
+    "explanation": "Eksport – chet elga sotish.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-16-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Soliqlarning asosiy funksiyasi nima?",
+    "image": null,
+    "options": {
+      "A": "Aholini jazolash",
+      "B": "Narxlarni oshirish",
+      "C": "Savdoni cheklash",
+      "D": "Davlat xarajatlarini moliyalashtirish"
+    },
+    "answer": "D",
+    "explanation": "Fiskal funksiya.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-17-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Iqtisodiy tadqiqotda ma'lumotlarni yig'ish usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Faqat o'ylab topish",
+      "B": "Faqat taxmin",
+      "C": "So'rovnoma va statistik ma'lumotlar tahlili",
+      "D": "Faqat gumon"
+    },
+    "answer": "C",
+    "explanation": "Tadqiqot dalillarga tayanadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-18-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Grafikdagi talab egri chizig'i qanday yo'nalishga ega?",
+    "image": null,
+    "options": {
+      "A": "Yuqoridan pastga (pasayuvchi)",
+      "B": "Vertikal",
+      "C": "Pastdan yuqoriga",
+      "D": "Gorizontal"
+    },
+    "answer": "A",
+    "explanation": "Narx oshsa talab kamayadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-19-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Foyda qanday hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Daromad plus xarajat",
+      "B": "Xarajat minus soliq",
+      "C": "Narx ko'paytirilgan miqdorga",
+      "D": "Daromad minus xarajat"
+    },
+    "answer": "D",
+    "explanation": "Foyda = daromad – xarajat.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d7-20-s7",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Iqtisodiy savodxonlikning amaliy ahamiyati nimada?",
+    "image": null,
+    "options": {
+      "A": "Hech qanday ahamiyati yo'q",
+      "B": "Faqat davlat boshqaruvida",
+      "C": "Daromad va xarajatlarni oqilona rejalashtirishda",
+      "D": "Faqat bank ishida"
+    },
+    "answer": "C",
+    "explanation": "Moliyaviy qarorlar uchun zarur.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-m7-1-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tabiiy fanlarda tadqiqotchilik jarayonining to'g'ri ketma-ketligi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Xulosa chiqarish, so'ng gipoteza, so'ng muammo aniqlash",
+      "B": "Faqat ma'lumot to'plash, xulosasiz",
+      "C": "Faqat nazariyani yodlash",
+      "D": "Muammoni aniqlash, savol va gipoteza, tajribani rejalashtirish, ma'lumot to'plash, tahlil va xulosa"
+    },
+    "answer": "D",
+    "explanation": "Tadqiqot: muammo → savol/gipoteza → rejalashtirish → kuzatish/o'lchash → tahlil → xulosa.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tad-m7-2-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tajribada o'zgaruvchilarni boshqarish nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat tekshirilayotgan omilni o'zgartirib, qolganlarini doimiy saqlash",
+      "B": "O'lchovlarni o'tkazmaslik",
+      "C": "Barcha omillarni bir vaqtda o'zgartirish",
+      "D": "Natijani oldindan belgilab qo'yish"
+    },
+    "answer": "A",
+    "explanation": "Adolatli tajribada bitta omil o'zgartiriladi, boshqalari doimiy saqlanadi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tad-m7-3-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Gipoteza nima?",
+    "image": null,
+    "options": {
+      "A": "Tasodifiy fikr",
+      "B": "Tajriba orqali tekshiriladigan ilmiy taxmin",
+      "C": "Tajriba natijasi",
+      "D": "Isbotlangan qonun"
+    },
+    "answer": "B",
+    "explanation": "Gipoteza – tekshiriladigan ilmiy taxmin.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tad-m7-4-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "PISA va TIMSS mezonlari asosida tadqiqotchilik ko'nikmalarini rivojlantirishda o'qituvchi nimaga e'tibor qaratadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat tayyor javobni ko'chirishga",
+      "B": "Faqat test ballariga",
+      "C": "Dalillarga asoslangan ilmiy xulosa chiqarish ko'nikmasiga",
+      "D": "Faqat ta'rifni yodlashga"
+    },
+    "answer": "C",
+    "explanation": "Dalillarga asoslangan xulosa chiqarish tadqiqotchilikning asosi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tad-m7-5-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tadqiqot natijalarini baholashda qaysi yondashuv to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Ma'lumotlarni tahlil qilib, xulosaning dalillarga mosligini tekshirish",
+      "B": "Natijani gipotezaga moslab o'zgartirish",
+      "C": "Kutilmagan natijani tashlab yuborish",
+      "D": "Faqat birinchi o'lchovga ishonish"
+    },
+    "answer": "A",
+    "explanation": "Xulosa to'plangan ma'lumotlarga mos bo'lishi kerak.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tad-d7-1-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Biznes-reja nimani o'z ichiga oladi?",
+    "image": null,
+    "options": {
+      "A": "Faqat mahsulot rasmini",
+      "B": "Faqat ish vaqtini",
+      "C": "Maqsad, bozor tahlili, moliyaviy reja va xavflar baholashini",
+      "D": "Faqat narxni"
+    },
+    "answer": "C",
+    "explanation": "Biznes-reja faoliyatning yo'l xaritasi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-2-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "SWOT-tahlil tarkibiga kirmaydigan element qaysi?",
+    "image": null,
+    "options": {
+      "A": "Soliq (Tax)",
+      "B": "Imkoniyatlar (Opportunities)",
+      "C": "Kuchli tomonlar (Strengths)",
+      "D": "Zaif tomonlar (Weaknesses)"
+    },
+    "answer": "A",
+    "explanation": "SWOT: kuchli, zaif tomonlar, imkoniyatlar va xavflar.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-3-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yakka tartibdagi tadbirkor kim?",
+    "image": null,
+    "options": {
+      "A": "Faqat investor",
+      "B": "Davlat korxonasi rahbari",
+      "C": "Yuridik shaxs tashkil etmay faoliyat yurituvchi shaxs",
+      "D": "Faqat xodim"
+    },
+    "answer": "C",
+    "explanation": "YaTT – yuridik shaxs tashkil etilmagan tadbirkorlik shakli.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-4-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mijozni jalb qilish va ushlab qolish nima orqali amalga oshadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat reklama",
+      "B": "Faqat savdo joyi",
+      "C": "Faqat chegirma",
+      "D": "Sifat, xizmat va narx siyosati"
+    },
+    "answer": "D",
+    "explanation": "Sifat va xizmat asosiy omil.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-5-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Marketingning «4P» elementlari qaysilar?",
+    "image": null,
+    "options": {
+      "A": "Ishlab chiqarish, savdo, xizmat, soliq",
+      "B": "Mahsulot, narx, joylashuv (tarqatish), rag'batlantirish",
+      "C": "Pul, mehnat, yer, kapital",
+      "D": "Foyda, xavf, reja, to'lov"
+    },
+    "answer": "B",
+    "explanation": "Product, Price, Place, Promotion.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-6-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xarajatlar doimiy va o'zgaruvchan turlarga bo'linadi. Doimiy xarajatga qaysi biri kiradi?",
+    "image": null,
+    "options": {
+      "A": "Sotish komissiyasi",
+      "B": "Qadoq xarajati",
+      "C": "Xomashyo xarajati",
+      "D": "Ijara haqi"
+    },
+    "answer": "D",
+    "explanation": "Ijara ishlab chiqarish hajmiga bog'liq emas.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-7-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Foyda me'yori (rentabellik) qanday aniqlanadi?",
+    "image": null,
+    "options": {
+      "A": "Foydaning xarajatga yoki daromadga nisbati bilan",
+      "B": "Xodimlar soni bilan",
+      "C": "Faqat narx bilan",
+      "D": "Soliq bilan"
+    },
+    "answer": "A",
+    "explanation": "Rentabellik – foydaning nisbati.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-8-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Biznesni boshlash uchun birinchi navbatda nima qilinadi?",
+    "image": null,
+    "options": {
+      "A": "Omborxona qurish",
+      "B": "Bozor talabini o'rganish",
+      "C": "Xodim yollash",
+      "D": "Reklama berish"
+    },
+    "answer": "B",
+    "explanation": "Talabni o'rganish xavfni kamaytiradi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-9-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Intellektual mulk obyekti qaysi?",
+    "image": null,
+    "options": {
+      "A": "Yer uchastkasi",
+      "B": "Mualliflik huquqi va tovar belgisi",
+      "C": "Binolar",
+      "D": "Avtomobil"
+    },
+    "answer": "B",
+    "explanation": "Intellektual mulk – ijodiy faoliyat natijasi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-10-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Soddalashtirilgan soliq tizimi kimlar uchun mo'ljallangan?",
+    "image": null,
+    "options": {
+      "A": "Faqat davlat tashkilotlari",
+      "B": "Faqat yirik korxonalar",
+      "C": "Faqat chet el kompaniyalari",
+      "D": "Kichik biznes subyektlari"
+    },
+    "answer": "D",
+    "explanation": "Kichik biznes uchun yengillashtirilgan rejim.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-11-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mijozlar fikrini o'rganishning eng samarali usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "So'rovnoma va suhbat",
+      "B": "Reklama",
+      "C": "Narxni oshirish",
+      "D": "Taxmin"
+    },
+    "answer": "A",
+    "explanation": "Fikr-mulohazalar to'g'ridan-to'g'ri olinadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-12-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tadbirkorlik xavfi nima?",
+    "image": null,
+    "options": {
+      "A": "Soliq turi",
+      "B": "Ish vaqti",
+      "C": "Foyda miqdori",
+      "D": "Faoliyat natijasida zarar ko'rish ehtimoli"
+    },
+    "answer": "D",
+    "explanation": "Xavf – kutilmagan salbiy natija ehtimoli.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-13-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Startap nima?",
+    "image": null,
+    "options": {
+      "A": "Bank",
+      "B": "Yangi g'oya asosida tez o'sishga mo'ljallangan yangi kompaniya",
+      "C": "Davlat tashkiloti",
+      "D": "Eski korxona"
+    },
+    "answer": "B",
+    "explanation": "Startap – innovatsion yangi biznes.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-14-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Narx belgilashda qaysi omil hisobga olinadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat raqobatchi narxi",
+      "B": "Faqat xaridor ismi",
+      "C": "Tannarx, raqobat va talab",
+      "D": "Faqat tannarx"
+    },
+    "answer": "C",
+    "explanation": "Narx bir necha omilga bog'liq.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-15-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Moliyaviy hisobotning asosiy turlaridan biri qaysi?",
+    "image": null,
+    "options": {
+      "A": "Xodimlar ro'yxati",
+      "B": "Davomat jurnali",
+      "C": "Foyda va zararlar to'g'risidagi hisobot",
+      "D": "Dars jadvali"
+    },
+    "answer": "C",
+    "explanation": "Foyda va zarar hisoboti moliyaviy natijani ko'rsatadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-16-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mahsulotning raqobatbardoshligi nimaga bog'liq?",
+    "image": null,
+    "options": {
+      "A": "Faqat qadoq rangiga",
+      "B": "Faqat sotuvchiga",
+      "C": "Sifat, narx va noyoblik",
+      "D": "Faqat reklama hajmiga"
+    },
+    "answer": "C",
+    "explanation": "Raqobatbardoshlik – xaridor tanlovi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-17-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Investor kim?",
+    "image": null,
+    "options": {
+      "A": "Xodim",
+      "B": "Soliq inspektori",
+      "C": "Biznesga mablag' kiritib, foyda kutuvchi shaxs",
+      "D": "Mahsulot yetkazib beruvchi"
+    },
+    "answer": "C",
+    "explanation": "Investor kapital kiritadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-18-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tadbirkorlik faoliyatini davlat ro'yxatidan o'tkazish nima uchun zarur?",
+    "image": null,
+    "options": {
+      "A": "Mijoz jalb qilish uchun",
+      "B": "Narxni oshirish uchun",
+      "C": "Soliqdan qochish uchun",
+      "D": "Faoliyatni qonuniy asosda yuritish uchun"
+    },
+    "answer": "D",
+    "explanation": "Ro'yxatdan o'tish – huquqiy asos.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-19-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tadqiqot natijasida bozorda yangi bo'sh o'rin (niche) aniqlansa, tadbirkor nima qiladi?",
+    "image": null,
+    "options": {
+      "A": "Faqat narxni oshiradi",
+      "B": "Ushbu talabga mos mahsulot yoki xizmat g'oyasini sinab ko'radi",
+      "C": "Hech nima qilmaydi",
+      "D": "Faoliyatni to'xtatadi"
+    },
+    "answer": "B",
+    "explanation": "Tadqiqot yangi imkoniyat topishga yordam beradi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d7-20-s7",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mahsulot tannarxi nima?",
+    "image": null,
+    "options": {
+      "A": "Sotuv narxi",
+      "B": "Foyda",
+      "C": "Mahsulotni ishlab chiqarishga ketgan jami xarajat",
+      "D": "Soliq summasi"
+    },
+    "answer": "C",
+    "explanation": "Tannarx – xarajatlar yig'indisi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-m7-1-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Yangi dasturlar va darsliklarni tatbiq etish metodikasi",
+    "question": "Takomillashtirilgan o'quv dasturlarining asosiy yondashuvi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Faqat og'zaki nutq",
+      "B": "Faqat grammatika yodlatish",
+      "C": "Faqat tarjima usuli",
+      "D": "Kompetensiyaviy yondashuv"
+    },
+    "answer": "D",
+    "explanation": "Yangi dasturlar kompetensiyaviy yondashuvga asoslanadi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-nem-m7-2-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Yangi dasturlar va darsliklarni tatbiq etish metodikasi",
+    "question": "Kommunikativ til o'qitishda to'rt asosiy ko'nikma qaysilar?",
+    "image": null,
+    "options": {
+      "A": "Faqat o'qish va yozish",
+      "B": "Yodlash, takrorlash, hisoblash va yozish",
+      "C": "Tinglab tushunish, o'qish, yozish va gapirish",
+      "D": "Faqat grammatika, lug'at, tarjima va diktant"
+    },
+    "answer": "C",
+    "explanation": "Tinglab tushunish, o'qish, yozish va gapirish – to'rt ko'nikma.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-nem-m7-3-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Yangi dasturlar va darsliklarni tatbiq etish metodikasi",
+    "question": "Yangi avlod darsliklarini dars jarayoniga tatbiq etishda o'qituvchi nimani hisobga oladi?",
+    "image": null,
+    "options": {
+      "A": "Faqat mashqlarni ko'chirishni",
+      "B": "O'quv maqsadlari va kutilayotgan natijalarning darslik mazmuni bilan uyg'unligini",
+      "C": "Darslikni butunlay chetga qo'yishni",
+      "D": "Faqat darslik sahifalarini ketma-ket o'qishni"
+    },
+    "answer": "B",
+    "explanation": "Dastur, maqsad va darslik uyg'un bo'lishi kerak.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-nem-m7-4-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Yangi dasturlar va darsliklarni tatbiq etish metodikasi",
+    "question": "Ta'lim jarayonida darsliklar bilan ishlashning innovatsion usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Faqat tarjima qildirish",
+      "B": "Formativ va summativ baholash topshiriqlarini darslik asosida ishlab chiqish",
+      "C": "Darslikni faqat uyga topshiriq uchun berish",
+      "D": "Darslik matnini yodlatish"
+    },
+    "answer": "B",
+    "explanation": "Darslik asosida baholash topshiriqlari ishlab chiqiladi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-nem-m7-5-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Yangi dasturlar va darsliklarni tatbiq etish metodikasi",
+    "question": "Tanqidiy va ijodiy fikrlashni rivojlantirishga xizmat qiluvchi topshiriq qaysi?",
+    "image": null,
+    "options": {
+      "A": "Qoidani yodlash",
+      "B": "Berilgan javobni takrorlash",
+      "C": "Matnni so'zma-so'z ko'chirish",
+      "D": "Muammoli vaziyatni tahlil qilib, o'z fikrini asoslab, original g'oya taklif qilish"
+    },
+    "answer": "D",
+    "explanation": "Tahlil va asoslash tanqidiy-ijodiy fikrlashni rivojlantiradi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-nem-d7-1-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Wie lautet der Artikel von «Mädchen»?",
+    "image": null,
+    "options": {
+      "A": "die",
+      "B": "das",
+      "C": "den",
+      "D": "der"
+    },
+    "answer": "B",
+    "explanation": "Mädchen – o'rta jins: das Mädchen.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-2-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Welche Form ist richtig? Ich ___ jeden Tag Deutsch.",
+    "image": null,
+    "options": {
+      "A": "lernst",
+      "B": "lernt",
+      "C": "lerne",
+      "D": "lernen"
+    },
+    "answer": "C",
+    "explanation": "ich + -e: ich lerne.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-3-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Er ___ nach Berlin gefahren.",
+    "image": null,
+    "options": {
+      "A": "ist",
+      "B": "wird",
+      "C": "war hat",
+      "D": "hat"
+    },
+    "answer": "A",
+    "explanation": "fahren bilan Perfekt «sein» yordamchi fe'li.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-4-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Was ist die richtige Wortstellung?",
+    "image": null,
+    "options": {
+      "A": "Ich heute gehe ins Kino.",
+      "B": "Heute gehe ich ins Kino.",
+      "C": "Gehe heute ich ins Kino.",
+      "D": "Heute ich gehe ins Kino."
+    },
+    "answer": "B",
+    "explanation": "Fe'l gapda ikkinchi o'rinda turadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-5-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Welcher Kasus steht nach der Präposition «mit»?",
+    "image": null,
+    "options": {
+      "A": "Akkusativ",
+      "B": "Genitiv",
+      "C": "Dativ",
+      "D": "Nominativ"
+    },
+    "answer": "C",
+    "explanation": "mit + Dativ.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-6-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Ich habe Hunger.» bedeutet auf Usbekisch:",
+    "image": null,
+    "options": {
+      "A": "Men xursandman.",
+      "B": "Men charchadim.",
+      "C": "Men ochman.",
+      "D": "Men kasalman."
+    },
+    "answer": "C",
+    "explanation": "Hunger – ochlik.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-7-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Wie heißt die Mehrzahl von «das Buch»?",
+    "image": null,
+    "options": {
+      "A": "die Bücher",
+      "B": "die Buchs",
+      "C": "die Büche",
+      "D": "die Buchen"
+    },
+    "answer": "A",
+    "explanation": "Buch – Bücher.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-8-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Welches Wort ist ein Verb?",
+    "image": null,
+    "options": {
+      "A": "schnell",
+      "B": "schreiben",
+      "C": "Tisch",
+      "D": "schön"
+    },
+    "answer": "B",
+    "explanation": "schreiben – fe'l.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-9-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Ich sehe ___ Mann.",
+    "image": null,
+    "options": {
+      "A": "dem",
+      "B": "den",
+      "C": "des",
+      "D": "der"
+    },
+    "answer": "B",
+    "explanation": "sehen + Akkusativ: den Mann.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-10-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Wie sagt man «Soat nechchi?» auf Deutsch?",
+    "image": null,
+    "options": {
+      "A": "Wie heißt du?",
+      "B": "Wo wohnst du?",
+      "C": "Was machst du?",
+      "D": "Wie spät ist es?"
+    },
+    "answer": "D",
+    "explanation": "Wie spät ist es? – soat necha.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-11-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Welcher Satz ist im Präteritum?",
+    "image": null,
+    "options": {
+      "A": "Er geht nach Hause.",
+      "B": "Er ging nach Hause.",
+      "C": "Er wird nach Hause gehen.",
+      "D": "Er ist nach Hause gegangen."
+    },
+    "answer": "B",
+    "explanation": "gehen – ging (Präteritum).",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-12-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Das Gegenteil von «groß» ist:",
+    "image": null,
+    "options": {
+      "A": "schwer",
+      "B": "schnell",
+      "C": "alt",
+      "D": "klein"
+    },
+    "answer": "D",
+    "explanation": "groß ↔ klein.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-13-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Welche Konjunktion leitet einen Nebensatz ein?",
+    "image": null,
+    "options": {
+      "A": "oder",
+      "B": "aber",
+      "C": "und",
+      "D": "weil"
+    },
+    "answer": "D",
+    "explanation": "weil – Nebensatz, fe'l oxirga ketadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-14-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Wir ___ im Park gespielt.",
+    "image": null,
+    "options": {
+      "A": "sind",
+      "B": "werden",
+      "C": "haben",
+      "D": "wollen"
+    },
+    "answer": "C",
+    "explanation": "spielen – haben + Partizip II.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-15-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Wie heißt «oila» auf Deutsch?",
+    "image": null,
+    "options": {
+      "A": "Schule",
+      "B": "Freund",
+      "C": "Familie",
+      "D": "Haus"
+    },
+    "answer": "C",
+    "explanation": "die Familie.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-16-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Welches Pronomen ist richtig? Das ist das Buch von ___. (men)",
+    "image": null,
+    "options": {
+      "A": "mich",
+      "B": "ich",
+      "C": "mir",
+      "D": "mein"
+    },
+    "answer": "C",
+    "explanation": "von + Dativ: von mir.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-17-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Wie bildet man Imperativ von «kommen» (du)?",
+    "image": null,
+    "options": {
+      "A": "Kommt du!",
+      "B": "Kommen!",
+      "C": "Kommst!",
+      "D": "Komm!"
+    },
+    "answer": "D",
+    "explanation": "Imperativ du: o'zak – Komm!",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-18-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Wenn es regnet, ___ ich zu Hause.",
+    "image": null,
+    "options": {
+      "A": "bleibt",
+      "B": "bleibe",
+      "C": "blieb",
+      "D": "bleiben"
+    },
+    "answer": "B",
+    "explanation": "ich bleibe.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-19-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Welches Modalverb bedeutet «ruxsat bor»?",
+    "image": null,
+    "options": {
+      "A": "dürfen",
+      "B": "müssen",
+      "C": "wollen",
+      "D": "sollen"
+    },
+    "answer": "A",
+    "explanation": "dürfen – ruxsat.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d7-20-s7",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Der Unterricht «kompetenzorientiert» bedeutet:",
+    "image": null,
+    "options": {
+      "A": "Lernziele orientieren sich an Fähigkeiten",
+      "B": "Nur Übersetzen",
+      "C": "Nur Diktate schreiben",
+      "D": "Nur Grammatik auswendig lernen"
+    },
+    "answer": "A",
+    "explanation": "Kompetensiyaviy ta'lim – ko'nikmalarga yo'naltirilgan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-m7-1-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Samarali baholashning asosiy tamoyillari qaysi qatorda to'g'ri ko'rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Tezkorlik, jazolash, taqqoslash va yashirinlik",
+      "B": "Qat'iylik, yodlash, takrorlash va nazorat",
+      "C": "Ommaviylik, raqobat, reyting va mukofot",
+      "D": "Validlik, ishonchlilik, adolatlilik va shaffoflik"
+    },
+    "answer": "D",
+    "explanation": "Baholashning asosiy tamoyillari: validlik, ishonchlilik, adolatlilik, shaffoflik.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fra-m7-2-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash topshirig'i aynan o'lchanishi kerak bo'lgan kompetensiyani o'lchasa, bu baholashning qaysi tamoyiliga mos keladi?",
+    "image": null,
+    "options": {
+      "A": "Ishonchlilik",
+      "B": "Qat'iylik",
+      "C": "Shaffoflik",
+      "D": "Validlik"
+    },
+    "answer": "D",
+    "explanation": "Validlik – baholash vositasi o'lchanishi lozim bo'lgan natijani aniq o'lchashi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fra-m7-3-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Bir xil ishni turli o'qituvchilar tekshirganda ham deyarli bir xil natija chiqishi baholashning qaysi tamoyilini ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "Validlik",
+      "B": "Tezkorlik",
+      "C": "Ishonchlilik",
+      "D": "Shaffoflik"
+    },
+    "answer": "C",
+    "explanation": "Ishonchlilik – natijalarning barqaror va takrorlanuvchan bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fra-m7-4-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash mezonlari va ball berish tartibining topshiriq boshlanmasdan oldin o'quvchilarga ma'lum qilinishi qaysi tamoyilga tegishli?",
+    "image": null,
+    "options": {
+      "A": "Validlik",
+      "B": "Ishonchlilik",
+      "C": "Shaffoflik",
+      "D": "Taqqoslash"
+    },
+    "answer": "C",
+    "explanation": "Shaffoflik – mezonlar o'quvchiga oldindan ochiq bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fra-m7-5-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Quyidagilardan qaysi biri o'quvchi rivojlanishiga qaratilgan samarali fikr-mulohazaga (feedback) xos?",
+    "image": null,
+    "options": {
+      "A": "Aniq, o'z vaqtida berilgan va o'quvchini keyingi qadamga yo'naltiruvchi bo'lishi",
+      "B": "Natijani eng so'nggi imtihondan keyin aytish",
+      "C": "Faqat umumiy baho qo'yish bilan cheklanishi",
+      "D": "Xatolarni sinf oldida muhokama qilish"
+    },
+    "answer": "A",
+    "explanation": "Samarali feedback aniq, o'z vaqtida va yo'naltiruvchi bo'ladi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fra-d7-1-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Comment dit-on «kitob» en français?",
+    "image": null,
+    "options": {
+      "A": "la porte",
+      "B": "le livre",
+      "C": "la table",
+      "D": "le stylo"
+    },
+    "answer": "B",
+    "explanation": "le livre – kitob.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-2-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choisissez la bonne forme: Je ___ étudiant.",
+    "image": null,
+    "options": {
+      "A": "es",
+      "B": "suis",
+      "C": "sommes",
+      "D": "est"
+    },
+    "answer": "B",
+    "explanation": "être: je suis.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-3-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez: Elle ___ une pomme.",
+    "image": null,
+    "options": {
+      "A": "manges",
+      "B": "mangent",
+      "C": "mangez",
+      "D": "mange"
+    },
+    "answer": "D",
+    "explanation": "elle mange.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-4-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quel est l'article défini féminin singulier?",
+    "image": null,
+    "options": {
+      "A": "un",
+      "B": "les",
+      "C": "la",
+      "D": "le"
+    },
+    "answer": "C",
+    "explanation": "la – ayol jins aniq artikl.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-5-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quel est le pluriel de «cheval»?",
+    "image": null,
+    "options": {
+      "A": "chevales",
+      "B": "chevals",
+      "C": "chevaux",
+      "D": "chevaus"
+    },
+    "answer": "C",
+    "explanation": "-al → -aux.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-6-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choisissez la bonne phrase.",
+    "image": null,
+    "options": {
+      "A": "Nous allez à l'école.",
+      "B": "Nous vont à l'école.",
+      "C": "Nous aller à l'école.",
+      "D": "Nous allons à l'école."
+    },
+    "answer": "D",
+    "explanation": "aller: nous allons.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-7-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Que signifie «Merci beaucoup»?",
+    "image": null,
+    "options": {
+      "A": "Salom",
+      "B": "Kechirasiz",
+      "C": "Katta rahmat",
+      "D": "Xayr"
+    },
+    "answer": "C",
+    "explanation": "Merci beaucoup – katta rahmat.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-8-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez au passé composé: Hier, j'___ un film.",
+    "image": null,
+    "options": {
+      "A": "ai vu",
+      "B": "voyais",
+      "C": "vois",
+      "D": "verrai"
+    },
+    "answer": "A",
+    "explanation": "passé composé: avoir + participe passé.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-9-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quel verbe utilise «être» au passé composé?",
+    "image": null,
+    "options": {
+      "A": "manger",
+      "B": "regarder",
+      "C": "parler",
+      "D": "aller"
+    },
+    "answer": "D",
+    "explanation": "aller – être bilan: je suis allé.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-10-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez: Il y a ___ livres sur la table.",
+    "image": null,
+    "options": {
+      "A": "un",
+      "B": "des",
+      "C": "la",
+      "D": "le"
+    },
+    "answer": "B",
+    "explanation": "ko'plik – des.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-11-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Comment dit-on «Qanday ahvolingiz?» en français?",
+    "image": null,
+    "options": {
+      "A": "Quel âge avez-vous ?",
+      "B": "Comment allez-vous ?",
+      "C": "Que faites-vous ?",
+      "D": "Où habitez-vous ?"
+    },
+    "answer": "B",
+    "explanation": "Comment allez-vous? – ahvol so'rash.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-12-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quel est le contraire de «grand»?",
+    "image": null,
+    "options": {
+      "A": "petit",
+      "B": "long",
+      "C": "vieux",
+      "D": "fort"
+    },
+    "answer": "A",
+    "explanation": "grand ↔ petit.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-13-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choisissez le bon pronom: Je parle à Marie. Je ___ parle.",
+    "image": null,
+    "options": {
+      "A": "la",
+      "B": "les",
+      "C": "le",
+      "D": "lui"
+    },
+    "answer": "D",
+    "explanation": "à + shaxs → lui.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-14-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quel est le féminin de «acteur»?",
+    "image": null,
+    "options": {
+      "A": "actrice",
+      "B": "acteuse",
+      "C": "acteure",
+      "D": "actrise"
+    },
+    "answer": "A",
+    "explanation": "acteur – actrice.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-15-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez: Si j'avais du temps, je ___ voyager.",
+    "image": null,
+    "options": {
+      "A": "peux",
+      "B": "pourrai",
+      "C": "pourrais",
+      "D": "pouvais"
+    },
+    "answer": "C",
+    "explanation": "si + imparfait → conditionnel.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-16-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quelle phrase est négative?",
+    "image": null,
+    "options": {
+      "A": "Je mange bien.",
+      "B": "Je mange.",
+      "C": "Je mangeais.",
+      "D": "Je ne mange pas."
+    },
+    "answer": "D",
+    "explanation": "ne … pas – inkor.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-17-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Le mot «souvent» est:",
+    "image": null,
+    "options": {
+      "A": "un adjectif",
+      "B": "un adverbe",
+      "C": "un nom",
+      "D": "un verbe"
+    },
+    "answer": "B",
+    "explanation": "souvent – ravish.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-18-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quel est le participe passé de «prendre»?",
+    "image": null,
+    "options": {
+      "A": "pris",
+      "B": "prené",
+      "C": "prenu",
+      "D": "prendu"
+    },
+    "answer": "A",
+    "explanation": "prendre – pris.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-19-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Comment dit-on «soat 3» en français?",
+    "image": null,
+    "options": {
+      "A": "Ils sont trois heures.",
+      "B": "Il a trois heures.",
+      "C": "Je suis trois heures.",
+      "D": "Il est trois heures."
+    },
+    "answer": "D",
+    "explanation": "Il est trois heures.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d7-20-s7",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Les élèves doivent connaître les critères d'évaluation avant la tâche. Quel principe est respecté?",
+    "image": null,
+    "options": {
+      "A": "La sanction",
+      "B": "La comparaison",
+      "C": "La rapidité",
+      "D": "La transparence"
+    },
+    "answer": "D",
+    "explanation": "Mezonlar oldindan ma'lum – shaffoflik.",
+    "session": 7,
+    "difficulty": "hard"
   }
 ];
