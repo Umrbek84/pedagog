@@ -74285,16 +74285,16 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Quyidagi Python kodida qanday tushuncha namoyish etilmoqda?\nfuncs = []\nfor i in range(3):\n    funcs.append(lambda x, i=i: x + i)\nprint([f(10) for f in funcs])",
+    "question": "Quyidagi Python kodi nima chiqaradi?\nfuncs = []\nfor i in range(3):\n    funcs.append(lambda x, i=i: x + i)\nprint([f(10) for f in funcs])",
     "image": null,
     "options": {
-      "A": "Xato",
-      "B": "[10, 10, 10]",
-      "C": "[11, 12, 13]",
-      "D": "[10, 11, 12]"
+      "A": "[11, 12, 13]",
+      "B": "Xato xabari",
+      "C": "[10, 11, 12]",
+      "D": "[10, 10, 10]"
     },
-    "answer": "D",
-    "explanation": "To'g'ri javob: [10, 11, 12]",
+    "answer": "C",
+    "explanation": "i=i standart qiymat har bir lambda uchun i ni o'sha paytdagi qiymatda saqlaydi.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -74447,16 +74447,16 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "OOP",
-    "question": "Python kodi: n = 0; for x in ['ab', [1, 2, 3], {7: 8}]: n += len(x). print(n) natijasi qanday?",
+    "question": "Python kodi nima chiqaradi?\nn = 0\nfor x in ['ab', [1, 2, 3], {7: 8}]:\n    n += len(x)\nprint(n)",
     "image": null,
     "options": {
-      "A": "6",
-      "B": "TypeError xatosi",
-      "C": "5",
-      "D": "4"
+      "A": "7",
+      "B": "3",
+      "C": "6",
+      "D": "5"
     },
-    "answer": "A",
-    "explanation": "To'g'ri javob: 6",
+    "answer": "C",
+    "explanation": "2 + 3 + 1 = 6.",
     "session": 10,
     "difficulty": "medium"
   },
@@ -74465,16 +74465,16 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "OOP",
-    "question": "Python kodi: class K: def m(self, a): return a * 2. k = K(); print(K.m(k, 4)) nima chiqaradi?",
+    "question": "Python kodi nima chiqaradi?\nclass K:\n    def m(self, a):\n        return a * 2\nk = K()\nprint(K.m(k, 4))",
     "image": null,
     "options": {
-      "A": "8",
-      "B": "TypeError xatosi",
-      "C": "4",
-      "D": "2"
+      "A": "k",
+      "B": "8",
+      "C": "Xato (TypeError)",
+      "D": "4"
     },
-    "answer": "A",
-    "explanation": "To'g'ri javob: 8",
+    "answer": "B",
+    "explanation": "K.m(k, 4) metodni self=k bilan chaqiradi: 4 * 2 = 8.",
     "session": 10,
     "difficulty": "medium"
   },
@@ -76049,7 +76049,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Oksidlanish-qaytarilish reaksiyalari",
-    "question": "C2O42- , MnO4- , HPO32- ionlaridagi C, Mn, P ning oksidlanish darajasini aniqlang.",
+    "question": "C₂O₄²⁻, MnO₄⁻, HPO₃²⁻ ionlaridagi C, Mn, P ning oksidlanish darajasini aniqlang.",
     "image": null,
     "options": {
       "A": "+4, +8, +3",
@@ -77975,16 +77975,16 @@
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Konstitutsiya asoslari",
-    "question": "Tarix: «Jinoyatchi biron kimsaning ko‘ziga ziyon yetkazgan taqdirda, belgilangan javobgarlikka ko‘ra ayblanuvchi jabrlanganga o‘z qizini, qizi bo‘lmasa, ayolining mol-mulkini berishi shart qilib qo‘yilgan» - ushbu ma’lumot tarixning qaysi yozma yodgorligida qayd etilgan?",
+    "question": "Konstitutsiyaviy tuzumning asosiy belgilaridan biri qaysi?",
     "image": null,
     "options": {
-      "A": "«Turkiy tuzuklar»",
-      "B": "«Hammurapi qonunlari»",
-      "C": "«Temur tuzuklari»",
-      "D": "«Avesto»"
+      "A": "Davlat hokimiyati bo'linish tamoyiliga asoslanadi",
+      "B": "Fuqarolar huquqlari davlat ixtiyoriga bog'liq",
+      "C": "Qonunlar faqat og'zaki ko'rinishda bo'ladi",
+      "D": "Hokimiyat bir shaxs qo'lida jamlanadi"
     },
-    "answer": "B",
-    "explanation": "To'g'ri javob: «Hammurapi qonunlari»",
+    "answer": "A",
+    "explanation": "Hokimiyat qonun chiqaruvchi, ijro etuvchi va sud tarmoqlariga bo'linadi.",
     "session": 10,
     "difficulty": "medium"
   },
@@ -78839,16 +78839,16 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Sutemizuvchilarning asosiy belgisi qaysi?",
+    "question": "Qushlar sinfiga xos belgi qaysi?",
     "image": null,
     "options": {
-      "A": "Tuxum qo'yib ko'payishi",
-      "B": "Bolalarini sut bilan boqishi",
-      "C": "Tangacha bilan qoplanishi",
-      "D": "Sovuq qonli bo'lishi"
+      "A": "Tanasi tangacha bilan qoplangan",
+      "B": "Tanasi yalang'och teri bilan qoplangan",
+      "C": "Tanasi jun bilan qoplangan",
+      "D": "Tanasi pat bilan qoplangan"
     },
-    "answer": "B",
-    "explanation": "Sut bezlari sutemizuvchilarga xos.",
+    "answer": "D",
+    "explanation": "Qushlar tanasi patlar bilan qoplangan, old oyoqlari qanotga aylangan.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -79145,16 +79145,16 @@
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "«Ota-ona» so'zi qanday turdagi qo'shma so'z?",
+    "question": "«Ota-ona» so'zi tuzilishiga ko'ra qanday so'z?",
     "image": null,
     "options": {
-      "A": "Qisqartma so'z",
-      "B": "Takror so'z",
-      "C": "Juft so'z",
-      "D": "Sodda so'z"
+      "A": "Juft so'z",
+      "B": "Qisqartma so'z",
+      "C": "Sodda so'z",
+      "D": "Takroriy so'z"
     },
-    "answer": "C",
-    "explanation": "Ma'nodosh yoki yaqin so'zlarning juftlashishi.",
+    "answer": "A",
+    "explanation": "Ma'nosi yaqin yoki o'zaro bog'liq so'zlarning juftlashishidan hosil bo'lgan.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -79343,7 +79343,7 @@
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Alisher Navoiyning «Hamsa» asari nechta dostondan iborat?",
+    "question": "Alisher Navoiyning «Xamsa» asari nechta dostondan iborat?",
     "image": null,
     "options": {
       "A": "Beshta",
@@ -79352,7 +79352,7 @@
       "D": "Uchta"
     },
     "answer": "A",
-    "explanation": "Hamsa — «beshlik».",
+    "explanation": "Xamsa — «beshlik».",
     "session": 10,
     "difficulty": "hard"
   },
@@ -79442,7 +79442,7 @@
       "D": "Qachon? qayerda?"
     },
     "answer": "B",
-    "explanation": "To'ldiruvchi ega va kesimdan boshqa kelishik so'roqlariga javob bo'ladi.",
+    "explanation": "To'ldiruvchi tushum, jo'nalish, o'rin-payt, chiqish kelishiklarida yoki ko'makchili shaklda kelib, kimni? nimani? kimga? nimaga? kabi so'roqlarga javob bo'ladi.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -79865,16 +79865,16 @@
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "When she called, we ___ dinner.",
+    "question": "When she called, we ___ dinner, so we couldn't answer the phone.",
     "image": null,
     "options": {
-      "A": "are having",
-      "B": "were having",
-      "C": "have",
-      "D": "had had"
+      "A": "had had",
+      "B": "have",
+      "C": "are having",
+      "D": "were having"
     },
-    "answer": "B",
-    "explanation": "Past Continuous: action in progress at a past moment.",
+    "answer": "D",
+    "explanation": "Past Continuous: a continuing action interrupted at a past moment.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -79883,16 +79883,16 @@
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Neither of the students ___ the answer.",
+    "question": "Neither of the students ___ the answer. (formal English)",
     "image": null,
     "options": {
       "A": "have known",
       "B": "knows",
-      "C": "know",
-      "D": "are knowing"
+      "C": "knowing",
+      "D": "know"
     },
     "answer": "B",
-    "explanation": "Neither of + singular verb in formal usage.",
+    "explanation": "In formal usage, neither of + singular verb.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -80012,12 +80012,12 @@
     "question": "I'd rather you ___ smoke here.",
     "image": null,
     "options": {
-      "A": "didn't",
-      "B": "don't",
+      "A": "don't",
+      "B": "didn't",
       "C": "won't",
-      "D": "not"
+      "D": "haven't"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Would rather + subject + Past Simple.",
     "session": 10,
     "difficulty": "hard"
@@ -80063,16 +80063,16 @@
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Not only ___ late, but he also forgot the documents.",
+    "question": "Not only ___ late yesterday, but he also forgot the documents.",
     "image": null,
     "options": {
-      "A": "he is",
-      "B": "is he",
+      "A": "is he",
+      "B": "did he",
       "C": "was he",
       "D": "he was"
     },
     "answer": "C",
-    "explanation": "Inversion after «Not only».",
+    "explanation": "Inversion after «Not only» with the past tense of be.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -80660,13 +80660,13 @@
     "question": "Укажите слово с непроизносимой согласной в корне.",
     "image": null,
     "options": {
-      "A": "чудесный",
-      "B": "радость",
+      "A": "радуга",
+      "B": "пустой",
       "C": "смелый",
-      "D": "пустой"
+      "D": "радостный"
     },
-    "answer": "A",
-    "explanation": "В слове «чудесный» буква д не произносится.",
+    "answer": "D",
+    "explanation": "В слове «радостный» не произносится [т], проверочное слово — радость.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -80720,7 +80720,7 @@
       "D": "дровосек"
     },
     "answer": "B",
-    "explanation": "Под- + окн- + -ик.",
+    "explanation": "Под- + окон- + -ник: приставочно-суффиксальный способ.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -81344,12 +81344,12 @@
     "question": "Qaysi so'z fe'l turkumiga kiradi?",
     "image": null,
     "options": {
-      "A": "uch",
+      "A": "o'qidi",
       "B": "kitob",
       "C": "qizil",
-      "D": "o'qidi"
+      "D": "besh"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "Fe'l nima qildi? so'rog'iga javob beradi.",
     "session": 10,
     "difficulty": "hard"
@@ -81917,16 +81917,16 @@
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Detalni ishlov berishdan oldin nima qilinadi?",
+    "question": "Detalga ishlov berishdan oldin qaysi texnologik amal bajariladi?",
     "image": null,
     "options": {
-      "A": "sotish",
-      "B": "qadoqlash",
-      "C": "bo'yash",
-      "D": "belgilash (razmetka)"
+      "A": "belgilash",
+      "B": "silliqlash",
+      "C": "pardozlash",
+      "D": "yig'ish"
     },
-    "answer": "D",
-    "explanation": "Belgilash aniqlikni ta'minlaydi.",
+    "answer": "A",
+    "explanation": "Avval ish qismi o'lchamlar bo'yicha belgilanadi.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -82007,16 +82007,16 @@
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Texnologik xarita nimani belgilaydi?",
+    "question": "Operatsion xarita texnologik jarayonning qaysi jihatini ko'rsatadi?",
     "image": null,
     "options": {
-      "A": "mahsulotning bozor narxini",
-      "B": "buyumning tashqi rangini",
-      "C": "ishlar ketma-ketligi va asboblarni",
-      "D": "ishchilarning maoshini"
+      "A": "buyumning tashqi rangini",
+      "B": "har bir operatsiya mazmuni va sharoitini",
+      "C": "ishchilarning maoshini",
+      "D": "faqat mahsulot narxini"
     },
-    "answer": "C",
-    "explanation": "Xaritada amallar tartib bilan ko'rsatiladi.",
+    "answer": "B",
+    "explanation": "Operatsion xarita amallarni batafsil tavsiflaydi.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -82241,16 +82241,16 @@
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Himn nima?",
+    "question": "Gimn nima?",
     "image": null,
     "options": {
-      "A": "tantanavor qo'shiq, ko'pincha davlat ramzi",
-      "B": "torli cholg'u asbobi",
-      "C": "chaqaloq uchun alla",
-      "D": "oddiy o'yin qo'shig'i"
+      "A": "bolalar o'yin qo'shig'i",
+      "B": "lirik romans turi",
+      "C": "cholg'u jo'rligidagi raqs kuyi",
+      "D": "tantanavor vatanparvarlik qo'shig'i, davlat ramzi"
     },
-    "answer": "A",
-    "explanation": "Davlat madhiyasi — himn.",
+    "answer": "D",
+    "explanation": "Davlat madhiyasi — gimn.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -82277,16 +82277,16 @@
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Dutor necha torli milliy cholg'u?",
+    "question": "Dutor qanday usulda chalinadigan cholg'u?",
     "image": null,
     "options": {
-      "A": "ikki torli",
-      "B": "uch torli",
-      "C": "to'rt torli",
-      "D": "besh torli"
+      "A": "kamoncha bilan ishqalab",
+      "B": "barmoq bilan chertib",
+      "C": "mizrob bilan urib",
+      "D": "havo puflab"
     },
-    "answer": "A",
-    "explanation": "Dutor — ikki torli mizrobli cholg'u.",
+    "answer": "B",
+    "explanation": "Dutor — ikki torli chertma (barmoq bilan chalinadigan) milliy cholg'u.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -82367,16 +82367,16 @@
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Simfonik orkestrda eng ko'p qismni tashkil etadigan guruh qaysi?",
+    "question": "Maqom yo'llarida «Shashmaqom» nechta maqomdan iborat?",
     "image": null,
     "options": {
-      "A": "urma cholg'ular",
-      "B": "torli cholg'ular",
-      "C": "puflama cholg'ular",
-      "D": "klavishlilar"
+      "A": "yetti",
+      "B": "besh",
+      "C": "to'rt",
+      "D": "olti"
     },
-    "answer": "B",
-    "explanation": "Skripka, alt, violonchel, kontrabas — torli guruh.",
+    "answer": "D",
+    "explanation": "Shashmaqom olti maqomdan tashkil topgan.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -82709,16 +82709,16 @@
     "subject": "Nemis tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ergänzen Sie: Sie ___ Lehrerin.",
+    "question": "Ergänzen Sie: Meine Schwester ___ Lehrerin.",
     "image": null,
     "options": {
-      "A": "bist",
-      "B": "ist",
-      "C": "sind",
-      "D": "bin"
+      "A": "bin",
+      "B": "bist",
+      "C": "ist",
+      "D": "sind"
     },
-    "answer": "B",
-    "explanation": "sie (Singular) → ist.",
+    "answer": "C",
+    "explanation": "Meine Schwester = sie (Singular) → ist.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -84167,16 +84167,16 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Franchayzi berish nimani bildiradi?",
+    "question": "Franshiza berish nimani bildiradi?",
     "image": null,
     "options": {
-      "A": "mahsulotni tekin tarqatish",
-      "B": "brend va biznes usulidan foydalanish huquqini berish",
-      "C": "xodimni ishdan bo'shatish",
-      "D": "kompaniyani yopib qo'yish"
+      "A": "asbob-uskunani vaqtincha ijaraga berish",
+      "B": "tovarni boshqa sotuvchi nomidan sotish",
+      "C": "brend va biznes usulidan foydalanish huquqini berish",
+      "D": "faoliyatning bir qismini boshqa kompaniyaga topshirish"
     },
-    "answer": "B",
-    "explanation": "Franchayzi evaziga to'lov oladi.",
+    "answer": "C",
+    "explanation": "Franshiza evaziga franshizer to'lov oladi.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -84617,16 +84617,16 @@
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Shaxsiy gigiena qoidasiga qaysi biri kiradi?",
+    "question": "O'quvchilarda sanitariya-gigiyena madaniyatini shakllantirishning samarali yo'li qaysi?",
     "image": null,
     "options": {
-      "A": "Ovqatdan oldin qo'lni yuvish",
-      "B": "Uzoq vaqt yuvinmaslik",
-      "C": "Oyoq kiyimni uyda yurish",
-      "D": "Bir tish cho'tkasidan birga foydalanish"
+      "A": "faqat qoidalarni yodlatish",
+      "B": "kundalik amaliy mashqlar va shaxsiy namuna",
+      "C": "jazo choralarini qo'llash",
+      "D": "yilda bir marta ogohlantirish"
     },
-    "answer": "A",
-    "explanation": "Gigiena kasalliklarning oldini oladi.",
+    "answer": "B",
+    "explanation": "Odat amaliyot va namuna orqali shakllanadi.",
     "session": 10,
     "difficulty": "hard"
   },
@@ -85103,16 +85103,16 @@
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Miniatura nima?",
+    "question": "Miniatyura nima?",
     "image": null,
     "options": {
-      "A": "hajmli haykal",
-      "B": "me'moriy bino",
-      "C": "yirik devoriy rasm",
-      "D": "kichik hajmli nozik ishlangan rasm"
+      "A": "yirik devoriy rasm",
+      "B": "hajmli haykal",
+      "C": "kichik hajmli nozik rasm",
+      "D": "me'moriy bino"
     },
-    "answer": "D",
-    "explanation": "Miniatura kitob sahifalarini bezagan.",
+    "answer": "C",
+    "explanation": "Miniatyura kitob sahifalarini bezagan.",
     "session": 10,
     "difficulty": "hard"
   },
