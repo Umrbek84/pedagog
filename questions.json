@@ -55019,5 +55019,2165 @@
     "explanation": "To'g'ri javob: P va As",
     "session": 8,
     "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-m8-1-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Takomillashtirilgan o'quv dasturlarining asosiy yondashuvi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Faqat tarjima usuli",
+      "B": "Faqat axborot yodlatish",
+      "C": "Faqat nazorat ishlari",
+      "D": "Kompetensiyaviy yondashuv"
+    },
+    "answer": "D",
+    "explanation": "Dasturlar kompetensiyaga yo'naltirilgan ta'limga asoslanadi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-m8-2-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "O'quv maqsadlari, kutilayotgan natijalar va darslik mazmuni qanday bo'lishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Faqat sinov ishiga bog'liq bo'lishi",
+      "B": "O'zaro uyg'un bo'lishi",
+      "C": "Bir-biridan mustaqil bo'lishi",
+      "D": "Faqat o'qituvchi tanlovi bilan belgilanishi"
+    },
+    "answer": "B",
+    "explanation": "Uyg'unlik dars samaradorligini ta'minlaydi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-m8-3-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Yangi avlod darsliklarining didaktik afzalligi nimada?",
+    "image": null,
+    "options": {
+      "A": "Faqat savollarning yo'qligida",
+      "B": "Topshiriqlar tizimi, vizual materiallar va amaliy mashqlarning uyg'unligida",
+      "C": "Faqat rasmlarning ko'pligida",
+      "D": "Faqat matn hajmining ko'pligida"
+    },
+    "answer": "B",
+    "explanation": "Yangi darsliklar o'quvchini faol o'rganishga yo'naltiradi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-m8-4-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Darslik bilan ishlashning innovatsion usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Darslikni faqat uyga vazifa uchun berish",
+      "B": "Darslikdan butunlay voz kechish",
+      "C": "Darslik asosida formativ va summativ baholash topshiriqlarini ishlab chiqish",
+      "D": "Darslik matnini so'zma-so'z yodlatish"
+    },
+    "answer": "C",
+    "explanation": "Darslik baholash topshiriqlari manbai ham bo'lishi mumkin.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-m8-5-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Tanqidiy fikrlashni rivojlantirishga xizmat qiluvchi topshiriq qaysi?",
+    "image": null,
+    "options": {
+      "A": "Qoidani yodlash",
+      "B": "Matnni ko'chirib yozish",
+      "C": "Manbani tahlil qilib, o'z fikrini dalil bilan asoslash",
+      "D": "Tayyor javobni takrorlash"
+    },
+    "answer": "C",
+    "explanation": "Tahlil va asoslash tanqidiy fikrlashni rivojlantiradi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-d8-1-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "If she had taken the job in London, she ___ in a small flat now.",
+    "image": null,
+    "options": {
+      "A": "will be living",
+      "B": "would live",
+      "C": "had lived",
+      "D": "would be living"
+    },
+    "answer": "D",
+    "explanation": "Mixed conditional: past condition (had taken) with a present result (would be + -ing).",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d8-2-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Not only ___ the exam, but she also got the highest score.",
+    "image": null,
+    "options": {
+      "A": "she passed",
+      "B": "she did pass",
+      "C": "passed she",
+      "D": "did she pass"
+    },
+    "answer": "D",
+    "explanation": "After 'Not only' at the start of a sentence, inversion is used: did + subject + base verb.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d8-3-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "I wish I ___ harder last year.",
+    "image": null,
+    "options": {
+      "A": "have studied",
+      "B": "would study",
+      "C": "had studied",
+      "D": "studied"
+    },
+    "answer": "C",
+    "explanation": "Wish + past perfect expresses regret about the past.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d8-4-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "___ the report, he went home.",
+    "image": null,
+    "options": {
+      "A": "Finished having",
+      "B": "Having finished",
+      "C": "To having finished",
+      "D": "Finish"
+    },
+    "answer": "B",
+    "explanation": "A perfect participle clause shows that one action was completed before another.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d8-5-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "The lights are off. They ___ gone to bed already.",
+    "image": null,
+    "options": {
+      "A": "must have",
+      "B": "can have",
+      "C": "should have",
+      "D": "must"
+    },
+    "answer": "A",
+    "explanation": "Must have + past participle expresses a logical conclusion about the past.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d8-6-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "The woman ___ car was stolen called the police.",
+    "image": null,
+    "options": {
+      "A": "whom",
+      "B": "whose",
+      "C": "who",
+      "D": "which"
+    },
+    "answer": "B",
+    "explanation": "'Whose' shows possession in a relative clause.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d8-7-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "We had to ___ the meeting because of the storm.",
+    "image": null,
+    "options": {
+      "A": "call off",
+      "B": "call up",
+      "C": "call on",
+      "D": "call in"
+    },
+    "answer": "A",
+    "explanation": "'Call off' means to cancel.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d8-8-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "We had ___ rain last night, and the streets were flooded.",
+    "image": null,
+    "options": {
+      "A": "big",
+      "B": "heavy",
+      "C": "strong",
+      "D": "high"
+    },
+    "answer": "B",
+    "explanation": "The standard collocation is 'heavy rain'.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d8-9-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "He asked me, \"Where do you live?\" Choose the correct reported speech.",
+    "image": null,
+    "options": {
+      "A": "He asked me where do I live.",
+      "B": "He asked me where I lived.",
+      "C": "He asked me where I live?",
+      "D": "He asked me that where I lived."
+    },
+    "answer": "B",
+    "explanation": "In reported questions, use statement word order and backshift the tense.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d8-10-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "I had my car ___ yesterday.",
+    "image": null,
+    "options": {
+      "A": "repaired",
+      "B": "repair",
+      "C": "to repair",
+      "D": "repairing"
+    },
+    "answer": "A",
+    "explanation": "Causative 'have + object + past participle' means someone else did the action.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d8-11-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "She regrets ___ him the truth; now he is upset.",
+    "image": null,
+    "options": {
+      "A": "to tell",
+      "B": "told",
+      "C": "tell",
+      "D": "telling"
+    },
+    "answer": "D",
+    "explanation": "Regret + -ing refers to something already done in the past.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d8-12-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "The company's ___ led to its success. (innovate)",
+    "image": null,
+    "options": {
+      "A": "innovate",
+      "B": "innovation",
+      "C": "innovative",
+      "D": "innovatively"
+    },
+    "answer": "B",
+    "explanation": "A noun is needed after the possessive 'company's'.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d8-13-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "___ the heavy traffic, we arrived on time.",
+    "image": null,
+    "options": {
+      "A": "However",
+      "B": "Although",
+      "C": "Despite",
+      "D": "Because"
+    },
+    "answer": "C",
+    "explanation": "'Despite' is followed by a noun phrase and shows contrast.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d8-14-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "The more you practise, ___ you become.",
+    "image": null,
+    "options": {
+      "A": "better",
+      "B": "the best",
+      "C": "the better",
+      "D": "more better"
+    },
+    "answer": "C",
+    "explanation": "The comparative structure 'the more..., the better...' is used.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d8-15-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "There is ___ milk left in the fridge, so I need to buy some.",
+    "image": null,
+    "options": {
+      "A": "few",
+      "B": "little",
+      "C": "a few",
+      "D": "many"
+    },
+    "answer": "B",
+    "explanation": "'Little' is used with uncountable nouns and means almost none.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-669-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Conditionals and wish clauses",
+    "question": "This fabric ___ easily if you ___ it in hot water.",
+    "image": null,
+    "options": {
+      "A": "shrink / wash",
+      "B": "shrinks / washes",
+      "C": "shrinks / wash",
+      "D": "shrink / washes"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: shrinks / wash",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-672-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Conditionals and wish clauses",
+    "question": "If the temperature ___ below zero, the pipes ___.",
+    "image": null,
+    "options": {
+      "A": "drops / freezes",
+      "B": "drop / freezes",
+      "C": "drops / freeze",
+      "D": "drop / freeze"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: drops / freeze",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-673-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "She rarely ___ mistakes, which is why the firm ___ her so highly.",
+    "image": null,
+    "options": {
+      "A": "make / values",
+      "B": "makes / value",
+      "C": "make / value",
+      "D": "makes / values"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: makes / values",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-676-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "The professor always ___ his lectures with a quote that ___ the topic perfectly.",
+    "image": null,
+    "options": {
+      "A": "begin / summarizes",
+      "B": "begin / summarize",
+      "C": "begins / summarize",
+      "D": "begins / summarizes"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: begins / summarizes",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-677-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "It ___ not matter how hard you try if the strategy ___ fundamentally flawed.",
+    "image": null,
+    "options": {
+      "A": "do / remains",
+      "B": "does / remains",
+      "C": "do / remain",
+      "D": "does / remain"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: does / remains",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-678-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "Seldom ___ the board of directors ___ unanimous decisions on matters that ___ stakeholder interests.",
+    "image": null,
+    "options": {
+      "A": "does / reaches / affect",
+      "B": "do / reaches / affects",
+      "C": "does / reach / affect",
+      "D": "do / reach / affects"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: does / reach / affect",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-679-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "Not only ___ the algorithm ___ patterns, but it also ___ anomalies in real time.",
+    "image": null,
+    "options": {
+      "A": "does / detect / flags",
+      "B": "do / detects / flag",
+      "C": "does / detects / flags",
+      "D": "does / detect / flag"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: does / detect / flags",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-680-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "Neither the CEO nor the shareholders ___ to acknowledge what fundamentally ___ the corporation's credibility.",
+    "image": null,
+    "options": {
+      "A": "wishes / undermines",
+      "B": "wish / undermine",
+      "C": "wishes / undermine",
+      "D": "wish / undermines"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: wish / undermines",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-682-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "Each of the hypotheses that the researcher ___ forward ___ rigorous peer review before publication.",
+    "image": null,
+    "options": {
+      "A": "puts / undergo",
+      "B": "put / undergo",
+      "C": "puts / undergoes",
+      "D": "puts / undergoing"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: puts / undergoes",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-683-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "Under no circumstances ___ this regulation ___ to entities that ___ outside the jurisdiction.",
+    "image": null,
+    "options": {
+      "A": "does / apply / operates",
+      "B": "do / applies / operates",
+      "C": "does / apply / operate",
+      "D": "does / applies / operate"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: does / apply / operate",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-685-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "Only when the empirical results ___ the theoretical model ___ the scientific community ___ the findings.",
+    "image": null,
+    "options": {
+      "A": "corroborates / does / accept",
+      "B": "corroborate / do / accepts",
+      "C": "corroborates / does / accepts",
+      "D": "corroborate / does / accept"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: corroborate / does / accept",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-698-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "The company ___ a new strategy because the market ___ rapidly.",
+    "image": null,
+    "options": {
+      "A": "develops / changes",
+      "B": "is developing / changes",
+      "C": "develops / is changing",
+      "D": "is developing / is changing"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: is developing / is changing",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-699-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "Right now, more and more people ___ to renewable energy as fossil fuel prices ___.",
+    "image": null,
+    "options": {
+      "A": "switch / are rising",
+      "B": "are switching / rise",
+      "C": "switch / rise",
+      "D": "are switching / are rising"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: are switching / are rising",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-700-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "At the moment, he ___ increasingly difficult to work with; his attitude ___ everyone.",
+    "image": null,
+    "options": {
+      "A": "becomes / is frustrating",
+      "B": "is becoming / is frustrating",
+      "C": "is becoming / frustrates",
+      "D": "becomes / frustrates"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: is becoming / is frustrating",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-701-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "I ___ what you ___ about, but I still disagree.",
+    "image": null,
+    "options": {
+      "A": "am seeing / are talking",
+      "B": "am seeing / talk",
+      "C": "see / are talking",
+      "D": "see / talk"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: see / are talking",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-702-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "The government ___ new regulations that ___ to reshape the housing market.",
+    "image": null,
+    "options": {
+      "A": "introduces / aim",
+      "B": "introduces / are aiming",
+      "C": "is introducing / aim",
+      "D": "is introducing / are aiming"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: is introducing / aim",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-703-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "She ___ overtime this week because the deadline ___ closer.",
+    "image": null,
+    "options": {
+      "A": "is working / gets",
+      "B": "works / gets",
+      "C": "is working / is getting",
+      "D": "works / is getting"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: is working / is getting",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-704-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "The children ___ better this semester; their grades ___ steadily.",
+    "image": null,
+    "options": {
+      "A": "are performing / improve",
+      "B": "perform / improve",
+      "C": "perform / are improving",
+      "D": "are performing / are improving"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: are performing / are improving",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-705-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "Why ___ you ___ at me like that? ___ something wrong?",
+    "image": null,
+    "options": {
+      "A": "are / looking / Is",
+      "B": "are / looking / Does",
+      "C": "do / look / Is",
+      "D": "do / looking / Is"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: are / looking / Is",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-706-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "The climate ___ so fast that scientists ___ to keep up with the data.",
+    "image": null,
+    "options": {
+      "A": "is changing / struggle",
+      "B": "changes / struggle",
+      "C": "is changing / are struggling",
+      "D": "changes / are struggling"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: is changing / are struggling",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-m8-1-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Внедрение усовершенствованных программ и учебников",
+    "question": "Какой подход лежит в основе усовершенствованных учебных программ?",
+    "image": null,
+    "options": {
+      "A": "Заучивание материала",
+      "B": "Только переводной метод",
+      "C": "Компетентностный подход",
+      "D": "Только контрольные работы"
+    },
+    "answer": "C",
+    "explanation": "Программы основаны на компетентностном подходе.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-m8-2-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Внедрение усовершенствованных программ и учебников",
+    "question": "Как должны соотноситься цели обучения, планируемые результаты и содержание учебника?",
+    "image": null,
+    "options": {
+      "A": "Определяться только учителем",
+      "B": "Быть согласованными между собой",
+      "C": "Зависеть только от экзамена",
+      "D": "Быть независимыми друг от друга"
+    },
+    "answer": "B",
+    "explanation": "Согласованность обеспечивает эффективность урока.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-m8-3-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Внедрение усовершенствованных программ и учебников",
+    "question": "В чём дидактическое преимущество учебников нового поколения?",
+    "image": null,
+    "options": {
+      "A": "В отсутствии заданий",
+      "B": "Только в количестве иллюстраций",
+      "C": "В системе заданий, наглядных материалах и практических упражнениях",
+      "D": "Только в большом объёме текста"
+    },
+    "answer": "C",
+    "explanation": "Учебники нового поколения ориентированы на активное обучение.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-m8-4-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Внедрение усовершенствованных программ и учебников",
+    "question": "Какое задание развивает коммуникативную компетенцию?",
+    "image": null,
+    "options": {
+      "A": "Выписывание правил",
+      "B": "Диалог в паре по жизненной ситуации",
+      "C": "Заучивание словаря без контекста",
+      "D": "Списывание текста"
+    },
+    "answer": "B",
+    "explanation": "Коммуникативные задания моделируют реальное общение.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-m8-5-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Внедрение усовершенствованных программ и учебников",
+    "question": "Какое задание развивает критическое мышление?",
+    "image": null,
+    "options": {
+      "A": "Списывание",
+      "B": "Заучивание наизусть",
+      "C": "Дословный пересказ",
+      "D": "Анализ текста и обоснование собственной позиции аргументами"
+    },
+    "answer": "D",
+    "explanation": "Анализ и аргументация – основа критического мышления.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-d8-1-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком предложении между подлежащим и сказуемым нужно поставить тире?",
+    "image": null,
+    "options": {
+      "A": "Москва столица России.",
+      "B": "Мы читаем книгу.",
+      "C": "Солнце светит ярко.",
+      "D": "Он пошёл в школу."
+    },
+    "answer": "A",
+    "explanation": "Тире ставится, если оба главных члена выражены существительными в именительном падеже.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d8-2-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите причастие.",
+    "image": null,
+    "options": {
+      "A": "читать",
+      "B": "читающий",
+      "C": "прочитав",
+      "D": "читая"
+    },
+    "answer": "B",
+    "explanation": "Причастие обозначает признак по действию и отвечает на вопрос «какой?».",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d8-3-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите деепричастие.",
+    "image": null,
+    "options": {
+      "A": "улыбаясь",
+      "B": "улыбающийся",
+      "C": "улыбнуть",
+      "D": "улыбка"
+    },
+    "answer": "A",
+    "explanation": "Деепричастие отвечает на вопрос «что делая?» и оканчивается на -я, -а.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d8-4-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком слове пишется одна буква Н?",
+    "image": null,
+    "options": {
+      "A": "кожаный",
+      "B": "деревянный",
+      "C": "стеклянный",
+      "D": "оловянный"
+    },
+    "answer": "A",
+    "explanation": "Стеклянный, оловянный, деревянный – исключения (НН); кожаный – одна Н.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d8-5-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Определите вид сказуемого в предложении «Он стал врачом».",
+    "image": null,
+    "options": {
+      "A": "составное именное",
+      "B": "простое глагольное",
+      "C": "сказуемого нет",
+      "D": "составное глагольное"
+    },
+    "answer": "A",
+    "explanation": "Связка «стал» + именная часть «врачом» образуют составное именное сказуемое.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d8-6-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите сложноподчинённое предложение.",
+    "image": null,
+    "options": {
+      "A": "Шёл дождь, шумел ветер.",
+      "B": "Он пришёл и сел.",
+      "C": "Я знаю, что он придёт.",
+      "D": "Солнце село, и стало темно."
+    },
+    "answer": "C",
+    "explanation": "Придаточная часть присоединена подчинительным союзом «что».",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d8-7-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Что означает фразеологизм «бить баклуши»?",
+    "image": null,
+    "options": {
+      "A": "усердно работать",
+      "B": "бездельничать",
+      "C": "громко шуметь",
+      "D": "быстро бегать"
+    },
+    "answer": "B",
+    "explanation": "Бить баклуши – заниматься пустяками, бездельничать.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d8-8-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком слове ударение поставлено верно?",
+    "image": null,
+    "options": {
+      "A": "дОговор",
+      "B": "кУхонный",
+      "C": "красивЕе",
+      "D": "звонИт"
+    },
+    "answer": "D",
+    "explanation": "Верно: звонИт; договОр, кухОнный, красИвее.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d8-9-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Что характерно для научного стиля речи?",
+    "image": null,
+    "options": {
+      "A": "образные сравнения и эпитеты",
+      "B": "разговорные слова и междометия",
+      "C": "просторечные выражения",
+      "D": "термины, точность и логичность изложения"
+    },
+    "answer": "D",
+    "explanation": "Научный стиль использует термины, строгую логику и точные формулировки.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d8-10-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком предложении запятые при однородных членах расставлены верно?",
+    "image": null,
+    "options": {
+      "A": "Он купил хлеб молоко, и сыр.",
+      "B": "Он купил, хлеб, молоко и сыр.",
+      "C": "Он, купил хлеб, молоко и сыр.",
+      "D": "Он купил хлеб, молоко и сыр."
+    },
+    "answer": "D",
+    "explanation": "Однородные члены перечисляются через запятую; перед одиночным «и» запятая не нужна.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d8-11-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Каким способом образовано слово «подснежник»?",
+    "image": null,
+    "options": {
+      "A": "переходом из одной части речи в другую",
+      "B": "сложением",
+      "C": "суффиксальным",
+      "D": "приставочно-суффиксальным"
+    },
+    "answer": "D",
+    "explanation": "Под- (приставка) + снег + -ник (суффикс).",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d8-12-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Определите падеж существительного в предложении «Мы мечтали о море».",
+    "image": null,
+    "options": {
+      "A": "винительный",
+      "B": "предложный",
+      "C": "дательный",
+      "D": "родительный"
+    },
+    "answer": "B",
+    "explanation": "Слово «о море» отвечает на вопрос «о ком? о чём?» – предложный падеж.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d8-13-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите глагол несовершенного вида.",
+    "image": null,
+    "options": {
+      "A": "решить",
+      "B": "прочитать",
+      "C": "писать",
+      "D": "написать"
+    },
+    "answer": "C",
+    "explanation": "Глаголы несовершенного вида отвечают на вопрос «что делать?».",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d8-14-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите предложение с правильно оформленной прямой речью.",
+    "image": null,
+    "options": {
+      "A": "«Пойдём гулять», — сказал друг.",
+      "B": "«Пойдём гулять» — сказал друг.",
+      "C": "«Пойдём гулять» сказал друг.",
+      "D": "«Пойдём гулять,» — сказал друг."
+    },
+    "answer": "A",
+    "explanation": "Если прямая речь стоит перед словами автора, после неё ставится запятая и тире.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d8-15-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Подберите синоним к слову «храбрый».",
+    "image": null,
+    "options": {
+      "A": "робкий",
+      "B": "отважный",
+      "C": "осторожный",
+      "D": "послушный"
+    },
+    "answer": "B",
+    "explanation": "Храбрый и отважный – близкие по значению слова.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-rus-226417-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Какие глаголы обладают категорией рода?",
+    "image": null,
+    "options": {
+      "A": "глаголы будущего времени",
+      "B": "глаголы прошедшего времени",
+      "C": "возвратные глаголы",
+      "D": "глаголы настоящего времени"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: глаголы прошедшего времени",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226418-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Определите наклонение глаголов: спойте, сходил бы, напишу.",
+    "image": null,
+    "options": {
+      "A": "условное, повелительное, изъявительное",
+      "B": "повелительное, условное, изъявительное",
+      "C": "изъявительное, повелительное, условное",
+      "D": "условное, изъявительное, повелительное"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: повелительное, условное, изъявительное",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226420-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Какие глаголы являются безличными?",
+    "image": null,
+    "options": {
+      "A": "улыбается, умывается, одевается",
+      "B": "нездоровится, взгрустнулось, дышится",
+      "C": "горевать, ночевать, бушевать",
+      "D": "шелестеть, говорить, устремить"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: нездоровится, взгрустнулось, дышится",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226421-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Какие глаголы относятся к разноспрягаемым?",
+    "image": null,
+    "options": {
+      "A": "видеть, ненавидеть, зависеть, терпеть, обидеть, смотреть, вертеть",
+      "B": "все глаголы на –уть",
+      "C": "бежать, хотеть",
+      "D": "брить, стелить"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: бежать, хотеть",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226423-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Синтаксис и пунктуация",
+    "question": "В каком варианте обстоятельство, выраженное деепричастным оборотом, не обособляется?",
+    "image": null,
+    "options": {
+      "A": "Ребята слушали экскурсовода разинув рот.",
+      "B": "Птенец взъерошивал перышки с жадностью проглотив червячка.",
+      "C": "Приблизившись к хвойному лесу егерь спустил его с поводка.",
+      "D": "Покорившись необходимости переждать ненастье я занялся патронами."
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Ребята слушали экскурсовода разинув рот.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226424-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "В каких глаголах пишется ь?",
+    "image": null,
+    "options": {
+      "A": "в глаголах прошедшего времени",
+      "B": "в глаголах I спряжения условного наклонения",
+      "C": "в инфинитиве, во II лице единственного числа, в повелительном наклонении",
+      "D": "в глаголах II спряжения повелительного наклонения"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: в инфинитиве, во II лице единственного числа, в повелительном наклонении",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226425-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "От каких глаголов образуется форма настоящего времени?",
+    "image": null,
+    "options": {
+      "A": "приехать, сочинить, построить",
+      "B": "написать, дыхнуть, выбросить",
+      "C": "сочинять, помогать, дышать, поздравлять",
+      "D": "выбросить, взять, просмотреть"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: сочинять, помогать, дышать, поздравлять",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226426-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите предложение с деепричастием несовершенного вида:",
+    "image": null,
+    "options": {
+      "A": "Старик отошел, понурив голову.",
+      "B": "Напившись чаю, Василий уселся против огня.",
+      "C": "Лиственницы смиренно сторонились, давая дорогу.",
+      "D": "Отшумев, замолчала листва."
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Лиственницы смиренно сторонились, давая дорогу.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226430-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "Укажите вариант, в котором допущена ошибка в написании слова.",
+    "image": null,
+    "options": {
+      "A": "десант",
+      "B": "коментарий",
+      "C": "имитация",
+      "D": "драма"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: коментарий",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226433-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "Укажите, в каком варианте слово написано без ошибки.",
+    "image": null,
+    "options": {
+      "A": "муравьинный",
+      "B": "фирменый",
+      "C": "безветренный",
+      "D": "серебренный"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: безветренный",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226434-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "В каком варианте слово написано с ошибкой?",
+    "image": null,
+    "options": {
+      "A": "деревянный",
+      "B": "голубиный",
+      "C": "свинной",
+      "D": "пережёванный"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: свинной",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226443-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "Укажите вариант, в котором от всех существительных можно образовать прилагательные с удвоенной –НН-",
+    "image": null,
+    "options": {
+      "A": "кожа, стекло, змея",
+      "B": "тюлень, камень, олово",
+      "C": "клюква, стекло, истина",
+      "D": "цена, лимон, муравей"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: клюква, стекло, истина",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226448-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "В каком предложении употреблено наречие в сравнительной степени?",
+    "image": null,
+    "options": {
+      "A": "Нам обстоятельно рассказали о произошедшем вчера случае.",
+      "B": "Чем ближе мы подходили, тем отчётливее слышались голоса.",
+      "C": "По лесной тропинке быстро передвигался наш отряд.",
+      "D": "Мы давно уже не встречались с нашими друзьями."
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Чем ближе мы подходили, тем отчётливее слышались голоса.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226449-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "В каком варианте дано наречие образа действия?",
+    "image": null,
+    "options": {
+      "A": "работать допоздна",
+      "B": "сослепу не разглядеть",
+      "C": "долго гулять",
+      "D": "трудиться упорно"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: трудиться упорно",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226450-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "В каком предложении употреблено наречие времени?",
+    "image": null,
+    "options": {
+      "A": "С просёлка свернули влево и пошли по хлебам.",
+      "B": "Мы быстро пошли домой, чтоб успеть к началу передачи.",
+      "C": "Отовсюду были слышны звуки музыки.",
+      "D": "Мы допоздна засиделись за составлением нового проекта."
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Мы допоздна засиделись за составлением нового проекта.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226451-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите формообразующую частицу.",
+    "image": null,
+    "options": {
+      "A": "пусть",
+      "B": "что за",
+      "C": "только",
+      "D": "уже"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: пусть",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226452-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите вариант, в котором даны только наречия образа действия:",
+    "image": null,
+    "options": {
+      "A": "тихо, внимательно",
+      "B": "совершенно, утром",
+      "C": "втихомолку, вблизи",
+      "D": "неожиданно, наверху"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: тихо, внимательно",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226453-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "Укажите вариант, в котором все наречия пишутся раздельно:",
+    "image": null,
+    "options": {
+      "A": "узнать (по)наслышке, идти (на)ощупь",
+      "B": "идти (по)двое, присесть (на)корточки",
+      "C": "бежать (на)перегонки, крикнуть (в)сердцах",
+      "D": "находиться (с)наружи, выбирать (на)угад"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: идти (по)двое, присесть (на)корточки",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226454-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "В каком из вариантов употреблён производный предлог?",
+    "image": null,
+    "options": {
+      "A": "Мы сидели за летним столиком, пили чай, делились новостями.",
+      "B": "Языку мы учимся и должны учиться до последних дней жизни.",
+      "C": "Наши сотрудники в течение месяца работали над созданием данного проекта.",
+      "D": "Родина подобна огромному дереву, на котором не сосчитать листьев."
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Наши сотрудники в течение месяца работали над созданием данного проекта.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226455-s8",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите уступительные союзы.",
+    "image": null,
+    "options": {
+      "A": "пока, если",
+      "B": "как ни, несмотря на то что",
+      "C": "для того чтобы, едва",
+      "D": "точно, с тем чтобы"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: как ни, несмотря на то что",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-m8-1-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Takomillashtirilgan o'quv dasturlarining asosiy yondashuvi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Faqat nazorat ishlari",
+      "B": "Kompetensiyaviy yondashuv",
+      "C": "Faqat tarjima usuli",
+      "D": "Faqat axborot yodlatish"
+    },
+    "answer": "B",
+    "explanation": "Dasturlar kompetensiyaga yo'naltirilgan ta'limga asoslanadi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-m8-2-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "O'quv maqsadlari, kutilayotgan natijalar va darslik mazmuni qanday bo'lishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Faqat o'qituvchi tanlovi bilan belgilanishi",
+      "B": "Faqat sinov ishiga bog'liq bo'lishi",
+      "C": "O'zaro uyg'un bo'lishi",
+      "D": "Bir-biridan mustaqil bo'lishi"
+    },
+    "answer": "C",
+    "explanation": "Uyg'unlik dars samaradorligini ta'minlaydi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-m8-3-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Yangi avlod darsliklarining didaktik afzalligi nimada?",
+    "image": null,
+    "options": {
+      "A": "Topshiriqlar tizimi, vizual materiallar va amaliy mashqlarning uyg'unligida",
+      "B": "Faqat rasmlarning ko'pligida",
+      "C": "Faqat savollarning yo'qligida",
+      "D": "Faqat matn hajmining ko'pligida"
+    },
+    "answer": "A",
+    "explanation": "Yangi darsliklar o'quvchini faol o'rganishga yo'naltiradi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-m8-4-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Darslik bilan ishlashning innovatsion usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Darslikdan butunlay voz kechish",
+      "B": "Darslik matnini so'zma-so'z yodlatish",
+      "C": "Darslikni faqat uyga vazifa uchun berish",
+      "D": "Darslik asosida formativ va summativ baholash topshiriqlarini ishlab chiqish"
+    },
+    "answer": "D",
+    "explanation": "Darslik baholash topshiriqlari manbai ham bo'lishi mumkin.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-m8-5-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Tanqidiy fikrlashni rivojlantirishga xizmat qiluvchi topshiriq qaysi?",
+    "image": null,
+    "options": {
+      "A": "Tayyor javobni takrorlash",
+      "B": "Matnni ko'chirib yozish",
+      "C": "Manbani tahlil qilib, o'z fikrini dalil bilan asoslash",
+      "D": "Qoidani yodlash"
+    },
+    "answer": "C",
+    "explanation": "Tahlil va asoslash tanqidiy fikrlashni rivojlantiradi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-d8-1-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi qatorda barcha so'zlar ot turkumiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "tez, sekin, juda",
+      "B": "yaxshi, katta, kichik",
+      "C": "o'qimoq, yozmoq, bormoq",
+      "D": "kitob, daraxt, yaxshilik"
+    },
+    "answer": "D",
+    "explanation": "Ot narsa-buyum va tushunchalarni bildiradi: kim? nima? so'rog'iga javob beradi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d8-2-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fe'lning harakat nomi (noaniq shakli) qaysi qatorda berilgan?",
+    "image": null,
+    "options": {
+      "A": "o'qiydi",
+      "B": "o'qidi",
+      "C": "o'qigan",
+      "D": "o'qimoq"
+    },
+    "answer": "D",
+    "explanation": "Harakat nomi -moq qo'shimchasi bilan yasaladi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d8-3-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi gap sodda gap hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Bahor keldi, qushlar qaytdi.",
+      "B": "Bahor keldi va hamma xursand bo'ldi.",
+      "C": "Bahor kelsa, dalalar yashnaydi.",
+      "D": "Bahor keldi."
+    },
+    "answer": "D",
+    "explanation": "Sodda gapda bitta grammatik asos bo'ladi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d8-4-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "'Bahorda dalalar yashnaydi' gapida ega va kesim to'g'ri ko'rsatilgan qatorni toping.",
+    "image": null,
+    "options": {
+      "A": "ega – dalalar, kesim – yashnaydi",
+      "B": "ega – yashnaydi, kesim – dalalar",
+      "C": "ega – bahorda, kesim – dalalar",
+      "D": "ega – bahorda, kesim – yashnaydi"
+    },
+    "answer": "A",
+    "explanation": "Ega – kim? nima? so'rog'iga, kesim – nima qildi? so'rog'iga javob beradi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d8-5-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi so'z qo'shma so'z hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "maktabdosh",
+      "B": "o'qituvchi",
+      "C": "boshqotirma",
+      "D": "kitobcha"
+    },
+    "answer": "C",
+    "explanation": "Qo'shma so'z ikki mustaqil so'zning qo'shilishidan hosil bo'ladi: bosh + qotirma.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d8-6-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi qatorda antonim (zid ma'noli) so'zlar berilgan?",
+    "image": null,
+    "options": {
+      "A": "katta – ulkan",
+      "B": "issiq – sovuq",
+      "C": "tez – chaqqon",
+      "D": "go'zal – chiroyli"
+    },
+    "answer": "B",
+    "explanation": "Issiq va sovuq – qarama-qarshi ma'noli so'zlar.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d8-7-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbek tilida nechta unli tovush bor?",
+    "image": null,
+    "options": {
+      "A": "8 ta",
+      "B": "6 ta",
+      "C": "5 ta",
+      "D": "10 ta"
+    },
+    "answer": "B",
+    "explanation": "Unlilar: a, o, u, e, i, o'.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d8-8-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi so'z bog'lovchi hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "sari",
+      "B": "ammo",
+      "C": "kabi",
+      "D": "uchun"
+    },
+    "answer": "B",
+    "explanation": "'Ammo' – zidlov bog'lovchisi; qolganlari ko'makchi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d8-9-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Alisher Navoiyning 'Xamsa' asari nechta dostondan iborat?",
+    "image": null,
+    "options": {
+      "A": "7 ta",
+      "B": "3 ta",
+      "C": "4 ta",
+      "D": "5 ta"
+    },
+    "answer": "D",
+    "explanation": "Xamsa – besh doston: Hayrat ul-abror, Farhod va Shirin, Layli va Majnun, Sab'ai sayyor, Saddi Iskandariy.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d8-10-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi gap undalmali gap?",
+    "image": null,
+    "options": {
+      "A": "Ustoz, savolim bor.",
+      "B": "Men maktabga bordim.",
+      "C": "Kitob stol ustida turibdi.",
+      "D": "Bahor keldi."
+    },
+    "answer": "A",
+    "explanation": "Undalma – murojaat qilinayotgan shaxsni bildiradi va vergul bilan ajratiladi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d8-11-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "'O'qiyapman' fe'li qaysi zamon shaklida?",
+    "image": null,
+    "options": {
+      "A": "buyruq shakli",
+      "B": "o'tgan zamon",
+      "C": "kelasi zamon",
+      "D": "hozirgi zamon"
+    },
+    "answer": "D",
+    "explanation": "-yapman qo'shimchasi hozirgi zamon davom fe'li hosil qiladi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d8-12-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi so'z imlosi to'g'ri yozilgan?",
+    "image": null,
+    "options": {
+      "A": "ma'nno",
+      "B": "ma'no",
+      "C": "maano",
+      "D": "mano"
+    },
+    "answer": "B",
+    "explanation": "'Ma'no' so'zida tutuq belgisi (') yoziladi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d8-13-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "To'ldiruvchi qaysi so'roqlarga javob beradi?",
+    "image": null,
+    "options": {
+      "A": "kimni? nimani? kimga? nimaga?",
+      "B": "nima qildi?",
+      "C": "qanday? qaysi?",
+      "D": "qachon? qayerda?"
+    },
+    "answer": "A",
+    "explanation": "To'ldiruvchi ega va kesimga tobe bo'lib, predmetni bildiradi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d8-14-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Aniqlovchi qaysi so'roqlarga javob beradi?",
+    "image": null,
+    "options": {
+      "A": "kimni? nimani?",
+      "B": "qachon? qayerda?",
+      "C": "nima qildi?",
+      "D": "qanday? qaysi? kimning?"
+    },
+    "answer": "D",
+    "explanation": "Aniqlovchi predmetning belgisini yoki qarashliligini bildiradi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d8-15-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ravish qaysi so'roqqa javob beradi?",
+    "image": null,
+    "options": {
+      "A": "qanday? qanaqa tarzda?",
+      "B": "kim?",
+      "C": "nima?",
+      "D": "necha?"
+    },
+    "answer": "A",
+    "explanation": "Ravish harakatning belgisini bildiradi: tez yuguradi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-ona-4639-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "Dissimilyatsiya nima?",
+    "image": null,
+    "options": {
+      "A": "Tovushning tushib qolishi",
+      "B": "Yangi tovush paydo bo'lishi",
+      "C": "Qo'shni tovushlarning bir-biriga o'xshab qolishi",
+      "D": "Bir xil yoki o'xshash ikkita tovushdan birining farqli tovushga aylanishi — artikulyatsiyani yengillashtirish maqsadida"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Bir xil yoki o'xshash ikkita tovushdan birining farqli tovushga aylanishi — artikulyatsiyani yengillashtirish maqsadida",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4640-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "\"Yo'l\" va \"o'l\" so'zlari fonetik jihatdan qanday farqlanadi?",
+    "image": null,
+    "options": {
+      "A": "Ular bir xil",
+      "B": "\"Yo'l\" so'zi boshida \"y\" undosh tovushi bor, \"o'l\" so'zida yo'q — bu minimal juft bo'lib, bitta tovush farqi ma'noni to'liq o'zgartiradi",
+      "C": "Ular faqat yozuvda farq qiladi",
+      "D": "Urg'u joyi farq qiladi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: \"Yo'l\" so'zi boshida \"y\" undosh tovushi bor, \"o'l\" so'zida yo'q — bu minimal juft bo'lib, bitta tovush farqi ma'noni to'liq o'zgartiradi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4641-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "O'zbek tilida \"o'\" harfi qanday tovushni bildiradi va qanday talaffuz qilinadi?",
+    "image": null,
+    "options": {
+      "A": "Lab-lab unli: lablar oldinga cho'zilib dumaloqlashadi, tilning orqa qismi ko'tariladi — \"o\" dan farqi: \"o'\" lablarning kuchliroq qatnashishi va tilning balandroq ko'tarilishi",
+      "B": "Oddiy \"o\" tovushi, farqi yo'q",
+      "C": "Burun orqali aytiladi",
+      "D": "Ikki tovushning qo'shilmasidan hosil bo'ladi"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Lab-lab unli: lablar oldinga cho'zilib dumaloqlashadi, tilning orqa qismi ko'tariladi — \"o\" dan farqi: \"o'\" lablarning kuchliroq qatnashishi va tilning balandroq ko'tarilishi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4642-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "Fonetik tahlilda \"o'qituvchi\" so'zida nechta bo'g'in bor va urg'u qaysi bo'g'inga tushadi?",
+    "image": null,
+    "options": {
+      "A": "3 bo'g'in, 2-bo'g'inga",
+      "B": "3 bo'g'in, oxirgiga",
+      "C": "4 bo'g'in, oxirgi bo'g'inga — o'-qi-tuv-chi",
+      "D": "5 bo'g'in, birinchisiga"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 4 bo'g'in, oxirgi bo'g'inga — o'-qi-tuv-chi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4644-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "O'zbek tilida \"e\" unlisining talaffuzi qanday va u qaysi pozitsiyada \"i\" ga yaqin bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Hech qachon o'zgarmaydi",
+      "B": "Har doim \"a\" ga yaqin aytiladi",
+      "C": "\"e\" — o'rta-old qator, og'iz yarim ochiq aytiladi; urg'usiz bo'g'inda va ba'zi shevalarda \"i\" ga yaqinlashib talaffuz qilinadi (redutsiyalanish)",
+      "D": "Har doim \"i\" kabi talaffuz qilinadi"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: \"e\" — o'rta-old qator, og'iz yarim ochiq aytiladi; urg'usiz bo'g'inda va ba'zi shevalarda \"i\" ga yaqinlashib talaffuz qilinadi (redutsiyalanish)",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4645-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Leksikologiya va frazeologiya",
+    "question": "Fonemaning distintiv (farqlovchi) funksiyasi nima?",
+    "image": null,
+    "options": {
+      "A": "Fonemaning so'z ma'nosini farqlovchi minimal til birligi sifatidagi vazifasi — masalan, \"bol\" va \"pol\" so'zlarida /b/ va /p/ fonemaları so'zlarni bir-biridan farqlaydi",
+      "B": "So'zni bo'g'inlarga ajratish vazifasi",
+      "C": "Tovushni baland aytish vazifasi",
+      "D": "Tovushni chiroyli qilish vazifasi"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Fonemaning so'z ma'nosini farqlovchi minimal til birligi sifatidagi vazifasi — masalan, \"bol\" va \"pol\" so'zlarida /b/ va /p/ fonemaları so'zlarni bir-biridan farqlaydi",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-ona-4650-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Grafika va orfografiya (imlo qoidalari)",
+    "question": "Diakritik belgilar nima va o'zbek yozuvidagi vazifasi?",
+    "image": null,
+    "options": {
+      "A": "Harflarning bosh va kichik shakllari",
+      "B": "Asosiy harflarga qo'shiladigan qo'shimcha belgilar (apostrof, tutuq belgisi va b.); o'zbek lotinsida tutuq belgisi (') g' va o' harflarida tovushning qo'shimcha artikulyatsiyasini (uvular va lablashtirish) ifodalaydi",
+      "C": "Gapda tinish belgilari",
+      "D": "Faqat matematikada ishlatiladigan belgilar"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Asosiy harflarga qo'shiladigan qo'shimcha belgilar (apostrof, tutuq belgisi va b.); o'zbek lotinsida tutuq belgisi (') g' va o' harflarida tovushning qo'shimcha artikulyatsiyasini (uvular va lablashtirish) ifodalaydi",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-ona-4652-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "\"Metateza\" fonetik hodisasi nima va bunga o'zbek tilidan misol keltiring?",
+    "image": null,
+    "options": {
+      "A": "Yangi tovush qo'shilishi",
+      "B": "So'z tarkibidagi tovush yoki bo'g'inlarning o'rin almashinishi; masalan, \"kafsh\" > \"kavush\", \"daftar\" dan \"dafter\" shakli — bu hodisa ko'pincha so'z qarz olishda yoki og'zaki nutqda sodir bo'ladi",
+      "C": "Ikkita tovushning birlashishi",
+      "D": "Tovush tushib qolishi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: So'z tarkibidagi tovush yoki bo'g'inlarning o'rin almashinishi; masalan, \"kafsh\" > \"kavush\", \"daftar\" dan \"dafter\" shakli — bu hodisa ko'pincha so'z qarz olishda yoki og'zaki nutqda sodir bo'ladi",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-ona-4656-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "O'zbek tilidagi uvular tovushlar (/q/ va /g'/) va ular qanday artikulyatsiya qilinadi?",
+    "image": null,
+    "options": {
+      "A": "Burun bo'shlig'i orqali hosil bo'ladi",
+      "B": "Lablar orqali hosil bo'ladi",
+      "C": "Til uchi bilan tish orqasida hosil bo'ladi",
+      "D": "Til orqa qismining kichik til (uvula) yoki unga yaqin bo'g'iz devori bilan birikishi yordamida hosil bo'ladi; /q/ — uvular portlovchi jarangsiz, /g'/ — uvular sirg'aluvchi jarangli; bu tovushlar o'zbek tilini arab, mo'g'ul ta'sirida o'zlashtirilgan"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Til orqa qismining kichik til (uvula) yoki unga yaqin bo'g'iz devori bilan birikishi yordamida hosil bo'ladi; /q/ — uvular portlovchi jarangsiz, /g'/ — uvular sirg'aluvchi jarangli; bu tovushlar o'zbek tilini arab, mo'g'ul ta'sirida o'zlashtirilgan",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-ona-4658-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "\"Singarmonizm\" qonuni nima va u o'zbek tilida qanday darajada saqlangan?",
+    "image": null,
+    "options": {
+      "A": "So'zlar orasidagi bog'liqlik qonuni",
+      "B": "Bir so'z ichidagi barcha unlillar ma'lum fonetik kategoriya (old-orqa, lab-labsiz) bo'yicha uyg'unlashishi qonuni; o'zbek tilida singarmonizm tarixan bo'lgan, lekin hozirgi adabiy tilda deyarli yo'qolgan — faqat ba'zi qo'shimchalarda (masalan, -lar/-lar yagona shakl) va shevalarda qoldiqlari bor",
+      "C": "Bo'g'inlarning tartibini belgilovchi qonun",
+      "D": "Undoshlarning bir-biriga ta'siri qonuni"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Bir so'z ichidagi barcha unlillar ma'lum fonetik kategoriya (old-orqa, lab-labsiz) bo'yicha uyg'unlashishi qonuni; o'zbek tilida singarmonizm tarixan bo'lgan, lekin hozirgi adabiy tilda deyarli yo'qolgan — faqat ba'zi qo'shimchalarda (masalan, -lar/-lar yagona shakl) va shevalarda qoldiqlari bor",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-ona-4720-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Grafika va orfografiya (imlo qoidalari)",
+    "question": "\"Ko'cha\" so'zini bo'g'inga ajratingda qaysi bo'g'in ochiq, qaysi biri yopiq?",
+    "image": null,
+    "options": {
+      "A": "Ikkala bo'g'in ham yopiq",
+      "B": "ko' — yopiq, cha — ochiq",
+      "C": "Ikkala bo'g'in ham ochiq",
+      "D": "ko' — ochiq (unli bilan tugagan), cha — ochiq (unli bilan tugagan); ikkala bo'g'in ham ochiq"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: ko' — ochiq (unli bilan tugagan), cha — ochiq (unli bilan tugagan); ikkala bo'g'in ham ochiq",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4722-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Grafika va orfografiya (imlo qoidalari)",
+    "question": "\"Matematik\" so'zini bo'g'inga to'g'ri ajrating?",
+    "image": null,
+    "options": {
+      "A": "mat-e-ma-tik",
+      "B": "mat-emat-ik",
+      "C": "ma-tem-a-tik",
+      "D": "ma-te-ma-tik"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: ma-te-ma-tik",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4723-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "O'zbek tilida qaysi qo'shimchalar qo'shilganda urg'u siljimaydi?",
+    "image": null,
+    "options": {
+      "A": "Barcha qo'shimchalar urg'uni siljitadi",
+      "B": "Inkor qo'shimchasi (-ma/-mas), so'roq yuklamasi (-mi) va ba'zi modal qo'shimchalar qo'shilganda urg'u ular oldidagi bo'g'inda qoladi, qo'shimchaga o'tmaydi",
+      "C": "Faqat kelishik qo'shimchalari urg'uni siljitmaydi",
+      "D": "Hech qanday qo'shimcha urg'uni siljitmaydi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Inkor qo'shimchasi (-ma/-mas), so'roq yuklamasi (-mi) va ba'zi modal qo'shimchalar qo'shilganda urg'u ular oldidagi bo'g'inda qoladi, qo'shimchaga o'tmaydi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4725-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "Undosh birikmasi bo'lgan so'zda bo'g'in chegarasi qanday belgilanadi?",
+    "image": null,
+    "options": {
+      "A": "Barcha undoshlar bir bo'g'inga o'tadi",
+      "B": "Ikki undosh orasida bo'g'in chegarasi o'tadi — birinchi undosh oldingi bo'g'in bilan, ikkinchisi keyingi bo'g'in bilan qoladi: \"daftar\" > daf-tar",
+      "C": "Undosh birikmasi bo'lsa bo'g'inga ajratib bo'lmaydi",
+      "D": "Barcha undoshlar oldingi bo'g'inda qoladi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Ikki undosh orasida bo'g'in chegarasi o'tadi — birinchi undosh oldingi bo'g'in bilan, ikkinchisi keyingi bo'g'in bilan qoladi: \"daftar\" > daf-tar",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4726-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "\"O'zbek\" so'zida bo'g'inlar va urg'u qayerda?",
+    "image": null,
+    "options": {
+      "A": "o'z-bek, urg'u ikkinchi bo'g'in — bek'da",
+      "B": "o'zb-ek, urg'u oxirida",
+      "C": "o'-zbek, urg'u birinchi bo'g'inda",
+      "D": "o'z-bek, urg'u birinchi bo'g'inda"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: o'z-bek, urg'u ikkinchi bo'g'in — bek'da",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4727-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Morfologiya: ot, sifat, son, olmosh",
+    "question": "\"Boraman\" so'zida urg'u qayerda va nima uchun?",
+    "image": null,
+    "options": {
+      "A": "\"man\" da — so'nggi bo'g'in, chunki o'zbek tilida urg'u odatda so'nggi bo'g'inga tushadi",
+      "B": "\"ra\" da — o'rta bo'g'in",
+      "C": "\"bo\" da — birinchi bo'g'in",
+      "D": "Urg'u har doim o'zgarib turadi"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: \"man\" da — so'nggi bo'g'in, chunki o'zbek tilida urg'u odatda so'nggi bo'g'inga tushadi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4730-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "\"Kelibsiz\" so'zida bo'g'inlar va urg'u qayerda?",
+    "image": null,
+    "options": {
+      "A": "ke-li-bsiz, urg'u birinchida",
+      "B": "ke-lib-siz, urg'u \"ke\" da",
+      "C": "kel-ib-siz, urg'u o'rtada",
+      "D": "ke-lib-siz, urg'u so'nggi \"siz\" bo'g'inida"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: ke-lib-siz, urg'u so'nggi \"siz\" bo'g'inida",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4731-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Morfologiya: ot, sifat, son, olmosh",
+    "question": "O'zbek tilida so'roq yuklamasi \"-mi\" qo'shilganda urg'u qayerda bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "\"-mi\" yuklamasiga o'tadi",
+      "B": "Urg'u yo'q bo'lib qoladi",
+      "C": "Birinchi bo'g'inga o'tadi",
+      "D": "\"-mi\" oldidagi bo'g'inda qoladi — masalan, \"bormi?\" da urg'u \"bor\" da"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: \"-mi\" oldidagi bo'g'inda qoladi — masalan, \"bormi?\" da urg'u \"bor\" da",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4732-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Grafika va orfografiya (imlo qoidalari)",
+    "question": "Uch undosh ketma-ket kelgan so'zda bo'g'in chegarasi qanday belgilanadi? (masalan: \"instinkt\")",
+    "image": null,
+    "options": {
+      "A": "Barcha undoshlar keyingi bo'g'inga o'tadi",
+      "B": "Bunday so'zlar bo'g'inga ajratilmaydi",
+      "C": "Odatda birinchi undosh oldingi bo'g'inda, qolgan ikkitasi keyingi bo'g'in boshida keladi: in-stinkt",
+      "D": "Barcha undoshlar birinchi bo'g'inda"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Odatda birinchi undosh oldingi bo'g'inda, qolgan ikkitasi keyingi bo'g'in boshida keladi: in-stinkt",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4733-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "Nutq sur'ati va urg'u o'rtasidagi bog'liqlik qanday?",
+    "image": null,
+    "options": {
+      "A": "Nutq sur'ati bo'g'inlarga ta'sir qilmaydi",
+      "B": "Hech qanday bog'liqlik yo'q",
+      "C": "Tez nutqda urg'u kuchayadi",
+      "D": "Tez nutqda urg'usiz bo'g'inlar qisqarib, redutsiyalanadi — unlilar sifati o'zgaradi yoki tushib qoladi; urg'uli bo'g'in aniqroq saqlanadi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Tez nutqda urg'usiz bo'g'inlar qisqarib, redutsiyalanadi — unlilar sifati o'zgaradi yoki tushib qoladi; urg'uli bo'g'in aniqroq saqlanadi",
+    "session": 8,
+    "difficulty": "medium"
   }
 ]
