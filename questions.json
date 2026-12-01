@@ -36821,5 +36821,473 @@
     "explanation": "To'g'ri javob — Faoliyat maqsadlari, resurslari va kutilayotgan natijalarni oldindan asoslab berish",
     "session": 6,
     "difficulty": "medium"
+  },
+  {
+    "id": "bmba-rus-1-s5",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "В каком слове все согласные глухие?",
+    "image": null,
+    "options": {
+      "A": "фактор",
+      "B": "печать",
+      "C": "рецепт",
+      "D": "ученик"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: печать",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-2-s5",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "Укажите синоним к фразеологизму в поте лица.",
+    "image": null,
+    "options": {
+      "A": "махать руками",
+      "B": "засучив рукава",
+      "C": "обеими руками",
+      "D": "спустя рукава"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: засучив рукава",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-5-s5",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "Какое слово образовано способом сложения?",
+    "image": null,
+    "options": {
+      "A": "перевод",
+      "B": "пешеход",
+      "C": "переход",
+      "D": "приворот"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: пешеход",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-8-s5",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "В каком варианте ответа правильно указана грамматическая основа предложения? В приёмной дамы живописной группой окружали стол с журналами.",
+    "image": null,
+    "options": {
+      "A": "стол с журналами",
+      "B": "дамы окружали",
+      "C": "окружали стол",
+      "D": "живописной группой"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: дамы окружали",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-9-s5",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "Укажите верную характеристику предложения (знаки препинания не расставлены). Он наскоро выхлебнул чашку отказался от второй и ушёл опять за ворота в каком-то беспокойстве явно было что старика огорчало небрежение Печорина тем более что он мне недавно говорил о своей с ним дружбе и ещё час тому назад был уверен что он прибежит как только услышит его имя.",
+    "image": null,
+    "options": {
+      "A": "сложноподчинённое предложение с последовательным подчинением",
+      "B": "простое распространённое предложение с однородными членами",
+      "C": "сложное предложение с бессоюзной и подчинительной связью",
+      "D": "сложное предложение с сочинительной и подчинительной связью"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: сложное предложение с бессоюзной и подчинительной связью",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-10-s5",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "В каком варианте ответа правильно указаны все цифры, на месте которых должны стоять запятые (знаки препинания не расставлены)? Ветер был всё сильнее(1) и(2) хотя мы валились с ног(3) от усталости(4) мы шли дальше(5) чтобы до заката успеть домой.",
+    "image": null,
+    "options": {
+      "A": "1, 2, 4",
+      "B": "1, 2, 4, 5",
+      "C": "2, 3, 5",
+      "D": "1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: 1, 2, 4, 5",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-11-s5",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "Укажите пример с ошибкой в образовании формы слова.",
+    "image": null,
+    "options": {
+      "A": "несколько гектаров земли",
+      "B": "более лучшие условия",
+      "C": "поезжай чуть медленнее",
+      "D": "с пятьюдесятью туристами"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: более лучшие условия",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-13-s5",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "«Схватка произошла в тот же день за вечерним чаем. Павел Петрович сошёл в гостиную уже готовый к бою, раздражённый и решительный. Он ждал только предлога, чтобы накинуться на врага...». Укажите героя-противника, вынудившего пойти на решительные меры.",
+    "image": null,
+    "options": {
+      "A": "Базаров",
+      "B": "Одинцова",
+      "C": "Аркадий",
+      "D": "Ситников"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Базаров",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-14-s5",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "Укажите верную характеристику ранних произведений М.Горького.",
+    "image": null,
+    "options": {
+      "A": "Правдиво и ярко описано внутреннее разложение царской армии, деградация некогда элитной части русского общества. Герой показан в процессе постепенного прозрения.",
+      "B": "Каждый герой, какие бы идеи он не разделял, хочет мира, возможности жить на родной земле, обрабатывать её, растить детей. Все они любят жизнь, полны желания помочь другим, спасти ближнего.",
+      "C": "Образ исключительной личности противостоит традициям, законам, обычаям и предрассудкам общества. Предъявляемые требования героя расходятся с общественным мнением.",
+      "D": "Жизнь народа предстаёт как косный, мрачный и отупляющий быт. Даже бунты не могут изменить этой косности. Изображённые помещики и их наследники − ущербные, жалкие и нелепые люди."
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Образ исключительной личности противостоит традициям, законам, обычаям и предрассудкам общества. Предъявляемые требования героя расходятся с общественным мнением.",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-15-s5",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "В каком варианте ответа говорится о романе В.Пелевина «Омон Ра»?",
+    "image": null,
+    "options": {
+      "A": "Герои романа не могут понять, какой из сюжетов с их участием есть явь, а какой − сновидение. Обе эти плоскости слишком похожи на настоящие.",
+      "B": "Главный герой романа с детства мечтает о полёте в космос, поэтому поступает в лётное училище, где всех курсантов лишают ног и обучают ходить на протезах.",
+      "C": "Действие романа происходит в Москве в 1990-е годы. Люди обо всём узнают из СМИ. Главный герой представляет собой собирательный образ целого поколения.",
+      "D": "Под руководством своего наставника герой догадывается о бессмысленности вопроса о том, где кончается иллюзия и начинается реальность."
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Главный герой романа с детства мечтает о полёте в космос, поэтому поступает в лётное училище, где всех курсантов лишают ног и обучают ходить на протезах.",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-16-s5",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "В год − у него тверда была нога, В три − не слова низал, а жемчуга, И речь его не речью ты зови, − Зови её поэмою любви. Героя какого произведения так описывает А. Навои?",
+    "image": null,
+    "options": {
+      "A": "«Лейли и Меджнун»",
+      "B": "«Семь планет»",
+      "C": "«Стена Искандера»",
+      "D": "«Фархад и Ширин»"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: «Лейли и Меджнун»",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-18-s5",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "Укажите слово, образованное способом сложения.",
+    "image": null,
+    "options": {
+      "A": "пищеварение",
+      "B": "препарат",
+      "C": "пациент",
+      "D": "пенициллин"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: пищеварение",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-19-s5",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "Какое слово НЕ ЯВЛЯЕТСЯ научным термином?",
+    "image": null,
+    "options": {
+      "A": "антибиотик",
+      "B": "биоматериал",
+      "C": "пневмония",
+      "D": "применение"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: применение",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-1-s6",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "В каком слове все согласные глухие?",
+    "image": null,
+    "options": {
+      "A": "фактор",
+      "B": "печать",
+      "C": "рецепт",
+      "D": "ученик"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: печать",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-2-s6",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "Укажите синоним к фразеологизму в поте лица.",
+    "image": null,
+    "options": {
+      "A": "махать руками",
+      "B": "засучив рукава",
+      "C": "обеими руками",
+      "D": "спустя рукава"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: засучив рукава",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-5-s6",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "Какое слово образовано способом сложения?",
+    "image": null,
+    "options": {
+      "A": "перевод",
+      "B": "пешеход",
+      "C": "переход",
+      "D": "приворот"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: пешеход",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-8-s6",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "В каком варианте ответа правильно указана грамматическая основа предложения? В приёмной дамы живописной группой окружали стол с журналами.",
+    "image": null,
+    "options": {
+      "A": "стол с журналами",
+      "B": "дамы окружали",
+      "C": "окружали стол",
+      "D": "живописной группой"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: дамы окружали",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-9-s6",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "Укажите верную характеристику предложения (знаки препинания не расставлены). Он наскоро выхлебнул чашку отказался от второй и ушёл опять за ворота в каком-то беспокойстве явно было что старика огорчало небрежение Печорина тем более что он мне недавно говорил о своей с ним дружбе и ещё час тому назад был уверен что он прибежит как только услышит его имя.",
+    "image": null,
+    "options": {
+      "A": "сложноподчинённое предложение с последовательным подчинением",
+      "B": "простое распространённое предложение с однородными членами",
+      "C": "сложное предложение с бессоюзной и подчинительной связью",
+      "D": "сложное предложение с сочинительной и подчинительной связью"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: сложное предложение с бессоюзной и подчинительной связью",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-10-s6",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "В каком варианте ответа правильно указаны все цифры, на месте которых должны стоять запятые (знаки препинания не расставлены)? Ветер был всё сильнее(1) и(2) хотя мы валились с ног(3) от усталости(4) мы шли дальше(5) чтобы до заката успеть домой.",
+    "image": null,
+    "options": {
+      "A": "1, 2, 4",
+      "B": "1, 2, 4, 5",
+      "C": "2, 3, 5",
+      "D": "1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: 1, 2, 4, 5",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-11-s6",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "Укажите пример с ошибкой в образовании формы слова.",
+    "image": null,
+    "options": {
+      "A": "несколько гектаров земли",
+      "B": "более лучшие условия",
+      "C": "поезжай чуть медленнее",
+      "D": "с пятьюдесятью туристами"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: более лучшие условия",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-13-s6",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "«Схватка произошла в тот же день за вечерним чаем. Павел Петрович сошёл в гостиную уже готовый к бою, раздражённый и решительный. Он ждал только предлога, чтобы накинуться на врага...». Укажите героя-противника, вынудившего пойти на решительные меры.",
+    "image": null,
+    "options": {
+      "A": "Базаров",
+      "B": "Одинцова",
+      "C": "Аркадий",
+      "D": "Ситников"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Базаров",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-14-s6",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "Укажите верную характеристику ранних произведений М.Горького.",
+    "image": null,
+    "options": {
+      "A": "Правдиво и ярко описано внутреннее разложение царской армии, деградация некогда элитной части русского общества. Герой показан в процессе постепенного прозрения.",
+      "B": "Каждый герой, какие бы идеи он не разделял, хочет мира, возможности жить на родной земле, обрабатывать её, растить детей. Все они любят жизнь, полны желания помочь другим, спасти ближнего.",
+      "C": "Образ исключительной личности противостоит традициям, законам, обычаям и предрассудкам общества. Предъявляемые требования героя расходятся с общественным мнением.",
+      "D": "Жизнь народа предстаёт как косный, мрачный и отупляющий быт. Даже бунты не могут изменить этой косности. Изображённые помещики и их наследники − ущербные, жалкие и нелепые люди."
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Образ исключительной личности противостоит традициям, законам, обычаям и предрассудкам общества. Предъявляемые требования героя расходятся с общественным мнением.",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-15-s6",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "В каком варианте ответа говорится о романе В.Пелевина «Омон Ра»?",
+    "image": null,
+    "options": {
+      "A": "Герои романа не могут понять, какой из сюжетов с их участием есть явь, а какой − сновидение. Обе эти плоскости слишком похожи на настоящие.",
+      "B": "Главный герой романа с детства мечтает о полёте в космос, поэтому поступает в лётное училище, где всех курсантов лишают ног и обучают ходить на протезах.",
+      "C": "Действие романа происходит в Москве в 1990-е годы. Люди обо всём узнают из СМИ. Главный герой представляет собой собирательный образ целого поколения.",
+      "D": "Под руководством своего наставника герой догадывается о бессмысленности вопроса о том, где кончается иллюзия и начинается реальность."
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Главный герой романа с детства мечтает о полёте в космос, поэтому поступает в лётное училище, где всех курсантов лишают ног и обучают ходить на протезах.",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-16-s6",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "В год − у него тверда была нога, В три − не слова низал, а жемчуга, И речь его не речью ты зови, − Зови её поэмою любви. Героя какого произведения так описывает А. Навои?",
+    "image": null,
+    "options": {
+      "A": "«Лейли и Меджнун»",
+      "B": "«Семь планет»",
+      "C": "«Стена Искандера»",
+      "D": "«Фархад и Ширин»"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: «Лейли и Меджнун»",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-18-s6",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "Укажите слово, образованное способом сложения.",
+    "image": null,
+    "options": {
+      "A": "пищеварение",
+      "B": "препарат",
+      "C": "пациент",
+      "D": "пенициллин"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: пищеварение",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-rus-19-s6",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
+    "question": "Какое слово НЕ ЯВЛЯЕТСЯ научным термином?",
+    "image": null,
+    "options": {
+      "A": "антибиотик",
+      "B": "биоматериал",
+      "C": "пневмония",
+      "D": "применение"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: применение",
+    "session": 6,
+    "difficulty": "hard"
   }
 ]
