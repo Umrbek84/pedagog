@@ -32688,5 +32688,1715 @@ window.QUESTIONS_DB = [
     "explanation": "Asosiy bilim: to'g'ri javob — 1992-yil 8-dekabr",
     "session": 5,
     "difficulty": "easy"
+  },
+  {
+    "id": "vz-mat-1-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_01.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 7",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-2-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_02.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 7",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-3-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_03.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 6",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-4-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_04.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 93 500",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-5-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_05.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 8",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-6-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_06.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) (3√2 + 2√3 + √30) / 12",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-7-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_07.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 1",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-8-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_08.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 60",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-9-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_09.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 15 3/4",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-10-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_10.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) −11,1",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-11-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_11.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 2c − 2b",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-12-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_12.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) III",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-13-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_13.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) tg²(2α) + ctg²(2α) + 1",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-14-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_14.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) [4; +∞)",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-15-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_15.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 2023",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-16-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_16.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 1 ta",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-17-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_17.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) −18",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-18-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_18.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 1 ta",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-19-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_19.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) −5",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-20-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_20.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 7 ta",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-21-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_21.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) −2; 4",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-22-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_22.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 4 log₂ e",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-23-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_23.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) ln(√(3/7))",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-24-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_24.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 6",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-25-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_25.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 54",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-26-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_26.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 300",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-27-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_27.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 135°",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-28-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_28.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 8√2",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-29-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_29.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) √111",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-30-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_30.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 3√3",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-31-s5",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_31.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 128 ta",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-mat-32-s6",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_mat_32.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 41 ta",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-1-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_01.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 2, 4",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-2-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_02.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 25/8",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-3-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_03.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) √5 marta ortadi",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-4-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_04.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 1",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-5-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_05.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) μ₂ > μ₁ = μ₃",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-6-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_06.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 34,6",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-7-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_07.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 130",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-8-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_08.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 25/9 marta kamayadi",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-9-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_09.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 13",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-10-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_10.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) −√3π² / 32",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-11-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_11.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) izoxorik; o‘zgarmaydi",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-12-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_12.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) o‘zgarmagan",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-13-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_13.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 1,08",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-14-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_14.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 193",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-15-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_15.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 73",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-16-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_16.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 5·10¹³",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-17-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_17.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 0,2",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-18-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_18.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) ortadi",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-19-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_19.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 2,4",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-20-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_20.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 35",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-21-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_21.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 2",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-22-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_22.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 4",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-23-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_23.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 2/3",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-24-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_24.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 3/2",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-25-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_25.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 400",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-26-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_26.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 20",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-27-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_27.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 25",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-28-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_28.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 1,2",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-29-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_29.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 82",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-30-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_30.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) mₑc",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-31-s5",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_31.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 6,4",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-fiz-32-s6",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_fiz_32.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 3",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-1-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_01.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 2·Nₐ",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-2-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_02.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 1, 3, 4",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-3-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_03.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 2:1",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-4-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_04.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) a-6; b-5; c-2; d-3",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-5-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_05.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) +1",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-6-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_06.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 2, 4",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-7-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_07.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 2",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-8-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_08.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) temperaturani oshirish, bosimni kamaytirish, metanning konsentratsiyasini oshirish",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-9-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_09.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 26,2",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-10-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_10.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) natriy digidroortofosfat (NaH₂PO₄)",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-11-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_11.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 3",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-12-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_12.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) KOH, yashil, MnO₄²⁻",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-13-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_13.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 0,702",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-14-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_14.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 3",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-15-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_15.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 0,48 mol o‘yuvchi natriy bilan reaksiyaga kirishib o‘rta tuz hosil qiladi",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-16-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_16.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) Fe",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-17-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_17.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 171,5",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-18-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_18.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 1, 3, 4, 5",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-19-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_19.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 21",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-20-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_20.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) propan",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-21-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_21.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 1,08",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-22-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_22.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) metanni suv bug‘i bilan konversiyasi: CH₄ + H₂O = CO + 3H₂",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-23-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_23.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 50",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-24-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_24.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 11,04",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-25-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_25.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 226",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-26-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_26.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 1, 2, 5",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-27-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_27.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) +2",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-28-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_28.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 1",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-29-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_29.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 120",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-30-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_30.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 1 va 3 − CuSO₄ + NaOH; 2 va 4 − lakmus",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "vz-kim-31-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
+    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/vz_kim_31.png",
+    "options": {
+      "A": "A variant",
+      "B": "B variant",
+      "C": "C variant",
+      "D": "D variant"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) X modda palmitin kislotadan farqli bromli suvni rangsizlantiradi",
+    "session": 5,
+    "difficulty": "hard"
   }
 ];

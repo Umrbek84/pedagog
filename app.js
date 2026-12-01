@@ -1971,6 +1971,7 @@ function renderQuestion() {
   const imgTag = document.getElementById('questionImage');
   if (q.image) {
     imgTag.src = q.image;
+    imgTag.style.maxHeight = /vz_/.test(q.image) ? 'none' : '';
     imgBox.style.display = 'block';
   } else {
     imgBox.style.display = 'none';
@@ -2304,7 +2305,7 @@ function renderReviewList() {
         </span>
       </div>
       <div class="review-q-text">${escapeHtml(formatCleanMath(q.question))}</div>
-      ${q.image ? `<div style="margin: 0.5rem 0;"><img src="${q.image}" style="max-width: 100%; max-height: 220px; border-radius: 6px;"></div>` : ''}
+      ${q.image ? `<div style="margin: 0.5rem 0;"><img src="${q.image}" style="max-width: 100%; ${/vz_/.test(q.image) ? '' : 'max-height: 220px;'} border-radius: 6px;"></div>` : ''}
       <div class="review-ans-row">
         <div>
           <span style="font-size: 0.8rem; color: var(--text-muted);">Sizning javobingiz:</span><br>
