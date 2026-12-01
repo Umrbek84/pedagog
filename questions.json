@@ -43769,5 +43769,1445 @@
     "explanation": "To'g'ri javob: uch yil",
     "session": 7,
     "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-m7-1-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Samarali baholashning asosiy tamoyillari qaysi qatorda to'g'ri ko'rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Qat'iylik, yodlash, takrorlash va nazorat",
+      "B": "Validlik, ishonchlilik, adolatlilik va shaffoflik",
+      "C": "Tezkorlik, jazolash, taqqoslash va yashirinlik",
+      "D": "Ommaviylik, raqobat, reyting va mukofot"
+    },
+    "answer": "B",
+    "explanation": "Baholashning asosiy tamoyillari: validlik, ishonchlilik, adolatlilik, shaffoflik.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-m7-2-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash topshirig'i aynan o'lchanishi kerak bo'lgan kompetensiyani o'lchasa, bu baholashning qaysi tamoyiliga mos keladi?",
+    "image": null,
+    "options": {
+      "A": "Ishonchlilik",
+      "B": "Validlik",
+      "C": "Qat'iylik",
+      "D": "Shaffoflik"
+    },
+    "answer": "B",
+    "explanation": "Validlik – baholash vositasi o'lchanishi lozim bo'lgan natijani aniq o'lchashi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-m7-3-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Bir xil ishni turli o'qituvchilar tekshirganda ham deyarli bir xil natija chiqishi baholashning qaysi tamoyilini ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "Shaffoflik",
+      "B": "Validlik",
+      "C": "Ishonchlilik",
+      "D": "Tezkorlik"
+    },
+    "answer": "C",
+    "explanation": "Ishonchlilik – natijalarning barqaror va takrorlanuvchan bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-m7-4-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash mezonlari va ball berish tartibining topshiriq boshlanmasdan oldin o'quvchilarga ma'lum qilinishi qaysi tamoyilga tegishli?",
+    "image": null,
+    "options": {
+      "A": "Validlik",
+      "B": "Taqqoslash",
+      "C": "Shaffoflik",
+      "D": "Ishonchlilik"
+    },
+    "answer": "C",
+    "explanation": "Shaffoflik – mezonlar o'quvchiga oldindan ochiq bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-m7-5-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Quyidagilardan qaysi biri o'quvchi rivojlanishiga qaratilgan samarali fikr-mulohazaga (feedback) xos?",
+    "image": null,
+    "options": {
+      "A": "Faqat umumiy baho qo'yish bilan cheklanishi",
+      "B": "Aniq, o'z vaqtida berilgan va o'quvchini keyingi qadamga yo'naltiruvchi bo'lishi",
+      "C": "Natijani eng so'nggi imtihondan keyin aytish",
+      "D": "Xatolarni sinf oldida muhokama qilish"
+    },
+    "answer": "B",
+    "explanation": "Samarali feedback aniq, o'z vaqtida va yo'naltiruvchi bo'ladi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-d7-1-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choose the correct form: If I ___ more time, I would travel around the world.",
+    "image": null,
+    "options": {
+      "A": "will have",
+      "B": "have",
+      "C": "would have",
+      "D": "had"
+    },
+    "answer": "D",
+    "explanation": "Second conditional: If + past simple, would + infinitive.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d7-2-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choose the correct sentence.",
+    "image": null,
+    "options": {
+      "A": "She lives in Tashkent since 2015.",
+      "B": "She live in Tashkent since 2015.",
+      "C": "She is living in Tashkent since 2015.",
+      "D": "She has lived in Tashkent since 2015."
+    },
+    "answer": "D",
+    "explanation": "'Since' + a point in time requires the present perfect.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d7-3-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complete the sentence: By the time we arrived, the film ___.",
+    "image": null,
+    "options": {
+      "A": "had already started",
+      "B": "already started",
+      "C": "has already started",
+      "D": "was already start"
+    },
+    "answer": "A",
+    "explanation": "Past perfect shows an action completed before another past action.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d7-4-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choose the correct passive form: The bridge ___ in 1998.",
+    "image": null,
+    "options": {
+      "A": "built",
+      "B": "was built",
+      "C": "was build",
+      "D": "has built"
+    },
+    "answer": "B",
+    "explanation": "Past simple passive: was/were + past participle.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d7-5-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choose the correct reported speech: She said, \"I am tired.\"",
+    "image": null,
+    "options": {
+      "A": "She said that she has been tired.",
+      "B": "She said that she was tired.",
+      "C": "She said that I was tired.",
+      "D": "She said that she is tired."
+    },
+    "answer": "B",
+    "explanation": "In reported speech present simple shifts to past simple.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d7-6-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choose the word that means 'very happy': ",
+    "image": null,
+    "options": {
+      "A": "delighted",
+      "B": "anxious",
+      "C": "exhausted",
+      "D": "reluctant"
+    },
+    "answer": "A",
+    "explanation": "Delighted = extremely pleased.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d7-7-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Which word is the opposite of 'generous'?",
+    "image": null,
+    "options": {
+      "A": "friendly",
+      "B": "selfish",
+      "C": "honest",
+      "D": "kind"
+    },
+    "answer": "B",
+    "explanation": "Generous ≠ selfish.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d7-8-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choose the correct article: She is ___ honest person.",
+    "image": null,
+    "options": {
+      "A": "an",
+      "B": "a",
+      "C": "no article",
+      "D": "the"
+    },
+    "answer": "A",
+    "explanation": "'Honest' begins with a vowel sound, so we use 'an'.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d7-9-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choose the correct form: Neither of the students ___ the answer.",
+    "image": null,
+    "options": {
+      "A": "knows",
+      "B": "have known",
+      "C": "know",
+      "D": "are knowing"
+    },
+    "answer": "A",
+    "explanation": "'Neither of' takes a singular verb in formal English.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d7-10-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choose the correct preposition: He is good ___ solving problems.",
+    "image": null,
+    "options": {
+      "A": "in",
+      "B": "for",
+      "C": "on",
+      "D": "at"
+    },
+    "answer": "D",
+    "explanation": "Good at + noun/gerund.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d7-11-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Which sentence is correct?",
+    "image": null,
+    "options": {
+      "A": "I look forward for seeing you.",
+      "B": "I look forward to seeing you.",
+      "C": "I look forward to see you.",
+      "D": "I look forward seeing you."
+    },
+    "answer": "B",
+    "explanation": "'Look forward to' is followed by a gerund.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d7-12-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choose the correct comparative: This exercise is ___ than the previous one.",
+    "image": null,
+    "options": {
+      "A": "more difficult",
+      "B": "most difficult",
+      "C": "more difficulter",
+      "D": "difficulter"
+    },
+    "answer": "A",
+    "explanation": "Long adjectives form comparatives with 'more'.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d7-13-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complete: I wish I ___ speak French fluently.",
+    "image": null,
+    "options": {
+      "A": "will",
+      "B": "could",
+      "C": "would",
+      "D": "can"
+    },
+    "answer": "B",
+    "explanation": "'Wish' + past form for present unreal situations.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d7-14-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choose the correct question tag: You have finished the task, ___?",
+    "image": null,
+    "options": {
+      "A": "aren't you",
+      "B": "don't you",
+      "C": "didn't you",
+      "D": "haven't you"
+    },
+    "answer": "D",
+    "explanation": "Positive statement with 'have' → negative tag 'haven't you?'.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d7-15-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "What does the phrase 'to break the ice' mean?",
+    "image": null,
+    "options": {
+      "A": "to damage something",
+      "B": "to be very cold",
+      "C": "to start a conversation in a social situation",
+      "D": "to end a friendship"
+    },
+    "answer": "C",
+    "explanation": "Idiom: to relieve tension at the start of a meeting.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-1021-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Adjectives, adverbs and comparison",
+    "question": "In 'The decision was utterly unprecedented,' which word is an adverb modifying an adjective?",
+    "image": null,
+    "options": {
+      "A": "unprecedented",
+      "B": "utterly",
+      "C": "was",
+      "D": "decision"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: utterly",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-1026-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Vocabulary and word formation",
+    "question": "Which underlined word is an INTERJECTION? 'Well, I didn't expect that outcome.'",
+    "image": null,
+    "options": {
+      "A": "well",
+      "B": "expect",
+      "C": "didn't",
+      "D": "outcome"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: well",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11114-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Vocabulary and word formation",
+    "question": "What is the part of speech of the word “water” in the sentence: 'Please water the plants.'?",
+    "image": null,
+    "options": {
+      "A": "Adjective",
+      "B": "Adverb",
+      "C": "Noun",
+      "D": "Verb"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Verb",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11115-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Adjectives, adverbs and comparison",
+    "question": "Identify the part of speech for 'fast' in: 'He is a **fast** driver.'",
+    "image": null,
+    "options": {
+      "A": "Verb",
+      "B": "Adjective",
+      "C": "Adverb",
+      "D": "Noun"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Adjective",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11116-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Vocabulary and word formation",
+    "question": "Identify the part of speech of the word “fast” in the sentence: 'He drives fast.'",
+    "image": null,
+    "options": {
+      "A": "Adjective",
+      "B": "Noun",
+      "C": "Verb",
+      "D": "Adverb"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Adverb",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11117-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Articles, nouns and quantifiers",
+    "question": "What type of noun is 'audience' in 'The audience cheered'?",
+    "image": null,
+    "options": {
+      "A": "Common Noun",
+      "B": "Abstract Noun",
+      "C": "Proper Noun",
+      "D": "Collective Noun"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Collective Noun",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11118-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Adjectives, adverbs and comparison",
+    "question": "In the sentence 'The movie was quite interesting', what part of speech is the word “quite”?",
+    "image": null,
+    "options": {
+      "A": "Adjective",
+      "B": "Pronoun",
+      "C": "Preposition",
+      "D": "Adverb"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Adverb",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11119-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Prepositions and linking words",
+    "question": "Identify the part of speech: 'Neither the teacher **nor** the students were here.'",
+    "image": null,
+    "options": {
+      "A": "Subordinating Conjunction",
+      "B": "Adverb",
+      "C": "Correlative Conjunction",
+      "D": "Preposition"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Correlative Conjunction",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11120-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Adjectives, adverbs and comparison",
+    "question": "What is 'hard' in 'This is a **hard** task'?",
+    "image": null,
+    "options": {
+      "A": "Noun",
+      "B": "Adjective",
+      "C": "Verb",
+      "D": "Adverb"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Adjective",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11121-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Adjectives, adverbs and comparison",
+    "question": "In the sentence 'He works hard', what part of speech is the word “hard”?",
+    "image": null,
+    "options": {
+      "A": "Adverb",
+      "B": "Adjective",
+      "C": "Noun",
+      "D": "Verb"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Adverb",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11122-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Pronouns and determiners",
+    "question": "Identify the PRONOUN: 'They themselves did the work.'",
+    "image": null,
+    "options": {
+      "A": "Done",
+      "B": "Themselves",
+      "C": "Did",
+      "D": "Work"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Themselves",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11123-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Prepositions and linking words",
+    "question": "What part of speech is the word 'since' in 'I haven't seen him **since** Monday'?",
+    "image": null,
+    "options": {
+      "A": "Adjective",
+      "B": "Preposition",
+      "C": "Adverb",
+      "D": "Conjunction"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Preposition",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11124-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Prepositions and linking words",
+    "question": "What part of speech is 'since' in 'I haven't seen him **since** he left'?",
+    "image": null,
+    "options": {
+      "A": "Conjunction",
+      "B": "Noun",
+      "C": "Preposition",
+      "D": "Adverb"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Conjunction",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11125-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Articles, nouns and quantifiers",
+    "question": "Identify the ABSTRACT NOUN: 'Honesty is the best policy.'",
+    "image": null,
+    "options": {
+      "A": "Best",
+      "B": "Policy",
+      "C": "Is",
+      "D": "Honesty"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Honesty",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11126-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Pronouns and determiners",
+    "question": "Which of these is a REFLEXIVE PRONOUN?",
+    "image": null,
+    "options": {
+      "A": "Myself",
+      "B": "Mine",
+      "C": "My",
+      "D": "Me"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Myself",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11127-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Adjectives, adverbs and comparison",
+    "question": "In the sentence 'The weather is very cold', what part of speech is the word “very”?",
+    "image": null,
+    "options": {
+      "A": "Adjective",
+      "B": "Adverb",
+      "C": "Noun",
+      "D": "Determiner"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Adverb",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11128-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Gerunds and infinitives",
+    "question": "In the sentence 'The girl dancing on the stage is my sister', what is the word “dancing”?",
+    "image": null,
+    "options": {
+      "A": "Gerund",
+      "B": "Verb",
+      "C": "Noun",
+      "D": "Participle (used as an adjective)"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Participle (used as an adjective)",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11129-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Prepositions and linking words",
+    "question": "Identify the part of speech: 'He walked **along** the river.'",
+    "image": null,
+    "options": {
+      "A": "Adverb",
+      "B": "Preposition",
+      "C": "Conjunction",
+      "D": "Adjective"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Preposition",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11130-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Pronouns and determiners",
+    "question": "Identify the DETERMINER in 'These books are mine.'",
+    "image": null,
+    "options": {
+      "A": "Mine",
+      "B": "Are",
+      "C": "Books",
+      "D": "These"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: These",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-11131-s7",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Adjectives, adverbs and comparison",
+    "question": "What is 'well' in 'She is **well** today'?",
+    "image": null,
+    "options": {
+      "A": "Adjective (meaning healthy)",
+      "B": "Verb",
+      "C": "Adverb",
+      "D": "Noun"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Adjective (meaning healthy)",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-m7-1-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Принципы оценивания",
+    "question": "Какие принципы относятся к основным принципам эффективного оценивания?",
+    "image": null,
+    "options": {
+      "A": "Массовость, соревнование, рейтинг и награда",
+      "B": "Скорость, наказание, сравнение и скрытость",
+      "C": "Валидность, надёжность, справедливость и прозрачность",
+      "D": "Строгость, заучивание, повторение и контроль"
+    },
+    "answer": "C",
+    "explanation": "Основные принципы: валидность, надёжность, справедливость, прозрачность.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-m7-2-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Принципы оценивания",
+    "question": "Если оценочное задание измеряет именно ту компетенцию, которую нужно измерить, это соответствует принципу:",
+    "image": null,
+    "options": {
+      "A": "Строгости",
+      "B": "Валидности",
+      "C": "Прозрачности",
+      "D": "Надёжности"
+    },
+    "answer": "B",
+    "explanation": "Валидность – оценивание измеряет то, что должно измеряться.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-m7-3-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Принципы оценивания",
+    "question": "Если одну и ту же работу разные учителя оценивают практически одинаково, это отражает принцип:",
+    "image": null,
+    "options": {
+      "A": "Валидности",
+      "B": "Прозрачности",
+      "C": "Скорости",
+      "D": "Надёжности"
+    },
+    "answer": "D",
+    "explanation": "Надёжность – устойчивость и воспроизводимость результатов.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-m7-4-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Принципы оценивания",
+    "question": "Сообщение учащимся критериев оценивания до начала выполнения задания относится к принципу:",
+    "image": null,
+    "options": {
+      "A": "Прозрачности",
+      "B": "Надёжности",
+      "C": "Сравнения",
+      "D": "Валидности"
+    },
+    "answer": "A",
+    "explanation": "Прозрачность – критерии открыты заранее.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-m7-5-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Принципы оценивания",
+    "question": "Какая обратная связь (feedback) наиболее эффективна для развития ученика?",
+    "image": null,
+    "options": {
+      "A": "Конкретная, своевременная и указывающая следующий шаг",
+      "B": "Только итоговая отметка без пояснений",
+      "C": "Публичное обсуждение ошибок перед классом",
+      "D": "Сообщение результата только после итогового экзамена"
+    },
+    "answer": "A",
+    "explanation": "Эффективный feedback конкретен, своевременен и ориентирует на следующий шаг.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-d7-1-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком слове на конце пишется мягкий знак?",
+    "image": null,
+    "options": {
+      "A": "мяч",
+      "B": "плащ",
+      "C": "луч",
+      "D": "ночь"
+    },
+    "answer": "D",
+    "explanation": "Существительные 3-го склонения женского рода с шипящей на конце пишутся с ь: ночь; в мужском роде ь не пишется (плащ, мяч, луч).",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d7-2-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите слово с безударной гласной, проверяемой ударением.",
+    "image": null,
+    "options": {
+      "A": "корова",
+      "B": "собака",
+      "C": "молоко",
+      "D": "весна (вёсны)"
+    },
+    "answer": "D",
+    "explanation": "Гласная в слове «весна» проверяется формой «вёсны»; в остальных словах – словарные слова.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d7-3-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите предложение со сложносочинённой конструкцией.",
+    "image": null,
+    "options": {
+      "A": "Когда солнце село, стало прохладно.",
+      "B": "Солнце село, и стало прохладно.",
+      "C": "Солнце село за горы.",
+      "D": "Стало прохладно, потому что село солнце."
+    },
+    "answer": "B",
+    "explanation": "Части связаны сочинительным союзом «и».",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d7-4-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком ряду все слова – имена существительные 2-го склонения?",
+    "image": null,
+    "options": {
+      "A": "море, поле, время",
+      "B": "мама, река, земля",
+      "C": "дочь, мышь, ночь",
+      "D": "стол, окно, конь"
+    },
+    "answer": "D",
+    "explanation": "2-е склонение: мужской и средний род без окончания и на -о, -е.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d7-5-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Определите падеж: «Я иду к другу».",
+    "image": null,
+    "options": {
+      "A": "дательный",
+      "B": "творительный",
+      "C": "винительный",
+      "D": "родительный"
+    },
+    "answer": "A",
+    "explanation": "Предлог «к» требует дательного падежа.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d7-6-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Какое слово является антонимом к слову «смелый»?",
+    "image": null,
+    "options": {
+      "A": "трусливый",
+      "B": "храбрый",
+      "C": "отважный",
+      "D": "решительный"
+    },
+    "answer": "A",
+    "explanation": "Антонимы – слова с противоположным значением.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d7-7-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком слове все согласные звонкие?",
+    "image": null,
+    "options": {
+      "A": "цветок",
+      "B": "здание",
+      "C": "сказка",
+      "D": "шорох"
+    },
+    "answer": "B",
+    "explanation": "Звуки [з], [д], [н], [й] – звонкие.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d7-8-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите глагол совершенного вида.",
+    "image": null,
+    "options": {
+      "A": "читает",
+      "B": "прочитал",
+      "C": "будет читать",
+      "D": "читал"
+    },
+    "answer": "B",
+    "explanation": "Совершенный вид отвечает на вопрос «что сделал?».",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d7-9-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Определите спряжение глагола «смотреть».",
+    "image": null,
+    "options": {
+      "A": "I спряжение",
+      "B": "разноспрягаемый",
+      "C": "непонятно",
+      "D": "II спряжение"
+    },
+    "answer": "D",
+    "explanation": "Глаголы на -еть (кроме брить, стелить) – II спряжение: смотрят.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d7-10-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Выберите правильное написание: «Он ... пришёл вовремя».",
+    "image": null,
+    "options": {
+      "A": "не – ни",
+      "B": "не",
+      "C": "ни",
+      "D": "нет"
+    },
+    "answer": "B",
+    "explanation": "Частица «не» пишется для отрицания действия: Он не пришёл вовремя.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d7-11-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком предложении есть обращение?",
+    "image": null,
+    "options": {
+      "A": "После урока друзья ушли.",
+      "B": "Друзья, давайте начнём урок.",
+      "C": "Урок начали друзья.",
+      "D": "Друзья начали урок."
+    },
+    "answer": "B",
+    "explanation": "Обращение называет того, к кому обращаются, и выделяется запятыми.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d7-12-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите словосочетание со связью «согласование».",
+    "image": null,
+    "options": {
+      "A": "ехать домой",
+      "B": "книга на столе",
+      "C": "читать книгу",
+      "D": "новая книга"
+    },
+    "answer": "D",
+    "explanation": "В «новая книга» прилагательное согласуется с существительным в роде, числе, падеже.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d7-13-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Определите стиль речи текста-объявления «Продаётся велосипед. Тел. ...».",
+    "image": null,
+    "options": {
+      "A": "официально-деловой",
+      "B": "разговорный",
+      "C": "художественный",
+      "D": "научный"
+    },
+    "answer": "A",
+    "explanation": "Объявление относится к официально-деловому стилю.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d7-14-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Какая часть речи слово «быстро» в предложении «Он быстро бежит»?",
+    "image": null,
+    "options": {
+      "A": "глагол",
+      "B": "прилагательное",
+      "C": "существительное",
+      "D": "наречие"
+    },
+    "answer": "D",
+    "explanation": "Отвечает на вопрос «как?», изменяет глагол.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d7-15-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Выберите предложение с правильной пунктуацией.",
+    "image": null,
+    "options": {
+      "A": "Я знаю что ты, прав.",
+      "B": "Я знаю, что ты прав.",
+      "C": "Я знаю что, ты прав.",
+      "D": "Я знаю что ты прав,."
+    },
+    "answer": "B",
+    "explanation": "Придаточная часть отделяется запятой перед союзом «что».",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-rus-226385-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "Укажите слово, в котором звуков больше, чем букв.",
+    "image": null,
+    "options": {
+      "A": "месяц",
+      "B": "помещение",
+      "C": "съёмка",
+      "D": "сирень"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: помещение",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226386-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Синтаксис и пунктуация",
+    "question": "Какая пара слов не является словосочетанием?",
+    "image": null,
+    "options": {
+      "A": "громко говорить",
+      "B": "снег идёт",
+      "C": "под тяжёлым грузом",
+      "D": "сходить к врачу"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: снег идёт",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226387-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите неодушёвлённое существительное.",
+    "image": null,
+    "options": {
+      "A": "воробей",
+      "B": "студенчество",
+      "C": "ученик",
+      "D": "автор"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: студенчество",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226389-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Лексика и фразеология",
+    "question": "В каком варианте указаны синонимы?",
+    "image": null,
+    "options": {
+      "A": "быстро — высоко",
+      "B": "аккуратно — неряшливо",
+      "C": "грустно — печально",
+      "D": "громко — весело"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: грустно — печально",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226391-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите переходный глагол.",
+    "image": null,
+    "options": {
+      "A": "стоять на мосту",
+      "B": "бродить по лесу",
+      "C": "увидеть мальчика",
+      "D": "помогать маме"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: увидеть мальчика",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226392-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "В какой строке написание слов с элементом «пол-» дефисное?",
+    "image": null,
+    "options": {
+      "A": "(пол)сотни, (пол)неба",
+      "B": "(пол)океана, (пол)яблока",
+      "C": "(пол)порции, (пол)смены",
+      "D": "(пол)второго, (пол)цены"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: (пол)океана, (пол)яблока",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226395-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "Объясните дефисное написание слов «крест-накрест», «шиворот-навыворот».",
+    "image": null,
+    "options": {
+      "A": "наречия, образованные сочетанием слов.",
+      "B": "приложения.",
+      "C": "сложные имена существительные, первой частью которых являются иноязычные элементы.",
+      "D": "сложные имена существительные, являющиеся названиями профессий, должностей."
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: наречия, образованные сочетанием слов.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226398-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "Найдите однокоренные слова с чередующимися согласными в корне.",
+    "image": null,
+    "options": {
+      "A": "сбор, соберу",
+      "B": "сухой, сушить",
+      "C": "дружок, дружочек",
+      "D": "срывать, сорвать"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: сухой, сушить",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226400-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "Определите, в какой строке написание слов с элементом «пол-» раздельное.",
+    "image": null,
+    "options": {
+      "A": "(пол)ставки, (пол)часа",
+      "B": "(пол)килограмма, (пол)второго",
+      "C": "(пол)Азии, (пол)стакана",
+      "D": "(пол)гранёного стакана, (пол)большой тарелки"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: (пол)гранёного стакана, (пол)большой тарелки",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226402-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "Объясните дефисное написание следующих слов. «Река-царица», «берёза-свечка».",
+    "image": null,
+    "options": {
+      "A": "приложения с определяемыми словами.",
+      "B": "наречия, образованные сочетанием слов.",
+      "C": "сложные имена существительные, являющиеся названиями промежуточных сторон света.",
+      "D": "сложные имена существительные, первой частью которых являются иноязычные элементы."
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: приложения с определяемыми словами.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226403-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "В какой строке написание слов с элементом пол- слитное?",
+    "image": null,
+    "options": {
+      "A": "(Пол)тысячи, (пол)миллиона.",
+      "B": "(Пол)лета, (пол)оборота.",
+      "C": "(Пол)острова, (пол)листа.",
+      "D": "(Пол)очка, (пол)ложки."
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: (Пол)тысячи, (пол)миллиона.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226404-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "Написание каких слов подчинено следующему правилу? Написание гласных корня, не проверяемых ударением, следует запомнить.",
+    "image": null,
+    "options": {
+      "A": "сознаваться, посвятить",
+      "B": "стакан, морковь",
+      "C": "расщепить, защипать",
+      "D": "иссякать, пощадить"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: стакан, морковь",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226407-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "Укажите слово, которое пишется не так, как остальные (лишнее).",
+    "image": null,
+    "options": {
+      "A": "(пол)помидора",
+      "B": "(пол)Одессы",
+      "C": "(пол)огурца",
+      "D": "(пол)лука"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: (пол)помидора",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226409-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Назовите постоянные морфологические признаки глагола.",
+    "image": null,
+    "options": {
+      "A": "время, лицо, род",
+      "B": "вид, спряжение, переходность",
+      "C": "вид, число, время",
+      "D": "спряжение, лицо, число"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: вид, спряжение, переходность",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226410-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Как образуется видовая пара у глаголов разре́зать — разреза́ть, рассы́пать — рассыпа́ть?",
+    "image": null,
+    "options": {
+      "A": "с помощью приставок",
+      "B": "с помощью перестановки ударения",
+      "C": "с помощью приставок и суффиксов",
+      "D": "путем чередования гласных в корне"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: с помощью перестановки ударения",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226411-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Выберите вариант с глаголами I спряжения:",
+    "image": null,
+    "options": {
+      "A": "встречаться, решать",
+      "B": "накормить, заблудиться",
+      "C": "исправить, торопиться",
+      "D": "обидеть, лечить"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: встречаться, решать",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226412-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "Выберите вариант с суффиксом –ева- в глаголах:",
+    "image": null,
+    "options": {
+      "A": "побесед..вать, расслед..вать",
+      "B": "во..вать, гор..вать",
+      "C": "чувств..вать, мотивир..вать",
+      "D": "рад..вать, проб..вать"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: во..вать, гор..вать",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226413-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Выберите вариант с глаголами II спряжения:",
+    "image": null,
+    "options": {
+      "A": "играть, искать",
+      "B": "обещать, ругать",
+      "C": "спорить, утешить",
+      "D": "добыть, желать"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: спорить, утешить",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226414-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Выберите вариант с переходным глаголом:",
+    "image": null,
+    "options": {
+      "A": "одеться к ужину",
+      "B": "уйти домой",
+      "C": "любить музыку",
+      "D": "зайти за другом"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: любить музыку",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226415-s7",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Какие морфологические признаки имеет глагол?",
+    "image": null,
+    "options": {
+      "A": "склонение, лицо, время, род, число, падеж",
+      "B": "род, число, падеж",
+      "C": "склонение, лицо, время",
+      "D": "вид, наклонение, время, лицо, число"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: вид, наклонение, время, лицо, число",
+    "session": 7,
+    "difficulty": "medium"
   }
 ]
