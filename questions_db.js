@@ -570,7 +570,7 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Zoologiya. Qushlar moslashuvi",
     "question": "Qushlarning uchishiga moslashuvi sifatida qaysi skelet suyagida maxsus to'sh qirrasi (til) rivojlangan?",
     "options": {
-      "C": "To'sh suyagida (kil)",
+      "C": "To'sh suyagida (qirra)",
       "A": "Tos suyagida",
       "B": "Umurtqa pog'onasida",
       "D": "Kurak suyagida"
@@ -674,7 +674,7 @@ window.QUESTIONS_DB = [
     "options": {
       "B": "Timin (T)",
       "A": "Guanin (G)",
-      "C": "Sitozin (S)",
+      "C": "Sitozin (C)",
       "D": "Urasil (U)"
     },
     "answer": "B",
@@ -995,7 +995,7 @@ window.QUESTIONS_DB = [
     "topic": "9-sinf Sitologiya. Plazmatik membrana",
     "question": "Hujayra plazmatik membranasining asosini qanday molekulalar qavati tashkil etadi?",
     "options": {
-      "C": "Bilibid (ikki qavatli fosfolipidlar) va unga botgan oqsillar",
+      "C": "Ikki qavatli fosfolipidlar va unga botgan oqsillar",
       "A": "Faqat bir qavatli uglevodlar",
       "B": "Faqat nuklein kislotalar",
       "D": "Kristall mineral tuzlar"
@@ -12649,23 +12649,6 @@ window.QUESTIONS_DB = [
     "explanation": "O'zbekiston Qahramoni va xalq shoiri Abdulla Oripov Davlat madhiyamiz matni muallifidir (musiqasi Mutal Burhonov)."
   },
   {
-    "id": "ot-60-s6",
-    "subject": "Ona tili",
-    "session": 6,
-    "difficulty": "hard",
-    "grade_span": "5-11",
-    "topic": "11-sinf Imlo qoidalari. Yangilangan lotin alifbosi",
-    "question": "Yangilangan o'zbek lotin alifbosida o' va g' harflari hamda tutuq belgisi imlosida qaysi qoida qat'iy talab etiladi?",
-    "options": {
-      "D": "Chappa yoki jingalak belgilar emas, balki standart bir xil ' yoki ‘ belgisi aniq qo'yilishi",
-      "A": "Faqat bosh harflarda ishlatilishi",
-      "B": "Tutuq belgisi butunlay bekor qilinishi",
-      "C": "Harflar doimo qo'shaloq yozilishi"
-    },
-    "answer": "D",
-    "explanation": "Ona tili standartlari: o‘ va g‘ harflari bir xil unifikatsiyalangan harf belgisi bilan yoziladi va o'zbek tilining mustaqil harflaridir."
-  },
-  {
     "id": "ot-krs-11-s6",
     "subject": "Ona tili",
     "session": 6,
@@ -12944,7 +12927,7 @@ window.QUESTIONS_DB = [
     "topic": "8-класс. Односоставные предложения",
     "question": "'Цыплят по осени считают'. К какому типу относится это предложение?",
     "options": {
-      "B": "Обобщённо-личное (неопределённо-личное)",
+      "B": "Обобщённо-личное",
       "A": "Назывное",
       "C": "Определённо-личное",
       "D": "Безличное"
@@ -13029,7 +13012,7 @@ window.QUESTIONS_DB = [
     "topic": "11-класс. Правописание Н и НН",
     "question": "В каком слове пишется НН?",
     "options": {
-      "A": "Стеклянный (исключение)",
+      "A": "Стеклянный",
       "B": "Песчаный",
       "C": "Кожаный",
       "D": "Серебряный"
@@ -14753,23 +14736,6 @@ window.QUESTIONS_DB = [
     },
     "answer": "B",
     "explanation": "8-sinf Tarix: Kastiliya elchisi Klavixo 1404-yilda Samarqandda bo'lib, Temur davlati haqida batafsil ma'lumot qoldirgan.",
-    "session": 5,
-    "difficulty": "hard"
-  },
-  {
-    "id": "tar-39-s5",
-    "subject": "Tarix",
-    "grade_span": "5-11",
-    "topic": "9-sinf O'zbekiston tarixi. Qo'qon xonligi",
-    "question": "1842-yilda Qo'qon xonligini Buxoro amiri Nasrullo bosqinidan ozod qilishda hal qiluvchi rol o'ynagan qipchoq lashkarboshisi kim?",
-    "options": {
-      "C": "Musulmonqul",
-      "A": "Yodgorbek",
-      "B": "Alimqul",
-      "D": "Xudoyorxon"
-    },
-    "answer": "C",
-    "explanation": "9-sinf Tarix: Musulmonqul Sheralixonni taxtga ko'tarib, xonlik mustaqilligini qaytargan.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -26239,7 +26205,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Dasturlash asoslari",
-    "question": "Python da quyidagi kod natijasi nima?print(type(3.14))",
+    "question": "Python da quyidagi kod natijasi nima? print(type(3.14))",
     "options": {
       "A": "<class 'double'>",
       "B": "<class 'string'>",
@@ -26341,7 +26307,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Dasturlash asoslari",
-    "question": "Python da quyidagi kod nima chiqaradi?s = \"Informatika\"print(s[0:4])",
+    "question": "Python da quyidagi kod nima chiqaradi? 1-qator: s = \"Informatika\"; 2-qator: print(s[0:4])",
     "options": {
       "A": "Inform",
       "B": "Infor",
@@ -26380,7 +26346,7 @@ window.QUESTIONS_DB = [
       "A": "hujayra qobig‘ini tuzilishi bilan",
       "B": "sitoplazma tarkibi bilan",
       "C": "yadro shakli bilan",
-      "D": "o‘likva tirikxujayralarda umumiy xususiyat bo‘lmaydi"
+      "D": "o'lik va tirik hujayralarda umumiy xususiyat bo'lmaydi"
     },
     "answer": "A",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. To'g'ri javob: hujayra qobig‘ini tuzilishi bilan",
@@ -26566,7 +26532,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Fagotsitoz faqat bakteriyalar uchun; pinositoz faqat viruslar uchun",
       "B": "Pinositoz ATF sarflaydi, fagotsitoz sarflamaydi",
-      "C": "Fagotsitoz — katta qattiq zarralar (<1mkm) yutilishi; pinositoz — suyuqlik tomchilarini yutish",
+      "C": "Fagotsitoz — katta qattiq zarralar yutilishi; pinositoz — suyuqlik tomchilarini yutish",
       "D": "Ikkalasi ham bir xil — endositozning turlari"
     },
     "answer": "C",
@@ -26592,23 +26558,6 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "tm-bio-5-14",
-    "subject": "Biologiya",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Hujayra biologiyasi va sitologiya",
-    "question": "Piyoz hujayrasiga xos bo‘lmagan xususiyat",
-    "options": {
-      "A": "membranasida teshiklar bor",
-      "B": "xammasi xos xususiyatlar",
-      "C": "hujayra shakli silindirsimon",
-      "D": "yadrositoplazmatik membranaga tortilib turadi"
-    },
-    "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. To'g'ri javob: hujayra shakli silindirsimon",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
     "id": "tm-bio-5-15",
     "subject": "Biologiya",
     "grade_span": "5-11",
@@ -26618,7 +26567,7 @@ window.QUESTIONS_DB = [
       "A": "2³⁰ ≈ 1,07 × 10⁹ ta",
       "B": "2²⁴ ≈ 1,6 × 10⁷ ta",
       "C": "30² = 900 ta",
-      "D": "2³⁰ ≈ 10⁹ ta"
+      "D": "2³⁰ ≈ 10⁶ ta"
     },
     "answer": "A",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. To'g'ri javob: 2³⁰ ≈ 1,07 × 10⁹ ta",
@@ -26885,7 +26834,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Kinematika (harakat, tezlik, tezlanish)",
-    "question": "Balandligi 75 m boʻlgan qoyadan tosh 10 m/s tezlik bilan rasmda koʻrsatilgandek yuqoriga otildi. Jism qancha vaqtdan soʻng (s) dengizga tushadi? (g = 10 m/s², havo qarshiligi hisobga olinmasin)",
+    "question": "Balandligi 75 m bo'lgan qoyadan tosh 10 m/s tezlik bilan vertikal yuqoriga otildi. Jism qancha vaqtdan so'ng (s) dengizga tushadi? (g = 10 m/s², havo qarshiligi hisobga olinmasin)",
     "options": {
       "A": "5",
       "B": "8",
@@ -27408,23 +27357,6 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "tm-kim-5-4",
-    "subject": "Kimyo",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Atom tuzilishi va davriy qonun",
-    "question": "Ikkita elementning nisbiy atom massasi 2 ga farq qilsa, shu elementlarni ko‘rsating.",
-    "options": {
-      "A": "P, Si",
-      "B": "Bi, Pb",
-      "C": "C, Li",
-      "D": "Cu, Zn"
-    },
-    "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Atom tuzilishi va davriy qonun. To'g'ri javob: Bi, Pb",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
     "id": "tm-kim-5-6",
     "subject": "Kimyo",
     "grade_span": "5-11",
@@ -27463,7 +27395,7 @@ window.QUESTIONS_DB = [
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Atom tuzilishi va davriy qonun",
-    "question": "Quydagi jadvaldan foydalanib X+2 ionidagi elektronlar sonini hisoblang.Ion N(p) N(n) Ar(X)X+2 a a+6 64",
+    "question": "X²⁺ ionida protonlar soni a, neytronlar soni a+6, nisbiy atom massasi 64 ga teng. Shu ionning elektronlar sonini toping.",
     "options": {
       "A": "27",
       "B": "28",
@@ -27565,7 +27497,7 @@ window.QUESTIONS_DB = [
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Atom tuzilishi va davriy qonun",
-    "question": "Quyidagi jadvaldan foydalanib X atomining nisbiy atom massasini toping.Ion N(e) N(p) Ar(n)X2+ 24 a a + 4",
+    "question": "X²⁺ ionida 24 ta elektron bor. Atom yadrosida protonlar soni a, neytronlar soni a+4 ga teng. X atomining nisbiy atom massasini toping.",
     "options": {
       "A": "55",
       "B": "52",
@@ -27575,23 +27507,6 @@ window.QUESTIONS_DB = [
     "answer": "C",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Atom tuzilishi va davriy qonun. To'g'ri javob: 56",
     "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-kim-6-1",
-    "subject": "Kimyo",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Atom tuzilishi va davriy qonun",
-    "question": "4–pog‘onaning 27–elektroni uchun barcha kvant sonlari yig‘indisini aniqlang.",
-    "options": {
-      "A": "7,5",
-      "B": "5,5",
-      "C": "4,5",
-      "D": "6,5"
-    },
-    "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Atom tuzilishi va davriy qonun. To'g'ri javob: 5,5",
-    "session": 6,
     "difficulty": "medium"
   },
   {
@@ -27646,57 +27561,6 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "tm-kim-6-6",
-    "subject": "Kimyo",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Kimyoviy bog'lanish va molekula tuzilishi",
-    "question": "Tarkibida umumiy bog‘lar soni 10 ga teng bo‘lgan birikmani aniqlang.",
-    "options": {
-      "A": "(Al(OH)2)3PO4",
-      "B": "(AlOH)3(PO4)2",
-      "C": "(Al(OH)2)2SO4",
-      "D": "AlOHSO4"
-    },
-    "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Kimyoviy bog'lanish va molekula tuzilishi. To'g'ri javob: (Al(OH)2)2SO4",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-kim-6-7",
-    "subject": "Kimyo",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Kimyoviy bog'lanish va molekula tuzilishi",
-    "question": "Jami bog‘lar soni 24 ta bo‘lib, σ- va π-bog‘lar soni ayirmasi 18 ga teng bo‘lgan modda formulasini ko‘rsating.",
-    "options": {
-      "A": "Al(H2PO4)3",
-      "B": "(Al(OH))3(PO4)",
-      "C": "(Al(OH)2)3PO4",
-      "D": "Al(HSO4)3"
-    },
-    "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Kimyoviy bog'lanish va molekula tuzilishi. To'g'ri javob: Al(HSO4)3",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-kim-6-8",
-    "subject": "Kimyo",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Kimyoviy bog'lanish va molekula tuzilishi",
-    "question": "Ammiak molekulasi tarkibidagi gibrid orbitallarda nechta elektron harakatlanadi?",
-    "options": {
-      "A": "4",
-      "B": "8",
-      "C": "3",
-      "D": "5"
-    },
-    "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Kimyoviy bog'lanish va molekula tuzilishi. To'g'ri javob: 5",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
     "id": "tm-kim-6-11",
     "subject": "Kimyo",
     "grade_span": "5-11",
@@ -27727,23 +27591,6 @@ window.QUESTIONS_DB = [
     },
     "answer": "D",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Kimyoviy bog'lanish va molekula tuzilishi. To'g'ri javob: metanoldagi –OH guruhi molekulalar orasida vodorod bog' hosil qiladi",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-kim-6-13",
-    "subject": "Kimyo",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Kimyoviy bog'lanish va molekula tuzilishi",
-    "question": "Molekulasida 19 ta σ va 1 ta π bog‘ bo‘lgan moddani tanlang.",
-    "options": {
-      "A": "alyuminiy gidrofosfat.",
-      "B": "alyuminiy gidroksoortofosfat.",
-      "C": "alyuminiy. Digidroksoortofosfat.",
-      "D": "alyuminiy digidrofosfat."
-    },
-    "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Kimyoviy bog'lanish va molekula tuzilishi. To'g'ri javob: alyuminiy gidroksoortofosfat.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -27948,23 +27795,6 @@ window.QUESTIONS_DB = [
     },
     "answer": "D",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Geografik qobiq va Yer haqida umumiy ma'lumot. To'g'ri javob: Geografik qobiq tarkibiy qismlarining bir-biridan mustaqil bo‘lib, o‘zaro aloqasi bo‘lmasligi",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-geo-5-12",
-    "subject": "Geografiya",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Geografik qobiq va Yer haqida umumiy ma'lumot",
-    "question": "Quyosh sistemasida nechta asteroid mavjud?",
-    "options": {
-      "A": "1 mln",
-      "B": "40000",
-      "C": "160",
-      "D": "4000"
-    },
-    "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Geografik qobiq va Yer haqida umumiy ma'lumot. To'g'ri javob: 40000",
     "session": 5,
     "difficulty": "medium"
   },
@@ -28462,40 +28292,6 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "tm-tar-5-12",
-    "subject": "Tarix",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Ibtidoiy jamiyat va qadimgi O'rta Osiyo",
-    "question": "Hozirgi qiyofadagi odam suyak qoldiqlari dastlab jahonning qaysi hudidan topib o’rganilgan?",
-    "options": {
-      "A": "Germaniya",
-      "B": "Afrika",
-      "C": "Fransiya",
-      "D": "Indoneziya"
-    },
-    "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Ibtidoiy jamiyat va qadimgi O'rta Osiyo. To'g'ri javob: Afrika",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-tar-5-14",
-    "subject": "Tarix",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Ibtidoiy jamiyat va qadimgi O'rta Osiyo",
-    "question": "Eneolit davrida sodir bo’lgan voqealarni belgilang. 1) xom g’ishtdan ko’p xonali uylar qurila boshladi 2) g’ildirak kashf etildi 3) O’rta Osiyo janubida sug’orma dehqonchilik vujudga keldi 4) idishlarni pishirish uchun kulolchilik xumdonlaridan foydanila boshlandi 5) kulolchilik vujudga keldi 6) sopol idishlar hayvonlar naqshi bilan bezatila boshlandi 7) bronzadan mehnat qurollari yasala boshlandi 8) dehqonchilikdan chorvachilik ajralib chiqdi 9) Qadimgi Sharqda ilk shaharlar vujudga keldi",
-    "options": {
-      "A": "1, 3, 5, 7, 9",
-      "B": "1, 2, 5, 7",
-      "C": "1, 3, 4, 6, 9",
-      "D": "2, 3, 5, 8"
-    },
-    "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Ibtidoiy jamiyat va qadimgi O'rta Osiyo. To'g'ri javob: 1, 3, 4, 6, 9",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
     "id": "tm-tar-5-15",
     "subject": "Tarix",
     "grade_span": "5-11",
@@ -28564,23 +28360,6 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "tm-tar-6-4",
-    "subject": "Tarix",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar)",
-    "question": "Oltin O‘rda xonligi O‘zbekxon davlat o‘z ravnaqi cho‘qqisiga ko‘tarildi4 Usmonli davlati O‘rxon Bursa va uning atroflarini egalladi5 G‘aznaviylar davlati Sobuqtegin Davlatning siyosiy nufuzi ortib, somoniylar tomonidan e’tirof etildi6 Xorazmshohlar davlati Takash Kaspiy dengizidan Sirdaryoning o‘rta oqimigacha bo‘lgan hududda Xorazmshohlar davlatining poydevorini yaratdi",
-    "options": {
-      "A": "2, 3, 5",
-      "B": "4, 5, 6",
-      "C": "1, 2, 3",
-      "D": "1, 4, 6"
-    },
-    "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar). To'g'ri javob: 1, 4, 6",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
     "id": "tm-tar-6-5",
     "subject": "Tarix",
     "grade_span": "5-11",
@@ -28594,40 +28373,6 @@ window.QUESTIONS_DB = [
     },
     "answer": "A",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar). To'g'ri javob: Saljuqiylar davlati",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-tar-6-6",
-    "subject": "Tarix",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar)",
-    "question": "Qaysi hudud orqali buddaviylik O’rta Osiyo bo’ylab tarqaldi?",
-    "options": {
-      "A": "Toshkent vohasi orqali",
-      "B": "Xorazm orqali",
-      "C": "Surhon vohasi orqali",
-      "D": "Zarafshon vodiylari orqali"
-    },
-    "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar). To'g'ri javob: Zarafshon vodiylari orqali",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-tar-6-7",
-    "subject": "Tarix",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar)",
-    "question": "Somoniylar davlatiga qimmatbaho mo‘ynalar, chorva mollari va chorvachilik mahsulotlari keltirilgan hududda qaysi davlatlar manfaati to‘qnashgan? (XVI asr)",
-    "options": {
-      "A": "Buxoro-Eron",
-      "B": "Xiva-Buxoro",
-      "C": "Rossiya-Buxoro",
-      "D": "Rossiya-Buyuk Britaniya"
-    },
-    "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar). To'g'ri javob: Rossiya-Buxoro",
     "session": 6,
     "difficulty": "medium"
   },
@@ -28683,23 +28428,6 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "tm-tar-6-11",
-    "subject": "Tarix",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar)",
-    "question": "Saljuqiylar hukmdori Malikshoh; 2) Xorazmshoh Alovuddin Muhammad; 3) xalifa Ma`mun;",
-    "options": {
-      "A": "Sobuqtegin;",
-      "B": "Temur Malik;",
-      "C": "Tohir ibn Husayn",
-      "D": "Anushtegin;"
-    },
-    "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar). To'g'ri javob: Tohir ibn Husayn",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
     "id": "tm-tar-6-12",
     "subject": "Tarix",
     "grade_span": "5-11",
@@ -28747,23 +28475,6 @@ window.QUESTIONS_DB = [
     },
     "answer": "C",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar). To'g'ri javob: Alovuddin Muhammad.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-tar-6-15",
-    "subject": "Tarix",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar)",
-    "question": "XIII asr boshida Xorazm juda keng maydonni egallagan davlatga aylangan edi. Uning janubi sharqiy chegaralari qaysi hududdan o‘tgan?",
-    "options": {
-      "A": "Kaspiy dengizi sohillaridan",
-      "B": "Yettisuvdan",
-      "C": "G‘azna viloyatidan",
-      "D": "Dashti Qipchoqdan"
-    },
-    "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar). To'g'ri javob: Yettisuvdan",
     "session": 6,
     "difficulty": "medium"
   },
@@ -28972,28 +28683,11 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "tm-huq-5-13",
-    "subject": "Huquq",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Huquqiy atamalar",
-    "question": "Quyidagilar orasidan fashistik tartibotga tegishli BO'LMAGAN javobni belgilang.1) biror-bir irqning hukmronligi;2) yagona partiyaning hukmronligi;3) o'zgacha fikrlovchilarga qarshi kurash;4) boshqa hududlarni bosib olishga harakat qilish;5) muqobil nomzod bo'lmagan saylov tizimi.",
-    "options": {
-      "A": "2,3,5",
-      "B": "2,4,5",
-      "C": "1,2,3",
-      "D": "1,3,4"
-    },
-    "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Huquqiy atamalar. To'g'ri javob: 2,3,5",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
     "id": "tm-huq-5-14",
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Huquqiy atamalar",
-    "question": "Jadvalni to'g'ri moslashtiring!1. Konferensiya2. Korrupsiya3. Xususiy mulk4. Suvereniteta) bu mulkni o'zlashtirishning xususiy usuliga asoslangan shakli;b) davlatning boshqa davlatlardan ichki va tashqi siyosatda mustaqilligi;c) shaxsning o'z mansab yoki xizmat mavqeyidan shaxsiy manfaatlarini yoxud o'zga shaxslarning manfaatlarini ko'zlab moddiy yoki nomoddiy naf olish maqsadida qonunga xilof ravishda foydalanishi, bunday nafni qonunga xilof ravishda taqdim etishi;d) biron-bir masalani hal etish uchun tashkil etiladigan majlis, yig'ilish.",
+    "question": "Jadvalni to'g'ri moslashtiring! 1. Konferensiya; 2. Korrupsiya; 3. Xususiy mulk; 4. Suverenitet. a) bu mulkni o'zlashtirishning xususiy usuliga asoslangan shakli; b) davlatning boshqa davlatlardan ichki va tashqi siyosatda mustaqilligi; c) shaxsning o'z mansab yoki xizmat mavqeyidan shaxsiy manfaatlarini yoxud o'zga shaxslarning manfaatlarini ko'zlab moddiy yoki nomoddiy naf olish maqsadida qonunga xilof ravishda foydalanishi, bunday nafni qonunga xilof ravishda taqdim etishi; d) biron-bir masalani hal etish uchun tashkil etiladigan majlis, yig'ilish.",
     "options": {
       "A": "1-d; 2- c; 3-a; 4-b",
       "B": "1-b; 2- c; 3-a; 4-d",
@@ -29061,10 +28755,10 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Inson huquqlari institutlari",
-    "question": "Ombudsmanning huquqlari to'g'ri berilgan javobni toping.1)shikoyatlarni ko'rib chiqish;2)ariza beruvchi o'z huquqlari, erkinliklari va qonuniy manfaatlarini himoya qilish uchun foydalanishi mumkin bo'lgan vositalar va yo'llarni ko'rsatish;3)shikoyat arizasini mohiyat yuzasidan hal qilish vakolati bo'lgan tashkilot yoki mansabdor shaxsga berish;4)ariza beruvchini huquq va qonuniy manfaatlariga daxl qiluvchi hujjatlar, qarorlar va boshqa materiallar bilan tanishtirish;5)rad etish sabablarini majburiy tarzda ko'rsatgan holda shikoyatni ko'rib chiqishni rad etish;6)qonunchilikka xilof bo'lmagan boshqacha choralar qo'llash;7)qonun loyihalarining umumxalq muhokamasida erkin ishtirok etish;",
+    "question": "Ombudsmanning huquqlari to'g'ri berilgan javobni toping. 1) shikoyatlarni ko'rib chiqish; 2) ariza beruvchi o'z huquqlari, erkinliklari va qonuniy manfaatlarini himoya qilish uchun foydalanishi mumkin bo'lgan vositalar va yo'llarni ko'rsatish; 3) shikoyat arizasini mohiyat yuzasidan hal qilish vakolati bo'lgan tashkilot yoki mansabdor shaxsga berish; 4) ariza beruvchini huquq va qonuniy manfaatlariga daxl qiluvchi hujjatlar, qarorlar va boshqa materiallar bilan tanishtirish; 5) rad etish sabablarini majburiy tarzda ko'rsatgan holda shikoyatni ko'rib chiqishni rad etish; 6) qonunchilikka xilof bo'lmagan boshqacha choralar qo'llash; 7) qonun loyihalarining umumxalq muhokamasida erkin ishtirok etish;",
     "options": {
       "A": "1,2,3,4,5,6",
-      "B": "1,2,3,,5,6,7",
+      "B": "1,2,3,5,6,7",
       "C": "2,3,4,5,6,7",
       "D": "1,2,3,4,5,6,7"
     },
@@ -29231,7 +28925,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Inson huquqlari institutlari",
-    "question": "Nuqtalar o'rniga mos keluvchi ma'lumotlar to'g'ri ko'rsatilgan javobni belgilang.Inson huquqlari bo'yicha O'zbekiston Respublikasi Milliy markazi . . . .1) Oliy Majlis huzurida tashkil qilingan bo'lib, sudlovchi sanaladi; 2) inson huquqlarini himoya qilish va inson huquqlarini ro'yobga chiqarish bo'yicha davlat organlariga, fuqarolik jamiyati institutlariga va boshqa tashkilotlarga amaliy yordam ko'rsatadi; 3) inson huquqlari sohasida xalqaro va mintaqaviy tashkilotlar bilan hamkorlik qiladi; 4) davlat organlari tomonidan inson huquqlariga rioya etilishi ustidan parlament nazoratini amalga oshiradi.",
+    "question": "Nuqtalar o'rniga mos keluvchi ma'lumotlar to'g'ri ko'rsatilgan javobni belgilang.Inson huquqlari bo'yicha O'zbekiston Respublikasi Milliy markazi . . . . 1) Oliy Majlis huzurida tashkil qilingan bo'lib, sudlovchi sanaladi; 2) inson huquqlarini himoya qilish va inson huquqlarini ro'yobga chiqarish bo'yicha davlat organlariga, fuqarolik jamiyati institutlariga va boshqa tashkilotlarga amaliy yordam ko'rsatadi; 3) inson huquqlari sohasida xalqaro va mintaqaviy tashkilotlar bilan hamkorlik qiladi; 4) davlat organlari tomonidan inson huquqlariga rioya etilishi ustidan parlament nazoratini amalga oshiradi.",
     "options": {
       "A": "1, 4",
       "B": "2, 4",
@@ -29248,7 +28942,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Inson huquqlari institutlari",
-    "question": "Nuqtalar o'rniga mos keluvchi ma'lumotlar to'g'ri ko'rsatilgan javobni belgilang.Inson huquqlari bo'yicha O'zbekiston Respublikasi Milliy markazi ... .1) Oliy Majlis huzurida tashkil qilingan bo'lib, sudlovchi sanalmaydi; 2) mamlakatda huquqni himoya qilish faoliyatini tashkil etuvchi davlat tashkiloti hisoblanadi; 3) davlat organlari tomonidan inson huquqlariga rioya etilishi ustidan parlament nazoratini amalga oshiradi; 4) inson huquqlarini himoya qilish bo'yicha xalqaro va mintaqaviy tuzilmalar tavsiyalarini amalga oshirish yuzasidan milliy harakatlar dasturlarini ishlab chiqadi.",
+    "question": "Nuqtalar o'rniga mos keluvchi ma'lumotlar to'g'ri ko'rsatilgan javobni belgilang.Inson huquqlari bo'yicha O'zbekiston Respublikasi Milliy markazi ... 1) Oliy Majlis huzurida tashkil qilingan bo'lib, sudlovchi sanalmaydi; 2) mamlakatda huquqni himoya qilish faoliyatini tashkil etuvchi davlat tashkiloti hisoblanadi; 3) davlat organlari tomonidan inson huquqlariga rioya etilishi ustidan parlament nazoratini amalga oshiradi; 4) inson huquqlarini himoya qilish bo'yicha xalqaro va mintaqaviy tuzilmalar tavsiyalarini amalga oshirish yuzasidan milliy harakatlar dasturlarini ishlab chiqadi.",
     "options": {
       "A": "2, 3",
       "B": "2, 4",
@@ -29291,40 +28985,6 @@ window.QUESTIONS_DB = [
     },
     "answer": "C",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: p",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-ona-5-2",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "O'zbek tilidagi uvular tovushlar (/q/ va /g'/) va ular qanday artikulyatsiya qilinadi?",
-    "options": {
-      "A": "Burun bo'shlig'i orqali hosil bo'ladi",
-      "B": "Lablar orqali hosil bo'ladi",
-      "C": "Til uchi bilan tish orqasida hosil bo'ladi",
-      "D": "Til orqa qismining kichik til (uvula) yoki unga yaqin bo'g'iz devori bilan birikishi yordamida hosil bo'ladi; /q/ — uvular portlovchi jarangsiz, /g'/ — uvular sirg'aluvchi jarangli; bu tovushlar o'zbek tilini arab, mo'g'ul ta'sirida o'zlashtirilgan"
-    },
-    "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: Til orqa qismining kichik til (uvula) yoki unga yaqin bo'g'iz devori bilan birikishi yordamida hosil bo'ladi; /q/ — uvular portlovchi jarangsiz, /g'/ — uvular sirg'aluvchi jarangli; bu tovushlar o'zbek tilini arab, mo'g'ul ta'sirida o'zlashtirilgan",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-ona-5-3",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "\"Place of articulation\" jihatidan o'zbek tilidagi undoshlarni to'liq tasniflaganda nechta artikulyatsiya o'rni ajratiladi?",
-    "options": {
-      "A": "10 ta",
-      "B": "2 ta",
-      "C": "6-7 ta: labial (lab-lab va lab-tish), dental/alveolar (tish va tish milki), postalveolar, palatal, velar, uvular, glottal — har birida o'zbek tilidagi tovushlar mavjud",
-      "D": "4 ta"
-    },
-    "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: 6-7 ta: labial (lab-lab va lab-tish), dental/alveolar (tish va tish milki), postalveolar, palatal, velar, uvular, glottal — har birida o'zbek tilidagi tovushlar mavjud",
     "session": 5,
     "difficulty": "medium"
   },
@@ -29397,23 +29057,6 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "tm-ona-5-8",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "O'zbek tilida tovush orttirilishi hodisasi bilan yuzaga keladigan morfemik holat qaysi so'zda aks etgan?",
-    "options": {
-      "A": "Sarg'aydi",
-      "B": "O'g'lim",
-      "C": "Parvoyi",
-      "D": "Barmog'i"
-    },
-    "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: Parvoyi",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
     "id": "tm-ona-5-9",
     "subject": "Ona tili",
     "grade_span": "5-11",
@@ -29461,40 +29104,6 @@ window.QUESTIONS_DB = [
     },
     "answer": "C",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: So'zdagi bir bo'g'inni boshqalariga nisbatan kuchliroq, cho'zib va balandroq aytish",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-ona-5-12",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "\"Spirantizatsiya\" hodisasi nima va o'zbek tilida qanday namoyon bo'ladi?",
-    "options": {
-      "A": "Sonorning jarangsizlanishi",
-      "B": "Sirg'aluvchining portlovchiga aylanishi",
-      "C": "Portlovchi undoshning sirg'aluvchiga aylanishi; tarixiy misollar: qadimgi turk tilida /g/ > /g'/ (g' — spirant); o'zbek shevalarida ba'zi pozitsiyalarda portlovchi undoshlar sirg'aluvchiga o'tishi kuzatiladi",
-      "D": "Portlovchining kuchayishi"
-    },
-    "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: Portlovchi undoshning sirg'aluvchiga aylanishi; tarixiy misollar: qadimgi turk tilida /g/ > /g'/ (g' — spirant); o'zbek shevalarida ba'zi pozitsiyalarda portlovchi undoshlar sirg'aluvchiga o'tishi kuzatiladi",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-ona-5-13",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "Kishilarning qadrlisi saxovatli kishilardir. Saxovat go‘zallikdan ko‘ra afzalroq. Ushbu gap tarkibidagi faqat ochiq bo‘g‘inlardan iborat so‘z bilan bog‘liq noto‘g‘ri hukmni aniqlang.",
-    "options": {
-      "A": "Ushbu so‘zda ikkita ochiq bo‘g‘in bor.",
-      "B": "Ushbu so‘z sof ko‘makchi sanaladi.",
-      "C": "Ushbu so‘z vazifadosh ko‘makchi bo‘lib kelgan.",
-      "D": "Ushbu so‘zdagi bitta jarangsiz undoshning jarangli jufti bor."
-    },
-    "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: Ushbu so‘z sof ko‘makchi sanaladi.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -29567,23 +29176,6 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "tm-ona-6-3",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "\"Singarmonizm\" qonuni nima va u o'zbek tilida qanday darajada saqlangan?",
-    "options": {
-      "A": "So'zlar orasidagi bog'liqlik qonuni",
-      "B": "Bir so'z ichidagi barcha unlillar ma'lum fonetik kategoriya (old-orqa, lab-labsiz) bo'yicha uyg'unlashishi qonuni; o'zbek tilida singarmonizm tarixan bo'lgan, lekin hozirgi adabiy tilda deyarli yo'qolgan — faqat ba'zi qo'shimchalarda (masalan, -lar/-lar yagona shakl) va shevalarda qoldiqlari bor",
-      "C": "Bo'g'inlarning tartibini belgilovchi qonun",
-      "D": "Undoshlarning bir-biriga ta'siri qonuni"
-    },
-    "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: Bir so'z ichidagi barcha unlillar ma'lum fonetik kategoriya (old-orqa, lab-labsiz) bo'yicha uyg'unlashishi qonuni; o'zbek tilida singarmonizm tarixan bo'lgan, lekin hozirgi adabiy tilda deyarli yo'qolgan — faqat ba'zi qo'shimchalarda (masalan, -lar/-lar yagona shakl) va shevalarda qoldiqlari bor",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
     "id": "tm-ona-6-4",
     "subject": "Ona tili",
     "grade_span": "5-11",
@@ -29614,40 +29206,6 @@ window.QUESTIONS_DB = [
     },
     "answer": "D",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: U yig'ochdan yasalgan eshikka boqdi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-ona-6-6",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Grafika va orfografiya (imlo qoidalari)",
-    "question": "Qaysi gapda imloviy xatoga yo‘l qo‘yilgan?",
-    "options": {
-      "A": "Shoir o‘z qahramonini bejiz bunday atamaganini asosladi.",
-      "B": "Mabodo men chiqolmay qolsam, qo‘ni-qo‘shnilarga o‘zing bosh bo’lib borasan.",
-      "C": "Otangiz haqida roman qoralayapsizmi?",
-      "D": "Kim bilan do‘st tutinish mumkun?"
-    },
-    "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Grafika va orfografiya (imlo qoidalari). To'g'ri javob: Kim bilan do‘st tutinish mumkun?",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-ona-6-7",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Grafika va orfografiya (imlo qoidalari)",
-    "question": "\"Devkor\" so'zidagi \"v\" ning talaffuzida qanday hodisa kuzatiladi?",
-    "options": {
-      "A": "\"v\" cho'ziladi",
-      "B": "\"v\" portlovchiga aylanadi",
-      "C": "Hech qanday hodisa yo'q",
-      "D": "\"v\" tez nutqda ba'zan tushib qoladi yoki \"u\" semivokaliga aylanadi — tovush zaiflashishi (lenisiya)"
-    },
-    "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Grafika va orfografiya (imlo qoidalari). To'g'ri javob: \"v\" tez nutqda ba'zan tushib qoladi yoki \"u\" semivokaliga aylanadi — tovush zaiflashishi (lenisiya)",
     "session": 6,
     "difficulty": "medium"
   },
@@ -29699,23 +29257,6 @@ window.QUESTIONS_DB = [
     },
     "answer": "C",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Grafika va orfografiya (imlo qoidalari). To'g'ri javob: Yopiq bo'g'in — undosh+unli+undosh tuzilmasi, masalan: \"mak\", \"bor\", \"ket\"",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-ona-6-11",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Grafika va orfografiya (imlo qoidalari)",
-    "question": "Ammam ko‘rpa-yostiq, amakim qozon-tovoq, boshqa tanish-bilishlar choynak-piyola deganday, har kim baholiqudrat qarashib, o‘sha hovliga ko‘chdik. (Abdulla Qahhor)Ushbu gapda imloviy jihatdan xato yozilgan so‘z qaysi gap bo‘lagi vazifasini bajargan?",
-    "options": {
-      "A": "Ushbu gapda imloviy jihatdan xato yozilgan so‘z qo‘llanmagan.",
-      "B": "to‘ldiruvchi",
-      "C": "hol",
-      "D": "kesim"
-    },
-    "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Grafika va orfografiya (imlo qoidalari). To'g'ri javob: Ushbu gapda imloviy jihatdan xato yozilgan so‘z qo‘llanmagan.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -30077,28 +29618,11 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "tm-eng-5-3",
-    "subject": "English",
-    "grade_span": "1-11",
-    "topic": "DTM va Milliy standart: Modal verbs",
-    "question": "My advice is that you find another job. You can’t work with that awful boss any more.",
-    "options": {
-      "A": "should",
-      "B": "must",
-      "C": "mustn’t",
-      "D": "don’t have"
-    },
-    "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Modal verbs. To'g'ri javob: should",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
     "id": "tm-eng-5-4",
     "subject": "English",
     "grade_span": "1-11",
     "topic": "DTM va Milliy standart: Modal verbs",
-    "question": "They to call at this time of night. It's very late.",
+    "question": "They ___ to call at this time of night. It's very late.",
     "options": {
       "A": "may well",
       "B": "might",
@@ -30149,7 +29673,7 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "grade_span": "1-11",
     "topic": "DTM va Milliy standart: Modal verbs",
-    "question": "Jim sharing a flat but now he prefers to live on his own.",
+    "question": "Jim ___ sharing a flat but now he prefers to live on his own.",
     "options": {
       "A": "never use to like",
       "B": "used to like",
@@ -30166,7 +29690,7 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "grade_span": "1-11",
     "topic": "DTM va Milliy standart: Modal verbs",
-    "question": "What is 'only' in 'I **only** saw him'?",
+    "question": "What part of speech is 'only' in the sentence: 'I only saw him'?",
     "options": {
       "A": "Adverb",
       "B": "Pronoun",
@@ -30217,7 +29741,7 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "grade_span": "1-11",
     "topic": "DTM va Milliy standart: Modal verbs",
-    "question": "“Jill, could you give me a hand?”– “Sure. What can I do for you?”",
+    "question": "'Jill, could you give me a hand?' — 'Sure.' What does 'give me a hand' mean?",
     "options": {
       "A": "help me",
       "B": "ask some questions",
@@ -30540,7 +30064,7 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "grade_span": "1-11",
     "topic": "DTM va Milliy standart: Articles, nouns and quantifiers",
-    "question": "We don't have time to go on holiday.",
+    "question": "We don't have ___ time to go on holiday.",
     "options": {
       "A": "enough of",
       "B": "many",
@@ -31046,23 +30570,6 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "tm-rus-5-15",
-    "subject": "Rus tili",
-    "grade_span": "1-11",
-    "topic": "DTM va Milliy standart: Русский язык 4 класс",
-    "question": "Укажите автора стихотворения «Я лежу, болею» :",
-    "options": {
-      "A": "А. Барто",
-      "B": "С. Михалков",
-      "C": "А. Асеева",
-      "D": "А. Наумов"
-    },
-    "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Русский язык 4 класс. To'g'ri javob: А. Наумов",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
     "id": "tm-rus-6-1",
     "subject": "Rus tili",
     "grade_span": "1-11",
@@ -31199,23 +30706,6 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "tm-rus-6-9",
-    "subject": "Rus tili",
-    "grade_span": "1-11",
-    "topic": "DTM va Milliy standart: Русский язык 4 класс",
-    "question": "Писать , читать , рисовать и петь нас учат ……….",
-    "options": {
-      "A": "дома",
-      "B": "в школе",
-      "C": "в садике",
-      "D": "в кружке"
-    },
-    "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Русский язык 4 класс. To'g'ri javob: в кружке",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
     "id": "tm-rus-6-10",
     "subject": "Rus tili",
     "grade_span": "1-11",
@@ -31246,23 +30736,6 @@ window.QUESTIONS_DB = [
     },
     "answer": "B",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Русский язык 4 класс. To'g'ri javob: 21 марта",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tm-rus-6-12",
-    "subject": "Rus tili",
-    "grade_span": "1-11",
-    "topic": "DTM va Milliy standart: Русский язык 4 класс",
-    "question": "Продолжите пословицу: «Дерево сильно корнями, а человек — …».",
-    "options": {
-      "A": "руками",
-      "B": "головой",
-      "C": "трудом",
-      "D": "глазами"
-    },
-    "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Русский язык 4 класс. To'g'ri javob: трудом",
     "session": 6,
     "difficulty": "medium"
   },
@@ -32855,5 +32328,365 @@ window.QUESTIONS_DB = [
     "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: применение",
     "session": 4,
     "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-1-s5",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Fotosintez",
+    "question": "Fotosintez jarayonida o'simlik atmosferadan qaysi gazni yutadi?",
+    "image": null,
+    "options": {
+      "A": "Kislorod (O₂)",
+      "B": "Vodorod (H₂)",
+      "C": "Karbonat angidrid (CO₂)",
+      "D": "Azot (N₂)"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Karbonat angidrid (CO₂)",
+    "session": 5,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-kim-1-s5",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Atom tuzilishi",
+    "question": "Natriy atomi (Z = 11) yadrosidagi protonlar soni nechta?",
+    "image": null,
+    "options": {
+      "A": "11",
+      "B": "10",
+      "C": "23",
+      "D": "12"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — 11",
+    "session": 5,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-kim-1-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Nisbiy molekulyar massa",
+    "question": "Azot molekulasining (N₂) nisbiy molekulyar massasini toping (Ar(N) = 14):",
+    "image": null,
+    "options": {
+      "A": "56",
+      "B": "28",
+      "C": "7",
+      "D": "14"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — 28",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-kim-2-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Izotoplar",
+    "question": "Vodorodning eng yengil izotopi — protiy (¹H) yadrosida nechta neytron bor?",
+    "image": null,
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — 0",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-kim-3-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Kislotalar va pH",
+    "question": "Xlorid kislota (HCl) eritmasining pH qiymati qanday bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "7 dan katta",
+      "B": "14 ga teng",
+      "C": "7 dan kichik",
+      "D": "7 ga teng"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — 7 dan kichik",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-kim-4-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Formulalar",
+    "question": "Karbonat angidrid gazining kimyoviy formulasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "CH₄",
+      "B": "CO",
+      "C": "CO₂",
+      "D": "C₂H₂"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — CO₂",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-kim-5-s6",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Davriy sistema",
+    "question": "Mendeleyev davriy sistemasining 3-davrida nechta element joylashgan?",
+    "image": null,
+    "options": {
+      "A": "32",
+      "B": "8",
+      "C": "2",
+      "D": "18"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — 8",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-ona-1-s5",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika",
+    "question": "O'zbek tilida nechta unli tovush bor?",
+    "image": null,
+    "options": {
+      "A": "10 ta",
+      "B": "6 ta",
+      "C": "8 ta",
+      "D": "5 ta"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — 6 ta",
+    "session": 5,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-ona-2-s5",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "So'z turkumlari",
+    "question": "Quyidagi so'z turkumlaridan qaysi biri yordamchi so'z turkumi hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Ot",
+      "B": "Sifat",
+      "C": "Yuklama",
+      "D": "Fe'l"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Yuklama",
+    "session": 5,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-ona-3-s5",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Adabiyot",
+    "question": "'Mehrobdan chayon' romani muallifi kim?",
+    "image": null,
+    "options": {
+      "A": "Abdulla Qahhor",
+      "B": "Oybek",
+      "C": "Abdulla Qodiriy",
+      "D": "Cho'lpon"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Abdulla Qodiriy",
+    "session": 5,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-ona-1-s6",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Sintaksis",
+    "question": "Gapning ega va kesimdan iborat asosiy bo'laklari qanday ataladi?",
+    "image": null,
+    "options": {
+      "A": "Undalma",
+      "B": "Kiritma",
+      "C": "Bosh bo'laklar",
+      "D": "Ikkinchi darajali bo'laklar"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Bosh bo'laklar",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-ona-2-s6",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Adabiyot",
+    "question": "'O'tkan kunlar' romanining bosh qahramonlari kimlar?",
+    "image": null,
+    "options": {
+      "A": "Farhod va Shirin",
+      "B": "Anvar va Oysha",
+      "C": "Otabek va Kumush",
+      "D": "Humoyun va Ra'no"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Otabek va Kumush",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-ona-3-s6",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Morfologiya",
+    "question": "Qaratqich kelishigining qo'shimchasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "-ga",
+      "B": "-ning",
+      "C": "-da",
+      "D": "-ni"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — -ning",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-rus-1-s5",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Части речи",
+    "question": "Какая часть речи отвечает на вопросы «что делать?», «что сделать?»",
+    "image": null,
+    "options": {
+      "A": "Наречие",
+      "B": "Прилагательное",
+      "C": "Существительное",
+      "D": "Глагол"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Глагол",
+    "session": 5,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-rus-1-s6",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Падежи",
+    "question": "Сколько падежей в русском языке?",
+    "image": null,
+    "options": {
+      "A": "7",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — 6",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-rus-2-s6",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Части речи",
+    "question": "Какой частью речи является слово «быстро» в предложении «Он быстро бежит»?",
+    "image": null,
+    "options": {
+      "A": "Наречие",
+      "B": "Прилагательное",
+      "C": "Существительное",
+      "D": "Глагол"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Наречие",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-eng-1-s5",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Present Simple",
+    "question": "Choose the correct form: 'She ___ to school every day.'",
+    "image": null,
+    "options": {
+      "A": "gone",
+      "B": "going",
+      "C": "goes",
+      "D": "go"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — goes",
+    "session": 5,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-tar-1-s6",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Temuriylar davri",
+    "question": "Amir Temur qaysi yilda vafot etgan?",
+    "image": null,
+    "options": {
+      "A": "1409-yil",
+      "B": "1370-yil",
+      "C": "1405-yil",
+      "D": "1336-yil"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — 1405-yil",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-tar-2-s6",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Mustaqillik davri",
+    "question": "O'zbekiston Respublikasi Konstitutsiyasi qachon qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "1990-yil 20-iyun",
+      "B": "1993-yil 8-dekabr",
+      "C": "1991-yil 31-avgust",
+      "D": "1992-yil 8-dekabr"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — 1992-yil 8-dekabr",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "auth-huq-1-s5",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Konstitutsiya",
+    "question": "O'zbekiston Respublikasining birinchi Konstitutsiyasi qaysi sanada qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "1992-yil 8-dekabr",
+      "B": "1993-yil 8-dekabr",
+      "C": "1991-yil 31-avgust",
+      "D": "1990-yil 20-iyun"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — 1992-yil 8-dekabr",
+    "session": 5,
+    "difficulty": "easy"
   }
 ];
