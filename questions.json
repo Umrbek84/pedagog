@@ -85880,7 +85880,7 @@
     "question": "Talaba √(x²) = x deb yozdi. Bu tenglik qaysi hollarda noto'g'ri bo'ladi?",
     "image": null,
     "options": {
-      "A": "x butun bo'lganda",
+      "A": "x natural bo'lganda",
       "B": "x < 0 bo'lganda",
       "C": "x > 0 bo'lganda",
       "D": "x = 0 bo'lganda"
@@ -86263,8 +86263,8 @@
       "C": "Ikkala amal uchun bitta kalit ishlatiladi",
       "D": "Xesh funksiya yagona vosita bo'ladi"
     },
-    "answer": "C",
-    "explanation": "Nosimmetrik shifrlashda ikkala amal uchun bir xil kalit.",
+    "answer": "B",
+    "explanation": "Nosimmetrik (asimmetrik) shifrlashda ochiq va yopiq kalit juftligi ishlatiladi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -86309,7 +86309,7 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ob'ektga yo'naltirilgan dasturlashda «inkapsulyatsiya» nimani bildiradi?",
+    "question": "Obyektga yo'naltirilgan dasturlashda «inkapsulyatsiya» nimani bildiradi?",
     "image": null,
     "options": {
       "A": "Bitta sinfdan bir nechta sinf hosil qilish",
@@ -86597,16 +86597,16 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "OOP",
-    "question": "Python kodi: class P: __slots__ = ('x',); p = P(); p.y = 5. Oxirgi buyruq nima natija beradi?",
+    "question": "Python kodi nima chiqaradi?\nx = [1, 2, 3]\ny = x\ny.append(4)\nprint(len(x))",
     "image": null,
     "options": {
-      "A": "TypeError xatosi",
-      "B": "y qiymati None bo'ladi",
-      "C": "AttributeError xatosi",
-      "D": "y atributi yaratiladi"
+      "A": "3",
+      "B": "Xato (TypeError)",
+      "C": "4",
+      "D": "None"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: AttributeError xatosi",
+    "explanation": "y va x bitta ro'yxatga ishora qiladi: append(4) dan keyin uzunlik 4.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -87212,10 +87212,10 @@
     "question": "Nuqtaviy zaryaddan 4 m masofada joylashgan nuqtadagi elektr maydon kuchlanganligi 200 N/C ga teng. Agar nuqtaviy zaryaddan ko‘rilayotgan nuqtagacha bo‘lgan masofa 2 m gacha kamaytirilsa, ushbu nuqtadagi elektr maydon kuchlanganligi nimaga teng bo‘ladi (N/C)?",
     "image": null,
     "options": {
-      "A": "1200.",
-      "B": "600.",
-      "C": "400.",
-      "D": "800."
+      "A": "1200",
+      "B": "600",
+      "C": "400",
+      "D": "800"
     },
     "answer": "D",
     "explanation": "To'g'ri javob: 800.",
@@ -87929,7 +87929,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Organik kimyo: uglevodorodlar",
-    "question": "Propan ma’lum bir sharoitda xlorlanganda dixlorlalkan hosil bo‘ldi. Unga KOH ning suvli eritmasi bilan ishlov berilganda aseton hosil bo‘lsa, dixloralkanni aniqlang.",
+    "question": "Propan ma’lum bir sharoitda xlorlanganda dixloralkan hosil bo‘ldi. Unga KOH ning suvli eritmasi bilan ishlov berilganda atseton hosil bo‘lsa, dixloralkanni aniqlang.",
     "image": null,
     "options": {
       "A": "1,3-dixlorpropan",
@@ -88235,7 +88235,7 @@
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Greenvich meridiani bo'yicha Toshkentda mahalliy vaqt GMT+5 bo'lsa, GMT 06:00 da Toshkentda vaqt qancha?",
+    "question": "Grinvich meridiani bo'yicha Toshkentda mintaqa vaqti GMT+5 bo'lsa, GMT 06:00 da Toshkentda vaqt qancha?",
     "image": null,
     "options": {
       "A": "12:00",
@@ -88276,7 +88276,7 @@
     "options": {
       "A": "O'rta Atlantika tizmasida",
       "B": "Himolay tog'larida",
-      "C": "Anddalarda",
+      "C": "And tog'larida",
       "D": "Yapon orollarida"
     },
     "answer": "A",
@@ -88325,7 +88325,7 @@
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagi shaharlardan qaysi biri Xorazm viloyatiga kirmaydi?",
+    "question": "Quyidagi aholi punktlaridan qaysi biri Xorazm viloyatiga kirmaydi?",
     "image": null,
     "options": {
       "A": "Nukus",
@@ -88343,7 +88343,7 @@
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekistonda qaysi daryo eng uzun (o'z hududidagi qismi bilan)?",
+    "question": "O'zbekiston hududidan oqib o'tadigan qismi eng uzun bo'lgan daryo qaysi?",
     "image": null,
     "options": {
       "A": "Amudaryo",
@@ -88365,12 +88365,12 @@
     "image": null,
     "options": {
       "A": "Mo'tadil kengliklar",
-      "B": "Qutb doiralari hududi",
-      "C": "Ekvator chizig'i",
-      "D": "Tropiklar orasidagi hudud"
+      "B": "Tropiklar orasidagi hudud",
+      "C": "Qutb doiralari hududi",
+      "D": "Tropik chiziqlarning o'zi"
     },
-    "answer": "D",
-    "explanation": "Tropiklar orasida Quyosh zenitda ikki marta bo'ladi.",
+    "answer": "B",
+    "explanation": "Tropiklar orasida Quyosh yiliga ikki marta zenitda bo'ladi; tropik chiziqlarda esa faqat bir marta.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -88402,7 +88402,7 @@
     "options": {
       "A": "Elbrus",
       "B": "Kenya",
-      "C": "Aconcagua",
+      "C": "Akonkagua",
       "D": "Kilimanjaro"
     },
     "answer": "D",
@@ -88865,16 +88865,16 @@
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Amir Temur Oltin O'rdaga qarshi dastlabki yurishida kimga yordam bergan?",
+    "question": "Amir Temur 1376-yilda Oq O'rda xoni O'rusxonga qarshi kurashda kimga yordam bergan?",
     "image": null,
     "options": {
-      "A": "Ulug'bekka",
-      "B": "Edigeyga",
-      "C": "Bayazidga",
-      "D": "To'xtamishxonga"
+      "A": "To'xtamishxonga",
+      "B": "Bayazidga",
+      "C": "Ulug'bekka",
+      "D": "Edigeyga"
     },
-    "answer": "D",
-    "explanation": "1376-yilda To'xtamishni qo'llab, keyinchalik u Temurga qarshi chiqdi.",
+    "answer": "A",
+    "explanation": "Temur O'rusxon quvg'in qilgan To'xtamishxonga yordam bergan.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -89081,7 +89081,7 @@
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ikkinchi jahon urushida Sovet Ittifoqi Germaniya tomonidan qachon bosib olinishi boshlangan?",
+    "question": "Ikkinchi jahon urushida Germaniyaning Sovet Ittifoqiga hujumi qachon boshlangan?",
     "image": null,
     "options": {
       "A": "1939-yil 1-sentabr",
@@ -89153,7 +89153,7 @@
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qadimgi Xorazmning poytaxti qaysi shahar bo'lgan (Xorazmshohlar davri)?",
+    "question": "Xorazmshohlar davlatining (XI–XIII asrlar) poytaxti qaysi shahar bo'lgan?",
     "image": null,
     "options": {
       "A": "Poykand",
@@ -89426,8 +89426,8 @@
     "question": "Rim bozorlarida eng bozori chaqqon tovar nima edi?",
     "image": null,
     "options": {
-      "A": "togu",
-      "B": "g’alla",
+      "A": "toga",
+      "B": "g'alla",
       "C": "qul",
       "D": "kandida"
     },
@@ -89750,7 +89750,7 @@
     "question": "Aybsizlik prezumpsiyasi nimani bildiradi?",
     "image": null,
     "options": {
-      "A": "Shaxs ayb sud hukmi bilan isbotlanmaguncha aybsiz hisoblanishini",
+      "A": "Shaxsning aybi sud hukmi bilan isbotlanmaguncha u aybsiz hisoblanishini",
       "B": "Sudlanuvchi aybini isbotlashi shartligini",
       "C": "Ayb isbotlanmasa ham jazolanishini",
       "D": "Gumon qilinuvchi aybdor deb topilishini"
@@ -89837,16 +89837,16 @@
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi hujjat O'zbekiston qonunchiligining rasmiy ma'lumotlar bazasi hisoblanadi?",
+    "question": "O'zbekiston qonunchiligining rasmiy ma'lumotlar milliy bazasi qaysi?",
     "image": null,
     "options": {
       "A": "Kun.uz",
-      "B": "Wikipedia",
-      "C": "Facebook",
-      "D": "Lex.uz"
+      "B": "Lex.uz",
+      "C": "Gazeta.uz",
+      "D": "Norma.uz"
     },
-    "answer": "D",
-    "explanation": "Lex.uz rasmiy huquqiy axborot portali.",
+    "answer": "B",
+    "explanation": "Lex.uz – qonun hujjatlari ma'lumotlarining milliy bazasi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -89891,12 +89891,12 @@
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Huquqbuzarlik va jinoyat o'rtasidagi asosiy farq nimada?",
+    "question": "Ma'muriy huquqbuzarlik va jinoyat o'rtasidagi asosiy farq nimada?",
     "image": null,
     "options": {
       "A": "Ijtimoiy xavflilik darajasi va jazo turida",
       "B": "Shaxsning yoshi va jinsida",
-      "C": "Sodir etilgan joyning qaerdaligida",
+      "C": "Sodir etilgan joyning qayerdaligida",
       "D": "Sodir etilgan vaqtning qachonligida"
     },
     "answer": "A",
@@ -89945,16 +89945,16 @@
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Normativ-huquqiy hujjatlar ta'sir doirasi bo'yicha qanday tasniflanadi?",
+    "question": "Huquq normalari ta'sir doirasiga ko'ra qanday turlarga bo'linadi?",
     "image": null,
     "options": {
-      "A": "Umumiy va maxsus normalarga",
-      "B": "Mahalliy hujjatlarga bo'lib",
-      "C": "Milliy hujjatlarga bo'lib",
-      "D": "Xalqaro hujjatlarga bo'lib"
+      "A": "Rag'batlantiruvchi va taqiqlovchi normalarga",
+      "B": "Imperativ va dispozitiv normalarga",
+      "C": "Umumiy va maxsus normalarga",
+      "D": "Moddiy va protsessual normalarga"
     },
-    "answer": "A",
-    "explanation": "Ta'sir doirasi bo'yicha umumiy va maxsus normalar farqlanadi.",
+    "answer": "C",
+    "explanation": "Ta'sir doirasi bo'yicha normalar umumiy va maxsus bo'ladi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -90020,7 +90020,7 @@
     "question": "Qaysi hujjat jinoyatni sodir etgan shaxsning jazosini belgilaydi?",
     "image": null,
     "options": {
-      "A": "Advokat ariza",
+      "A": "Advokat arizasi",
       "B": "Mahalla qarori",
       "C": "Prokuror xulosasi",
       "D": "Sud hukmi"
@@ -90056,7 +90056,7 @@
     "question": "Davlat hokimiyati bo'linish tamoyiliga ko'ra qaysi tarmoq qonunlarni qo'llaydi va nizolarni hal qiladi?",
     "image": null,
     "options": {
-      "A": "Prezident devoni",
+      "A": "Prezident Administratsiyasi",
       "B": "Qonun chiqaruvchi hokimiyat",
       "C": "Ijro etuvchi hokimiyat",
       "D": "Sud hokimiyati"
@@ -90183,7 +90183,7 @@
     "image": null,
     "options": {
       "A": "Mahalla roziligi",
-      "B": "Xodim hayotidagi sub'yektiv fikr",
+      "B": "Xodimning vaqtincha mehnatga layoqatsizligi",
       "C": "Tomonlarning kelishuvi",
       "D": "Rahbarning shaxsiy xohishi"
     },
@@ -90728,7 +90728,7 @@
       "D": "Buyrak usti bezi"
     },
     "answer": "B",
-    "explanation": "Ichak shirasi va insulin/glyukagon ishlab chiqaradi.",
+    "explanation": "Oshqozon osti bezi shirasi va insulin/glyukagon ishlab chiqaradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -90737,7 +90737,7 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Hayvonlar sistematikasida «tur»dan yuqori darajadagi birlik qaysi?",
+    "question": "Hayvonlar sistematikasida «tur»dan bevosita yuqori turuvchi birlik qaysi?",
     "image": null,
     "options": {
       "A": "Avlod",
@@ -90746,7 +90746,7 @@
       "D": "Tip"
     },
     "answer": "A",
-    "explanation": "Tur → avlod → oila → tartib → sinf → tip.",
+    "explanation": "Tur → avlod → oila → turkum → sinf → tip.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91025,7 +91025,7 @@
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi gapda ega ikki xil so'z turkumi bilan ifodalangan?",
+    "question": "Qaysi gapda ega otlashgan sifat bilan ifodalangan?",
     "image": null,
     "options": {
       "A": "Yaxshilar yaxshi, yomonlar yomon bo'lib qoladi.",
@@ -91034,7 +91034,7 @@
       "D": "Biz bugun maktabga erta keldik."
     },
     "answer": "A",
-    "explanation": "Birinchi gapda sifat otlashib ega vazifasida kelgan.",
+    "explanation": "Birinchi gapda «yaxshilar», «yomonlar» sifatlar otlashib ega vazifasida kelgan.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91047,12 +91047,12 @@
     "image": null,
     "options": {
       "A": "Ko'zingni yum, tush ko'rasan.",
-      "B": "Maktabimiz bu mavzuning ko'zini ochdi.",
+      "B": "Ustozning so'zlari uning ko'zini ochdi.",
       "C": "Ko'zimga chang kirdi.",
       "D": "Bolaning ko'zi og'riyapti."
     },
     "answer": "B",
-    "explanation": "Ko'zini ochmoq – tushuntirib, anglatib bermoq ma'nosidagi frazeologizm.",
+    "explanation": "Ko'zini ochmoq – haqiqatni anglatmoq ma'nosidagi frazeologizm.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91079,16 +91079,16 @@
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi so'zda tovush o'zgarishi (tovush tushishi) hodisasi bor?",
+    "question": "Qaysi so'zda tovush tushishi hodisasi kuzatiladi?",
     "image": null,
     "options": {
-      "A": "Kitob → kitobim",
-      "B": "Bola → bolalar",
-      "C": "Qalam → qalamlar",
-      "D": "Ogzi → og'zi"
+      "A": "Qalam → qalamlar",
+      "B": "Kitob → kitobim",
+      "C": "Og'iz → og'zi",
+      "D": "Bola → bolalar"
     },
-    "answer": "D",
-    "explanation": "Ogiz → og'zi: unli tovush tushgan.",
+    "answer": "C",
+    "explanation": "Og'iz → og'zi: unli tovush tushgan.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91118,7 +91118,7 @@
     "question": "«Bahor keldi, daraxtlar gullay boshladi» gapi qaysi turga kiradi?",
     "image": null,
     "options": {
-      "A": "Sodda yig'iq bo'lmagan gap",
+      "A": "Sodda yoyiq gap",
       "B": "Ergash gapli qo'shma gap",
       "C": "Sodda yig'iq gap",
       "D": "Bog'lovchisiz qo'shma gap"
@@ -91172,12 +91172,12 @@
     "question": "Qaysi so'zning imlosi to'g'ri?",
     "image": null,
     "options": {
-      "A": "Maʼno'",
-      "B": "Mano'",
-      "C": "Ma'no",
-      "D": "Manо"
+      "A": "Mano'",
+      "B": "Ma'no",
+      "C": "Mano",
+      "D": "Man'o"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "Ma'no – tutuq belgisi a dan keyin yoziladi.",
     "session": 11,
     "difficulty": "hard"
@@ -91187,16 +91187,16 @@
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "«Qo'l» so'zi qaysi iborada boshqa ma'noda kelgan?",
+    "question": "«Qo'l» so'zi qaysi birikmada o'z ma'nosida qo'llangan?",
     "image": null,
     "options": {
-      "A": "Qo'li ochiq inson",
-      "B": "Qo'l soat",
-      "C": "Qo'li uzun",
-      "D": "Qo'li gul usta"
+      "A": "Qo'li uzun odam",
+      "B": "Qo'li ochiq inson",
+      "C": "Qo'li gul usta",
+      "D": "Qo'l soat"
     },
-    "answer": "A",
-    "explanation": "Qo'l soat – to'g'ri ma'no (qo'lga taqiladi), qolganlari frazeologik ma'noda.",
+    "answer": "D",
+    "explanation": "Qo'l soat – to'g'ri ma'no; qolganlari frazeologik ma'noda.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91349,16 +91349,16 @@
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi qatorda faqat birikma so'zlar berilgan?",
+    "question": "Qaysi qatorda faqat so'z birikmalari berilgan?",
     "image": null,
     "options": {
-      "A": "Yaxshi, yomon, katta, chiroyli",
-      "B": "Kecha, bugun, ertaga, indin",
+      "A": "Ona yurt, ko'k, katta daryo",
+      "B": "Yurt, ko'k osmon, daryo",
       "C": "Ona yurt, ko'k osmon, katta daryo",
-      "D": "Men, sen, u, biz, siz"
+      "D": "Ona, yurt, ko'k osmon"
     },
     "answer": "C",
-    "explanation": "Ikki mustaqil so'z birikmasi.",
+    "explanation": "So'z birikmasi kamida ikki mustaqil so'zdan iborat bo'ladi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91421,7 +91421,7 @@
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi gapda sifatdosh o'rniga ravishdosh qo'llangan?",
+    "question": "Qaysi gapda ravishdosh qo'llangan?",
     "image": null,
     "options": {
       "A": "Kulgan bola ketdi.",
@@ -91496,13 +91496,13 @@
     "question": "Qaysi qatorda so'zlar ketma-ketligi alifbo tartibida?",
     "image": null,
     "options": {
-      "A": "Bahor, anor, dala, chinor",
-      "B": "Chinor, dala, anor, bahor",
-      "C": "Dala, anor, bahor, chinor",
-      "D": "Anor, bahor, chinor, dala"
+      "A": "Anor, bahor, dala, chinor",
+      "B": "Dala, anor, bahor, chinor",
+      "C": "Bahor, anor, dala, chinor",
+      "D": "Chinor, dala, anor, bahor"
     },
-    "answer": "D",
-    "explanation": "A, B, CH, D tartibi.",
+    "answer": "A",
+    "explanation": "Alifbo tartibi: A, B, D, Ch.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91604,10 +91604,10 @@
     "question": "Matn mazmunini qisqa bayon etuvchi tavsif qanday ataladi?",
     "image": null,
     "options": {
-      "A": "Annotatsiya (qisqa bayon)",
-      "B": "Rejalash (bandlar ro'yxati)",
-      "C": "Sitata (iqtibos keltirish)",
-      "D": "Dialog (suhbat shakli)"
+      "A": "Annotatsiya",
+      "B": "Reja",
+      "C": "Sitata",
+      "D": "Dialog"
     },
     "answer": "A",
     "explanation": "Annotatsiya – matn mazmunining qisqa ifodasi.",
@@ -91640,12 +91640,12 @@
     "question": "Qaysi fe'l shaklida zamon ma'nosi ifodalanmaydi?",
     "image": null,
     "options": {
-      "A": "Harakat nomi (borish)",
-      "B": "Ish-harakat tarzi (borib)",
+      "A": "Kelasi zamon (boradi)",
+      "B": "Hozirgi zamon (boryapti)",
       "C": "O'tgan zamon (bordi)",
-      "D": "Hozirgi zamon (boryapti)"
+      "D": "Harakat nomi (borish)"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Harakat nomi harakatni nomlaydi, zamon bildirmaydi.",
     "session": 11,
     "difficulty": "hard"
@@ -91802,13 +91802,13 @@
     "question": "«By the time the bell rang, the students ___ their tests.»",
     "image": null,
     "options": {
-      "A": "already finished",
-      "B": "have already finished",
-      "C": "were already finishing",
+      "A": "have already finished",
+      "B": "will have already finished",
+      "C": "are already finishing",
       "D": "had already finished"
     },
     "answer": "D",
-    "explanation": "Past perfect for an earlier past action.",
+    "explanation": "Past perfect for an action completed before another past action.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -92090,12 +92090,12 @@
     "question": "Which collocation is correct?",
     "image": null,
     "options": {
-      "A": "Do a decision",
-      "B": "Give a decision",
-      "C": "Take a decision-making",
-      "D": "Make a decision"
+      "A": "Take a decision-making",
+      "B": "Make a decision",
+      "C": "Do a decision",
+      "D": "Say a decision"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "Make a decision is the standard collocation.",
     "session": 11,
     "difficulty": "hard"
@@ -92231,7 +92231,7 @@
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Tenses (verb tenses)",
-    "question": "The intergovernmental panel ___ ___ ___ data that ___ what independent analysts ___ ___ ___ for years — that the environmental targets are wholly inadequate.",
+    "question": "The intergovernmental panel ___ ___ ___ evidence that ___ what independent analysts ___ ___ ___ for years — that the environmental targets are wholly inadequate.",
     "image": null,
     "options": {
       "A": "have / been / suppressing / corroborate / has / been / asserting",
@@ -92465,16 +92465,16 @@
     "subject": "Rus tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "В каком предложении запятая перед «как» НЕ нужна?",
+    "question": "В каком предложении перед «как» запятая НЕ нужна?",
     "image": null,
     "options": {
-      "A": "Я видел, как падал снег.",
-      "B": "Он знал, как это сделать.",
-      "C": "Все, как один, встали.",
-      "D": "Он бежал как ветер."
+      "A": "Я видел как падал снег.",
+      "B": "Он знал как это сделать.",
+      "C": "Мы поняли как всё произошло.",
+      "D": "Он работает как врач."
     },
     "answer": "D",
-    "explanation": "Сравнительный оборот, близкий по значению к сказуемому, часто не выделяется (как ветер — образ действия).",
+    "explanation": "«Как врач» — оборот со значением роли, запятая не нужна; в остальных — придаточные.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -92594,13 +92594,13 @@
     "question": "В каком предложении нужна запятая перед «и»?",
     "image": null,
     "options": {
-      "A": "Шёл дождь и дул сильный ветер.",
-      "B": "Шёл дождь, и дул сильный ветер.",
-      "C": "Он читал и писал.",
+      "A": "Он читал и писал.",
+      "B": "Шёл дождь и дул ветер.",
+      "C": "Утром шёл дождь и дул ветер.",
       "D": "Мы пели и танцевали."
     },
     "answer": "B",
-    "explanation": "Сложносочинённое предложение — запятая перед «и», соединяющим простые предложения.",
+    "explanation": "Первое предложение — сложносочинённое (разные подлежащие); в последнем есть общий второстепенный член «утром».",
     "session": 11,
     "difficulty": "hard"
   },
@@ -92717,15 +92717,15 @@
     "subject": "Rus tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "В каком предложении есть вводное слово?",
+    "question": "В каком предложении выделенное слово является вводным?",
     "image": null,
     "options": {
-      "A": "Это конечная остановка.",
-      "B": "Мне, конечно, было страшно.",
-      "C": "Он конечно доехал.",
-      "D": "Конечно мне было страшно."
+      "A": "Мы, конечно, придём.",
+      "B": "Это конечная остановка.",
+      "C": "Конечный результат известен.",
+      "D": "Он сделал конечный вывод."
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "«Конечно» — вводное слово, выделяется запятыми.",
     "session": 11,
     "difficulty": "hard"
@@ -92879,7 +92879,7 @@
     "subject": "Rus tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Какой тип речи преобладает в тексте-рассуждении?",
+    "question": "Что характерно для текста-рассуждения?",
     "image": null,
     "options": {
       "A": "Описание внешности",
@@ -93185,16 +93185,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Gipermatn nima?",
+    "question": "«Bashorat qilish» o'qish strategiyasi o'quvchiga nima beradi?",
     "image": null,
     "options": {
-      "A": "Havolalar bilan bog'langan matn",
-      "B": "Bosma kitob matni",
-      "C": "Rasmsiz qisqa matn",
-      "D": "Ovozli yozuv"
+      "A": "Matn mazmunini oldindan taxmin qilish ko'nikmasi",
+      "B": "Imlo xatosini tuzatish",
+      "C": "Matnni yodlash qobiliyati",
+      "D": "Baho qo'yish imkoni"
     },
     "answer": "A",
-    "explanation": "Gipermatnda havolalar orqali boshqa matnlarga o'tiladi.",
+    "explanation": "Bashorat o'qishga qiziqish va mazmunga yo'naltirish beradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -93221,16 +93221,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Multimedia matn qaysi elementlarni o'z ichiga oladi?",
+    "question": "Multimedia matn bilan ishlashda o'qituvchi birinchi navbatda nimani rejalashtiradi?",
     "image": null,
     "options": {
-      "A": "Raqam va belgi",
-      "B": "Formula va chizma",
-      "C": "Matn va jadval",
-      "D": "Matn, rasm, audio, video"
+      "A": "Matnni qisqartirishni",
+      "B": "Baholashdan voz kechishni",
+      "C": "Faqat video tanlashni",
+      "D": "Maqsadga mos o'qish topshirig'ini"
     },
     "answer": "D",
-    "explanation": "Multimedia bir necha shakldagi axborotni birlashtiradi.",
+    "explanation": "Topshiriq o'qish maqsadiga moslashtiriladi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -93239,16 +93239,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "PIRLS tadqiqoti nimani baholaydi?",
+    "question": "Matn turlarini farqlash ko'nikmasi o'qib tushunishda qanday rol o'ynaydi?",
     "image": null,
     "options": {
-      "A": "4-sinf o'quvchilari o'qishi",
-      "B": "Xorijiy til so'z boyligi",
-      "C": "Matematik hisoblash tezligi",
-      "D": "Jismoniy tayyorgarlik"
+      "A": "Rasm tanlashni osonlashtiradi",
+      "B": "Matn tuzilishini oldindan anglashga yordam beradi",
+      "C": "Matn hajmini kamaytiradi",
+      "D": "Faqat imloni yaxshilaydi"
     },
-    "answer": "A",
-    "explanation": "PIRLS – xalqaro o'qish savodxonligi tadqiqoti.",
+    "answer": "B",
+    "explanation": "Matn turi tuzilishni belgilaydi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -93257,16 +93257,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Raqamli matnda ishonchli manbani aniqlashning birinchi belgisi nima?",
+    "question": "Boshlang'ich sinfda tanqidiy o'qishni shakllantirishning dastlabki qadami qaysi?",
     "image": null,
     "options": {
-      "A": "Matnning uzunligi",
-      "B": "Muallif va nashr manbasi ko'rsatilgani",
-      "C": "Sahifa rangining yorqinligi",
-      "D": "Rasmlar ko'pligi"
+      "A": "Jim o'tirib o'qish",
+      "B": "Faqat o'qish tezligiga e'tibor berish",
+      "C": "«Muallif nima demoqchi?» savolini berish",
+      "D": "Matnni qayta ko'chirish"
     },
-    "answer": "B",
-    "explanation": "Muallif va manba axborot ishonchliligini ko'rsatadi.",
+    "answer": "C",
+    "explanation": "Muallif maqsadini so'rash tanqidiy o'qishning boshlanishi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -93279,9 +93279,9 @@
     "image": null,
     "options": {
       "A": "Nima uchun qahramon shunday qildi?",
-      "B": "Voqea qaerda bo'ldi?",
+      "B": "Voqea qayerda bo'ldi?",
       "C": "Qahramon kim?",
-      "D": "Matn necha abzatsdan iborat?"
+      "D": "Matn necha xatboshidan iborat?"
     },
     "answer": "A",
     "explanation": "Sababni aniqlash – xulosa chiqarish.",
@@ -93495,12 +93495,12 @@
     "image": null,
     "options": {
       "A": "Ta'rif (definitsiya)",
-      "B": "Hikoya (naratsiya)",
+      "B": "Hikoya (narratsiya)",
       "C": "Izoh (sharh)",
       "D": "Tasvir (tavsif)"
     },
     "answer": "B",
-    "explanation": "Naratsiya voqealar izchilligidir.",
+    "explanation": "Narratsiya voqealar izchilligidir.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -93545,16 +93545,16 @@
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Ijtimoiy fanlarda manbalar bilan ishlash ko'nikmasini rivojlantirish texnologiyalari",
-    "question": "Talaba Stat.uz dagi rasmiy ko'rsatkichni gazeta maqolasi bilan solishtirganda farq topdi. Qaysi qadam to'g'ri?",
+    "question": "O'quvchilarda axborot madaniyatini tarbiyalashda birinchi qadam qaysi?",
     "image": null,
     "options": {
-      "A": "Sana va metodikani tekshirish",
-      "B": "Ko'proq o'qilgan maqolaga tayanish",
-      "C": "Farqqa e'tibor bermasdan davom etish",
-      "D": "Ikkala ko'rsatkichdan o'rtacha olish"
+      "A": "Manba muallifi va maqsadini aniqlashni o'rgatish",
+      "B": "Faqat bosma kitobni tavsiya etish",
+      "C": "Ijtimoiy tarmoqlarni butunlay taqiqlash",
+      "D": "Barcha axborotni ishonchli deb qabul qilish"
     },
     "answer": "A",
-    "explanation": "Manbalar qarama-qarshiligi ularning kelib chiqishi va metodikasini solishtirish orqali hal etiladi.",
+    "explanation": "Manbani tahlil qilish axborot madaniyatining asosi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -93563,16 +93563,16 @@
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Ijtimoiy fanlarda manbalar bilan ishlash ko'nikmasini rivojlantirish texnologiyalari",
-    "question": "Qaysi manba huquqiy norma matnini eng ishonchli shaklda beradi?",
+    "question": "Manipulyativ axborotning belgilaridan biri qaysi?",
     "image": null,
     "options": {
-      "A": "Lex.uz dagi rasmiy e'lon qilingan matn",
-      "B": "Darslikdagi qisqartirilgan bayon",
-      "C": "Ijtimoiy tarmoqdagi qisqa sharh",
-      "D": "Blogdagi qonun haqidagi fikr"
+      "A": "Manbani aniq ko'rsatish",
+      "B": "Hissiyotga ta'sir qilib, dalilsiz xulosa berish",
+      "C": "Turli fikrlarni berish",
+      "D": "Statistik ma'lumot keltirish"
     },
-    "answer": "A",
-    "explanation": "Rasmiy e'lon qilingan matn birlamchi manba hisoblanadi.",
+    "answer": "B",
+    "explanation": "Manipulyatsiya hissiyotga tayanadi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -93581,16 +93581,16 @@
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Ijtimoiy fanlarda manbalar bilan ishlash ko'nikmasini rivojlantirish texnologiyalari",
-    "question": "Tarixiy hujjat muallifi voqeani o'zi ko'rgan, ammo hukmdorga xushomad qilib yozgan. Manba bilan ishlashda nima hisobga olinadi?",
+    "question": "O'quvchi ijtimoiy tarmoqda shov-shuvli xabarni uchratsa, avvalo nima qilishi kerak?",
     "image": null,
     "options": {
-      "A": "Muallifning maqsadi ma'lumotni qanday bo'yaganini",
-      "B": "Hujjatdagi so'zlar soni nechtaligini",
-      "C": "Hujjat hajmi va varaqlar soni qancha ekanini",
-      "D": "Voqea sanasi to'g'ri yozilganini"
+      "A": "Do'stlariga darhol yuborishi",
+      "B": "Rasmiy manbada tekshirib ko'rishi",
+      "C": "Izohda tahqirlashi",
+      "D": "E'tiborsiz qoldirishi"
     },
-    "answer": "A",
-    "explanation": "Xolislik muallif maqsadi va auditoriyasini tahlil qilish orqali baholanadi.",
+    "answer": "B",
+    "explanation": "Tekshirmasdan ulashish mumkin emas.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -93599,16 +93599,16 @@
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Ijtimoiy fanlarda manbalar bilan ishlash ko'nikmasini rivojlantirish texnologiyalari",
-    "question": "Axborotni manipulyativ deb gumon qilishga eng ko'p asos beradigan belgi qaysi?",
+    "question": "Faktlarni tekshirish ko'nikmasini shakllantirishning samarali usuli qaysi?",
     "image": null,
     "options": {
-      "A": "Manbasiz hissiyotga bosim",
-      "B": "Matnning qisqa yozilgani",
-      "C": "Muallif ismi ko'rsatilgani",
-      "D": "Raqamlar bilan tasdiqlanishi"
+      "A": "Matnni savolsiz ko'chirish",
+      "B": "Jazo bilan qo'rqitish",
+      "C": "Maruzani eshitib o'tirish",
+      "D": "Bir xabarni turli manbalar bilan solishtirish"
     },
-    "answer": "A",
-    "explanation": "Manipulyatsiya hissiyotni qo'zg'atish va manba yo'qligi bilan tanilanadi.",
+    "answer": "D",
+    "explanation": "Taqqoslash tanqidiy fikrlashni rivojlantiradi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -93617,16 +93617,16 @@
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Ijtimoiy fanlarda manbalar bilan ishlash ko'nikmasini rivojlantirish texnologiyalari",
-    "question": "Ikkilamchi manbadan olingan ma'lumotni dalil sifatida qo'llashdan oldin nima qilinadi?",
+    "question": "Axborot xavfsizligi tarbiyasida shaxsiy ma'lumotga munosabat qanday bo'lishi kerak?",
     "image": null,
     "options": {
-      "A": "Birlamchi manbada tekshiriladi",
-      "B": "Nashr yiliga qarab rad etiladi",
-      "C": "Muallifning obro'siga tayaniladi",
-      "D": "Boshqa ikkilamchi manbaga almashtiriladi"
+      "A": "Noma'lum havolalarga kirish",
+      "B": "Hammaga ochiq ulashish",
+      "C": "Ehtiyotkor bo'lib, ruxsatsiz ulashmaslik",
+      "D": "Parolni do'stlarga berish"
     },
-    "answer": "A",
-    "explanation": "Ikkilamchi manba talqinni o'z ichiga oladi, shu sabab asl manba bilan solishtiriladi.",
+    "answer": "C",
+    "explanation": "Shaxsiy ma'lumot himoyalanadi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -93671,16 +93671,16 @@
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Hissiy tarbiyada «empatiya» deganda nima tushuniladi?",
+    "question": "Empatiya deganda nimani tushunasiz?",
     "image": null,
     "options": {
-      "A": "Qo'rquv va xavotir hissi",
-      "B": "O'zini o'ylash hissi",
-      "C": "Bilimlarni yodlay olish",
-      "D": "Boshqa his-tuyg'usini tushunish"
+      "A": "O'z fikrini boshqalarga o'tkazish",
+      "B": "Boshqalarning his-tuyg'usini tushunish va his qilish",
+      "C": "Boshqalarga achinib, yordam berish",
+      "D": "Boshqalarni baholab, tanqid qilish"
     },
-    "answer": "D",
-    "explanation": "Empatiya hamdardlikning asosidir.",
+    "answer": "B",
+    "explanation": "Empatiya – boshqa odamning hissiyotini anglash qobiliyati.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -93743,16 +93743,16 @@
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Buzg'unchilik (bullying) bilan kurashda asosiy chora nima?",
+    "question": "Bulling (maktab zo'ravonligi va ta'qibi) profilaktikasida eng samarali chora qaysi?",
     "image": null,
     "options": {
-      "A": "Zo'ravonni maqtab qo'yish",
-      "B": "Ma'muriyat eshigini yopish",
-      "C": "Ochiq muhokama va qoidalar",
+      "A": "Ota-onani ogohlantirmaslik",
+      "B": "Ochiq muhokama va aniq qoidalar",
+      "C": "Jazo choralarini kuchaytirish",
       "D": "Jim turib kuzatish"
     },
-    "answer": "C",
-    "explanation": "Profilaktika va ochiq muloqot zarur.",
+    "answer": "B",
+    "explanation": "Profilaktika ochiq muloqot va qoidalarga asoslanadi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -94319,16 +94319,16 @@
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "QR-kod orqali o'quvchilar nimaga tez o'tishi mumkin?",
+    "question": "QR-kodning asosiy vazifasi nima?",
     "image": null,
     "options": {
-      "A": "Ovoz yozuvi",
-      "B": "Bosma kitob",
-      "C": "Veb-sahifa yoki resurs",
-      "D": "Rasm fayli"
+      "A": "Tarmoq tezligini oshirish",
+      "B": "Havola yoki matnni tez skanerlab o'qish",
+      "C": "Hujjatni avtomatik tarjima qilish",
+      "D": "Qurilma xotirasini tozalash"
     },
-    "answer": "C",
-    "explanation": "QR-kod havolani saqlaydi.",
+    "answer": "B",
+    "explanation": "QR-kod axborot yoki havolani kamera orqali tez o'qishga imkon beradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -94844,13 +94844,13 @@
     "question": "Qaysi haykal turi barcha tomondan ko'riladi?",
     "image": null,
     "options": {
-      "A": "Dumaloq haykal",
-      "B": "Kontrelef",
-      "C": "Barelef",
-      "D": "Gorelef"
+      "A": "Gorelyef (baland)",
+      "B": "Barelyef (past)",
+      "C": "To'liq hajmli haykal",
+      "D": "Kontrrelyef (chuqur)"
     },
-    "answer": "A",
-    "explanation": "Dumaloq haykal to'liq hajmli.",
+    "answer": "C",
+    "explanation": "To'liq hajmli haykal barcha tomondan ko'rinadi; relyefli turlar fonga bog'liq.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -94895,16 +94895,16 @@
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Ijtimoiy fanlarda manbalar bilan ishlash ko'nikmasini rivojlantirish texnologiyalari",
-    "question": "Talaba Stat.uz dagi rasmiy ko'rsatkichni gazeta maqolasi bilan solishtirganda farq topdi. Qaysi qadam to'g'ri?",
+    "question": "Musiqa tarixi bo'yicha ma'lumotni qaysi manba eng ishonchli beradi?",
     "image": null,
     "options": {
-      "A": "Sana va metodikani tekshirish",
-      "B": "Ikkala ko'rsatkichdan o'rtacha olish",
-      "C": "Farqqa e'tibor bermasdan davom etish",
-      "D": "Ko'proq o'qilgan maqolaga tayanish"
+      "A": "Muallifi noma'lum post",
+      "B": "Reklama matni",
+      "C": "Taxminiy sharh",
+      "D": "Ilmiy monografiya yoki arxiv hujjati"
     },
-    "answer": "A",
-    "explanation": "Manbalar qarama-qarshiligi ularning kelib chiqishi va metodikasini solishtirish orqali hal etiladi.",
+    "answer": "D",
+    "explanation": "Ilmiy va arxiv manbalar tekshirilgan.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -94913,16 +94913,16 @@
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Ijtimoiy fanlarda manbalar bilan ishlash ko'nikmasini rivojlantirish texnologiyalari",
-    "question": "Qaysi manba huquqiy norma matnini eng ishonchli shaklda beradi?",
+    "question": "Xalq kuyi variantlarini yozib olishda birlamchi manba nima?",
     "image": null,
     "options": {
-      "A": "Blogdagi qonun haqidagi fikr",
-      "B": "Lex.uz dagi rasmiy e'lon qilingan matn",
-      "C": "Ijtimoiy tarmoqdagi qisqa sharh",
-      "D": "Darslikdagi qisqartirilgan bayon"
+      "A": "Ijrochidan yozib olingan audio va nota",
+      "B": "Eski gazeta e'lonlari",
+      "C": "Boshqa kishining qayta aytib bergan hikoyasi",
+      "D": "Internetdagi taxminiy sharh"
     },
-    "answer": "B",
-    "explanation": "Rasmiy e'lon qilingan matn birlamchi manba hisoblanadi.",
+    "answer": "A",
+    "explanation": "Ijrochining o'zi – birlamchi manba.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -94931,16 +94931,16 @@
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Ijtimoiy fanlarda manbalar bilan ishlash ko'nikmasini rivojlantirish texnologiyalari",
-    "question": "Tarixiy hujjat muallifi voqeani o'zi ko'rgan, ammo hukmdorga xushomad qilib yozgan. Manba bilan ishlashda nima hisobga olinadi?",
+    "question": "Bastakor haqida manbalarda ma'lumot ziddiyatli bo'lsa, nima qilinadi?",
     "image": null,
     "options": {
-      "A": "Hujjatdagi so'zlar soni nechtaligini",
-      "B": "Muallifning maqsadi ma'lumotni qanday bo'yaganini",
-      "C": "Hujjat hajmi va varaqlar soni qancha ekanini",
-      "D": "Voqea sanasi to'g'ri yozilganini"
+      "A": "Eng ko'p ulashilgani tanlanadi",
+      "B": "Ma'lumot tashlab yuboriladi",
+      "C": "Arxiv va ilmiy manbalar bilan solishtiriladi",
+      "D": "Birinchi uchragani qabul qilinadi"
     },
-    "answer": "B",
-    "explanation": "Xolislik muallif maqsadi va auditoriyasini tahlil qilish orqali baholanadi.",
+    "answer": "C",
+    "explanation": "Manbalar solishtirib tekshiriladi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -94949,16 +94949,16 @@
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Ijtimoiy fanlarda manbalar bilan ishlash ko'nikmasini rivojlantirish texnologiyalari",
-    "question": "Axborotni manipulyativ deb gumon qilishga eng ko'p asos beradigan belgi qaysi?",
+    "question": "Musiqiy yozuvlarni (nota, audio) manba sifatida ishlatganda nimaga e'tibor beriladi?",
     "image": null,
     "options": {
-      "A": "Matnning qisqa yozilgani",
-      "B": "Manbasiz hissiyotga bosim",
-      "C": "Muallif ismi ko'rsatilgani",
-      "D": "Raqamlar bilan tasdiqlanishi"
+      "A": "Fayl hajmiga",
+      "B": "Sahifa raqamiga",
+      "C": "Muqova rangiga",
+      "D": "Muallif, ijro vaqti va nashr manbasiga"
     },
-    "answer": "B",
-    "explanation": "Manipulyatsiya hissiyotni qo'zg'atish va manba yo'qligi bilan tanilanadi.",
+    "answer": "D",
+    "explanation": "Manbaning kelib chiqishi muhim.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -94967,16 +94967,16 @@
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Ijtimoiy fanlarda manbalar bilan ishlash ko'nikmasini rivojlantirish texnologiyalari",
-    "question": "Ikkilamchi manbadan olingan ma'lumotni dalil sifatida qo'llashdan oldin nima qilinadi?",
+    "question": "Musiqa darsida ikkilamchi manba qaysi?",
     "image": null,
     "options": {
-      "A": "Birlamchi manbada tekshiriladi",
-      "B": "Nashr yiliga qarab rad etiladi",
-      "C": "Boshqa ikkilamchi manbaga almashtiriladi",
-      "D": "Muallifning obro'siga tayaniladi"
+      "A": "Bastakorning o'z qo'lyozmasi",
+      "B": "Bastakorning shaxsiy kundaligi",
+      "C": "Asarning birinchi ijro yozuvi",
+      "D": "Bastakor hayoti haqidagi maqola"
     },
-    "answer": "A",
-    "explanation": "Ikkilamchi manba talqinni o'z ichiga oladi, shu sabab asl manba bilan solishtiriladi.",
+    "answer": "D",
+    "explanation": "Ikkilamchi manba birlamchini tahlil qilib yozilgan.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -94985,16 +94985,16 @@
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Do-re-mi-fa-sol-la-si tovushlar qatori nima deb ataladi?",
+    "question": "Do–re–mi–fa–sol–lya–si–do tovushlar qatori nima deb ataladi?",
     "image": null,
     "options": {
-      "A": "Gamma",
-      "B": "Temp",
-      "C": "Taqt",
+      "A": "Temp",
+      "B": "Gamma",
+      "C": "Takt",
       "D": "Pauza"
     },
-    "answer": "A",
-    "explanation": "Do-re-mi-fa-sol-la-si – gamma (tovushqator).",
+    "answer": "B",
+    "explanation": "Sakkiz pog'onali tovushlar qatori — gamma.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -95080,7 +95080,7 @@
     "options": {
       "A": "Nay",
       "B": "Rubob",
-      "C": "Gijjak",
+      "C": "G'ijjak",
       "D": "Doira"
     },
     "answer": "D",
@@ -95111,16 +95111,16 @@
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Musiqiy asarning qismlarga bo'linishida «ikki qismli shakl» nima?",
+    "question": "Rondo shaklining sxemasi qaysi qatorda to'g'ri berilgan?",
     "image": null,
     "options": {
-      "A": "Uch qism va qaytarishdan",
-      "B": "A va B qismlardan iborat",
-      "C": "Bitta A qismdan",
-      "D": "To'rt bo'lak birikmasidan"
+      "A": "A–A–B–B",
+      "B": "A–B–C",
+      "C": "A–B–A–C–A",
+      "D": "A–B"
     },
-    "answer": "B",
-    "explanation": "Ikki qismli shakl: A–B.",
+    "answer": "C",
+    "explanation": "Rondoda asosiy mavzu (A) turli epizodlar oralig'ida takrorlanadi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -95156,7 +95156,7 @@
       "D": "Iroq"
     },
     "answer": "A",
-    "explanation": "Chorgoh Shashmaqomdan emas; u Xorazm maqomlariga kiradi.",
+    "explanation": "Chorgoh Shashmaqomdagi olti maqomga kirmaydi; u Farg'ona-Toshkent maqom yo'llaridan biri.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -95201,16 +95201,16 @@
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ritmda «chorak nota» necha urg'u davom etadi (4/4 o'lchovda)?",
+    "question": "Ritmda «chorak nota» necha hissa davom etadi (4/4 o'lchovda)?",
     "image": null,
     "options": {
-      "A": "To'rt urg'u",
-      "B": "Yarim urg'u",
-      "C": "Ikki urg'u",
-      "D": "Bir urg'u"
+      "A": "To'rt hissa",
+      "B": "Yarim hissa",
+      "C": "Ikki hissa",
+      "D": "Bir hissa"
     },
     "answer": "D",
-    "explanation": "Chorak nota – 1 urg'u.",
+    "explanation": "Chorak nota – 1 hissa.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -95242,7 +95242,7 @@
     "options": {
       "A": "Sonata",
       "B": "Opera",
-      "C": "Suita",
+      "C": "Syuita",
       "D": "Etyud"
     },
     "answer": "B",
@@ -95315,7 +95315,7 @@
       "A": "Tanbur",
       "B": "Doira",
       "C": "Surnay",
-      "D": "Dombira"
+      "D": "Do'mbira"
     },
     "answer": "D",
     "explanation": "Baxshi dombira bilan dostonlarni kuylaydi.",
@@ -95345,16 +95345,16 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Tabiiy fanlarda fenomenlarga asoslangan ta'lim",
-    "question": "Fenomenga asoslangan darsda dastlabki vazifa qaysi?",
+    "question": "Real biznes muammosi bilan dars boshlashning afzalligi nima?",
     "image": null,
     "options": {
-      "A": "Testni darrov o'tkazib ko'rish",
-      "B": "Mavzu ta'rifini daftarga ko'chirish",
-      "C": "Formulani yoddan aytib berish",
-      "D": "Real hodisa bo'yicha muammoli savol qo'yish"
+      "A": "Baholash talab qilinmaydi",
+      "B": "Tayyor biznes-reja nusxalanadi",
+      "C": "Mavzu oldindan yodlanadi",
+      "D": "O'quvchi bozor muammosini ko'rib, yechim izlaydi"
     },
     "answer": "D",
-    "explanation": "Fenomen o'quvchida tadqiqot savolini uyg'otadi.",
+    "explanation": "Muammoli vaziyat izlanishni rag'batlantiradi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -95363,16 +95363,16 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Tabiiy fanlarda fenomenlarga asoslangan ta'lim",
-    "question": "Fenomenni tanlashda qaysi mezon eng muhim?",
+    "question": "Fenomenga asoslangan tadbirkorlik darsida o'quvchi dastlab nima qiladi?",
     "image": null,
     "options": {
-      "A": "Hayotga yaqin va fanlararo bog'langani",
-      "B": "Darslikda uchrab turgani",
-      "C": "Mazmuni hajmi kattaligi",
-      "D": "O'qituvchi uchun qulayligi"
+      "A": "Bank krediti rasmiylashtiradi",
+      "B": "Mahalladagi talabni kuzatib muammoni aniqlaydi",
+      "C": "Soliq hisobotini topshiradi",
+      "D": "Biznes-reja shaklini ko'chiradi"
     },
-    "answer": "A",
-    "explanation": "Fenomen fanlararo bog'lanishni ta'minlashi kerak.",
+    "answer": "B",
+    "explanation": "Avval real ehtiyoj aniqlanadi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -95381,16 +95381,16 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Tabiiy fanlarda fenomenlarga asoslangan ta'lim",
-    "question": "Fenomen asosida dars rejalashtirishda o'qituvchi qaysi yo'nalishda ishlaydi?",
+    "question": "O'quv startap loyihasini baholashda qaysi mezon pedagogik jihatdan eng muhim?",
     "image": null,
     "options": {
-      "A": "Yodlashdan takrorlashga",
-      "B": "Qoidadan misolga o'tib borish",
-      "C": "Fenomendan savol, farazdan tekshiruvga",
-      "D": "Ta'rifdan xulosa chiqarishga"
+      "A": "Ishtirokchilar soni",
+      "B": "Slaydlar dizayni",
+      "C": "Logotip ranglari",
+      "D": "G'oyaning asoslanganligi va mijoz sinovi"
     },
-    "answer": "C",
-    "explanation": "Tadqiqotchilik yondashuvida savoldan boshlanadi.",
+    "answer": "D",
+    "explanation": "Asoslangan g'oya va sinov natijasi muhim.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -95399,16 +95399,16 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Tabiiy fanlarda fenomenlarga asoslangan ta'lim",
-    "question": "Ilmiy loyiha ko'rgazmasini baholashda qaysi mezon ahamiyatliroq?",
+    "question": "Gipotezani sinash bosqichida o'quvchilar nima qiladi?",
     "image": null,
     "options": {
-      "A": "Loyiha mualliflarining soni",
-      "B": "Tayyorlashga sarflangan mablag'",
-      "C": "Savol, dalil va xulosaning mosligi",
-      "D": "Stendning bezak rangi va hajmi"
+      "A": "Nazariy matnni o'qib chiqadi",
+      "B": "Mijozlardan so'rov va mahsulot sinovini o'tkazadi",
+      "C": "Darsni tark etadi",
+      "D": "Yakuniy hisobotni yozadi"
     },
-    "answer": "C",
-    "explanation": "Baholash ilmiy mantiq va dalillarga tayanadi.",
+    "answer": "B",
+    "explanation": "Gipoteza amalda sinab ko'riladi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -95417,16 +95417,16 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Tabiiy fanlarda fenomenlarga asoslangan ta'lim",
-    "question": "Fenomenga asoslangan ta'limda baholash qanday bo'lishi kerak?",
+    "question": "Tadbirkorlik loyihasida jamoaviy ishning asosiy natijasi qaysi?",
     "image": null,
     "options": {
-      "A": "O'zaro tanqidga tayanishi",
-      "B": "Ota-onalar fikriga asoslanishi",
-      "C": "Jarayon va natijani qamrab olishi",
-      "D": "Yakuniy test bilan cheklanishi"
+      "A": "Hamkorlikdagi yechim va mas'uliyat taqsimoti",
+      "B": "Tayyor yechimni nusxalash",
+      "C": "Ish taqsimotisiz bajarish",
+      "D": "Bitta o'quvchining yakka ishi"
     },
-    "answer": "C",
-    "explanation": "Tadqiqot jarayoni ham, natija ham hisobga olinadi.",
+    "answer": "A",
+    "explanation": "Jamoada vazifalar taqsimlanadi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -95795,16 +95795,16 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Tabiiy fanlarda fenomenlarga asoslangan ta'lim",
-    "question": "Fenomenga asoslangan darsda dastlabki vazifa qaysi?",
+    "question": "Iqtisod darsini fenomen (masalan, narxlar oshishi) bilan boshlashning asosiy afzalligi nima?",
     "image": null,
     "options": {
-      "A": "Testni darrov o'tkazib ko'rish",
-      "B": "Mavzu ta'rifini daftarga ko'chirish",
-      "C": "Formulani yoddan aytib berish",
-      "D": "Real hodisa bo'yicha muammoli savol qo'yish"
+      "A": "O'quvchilar tushunchani real hodisa orqali kashf etadi",
+      "B": "Dars vaqti qisqartiriladi",
+      "C": "Nazariy ta'rif yodlab olinadi",
+      "D": "Savollarga ehtiyoj qolmaydi"
     },
-    "answer": "D",
-    "explanation": "Fenomen o'quvchida tadqiqot savolini uyg'otadi.",
+    "answer": "A",
+    "explanation": "Real hodisa tushunchani ongli o'zlashtirishga yordam beradi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -95813,16 +95813,16 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Tabiiy fanlarda fenomenlarga asoslangan ta'lim",
-    "question": "Fenomenni tanlashda qaysi mezon eng muhim?",
+    "question": "Fenomenga asoslangan iqtisod darsida o'qituvchining asosiy roli qaysi?",
     "image": null,
     "options": {
-      "A": "Darslikda uchrab turgani",
-      "B": "Mazmuni hajmi kattaligi",
-      "C": "O'qituvchi uchun qulayligi",
-      "D": "Hayotga yaqin va fanlararo bog'langani"
+      "A": "Tayyor ta'rifni yetkazish",
+      "B": "Savol qo'yib, tadqiqotni yo'naltirish",
+      "C": "Mavzuni toraytirib cheklash",
+      "D": "Natijani tezkor baholash"
     },
-    "answer": "D",
-    "explanation": "Fenomen fanlararo bog'lanishni ta'minlashi kerak.",
+    "answer": "B",
+    "explanation": "O'qituvchi yo'naltiruvchi (fasilitator) bo'ladi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -95831,16 +95831,16 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Tabiiy fanlarda fenomenlarga asoslangan ta'lim",
-    "question": "Fenomen asosida dars rejalashtirishda o'qituvchi qaysi yo'nalishda ishlaydi?",
+    "question": "Maktab o'quvchilari uchun qaysi iqtisodiy fenomen tadqiqot mavzusi sifatida eng mos?",
     "image": null,
     "options": {
-      "A": "Yodlashdan takrorlashga",
-      "B": "Fenomendan savol, farazdan tekshiruvga",
-      "C": "Qoidadan misolga o'tib borish",
-      "D": "Ta'rifdan xulosa chiqarishga"
+      "A": "Markaziy bank balans hisoboti",
+      "B": "Davlat qarzining boshqaruvi",
+      "C": "Xalqaro to'lov balansi tuzilmasi",
+      "D": "Maktab oshxonasida narxlarning o'zgarishi"
     },
-    "answer": "B",
-    "explanation": "Tadqiqotchilik yondashuvida savoldan boshlanadi.",
+    "answer": "D",
+    "explanation": "Yaqin va kuzatish mumkin bo'lgan hodisa mos keladi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -95849,16 +95849,16 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Tabiiy fanlarda fenomenlarga asoslangan ta'lim",
-    "question": "Ilmiy loyiha ko'rgazmasini baholashda qaysi mezon ahamiyatliroq?",
+    "question": "Fenomenga asoslangan dars bosqichlarining to'g'ri ketma-ketligi qaysi?",
     "image": null,
     "options": {
-      "A": "Savol, dalil va xulosaning mosligi",
-      "B": "Stendning bezak rangi va hajmi",
-      "C": "Loyiha mualliflarining soni",
-      "D": "Tayyorlashga sarflangan mablag'"
+      "A": "Baholash, ta'rif, kuzatish, mashq",
+      "B": "Kuzatish, savol, ma'lumot yig'ish, xulosa",
+      "C": "Xulosa, kuzatish, savol, baho",
+      "D": "Ta'rif yodlash, test, baho, xulosa"
     },
-    "answer": "A",
-    "explanation": "Baholash ilmiy mantiq va dalillarga tayanadi.",
+    "answer": "B",
+    "explanation": "Kuzatishdan xulosagacha tadqiqot yo'li.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -95867,16 +95867,16 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "KRS 11-mavzu: Tabiiy fanlarda fenomenlarga asoslangan ta'lim",
-    "question": "Fenomenga asoslangan ta'limda baholash qanday bo'lishi kerak?",
+    "question": "Iqtisodiy fenomen bo'yicha o'quv tadqiqotini baholashda qaysi mezon asosiy?",
     "image": null,
     "options": {
-      "A": "Ota-onalar fikriga asoslanishi",
-      "B": "O'zaro tanqidga tayanishi",
-      "C": "Yakuniy test bilan cheklanishi",
-      "D": "Jarayon va natijani qamrab olishi"
+      "A": "Ma'lumotga asoslangan dalil va xulosa",
+      "B": "Jamoadagi ishtirokchilar soni",
+      "C": "Taqdimot davomiyligi",
+      "D": "Taqdimotdagi slaydlar soni"
     },
-    "answer": "D",
-    "explanation": "Tadqiqot jarayoni ham, natija ham hisobga olinadi.",
+    "answer": "A",
+    "explanation": "Dalil va xulosa sifati asosiy mezon.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -96101,10 +96101,10 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Valyuta kursining pasayishi (devalvatsiya) importga qanday ta'sir qiladi?",
+    "question": "Milliy valyuta kursining pasayishi (devalvatsiya) importga qanday ta'sir qiladi?",
     "image": null,
     "options": {
-      "A": "Import to'xtaydi",
+      "A": "Import hajmi keskin ortadi",
       "B": "Import qimmatlashadi",
       "C": "Import arzonlashadi",
       "D": "O'zgarmaydi"
@@ -96371,15 +96371,15 @@
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Complétez: «Si j'avais le temps, je ___ voyager.»",
+    "question": "Complétez: «Si j'avais plus de temps cette année, je ___ voyager davantage.»",
     "image": null,
     "options": {
       "A": "pouvais",
-      "B": "pourrais",
-      "C": "pourrai",
-      "D": "peux"
+      "B": "pourrai",
+      "C": "peux",
+      "D": "pourrais"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "Si + imparfait → conditionnel présent.",
     "session": 11,
     "difficulty": "hard"
@@ -96425,16 +96425,16 @@
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quel DELF correspond au niveau B1?",
+    "question": "Quel diplôme atteste un niveau avancé (C1)?",
     "image": null,
     "options": {
-      "A": "DELF C1",
-      "B": "DELF B1",
-      "C": "DELF A1",
-      "D": "DELF A2"
+      "A": "DELF B2",
+      "B": "DELF A2",
+      "C": "DELF B1",
+      "D": "DALF C1"
     },
-    "answer": "B",
-    "explanation": "DELF B1 = niveau seuil.",
+    "answer": "D",
+    "explanation": "C1 et C2 correspondent au DALF.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96605,15 +96605,15 @@
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Dans le DELF scolaire, que évalue la compréhension de l'oral?",
+    "question": "Dans le DELF scolaire, qu'évalue l'épreuve de compréhension de l'oral?",
     "image": null,
     "options": {
-      "A": "Rédiger un texte long",
-      "B": "Lire un texte long",
-      "C": "Maîtriser la grammaire seule",
-      "D": "Comprendre des documents sonores"
+      "A": "La capacité à comprendre des documents sonores",
+      "B": "La maîtrise de la grammaire seule",
+      "C": "La capacité à rédiger un texte long",
+      "D": "La capacité à lire un texte long"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "Compréhension orale.",
     "session": 11,
     "difficulty": "hard"
@@ -96803,13 +96803,13 @@
     "subject": "Nemis tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ergänzen Sie: «Ich freue mich ___ deinen Besuch.»",
+    "question": "Ergänzen Sie: «Ich freue mich ___ deinen Besuch nächste Woche.»",
     "image": null,
     "options": {
       "A": "auf",
       "B": "über",
-      "C": "an",
-      "D": "von"
+      "C": "von",
+      "D": "an"
     },
     "answer": "A",
     "explanation": "Sich freuen auf + Akkusativ (Zukunft).",
