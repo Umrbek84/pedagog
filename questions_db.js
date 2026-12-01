@@ -37652,42 +37652,6 @@ window.QUESTIONS_DB = [
     "difficulty": "hard"
   },
   {
-    "id": "tmk-ona-399-s7",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "Morfologiya: ot, sifat, son, olmosh",
-    "question": "Qaysi so‘z turkumi narsa va buyumlarning nomini bildiradi?",
-    "image": null,
-    "options": {
-      "A": "Ot",
-      "B": "Fe'l",
-      "C": "Sifat",
-      "D": "Son"
-    },
-    "answer": "A",
-    "explanation": "To'g'ri javob: Ot",
-    "session": 7,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tmk-ona-400-s7",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "Sintaksis: so'z birikmasi va sodda gap",
-    "question": "Gapning egasi qaysi so‘roqqa javob bo‘ladi?",
-    "image": null,
-    "options": {
-      "A": "Kim? Nima?",
-      "B": "Qayerda?",
-      "C": "Qanday? Qanaqa?",
-      "D": "Kimni? Nimani?"
-    },
-    "answer": "A",
-    "explanation": "To'g'ri javob: Kim? Nima?",
-    "session": 7,
-    "difficulty": "medium"
-  },
-  {
     "id": "tmk-ona-401-s7",
     "subject": "Ona tili",
     "grade_span": "5-11",
@@ -37720,24 +37684,6 @@ window.QUESTIONS_DB = [
     },
     "answer": "C",
     "explanation": "To'g'ri javob: b, d, g",
-    "session": 7,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tmk-ona-403-s7",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "Gap bo'laklari va punktuatsiya (tinish belgilari)",
-    "question": "Kelishiklar nechta?",
-    "image": null,
-    "options": {
-      "A": "7 ta",
-      "B": "4 ta",
-      "C": "5 ta",
-      "D": "6 ta"
-    },
-    "answer": "D",
-    "explanation": "To'g'ri javob: 6 ta",
     "session": 7,
     "difficulty": "medium"
   },
@@ -37778,24 +37724,6 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "tmk-ona-406-s7",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "Morfologiya: fe'l va uning shakllari",
-    "question": "Fe'lning zamonlari nechta?",
-    "image": null,
-    "options": {
-      "A": "4 ta",
-      "B": "5 ta",
-      "C": "2 ta",
-      "D": "3 ta"
-    },
-    "answer": "D",
-    "explanation": "To'g'ri javob: 3 ta",
-    "session": 7,
-    "difficulty": "medium"
-  },
-  {
     "id": "tmk-ona-407-s7",
     "subject": "Ona tili",
     "grade_span": "5-11",
@@ -37810,24 +37738,6 @@ window.QUESTIONS_DB = [
     },
     "answer": "C",
     "explanation": "To'g'ri javob: Kelasi zamon (maqsad)",
-    "session": 7,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tmk-ona-410-s7",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "Gap bo'laklari va punktuatsiya (tinish belgilari)",
-    "question": "Qaysi so‘zda tutuq belgisi noto‘g‘ri qo‘yilgan?",
-    "image": null,
-    "options": {
-      "A": "Mo'jiza",
-      "B": "Ta'lim",
-      "C": "She'r",
-      "D": "Ma'no"
-    },
-    "answer": "A",
-    "explanation": "To'g'ri javob: Mo'jiza",
     "session": 7,
     "difficulty": "medium"
   },
@@ -37865,7 +37775,7 @@ window.QUESTIONS_DB = [
     "answer": "A",
     "explanation": "To'g'ri javob: Ega ham, kesim ham ot bo‘lsa",
     "session": 7,
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "id": "tmk-ona-413-s7",
@@ -37904,78 +37814,6 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "tmk-ona-415-s7",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "Morfologiya: ot, sifat, son, olmosh",
-    "question": "Sifat darajalari nechta?",
-    "image": null,
-    "options": {
-      "A": "5",
-      "B": "2",
-      "C": "4",
-      "D": "3"
-    },
-    "answer": "C",
-    "explanation": "To'g'ri javob: 4",
-    "session": 7,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tmk-ona-416-s7",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "Morfologiya: ot, sifat, son, olmosh",
-    "question": "'Beshinchi' so‘zi qaysi so‘z turkumiga kiradi?",
-    "image": null,
-    "options": {
-      "A": "Tartib son",
-      "B": "Chama son",
-      "C": "Dona son",
-      "D": "Sanoq son"
-    },
-    "answer": "A",
-    "explanation": "To'g'ri javob: Tartib son",
-    "session": 7,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tmk-ona-417-s7",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "Leksikologiya va frazeologiya",
-    "question": "Undov so‘z qaysi qatorda berilgan?",
-    "image": null,
-    "options": {
-      "A": "Yaxshi bola.",
-      "B": "Oh, qanday go‘zal!",
-      "C": "Men bordim.",
-      "D": "Kitobni o‘qi."
-    },
-    "answer": "B",
-    "explanation": "To'g'ri javob: Oh, qanday go‘zal!",
-    "session": 7,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tmk-ona-418-s7",
-    "subject": "Ona tili",
-    "grade_span": "5-11",
-    "topic": "Morfologiya: ot, sifat, son, olmosh",
-    "question": "Qaratqich kelishigi qo‘shimchasi qaysi?",
-    "image": null,
-    "options": {
-      "A": "-ni",
-      "B": "-ga",
-      "C": "-da",
-      "D": "-ning"
-    },
-    "answer": "D",
-    "explanation": "To'g'ri javob: -ning",
-    "session": 7,
-    "difficulty": "medium"
-  },
-  {
     "id": "tmk-ona-434-s7",
     "subject": "Ona tili",
     "grade_span": "5-11",
@@ -38008,6 +37846,168 @@ window.QUESTIONS_DB = [
     },
     "answer": "C",
     "explanation": "To'g'ri javob: Qo‘shtirnoq",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-441-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Morfologiya: fe'l va uning shakllari",
+    "question": "Modal so‘zlar nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Harakatni",
+      "B": "Narsani",
+      "C": "Ishonch yoki gumonni",
+      "D": "Belgini"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Ishonch yoki gumonni",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-442-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Sintaksis: qo'shma gap",
+    "question": "Tobe bog‘lanish necha xil bo‘ladi?",
+    "image": null,
+    "options": {
+      "A": "5 xil",
+      "B": "3 xil (Boshqaruv, Moslashuv, Bitishuv)",
+      "C": "4 xil",
+      "D": "2 xil"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 3 xil (Boshqaruv, Moslashuv, Bitishuv)",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-ona-4630-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "\"Kitob\" so'zida nechta tovush bor?",
+    "image": null,
+    "options": {
+      "A": "3 ta",
+      "B": "4 ta",
+      "C": "6 ta",
+      "D": "5 ta"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 5 ta",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4633-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "Proteza hodisasi nima?",
+    "image": null,
+    "options": {
+      "A": "So'z o'rtasida tovush almashishi",
+      "B": "Ikki undoshning birikib ketishi",
+      "C": "So'z boshiga qo'shimcha tovush qo'shilishi (masalan, rus tilidan kirgan so'zlarda: \"shkaf\" — \"ishkaf\")",
+      "D": "So'z oxirida tovush tushib qolishi"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: So'z boshiga qo'shimcha tovush qo'shilishi (masalan, rus tilidan kirgan so'zlarda: \"shkaf\" — \"ishkaf\")",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4634-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "So'z yasalishi va so'z tarkibi",
+    "question": "\"O'quvchi\" so'zini bo'g'inlarga to'g'ri bo'lish qaysi?",
+    "image": null,
+    "options": {
+      "A": "o'q-uvch-i",
+      "B": "o'qu-vchi",
+      "C": "o'q-uv-chi",
+      "D": "o'-quv-chi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: o'-quv-chi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4635-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Leksikologiya va frazeologiya",
+    "question": "Quyidagi so'zlar ichida urg'u o'zgarishi bilan ma'nosi o'zgaradigan juft qaysi?",
+    "image": null,
+    "options": {
+      "A": "gul — daraxt",
+      "B": "maktab — o'quvchi",
+      "C": "kitob — daftar",
+      "D": "atlas (matо) — atlas (geografik xarita to'plami)"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: atlas (matо) — atlas (geografik xarita to'plami)",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4636-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "Undosh tovushlar artikulyatsiyasiga ko'ra qanday tasniflanadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat jarangli va jarangsizga",
+      "B": "Faqat qattiq va yumshoqqa",
+      "C": "Hosil bo'lish o'rniga (lab, til, bo'g'iz) va hosil bo'lish usuliga (portlovchi, sirg'aluvchi, affrikat, burun, qoqiluvchi) ko'ra",
+      "D": "Faqat oddiy va murakkabga"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Hosil bo'lish o'rniga (lab, til, bo'g'iz) va hosil bo'lish usuliga (portlovchi, sirg'aluvchi, affrikat, burun, qoqiluvchi) ko'ra",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4637-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
+    "question": "\"Sang'iroq\" so'zidagi \"ng'\" harflari nechta tovushni ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "1 ta",
+      "B": "0 ta",
+      "C": "2 ta",
+      "D": "3 ta"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 2 ta",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-ona-4638-s7",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Grafika va orfografiya (imlo qoidalari)",
+    "question": "Bo'g'in ko'chirish qoidasiga ko'ra \"toshkent\" so'zini qanday ko'chirish to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "tosh-kent",
+      "B": "t-oshkent",
+      "C": "toshk-ent",
+      "D": "to-shkent"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: tosh-kent",
     "session": 7,
     "difficulty": "medium"
   }
