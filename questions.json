@@ -38641,96 +38641,6 @@
     "difficulty": "hard"
   },
   {
-    "id": "tmk-mat-200077-s7",
-    "subject": "Matematika",
-    "grade_span": "5-11",
-    "topic": "Stereometriya (fazoviy geometriya)",
-    "question": "Binoning 6-qavatigacha bo‘lgan zinaning uzunligi 2-qavatgacha bo‘lgan zinaning uzunligidan necha marta uzun? (qavatlar orasidagi zinalar soni bir xil deb hisoblansin)",
-    "image": null,
-    "options": {
-      "A": "3",
-      "B": "5",
-      "C": "4",
-      "D": "2.5"
-    },
-    "answer": "B",
-    "explanation": "To'g'ri javob: 5",
-    "session": 7,
-    "difficulty": "hard"
-  },
-  {
-    "id": "tmk-mat-200080-s7",
-    "subject": "Matematika",
-    "grade_span": "5-11",
-    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
-    "question": "Ikki yil oldin Yusuf va Ahmad birgalikda 15 yosh edilar. Hozir Ahmad 13 yoshda. Yusuf necha yildan keyin 9 yoshga to‘ladi?",
-    "image": null,
-    "options": {
-      "A": "4",
-      "B": "3",
-      "C": "5",
-      "D": "2"
-    },
-    "answer": "B",
-    "explanation": "To'g'ri javob: 3",
-    "session": 7,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tmk-mat-200082-s7",
-    "subject": "Matematika",
-    "grade_span": "5-11",
-    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
-    "question": "Avtobus ertalab soat 08:19 da kelishi kerak. Kecha men soatim bo‘yicha bekatga 2 daqiqa kechikib keldim. Biroq soatim 6 daqiqa oldinga surilib qolgan ekan. Avtobus esa o‘z vaqtidan 3 daqiqa kechikib keldi. Kecha ertalab avtobusni necha daqiqa kutdim?",
-    "image": null,
-    "options": {
-      "A": "9 daqiqa",
-      "B": "7 daqiqa",
-      "C": "5 daqiqa",
-      "D": "11 daqiqa"
-    },
-    "answer": "B",
-    "explanation": "To'g'ri javob: 7 daqiqa",
-    "session": 7,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tmk-mat-200084-s7",
-    "subject": "Matematika",
-    "grade_span": "5-11",
-    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
-    "question": "Vertolyot shamolga qarshi 170 km/soat tezlik bilan, shamol yo‘nalishida 210 km/soat tezlik bilan uchdi. U shamolsiz kuni 2 soatda qancha masofa uchadi?",
-    "image": null,
-    "options": {
-      "A": "360",
-      "B": "420",
-      "C": "400",
-      "D": "380"
-    },
-    "answer": "D",
-    "explanation": "To'g'ri javob: 380",
-    "session": 7,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tmk-mat-200085-s7",
-    "subject": "Matematika",
-    "grade_span": "5-11",
-    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
-    "question": "Azamjonning akasi va singlisi bor. Uchalasining yoshini qo‘shib hisoblaganda 37 yosh. 6 yildan keyin ularning yoshini qo‘shganda qancha bo‘ladi?",
-    "image": null,
-    "options": {
-      "A": "43",
-      "B": "61",
-      "C": "55",
-      "D": "49"
-    },
-    "answer": "C",
-    "explanation": "To'g'ri javob: 55",
-    "session": 7,
-    "difficulty": "medium"
-  },
-  {
     "id": "auth-bio-m7-1-s7",
     "subject": "Biologiya",
     "grade_span": "5-11",
@@ -40889,5 +40799,95 @@
     "explanation": "To'g'ri javob: Ko'rsatmalarni (instructions) bir necha bosqichga bo'lib parallel bajarish; har bir bosqich boshqa ko'rsatma ustida ishlashi, natijada umumiy unumdorlik oshishi uchun",
     "session": 7,
     "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-img-1-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (geometriya, rasmli)",
+    "question": "Rasmda berilgan to'g'ri burchakli uchburchakning perimetri necha sm?",
+    "image": "assets/questions/mat7_1.svg",
+    "options": {
+      "A": "21",
+      "B": "30",
+      "C": "42",
+      "D": "36"
+    },
+    "answer": "D",
+    "explanation": "Gipotenuza √(81+144) = 15; P = 9 + 12 + 15 = 36.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-img-2-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (geometriya, rasmli)",
+    "question": "Rasmdagi shaklning yuzi necha sm²? (o'lchamlar rasmda berilgan)",
+    "image": "assets/questions/mat7_2.svg",
+    "options": {
+      "A": "56",
+      "B": "48",
+      "C": "60",
+      "D": "52"
+    },
+    "answer": "D",
+    "explanation": "Yuqori qism 10·4 = 40, pastki qism 6·2 = 12; jami 52 sm².",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-img-3-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (geometriya, rasmli)",
+    "question": "Rasmda O – aylana markazi, ∠AOB = 80°. Aylanaga ichki chizilgan ∠ACB necha gradus?",
+    "image": "assets/questions/mat7_3.svg",
+    "options": {
+      "A": "20°",
+      "B": "40°",
+      "C": "80°",
+      "D": "160°"
+    },
+    "answer": "B",
+    "explanation": "Ichki burchak shu yoyga tiralgan markaziy burchakning yarmiga teng: 80° : 2 = 40°.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-img-4-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (geometriya, rasmli)",
+    "question": "Rasmda a ∥ b, c – kesuvchi. x burchak necha gradus?",
+    "image": "assets/questions/mat7_4.svg",
+    "options": {
+      "A": "65°",
+      "B": "115°",
+      "C": "105°",
+      "D": "125°"
+    },
+    "answer": "B",
+    "explanation": "Parallel to'g'ri chiziqlarda x va 65° burchaklar ichki bir tomonli: x = 180° − 65° = 115°.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-img-5-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida (geometriya, rasmli)",
+    "question": "Rasmda berilgan trapetsiyaning yuzi necha sm²?",
+    "image": "assets/questions/mat7_5.svg",
+    "options": {
+      "A": "40",
+      "B": "110",
+      "C": "70",
+      "D": "55"
+    },
+    "answer": "D",
+    "explanation": "S = (8 + 14) : 2 · 5 = 55 sm².",
+    "session": 7,
+    "difficulty": "medium"
   }
 ]
