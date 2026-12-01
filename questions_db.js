@@ -15879,23 +15879,6 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "san-32-s5",
-    "subject": "Tasviriy san'at",
-    "grade_span": "1-9",
-    "topic": "7-sinf Tasviriy san'at. Chingiz Ahmarov",
-    "question": "Alisher Navoiy nomidagi Katta akademik teatr va Navoiy muzeyi devorlariga 'Xamsa' dostonlari qahramonlarini aks ettirgan monumental devoriy rassom kim?",
-    "options": {
-      "B": "Chingiz Ahmarov",
-      "A": "Abdulhaq Abdullayev",
-      "C": "Bahodir Jalolov",
-      "D": "O'rol Tansiqboyev"
-    },
-    "answer": "B",
-    "explanation": "7-sinf Tasviriy san'at: Chingiz Ahmarov monumental devoriy rangtasvirning yetuk namoyondasidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
     "id": "san-33-s5",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
@@ -16283,23 +16266,6 @@ window.QUESTIONS_DB = [
     },
     "answer": "D",
     "explanation": "7-sinf Tasviriy san'at: Havo qatlami uzoqdagi narsalarni zangori va xira qilib ko'rsatadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "san-51-s6",
-    "subject": "Tasviriy san'at",
-    "grade_span": "1-9",
-    "topic": "7-sinf Tasviriy san'at. Bahodir Jalolov",
-    "question": "O'zbekiston Milliy banki galereyasi va bir qator xalqaro binolarda monumental falsafiy kompozitsiyalar yaratgan taniqli zamonaviy o'zbek rassomi kim?",
-    "options": {
-      "A": "Bahodir Jalolov",
-      "B": "Javlon Umarbekov",
-      "C": "Akmal Nur",
-      "D": "Ro'zi Choriyevev"
-    },
-    "answer": "A",
-    "explanation": "7-sinf Tasviriy san'at: Bahodir Jalolov O'zbekiston xalq rassomi, monumental rangtasvir ustasidir.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -20223,12 +20189,12 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Vatan tuyg'usi. Vatan – yagona va muqaddas",
     "question": "5-sinf 'Vatan tuyg'usi' darsligida Vatan tushunchasi dastlab nima bilan bog'lab tushuntiriladi?",
     "options": {
-      "A": "Inson tug'ilib o'sgan uy, ostonasi va ona allasi yangragan zamin bilan",
-      "B": "Faqatgina ma'muriy chegara va pasport bilan",
-      "C": "Chet davlatlarga sayohat qilish imkoniyati bilan",
-      "D": "Faqat tabiiy boyliklar va qazilma konlar bilan"
+      "A": "Faqat tabiiy boyliklar va qazilma konlar bilan",
+      "B": "Chet davlatlarga sayohat qilish imkoniyati bilan",
+      "C": "Faqatgina ma'muriy chegara va pasport bilan",
+      "D": "Inson tug'ilib o'sgan uy, ostonasi va ona allasi yangragan zamin bilan"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "5-sinf 'Vatan tuyg'usi': Vatan tushunchasi inson tug'ilib o'sgan ostonasi, kindik qoni to'kilgan go'shasi va oilasidan boshlanadi.",
     "session": 4,
     "difficulty": "easy"
@@ -20240,12 +20206,12 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Vatan tuyg'usi. Davlatimiz ramzlari",
     "question": "O'zbekiston Respublikasining Davlat bayrog'i qaysi sanada qabul qilingan?",
     "options": {
-      "A": "1991-yil 18-noyabrda",
+      "A": "1992-yil 8-dekabrda",
       "B": "1992-yil 2-iyulda",
-      "C": "1991-yil 31-avgustda",
-      "D": "1992-yil 8-dekabrda"
+      "C": "1991-yil 18-noyabrda",
+      "D": "1991-yil 31-avgustda"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "O'zbekiston Respublikasining Davlat bayrog'i 1991-yil 18-noyabrda qabul qilingan.",
     "session": 4,
     "difficulty": "easy"
@@ -20257,12 +20223,12 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Vatan tuyg'usi. Oila — Vatan timsoli",
     "question": "Nima sababdan oila jamiyatning va Vatanning eng kichik poydevori (timsoli) hisoblanadi?",
     "options": {
-      "A": "Vatanga muhabbat va odob-axloq fazilatlari dastlab oilada shakllangani uchun",
-      "B": "Faqat moddiy daromad keltirgani uchun",
-      "C": "Qonunlar faqat oilada qabul qilingani uchun",
-      "D": "Oilada hech qanday tartib-qoida bo'lmagani uchun"
+      "A": "Faqat moddiy daromad keltirgani uchun",
+      "B": "Vatanga muhabbat va odob-axloq fazilatlari dastlab oilada shakllangani uchun",
+      "C": "Oilada hech qanday tartib-qoida bo'lmagani uchun",
+      "D": "Qonunlar faqat oilada qabul qilingani uchun"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Oila mustahkam bo'lsa, jamiyat va Vatan qudratli bo'ladi. Ilk tarbiya va Vatanga muhabbat oiladan boshlanadi.",
     "session": 4,
     "difficulty": "easy"
@@ -20275,8 +20241,8 @@ window.QUESTIONS_DB = [
     "question": "Sohibqiron Amir Temurning davlat boshqaruvi va adolat ramzi bo'lgan mashhur shiori qaysi?",
     "options": {
       "A": "Kuch — adolatdadir",
-      "B": "Bilim — boylikdir",
-      "C": "Kuch — quroldadir",
+      "B": "Kuch — quroldadir",
+      "C": "Bilim — boylikdir",
       "D": "Mulki — davlatdadir"
     },
     "answer": "A",
@@ -20291,12 +20257,12 @@ window.QUESTIONS_DB = [
     "topic": "6-sinf Vatan tuyg'usi. Vatan ozodligi – oliy saodat",
     "question": "O'zbekiston Respublikasining davlat mustaqilligi qachon e'lon qilingan?",
     "options": {
-      "A": "1991-yil 31-avgustda",
-      "B": "1991-yil 1-sentabrda",
-      "C": "1992-yil 8-dekabrda",
-      "D": "1993-yil 1-yanvarda"
+      "A": "1993-yil 1-yanvarda",
+      "B": "1992-yil 8-dekabrda",
+      "C": "1991-yil 1-sentabrda",
+      "D": "1991-yil 31-avgustda"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "1991-yil 31-avgustda O'zbekiston mustaqilligi e'lon qilingan, 1-sentabr esa Mustaqillik kuni sifatida nishonlanadi.",
     "session": 4,
     "difficulty": "easy"
@@ -20309,9 +20275,9 @@ window.QUESTIONS_DB = [
     "question": "Milliy qadriyatlar bilan umumbashariy qadriyatlar o'rtasidagi bog'liqlik qanday ifodalanadi?",
     "options": {
       "A": "Milliy qadriyatlar umuminsoniy ezgu g'oyalar bilan boyib, uyg'unlashib boradi",
-      "B": "Ular doimo bir-birini inkor etadi",
-      "C": "Faqat chet el tajribasi qadriyat hisoblanadi",
-      "D": "Milliy qadriyatlar faqat o'tmishga tegishli bo'lib, bugunga taalluqli emas"
+      "B": "Milliy qadriyatlar faqat o'tmishga tegishli bo'lib, bugunga taalluqli emas",
+      "C": "Ular doimo bir-birini inkor etadi",
+      "D": "Faqat chet el tajribasi qadriyat hisoblanadi"
     },
     "answer": "A",
     "explanation": "Haqiqiy milliy qadriyatlar umuminsoniy ezgulik, insonparvarlik va adolat tamoyillari bilan uyg'unlashgan holda rivojlanadi.",
@@ -20325,12 +20291,12 @@ window.QUESTIONS_DB = [
     "topic": "6-sinf Vatan tuyg'usi. Ta'lim va tarbiya uyg'unligi",
     "question": "Ma'rifatparvar Abdulla Avloniy ta'lim va tarbiya haqida qanday mashhur fikrni bildirgan?",
     "options": {
-      "A": "Tarbiya biz uchun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir",
-      "B": "Ilm faqat boylik to'plash vositasidir",
-      "C": "Tarbiya ta'limdan butunlay ajralgan holda o'rganiladi",
-      "D": "Har kim faqat o'z manfaati uchun o'qishi kerak"
+      "A": "Ilm faqat boylik to'plash vositasidir",
+      "B": "Har kim faqat o'z manfaati uchun o'qishi kerak",
+      "C": "Tarbiya biz uchun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir",
+      "D": "Tarbiya ta'limdan butunlay ajralgan holda o'rganiladi"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Abdulla Avloniy: 'Tarbiya biz uchun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir'.",
     "session": 4,
     "difficulty": "medium"
@@ -20376,12 +20342,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Milliy istiqlol g'oyasi. Ma'naviyat va ma'rifat",
     "question": "'Ma'naviyat' so'zining tub ma'nosi qaysi tushunchadan olingan?",
     "options": {
-      "A": "Arabcha 'ma'no' so'zidan olingan bo'lib, insonning ruhiy olami va axloqiy fazilatlarini bildiradi",
-      "B": "Lotincha 'qudrat' ma'nosini bildiradi",
-      "C": "Faqatgina jismoniy kuch-quvvatni bildiradi",
-      "D": "Moddiy boylik to'plash ma'nosini bildiradi"
+      "A": "Lotincha 'qudrat' ma'nosini bildiradi",
+      "B": "Arabcha 'ma'no' so'zidan olingan bo'lib, insonning ruhiy olami va axloqiy fazilatlarini bildiradi",
+      "C": "Moddiy boylik to'plash ma'nosini bildiradi",
+      "D": "Faqatgina jismoniy kuch-quvvatni bildiradi"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Ma'naviyat — arabcha 'ma'nolar majmui' degan so'zdan bo'lib, insonning ruhiy, axloqiy va ma'rifiy saviyasini anglatadi.",
     "session": 4,
     "difficulty": "easy"
@@ -20393,12 +20359,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Milliy istiqlol g'oyasi. Komil inson g'oyasi",
     "question": "Sharq mutafakkirlari ta'limotida 'Komil inson' kim?",
     "options": {
-      "A": "Jismoniy, ma'naviy, axloqiy va aqliy yetuklikni o'zida mujassam etgan shaxs",
-      "B": "Faqat mol-mulki ko'p bo'lgan inson",
-      "C": "Jamiyatdan ajralib yakkalangan inson",
-      "D": "Faqatgina mansabdor shaxs"
+      "A": "Jamiyatdan ajralib yakkalangan inson",
+      "B": "Jismoniy, ma'naviy, axloqiy va aqliy yetuklikni o'zida mujassam etgan shaxs",
+      "C": "Faqatgina mansabdor shaxs",
+      "D": "Faqat mol-mulki ko'p bo'lgan inson"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Komil inson — chuqur bilim, yuksak odob-axloq, vatanparvarlik va ruhiy poklik egasidir.",
     "session": 4,
     "difficulty": "medium"
@@ -20427,12 +20393,12 @@ window.QUESTIONS_DB = [
     "topic": "8-sinf Milliy istiqlol g'oyasi. O'zlikni anglash",
     "question": "Insonning o'zligini anglashi deganda nimani tushunasiz?",
     "options": {
-      "A": "O'zining qaysi xalqqa mansubligi, ona tili, madaniyati va tarixiy ildizlarini chuqur his etishi",
+      "A": "Faqat shaxsiy boyligini hisoblashi",
       "B": "O'zini boshqalardan ustun qo'yishi",
-      "C": "Faqat shaxsiy boyligini hisoblashi",
+      "C": "O'zining qaysi xalqqa mansubligi, ona tili, madaniyati va tarixiy ildizlarini chuqur his etishi",
       "D": "Boshqa millatlarni kamsitishi"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "O'zlikni anglash — tarixiy ildizlarni, ona tilini, milliy qadriyatlarni bilish va faxrlanish orqali yuzaga keladi.",
     "session": 4,
     "difficulty": "easy"
@@ -20444,12 +20410,12 @@ window.QUESTIONS_DB = [
     "topic": "8-sinf Milliy istiqlol g'oyasi. Yuksak ma'naviyat",
     "question": "Quyidagilardan qaysi biri yuksak ma'naviyatli insonning kundalik faoliyatida aks etadi?",
     "options": {
-      "A": "Halollik, vatanparvarlik, kattalarga hurmat va mehnatsevarlik",
-      "B": "Befarqlik va loqaydlik",
+      "A": "Befarqlik va loqaydlik",
+      "B": "Halollik, vatanparvarlik, kattalarga hurmat va mehnatsevarlik",
       "C": "Manmanlik va kibr",
       "D": "Birovning haqqiga xiyonat qilish"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Halollik, mehr-oqibat, adolat va vatanparvarlik yuksak ma'naviyatning amaliy mezonlaridir.",
     "session": 4,
     "difficulty": "easy"
@@ -20478,12 +20444,12 @@ window.QUESTIONS_DB = [
     "topic": "9-sinf Milliy istiqlol g'oyasi. Diniy bag'rikenglik",
     "question": "O'zbekistonda diniy bag'rikenglik (tolerantlik) tamoyili qanday ta'minlanadi?",
     "options": {
-      "A": "Turli din va e'tiqod vakillarining tinch-totuv yashashi va qonun oldida tengligi bilan",
-      "B": "Faqat bir dinga erkinlik berish orqali",
+      "A": "Diniy konfessiyalarni majburiy birlashtirish orqali",
+      "B": "Turli din va e'tiqod vakillarining tinch-totuv yashashi va qonun oldida tengligi bilan",
       "C": "Diniy e'tiqodlarni butunlay taqiqlash orqali",
-      "D": "Diniy konfessiyalarni majburiy birlashtirish orqali"
+      "D": "Faqat bir dinga erkinlik berish orqali"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Konstitutsiyamizga binoan, barcha diniy konfessiyalar qonun oldida teng bo'lib, bag'rikenglik yurtimizdagi tinchlik asosidir.",
     "session": 4,
     "difficulty": "easy"
@@ -20495,12 +20461,12 @@ window.QUESTIONS_DB = [
     "topic": "9-sinf Milliy istiqlol g'oyasi. Millatlararo totuvlik",
     "question": "O'zbekistonda istiqomat qiluvchi 130 dan ortiq millat va elatlar o'rtasidagi totuvlikning ma'naviy asosi nima?",
     "options": {
-      "A": "O'zbek xalqining bag'rikengligi, mehmondo'stligi va umumiy Vatan tuyg'usi",
-      "B": "Milliy ayirmachilik g'oyalari",
-      "C": "Boshqa millatlarni o'z madaniyatidan voz kechishga majburlash",
-      "D": "Millatlararo muloqotni cheklash"
+      "A": "Millatlararo muloqotni cheklash",
+      "B": "Boshqa millatlarni o'z madaniyatidan voz kechishga majburlash",
+      "C": "Milliy ayirmachilik g'oyalari",
+      "D": "O'zbek xalqining bag'rikengligi, mehmondo'stligi va umumiy Vatan tuyg'usi"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Yagona Vatan tuyg'usi va bag'rikenglik ko'p millatli xalqimizning tinchligi va barqarorligi garovidir.",
     "session": 4,
     "difficulty": "easy"
@@ -20512,12 +20478,12 @@ window.QUESTIONS_DB = [
     "topic": "10-sinf Ma’naviyat asoslari. Sharqona axloq va odob",
     "question": "Sharq ma'naviyatida 'Kattaga hurmat, kichikka izzat' qoidasi nima uchun muhim hisoblanadi?",
     "options": {
-      "A": "Avlodlar o'rtasidagi uzviylik, mehr-oqibat va jamiyatdagi totuvlikni saqlab qolish uchun",
-      "B": "Faqatgina rasmiy marosimlarda ko'rsatish uchun",
-      "C": "Kichiklarning huquqlarini cheklash uchun",
-      "D": "Kattalarga so'zsiz bo'ysunish majburiyatini yuklash uchun"
+      "A": "Kichiklarning huquqlarini cheklash uchun",
+      "B": "Kattalarga so'zsiz bo'ysunish majburiyatini yuklash uchun",
+      "C": "Avlodlar o'rtasidagi uzviylik, mehr-oqibat va jamiyatdagi totuvlikni saqlab qolish uchun",
+      "D": "Faqatgina rasmiy marosimlarda ko'rsatish uchun"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Kattalarga hurmat va kichiklarga shafqat o'zbek xalqining eng oliy milliy axloqiy fazilatlaridan biridir.",
     "session": 4,
     "difficulty": "easy"
@@ -20529,12 +20495,12 @@ window.QUESTIONS_DB = [
     "topic": "10-sinf Ma’naviyat asoslari. Milliy g'urur va millatchilik",
     "question": "Haqiqiy 'Milliy g'urur' bilan 'Millatchilik' (shovinizm) o'rtasidagi asosiy farq nima?",
     "options": {
-      "A": "Milliy g'urur o'z xalqini sevib boshqalarni hurmat qiladi; millatchilik esa o'z millatini ustun qo'yib, o'zgalarni kamsitadi",
-      "B": "Ular orasida hech qanday farq yo'q",
-      "C": "Millatchilik faqat ijobiy hodisa hisoblanadi",
+      "A": "Millatchilik faqat ijobiy hodisa hisoblanadi",
+      "B": "Milliy g'urur o'z xalqini sevib boshqalarni hurmat qiladi; millatchilik esa o'z millatini ustun qo'yib, o'zgalarni kamsitadi",
+      "C": "Ular orasida hech qanday farq yo'q",
       "D": "Milliy g'urur faqat chet tili biluvchilarda bo'ladi"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Milliy g'urur — o'z xalqi va madaniyati bilan faxrlanish bilan birga boshqa millatlarni e'zozlash demakdir.",
     "session": 4,
     "difficulty": "medium"
@@ -20546,12 +20512,12 @@ window.QUESTIONS_DB = [
     "topic": "11-sinf Ma’naviyat asoslari. Globallashuv va axborot xavfsizligi",
     "question": "Globallashuv sharoitida yoshlarda 'axborot madaniyati'ni shakllantirish nima uchun dolzarb?",
     "options": {
-      "A": "Internet va ijtimoiy tarmoqlardagi feyk, buzg'unchi va zararli ma'lumotlarni saralab, to'g'ri xulosa chiqara olishi uchun",
+      "A": "Kompyuter tezligini oshirish uchun",
       "B": "Internetdan butunlay foydalanmaslikni ta'minlash uchun",
       "C": "Faqat o'yin va ko'ngilochar saytlarga kirishni o'rgatish uchun",
-      "D": "Kompyuter tezligini oshirish uchun"
+      "D": "Internet va ijtimoiy tarmoqlardagi feyk, buzg'unchi va zararli ma'lumotlarni saralab, to'g'ri xulosa chiqara olishi uchun"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Axborot madaniyati — axborot oqimidan to'g'ri, foydali va xolis ma'lumotni ajrata olish ko'nikmasidir.",
     "session": 4,
     "difficulty": "medium"
@@ -20563,12 +20529,12 @@ window.QUESTIONS_DB = [
     "topic": "4-mavzu: Sinf amaliyotini tadqiq etish (Action Research)",
     "question": "Tarbiya fani o'qituvchisi uchun 'Sinf amaliyotini tadqiq etish' (Action Research)ning asosiy maqsadi nima?",
     "options": {
-      "A": "O'zining o'qitish usullarini tahlil qilib, o'quvchilarning odob-axloq va qadriyatlarni o'zlashtirishini yaxshilash",
-      "B": "O'quvchilarga ko'proq yozma jazo berish",
-      "C": "Faqat rasmiy hisobotlarni to'ldirish",
-      "D": "Darslikdagi matnlarni so'zma-so'z yodlatish"
+      "A": "Darslikdagi matnlarni so'zma-so'z yodlatish",
+      "B": "Faqat rasmiy hisobotlarni to'ldirish",
+      "C": "O'zining o'qitish usullarini tahlil qilib, o'quvchilarning odob-axloq va qadriyatlarni o'zlashtirishini yaxshilash",
+      "D": "O'quvchilarga ko'proq yozma jazo berish"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Action Research — o'qituvchining o'z pedagogik faoliyatini muntazam kuzatib, yuzaga kelgan muammolarni ilmiy-amaliy hal etish jarayonidir.",
     "session": 4,
     "difficulty": "hard"
@@ -20580,12 +20546,12 @@ window.QUESTIONS_DB = [
     "topic": "4-mavzu: Dalilga asoslangan ta'lim (Evidence-based education)",
     "question": "Tarbiya darslarida 'Dalilga asoslangan ta'lim' texnologiyasi qanday qo'llaniladi?",
     "options": {
-      "A": "O'quvchilar xulq-atvori, guruhdagi munosabatlari va fikrlash darajasini kuzatish va diagnostik tahlillar asosida darsni rejalashtirish",
-      "B": "Faqat dars oxirida test olib xulosa qilish",
-      "C": "Boshqa maktab o'quvchilarini misol qilib ko'rsatish",
-      "D": "Faqat intizomi buzilgan o'quvchilarni jazolash"
+      "A": "Boshqa maktab o'quvchilarini misol qilib ko'rsatish",
+      "B": "O'quvchilar xulq-atvori, guruhdagi munosabatlari va fikrlash darajasini kuzatish va diagnostik tahlillar asosida darsni rejalashtirish",
+      "C": "Faqat intizomi buzilgan o'quvchilarni jazolash",
+      "D": "Faqat dars oxirida test olib xulosa qilish"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Dalilga asoslangan ta'limda taxminlarga emas, balki real kuzatuvlar, formativ baholash va diagnostik dalillarga tayaniladi.",
     "session": 4,
     "difficulty": "hard"
@@ -20597,12 +20563,12 @@ window.QUESTIONS_DB = [
     "topic": "4-mavzu: Keys-stadi va muammoli vaziyatlar",
     "question": "Tarbiya darsida o'quvchilarda axloqiy tanlov ko'nikmasini shakllantirishda qaysi metod eng yuqori samaradorlik beradi?",
     "options": {
-      "A": "Haqiqiy hayotiy vaziyatlarga asoslangan axloqiy keyslar (Case study) va rolli o'yinlar",
-      "B": "Mavzuni faqat o'qituvchi tomonidan ma'ruza qilib berilishi",
-      "C": "Darslikdagi matnni daftarga ko'chirib yozish",
-      "D": "O'quvchilarni faqat jim o'tirishini talab qilish"
+      "A": "Mavzuni faqat o'qituvchi tomonidan ma'ruza qilib berilishi",
+      "B": "O'quvchilarni faqat jim o'tirishini talab qilish",
+      "C": "Haqiqiy hayotiy vaziyatlarga asoslangan axloqiy keyslar (Case study) va rolli o'yinlar",
+      "D": "Darslikdagi matnni daftarga ko'chirib yozish"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Hayotiy keyslar orqali o'quvchi o'zini muayyan axloqiy vaziyatga qo'yib ko'radi va to'g'ri mustaqil qaror qabul qilishni o'rganadi.",
     "session": 4,
     "difficulty": "medium"
@@ -20631,12 +20597,12 @@ window.QUESTIONS_DB = [
     "topic": "4-mavzu: Empatiya va jamoaviylik",
     "question": "O'quvchilarda empatiya (boshqalarning holatini his qilish va tushunish) tuyg'usini rivojlantirish uchun qanday faoliyat tavsiya etiladi?",
     "options": {
-      "A": "Birovga yordam berish, mehr-muruvvat loyihalarida qatnashish va rolli vaziyatlarni muhokama qilish",
-      "B": "Faqat shaxsiy raqobat va o'z manfaatini ko'zlash",
-      "C": "Yakka holda jim ishlab o'tirish",
+      "A": "Faqat shaxsiy raqobat va o'z manfaatini ko'zlash",
+      "B": "Yakka holda jim ishlab o'tirish",
+      "C": "Birovga yordam berish, mehr-muruvvat loyihalarida qatnashish va rolli vaziyatlarni muhokama qilish",
       "D": "Kamchiliklarni omma oldida muhokama qilib izza qilish"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Empatiya mehr-oqibat, muruvvat va birovning qayg'usiga sherik bo'lish ko'nikmalarini amaliy vaziyatlar orqali shakllantiradi.",
     "session": 4,
     "difficulty": "medium"
@@ -20648,12 +20614,12 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Vatan tuyg'usi. Vatan – yagona va muqaddas",
     "question": "5-sinf 'Vatan tuyg'usi' darsligida Vatan tushunchasi dastlab nima bilan bog'lab tushuntiriladi?",
     "options": {
-      "A": "Inson tug'ilib o'sgan uy, ostonasi va ona allasi yangragan zamin bilan",
-      "B": "Faqatgina ma'muriy chegara va pasport bilan",
+      "A": "Faqat tabiiy boyliklar va qazilma konlar bilan",
+      "B": "Inson tug'ilib o'sgan uy, ostonasi va ona allasi yangragan zamin bilan",
       "C": "Chet davlatlarga sayohat qilish imkoniyati bilan",
-      "D": "Faqat tabiiy boyliklar va qazilma konlar bilan"
+      "D": "Faqatgina ma'muriy chegara va pasport bilan"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "5-sinf 'Vatan tuyg'usi': Vatan tushunchasi inson tug'ilib o'sgan ostonasi, kindik qoni to'kilgan go'shasi va oilasidan boshlanadi.",
     "session": 5,
     "difficulty": "easy"
@@ -20665,12 +20631,12 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Vatan tuyg'usi. Davlatimiz ramzlari",
     "question": "O'zbekiston Respublikasining Davlat bayrog'i qaysi sanada qabul qilingan?",
     "options": {
-      "A": "1991-yil 18-noyabrda",
-      "B": "1992-yil 2-iyulda",
+      "A": "1992-yil 8-dekabrda",
+      "B": "1991-yil 18-noyabrda",
       "C": "1991-yil 31-avgustda",
-      "D": "1992-yil 8-dekabrda"
+      "D": "1992-yil 2-iyulda"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "O'zbekiston Respublikasining Davlat bayrog'i 1991-yil 18-noyabrda qabul qilingan.",
     "session": 5,
     "difficulty": "easy"
@@ -20684,8 +20650,8 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Vatanga muhabbat va odob-axloq fazilatlari dastlab oilada shakllangani uchun",
       "B": "Faqat moddiy daromad keltirgani uchun",
-      "C": "Qonunlar faqat oilada qabul qilingani uchun",
-      "D": "Oilada hech qanday tartib-qoida bo'lmagani uchun"
+      "C": "Oilada hech qanday tartib-qoida bo'lmagani uchun",
+      "D": "Qonunlar faqat oilada qabul qilingani uchun"
     },
     "answer": "A",
     "explanation": "Oila mustahkam bo'lsa, jamiyat va Vatan qudratli bo'ladi. Ilk tarbiya va Vatanga muhabbat oiladan boshlanadi.",
@@ -20699,12 +20665,12 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Vatan tuyg'usi. Sohibqiron Amir Temur o'gitlari",
     "question": "Sohibqiron Amir Temurning davlat boshqaruvi va adolat ramzi bo'lgan mashhur shiori qaysi?",
     "options": {
-      "A": "Kuch — adolatdadir",
+      "A": "Mulki — davlatdadir",
       "B": "Bilim — boylikdir",
-      "C": "Kuch — quroldadir",
-      "D": "Mulki — davlatdadir"
+      "C": "Kuch — adolatdadir",
+      "D": "Kuch — quroldadir"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Amir Temur o'zining butun hayoti va saltanat boshqaruvida 'Kuch — adolatdadir' shioriga tayangan.",
     "session": 5,
     "difficulty": "easy"
@@ -20716,12 +20682,12 @@ window.QUESTIONS_DB = [
     "topic": "6-sinf Vatan tuyg'usi. Vatan ozodligi – oliy saodat",
     "question": "O'zbekiston Respublikasining davlat mustaqilligi qachon e'lon qilingan?",
     "options": {
-      "A": "1991-yil 31-avgustda",
-      "B": "1991-yil 1-sentabrda",
+      "A": "1991-yil 1-sentabrda",
+      "B": "1993-yil 1-yanvarda",
       "C": "1992-yil 8-dekabrda",
-      "D": "1993-yil 1-yanvarda"
+      "D": "1991-yil 31-avgustda"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "1991-yil 31-avgustda O'zbekiston mustaqilligi e'lon qilingan, 1-sentabr esa Mustaqillik kuni sifatida nishonlanadi.",
     "session": 5,
     "difficulty": "easy"
@@ -20734,9 +20700,9 @@ window.QUESTIONS_DB = [
     "question": "Milliy qadriyatlar bilan umumbashariy qadriyatlar o'rtasidagi bog'liqlik qanday ifodalanadi?",
     "options": {
       "A": "Milliy qadriyatlar umuminsoniy ezgu g'oyalar bilan boyib, uyg'unlashib boradi",
-      "B": "Ular doimo bir-birini inkor etadi",
-      "C": "Faqat chet el tajribasi qadriyat hisoblanadi",
-      "D": "Milliy qadriyatlar faqat o'tmishga tegishli bo'lib, bugunga taalluqli emas"
+      "B": "Faqat chet el tajribasi qadriyat hisoblanadi",
+      "C": "Milliy qadriyatlar faqat o'tmishga tegishli bo'lib, bugunga taalluqli emas",
+      "D": "Ular doimo bir-birini inkor etadi"
     },
     "answer": "A",
     "explanation": "Haqiqiy milliy qadriyatlar umuminsoniy ezgulik, insonparvarlik va adolat tamoyillari bilan uyg'unlashgan holda rivojlanadi.",
@@ -20751,8 +20717,8 @@ window.QUESTIONS_DB = [
     "question": "Ma'rifatparvar Abdulla Avloniy ta'lim va tarbiya haqida qanday mashhur fikrni bildirgan?",
     "options": {
       "A": "Tarbiya biz uchun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir",
-      "B": "Ilm faqat boylik to'plash vositasidir",
-      "C": "Tarbiya ta'limdan butunlay ajralgan holda o'rganiladi",
+      "B": "Tarbiya ta'limdan butunlay ajralgan holda o'rganiladi",
+      "C": "Ilm faqat boylik to'plash vositasidir",
       "D": "Har kim faqat o'z manfaati uchun o'qishi kerak"
     },
     "answer": "A",
@@ -20801,12 +20767,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Milliy istiqlol g'oyasi. Ma'naviyat va ma'rifat",
     "question": "'Ma'naviyat' so'zining tub ma'nosi qaysi tushunchadan olingan?",
     "options": {
-      "A": "Arabcha 'ma'no' so'zidan olingan bo'lib, insonning ruhiy olami va axloqiy fazilatlarini bildiradi",
+      "A": "Faqatgina jismoniy kuch-quvvatni bildiradi",
       "B": "Lotincha 'qudrat' ma'nosini bildiradi",
-      "C": "Faqatgina jismoniy kuch-quvvatni bildiradi",
+      "C": "Arabcha 'ma'no' so'zidan olingan bo'lib, insonning ruhiy olami va axloqiy fazilatlarini bildiradi",
       "D": "Moddiy boylik to'plash ma'nosini bildiradi"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Ma'naviyat — arabcha 'ma'nolar majmui' degan so'zdan bo'lib, insonning ruhiy, axloqiy va ma'rifiy saviyasini anglatadi.",
     "session": 5,
     "difficulty": "easy"
@@ -20818,12 +20784,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Milliy istiqlol g'oyasi. Komil inson g'oyasi",
     "question": "Sharq mutafakkirlari ta'limotida 'Komil inson' kim?",
     "options": {
-      "A": "Jismoniy, ma'naviy, axloqiy va aqliy yetuklikni o'zida mujassam etgan shaxs",
-      "B": "Faqat mol-mulki ko'p bo'lgan inson",
-      "C": "Jamiyatdan ajralib yakkalangan inson",
-      "D": "Faqatgina mansabdor shaxs"
+      "A": "Faqatgina mansabdor shaxs",
+      "B": "Jamiyatdan ajralib yakkalangan inson",
+      "C": "Faqat mol-mulki ko'p bo'lgan inson",
+      "D": "Jismoniy, ma'naviy, axloqiy va aqliy yetuklikni o'zida mujassam etgan shaxs"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Komil inson — chuqur bilim, yuksak odob-axloq, vatanparvarlik va ruhiy poklik egasidir.",
     "session": 5,
     "difficulty": "medium"
@@ -20852,12 +20818,12 @@ window.QUESTIONS_DB = [
     "topic": "8-sinf Milliy istiqlol g'oyasi. O'zlikni anglash",
     "question": "Insonning o'zligini anglashi deganda nimani tushunasiz?",
     "options": {
-      "A": "O'zining qaysi xalqqa mansubligi, ona tili, madaniyati va tarixiy ildizlarini chuqur his etishi",
-      "B": "O'zini boshqalardan ustun qo'yishi",
-      "C": "Faqat shaxsiy boyligini hisoblashi",
-      "D": "Boshqa millatlarni kamsitishi"
+      "A": "O'zini boshqalardan ustun qo'yishi",
+      "B": "O'zining qaysi xalqqa mansubligi, ona tili, madaniyati va tarixiy ildizlarini chuqur his etishi",
+      "C": "Boshqa millatlarni kamsitishi",
+      "D": "Faqat shaxsiy boyligini hisoblashi"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "O'zlikni anglash — tarixiy ildizlarni, ona tilini, milliy qadriyatlarni bilish va faxrlanish orqali yuzaga keladi.",
     "session": 5,
     "difficulty": "easy"
@@ -20869,12 +20835,12 @@ window.QUESTIONS_DB = [
     "topic": "8-sinf Milliy istiqlol g'oyasi. Yuksak ma'naviyat",
     "question": "Quyidagilardan qaysi biri yuksak ma'naviyatli insonning kundalik faoliyatida aks etadi?",
     "options": {
-      "A": "Halollik, vatanparvarlik, kattalarga hurmat va mehnatsevarlik",
+      "A": "Birovning haqqiga xiyonat qilish",
       "B": "Befarqlik va loqaydlik",
       "C": "Manmanlik va kibr",
-      "D": "Birovning haqqiga xiyonat qilish"
+      "D": "Halollik, vatanparvarlik, kattalarga hurmat va mehnatsevarlik"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Halollik, mehr-oqibat, adolat va vatanparvarlik yuksak ma'naviyatning amaliy mezonlaridir.",
     "session": 5,
     "difficulty": "easy"
@@ -20903,12 +20869,12 @@ window.QUESTIONS_DB = [
     "topic": "9-sinf Milliy istiqlol g'oyasi. Diniy bag'rikenglik",
     "question": "O'zbekistonda diniy bag'rikenglik (tolerantlik) tamoyili qanday ta'minlanadi?",
     "options": {
-      "A": "Turli din va e'tiqod vakillarining tinch-totuv yashashi va qonun oldida tengligi bilan",
+      "A": "Diniy konfessiyalarni majburiy birlashtirish orqali",
       "B": "Faqat bir dinga erkinlik berish orqali",
-      "C": "Diniy e'tiqodlarni butunlay taqiqlash orqali",
-      "D": "Diniy konfessiyalarni majburiy birlashtirish orqali"
+      "C": "Turli din va e'tiqod vakillarining tinch-totuv yashashi va qonun oldida tengligi bilan",
+      "D": "Diniy e'tiqodlarni butunlay taqiqlash orqali"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Konstitutsiyamizga binoan, barcha diniy konfessiyalar qonun oldida teng bo'lib, bag'rikenglik yurtimizdagi tinchlik asosidir.",
     "session": 5,
     "difficulty": "easy"
@@ -20920,12 +20886,12 @@ window.QUESTIONS_DB = [
     "topic": "9-sinf Milliy istiqlol g'oyasi. Millatlararo totuvlik",
     "question": "O'zbekistonda istiqomat qiluvchi 130 dan ortiq millat va elatlar o'rtasidagi totuvlikning ma'naviy asosi nima?",
     "options": {
-      "A": "O'zbek xalqining bag'rikengligi, mehmondo'stligi va umumiy Vatan tuyg'usi",
-      "B": "Milliy ayirmachilik g'oyalari",
-      "C": "Boshqa millatlarni o'z madaniyatidan voz kechishga majburlash",
+      "A": "Milliy ayirmachilik g'oyalari",
+      "B": "Boshqa millatlarni o'z madaniyatidan voz kechishga majburlash",
+      "C": "O'zbek xalqining bag'rikengligi, mehmondo'stligi va umumiy Vatan tuyg'usi",
       "D": "Millatlararo muloqotni cheklash"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Yagona Vatan tuyg'usi va bag'rikenglik ko'p millatli xalqimizning tinchligi va barqarorligi garovidir.",
     "session": 5,
     "difficulty": "easy"
@@ -20937,12 +20903,12 @@ window.QUESTIONS_DB = [
     "topic": "10-sinf Ma’naviyat asoslari. Sharqona axloq va odob",
     "question": "Sharq ma'naviyatida 'Kattaga hurmat, kichikka izzat' qoidasi nima uchun muhim hisoblanadi?",
     "options": {
-      "A": "Avlodlar o'rtasidagi uzviylik, mehr-oqibat va jamiyatdagi totuvlikni saqlab qolish uchun",
-      "B": "Faqatgina rasmiy marosimlarda ko'rsatish uchun",
-      "C": "Kichiklarning huquqlarini cheklash uchun",
-      "D": "Kattalarga so'zsiz bo'ysunish majburiyatini yuklash uchun"
+      "A": "Kattalarga so'zsiz bo'ysunish majburiyatini yuklash uchun",
+      "B": "Kichiklarning huquqlarini cheklash uchun",
+      "C": "Avlodlar o'rtasidagi uzviylik, mehr-oqibat va jamiyatdagi totuvlikni saqlab qolish uchun",
+      "D": "Faqatgina rasmiy marosimlarda ko'rsatish uchun"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Kattalarga hurmat va kichiklarga shafqat o'zbek xalqining eng oliy milliy axloqiy fazilatlaridan biridir.",
     "session": 5,
     "difficulty": "easy"
@@ -20955,8 +20921,8 @@ window.QUESTIONS_DB = [
     "question": "Haqiqiy 'Milliy g'urur' bilan 'Millatchilik' (shovinizm) o'rtasidagi asosiy farq nima?",
     "options": {
       "A": "Milliy g'urur o'z xalqini sevib boshqalarni hurmat qiladi; millatchilik esa o'z millatini ustun qo'yib, o'zgalarni kamsitadi",
-      "B": "Ular orasida hech qanday farq yo'q",
-      "C": "Millatchilik faqat ijobiy hodisa hisoblanadi",
+      "B": "Millatchilik faqat ijobiy hodisa hisoblanadi",
+      "C": "Ular orasida hech qanday farq yo'q",
       "D": "Milliy g'urur faqat chet tili biluvchilarda bo'ladi"
     },
     "answer": "A",
@@ -20971,12 +20937,12 @@ window.QUESTIONS_DB = [
     "topic": "11-sinf Ma’naviyat asoslari. Globallashuv va axborot xavfsizligi",
     "question": "Globallashuv sharoitida yoshlarda 'axborot madaniyati'ni shakllantirish nima uchun dolzarb?",
     "options": {
-      "A": "Internet va ijtimoiy tarmoqlardagi feyk, buzg'unchi va zararli ma'lumotlarni saralab, to'g'ri xulosa chiqara olishi uchun",
-      "B": "Internetdan butunlay foydalanmaslikni ta'minlash uchun",
-      "C": "Faqat o'yin va ko'ngilochar saytlarga kirishni o'rgatish uchun",
+      "A": "Faqat o'yin va ko'ngilochar saytlarga kirishni o'rgatish uchun",
+      "B": "Internet va ijtimoiy tarmoqlardagi feyk, buzg'unchi va zararli ma'lumotlarni saralab, to'g'ri xulosa chiqara olishi uchun",
+      "C": "Internetdan butunlay foydalanmaslikni ta'minlash uchun",
       "D": "Kompyuter tezligini oshirish uchun"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Axborot madaniyati — axborot oqimidan to'g'ri, foydali va xolis ma'lumotni ajrata olish ko'nikmasidir.",
     "session": 5,
     "difficulty": "medium"
@@ -20989,9 +20955,9 @@ window.QUESTIONS_DB = [
     "question": "Tarbiya darslarida UDL tamoyili bo'yicha 1-bosqich vazifasi qanday amalga oshiriladi?",
     "options": {
       "A": "O'zining o'qitish usullarini tahlil qilib, o'quvchilarning odob-axloq va qadriyatlarni o'zlashtirishini yaxshilash",
-      "B": "O'quvchilarga ko'proq yozma jazo berish",
-      "C": "Faqat rasmiy hisobotlarni to'ldirish",
-      "D": "Darslikdagi matnlarni so'zma-so'z yodlatish"
+      "B": "Darslikdagi matnlarni so'zma-so'z yodlatish",
+      "C": "O'quvchilarga ko'proq yozma jazo berish",
+      "D": "Faqat rasmiy hisobotlarni to'ldirish"
     },
     "answer": "A",
     "explanation": "5-mashg'ulot KRS dasturi: Universal Design for Learning barcha o'quvchilar uchun teng ta'lim imkoniyatini yaratadi.",
@@ -21005,12 +20971,12 @@ window.QUESTIONS_DB = [
     "topic": "5-mavzu: UDL (Universal Design for Learning) tamoyillari asosida inklyuziv ta'lim",
     "question": "Tarbiya darslarida UDL tamoyili bo'yicha 2-bosqich vazifasi qanday amalga oshiriladi?",
     "options": {
-      "A": "O'quvchilar xulq-atvori, guruhdagi munosabatlari va fikrlash darajasini kuzatish va diagnostik tahlillar asosida darsni rejalashtirish",
-      "B": "Faqat dars oxirida test olib xulosa qilish",
-      "C": "Boshqa maktab o'quvchilarini misol qilib ko'rsatish",
-      "D": "Faqat intizomi buzilgan o'quvchilarni jazolash"
+      "A": "Faqat intizomi buzilgan o'quvchilarni jazolash",
+      "B": "Boshqa maktab o'quvchilarini misol qilib ko'rsatish",
+      "C": "Faqat dars oxirida test olib xulosa qilish",
+      "D": "O'quvchilar xulq-atvori, guruhdagi munosabatlari va fikrlash darajasini kuzatish va diagnostik tahlillar asosida darsni rejalashtirish"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "5-mashg'ulot KRS dasturi: Universal Design for Learning barcha o'quvchilar uchun teng ta'lim imkoniyatini yaratadi.",
     "session": 5,
     "difficulty": "hard"
@@ -21022,12 +20988,12 @@ window.QUESTIONS_DB = [
     "topic": "5-mavzu: UDL (Universal Design for Learning) tamoyillari asosida inklyuziv ta'lim",
     "question": "Tarbiya darslarida UDL tamoyili bo'yicha 3-bosqich vazifasi qanday amalga oshiriladi?",
     "options": {
-      "A": "Haqiqiy hayotiy vaziyatlarga asoslangan axloqiy keyslar (Case study) va rolli o'yinlar",
+      "A": "Darslikdagi matnni daftarga ko'chirib yozish",
       "B": "Mavzuni faqat o'qituvchi tomonidan ma'ruza qilib berilishi",
-      "C": "Darslikdagi matnni daftarga ko'chirib yozish",
+      "C": "Haqiqiy hayotiy vaziyatlarga asoslangan axloqiy keyslar (Case study) va rolli o'yinlar",
       "D": "O'quvchilarni faqat jim o'tirishini talab qilish"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "5-mashg'ulot KRS dasturi: Universal Design for Learning barcha o'quvchilar uchun teng ta'lim imkoniyatini yaratadi.",
     "session": 5,
     "difficulty": "medium"
@@ -21039,12 +21005,12 @@ window.QUESTIONS_DB = [
     "topic": "5-mavzu: UDL (Universal Design for Learning) tamoyillari asosida inklyuziv ta'lim",
     "question": "Tarbiya darslarida UDL tamoyili bo'yicha 4-bosqich vazifasi qanday amalga oshiriladi?",
     "options": {
-      "A": "O'quvchi bugungi darsdan o'ziga qanday ma'naviy xulosa chiqarganini anglashiga",
-      "B": "O'quvchilarni jurnalga baho qo'yish bilan qo'rqitishga",
-      "C": "Faqat keyingi darsga uy vazifasi berishga",
-      "D": "Vaqtni cho'zishga"
+      "A": "O'quvchilarni jurnalga baho qo'yish bilan qo'rqitishga",
+      "B": "O'quvchi bugungi darsdan o'ziga qanday ma'naviy xulosa chiqarganini anglashiga",
+      "C": "Vaqtni cho'zishga",
+      "D": "Faqat keyingi darsga uy vazifasi berishga"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "5-mashg'ulot KRS dasturi: Universal Design for Learning barcha o'quvchilar uchun teng ta'lim imkoniyatini yaratadi.",
     "session": 5,
     "difficulty": "medium"
@@ -21056,12 +21022,12 @@ window.QUESTIONS_DB = [
     "topic": "5-mavzu: UDL (Universal Design for Learning) tamoyillari asosida inklyuziv ta'lim",
     "question": "Tarbiya darslarida UDL tamoyili bo'yicha 5-bosqich vazifasi qanday amalga oshiriladi?",
     "options": {
-      "A": "Birovga yordam berish, mehr-muruvvat loyihalarida qatnashish va rolli vaziyatlarni muhokama qilish",
-      "B": "Faqat shaxsiy raqobat va o'z manfaatini ko'zlash",
-      "C": "Yakka holda jim ishlab o'tirish",
-      "D": "Kamchiliklarni omma oldida muhokama qilib izza qilish"
+      "A": "Kamchiliklarni omma oldida muhokama qilib izza qilish",
+      "B": "Yakka holda jim ishlab o'tirish",
+      "C": "Faqat shaxsiy raqobat va o'z manfaatini ko'zlash",
+      "D": "Birovga yordam berish, mehr-muruvvat loyihalarida qatnashish va rolli vaziyatlarni muhokama qilish"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "5-mashg'ulot KRS dasturi: Universal Design for Learning barcha o'quvchilar uchun teng ta'lim imkoniyatini yaratadi.",
     "session": 5,
     "difficulty": "medium"
@@ -21073,12 +21039,12 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Vatan tuyg'usi. Vatan – yagona va muqaddas",
     "question": "5-sinf 'Vatan tuyg'usi' darsligida Vatan tushunchasi dastlab nima bilan bog'lab tushuntiriladi?",
     "options": {
-      "A": "Inson tug'ilib o'sgan uy, ostonasi va ona allasi yangragan zamin bilan",
+      "A": "Faqat tabiiy boyliklar va qazilma konlar bilan",
       "B": "Faqatgina ma'muriy chegara va pasport bilan",
-      "C": "Chet davlatlarga sayohat qilish imkoniyati bilan",
-      "D": "Faqat tabiiy boyliklar va qazilma konlar bilan"
+      "C": "Inson tug'ilib o'sgan uy, ostonasi va ona allasi yangragan zamin bilan",
+      "D": "Chet davlatlarga sayohat qilish imkoniyati bilan"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "5-sinf 'Vatan tuyg'usi': Vatan tushunchasi inson tug'ilib o'sgan ostonasi, kindik qoni to'kilgan go'shasi va oilasidan boshlanadi.",
     "session": 6,
     "difficulty": "easy"
@@ -21090,12 +21056,12 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Vatan tuyg'usi. Davlatimiz ramzlari",
     "question": "O'zbekiston Respublikasining Davlat bayrog'i qaysi sanada qabul qilingan?",
     "options": {
-      "A": "1991-yil 18-noyabrda",
-      "B": "1992-yil 2-iyulda",
-      "C": "1991-yil 31-avgustda",
+      "A": "1991-yil 31-avgustda",
+      "B": "1991-yil 18-noyabrda",
+      "C": "1992-yil 2-iyulda",
       "D": "1992-yil 8-dekabrda"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "O'zbekiston Respublikasining Davlat bayrog'i 1991-yil 18-noyabrda qabul qilingan.",
     "session": 6,
     "difficulty": "easy"
@@ -21107,12 +21073,12 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Vatan tuyg'usi. Oila — Vatan timsoli",
     "question": "Nima sababdan oila jamiyatning va Vatanning eng kichik poydevori (timsoli) hisoblanadi?",
     "options": {
-      "A": "Vatanga muhabbat va odob-axloq fazilatlari dastlab oilada shakllangani uchun",
-      "B": "Faqat moddiy daromad keltirgani uchun",
-      "C": "Qonunlar faqat oilada qabul qilingani uchun",
-      "D": "Oilada hech qanday tartib-qoida bo'lmagani uchun"
+      "A": "Qonunlar faqat oilada qabul qilingani uchun",
+      "B": "Oilada hech qanday tartib-qoida bo'lmagani uchun",
+      "C": "Faqat moddiy daromad keltirgani uchun",
+      "D": "Vatanga muhabbat va odob-axloq fazilatlari dastlab oilada shakllangani uchun"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Oila mustahkam bo'lsa, jamiyat va Vatan qudratli bo'ladi. Ilk tarbiya va Vatanga muhabbat oiladan boshlanadi.",
     "session": 6,
     "difficulty": "easy"
@@ -21124,12 +21090,12 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Vatan tuyg'usi. Sohibqiron Amir Temur o'gitlari",
     "question": "Sohibqiron Amir Temurning davlat boshqaruvi va adolat ramzi bo'lgan mashhur shiori qaysi?",
     "options": {
-      "A": "Kuch — adolatdadir",
-      "B": "Bilim — boylikdir",
-      "C": "Kuch — quroldadir",
-      "D": "Mulki — davlatdadir"
+      "A": "Mulki — davlatdadir",
+      "B": "Kuch — quroldadir",
+      "C": "Kuch — adolatdadir",
+      "D": "Bilim — boylikdir"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Amir Temur o'zining butun hayoti va saltanat boshqaruvida 'Kuch — adolatdadir' shioriga tayangan.",
     "session": 6,
     "difficulty": "easy"
@@ -21141,12 +21107,12 @@ window.QUESTIONS_DB = [
     "topic": "6-sinf Vatan tuyg'usi. Vatan ozodligi – oliy saodat",
     "question": "O'zbekiston Respublikasining davlat mustaqilligi qachon e'lon qilingan?",
     "options": {
-      "A": "1991-yil 31-avgustda",
-      "B": "1991-yil 1-sentabrda",
-      "C": "1992-yil 8-dekabrda",
-      "D": "1993-yil 1-yanvarda"
+      "A": "1992-yil 8-dekabrda",
+      "B": "1993-yil 1-yanvarda",
+      "C": "1991-yil 31-avgustda",
+      "D": "1991-yil 1-sentabrda"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "1991-yil 31-avgustda O'zbekiston mustaqilligi e'lon qilingan, 1-sentabr esa Mustaqillik kuni sifatida nishonlanadi.",
     "session": 6,
     "difficulty": "easy"
@@ -21175,12 +21141,12 @@ window.QUESTIONS_DB = [
     "topic": "6-sinf Vatan tuyg'usi. Ta'lim va tarbiya uyg'unligi",
     "question": "Ma'rifatparvar Abdulla Avloniy ta'lim va tarbiya haqida qanday mashhur fikrni bildirgan?",
     "options": {
-      "A": "Tarbiya biz uchun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir",
-      "B": "Ilm faqat boylik to'plash vositasidir",
+      "A": "Ilm faqat boylik to'plash vositasidir",
+      "B": "Har kim faqat o'z manfaati uchun o'qishi kerak",
       "C": "Tarbiya ta'limdan butunlay ajralgan holda o'rganiladi",
-      "D": "Har kim faqat o'z manfaati uchun o'qishi kerak"
+      "D": "Tarbiya biz uchun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Abdulla Avloniy: 'Tarbiya biz uchun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir'.",
     "session": 6,
     "difficulty": "medium"
@@ -21226,12 +21192,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Milliy istiqlol g'oyasi. Ma'naviyat va ma'rifat",
     "question": "'Ma'naviyat' so'zining tub ma'nosi qaysi tushunchadan olingan?",
     "options": {
-      "A": "Arabcha 'ma'no' so'zidan olingan bo'lib, insonning ruhiy olami va axloqiy fazilatlarini bildiradi",
-      "B": "Lotincha 'qudrat' ma'nosini bildiradi",
-      "C": "Faqatgina jismoniy kuch-quvvatni bildiradi",
+      "A": "Lotincha 'qudrat' ma'nosini bildiradi",
+      "B": "Faqatgina jismoniy kuch-quvvatni bildiradi",
+      "C": "Arabcha 'ma'no' so'zidan olingan bo'lib, insonning ruhiy olami va axloqiy fazilatlarini bildiradi",
       "D": "Moddiy boylik to'plash ma'nosini bildiradi"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Ma'naviyat — arabcha 'ma'nolar majmui' degan so'zdan bo'lib, insonning ruhiy, axloqiy va ma'rifiy saviyasini anglatadi.",
     "session": 6,
     "difficulty": "easy"
@@ -21243,12 +21209,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Milliy istiqlol g'oyasi. Komil inson g'oyasi",
     "question": "Sharq mutafakkirlari ta'limotida 'Komil inson' kim?",
     "options": {
-      "A": "Jismoniy, ma'naviy, axloqiy va aqliy yetuklikni o'zida mujassam etgan shaxs",
-      "B": "Faqat mol-mulki ko'p bo'lgan inson",
-      "C": "Jamiyatdan ajralib yakkalangan inson",
+      "A": "Faqat mol-mulki ko'p bo'lgan inson",
+      "B": "Jamiyatdan ajralib yakkalangan inson",
+      "C": "Jismoniy, ma'naviy, axloqiy va aqliy yetuklikni o'zida mujassam etgan shaxs",
       "D": "Faqatgina mansabdor shaxs"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Komil inson — chuqur bilim, yuksak odob-axloq, vatanparvarlik va ruhiy poklik egasidir.",
     "session": 6,
     "difficulty": "medium"
@@ -21277,12 +21243,12 @@ window.QUESTIONS_DB = [
     "topic": "8-sinf Milliy istiqlol g'oyasi. O'zlikni anglash",
     "question": "Insonning o'zligini anglashi deganda nimani tushunasiz?",
     "options": {
-      "A": "O'zining qaysi xalqqa mansubligi, ona tili, madaniyati va tarixiy ildizlarini chuqur his etishi",
-      "B": "O'zini boshqalardan ustun qo'yishi",
-      "C": "Faqat shaxsiy boyligini hisoblashi",
-      "D": "Boshqa millatlarni kamsitishi"
+      "A": "Faqat shaxsiy boyligini hisoblashi",
+      "B": "O'zining qaysi xalqqa mansubligi, ona tili, madaniyati va tarixiy ildizlarini chuqur his etishi",
+      "C": "Boshqa millatlarni kamsitishi",
+      "D": "O'zini boshqalardan ustun qo'yishi"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "O'zlikni anglash — tarixiy ildizlarni, ona tilini, milliy qadriyatlarni bilish va faxrlanish orqali yuzaga keladi.",
     "session": 6,
     "difficulty": "easy"
@@ -21294,12 +21260,12 @@ window.QUESTIONS_DB = [
     "topic": "8-sinf Milliy istiqlol g'oyasi. Yuksak ma'naviyat",
     "question": "Quyidagilardan qaysi biri yuksak ma'naviyatli insonning kundalik faoliyatida aks etadi?",
     "options": {
-      "A": "Halollik, vatanparvarlik, kattalarga hurmat va mehnatsevarlik",
-      "B": "Befarqlik va loqaydlik",
-      "C": "Manmanlik va kibr",
-      "D": "Birovning haqqiga xiyonat qilish"
+      "A": "Birovning haqqiga xiyonat qilish",
+      "B": "Manmanlik va kibr",
+      "C": "Halollik, vatanparvarlik, kattalarga hurmat va mehnatsevarlik",
+      "D": "Befarqlik va loqaydlik"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Halollik, mehr-oqibat, adolat va vatanparvarlik yuksak ma'naviyatning amaliy mezonlaridir.",
     "session": 6,
     "difficulty": "easy"
@@ -21328,12 +21294,12 @@ window.QUESTIONS_DB = [
     "topic": "9-sinf Milliy istiqlol g'oyasi. Diniy bag'rikenglik",
     "question": "O'zbekistonda diniy bag'rikenglik (tolerantlik) tamoyili qanday ta'minlanadi?",
     "options": {
-      "A": "Turli din va e'tiqod vakillarining tinch-totuv yashashi va qonun oldida tengligi bilan",
-      "B": "Faqat bir dinga erkinlik berish orqali",
-      "C": "Diniy e'tiqodlarni butunlay taqiqlash orqali",
+      "A": "Diniy e'tiqodlarni butunlay taqiqlash orqali",
+      "B": "Turli din va e'tiqod vakillarining tinch-totuv yashashi va qonun oldida tengligi bilan",
+      "C": "Faqat bir dinga erkinlik berish orqali",
       "D": "Diniy konfessiyalarni majburiy birlashtirish orqali"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Konstitutsiyamizga binoan, barcha diniy konfessiyalar qonun oldida teng bo'lib, bag'rikenglik yurtimizdagi tinchlik asosidir.",
     "session": 6,
     "difficulty": "easy"
@@ -21347,8 +21313,8 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "O'zbek xalqining bag'rikengligi, mehmondo'stligi va umumiy Vatan tuyg'usi",
       "B": "Milliy ayirmachilik g'oyalari",
-      "C": "Boshqa millatlarni o'z madaniyatidan voz kechishga majburlash",
-      "D": "Millatlararo muloqotni cheklash"
+      "C": "Millatlararo muloqotni cheklash",
+      "D": "Boshqa millatlarni o'z madaniyatidan voz kechishga majburlash"
     },
     "answer": "A",
     "explanation": "Yagona Vatan tuyg'usi va bag'rikenglik ko'p millatli xalqimizning tinchligi va barqarorligi garovidir.",
@@ -21363,9 +21329,9 @@ window.QUESTIONS_DB = [
     "question": "Sharq ma'naviyatida 'Kattaga hurmat, kichikka izzat' qoidasi nima uchun muhim hisoblanadi?",
     "options": {
       "A": "Avlodlar o'rtasidagi uzviylik, mehr-oqibat va jamiyatdagi totuvlikni saqlab qolish uchun",
-      "B": "Faqatgina rasmiy marosimlarda ko'rsatish uchun",
-      "C": "Kichiklarning huquqlarini cheklash uchun",
-      "D": "Kattalarga so'zsiz bo'ysunish majburiyatini yuklash uchun"
+      "B": "Kattalarga so'zsiz bo'ysunish majburiyatini yuklash uchun",
+      "C": "Faqatgina rasmiy marosimlarda ko'rsatish uchun",
+      "D": "Kichiklarning huquqlarini cheklash uchun"
     },
     "answer": "A",
     "explanation": "Kattalarga hurmat va kichiklarga shafqat o'zbek xalqining eng oliy milliy axloqiy fazilatlaridan biridir.",
@@ -21379,12 +21345,12 @@ window.QUESTIONS_DB = [
     "topic": "10-sinf Ma’naviyat asoslari. Milliy g'urur va millatchilik",
     "question": "Haqiqiy 'Milliy g'urur' bilan 'Millatchilik' (shovinizm) o'rtasidagi asosiy farq nima?",
     "options": {
-      "A": "Milliy g'urur o'z xalqini sevib boshqalarni hurmat qiladi; millatchilik esa o'z millatini ustun qo'yib, o'zgalarni kamsitadi",
+      "A": "Milliy g'urur faqat chet tili biluvchilarda bo'ladi",
       "B": "Ular orasida hech qanday farq yo'q",
-      "C": "Millatchilik faqat ijobiy hodisa hisoblanadi",
-      "D": "Milliy g'urur faqat chet tili biluvchilarda bo'ladi"
+      "C": "Milliy g'urur o'z xalqini sevib boshqalarni hurmat qiladi; millatchilik esa o'z millatini ustun qo'yib, o'zgalarni kamsitadi",
+      "D": "Millatchilik faqat ijobiy hodisa hisoblanadi"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Milliy g'urur — o'z xalqi va madaniyati bilan faxrlanish bilan birga boshqa millatlarni e'zozlash demakdir.",
     "session": 6,
     "difficulty": "medium"
@@ -21397,9 +21363,9 @@ window.QUESTIONS_DB = [
     "question": "Globallashuv sharoitida yoshlarda 'axborot madaniyati'ni shakllantirish nima uchun dolzarb?",
     "options": {
       "A": "Internet va ijtimoiy tarmoqlardagi feyk, buzg'unchi va zararli ma'lumotlarni saralab, to'g'ri xulosa chiqara olishi uchun",
-      "B": "Internetdan butunlay foydalanmaslikni ta'minlash uchun",
-      "C": "Faqat o'yin va ko'ngilochar saytlarga kirishni o'rgatish uchun",
-      "D": "Kompyuter tezligini oshirish uchun"
+      "B": "Kompyuter tezligini oshirish uchun",
+      "C": "Internetdan butunlay foydalanmaslikni ta'minlash uchun",
+      "D": "Faqat o'yin va ko'ngilochar saytlarga kirishni o'rgatish uchun"
     },
     "answer": "A",
     "explanation": "Axborot madaniyati — axborot oqimidan to'g'ri, foydali va xolis ma'lumotni ajrata olish ko'nikmasidir.",
@@ -21413,12 +21379,12 @@ window.QUESTIONS_DB = [
     "topic": "6-mavzu: Xalqaro baholash dasturlari (PISA, TIMSS, PIRLS) topshiriqlari",
     "question": "Xalqaro baholash mezonlari asosida Tarbiya darslarida ijtimoiy savodxonlikni baholashning 1-metodi nima?",
     "options": {
-      "A": "O'zining o'qitish usullarini tahlil qilib, o'quvchilarning odob-axloq va qadriyatlarni o'zlashtirishini yaxshilash",
-      "B": "O'quvchilarga ko'proq yozma jazo berish",
+      "A": "O'quvchilarga ko'proq yozma jazo berish",
+      "B": "O'zining o'qitish usullarini tahlil qilib, o'quvchilarning odob-axloq va qadriyatlarni o'zlashtirishini yaxshilash",
       "C": "Faqat rasmiy hisobotlarni to'ldirish",
       "D": "Darslikdagi matnlarni so'zma-so'z yodlatish"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "6-mashg'ulot KRS dasturi: Global kompetensiyalar va ijtimoiy-axloqiy savodxonlikni baholash.",
     "session": 6,
     "difficulty": "hard"
@@ -21430,12 +21396,12 @@ window.QUESTIONS_DB = [
     "topic": "6-mavzu: Xalqaro baholash dasturlari (PISA, TIMSS, PIRLS) topshiriqlari",
     "question": "Xalqaro baholash mezonlari asosida Tarbiya darslarida ijtimoiy savodxonlikni baholashning 2-metodi nima?",
     "options": {
-      "A": "O'quvchilar xulq-atvori, guruhdagi munosabatlari va fikrlash darajasini kuzatish va diagnostik tahlillar asosida darsni rejalashtirish",
+      "A": "Boshqa maktab o'quvchilarini misol qilib ko'rsatish",
       "B": "Faqat dars oxirida test olib xulosa qilish",
-      "C": "Boshqa maktab o'quvchilarini misol qilib ko'rsatish",
+      "C": "O'quvchilar xulq-atvori, guruhdagi munosabatlari va fikrlash darajasini kuzatish va diagnostik tahlillar asosida darsni rejalashtirish",
       "D": "Faqat intizomi buzilgan o'quvchilarni jazolash"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "6-mashg'ulot KRS dasturi: Global kompetensiyalar va ijtimoiy-axloqiy savodxonlikni baholash.",
     "session": 6,
     "difficulty": "hard"
@@ -21447,12 +21413,12 @@ window.QUESTIONS_DB = [
     "topic": "6-mavzu: Xalqaro baholash dasturlari (PISA, TIMSS, PIRLS) topshiriqlari",
     "question": "Xalqaro baholash mezonlari asosida Tarbiya darslarida ijtimoiy savodxonlikni baholashning 3-metodi nima?",
     "options": {
-      "A": "Haqiqiy hayotiy vaziyatlarga asoslangan axloqiy keyslar (Case study) va rolli o'yinlar",
-      "B": "Mavzuni faqat o'qituvchi tomonidan ma'ruza qilib berilishi",
-      "C": "Darslikdagi matnni daftarga ko'chirib yozish",
-      "D": "O'quvchilarni faqat jim o'tirishini talab qilish"
+      "A": "Darslikdagi matnni daftarga ko'chirib yozish",
+      "B": "O'quvchilarni faqat jim o'tirishini talab qilish",
+      "C": "Mavzuni faqat o'qituvchi tomonidan ma'ruza qilib berilishi",
+      "D": "Haqiqiy hayotiy vaziyatlarga asoslangan axloqiy keyslar (Case study) va rolli o'yinlar"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "6-mashg'ulot KRS dasturi: Global kompetensiyalar va ijtimoiy-axloqiy savodxonlikni baholash.",
     "session": 6,
     "difficulty": "medium"
@@ -21465,9 +21431,9 @@ window.QUESTIONS_DB = [
     "question": "Xalqaro baholash mezonlari asosida Tarbiya darslarida ijtimoiy savodxonlikni baholashning 4-metodi nima?",
     "options": {
       "A": "O'quvchi bugungi darsdan o'ziga qanday ma'naviy xulosa chiqarganini anglashiga",
-      "B": "O'quvchilarni jurnalga baho qo'yish bilan qo'rqitishga",
-      "C": "Faqat keyingi darsga uy vazifasi berishga",
-      "D": "Vaqtni cho'zishga"
+      "B": "Faqat keyingi darsga uy vazifasi berishga",
+      "C": "Vaqtni cho'zishga",
+      "D": "O'quvchilarni jurnalga baho qo'yish bilan qo'rqitishga"
     },
     "answer": "A",
     "explanation": "6-mashg'ulot KRS dasturi: Global kompetensiyalar va ijtimoiy-axloqiy savodxonlikni baholash.",
@@ -21481,12 +21447,12 @@ window.QUESTIONS_DB = [
     "topic": "6-mavzu: Xalqaro baholash dasturlari (PISA, TIMSS, PIRLS) topshiriqlari",
     "question": "Xalqaro baholash mezonlari asosida Tarbiya darslarida ijtimoiy savodxonlikni baholashning 5-metodi nima?",
     "options": {
-      "A": "Birovga yordam berish, mehr-muruvvat loyihalarida qatnashish va rolli vaziyatlarni muhokama qilish",
-      "B": "Faqat shaxsiy raqobat va o'z manfaatini ko'zlash",
-      "C": "Yakka holda jim ishlab o'tirish",
-      "D": "Kamchiliklarni omma oldida muhokama qilib izza qilish"
+      "A": "Yakka holda jim ishlab o'tirish",
+      "B": "Birovga yordam berish, mehr-muruvvat loyihalarida qatnashish va rolli vaziyatlarni muhokama qilish",
+      "C": "Kamchiliklarni omma oldida muhokama qilib izza qilish",
+      "D": "Faqat shaxsiy raqobat va o'z manfaatini ko'zlash"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "6-mashg'ulot KRS dasturi: Global kompetensiyalar va ijtimoiy-axloqiy savodxonlikni baholash.",
     "session": 6,
     "difficulty": "medium"
@@ -21498,12 +21464,12 @@ window.QUESTIONS_DB = [
     "topic": "1-7-sinf Musiqa: O'zbek milliy cholg'ulari",
     "question": "O'zbek xalq cholg'ulari orasida torli-chertma cholg'ular guruhiga qaysi cholg'u kiradi?",
     "options": {
-      "A": "Dutor",
+      "A": "Doira",
       "B": "G'ijjak",
-      "C": "Nay",
-      "D": "Doira"
+      "C": "Dutor",
+      "D": "Nay"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Dutor — ikki torli, chertib chalinadigan an'anaviy o'zbek xalq cholg'usidir.",
     "session": 4,
     "difficulty": "medium"
@@ -21516,8 +21482,8 @@ window.QUESTIONS_DB = [
     "question": "Shashmaqom tarkibida nechta asosiy maqom mavjud?",
     "options": {
       "A": "6 ta",
-      "B": "12 ta",
-      "C": "7 ta",
+      "B": "7 ta",
+      "C": "12 ta",
       "D": "4 ta"
     },
     "answer": "A",
@@ -21532,12 +21498,12 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Musiqa: Musiqa savodi",
     "question": "Musiqada tovushlarning baland-pastligi qanday ataladi?",
     "options": {
-      "A": "Registr va diapazon",
-      "B": "Tempo",
-      "C": "Dinamika",
-      "D": "Tembr"
+      "A": "Dinamika",
+      "B": "Tembr",
+      "C": "Tempo",
+      "D": "Registr va diapazon"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Tovushlarning past, o'rta yoki yuqori balandlikda joylashishi registr deb ataladi.",
     "session": 4,
     "difficulty": "medium"
@@ -21549,12 +21515,12 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Musiqa: Musiqa ifoda vositalari",
     "question": "Musiqiy asarda tovush kuchini (baland yoki past yangrashini) ifodalovchi atama qaysi?",
     "options": {
-      "A": "Dinamika",
-      "B": "Metr",
-      "C": "Ritm",
-      "D": "Lad"
+      "A": "Metr",
+      "B": "Dinamika",
+      "C": "Lad",
+      "D": "Ritm"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Dinamika (forte, piano) tovush kuchini belgilaydi.",
     "session": 4,
     "difficulty": "medium"
@@ -21568,8 +21534,8 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Mutal Burhonov",
       "B": "To'xtasin Jalilov",
-      "C": "Sulaymon Yudakov",
-      "D": "Manas Leviyev"
+      "C": "Manas Leviyev",
+      "D": "Sulaymon Yudakov"
     },
     "answer": "A",
     "explanation": "O'zbekiston Davlat madhiyasi musiqasi bastakor Mutal Burhonov tomonidan yozilgan.",
@@ -21600,12 +21566,12 @@ window.QUESTIONS_DB = [
     "topic": "4-sinf Musiqa: Damli cholg'ular",
     "question": "Damli cholg'ular guruhiga kiruvchi qadimgi o'zbek cholg'usini aniqlang.",
     "options": {
-      "A": "Nay",
-      "B": "Chang",
-      "C": "Tanbur",
-      "D": "Rubob"
+      "A": "Rubob",
+      "B": "Tanbur",
+      "C": "Chang",
+      "D": "Nay"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Nay — qamish yoki yog'ochdan yasalgan puflab chalinadigan damli cholg'u.",
     "session": 4,
     "difficulty": "medium"
@@ -21618,9 +21584,9 @@ window.QUESTIONS_DB = [
     "question": "Katta ansambl yoki orkestrni boshqaruvchi shaxs kim?",
     "options": {
       "A": "Dirijyor",
-      "B": "Bastakor",
-      "C": "Solist",
-      "D": "Xormeyster"
+      "B": "Xormeyster",
+      "C": "Bastakor",
+      "D": "Solist"
     },
     "answer": "A",
     "explanation": "Dirijyor orkestr, ansambl yoki xorni boshqaradi.",
@@ -21634,12 +21600,12 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Musiqa: Musiqa sur'ati",
     "question": "Musiqa asarining tezligi qaysi atama bilan yuritiladi?",
     "options": {
-      "A": "Sur'at (temp)",
-      "B": "Melodiya",
-      "C": "Lad",
-      "D": "Garmoniya"
+      "A": "Garmoniya",
+      "B": "Lad",
+      "C": "Sur'at (temp)",
+      "D": "Melodiya"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Temp (adagio, andante, allegro) asarning ijro tezligini bildiradi.",
     "session": 4,
     "difficulty": "medium"
@@ -21651,12 +21617,12 @@ window.QUESTIONS_DB = [
     "topic": "3-sinf Musiqa: Zarbli cholg'ular",
     "question": "O'zbek milliy zarbli cholg'usi qaysi?",
     "options": {
-      "A": "Doira",
-      "B": "Qonun",
-      "C": "G'ijjak",
-      "D": "Sato"
+      "A": "Qonun",
+      "B": "G'ijjak",
+      "C": "Sato",
+      "D": "Doira"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Doira — teridan qoplangan asosiy milliy zarbli cholg'u.",
     "session": 4,
     "difficulty": "medium"
@@ -21668,12 +21634,12 @@ window.QUESTIONS_DB = [
     "topic": "4-sinf Musiqa: Dinamik belgilar",
     "question": "Musiqada 'forte' (f) belgisi nimani anglatadi?",
     "options": {
-      "A": "Baland, jarangdor yangrashni",
+      "A": "To'xtashni",
       "B": "Juda sekin yangrashni",
-      "C": "Tezlashishni",
-      "D": "To'xtashni"
+      "C": "Baland, jarangdor yangrashni",
+      "D": "Tezlashishni"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Forte — italyancha so'z bo'lib, kuchli, baland ovozda ijro etishni bildiradi.",
     "session": 4,
     "difficulty": "medium"
@@ -21685,12 +21651,12 @@ window.QUESTIONS_DB = [
     "topic": "4-sinf Musiqa: Dinamik belgilar",
     "question": "Musiqada 'piano' (p) belgisi nimani bildiradi?",
     "options": {
-      "A": "Sokin, past ovozda yangrashni",
-      "B": "Tez ijroni",
-      "C": "Keskin zarbni",
-      "D": "Baland jaranglashni"
+      "A": "Keskin zarbni",
+      "B": "Sokin, past ovozda yangrashni",
+      "C": "Baland jaranglashni",
+      "D": "Tez ijroni"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Piano — musiqada mayin, sokin, past ovozda kuylash yoki chalish belgisidir.",
     "session": 4,
     "difficulty": "medium"
@@ -21703,9 +21669,9 @@ window.QUESTIONS_DB = [
     "question": "Notaning uzunligini (cho'zimini) oshiruvchi belgi qaysi?",
     "options": {
       "A": "Nuqta (notaning o'ng tomonidagi)",
-      "B": "Bekar",
+      "B": "Bemol",
       "C": "Diez",
-      "D": "Bemol"
+      "D": "Bekar"
     },
     "answer": "A",
     "explanation": "Notaning yoniga qo'yilgan nuqta uning cho'zimini yarim barobar uzaytiradi.",
@@ -21719,12 +21685,12 @@ window.QUESTIONS_DB = [
     "topic": "2-sinf Musiqa: Nota yo'li",
     "question": "Besh qatordan iborat nota yoziladigan chiziqlar tizimi nima deb ataladi?",
     "options": {
-      "A": "Nota yo'li (notonosets)",
+      "A": "Pauza",
       "B": "Takt chizig'i",
-      "C": "Liga",
-      "D": "Pauza"
+      "C": "Nota yo'li (notonosets)",
+      "D": "Liga"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Nota yo'li (notonosets) 5 ta gorizontal parallel chiziqdan iborat.",
     "session": 4,
     "difficulty": "medium"
@@ -21736,12 +21702,12 @@ window.QUESTIONS_DB = [
     "topic": "4-sinf Musiqa: Kamonli cholg'ular",
     "question": "Torli-kamonli cholg'uni toping.",
     "options": {
-      "A": "G'ijjak",
-      "B": "Dutor",
-      "C": "Nay",
-      "D": "Qo'shnay"
+      "A": "Nay",
+      "B": "Qo'shnay",
+      "C": "Dutor",
+      "D": "G'ijjak"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "G'ijjak kamon yordamida chalinadigan torli cholg'udir.",
     "session": 4,
     "difficulty": "medium"
@@ -21753,12 +21719,12 @@ window.QUESTIONS_DB = [
     "topic": "6-sinf Musiqa: Dostonchilik san'ati",
     "question": "Xalq dostonlarini doira yoki do'mbira jo'rligida kuylab ijro etuvchi xalq ijrochisi kim?",
     "options": {
-      "A": "Baxshi",
-      "B": "Hofiz",
-      "C": "Xonanda",
-      "D": "Maddoh"
+      "A": "Maddoh",
+      "B": "Xonanda",
+      "C": "Hofiz",
+      "D": "Baxshi"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Baxshi — dostonlarni yoddan kuylaydigan xalq san'atkori.",
     "session": 4,
     "difficulty": "medium"
@@ -21770,12 +21736,12 @@ window.QUESTIONS_DB = [
     "topic": "3-sinf Musiqa: Nota cho'zimlari",
     "question": "Yarimtaga teng bo'lgan nota cho'zimi qaysi?",
     "options": {
-      "A": "Chorak nota",
-      "B": "Butun nota",
+      "A": "O'n oltilik nota",
+      "B": "Chorak nota",
       "C": "Nimchorak nota",
-      "D": "O'n oltilik nota"
+      "D": "Butun nota"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Butun nota = 2 ta yarimta = 4 ta chorak.",
     "session": 4,
     "difficulty": "medium"
@@ -21787,12 +21753,12 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Musiqa: Ijro turlari",
     "question": "Yakka xonanda yoki sozandaning ijrosi nima deyiladi?",
     "options": {
-      "A": "Solo",
-      "B": "Duet",
-      "C": "Trio",
-      "D": "Kvartet"
+      "A": "Duet",
+      "B": "Solo",
+      "C": "Kvartet",
+      "D": "Trio"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Solo — bir kishi tomonidan mustaqil ijro etiladigan kuy yoki qo'shiq.",
     "session": 4,
     "difficulty": "medium"
@@ -21805,9 +21771,9 @@ window.QUESTIONS_DB = [
     "question": "Ikki nafar ijrochidan iborat ansambl qanday nomlanadi?",
     "options": {
       "A": "Duet",
-      "B": "Solo",
-      "C": "Trio",
-      "D": "Kvintet"
+      "B": "Trio",
+      "C": "Kvintet",
+      "D": "Solo"
     },
     "answer": "A",
     "explanation": "Duet — ikki sozanda yoki xonandaning birgalikdagi ijrosi.",
@@ -21839,8 +21805,8 @@ window.QUESTIONS_DB = [
     "question": "Musiqada tovush balandligini yarim ton pasaytiruvchi belgi qaysi?",
     "options": {
       "A": "Bemol",
-      "B": "Diez",
-      "C": "Bekar",
+      "B": "Bekar",
+      "C": "Diez",
       "D": "Fermata"
     },
     "answer": "A",
@@ -21855,12 +21821,12 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Musiqa: Alteratsiya belgilari",
     "question": "Diez yoki bemol belgisining ta'sirini bekor qiluvchi belgi qaysi?",
     "options": {
-      "A": "Bekar",
-      "B": "Liga",
-      "C": "Pauza",
-      "D": "Repriza"
+      "A": "Liga",
+      "B": "Pauza",
+      "C": "Repriza",
+      "D": "Bekar"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Bekar avvalgi alteratsiya belgilarini bekor qilib, tovushni o'z holiga qaytaradi.",
     "session": 4,
     "difficulty": "medium"
@@ -21872,12 +21838,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Musiqali teatr",
     "question": "Katta opera asarlarida orkestr tomonidan ijro etiladigan muqaddima musiqa qanday ataladi?",
     "options": {
-      "A": "Uvertyura",
-      "B": "Ariya",
-      "C": "Romantika",
-      "D": "Sonata"
+      "A": "Ariya",
+      "B": "Romantika",
+      "C": "Sonata",
+      "D": "Uvertyura"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Uvertyura — opera, balet yoki musiqali drama boshlanishidagi kirish musiqasi.",
     "session": 4,
     "difficulty": "medium"
@@ -21889,12 +21855,12 @@ window.QUESTIONS_DB = [
     "topic": "4-sinf Musiqa: Musiqa tuzilishi",
     "question": "Musiqa asarida qism yoki butun asarning qayta ijro etilishini bildiruvchi belgi nima?",
     "options": {
-      "A": "Repriza",
+      "A": "Sekvensiya",
       "B": "Pauza",
-      "C": "Sekvensiya",
-      "D": "Fermata"
+      "C": "Fermata",
+      "D": "Repriza"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Repriza — musiqiy parchaning takrorlanishini ko'rsatuvchi belgi.",
     "session": 4,
     "difficulty": "medium"
@@ -21907,9 +21873,9 @@ window.QUESTIONS_DB = [
     "question": "Qaysi o'zbek xalq qo'shig'i bahor fasli va Navro'z bayramiga bag'ishlanadi?",
     "options": {
       "A": "Boychechak",
-      "B": "Lapar",
-      "C": "Alla",
-      "D": "Yoryor"
+      "B": "Yoryor",
+      "C": "Lapar",
+      "D": "Alla"
     },
     "answer": "A",
     "explanation": "Boychechak — Navro'z va bahor kelishini olqishlovchi an'anaviy mavsumiy qo'shiq.",
@@ -21923,12 +21889,12 @@ window.QUESTIONS_DB = [
     "topic": "Opera XVI asr oxirida Italiyaning Florentsiya shahrida vujudga kelgan.",
     "question": "Opera san'atining vatani qaysi mamlakat hisoblanadi?",
     "options": {
-      "A": "Italiya",
-      "B": "Fransiya",
-      "C": "Germaniya",
+      "A": "Fransiya",
+      "B": "Germaniya",
+      "C": "Italiya",
       "D": "Rossiya"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Opera XVI asr oxirida Italiyaning Florentsiya shahrida vujudga kelgan.: 6-sinf Musiqa: Jahon musiqasi",
     "session": 5,
     "difficulty": "medium"
@@ -21940,12 +21906,12 @@ window.QUESTIONS_DB = [
     "topic": "Soprano — ayollar va bolalarning eng baland ovoz turidir.",
     "question": "Ko'p ovozli xor san'atida ayollarning eng yuqori ovozi qanday ataladi?",
     "options": {
-      "A": "Soprano",
-      "B": "Alt",
-      "C": "Tenor",
-      "D": "Bas"
+      "A": "Alt",
+      "B": "Bas",
+      "C": "Soprano",
+      "D": "Tenor"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Soprano — ayollar va bolalarning eng baland ovoz turidir.: 6-sinf Musiqa: Xor ovozlari",
     "session": 5,
     "difficulty": "medium"
@@ -21957,12 +21923,12 @@ window.QUESTIONS_DB = [
     "topic": "Bas — erkaklar ovozining eng past va yo'g'on registriga to'g'ri keladi.",
     "question": "Ko'p ovozli xor san'atida erkaklarning eng past ovozi qanday ataladi?",
     "options": {
-      "A": "Bas",
+      "A": "Alt",
       "B": "Tenor",
       "C": "Bariton",
-      "D": "Alt"
+      "D": "Bas"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Bas — erkaklar ovozining eng past va yo'g'on registriga to'g'ri keladi.: 6-sinf Musiqa: Xor ovozlari",
     "session": 5,
     "difficulty": "medium"
@@ -21975,9 +21941,9 @@ window.QUESTIONS_DB = [
     "question": "O'zbekistonda yaratilgan birinchi milliy opera qaysi?",
     "options": {
       "A": "Bo'ron",
-      "B": "Tohir va Zuhra",
+      "B": "Zaynab va Omon",
       "C": "Maysaraning ishi",
-      "D": "Zaynab va Omon"
+      "D": "Tohir va Zuhra"
     },
     "answer": "A",
     "explanation": "1939-yilda Muxtor Ashrafiy va Sergey Vasilenko tomonidan 'Bo'ron' operasi yaratilgan.: 7-sinf Musiqa: O'zbek operasi",
@@ -21991,12 +21957,12 @@ window.QUESTIONS_DB = [
     "topic": "Ariya — operada qahramonning ichki kechinmalarini ifodalovchi yakkaxon qo'shiq.",
     "question": "Musiqali dramada asosiy qahramonning o'z his-tuyg'ularini yakkaxon kuylashi nima deyiladi?",
     "options": {
-      "A": "Ariya",
-      "B": "Uvertyura",
+      "A": "Uvertyura",
+      "B": "Ariya",
       "C": "Xor",
       "D": "Retsitativ"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Ariya — operada qahramonning ichki kechinmalarini ifodalovchi yakkaxon qo'shiq.: 7-sinf Musiqa: Opera tuzilishi",
     "session": 5,
     "difficulty": "medium"
@@ -22010,8 +21976,8 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Interval",
       "B": "Akkord",
-      "C": "Lad",
-      "D": "Gammasi"
+      "C": "Gammasi",
+      "D": "Lad"
     },
     "answer": "A",
     "explanation": "Ikki tovush balandligi orasidagi masofa interval deb ataladi.: 5-sinf Musiqa: Musiqa nazariyasi",
@@ -22025,12 +21991,12 @@ window.QUESTIONS_DB = [
     "topic": "Akkord — kamida uchta turli balandlikdagi tovushlarning uyg'un yangrashi.",
     "question": "Bir vaqtda yangraydigan uch va undan ortiq tovushlar birikmasi nima deb ataladi?",
     "options": {
-      "A": "Akkord",
-      "B": "Interval",
+      "A": "Sekvensiya",
+      "B": "Akkord",
       "C": "Melodiya",
-      "D": "Sekvensiya"
+      "D": "Interval"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Akkord — kamida uchta turli balandlikdagi tovushlarning uyg'un yangrashi.: 6-sinf Musiqa: Garmoniya asoslari",
     "session": 5,
     "difficulty": "medium"
@@ -22042,12 +22008,12 @@ window.QUESTIONS_DB = [
     "topic": "Alla — o'zbek marosim qo'shiqlarining eng mayin va qadimiy turidir.",
     "question": "Xalq og'zaki ijodida onalarning chaqaloqni uxlatish uchun aytadigan qo'shig'i nima?",
     "options": {
-      "A": "Alla",
-      "B": "Lapar",
-      "C": "Yoryor",
-      "D": "Olan"
+      "A": "Yoryor",
+      "B": "Alla",
+      "C": "Olan",
+      "D": "Lapar"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Alla — o'zbek marosim qo'shiqlarining eng mayin va qadimiy turidir.: 2-sinf Musiqa: Marosim qo'shiqlari",
     "session": 5,
     "difficulty": "medium"
@@ -22060,9 +22026,9 @@ window.QUESTIONS_DB = [
     "question": "Musiqada jimlikni (tovush yangramaydigan vaqtni) bildiruvchi belgi qaysi?",
     "options": {
       "A": "Pauza",
-      "B": "Liga",
-      "C": "Nuqta",
-      "D": "Kalit"
+      "B": "Kalit",
+      "C": "Liga",
+      "D": "Nuqta"
     },
     "answer": "A",
     "explanation": "Pauza musiqiy asardagi vaqtinchalik tanaffusni bildiradi.: 3-sinf Musiqa: Musiqa savodi",
@@ -22076,12 +22042,12 @@ window.QUESTIONS_DB = [
     "topic": "Sol kaliti boshlanish nuqtasi 2-chiziqdan yoziladi va Sol notasini belgilaydi.",
     "question": "Sol kaliti ikkinchi chiziqqa qaysi notani joylashtiradi?",
     "options": {
-      "A": "Sol notasini",
+      "A": "Mi notasini",
       "B": "Do notasini",
-      "C": "Mi notasini",
-      "D": "Lya notasini"
+      "C": "Lya notasini",
+      "D": "Sol notasini"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Sol kaliti boshlanish nuqtasi 2-chiziqdan yoziladi va Sol notasini belgilaydi.: 2-sinf Musiqa: Nota kalitlari",
     "session": 5,
     "difficulty": "medium"
@@ -22093,12 +22059,12 @@ window.QUESTIONS_DB = [
     "topic": "Chang — maxsus cho'plar bilan urib chalinadigan ko'p torli urma cholg'udir.",
     "question": "O'zbek milliy musiqa asboblarida 'torli-urma' cholg'u qaysi?",
     "options": {
-      "A": "Chang",
-      "B": "Dutor",
-      "C": "Nay",
-      "D": "Qonun"
+      "A": "Dutor",
+      "B": "Chang",
+      "C": "Qonun",
+      "D": "Nay"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Chang — maxsus cho'plar bilan urib chalinadigan ko'p torli urma cholg'udir.: 4-sinf Musiqa: Milliy cholg'ular",
     "session": 5,
     "difficulty": "medium"
@@ -22110,12 +22076,12 @@ window.QUESTIONS_DB = [
     "topic": "Lapar — xalq musiqasida aytishuv shaklidagi raqsbop qo'shiq.",
     "question": "Raqsga tushib aytiladigan, ko'pincha yigit va qiz aytishuvi tarzida ijro etiladigan qo'shiq nima?",
     "options": {
-      "A": "Lapar",
-      "B": "Alla",
-      "C": "Mars",
-      "D": "Gimn"
+      "A": "Alla",
+      "B": "Lapar",
+      "C": "Gimn",
+      "D": "Mars"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Lapar — xalq musiqasida aytishuv shaklidagi raqsbop qo'shiq.: 3-sinf Musiqa: Xalq qo'shiqlari",
     "session": 5,
     "difficulty": "medium"
@@ -22127,12 +22093,12 @@ window.QUESTIONS_DB = [
     "topic": "Alpomish — o'zbek xalq qahramonlik eposining eng yuksak namunasidir.",
     "question": "O'zbek xalq dostonchiligida eng mashhur doston qaysi?",
     "options": {
-      "A": "Alpomish",
-      "B": "O'tkan kunlar",
-      "C": "Farhod va Shirin",
-      "D": "Mehrobdan chayon"
+      "A": "Farhod va Shirin",
+      "B": "Mehrobdan chayon",
+      "C": "O'tkan kunlar",
+      "D": "Alpomish"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Alpomish — o'zbek xalq qahramonlik eposining eng yuksak namunasidir.: 6-sinf Musiqa: Dostonchilik",
     "session": 5,
     "difficulty": "medium"
@@ -22144,12 +22110,12 @@ window.QUESTIONS_DB = [
     "topic": "Xor — ko'pchilikning birgalikda, bir ovozda yoki ko'p ovozda kuylashidir.",
     "question": "Sinfda xor bo'lib birgalikda kuylash musiqada nima deb ataladi?",
     "options": {
-      "A": "Xor ijrochiligi",
-      "B": "Solo ijro",
-      "C": "Kvartet",
+      "A": "Kvartet",
+      "B": "Xor ijrochiligi",
+      "C": "Solo ijro",
       "D": "Duet"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Xor — ko'pchilikning birgalikda, bir ovozda yoki ko'p ovozda kuylashidir.: 1-sinf Musiqa: Xor bo'lib kuylash",
     "session": 5,
     "difficulty": "medium"
@@ -22161,12 +22127,12 @@ window.QUESTIONS_DB = [
     "topic": "Fortepiano klaviatura yordamida bolg'achalar torga urilishi natijasida tovush chiqaradi.",
     "question": "Fortepiano cholg'usi qaysi cholg'ular turkumiga kiradi?",
     "options": {
-      "A": "Klavishli-torli cholg'u",
+      "A": "Zarbli cholg'u",
       "B": "Damli cholg'u",
-      "C": "Zarbli cholg'u",
-      "D": "Elektron cholg'u"
+      "C": "Elektron cholg'u",
+      "D": "Klavishli-torli cholg'u"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Fortepiano klaviatura yordamida bolg'achalar torga urilishi natijasida tovush chiqaradi.: 5-sinf Musiqa: Klavishli cholg'ular",
     "session": 5,
     "difficulty": "medium"
@@ -22178,12 +22144,12 @@ window.QUESTIONS_DB = [
     "topic": "Allegro — italyancha 'tez, chaqqon, quvnoq' degan ma'noni anglatadi.",
     "question": "Musiqiy asarda 'allegro' so'zi qanday sur'atni bildiradi?",
     "options": {
-      "A": "Tez va quvnoq",
-      "B": "Sekin va vazmin",
+      "A": "Juda sekin",
+      "B": "Tez va quvnoq",
       "C": "O'rtacha",
-      "D": "Juda sekin"
+      "D": "Sekin va vazmin"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Allegro — italyancha 'tez, chaqqon, quvnoq' degan ma'noni anglatadi.: 5-sinf Musiqa: Musiqiy atamalar",
     "session": 5,
     "difficulty": "medium"
@@ -22195,12 +22161,12 @@ window.QUESTIONS_DB = [
     "topic": "Andante — sokin, vazmin qadam tezligidagi sur'at.",
     "question": "Musiqiy asarda 'andante' so'zi qanday sur'atni bildiradi?",
     "options": {
-      "A": "Vazmin, qadam tashlashdek o'rtacha",
-      "B": "Juda tez",
-      "C": "Yugurishdek tez",
-      "D": "Birdan to'xtash"
+      "A": "Birdan to'xtash",
+      "B": "Yugurishdek tez",
+      "C": "Juda tez",
+      "D": "Vazmin, qadam tashlashdek o'rtacha"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Andante — sokin, vazmin qadam tezligidagi sur'at.: 5-sinf Musiqa: Musiqiy atamalar",
     "session": 5,
     "difficulty": "medium"
@@ -22214,8 +22180,8 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Turg'un Alimatov",
       "B": "Jaloliddin Manguberdi",
-      "C": "Alisher Navoiy",
-      "D": "Sobir Rahimov"
+      "C": "Sobir Rahimov",
+      "D": "Alisher Navoiy"
     },
     "answer": "A",
     "explanation": "Turg'un Alimatov — dutor, tanbur va sato ijrochiligining buyuk namoyandasi.: 7-sinf Musiqa: O'zbek sozandalari",
@@ -22229,12 +22195,12 @@ window.QUESTIONS_DB = [
     "topic": "Fermata nota cho'zimini erkin ravishda cho'zish huquqini beradi.",
     "question": "Fermata belgisi musiqada nimani ko'rsatadi?",
     "options": {
-      "A": "Notani ijrochi xohishiga ko'ra uzaytirib ushlashni",
-      "B": "Notani o'chirishni",
-      "C": "Sur'atni tezlatishni",
-      "D": "Tovushni pasaytirishni"
+      "A": "Notani o'chirishni",
+      "B": "Sur'atni tezlatishni",
+      "C": "Tovushni pasaytirishni",
+      "D": "Notani ijrochi xohishiga ko'ra uzaytirib ushlashni"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Fermata nota cho'zimini erkin ravishda cho'zish huquqini beradi.: 6-sinf Musiqa: Maxsus belgilar",
     "session": 5,
     "difficulty": "medium"
@@ -22246,12 +22212,12 @@ window.QUESTIONS_DB = [
     "topic": "Nadim Norxo'jayev — O'zbekistonning mashhur bolalar bastakori.",
     "question": "Bolalar uchun yozilgan 'Qo'g'irchog'im' qo'shig'ining muallifi bo'lgan bolalar bastakori kim?",
     "options": {
-      "A": "Nadim Norxo'jayev",
-      "B": "Glinka",
-      "C": "Chaykovskiy",
-      "D": "Bethoven"
+      "A": "Glinka",
+      "B": "Nadim Norxo'jayev",
+      "C": "Bethoven",
+      "D": "Chaykovskiy"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Nadim Norxo'jayev — O'zbekistonning mashhur bolalar bastakori.: 3-sinf Musiqa: Bolalar qo'shiqlari",
     "session": 5,
     "difficulty": "medium"
@@ -22263,12 +22229,12 @@ window.QUESTIONS_DB = [
     "topic": "2/4 o'lchovi har bir takt 2 hissa bo'lib, har bir hissa chorak notaga teng ekanini bildiradi.",
     "question": "Bir taktda to'rtdan ikki (2/4) o'lchov nimani anglatadi?",
     "options": {
-      "A": "Har bir taktda 2 ta chorak nota borligini",
-      "B": "2 ta butun nota borligini",
+      "A": "2 ta butun nota borligini",
+      "B": "Faqat pauza borligini",
       "C": "4 ta yarimta borligini",
-      "D": "Faqat pauza borligini"
+      "D": "Har bir taktda 2 ta chorak nota borligini"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "2/4 o'lchovi har bir takt 2 hissa bo'lib, har bir hissa chorak notaga teng ekanini bildiradi.: 4-sinf Musiqa: O'lchovlar",
     "session": 5,
     "difficulty": "medium"
@@ -22280,12 +22246,12 @@ window.QUESTIONS_DB = [
     "topic": "To'g'ri vokal qoidasi — gavdani tik, erkin tutish va to'g'ri diafragma orqali nafas olishdir.",
     "question": "Sinfxonasida xavfsiz va to'g'ri kuylash holati (vokal qoidasi) qaysi?",
     "options": {
-      "A": "Gavdani tik tutib, erkin nafas olib kuylash",
+      "A": "Tez-tez yutinib kuylash",
       "B": "Boshni egib, pastga qarab kuylash",
       "C": "Qattiq baqirib kuylash",
-      "D": "Tez-tez yutinib kuylash"
+      "D": "Gavdani tik tutib, erkin nafas olib kuylash"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "To'g'ri vokal qoidasi — gavdani tik, erkin tutish va to'g'ri diafragma orqali nafas olishdir.: 1-4-sinf Musiqa: Kuylash malakasi",
     "session": 5,
     "difficulty": "medium"
@@ -22297,12 +22263,12 @@ window.QUESTIONS_DB = [
     "topic": "Kontrabas simfonik orkestrning eng past ovozli va eng yirik kamonli cholg'usidir.",
     "question": "Simfonik orkestr tarkibiga kiruvchi eng yirik torli-kamonli cholg'u qaysi?",
     "options": {
-      "A": "Kontrabas",
-      "B": "Skripka",
-      "C": "Alt",
-      "D": "Violonchel"
+      "A": "Violonchel",
+      "B": "Alt",
+      "C": "Skripka",
+      "D": "Kontrabas"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Kontrabas simfonik orkestrning eng past ovozli va eng yirik kamonli cholg'usidir.: 6-sinf Musiqa: Simfonik orkestr",
     "session": 5,
     "difficulty": "medium"
@@ -22314,12 +22280,12 @@ window.QUESTIONS_DB = [
     "topic": "Muxtor Ashrafiy mashhur 'Kashmir afsonasi' baleti muallifidir.",
     "question": "Qaysi o'zbek bastakori 'Kashmir afsonasi' baletini yaratgan?",
     "options": {
-      "A": "Muxtor Ashrafiy",
-      "B": "Yunus Rajabiy",
-      "C": "Habibulla Rahimov",
+      "A": "Yunus Rajabiy",
+      "B": "Habibulla Rahimov",
+      "C": "Muxtor Ashrafiy",
       "D": "Doni Zokirov"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Muxtor Ashrafiy mashhur 'Kashmir afsonasi' baleti muallifidir.: 7-sinf Musiqa: Balet san'ati",
     "session": 5,
     "difficulty": "medium"
@@ -22331,12 +22297,12 @@ window.QUESTIONS_DB = [
     "topic": "Yunus Rajabiy o'zbek xalq kuylari va Shashmaqomni notaga olib, avlodlarga qoldirgan buyuk arbobdir.",
     "question": "O'zbek xalq musiqa merosini to'plab, 5 jildlik kitob holida nashr ettirgan akademik san'atkor kim?",
     "options": {
-      "A": "Yunus Rajabiy",
-      "B": "Komiljon Otaniyozov",
+      "A": "Komiljon Otaniyozov",
+      "B": "Yunus Rajabiy",
       "C": "To'xtasin Jalilov",
       "D": "Fattohxon Mamadaliyev"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Yunus Rajabiy o'zbek xalq kuylari va Shashmaqomni notaga olib, avlodlarga qoldirgan buyuk arbobdir.: 6-sinf Musiqa: Musiqiy meros",
     "session": 5,
     "difficulty": "medium"
@@ -22348,12 +22314,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 1-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "A": "Ladlar faqat bitta tovushdan tuziladi",
+      "B": "Cholg'u musiqasida ritm bo'lmaydi",
+      "C": "Musiqa faqat so'zlardan iborat bo'ladi",
+      "D": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22366,9 +22332,9 @@ window.QUESTIONS_DB = [
     "question": "Musiqa san'atida 2-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
       "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
+      "B": "Ladlar faqat bitta tovushdan tuziladi",
       "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "D": "Musiqa faqat so'zlardan iborat bo'ladi"
     },
     "answer": "A",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
@@ -22382,12 +22348,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 3-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
+      "A": "Ladlar faqat bitta tovushdan tuziladi",
+      "B": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
       "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "D": "Musiqa faqat so'zlardan iborat bo'ladi"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22399,12 +22365,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 4-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
+      "A": "Cholg'u musiqasida ritm bo'lmaydi",
+      "B": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
+      "C": "Musiqa faqat so'zlardan iborat bo'ladi",
       "D": "Ladlar faqat bitta tovushdan tuziladi"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22416,12 +22382,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 5-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
+      "A": "Cholg'u musiqasida ritm bo'lmaydi",
       "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "C": "Ladlar faqat bitta tovushdan tuziladi",
+      "D": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22433,12 +22399,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 6-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "A": "Cholg'u musiqasida ritm bo'lmaydi",
+      "B": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
+      "C": "Ladlar faqat bitta tovushdan tuziladi",
+      "D": "Musiqa faqat so'zlardan iborat bo'ladi"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22452,8 +22418,8 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
       "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "C": "Ladlar faqat bitta tovushdan tuziladi",
+      "D": "Cholg'u musiqasida ritm bo'lmaydi"
     },
     "answer": "A",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
@@ -22467,12 +22433,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 8-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
+      "A": "Cholg'u musiqasida ritm bo'lmaydi",
       "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
+      "C": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
       "D": "Ladlar faqat bitta tovushdan tuziladi"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22484,12 +22450,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 9-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
+      "A": "Musiqa faqat so'zlardan iborat bo'ladi",
+      "B": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
       "C": "Cholg'u musiqasida ritm bo'lmaydi",
       "D": "Ladlar faqat bitta tovushdan tuziladi"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22502,9 +22468,9 @@ window.QUESTIONS_DB = [
     "question": "Musiqa san'atida 10-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
       "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "B": "Ladlar faqat bitta tovushdan tuziladi",
+      "C": "Musiqa faqat so'zlardan iborat bo'ladi",
+      "D": "Cholg'u musiqasida ritm bo'lmaydi"
     },
     "answer": "A",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
@@ -22518,12 +22484,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 11-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "A": "Ladlar faqat bitta tovushdan tuziladi",
+      "B": "Cholg'u musiqasida ritm bo'lmaydi",
+      "C": "Musiqa faqat so'zlardan iborat bo'ladi",
+      "D": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22535,12 +22501,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 12-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
+      "A": "Cholg'u musiqasida ritm bo'lmaydi",
       "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
+      "C": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
       "D": "Ladlar faqat bitta tovushdan tuziladi"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22553,8 +22519,8 @@ window.QUESTIONS_DB = [
     "question": "Musiqa san'atida 13-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
       "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
+      "B": "Cholg'u musiqasida ritm bo'lmaydi",
+      "C": "Musiqa faqat so'zlardan iborat bo'ladi",
       "D": "Ladlar faqat bitta tovushdan tuziladi"
     },
     "answer": "A",
@@ -22569,12 +22535,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 14-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
+      "A": "Ladlar faqat bitta tovushdan tuziladi",
       "B": "Musiqa faqat so'zlardan iborat bo'ladi",
       "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "D": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22586,12 +22552,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 15-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "A": "Musiqa faqat so'zlardan iborat bo'ladi",
+      "B": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
+      "C": "Ladlar faqat bitta tovushdan tuziladi",
+      "D": "Cholg'u musiqasida ritm bo'lmaydi"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22603,12 +22569,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 16-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
+      "A": "Ladlar faqat bitta tovushdan tuziladi",
       "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "C": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
+      "D": "Cholg'u musiqasida ritm bo'lmaydi"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22620,12 +22586,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 17-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
+      "A": "Musiqa faqat so'zlardan iborat bo'ladi",
+      "B": "Cholg'u musiqasida ritm bo'lmaydi",
+      "C": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
       "D": "Ladlar faqat bitta tovushdan tuziladi"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22637,12 +22603,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 18-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "A": "Musiqa faqat so'zlardan iborat bo'ladi",
+      "B": "Cholg'u musiqasida ritm bo'lmaydi",
+      "C": "Ladlar faqat bitta tovushdan tuziladi",
+      "D": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22656,8 +22622,8 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
       "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "C": "Ladlar faqat bitta tovushdan tuziladi",
+      "D": "Cholg'u musiqasida ritm bo'lmaydi"
     },
     "answer": "A",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
@@ -22671,12 +22637,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 20-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
+      "A": "Cholg'u musiqasida ritm bo'lmaydi",
       "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "C": "Ladlar faqat bitta tovushdan tuziladi",
+      "D": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22688,12 +22654,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 21-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "A": "Cholg'u musiqasida ritm bo'lmaydi",
+      "B": "Ladlar faqat bitta tovushdan tuziladi",
+      "C": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
+      "D": "Musiqa faqat so'zlardan iborat bo'ladi"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22705,12 +22671,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 22-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
+      "A": "Musiqa faqat so'zlardan iborat bo'ladi",
+      "B": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
       "C": "Cholg'u musiqasida ritm bo'lmaydi",
       "D": "Ladlar faqat bitta tovushdan tuziladi"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22722,12 +22688,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 23-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "A": "Cholg'u musiqasida ritm bo'lmaydi",
+      "B": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
+      "C": "Ladlar faqat bitta tovushdan tuziladi",
+      "D": "Musiqa faqat so'zlardan iborat bo'ladi"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -22740,9 +22706,9 @@ window.QUESTIONS_DB = [
     "question": "Musiqa san'atida 24-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
       "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
+      "B": "Ladlar faqat bitta tovushdan tuziladi",
       "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "D": "Musiqa faqat so'zlardan iborat bo'ladi"
     },
     "answer": "A",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
@@ -22756,12 +22722,12 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Musiqa: Jahon va milliy musiqa durdonalari",
     "question": "Musiqa san'atida 25-mavzu: musiqiy asarlar shakli, lad xususiyatlari va ijro mahorati bo'yicha qaysi qoida to'g'ri hisoblanadi?",
     "options": {
-      "A": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi",
-      "B": "Musiqa faqat so'zlardan iborat bo'ladi",
-      "C": "Cholg'u musiqasida ritm bo'lmaydi",
-      "D": "Ladlar faqat bitta tovushdan tuziladi"
+      "A": "Musiqa faqat so'zlardan iborat bo'ladi",
+      "B": "Cholg'u musiqasida ritm bo'lmaydi",
+      "C": "Ladlar faqat bitta tovushdan tuziladi",
+      "D": "Musiqiy asar mazmuni uning kuyi, garmoniyasi va ritmik tuzilishi orqali ifodalanadi"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Musiqa ifoda vositalarining yaxlitligi musiqiy asarning badiiy obrazini tashkil etadi.",
     "session": 6,
     "difficulty": "medium"
@@ -23192,856 +23158,6 @@ window.QUESTIONS_DB = [
     "difficulty": "medium"
   },
   {
-    "id": "iqt-1-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 1-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-2-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 2-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-3-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 3-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-4-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 4-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-5-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 5-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-6-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 6-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-7-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 7-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-8-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 8-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-9-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 9-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-10-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 10-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-11-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 11-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-12-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 12-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-13-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 13-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-14-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 14-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-15-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 15-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-16-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 16-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-17-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 17-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-18-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 18-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-19-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 19-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-20-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 20-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-21-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 21-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-22-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 22-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-23-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 23-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-24-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 24-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-25-s5",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Moliya, soliq va xalqaro munosabatlar",
-    "question": "Iqtisodiyot nazariyasida 25-mavzu: bozor muvozanati, foiz stavkalari va investitsiya faolligi o'rtasidagi bog'liqlik bo'yicha qaysi qoida to'g'ri?",
-    "options": {
-      "A": "Investitsiyalar ishlab chiqarish quvvatlarini kengaytirish va iqtisodiy o'sishga xizmat qiladi",
-      "B": "Investitsiya faqat iste'mol xarajatlaridan iborat bo'ladi",
-      "C": "Foiz stavkasi oshsa investitsiya doimo keskin ortadi",
-      "D": "Kreditlar tekin taqsimlanadi"
-    },
-    "answer": "A",
-    "explanation": "Investitsiyalar — iqtisodiyotga foyda olish va ishlab chiqarishni kengaytirish maqsadida kiritiladigan mablag'lardir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-1-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 1-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-2-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 2-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-3-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 3-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-4-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 4-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-5-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 5-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-6-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 6-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-7-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 7-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-8-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 8-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-9-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 9-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-10-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 10-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-11-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 11-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-12-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 12-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-13-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 13-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-14-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 14-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-15-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 15-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-16-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 16-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-17-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 17-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-18-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 18-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-19-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 19-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-20-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 20-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-21-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 21-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-22-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 22-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-23-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 23-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-24-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 24-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "iqt-25-s6",
-    "subject": "Iqtisodiy bilim asoslari",
-    "grade_span": "8-9",
-    "topic": "9-sinf Iqtisod: Raqobatbardoshlik va barqaror iqtisodiy taraqqiyot",
-    "question": "Zamonaviy iqtisodiy taraqqiyotda 25-yo'nalish: innovatsiyalar, inson kapitali va bozor infratuzilmasining roli qanday belgilanadi?",
-    "options": {
-      "A": "Inson kapitali va innovatsiyalar mamlakatning raqobatbardoshligini oshiruvchi asosiy omildir",
-      "B": "Inson kapitali faqat jismoniy kuchdan iborat",
-      "C": "Texnologiyalar mahsulot tannarxini faqat oshiradi",
-      "D": "Infratuzilma ishlab chiqarishga ta'sir qilmaydi"
-    },
-    "answer": "A",
-    "explanation": "Bilim, innovatsiya va malaka zamonaviy iqtisodiyotda eng qimmatli resurs hisoblanadi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
     "id": "tad-1-s4",
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "11",
@@ -24464,856 +23580,6 @@ window.QUESTIONS_DB = [
     "answer": "A",
     "explanation": "Ijtimoiy tadbirkorlik jamiyat farovonligi va ijtimoiy muammolarni hal qilishga xizmat qiladi.: 11-sinf Tadbirkorlik: Ijtimoiy biznes",
     "session": 4,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-1-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 1-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-2-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 2-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-3-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 3-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-4-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 4-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-5-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 5-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-6-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 6-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-7-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 7-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-8-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 8-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-9-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 9-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-10-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 10-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-11-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 11-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-12-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 12-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-13-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 13-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-14-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 14-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-15-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 15-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-16-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 16-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-17-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 17-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-18-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 18-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-19-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 19-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-20-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 20-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-21-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 21-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-22-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 22-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-23-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 23-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-24-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 24-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-25-s5",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Moliyaviy reja, marketing va savdo strategiyasi",
-    "question": "Tadbirkorlik amaliyotida 25-tamoyil: mijozlar ehtiyojini qondirish va korxona rentabelligini oshirishda eng asosiy omil nima?",
-    "options": {
-      "A": "Sifatli mahsulot, to'g'ri narx siyosati va mijozlarga yuqori darajada xizmat ko'rsatish",
-      "B": "Narxlarni asossiz ravishda doimo ko'tarib borish",
-      "C": "Mijozlar fikrini e'tiborsiz qoldirish",
-      "D": "Mahsulot sifatini doimiy pasaytirish"
-    },
-    "answer": "A",
-    "explanation": "Mijozlar ishonchi va yuqori sifat tadbirkorlikning uzoq muddatli muvaffaqiyat garovidir.",
-    "session": 5,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-1-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 1-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-2-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 2-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-3-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 3-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-4-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 4-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-5-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 5-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-6-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 6-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-7-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 7-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-8-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 8-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-9-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 9-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-10-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 10-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-11-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 11-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-12-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 12-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-13-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 13-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-14-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 14-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-15-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 15-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-16-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 16-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-17-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 17-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-18-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 18-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-19-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 19-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-20-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 20-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-21-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 21-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-22-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 22-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-23-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 23-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-24-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 24-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
-    "difficulty": "medium"
-  },
-  {
-    "id": "tad-25-s6",
-    "subject": "Tadbirkorlik asoslari",
-    "grade_span": "11",
-    "topic": "11-sinf Tadbirkorlik: Innovatsiyalar, eksport va zamonaviy biznes modellar",
-    "question": "Tadbirkorlik faoliyatida 25-bosqich: biznesni kengaytirish, xalqaro bozorlarga chiqish va eksport salohiyatini oshirishning asosi nima?",
-    "options": {
-      "A": "Xalqaro standartlar, zamonaviy texnologiyalar va raqobatbardosh mahsulot ishlab chiqarish",
-      "B": "Faqat ichki bozor bilan cheklanish",
-      "C": "Texnologik yangiliklardan voz kechish",
-      "D": "Standartlashtirish talablarini bajarmaslik"
-    },
-    "answer": "A",
-    "explanation": "Xalqaro ISO standartlari va ilg'or texnologiyalar eksportga chiqish imkonini beradi.",
-    "session": 6,
     "difficulty": "medium"
   },
   {
@@ -36720,5 +34986,1805 @@ window.QUESTIONS_DB = [
     "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 5-bayt ijtimoiy-falsafiy mazmun kasb etgan.",
     "session": 6,
     "difficulty": "hard"
+  },
+  {
+    "id": "iqt-1-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Iqtisodiyotning asosiy muammosi nimadan kelib chiqadi?",
+    "image": null,
+    "options": {
+      "A": "Ehtiyojlarning cheksizligi va resurslarning cheklanganligidan",
+      "B": "Davlat chegaralarining mavjudligidan",
+      "C": "Pulning haddan ortiq ko'pligidan",
+      "D": "Aholi sonining kamligidan"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Ehtiyojlarning cheksizligi va resurslarning cheklanganligidan",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-2-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Ishlab chiqarishning asosiy omillari qaysilar?",
+    "image": null,
+    "options": {
+      "A": "Faqat pul va yer",
+      "B": "Narx, foyda va soliq",
+      "C": "Yer, mehnat, kapital va tadbirkorlik qobiliyati",
+      "D": "Faqat mehnat va vaqt"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Yer, mehnat, kapital va tadbirkorlik qobiliyati",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-3-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Talab qonuniga ko'ra, boshqa sharoitlar o'zgarmaganda narx oshsa, talab qilinadigan miqdor qanday o'zgaradi?",
+    "image": null,
+    "options": {
+      "A": "Oshadi",
+      "B": "Kamayadi",
+      "C": "O'zgarmaydi",
+      "D": "Ikki baravar oshadi"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Kamayadi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-4-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Taklif qonuniga ko'ra, boshqa sharoitlar o'zgarmaganda narx oshsa, taklif qilinadigan miqdor qanday o'zgaradi?",
+    "image": null,
+    "options": {
+      "A": "Kamayadi",
+      "B": "Ortadi",
+      "C": "Nolga tushadi",
+      "D": "O'zgarmaydi"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Ortadi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-5-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Bozor muvozanati qachon qaror topadi?",
+    "image": null,
+    "options": {
+      "A": "Talab va taklif miqdori o'zaro teng bo'lganda",
+      "B": "Faqat taklif kamayganda",
+      "C": "Faqat talab oshganda",
+      "D": "Narx nolga teng bo'lganda"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Talab va taklif miqdori o'zaro teng bo'lganda",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-6-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Inflyatsiya nima?",
+    "image": null,
+    "options": {
+      "A": "Narxlarning umumiy pasayishi",
+      "B": "Pul birligi nomining o'zgarishi",
+      "C": "Ish haqining kamayishi",
+      "D": "Narxlarning umumiy darajasi uzoq vaqt davomida oshib borishi"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Narxlarning umumiy darajasi uzoq vaqt davomida oshib borishi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-7-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Quyidagilardan qaysi biri pulning vazifasi hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Soliq turi",
+      "B": "Mulk shakli",
+      "C": "Qiymat o'lchovi",
+      "D": "Ishlab chiqarish omili"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Qiymat o'lchovi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-8-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Yalpi ichki mahsulot (YaIM) nima?",
+    "image": null,
+    "options": {
+      "A": "Aholining jami jamg'armasi",
+      "B": "Davlat byudjetining hajmi",
+      "C": "Mamlakat hududida bir yilda ishlab chiqarilgan barcha yakuniy tovar va xizmatlarning bozor qiymati",
+      "D": "Mamlakat eksportining hajmi"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Mamlakat hududida bir yilda ishlab chiqarilgan barcha yakuniy tovar va xizmatlarning bozor qiymati",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-9-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Soliq nima?",
+    "image": null,
+    "options": {
+      "A": "Davlat byudjetiga to'lanadigan majburiy to'lov",
+      "B": "Bank krediti uchun foiz",
+      "C": "Qonunbuzarlik uchun jarima",
+      "D": "Ixtiyoriy xayriya mablag'i"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Davlat byudjetiga to'lanadigan majburiy to'lov",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-10-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Davlat byudjeti daromadlarining asosiy manbai qaysi?",
+    "image": null,
+    "options": {
+      "A": "Soliqlar",
+      "B": "Faqat mol-mulkni sotish",
+      "C": "Faqat xayriyalar",
+      "D": "Faqat jarimalar"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Soliqlar",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-11-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Kredit nima?",
+    "image": null,
+    "options": {
+      "A": "Qaytarish sharti bilan, foiz to'lab foydalanish uchun beriladigan pul",
+      "B": "Majburiy soliq",
+      "C": "Tekin beriladigan pul",
+      "D": "Jarima to'lovi"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Qaytarish sharti bilan, foiz to'lab foydalanish uchun beriladigan pul",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-12-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Tijorat banklarining asosiy vazifalaridan biri qaysi?",
+    "image": null,
+    "options": {
+      "A": "Mahsulot ishlab chiqarish",
+      "B": "Faqat soliq yig'ish",
+      "C": "Omonatlarni qabul qilish va kreditlar berish",
+      "D": "Qonunlar qabul qilish"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Omonatlarni qabul qilish va kreditlar berish",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-13-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Monopoliya nima?",
+    "image": null,
+    "options": {
+      "A": "Faqat xaridorlarning mavjudligi",
+      "B": "Ko'plab sotuvchilarning raqobati",
+      "C": "Bozorda bitta sotuvchining hukmronlik qilishi",
+      "D": "Davlat chegarasining yopilishi"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Bozorda bitta sotuvchining hukmronlik qilishi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-14-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Raqobat nima?",
+    "image": null,
+    "options": {
+      "A": "Bitta ishlab chiqaruvchining mavjudligi",
+      "B": "Narxlarning qat'iy belgilab qo'yilishi",
+      "C": "Bozor ishtirokchilarining yaxshiroq sharoit uchun kurashi",
+      "D": "Ishlab chiqarishning to'xtatilishi"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Bozor ishtirokchilarining yaxshiroq sharoit uchun kurashi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-15-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Mehnat unumdorligi oshsa nima yuz beradi?",
+    "image": null,
+    "options": {
+      "A": "Ish vaqti doimo uzayadi",
+      "B": "Mahsulot sifati doimo pasayadi",
+      "C": "Bir vaqt birligida ko'proq mahsulot ishlab chiqariladi",
+      "D": "Ishlab chiqarilgan mahsulot kamayadi"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Bir vaqt birligida ko'proq mahsulot ishlab chiqariladi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-16-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Foyda nima?",
+    "image": null,
+    "options": {
+      "A": "Daromaddan xarajatlar ayirilgandan keyin qolgan qism",
+      "B": "Faqat xarajatlar yig'indisi",
+      "C": "Xodimlarning ish haqi",
+      "D": "Davlatga to'lanadigan soliq"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Daromaddan xarajatlar ayirilgandan keyin qolgan qism",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-17-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Quyidagilardan qaysi biri doimiy xarajatga misol bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Xomashyo xarajati",
+      "B": "Mahsulotni o'rash materiali",
+      "C": "Bino ijara haqi",
+      "D": "Ishlab chiqarilgan mahsulotga bog'liq ishbay haq"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Bino ijara haqi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-18-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Tannarx nima?",
+    "image": null,
+    "options": {
+      "A": "Mahsulotning sotish narxi",
+      "B": "Davlatga to'langan soliq",
+      "C": "Mahsulotni ishlab chiqarish va sotishga sarflangan xarajatlar yig'indisi",
+      "D": "Olingan foyda miqdori"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Mahsulotni ishlab chiqarish va sotishga sarflangan xarajatlar yig'indisi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-19-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Aksiya nima?",
+    "image": null,
+    "options": {
+      "A": "Pul birligining nomi",
+      "B": "Aksiyadorlik jamiyati kapitalidagi ulushga egalikni tasdiqlovchi qimmatli qog'oz",
+      "C": "Soliq to'lovi kvitansiyasi",
+      "D": "Bank krediti shartnomasi"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Aksiyadorlik jamiyati kapitalidagi ulushga egalikni tasdiqlovchi qimmatli qog'oz",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-20-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Eksport nima?",
+    "image": null,
+    "options": {
+      "A": "Mamlakatdan tashqariga tovar va xizmatlar sotish",
+      "B": "Faqat ichki savdo",
+      "C": "Soliq to'lash",
+      "D": "Chet eldan tovar olib kirish"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Mamlakatdan tashqariga tovar va xizmatlar sotish",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-21-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Import nima?",
+    "image": null,
+    "options": {
+      "A": "Faqat ichki ishlab chiqarish",
+      "B": "Chet eldan tovar va xizmatlar olib kirish",
+      "C": "Mamlakatdan tashqariga tovar sotish",
+      "D": "Davlat byudjetini shakllantirish"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Chet eldan tovar va xizmatlar olib kirish",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-22-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Quyidagilardan qaysi biri iste'molchining huquqi hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Sifatsiz tovar uchun ham to'lash majburiyati",
+      "B": "Mahsulot haqida ma'lumotsiz sotib olish",
+      "C": "Xavfsiz va sifatli mahsulot olish huquqi",
+      "D": "Sotuvchining narxini belgilash huquqi"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Xavfsiz va sifatli mahsulot olish huquqi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-23-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Ish haqi nima?",
+    "image": null,
+    "options": {
+      "A": "Korxonaning sof foydasi",
+      "B": "Bajarilgan mehnat uchun xodimga to'lanadigan haq",
+      "C": "Davlatga to'lanadigan soliq",
+      "D": "Bankdan olingan kredit"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Bajarilgan mehnat uchun xodimga to'lanadigan haq",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-24-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Ishsizlik nima?",
+    "image": null,
+    "options": {
+      "A": "Mehnat ta'tilida bo'lish",
+      "B": "Kasallik sababli ishga chiqmaslik",
+      "C": "Pensiya yoshidagi odamlarning dam olishi",
+      "D": "Mehnatga layoqatli va ish qidirayotgan, lekin ish topa olmayotgan holat"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Mehnatga layoqatli va ish qidirayotgan, lekin ish topa olmayotgan holat",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-25-s5",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Byudjet taqchilligi (defitsiti) nima?",
+    "image": null,
+    "options": {
+      "A": "Daromad va xarajatning teng bo'lishi",
+      "B": "Soliqlarning to'liq bekor qilinishi",
+      "C": "Davlat xarajatlarining daromadlaridan ortiq bo'lishi",
+      "D": "Daromadlarning xarajatlardan ortiq bo'lishi"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Davlat xarajatlarining daromadlaridan ortiq bo'lishi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-26-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Quyidagilardan qaysi biri mulk shakli hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Soliq stavkasi",
+      "B": "Inflyatsiya",
+      "C": "Xususiy mulk",
+      "D": "Narx"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Xususiy mulk",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-27-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Jamg'arma nima?",
+    "image": null,
+    "options": {
+      "A": "Olingan qarz",
+      "B": "Daromadning barcha sarflangan qismi",
+      "C": "Davlatga to'langan soliq",
+      "D": "Daromadning iste'mol qilinmasdan saqlab qo'yilgan qismi"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Daromadning iste'mol qilinmasdan saqlab qo'yilgan qismi",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-28-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Bank omonatchiga to'laydigan haq nima deyiladi?",
+    "image": null,
+    "options": {
+      "A": "Soliq",
+      "B": "Kredit asosiy qarzi",
+      "C": "Omonat foizi",
+      "D": "Jarima"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Omonat foizi",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-29-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Valyuta kursi nima?",
+    "image": null,
+    "options": {
+      "A": "Kredit foizi",
+      "B": "Ish haqi darajasi",
+      "C": "Soliq stavkasi",
+      "D": "Bir mamlakat pulining boshqa mamlakat pul birligidagi narxi"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Bir mamlakat pulining boshqa mamlakat pul birligidagi narxi",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-30-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "O'zbekiston Respublikasining milliy valyutasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Evro",
+      "B": "Rubl",
+      "C": "So'm",
+      "D": "Dollar"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — So'm",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-31-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Muqobil xarajat (imkoniyat narxi) nima?",
+    "image": null,
+    "options": {
+      "A": "Tanlov qilinganda voz kechilgan eng yaxshi muqobilning qiymati",
+      "B": "Davlatga to'langan soliq",
+      "C": "Olingan foyda miqdori",
+      "D": "Mahsulotning sotish narxi"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Tanlov qilinganda voz kechilgan eng yaxshi muqobilning qiymati",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-32-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Natural xo'jalikning asosiy belgisi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Barcha hisob-kitob bank orqali bo'ladi",
+      "B": "Mahsulot butunlay eksport qilinadi",
+      "C": "Mahsulot sotish uchun emas, o'z ehtiyoji uchun ishlab chiqariladi",
+      "D": "Mahsulot faqat bozor uchun ishlab chiqariladi"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Mahsulot sotish uchun emas, o'z ehtiyoji uchun ishlab chiqariladi",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-33-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Bozor iqtisodiyotida narx asosan qanday shakllanadi?",
+    "image": null,
+    "options": {
+      "A": "Tasodifiy tarzda",
+      "B": "Talab va taklifning o'zaro ta'siri orqali",
+      "C": "Faqat davlat tomonidan belgilab qo'yiladi",
+      "D": "Faqat sotuvchining xohishi bilan"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Talab va taklifning o'zaro ta'siri orqali",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-34-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Quyidagilardan qaysi biri bevosita soliqqa misol bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Aksiz solig'i",
+      "B": "Bojxona boji",
+      "C": "Jismoniy shaxslarning daromad solig'i",
+      "D": "Qo'shilgan qiymat solig'i (QQS)"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Jismoniy shaxslarning daromad solig'i",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-35-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Quyidagilardan qaysi biri bilvosita soliqqa misol bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Mol-mulk solig'i",
+      "B": "Daromad solig'i",
+      "C": "Qo'shilgan qiymat solig'i (QQS)",
+      "D": "Yer solig'i"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Qo'shilgan qiymat solig'i (QQS)",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-36-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Tovar nima?",
+    "image": null,
+    "options": {
+      "A": "Faqat davlat mulki",
+      "B": "Sotish uchun ishlab chiqarilgan foydali mehnat mahsuli",
+      "C": "Faqat qimmatbaho metall",
+      "D": "Faqat banknota"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Sotish uchun ishlab chiqarilgan foydali mehnat mahsuli",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-37-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Aholi daromadlarining asosiy manbalari qaysilar?",
+    "image": null,
+    "options": {
+      "A": "Ish haqi, tadbirkorlik daromadi va mulkdan olinadigan daromad",
+      "B": "Faqat lotereya yutug'i",
+      "C": "Faqat sovg'alar",
+      "D": "Faqat olingan qarzlar"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Ish haqi, tadbirkorlik daromadi va mulkdan olinadigan daromad",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-38-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Shaxsiy byudjetni rejalashtirishning to'g'ri usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Doimo qarz olib yashash",
+      "B": "Daromadni yashirish",
+      "C": "Barcha pulni darhol sarflash",
+      "D": "Daromad va xarajatlarni oldindan hisoblab, jamg'arma ham ko'zda tutish"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Daromad va xarajatlarni oldindan hisoblab, jamg'arma ham ko'zda tutish",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-39-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Qimmatli qog'ozlar bozorida nima oldi-sotdi qilinadi?",
+    "image": null,
+    "options": {
+      "A": "Aksiya va obligatsiyalar",
+      "B": "Yer uchastkalari faqat",
+      "C": "Meva va sabzavotlar",
+      "D": "Ish kuchi"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Aksiya va obligatsiyalar",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-40-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Obligatsiya nima?",
+    "image": null,
+    "options": {
+      "A": "Bank plastik kartasi",
+      "B": "Soliq to'lovi kvitansiyasi",
+      "C": "Chiqaruvchining qarz majburiyatini tasdiqlovchi qimmatli qog'oz",
+      "D": "Korxona sotib olinganini bildiruvchi hujjat"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Chiqaruvchining qarz majburiyatini tasdiqlovchi qimmatli qog'oz",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-41-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Iqtisodiy o'sish nima?",
+    "image": null,
+    "options": {
+      "A": "YaIM hajmining uzoq muddat davomida ortib borishi",
+      "B": "Narxlarning oshishi",
+      "C": "Aholi sonining kamayishi",
+      "D": "Ishsizlikning ortishi"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — YaIM hajmining uzoq muddat davomida ortib borishi",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-42-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Pul massasi iqtisodiy o'sishdan haddan tashqari tez ko'paysa, qanday holat yuzaga keladi?",
+    "image": null,
+    "options": {
+      "A": "Foiz stavkasining nolga tushishi",
+      "B": "Inflyatsiya",
+      "C": "Ishlab chiqarishning to'xtashi",
+      "D": "Narxlarning pasayishi"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Inflyatsiya",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-43-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Sug'urtaning asosiy vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Kredit berish",
+      "B": "Kutilmagan zararlardan moliyaviy himoya qilish",
+      "C": "Lotereya o'tkazish",
+      "D": "Soliq yig'ish"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Kutilmagan zararlardan moliyaviy himoya qilish",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-44-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Milliy valyutani emissiya qilish vakolati kimga tegishli?",
+    "image": null,
+    "options": {
+      "A": "Savdo-sanoat palatasiga",
+      "B": "Tijorat bankiga",
+      "C": "Soliq qo'mitasiga",
+      "D": "Markaziy bankka"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Markaziy bankka",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-45-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Mehnat bozorida nima oldi-sotdi qilinadi?",
+    "image": null,
+    "options": {
+      "A": "Qimmatli qog'ozlar",
+      "B": "Ko'chmas mulk",
+      "C": "Ish kuchi (mehnat xizmatlari)",
+      "D": "Chet el valyutasi"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Ish kuchi (mehnat xizmatlari)",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-46-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Quyidagilardan qaysi biri xizmat ko'rsatish sohasiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Ko'mir qazib olish",
+      "B": "G'isht ishlab chiqarish",
+      "C": "Ta'lim va sog'liqni saqlash",
+      "D": "Dehqonchilik"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Ta'lim va sog'liqni saqlash",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-47-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Iqtisodiy samaradorlik nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Kam xarajat bilan ko'p natija olishni",
+      "B": "Xarajatlarni oshirishni",
+      "C": "Faqat narxni oshirishni",
+      "D": "Natijani kamaytirishni"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Kam xarajat bilan ko'p natija olishni",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-48-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Bank kartasi orqali to'lov qanday hisob-kitob turiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Soliq to'lovi",
+      "B": "Naqd hisob-kitob",
+      "C": "Naqdsiz hisob-kitob",
+      "D": "Barter"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Naqdsiz hisob-kitob",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-49-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Barter nima?",
+    "image": null,
+    "options": {
+      "A": "Tovarning tovarga to'g'ridan-to'g'ri ayirboshlanishi",
+      "B": "Kredit olish",
+      "C": "Pul bilan sotib olish",
+      "D": "Soliq to'lash"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Tovarning tovarga to'g'ridan-to'g'ri ayirboshlanishi",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "iqt-50-s6",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Iqtisodiy bilim asoslari",
+    "question": "Tadbirkor kim?",
+    "image": null,
+    "options": {
+      "A": "Foyda olish maqsadida tavakkal qilib, mustaqil faoliyat yurituvchi shaxs",
+      "B": "Faqat pensioner",
+      "C": "Faqat davlat xizmatchisi",
+      "D": "Faqat yollanma ishchi"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Foyda olish maqsadida tavakkal qilib, mustaqil faoliyat yurituvchi shaxs",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-1-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Tadbirkorlik nima?",
+    "image": null,
+    "options": {
+      "A": "Faqat davlat xizmati",
+      "B": "Ixtiyoriy xayriya faoliyati",
+      "C": "Foyda olishga qaratilgan, tavakkalchilikka asoslangan mustaqil faoliyat",
+      "D": "Faqat yollanma ish"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Foyda olishga qaratilgan, tavakkalchilikka asoslangan mustaqil faoliyat",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-2-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Biznes-reja nima?",
+    "image": null,
+    "options": {
+      "A": "G'oyani amalga oshirish bo'yicha rejalashtirilgan va asoslangan hujjat",
+      "B": "Bank hisobraqami",
+      "C": "Mehnat shartnomasi",
+      "D": "Soliq deklaratsiyasi"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — G'oyani amalga oshirish bo'yicha rejalashtirilgan va asoslangan hujjat",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-3-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Biznes-rejaga odatda nimalar kiradi?",
+    "image": null,
+    "options": {
+      "A": "Bozor tahlili, marketing rejasi va moliyaviy hisob-kitoblar",
+      "B": "Faqat xodimlar ro'yxati",
+      "C": "Faqat reklama matni",
+      "D": "Faqat narx ro'yxati"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Bozor tahlili, marketing rejasi va moliyaviy hisob-kitoblar",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-4-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Xarajatlar xarakteriga ko'ra qanday turlarga bo'linadi?",
+    "image": null,
+    "options": {
+      "A": "Doimiy va o'zgaruvchi xarajatlarga",
+      "B": "Faqat soliq xarajatlariga",
+      "C": "Faqat doimiy xarajatlarga",
+      "D": "Foyda va zararga"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Doimiy va o'zgaruvchi xarajatlarga",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-5-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Foyda qaysi formula bilan topiladi?",
+    "image": null,
+    "options": {
+      "A": "Foyda = Daromad + Xarajat",
+      "B": "Foyda = Daromad − Xarajat",
+      "C": "Foyda = Daromad × Xarajat",
+      "D": "Foyda = Xarajat − Daromad"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Foyda = Daromad − Xarajat",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-6-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Rentabellik nimani ko'rsatadi?",
+    "image": null,
+    "options": {
+      "A": "Kredit muddatini",
+      "B": "Foydaning xarajatlarga (yoki daromadga) nisbatini",
+      "C": "Soliq stavkasini",
+      "D": "Mahsulot narxini"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Foydaning xarajatlarga (yoki daromadga) nisbatini",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-7-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Marketing nima?",
+    "image": null,
+    "options": {
+      "A": "Faqat soliq hisoblash",
+      "B": "Faqat ishlab chiqarish jarayoni",
+      "C": "Bozorni o'rganish, mahsulotni ilgari surish va sotishga qaratilgan faoliyat",
+      "D": "Faqat buxgalteriya hisobi"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Bozorni o'rganish, mahsulotni ilgari surish va sotishga qaratilgan faoliyat",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-8-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Marketing aralashmasining 4P tarkibiga nimalar kiradi?",
+    "image": null,
+    "options": {
+      "A": "Pul, ish, soliq va foyda",
+      "B": "Mahsulot, narx, tarqatish (joy) va ilgari surish",
+      "C": "Reja, hisobot, jarima va foyda",
+      "D": "Kredit, bank, soliq va sug'urta"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Mahsulot, narx, tarqatish (joy) va ilgari surish",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-9-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Bozor segmentatsiyasi nima?",
+    "image": null,
+    "options": {
+      "A": "Mahsulot narxini oshirish",
+      "B": "Soliq to'lash tartibi",
+      "C": "Yangi do'kon ochish",
+      "D": "Xaridorlarni umumiy xususiyatlariga ko'ra guruhlarga ajratish"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Xaridorlarni umumiy xususiyatlariga ko'ra guruhlarga ajratish",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-10-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Reklamaning asosiy maqsadi nima?",
+    "image": null,
+    "options": {
+      "A": "Mahsulotni yashirish",
+      "B": "Xodimlarni yollash",
+      "C": "Soliqni kamaytirish",
+      "D": "Mahsulot haqida ma'lumot berib, xaridorlarni jalb etish"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Mahsulot haqida ma'lumot berib, xaridorlarni jalb etish",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-11-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Quyidagilardan qaysi biri tadbirkorlikning tashkiliy-huquqiy shakli hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Mas'uliyati cheklangan jamiyat (MChJ)",
+      "B": "Soliq stavkasi",
+      "C": "Byudjet taqchilligi",
+      "D": "Valyuta kursi"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Mas'uliyati cheklangan jamiyat (MChJ)",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-12-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "MChJ qisqartmasi nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Moliyaviy chegaralangan jamg'arma",
+      "B": "Mas'uliyati cheklangan jamiyat",
+      "C": "Mahalliy chakana jamoa",
+      "D": "Mulki cheklangan jamoa"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Mas'uliyati cheklangan jamiyat",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-13-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Quyidagilardan qaysi biri tadbirkor uchun zarur fazilat hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Dangasalik",
+      "B": "Qo'rqoqlik",
+      "C": "Tashabbuskorlik, mas'uliyat va hisob-kitob bilan tavakkal qilishga tayyorlik",
+      "D": "Befarqlik"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Tashabbuskorlik, mas'uliyat va hisob-kitob bilan tavakkal qilishga tayyorlik",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-14-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Mijozlar bilan munosabatda tadbirkor nimaga amal qilishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Aldov",
+      "B": "Qo'pollik",
+      "C": "E'tiborsizlik",
+      "D": "Hurmat, ehtiyojni tinglash va sifatli xizmat ko'rsatish"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Hurmat, ehtiyojni tinglash va sifatli xizmat ko'rsatish",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-15-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Tavakkal (risk) nima?",
+    "image": null,
+    "options": {
+      "A": "Kafolatlangan foyda",
+      "B": "Natija noaniq bo'lgan sharoitda qaror qabul qilish xavfi",
+      "C": "Xarajatsiz faoliyat",
+      "D": "Soliq turi"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Natija noaniq bo'lgan sharoitda qaror qabul qilish xavfi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-16-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Startap nima?",
+    "image": null,
+    "options": {
+      "A": "Davlat idorasi",
+      "B": "Yangi innovatsion g'oya asosida tashkil etilgan yangi biznes",
+      "C": "Uzoq yillik eski korxona",
+      "D": "Soliq turi"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Yangi innovatsion g'oya asosida tashkil etilgan yangi biznes",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-17-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Tushum (daromad) nima?",
+    "image": null,
+    "options": {
+      "A": "Sof foyda",
+      "B": "Davlatga to'langan soliq",
+      "C": "Xarajatlar yig'indisi",
+      "D": "Mahsulot yoki xizmat sotishdan tushgan pul"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Mahsulot yoki xizmat sotishdan tushgan pul",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-18-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Kichik tadbirkorlik iqtisodiyotda qanday rol o'ynaydi?",
+    "image": null,
+    "options": {
+      "A": "Faqat zarar keltiradi",
+      "B": "Yangi ish o'rinlari yaratadi va iste'mol bozorini mahsulot bilan to'ldiradi",
+      "C": "Ishsizlikni oshiradi",
+      "D": "Importni to'xtatadi"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Yangi ish o'rinlari yaratadi va iste'mol bozorini mahsulot bilan to'ldiradi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-19-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Narx belgilashda nimalar hisobga olinadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat xodimlar soni",
+      "B": "Faqat sotuvchining kayfiyati",
+      "C": "Faqat tasodif",
+      "D": "Tannarx, talab va raqobatchilar narxi"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Tannarx, talab va raqobatchilar narxi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-20-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Biznesni moliyalashtirish manbalari qaysilar?",
+    "image": null,
+    "options": {
+      "A": "Faqat meros",
+      "B": "Shaxsiy mablag', bank krediti va investorlar mablag'i",
+      "C": "Faqat lotereya yutug'i",
+      "D": "Faqat jarimalar"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Shaxsiy mablag', bank krediti va investorlar mablag'i",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-21-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Buxgalteriya hisobi nima?",
+    "image": null,
+    "options": {
+      "A": "Xodim yollash tartibi",
+      "B": "Reklama turi",
+      "C": "Mahsulot sotish usuli",
+      "D": "Xo'jalik operatsiyalarini hisobga olish va hujjatlashtirish tizimi"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Xo'jalik operatsiyalarini hisobga olish va hujjatlashtirish tizimi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-22-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Mehnat shartnomasi kimlar o'rtasida tuziladi?",
+    "image": null,
+    "options": {
+      "A": "Bank va davlat o'rtasida",
+      "B": "Ikki xaridor o'rtasida",
+      "C": "Xodim va ish beruvchi o'rtasida",
+      "D": "Xaridor va sotuvchi o'rtasida"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Xodim va ish beruvchi o'rtasida",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-23-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Raqobatbardoshlik nima?",
+    "image": null,
+    "options": {
+      "A": "Faqat mahsulotning arzonligi",
+      "B": "Faqat mahsulotning qimmatligi",
+      "C": "Soliqning kamligi",
+      "D": "Mahsulot yoki korxonaning bozorda raqobatchilardan ustunligi"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Mahsulot yoki korxonaning bozorda raqobatchilardan ustunligi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-24-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Brend nima?",
+    "image": null,
+    "options": {
+      "A": "Soliq turi",
+      "B": "Mahsulotning nomi, belgisi va obro'sini ifodalovchi tanilgan belgi",
+      "C": "Mahsulot tannarxi",
+      "D": "Kredit shartnomasi"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Mahsulotning nomi, belgisi va obro'sini ifodalovchi tanilgan belgi",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-25-s5",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Franshiza nima?",
+    "image": null,
+    "options": {
+      "A": "Mashhur brend nomi va biznes modelidan foydalanish huquqini berish",
+      "B": "Soliq imtiyozi",
+      "C": "Bank krediti turi",
+      "D": "Sug'urta polisi"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Mashhur brend nomi va biznes modelidan foydalanish huquqini berish",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-26-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "SWOT-tahlil nimani baholaydi?",
+    "image": null,
+    "options": {
+      "A": "Faqat xodimlar sonini",
+      "B": "Faqat soliqni",
+      "C": "Kuchli va zaif tomonlar, imkoniyatlar hamda tahdidlarni",
+      "D": "Faqat narxni"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Kuchli va zaif tomonlar, imkoniyatlar hamda tahdidlarni",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-27-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Quyidagilardan qaysi biri intellektual mulkka kiradi?",
+    "image": null,
+    "options": {
+      "A": "Ixtiro va savdo belgisi",
+      "B": "Yer uchastkasi",
+      "C": "Bino",
+      "D": "Naqd pul"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Ixtiro va savdo belgisi",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-28-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Soliq to'lash tadbirkor uchun nima hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Ixtiyoriy xayriya",
+      "B": "Qonuniy majburiyat",
+      "C": "Hech qachon majburiy emas",
+      "D": "Faqat katta korxonalar uchun majburiyat"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Qonuniy majburiyat",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-29-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Tushum 500 000 so'm, xarajat 380 000 so'm bo'lsa, foyda qancha?",
+    "image": null,
+    "options": {
+      "A": "880 000 so'm",
+      "B": "180 000 so'm",
+      "C": "100 000 so'm",
+      "D": "120 000 so'm"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — 120 000 so'm",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-30-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Xarajat 250 000 so'm, foyda 50 000 so'm bo'lsa, tushum qancha?",
+    "image": null,
+    "options": {
+      "A": "200 000 so'm",
+      "B": "300 000 so'm",
+      "C": "250 000 so'm",
+      "D": "50 000 so'm"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — 300 000 so'm",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-31-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Mahsulot tannarxi 8000 so'm, sotish narxi 10 000 so'm bo'lsa, bitta mahsulotdan foyda qancha?",
+    "image": null,
+    "options": {
+      "A": "8000 so'm",
+      "B": "2000 so'm",
+      "C": "1000 so'm",
+      "D": "18 000 so'm"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — 2000 so'm",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-32-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Xarajat 100 000 so'm, foyda 20 000 so'm bo'lsa, xarajatlarga nisbatan rentabellik necha foiz?",
+    "image": null,
+    "options": {
+      "A": "5 %",
+      "B": "20 %",
+      "C": "120 %",
+      "D": "50 %"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — 20 %",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-33-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Oylik doimiy xarajat 2 mln so'm, o'zgaruvchi xarajat 3 mln so'm bo'lsa, jami xarajat qancha?",
+    "image": null,
+    "options": {
+      "A": "1 mln so'm",
+      "B": "5 mln so'm",
+      "C": "2 mln so'm",
+      "D": "6 mln so'm"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — 5 mln so'm",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-34-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Zararsizlik nuqtasi nima?",
+    "image": null,
+    "options": {
+      "A": "Tushum nolga teng bo'lgan holat",
+      "B": "Faqat zarar ko'riladigan holat",
+      "C": "Foyda eng ko'p bo'ladigan holat",
+      "D": "Tushum xarajatlarga teng bo'ladigan holat"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Tushum xarajatlarga teng bo'ladigan holat",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-35-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Investor kim?",
+    "image": null,
+    "options": {
+      "A": "Soliq inspektori",
+      "B": "Foyda olish maqsadida biznesga mablag' kiritgan shaxs",
+      "C": "Oddiy xaridor",
+      "D": "Korxona xodimi"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Foyda olish maqsadida biznesga mablag' kiritgan shaxs",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-36-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Mijozlar fikrini o'rganishning keng tarqalgan usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Narxni oshirish",
+      "B": "Ma'lumotni yashirish",
+      "C": "So'rovnoma (anketa)",
+      "D": "Soliq to'lash"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — So'rovnoma (anketa)",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-37-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Biznes etikasi nima?",
+    "image": null,
+    "options": {
+      "A": "Foyda hisoblash formulasi",
+      "B": "Soliq turi",
+      "C": "Biznesda halollik va odob-axloq qoidalariga rioya etish",
+      "D": "Reklama shakli"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Biznesda halollik va odob-axloq qoidalariga rioya etish",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-38-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Mahsulotning hayotiy sikli bosqichlari qaysilar?",
+    "image": null,
+    "options": {
+      "A": "Soliq, kredit va foyda",
+      "B": "Bozorga kirish, o'sish, yetuklik va pasayish",
+      "C": "Reja, hisobot va jarima",
+      "D": "Faqat o'sish"
+    },
+    "answer": "B",
+    "explanation": "Asosiy bilim: to'g'ri javob — Bozorga kirish, o'sish, yetuklik va pasayish",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-39-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Elektron tijorat nima?",
+    "image": null,
+    "options": {
+      "A": "Faqat bozordagi chakana savdo",
+      "B": "Bank kreditini olish",
+      "C": "Tovarni tovarga almashtirish",
+      "D": "Internet orqali tovar va xizmatlar savdosi"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Internet orqali tovar va xizmatlar savdosi",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-40-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Tadbirkor biznesni yuritishda qanday hujjatlarni yuritadi?",
+    "image": null,
+    "options": {
+      "A": "Hech qanday hujjat yuritmaydi",
+      "B": "Faqat og'zaki kelishuvlarni",
+      "C": "Faqat reklama matnlarini",
+      "D": "Shartnomalar, hisobotlar va hisob hujjatlarini"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Shartnomalar, hisobotlar va hisob hujjatlarini",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-41-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Soliq hisobotlarini tadbirkor qachon topshirishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Hech qachon",
+      "B": "Faqat xohlagan paytda",
+      "C": "Belgilangan muddatlarda",
+      "D": "Faqat foyda ko'rsagina"
+    },
+    "answer": "C",
+    "explanation": "Asosiy bilim: to'g'ri javob — Belgilangan muddatlarda",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-42-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Xodimlarni rag'batlantirishning to'g'ri usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Mehnatiga munosib haq to'lash va mukofotlash",
+      "B": "Doimo jarima solish",
+      "C": "Haq to'lamaslik",
+      "D": "Sababsiz ishdan bo'shatish"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Mehnatiga munosib haq to'lash va mukofotlash",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-43-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Moliyaviy savodxonlik nima?",
+    "image": null,
+    "options": {
+      "A": "Shaxsiy va biznes mablag'larini oqilona boshqarish bilimi va ko'nikmasi",
+      "B": "Faqat pul sanash",
+      "C": "Faqat qarz olish",
+      "D": "Pulni faqat naqd saqlash"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Shaxsiy va biznes mablag'larini oqilona boshqarish bilimi va ko'nikmasi",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-44-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Mijozdan shikoyat kelganda tadbirkor nima qilishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Muammoni o'rganib, uni bartaraf etishi",
+      "B": "Mijozni haydab yuborishi",
+      "C": "E'tibor bermasligi",
+      "D": "Reklamani to'xtatishi"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Muammoni o'rganib, uni bartaraf etishi",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-45-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Muvaffaqiyatli biznes g'oyasi nimaga asoslanishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Bozor ehtiyojini qondirishga",
+      "B": "Faqat shaxsiy xohishga",
+      "C": "Faqat boshqalarni ko'r-ko'rona taqlid qilishga",
+      "D": "Faqat narxni oshirishga"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Bozor ehtiyojini qondirishga",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-46-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Hunarmandchilik tadbirkorligi nimaga asoslanadi?",
+    "image": null,
+    "options": {
+      "A": "Qo'l mehnati bilan buyum yasashga",
+      "B": "Bank xizmatlariga",
+      "C": "Faqat yirik savdo markazlariga",
+      "D": "Sug'urta xizmatlariga"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Qo'l mehnati bilan buyum yasashga",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-47-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Dehqon xo'jaligi qanday faoliyat bilan shug'ullanadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat qimmatli qog'ozlar savdosi bilan",
+      "B": "Faqat qurilish bilan",
+      "C": "Faqat bank xizmatlari bilan",
+      "D": "Qishloq xo'jaligi mahsulotlarini yetishtirish bilan"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Qishloq xo'jaligi mahsulotlarini yetishtirish bilan",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tad-48-s6",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Tadbirkorlik asoslari",
+    "question": "Savdo tadbirkorligi nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Tovarlarni sotib olib, qayta sotish faoliyatini",
+      "B": "Faqat xizmat ko'rsatishni",
+      "C": "Tovarni o'zi ishlab chiqarishni",
+      "D": "Faqat qazib olishni"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Tovarlarni sotib olib, qayta sotish faoliyatini",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-san-1-s5",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Rang haqida asoslar",
+    "question": "Qaysi ranglar asosiy (birlamchi) ranglar hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Yashil, qizil va binafsha",
+      "B": "Sariq, yashil va to'q sariq",
+      "C": "Oq, qora va kulrang",
+      "D": "Qizil, sariq va ko'k"
+    },
+    "answer": "D",
+    "explanation": "Asosiy bilim: to'g'ri javob — Qizil, sariq va ko'k",
+    "session": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-san-1-s6",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Janrlar",
+    "question": "Natyurmort janrida nima tasvirlanadi?",
+    "image": null,
+    "options": {
+      "A": "Jonsiz narsalar (meva, gul, idish va hokazo)",
+      "B": "Tarixiy jang voqeasi",
+      "C": "Odam qiyofasi",
+      "D": "Dengiz manzarasi"
+    },
+    "answer": "A",
+    "explanation": "Asosiy bilim: to'g'ri javob — Jonsiz narsalar (meva, gul, idish va hokazo)",
+    "session": 6,
+    "difficulty": "medium"
   }
 ];
