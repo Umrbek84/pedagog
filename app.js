@@ -688,9 +688,18 @@ function refreshSessionDropdown(subjectVal) {
         opt.selected = true;
       }
     } else {
-      opt.disabled = true;
-      opt.style.color = '#cbd5e1';
-      opt.textContent = `${num}-mashg'ulot${dateLabel} — 🔒 Reja bo'yicha`;
+      const needQ = is12 ? 40 : 25;
+      const haveQ = (window.QUESTIONS_DB || []).filter(q => q.subject === subjectVal && Number(q.session) === num).length;
+      if (haveQ >= needQ) {
+        opt.disabled = false;
+        opt.style.color = '#1e293b';
+        opt.textContent = `🔒 ${num}-mashg'ulot${dateLabel} — Savollar tayyor (kuni kelgach / Universal PIN)`;
+        if (String(prevVal) === String(num)) opt.selected = true;
+      } else {
+        opt.disabled = true;
+        opt.style.color = '#cbd5e1';
+        opt.textContent = `${num}-mashg'ulot${dateLabel} — 🔒 Reja bo'yicha`;
+      }
     }
     sessionSelect.appendChild(opt);
   }
