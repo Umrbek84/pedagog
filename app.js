@@ -1971,7 +1971,16 @@ function renderQuestion() {
   const imgTag = document.getElementById('questionImage');
   if (q.image) {
     imgTag.src = q.image;
-    imgTag.style.maxHeight = /vz_/.test(q.image) ? 'none' : '';
+    if (/vz_/.test(q.image)) {
+      imgTag.style.maxHeight = 'none';
+      imgTag.style.maxWidth = 'none';
+      imgTag.style.width = '';
+      imgTag.onload = function () { imgTag.style.width = Math.round(imgTag.naturalWidth * 0.85) + 'px'; };
+      imgBox.style.overflowX = 'auto';
+    } else {
+      imgTag.style.maxHeight = ''; imgTag.style.maxWidth = ''; imgTag.style.width = ''; imgTag.onload = null;
+      imgBox.style.overflowX = '';
+    }
     imgBox.style.display = 'block';
   } else {
     imgBox.style.display = 'none';
