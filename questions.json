@@ -31468,5 +31468,1157 @@
     "explanation": "Amir Temur 1336-yil 9-aprelda Kesh (Shahrisabz) yaqinidagi Xo'ja Ilg'or qishlog'ida tug'ilgan.",
     "session": 5,
     "difficulty": "medium"
+  },
+  {
+    "id": "bmba-ona-6-s5",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
+    "question": "Qaysi javobda so‘z qo‘llash bilan bo‘g‘liq xatolik mavjud?",
+    "image": null,
+    "options": {
+      "A": "O‘ziga tikilib turgan odamlardan ko‘zlarini olib qochdi.",
+      "B": "Mana, ne kuyga tushganimni ko‘ring, axir ne yozug‘im bor ediki, bu balolarga giriftor bo‘ldim.",
+      "C": "Salkam ikki yuz yoshga kirgan mana shu azim chinor niholining g‘adir-budur tanalarini siladi.",
+      "D": "Jimirlab oqayotgan daryoning yoqimli salqinidan ko‘ngillar yayraydi."
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Salkam ikki yuz yoshga kirgan mana shu azim chinor niholining g‘adir-budur tanalarini siladi.",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-ona-9-s6",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
+    "question": "Gaplardagi ot turkumiga mansub so‘zlar haqidagi to‘g‘ri hukmni aniqlang. Mening ishim − yozish, tanqidchilarning vazifasi esa tanqid qilish. Tanqidchilar hamma vaqt yozuvchilarga yordam berishgan. Men romanlarim haqidagi tanqidchilarning fikrlaridan xafa bo‘lganim yo‘q.",
+    "image": null,
+    "options": {
+      "A": "Otlar shaxs, narsa va payt ma’nolarini ifodalab kelgan.",
+      "B": "Otlarga xos lug‘aviy va munosabat shakllari ishtirok etgan.",
+      "C": "Parchada tub va yasama shaxs otlari ishtirok etgan.",
+      "D": "Parchada atoqli va turdosh shaxs otlari ishtirok etgan."
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Otlarga xos lug‘aviy va munosabat shakllari ishtirok etgan.",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-ona-14-s5",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
+    "question": "Aziz Nesinning \"Demokratiya shunqori\" hikoyasi mazmuniga mos to‘g‘ri javobni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Har qanday davrda matbuot jamoatchilikni chalg‘itish vositasiga aylanishi hajv qilingan.",
+      "B": "Bo‘rttirilgan tasvirlar orqali matbuotning mantiqsiz faoliyati masxara qilingan.",
+      "C": "Demokratiya ba’zan qadriyatlar tahqirlanishiga sabab bo‘lishi ta’kidlangan.",
+      "D": "Qahramonning barcha xatti-harakatlari demokratik jamiyatga xos xususiyatlarni namoyon etadi."
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Bo‘rttirilgan tasvirlar orqali matbuotning mantiqsiz faoliyati masxara qilingan.",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-ona-15-s6",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
+    "question": "Jorj Oruellning \"Molxona\" qissasi mazmuniga MOS BO‘LMAGAN javobni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Totalitar tuzum xalqning ishonchini orsizlarcha suiiste’mol qilishi mumkinligi ta’kidlangan.",
+      "B": "Haq-huquqlarini bilmaydigan insonlarning kelajagi xavf ostida qolishi ifodalangan.",
+      "C": "Ikki avlod tafakkuridagi farq oqibatida yuzaga keladigan nizolar majoziy obrazlar vositasida tasvirlangan.",
+      "D": "Ilmsizlik insoniyatni tanazzulga yetaklovchi illat sifatida ko‘rsatilgan."
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Ikki avlod tafakkuridagi farq oqibatida yuzaga keladigan nizolar majoziy obrazlar vositasida tasvirlangan.",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-geo-1-s5",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
+    "question": "Mutaxassislar Nukus shahrining aholisini hudud bo‘yicha joylashuvini, infratuzilmasini, sanoat korxonalarining joylashuvini o‘rgandilar. Tadqiqotlar geografiya fanining qaysi yo‘nalishi doirasida olib borilganligini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "etnogeografiya",
+      "B": "geomorfologiya",
+      "C": "geourbanistika",
+      "D": "landshaftshunoslik"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: geourbanistika",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-geo-4-s6",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
+    "question": "Sahroning o‘rtasida gidrogeologlar 150 m chuqurlikgacha yerni burg‘ilagandan so‘ng yer ustiga chuchuk va muzday suv fontan bo‘lib otilib oqa boshladi. Tadqiqotlar natijasida otilib chiqayotgan bu suvni tarkibida tuz va kimyoviy elementlar (Ca, Na, Cl) me’yoridan ortiq emasligi va kundalik iste’molga yaroqliligi aniqlandi. Topilgan suv manbayi yer osti suvining qaysi turiga mansub ekanligini belgilang.",
+    "image": null,
+    "options": {
+      "A": "artezian suv",
+      "B": "termal suv",
+      "C": "mineral suv",
+      "D": "grunt suvi"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: artezian suv",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-geo-6-s5",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
+    "question": "Shimoliy Amerika va Yevropa iqlimiga ta’sir qilib, shimol tomondagi muz va aysberglarning erishiga hamda Angliya qirg‘oqlarida tumanli kunlar ko‘payishiga sabab bo‘ladigan okean oqimini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Passat",
+      "B": "Kurosio",
+      "C": "Musson",
+      "D": "Golfstrim"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Golfstrim",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-geo-7-s6",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
+    "question": "Sahroyi Kabir cho‘lida izlanishlar olib borgan geologlar bir sutka davomida u yerning tabiiy sharoitida kuzatishgan o‘zgarishni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "kunduzi havo juda quruq, kechasi esa juda nam bo‘lishi",
+      "B": "kunduzi harorat juda yuqori bo‘lishi, kechasi keskin pasayib ketishi",
+      "C": "haroratning tebranishi kecha va kunduzda ham deyarli farq qilmasligi",
+      "D": "kechasi hamsin shamoli, kunduzi samum shamoli kuchli esishi"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: kunduzi harorat juda yuqori bo‘lishi, kechasi keskin pasayib ketishi",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-geo-11-s5",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
+    "question": "O‘rta Osiyo hududida paleogen davrida yuz bergan geologik jarayonni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "eng yosh tog‘lar hosil bo‘lgan",
+      "B": "dengiz chekinib quruqlikka aylangan",
+      "C": "tog‘lar qayta ko‘tarilgan",
+      "D": "tog‘lar yemirilib pasayib qolgan"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: tog‘lar yemirilib pasayib qolgan",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-geo-12-s6",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
+    "question": "Tyanshan tog‘lari qaysi erada qaytadan ko‘tarilib yosharganligini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "paleozoy erasining 1-yarmi",
+      "B": "paleozoy erasining 2-yarmi",
+      "C": "mezozoy",
+      "D": "kaynozoy"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: kaynozoy",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-geo-13-s5",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
+    "question": "Aydarko‘l ko‘lining shimoliy qirg‘og‘idan janubiy qirg‘og‘iga kesib o‘tgan turistlar qaysi tabiiy geografik okrug hududiga kelib qolganini toping.",
+    "image": null,
+    "options": {
+      "A": "O‘rta Zarafshon",
+      "B": "Quyi Zarafshon",
+      "C": "Mirzacho‘l",
+      "D": "Qizilqum"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Mirzacho‘l",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-geo-14-s6",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
+    "question": "“Iqlimi kontinental, qishi davomli va sovuq, yozi nisbatan quruq va issiq bo‘ladi. O‘rtacha yillik yog‘in miqdori 80–100 mm ga teng. Hududida zovur suvlarining oqizish tufayli bir necha ko‘llar vujudga kelgan. Yerosti suvlari yuza (1,0–2,5 m) joylashgan bo‘lib ularning suvi sho‘r. Hududida eng keng tarqalgan tuproq − o‘tloq-voha tuprog‘idir. Bu tuproq alluvial yotqiziqlar ustida vujudga kelgan bo‘lib, chirindi miqdori 2 foiz atrofida. Hududida to‘qay o‘simliklari keng tarqalgan”. Matnda tasvirlangan tabiat sharoiti qaysi tabiiy geografik okrugga oid ekanligini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "O‘rta Zarafshon",
+      "B": "Qizilqum",
+      "C": "Mirzacho‘l",
+      "D": "Quyi Amudaryo"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Quyi Amudaryo",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-geo-16-s5",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
+    "question": "Bir xil mahsulot ishlab chiqaradigan yoki bir xil xizmat turini ko‘rsatadigan korxonaning tashkiliy shaklini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "majmua",
+      "B": "kombinat",
+      "C": "kooperativlashuv",
+      "D": "ixtisoslashuv"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: ixtisoslashuv",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-geo-18-s6",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
+    "question": "Dehqonchilikda ko‘p qo‘l mehnati talab qiluvchi ekinni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "sholi",
+      "B": "makkajo‘xori",
+      "C": "bug‘doy",
+      "D": "arpa"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: sholi",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-geo-19-s5",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
+    "question": "Hozirgi kunda qishloq xo‘jaligida mehnat unumdorligining yuqoriligi sabab mamlakat asosiy oziq-ovqat mahsulotlariga bo‘lgan ehtiyojini o‘z resurslari hisobiga qondirmoqda. Jami ekin maydonlarining asosiy qismi donli ekinlar bilan band. Shuningdek, kartoshka, sabzavot, meva, poliz ekinlari, uzum, tamakining yalpi hosili bilan jahon miqyosida ajralib turadi. Matndagi iqtisodiyot tavsifi qaysi mamlakatga oid ekanligini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Braziliya",
+      "B": "Hindiston",
+      "C": "Xitoy",
+      "D": "AQSh"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Xitoy",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-geo-22-s6",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
+    "question": "Yer yuzasidagi barcha sug‘oriladigan yerlarning 3/4 qismi qaysi qit’a mamlakatlarining hissasiga to‘g‘ri kelishini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Avstraliya",
+      "B": "Afrika",
+      "C": "Shimoliy Amerika",
+      "D": "Osiyo"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Osiyo",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-geo-23-s5",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
+    "question": "Subregion seysmik faol mintaqada joylashganligi sabab hududida harakatdagi vulqonlar bor va zilzilalar bo‘lib turadi. Yozi issiq, birmuncha quruq, qishi esa iliq va yog‘inli. Ayrim hududlarda suv tanqisligi mavjud. Matndagi ma’lumotlar qaysi subregionga oid ekanligini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Janubiy Yevropa",
+      "B": "O‘rta Yevropa",
+      "C": "Janubiy Osiyo",
+      "D": "Sharqiy Osiyo"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Janubiy Yevropa",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-geo-25-s6",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
+    "question": "Geoekologiyaga oid to‘g‘ri ma’lumotni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Cho‘llashish jarayonining asosiy sabablaridan biri chorva-mollarining tartibsiz boqilishidir.",
+      "B": "O‘zbekistonda ifloslangan suvlarning eng katta qismi sanoat tarmog‘ining hissasiga to‘g‘ri keladi.",
+      "C": "Agroiqlimiy resurslar tabiiy resurslarning tiklanmaydigan guruhiga mansub.",
+      "D": "Biror daraxtzorning kesilishi oqibatida shu hududda yerosti suvlari sathining ko‘tarilishi kuzatiladi."
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Cho‘llashish jarayonining asosiy sabablaridan biri chorva-mollarining tartibsiz boqilishidir.",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-geo-26-s5",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
+    "question": "Tabiiy ko‘payish ko‘rsatkichi bo‘yicha Markaziy Osiyoda oxirgi o‘rinda turadigan davlatni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Turkmaniston",
+      "B": "O‘zbekiston",
+      "C": "Tojikiston",
+      "D": "Qirg‘iziston"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Turkmaniston",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-tar-1-s5",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
+    "question": "Nomuvofiq berilgan javobni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "hukmdor Salavk − Suriya davlati",
+      "B": "hukmdor Sargon I − Shumer-Akkad davlati",
+      "C": "hukmdor Diodot − Xett podsholigi",
+      "D": "hukmdor Ashoka − Maurya davlati"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: hukmdor Diodot − Xett podsholigi",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-tar-10-s6",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
+    "question": "O‘rta Osiyo davlatlarining XIX asr tarixiga xos bo‘lgan ma’lumotni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Andijon qo‘zg‘olonining chor hukumati tomonidan bostirilishi",
+      "B": "Xivaning so‘nggi xonining taxtga o‘tirishi",
+      "C": "Markazi Qo‘qon shahri bo‘lgan Turkiston Muxtoriyatining e’lon qilinishi",
+      "D": "Buxoro amirligida so‘nggi amir hukmronligining boshlanishi"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Andijon qo‘zg‘olonining chor hukumati tomonidan bostirilishi",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-tar-12-s5",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
+    "question": "Bugungi kunda O‘zbekistonda nechta diniy konfessiya o‘zaro totuvlikda faoliyat ko‘rsatmoqda?",
+    "image": null,
+    "options": {
+      "A": "18 ta",
+      "B": "16 ta",
+      "C": "20 ta",
+      "D": "17 ta"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: 16 ta",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-tar-21-s6",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
+    "question": "O‘rtayer dengizi sohilida vujudga kelgan va finikiyaliklar savdo markazi bo‘lgan shaharni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Pantikapey",
+      "B": "Sidon",
+      "C": "Olviya",
+      "D": "Xersones"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Sidon",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-tar-24-s5",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
+    "question": "Movarounnahrdagi ichki ziddiyatlardan foydalanib, Xitoy imperatorining qo‘shinlari 751-yilda Turkistonga bostirib kiradi. Talas yaqinidagi jangda asir tushgan xitoylik jangchilar hunarmandchilikdan xabardor bo‘lib, o‘z hayotlarini saqlab qolish niyatida ular mahalliy hunarmandlarga qaysi mahsulotni tayyorlash sir-sinoatlarini o‘rgatishgan?",
+    "image": null,
+    "options": {
+      "A": "rangli shisha tayyorlashni",
+      "B": "kimxob va gilamlar to‘qishni",
+      "C": "sopol idishlar tayyorlashni",
+      "D": "qog‘oz ishlab chiqarishni"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: qog‘oz ishlab chiqarishni",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-tar-28-s6",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
+    "question": "O‘rta asrlarda arab uslubida bunyod etilgan me’morchilik inshootini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Avliyo Mark ibodatxonasi",
+      "B": "Laax monastiri",
+      "C": "Al-Hamro saroyi",
+      "D": "Parijdagi Bibi Maryam ibodatxonasi"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Al-Hamro saroyi",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-1-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Musiqiy tizimning to‘liq tovushqatori ...ta xilma-xil tovushqatorlarni o‘z ichiga olgan.",
+    "image": null,
+    "options": {
+      "A": "7 ta",
+      "B": "88 ta",
+      "C": "56 ta",
+      "D": "24 ta"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: 88 ta",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-2-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Uch, to‘rt yoki besh tovushdan iborat bo‘lgan ohangdoshning qanday atalishini aniqlang",
+    "image": null,
+    "options": {
+      "A": "interval",
+      "B": "uchtovushlik",
+      "C": "akkord",
+      "D": "septakkord"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: akkord",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-3-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Major uchtovushligi qanday intervallardan tarkib topganini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Kich3+kat3",
+      "B": "Kat3+kich3",
+      "C": "Kat3+kat3",
+      "D": "Kich3+kich3"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Kat3+kich3",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-4-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Ladning birinchi bosqich tovushi nima deb ataladi?",
+    "image": null,
+    "options": {
+      "A": "Dominanta",
+      "B": "Tonika",
+      "C": "Subdominanta",
+      "D": "Medianta"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Tonika",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-5-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Ladning tayanch tovushlari nima deb ataladi?",
+    "image": null,
+    "options": {
+      "A": "Diatonik tovushlar",
+      "B": "Noturg‘un tovushlar",
+      "C": "Turg‘un tovushlar",
+      "D": "Xromatik tovushlar"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Turg‘un tovushlar",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-6-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Balandligi bir hil, yozilishi turli hil bo‘lgan tonalliklar nima deb ataladi?",
+    "image": null,
+    "options": {
+      "A": "Qardosh tonalliklar",
+      "B": "Parallel tonalliklar",
+      "C": "Engarmonik teng tonalliklar",
+      "D": "Nomdosh tonalliklar"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Engarmonik teng tonalliklar",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-7-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "“Fis dur” uchun engarmonik teng bo‘lgan tonallik qaysi bandda to‘g‘ri ko‘rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Es dur",
+      "B": "Ces dur",
+      "C": "As dur",
+      "D": "Ges dur"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Ges dur",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-8-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "“Des dur” uchun engarmonik teng bo‘lgan tonallik qaysi bandda to‘g‘ri ko‘rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Dis dur",
+      "B": "Fis dur",
+      "C": "H dur",
+      "D": "Cis dur"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Cis dur",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-12-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Dominantseptakkord nechanchi pog‘onadan tuziladi?",
+    "image": null,
+    "options": {
+      "A": "I",
+      "B": "III",
+      "C": "IV",
+      "D": "V"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: V",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-13-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Dominantsekundakkord nechanchi pog‘onadan tuziladi?",
+    "image": null,
+    "options": {
+      "A": "VII",
+      "B": "V",
+      "C": "IV",
+      "D": "VI"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: IV",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-17-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "O‘zbekiston kompozitorlik maktabining shakllanishi va rivojlanishida milliy musiqaninig simfonik orkestr imkoniyatlari bilan boyitgan janrlarni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Diniy oratoriya va kantatalar",
+      "B": "Simfonik poema, syuita va uvertyuralar",
+      "C": "Zamonaviy estrada qo‘shiqlari",
+      "D": "Operetta va romanslar"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Simfonik poema, syuita va uvertyuralar",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-18-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "O‘zbek kompozitorlarining cholg‘u asarlarida milliy cholg‘u asboblari (nay, g‘ijjak, dutor) va simfonik orkestrning o‘zaro hamkorligini baholang.",
+    "image": null,
+    "options": {
+      "A": "Milliy cholg‘ularning ahamiyatini oshiirish sifatida",
+      "B": "Tembr va rang-baranglikning yangi simfonik talqini sifatida",
+      "C": "Jahon musiqasi darajasida milliy musiqani tanitish",
+      "D": "Partitura nota yozuvini takomillashtirish sifatida"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Tembr va rang-baranglikning yangi simfonik talqini sifatida",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-19-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "O‘zbek davlat musiqiy-drama teatri nechanchi yilda tashkil topgan?",
+    "image": null,
+    "options": {
+      "A": "1939",
+      "B": "1919",
+      "C": "1918",
+      "D": "1929"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: 1929",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-20-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "1926 yilda tashkil topgan o‘zbek konsert-etnografik truppasining tashkilotchisi va rahbari kim bo‘lgan?",
+    "image": null,
+    "options": {
+      "A": "A.Fitrat",
+      "B": "M.Uyg‘ur",
+      "C": "H.H.Niyoziy",
+      "D": "M.Qori-Yoqubov"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: M.Qori-Yoqubov",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-21-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "O‘zbekistonda qayerda va nechanchi yilda ikkinchi opera teatri ochildi?",
+    "image": null,
+    "options": {
+      "A": "Toshkentda, 1919 yilda",
+      "B": "Samarqandda, 1926 yilda",
+      "C": "Toshkentda, 1939 yilda",
+      "D": "Samarqandda, 1964 yilda"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Samarqandda, 1964 yilda",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-22-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Birinchi o‘zbek komik-operasi nomi va muallifi kim?",
+    "image": null,
+    "options": {
+      "A": "“Ibtido xatosi”, Ik.Akbarov",
+      "B": "“Maysaraning ishi”, S.Yudakov",
+      "C": "“Maysaraning ishi”, Yu.Rajabiy",
+      "D": "“Olovuddinning sehrli shamchirog‘i”, S.Varelas"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: “Maysaraning ishi”, S.Yudakov",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-23-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "O‘zbekistonda kino uchun musiqa yozish nechanchi yillardan boshlangan?",
+    "image": null,
+    "options": {
+      "A": "1930-yillardan",
+      "B": "1920-yillardan",
+      "C": "1950-yillardan",
+      "D": "1940-yillardan"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: 1930-yillardan",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-24-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Kino musiqasida keng qo‘llaniladigan janrni belgilang.",
+    "image": null,
+    "options": {
+      "A": "Qo‘shiq",
+      "B": "Simfoniya",
+      "C": "Sonata",
+      "D": "Syuita"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Qo‘shiq",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-25-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "O‘zbek estradasida janr ustunligi nimada?",
+    "image": null,
+    "options": {
+      "A": "Ashula",
+      "B": "Sonata",
+      "C": "Romans",
+      "D": "Qo‘shiq"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Qo‘shiq",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-29-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "V. Motsart tug‘ilgan sana va shaharni ko‘rsating.",
+    "image": null,
+    "options": {
+      "A": "1756-yil Zalsburg shahrida",
+      "B": "1762-yil Parij shahrida",
+      "C": "1750-yil London shahrida",
+      "D": "1770-yil Eyzenax shahrida"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: 1756-yil Zalsburg shahrida",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-30-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "V.Motsart yaratgan “Figaroning uylanishi” operasi turini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Opera-buffa",
+      "B": "Operetta",
+      "C": "Myuzik",
+      "D": "Opera-seria"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Opera-buffa",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-31-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "L.V. Betxovenning \"Egmont\" uvertyurasida tarixiy voqealar aks ettirilgan davlatni belgilang.",
+    "image": null,
+    "options": {
+      "A": "Niderland",
+      "B": "Angliya",
+      "C": "Italiya",
+      "D": "Germaniya"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Niderland",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-32-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Betxoven ijodining cho‘qqisi hisoblangan va yakuniy qismida Shillerning \"Quvonchga qasida\"si yangraydigan simfoniyasini belgilang.",
+    "image": null,
+    "options": {
+      "A": "3-simfoniya",
+      "B": "5-simfoniya",
+      "C": "7-simfoniya",
+      "D": "9-simfoniya"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: 9-simfoniya",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-33-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "XVIII asr oxiri va XIX asr boshlarida Yevropa madaniyatida yuzaga kelgan badiiy yo‘nalishni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Barokko",
+      "B": "Romantizm",
+      "C": "Realizm",
+      "D": "Klassitsizm"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Romantizm",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-34-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Frans Shubert jahon musiqa tarixida buyuk ustasi va islohotchisi sifatida tanilgan janrni belgilang.",
+    "image": null,
+    "options": {
+      "A": "Romans va lirik qo‘shiq",
+      "B": "Opera",
+      "C": "Fuga",
+      "D": "Oratoriya"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Romans va lirik qo‘shiq",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-36-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Nikolay Rimskiy-Korsakov tomonidan “Shoh Saltan haqida ertak” operasi uchun yozilgan orkestr intermediyasi nomi to‘g‘ri berilgan javobni aniqlang",
+    "image": null,
+    "options": {
+      "A": "“O‘ttiz uchta paxlavon”",
+      "B": "“Olmaxonning kuylashi”",
+      "C": "“Qovog‘arining parvozi”",
+      "D": "“Oqqush malika”"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: “Qovog‘arining parvozi”",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-41-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Shinichi Suzuki tomonidan ishlab chiqilgan ta’lim metodi qanday nomlanadi?",
+    "image": null,
+    "options": {
+      "A": "Erkin tanlov metodi",
+      "B": "Qat’iy intizom metodi",
+      "C": "Spiral ta’lim metodi",
+      "D": "Ona tili metodi"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Ona tili metodi",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-42-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Vengriyalik pedagog Zoltan Kodai metodikasida asosiy e’tibor nimaga qaratiladi?",
+    "image": null,
+    "options": {
+      "A": "Xalq qo‘shiqlari va xor bo‘lib kuylashga",
+      "B": "Musiqa tarixini o‘rganishga",
+      "C": "Elektron musiqa yaratishga",
+      "D": "Fortepiano ijrosiga"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Xalq qo‘shiqlari va xor bo‘lib kuylashga",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-43-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Suzuki metodi bo‘yicha ta’limda ota-onalarning ishtiroki shartligi asosiy sababini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Ota-onalar dars pulini to‘lashi uchun",
+      "B": "Darsda intizomni saqlash uchun",
+      "C": "O‘qituvchining vazifasini kamaytirish uchun",
+      "D": "Uyda musiqiy muhit yaratish va bolani qo‘llab-quvvatlash uchun"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Uyda musiqiy muhit yaratish va bolani qo‘llab-quvvatlash uchun",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-44-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "O‘zbek xalq musiqasining asosiy janrlaini belgilang.",
+    "image": null,
+    "options": {
+      "A": "Simfoniya",
+      "B": "Konsert",
+      "C": "Opera",
+      "D": "Qo‘shiq"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Qo‘shiq",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-45-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Farg‘ona-Toshkent mahalliy musiqa uslubiga xos xususiyat nimada?",
+    "image": null,
+    "options": {
+      "A": "Faqat cho;g‘u kuylar",
+      "B": "Nozik, lirik kuylar",
+      "C": "Vazmin va og‘ir ijro",
+      "D": "Keskin ritmlar"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Nozik, lirik kuylar",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-46-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "O‘zbek xalq puflama cholg‘usini toping.",
+    "image": null,
+    "options": {
+      "A": "Dutor",
+      "B": "Rubob",
+      "C": "Surnay",
+      "D": "Sato"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Surnay",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-47-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Kasbiy musiqa asoslari – bu:",
+    "image": null,
+    "options": {
+      "A": "Xalq ijodiyoti",
+      "B": "Musiqiy folklor",
+      "C": "Maqom san’ati, Baxshilar san’ati, Katta ashula",
+      "D": "Yallalar, Laparlar"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Maqom san’ati, Baxshilar san’ati, Katta ashula",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-48-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Katta ashula yana qanday nomlanadi?",
+    "image": null,
+    "options": {
+      "A": "Chorgoh",
+      "B": "Patnisaki ashula",
+      "C": "Mumtoz yalla",
+      "D": "Mumtoz ashula"
+    },
+    "answer": "B",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Patnisaki ashula",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-49-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "O‘zbekistonda nechta maqom turi bor?",
+    "image": null,
+    "options": {
+      "A": "2 ta",
+      "B": "5 ta",
+      "C": "4 ta",
+      "D": "3 ta"
+    },
+    "answer": "D",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: 3 ta",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-50-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Shashmaqom atamasining ma’nosini belgilang.",
+    "image": null,
+    "options": {
+      "A": "Olti cholg‘u",
+      "B": "Olti uslub",
+      "C": "Olti maqom",
+      "D": "Olti kuy"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Olti maqom",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-51-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Shashmaqom qaysi hududda shakllangan?",
+    "image": null,
+    "options": {
+      "A": "Surxondaryo",
+      "B": "Xorazm",
+      "C": "Buxoro",
+      "D": "Toshkent"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Buxoro",
+    "session": 5,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-52-s6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Shashmaqom nechta maqomdan iborat?",
+    "image": null,
+    "options": {
+      "A": "6 ta",
+      "B": "7 ta",
+      "C": "4 ta",
+      "D": "5 ta"
+    },
+    "answer": "A",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: 6 ta",
+    "session": 6,
+    "difficulty": "hard"
+  },
+  {
+    "id": "bmba-mus-53-s5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "question": "Shashmaqom ijro an’anasini ko‘rsating.",
+    "image": null,
+    "options": {
+      "A": "Zamonaviy",
+      "B": "Elektron",
+      "C": "Og‘zaki-kasbiy",
+      "D": "Yozma"
+    },
+    "answer": "C",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Og‘zaki-kasbiy",
+    "session": 5,
+    "difficulty": "hard"
   }
 ]
