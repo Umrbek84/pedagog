@@ -45210,5 +45210,1805 @@ window.QUESTIONS_DB = [
     "explanation": "To'g'ri javob: вид, наклонение, время, лицо, число",
     "session": 7,
     "difficulty": "medium"
+  },
+  {
+    "id": "auth-bosh-m7-1-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Topshiriqlar konstruktori va xatolar tahlili",
+    "question": "Topshiriqlar konstruktori nima?",
+    "image": null,
+    "options": {
+      "A": "Faqat darslik mashqlari",
+      "B": "O'quvchilar ro'yxati",
+      "C": "Dars jadvali",
+      "D": "O'quv maqsadlariga mos topshiriqlar tizimi va ularni tuzish tamoyillari majmui"
+    },
+    "answer": "D",
+    "explanation": "Konstruktor bilim, ko'nikma va kompetensiyalarni aniqlovchi topshiriqlar tizimidir.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bosh-m7-2-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Topshiriqlar konstruktori va xatolar tahlili",
+    "question": "Yopiq va ochiq topshiriqlar farqi nimada?",
+    "image": null,
+    "options": {
+      "A": "Yopiq topshiriqda javob variantlari beriladi, ochiqda o'quvchi javobni o'zi shakllantiradi",
+      "B": "Ochiq topshiriqlar faqat matematikada bo'ladi",
+      "C": "Yopiq topshiriq og'zaki, ochiq yozma bo'ladi",
+      "D": "Farqi yo'q"
+    },
+    "answer": "A",
+    "explanation": "Yopiq – tanlov, ochiq – mustaqil javob.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bosh-m7-3-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Topshiriqlar konstruktori va xatolar tahlili",
+    "question": "Boshlang'ich sinfda topshiriq turini tanlashda nimalarga e'tibor beriladi?",
+    "image": null,
+    "options": {
+      "A": "Faqat baho qo'yish tezligi",
+      "B": "Faqat o'qituvchining qulayligi",
+      "C": "Yosh-psixologik xususiyatlar, o'qish-yozish darajasi va individual ehtiyojlar",
+      "D": "Faqat topshiriq hajmi"
+    },
+    "answer": "C",
+    "explanation": "Topshiriq o'quvchi yoshi va darajasiga mos bo'lishi kerak.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bosh-m7-4-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Topshiriqlar konstruktori va xatolar tahlili",
+    "question": "Baholash natijalari asosida xatolarni tahlil qilishdan maqsad nima?",
+    "image": null,
+    "options": {
+      "A": "Ko'proq jazo berish",
+      "B": "O'quvchilarni taqqoslash",
+      "C": "Natijani yashirish",
+      "D": "Xato sabablarini aniqlab, bilim bo'shliqlarini bartaraf etish"
+    },
+    "answer": "D",
+    "explanation": "Xato tahlili bo'shliqlarni aniqlab, tuzatish choralarini belgilaydi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bosh-m7-5-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Topshiriqlar konstruktori va xatolar tahlili",
+    "question": "Xatolarni tasniflash nimaga xizmat qiladi?",
+    "image": null,
+    "options": {
+      "A": "Xatolarni sanashga xolos",
+      "B": "Darslikni almashtirishga",
+      "C": "Barcha xatolarni bir xil jazolashga",
+      "D": "Xato turini (tushuncha, hisob, e'tiborsizlik) aniqlab, mos yordam tanlashga"
+    },
+    "answer": "D",
+    "explanation": "Tasnif xatoga mos yordam tanlash imkonini beradi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bosh-d7-1-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sonlarni taqqoslang: 4 · 25 ... 99.",
+    "image": null,
+    "options": {
+      "A": "4 · 25 = 99",
+      "B": "4 · 25 > 99",
+      "C": "Taqqoslab bo'lmaydi",
+      "D": "4 · 25 < 99"
+    },
+    "answer": "B",
+    "explanation": "4 · 25 = 100, 100 > 99.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-2-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bir xonali eng katta tub son qaysi?",
+    "image": null,
+    "options": {
+      "A": "9",
+      "B": "5",
+      "C": "3",
+      "D": "7"
+    },
+    "answer": "D",
+    "explanation": "Bir xonali tub sonlar: 2, 3, 5, 7; eng kattasi 7.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-3-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Uzunligi 8 sm, eni 5 sm bo'lgan to'g'ri to'rtburchakning perimetri necha sm?",
+    "image": null,
+    "options": {
+      "A": "30",
+      "B": "40",
+      "C": "26",
+      "D": "13"
+    },
+    "answer": "C",
+    "explanation": "P = 2·(8 + 5) = 26.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-4-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bir soatda necha daqiqa bor va 2 soat 15 daqiqa necha daqiqa bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "100 daqiqa; 215 daqiqa",
+      "B": "60 daqiqa; 215 daqiqa",
+      "C": "50 daqiqa; 125 daqiqa",
+      "D": "60 daqiqa; 135 daqiqa"
+    },
+    "answer": "D",
+    "explanation": "2·60 + 15 = 135.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-5-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bolalarning 3/5 qismi qiz bola. Sinfda 20 ta o'quvchi bo'lsa, qizlar soni nechta?",
+    "image": null,
+    "options": {
+      "A": "15",
+      "B": "8",
+      "C": "12",
+      "D": "10"
+    },
+    "answer": "C",
+    "explanation": "20 : 5 · 3 = 12.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-6-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi so'z ot (ism) turkumiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "tez",
+      "B": "yozmoq",
+      "C": "chiroyli",
+      "D": "maktab"
+    },
+    "answer": "D",
+    "explanation": "Ot narsa nomini bildiradi va «kim?», «nima?» so'rog'iga javob bo'ladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-7-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi so'zda jarangsiz undosh bor?",
+    "image": null,
+    "options": {
+      "A": "kitob",
+      "B": "bola",
+      "C": "uy",
+      "D": "dala"
+    },
+    "answer": "A",
+    "explanation": "«kitob»dagi k, t jarangsiz undoshlar.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-8-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Kitoblar» so'zida nechta bo'g'in bor?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "1",
+      "D": "3"
+    },
+    "answer": "D",
+    "explanation": "ki-tob-lar – 3 bo'g'in.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-9-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi gap so'roq gap?",
+    "image": null,
+    "options": {
+      "A": "Bugun havo issiq.",
+      "B": "Havoga qarang.",
+      "C": "Havo qanday issiq!",
+      "D": "Bugun havo qanday?"
+    },
+    "answer": "D",
+    "explanation": "So'roq gap so'roq belgisi bilan tugaydi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-10-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Katta» so'zining antonimi (zid ma'noli so'zi) qaysi?",
+    "image": null,
+    "options": {
+      "A": "keng",
+      "B": "kichik",
+      "C": "baland",
+      "D": "uzun"
+    },
+    "answer": "B",
+    "explanation": "Katta ↔ kichik.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-11-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi so'z ko'plik shaklida yozilgan?",
+    "image": null,
+    "options": {
+      "A": "daraxtlar",
+      "B": "daraxtning",
+      "C": "daraxt",
+      "D": "daraxtga"
+    },
+    "answer": "A",
+    "explanation": "-lar qo'shimchasi ko'plikni bildiradi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-12-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'simliklar yorug'lik yordamida o'zi uchun oziq tayyorlash jarayoni nima deyiladi?",
+    "image": null,
+    "options": {
+      "A": "Nafas olish",
+      "B": "Ko'payish",
+      "C": "Chang bo'lish",
+      "D": "Fotosintez"
+    },
+    "answer": "D",
+    "explanation": "Fotosintez – yorug'likda oziq hosil bo'lishi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-13-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagilardan qaysi biri qishlovchi qush emas, ko'chib ketuvchi qush?",
+    "image": null,
+    "options": {
+      "A": "Chumchuq",
+      "B": "Kaptar",
+      "C": "Qaldirg'och",
+      "D": "Qarg'a"
+    },
+    "answer": "C",
+    "explanation": "Qaldirg'och qishda issiq o'lkalarga uchib ketadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-14-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Suv necha °C da qaynaydi (normal bosimda)?",
+    "image": null,
+    "options": {
+      "A": "0 °C",
+      "B": "50 °C",
+      "C": "100 °C",
+      "D": "10 °C"
+    },
+    "answer": "C",
+    "explanation": "Suv 100 °C da qaynaydi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-15-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yilning qaysi fasli iyun, iyul va avgust oylarini o'z ichiga oladi?",
+    "image": null,
+    "options": {
+      "A": "Kuz",
+      "B": "Qish",
+      "C": "Yoz",
+      "D": "Bahor"
+    },
+    "answer": "C",
+    "explanation": "Yoz – iyun, iyul, avgust.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-16-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston poytaxti qaysi shahar?",
+    "image": null,
+    "options": {
+      "A": "Buxoro",
+      "B": "Samarqand",
+      "C": "Toshkent",
+      "D": "Xiva"
+    },
+    "answer": "C",
+    "explanation": "Toshkent – O'zbekiston poytaxti.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-17-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Boshlang'ich sinfda o'quvchi xatosini tahlil qilishda birinchi navbatda nima aniqlanadi?",
+    "image": null,
+    "options": {
+      "A": "Xato qilingan vaqt",
+      "B": "Xatoning sababi (tushunmaslik, e'tiborsizlik, hisoblash)",
+      "C": "Kim xato qilgani",
+      "D": "Xatolar soni"
+    },
+    "answer": "B",
+    "explanation": "Sabab aniqlansa, mos yordam tanlanadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-18-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'quvchi 7 + 8 = 14 deb yozdi. Bu xato asosan qaysi turga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Intizom xatosi",
+      "B": "Tushuncha xatosi",
+      "C": "Yozuv xatosi",
+      "D": "Hisoblash xatosi"
+    },
+    "answer": "D",
+    "explanation": "Amal qoidasi to'g'ri, natija noto'g'ri – hisoblash xatosi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-19-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ochiq turdagi topshiriqqa qaysi misol to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "«To'g'ri javob – ha yoki yo'q»",
+      "B": "«Javobni belgilang: A, B, C.»",
+      "C": "«Qatorni to'ldiring: 2, 4, 6, ...» faqat raqam",
+      "D": "«Nima uchun qish kuni qor yog'adi? Fikringizni yozing.»"
+    },
+    "answer": "D",
+    "explanation": "Ochiq topshiriq o'quvchining mustaqil izohini talab qiladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d7-20-s7",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Topshiriq sifatini oshirish uchun uning qaysi xususiyati muhim?",
+    "image": null,
+    "options": {
+      "A": "Faqat tezlik bilan bajarilishi",
+      "B": "Faqat uzunligi",
+      "C": "O'quv maqsadiga mosligi va aniq mezonga egaligi",
+      "D": "Faqat murakkabligi"
+    },
+    "answer": "C",
+    "explanation": "Maqsadga mos va mezonli topshiriq valid baholaydi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-m7-1-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Samarali baholashning asosiy tamoyillari qaysi qatorda to'g'ri ko'rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Qat'iylik, yodlash, takrorlash va nazorat",
+      "B": "Tezkorlik, jazolash, taqqoslash va yashirinlik",
+      "C": "Ommaviylik, raqobat, reyting va mukofot",
+      "D": "Validlik, ishonchlilik, adolatlilik va shaffoflik"
+    },
+    "answer": "D",
+    "explanation": "Baholashning asosiy tamoyillari: validlik, ishonchlilik, adolatlilik, shaffoflik.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tarb-m7-2-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash topshirig'i aynan o'lchanishi kerak bo'lgan kompetensiyani o'lchasa, bu baholashning qaysi tamoyiliga mos keladi?",
+    "image": null,
+    "options": {
+      "A": "Ishonchlilik",
+      "B": "Qat'iylik",
+      "C": "Validlik",
+      "D": "Shaffoflik"
+    },
+    "answer": "C",
+    "explanation": "Validlik – baholash vositasi o'lchanishi lozim bo'lgan natijani aniq o'lchashi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tarb-m7-3-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Bir xil ishni turli o'qituvchilar tekshirganda ham deyarli bir xil natija chiqishi baholashning qaysi tamoyilini ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "Tezkorlik",
+      "B": "Validlik",
+      "C": "Shaffoflik",
+      "D": "Ishonchlilik"
+    },
+    "answer": "D",
+    "explanation": "Ishonchlilik – natijalarning barqaror va takrorlanuvchan bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tarb-m7-4-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash mezonlari va ball berish tartibining topshiriq boshlanmasdan oldin o'quvchilarga ma'lum qilinishi qaysi tamoyilga tegishli?",
+    "image": null,
+    "options": {
+      "A": "Validlik",
+      "B": "Taqqoslash",
+      "C": "Shaffoflik",
+      "D": "Ishonchlilik"
+    },
+    "answer": "C",
+    "explanation": "Shaffoflik – mezonlar o'quvchiga oldindan ochiq bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tarb-m7-5-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Quyidagilardan qaysi biri o'quvchi rivojlanishiga qaratilgan samarali fikr-mulohazaga (feedback) xos?",
+    "image": null,
+    "options": {
+      "A": "Faqat umumiy baho qo'yish bilan cheklanishi",
+      "B": "Natijani eng so'nggi imtihondan keyin aytish",
+      "C": "Xatolarni sinf oldida muhokama qilish",
+      "D": "Aniq, o'z vaqtida berilgan va o'quvchini keyingi qadamga yo'naltiruvchi bo'lishi"
+    },
+    "answer": "D",
+    "explanation": "Samarali feedback aniq, o'z vaqtida va yo'naltiruvchi bo'ladi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tarb-d7-1-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Odob-axloq qoidalaridan qaysi biri kattalarga hurmat ko'rsatishni bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Salom berish va o'rnidan turib joy berish",
+      "B": "Oldinroq o'tib ketish",
+      "C": "Gap bo'lib so'zlash",
+      "D": "E'tibor bermaslik"
+    },
+    "answer": "A",
+    "explanation": "Kattalarga hurmat – salom berish, joy berishdir.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-2-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Vatanparvarlik nima?",
+    "image": null,
+    "options": {
+      "A": "Faqat o'qishdan a'lo baho olish",
+      "B": "Vatanni sevish, uning taraqqiyoti uchun xizmat qilish",
+      "C": "Chet elga ketish",
+      "D": "Faqat bayramlarda bayroq ko'tarish"
+    },
+    "answer": "B",
+    "explanation": "Vatanparvarlik – Vatanga muhabbat va sadoqat.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-3-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tarbiya jarayonida «shaxsiy namuna» nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Jazolash",
+      "B": "Faqat nasihat qilish",
+      "C": "Katta kishining o'z xatti-harakati bilan o'rnak bo'lishi",
+      "D": "Tahdid qilish"
+    },
+    "answer": "C",
+    "explanation": "Bolalar ko'proq kattalarning xatti-harakatidan o'rganadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-4-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sog'lom turmush tarzining asosiy omillari qaysi?",
+    "image": null,
+    "options": {
+      "A": "Kechasi uxlamaslik",
+      "B": "Kompyuter oldida ko'p vaqt o'tkazish",
+      "C": "To'g'ri ovqatlanish, harakat va yetarli uxlash",
+      "D": "Faqat dori ichish"
+    },
+    "answer": "C",
+    "explanation": "Sog'lom hayot uchun ovqatlanish, harakat va uyqu muhim.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-5-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Do'stlikda eng muhim fazilat qaysi?",
+    "image": null,
+    "options": {
+      "A": "Faqat o'yin-kulgi",
+      "B": "Tashqi ko'rinish",
+      "C": "Sadoqat va halollik",
+      "D": "Boylik"
+    },
+    "answer": "C",
+    "explanation": "Do'stlik halollik va sadoqatga tayanadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-6-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mehnatga munosabatni tarbiyalashda eng samarali yo'l qaysi?",
+    "image": null,
+    "options": {
+      "A": "Mehnatdan butunlay ozod qilish",
+      "B": "Mehnat uchun jazolash",
+      "C": "Bolani yoshiga mos ishlarga jalb qilish",
+      "D": "Majburlash"
+    },
+    "answer": "C",
+    "explanation": "Yoshga mos ishtirok mehnatsevarlikni shakllantiradi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-7-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ziddiyatli vaziyatda o'quvchi qanday yo'l tutishi to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Mojarodan qochib, boshqalarga ayblash",
+      "B": "Tinchlanib, fikrini hurmat bilan bayon qilish",
+      "C": "Baqirib javob qaytarish",
+      "D": "Jismoniy zo'ravonlik"
+    },
+    "answer": "B",
+    "explanation": "Konstruktiv muloqot – ziddiyatni hal qilish yo'li.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-8-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Internetda shaxsiy ma'lumotlarni (manzil, parol) boshqalarga berish nega xavfli?",
+    "image": null,
+    "options": {
+      "A": "Internet sekinlashadi",
+      "B": "Firibgarlik va zarar yetkazish ehtimoli bor",
+      "C": "Kompyuter qiziydi",
+      "D": "Xavfsiz, hech qanday xavf yo'q"
+    },
+    "answer": "B",
+    "explanation": "Shaxsiy ma'lumotlar noto'g'ri qo'llarga tushmasligi kerak.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-9-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bolalar huquqlari to'g'risidagi konvensiya qaysi tashkilot tomonidan qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "NATO",
+      "B": "Jahon banki",
+      "C": "YUNESKO",
+      "D": "BMT"
+    },
+    "answer": "D",
+    "explanation": "Bola huquqlari to'g'risidagi konvensiya BMT tomonidan 1989-yilda qabul qilingan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-10-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Mahalla» tushunchasi o'zbek xalqi uchun nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat bozor",
+      "B": "Qo'shnichilik, o'zaro yordam va hamjihatlikka asoslangan jamoa",
+      "C": "Savdo markazi",
+      "D": "Faqat ma'muriy hudud"
+    },
+    "answer": "B",
+    "explanation": "Mahalla – ijtimoiy-madaniy hamjamiyat.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-11-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ota-onaga hurmat bilan munosabatda bo'lish qaysi qadriyatga mansub?",
+    "image": null,
+    "options": {
+      "A": "Texnik qadriyat",
+      "B": "Iqtisodiy qadriyat",
+      "C": "Siyosiy qadriyat",
+      "D": "Oilaviy qadriyat"
+    },
+    "answer": "D",
+    "explanation": "Oila qadriyatlari – hurmat, mehr-oqibat.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-12-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Maktabda o'quvchilar o'zini boshqarish organi qanday maqsadga xizmat qiladi?",
+    "image": null,
+    "options": {
+      "A": "Faqat jazolash",
+      "B": "O'quvchilarning faolligi va mas'uliyatini oshirish",
+      "C": "O'qituvchi o'rnini bosish",
+      "D": "Faqat tadbirlar o'tkazish"
+    },
+    "answer": "B",
+    "explanation": "O'quvchilar o'z ishlarini boshqarishda tajriba oladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-13-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tolerantlik nima?",
+    "image": null,
+    "options": {
+      "A": "Hammaga bo'ysunish",
+      "B": "Boshqalarning fikri, e'tiqodi va madaniyatiga bardoshli bo'lish",
+      "C": "Faqat o'z fikrini himoya qilish",
+      "D": "Boshqalar bilan gaplashmaslik"
+    },
+    "answer": "B",
+    "explanation": "Tolerantlik – hurmat va bag'rikenglik.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-14-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ma'naviy tarbiyaning asosiy vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Iqtisodiy ta'lim",
+      "B": "Faqat bilim berish",
+      "C": "Shaxsda ezgu qadriyatlar va axloqiy fazilatlarni shakllantirish",
+      "D": "Faqat jismoniy rivojlantirish"
+    },
+    "answer": "C",
+    "explanation": "Ma'naviyat – axloq va qadriyatlar tizimi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-15-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Zo'ravonlikning oldini olishda o'qituvchining birinchi qadami qaysi?",
+    "image": null,
+    "options": {
+      "A": "Hammaning oldida muhokama qilish",
+      "B": "Faqat jazolash",
+      "C": "E'tiborsiz qoldirish",
+      "D": "Erta belgilarni payqab, o'quvchi bilan ishonchli suhbat o'tkazish"
+    },
+    "answer": "D",
+    "explanation": "Ishonch va vaqtida aralashuv eng muhim.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-16-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'quvchining ijobiy xulq-atvorini rag'batlantirishning samarali shakli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Haddan tashqari mukofot",
+      "B": "Pul berish",
+      "C": "Aniq maqtov va e'tirof",
+      "D": "Hech narsa qilmaslik"
+    },
+    "answer": "C",
+    "explanation": "Aniq e'tirof xulqni mustahkamlaydi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-17-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ekologik tarbiya qanday ko'nikmani shakllantiradi?",
+    "image": null,
+    "options": {
+      "A": "Daraxt kesish",
+      "B": "Tabiatni asrash va resurslardan oqilona foydalanish",
+      "C": "Chiqindini yoqish",
+      "D": "Faqat sayohat qilish"
+    },
+    "answer": "B",
+    "explanation": "Ekologik madaniyat tabiat bilan uyg'unlikni anglatadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-18-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Axloqiy tanlov vaziyatida «To'g'ri qaror» qaysi javobda?",
+    "image": null,
+    "options": {
+      "A": "Yashirib qo'yish",
+      "B": "Topilgan buyumni egasiga qaytarish",
+      "C": "Sotib yuborish",
+      "D": "Do'stga sovg'a qilish"
+    },
+    "answer": "B",
+    "explanation": "Halollik – topilgan buyumni egasiga qaytarish.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-19-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jamoada samarali hamkorlik uchun qaysi qoida muhim?",
+    "image": null,
+    "options": {
+      "A": "Har kimning fikrini eshitish va umumiy maqsad sari harakat qilish",
+      "B": "Faqat rahbarning gapi",
+      "C": "Hamma bir vaqtda gapirishi",
+      "D": "Boshqa fikrni inkor qilish"
+    },
+    "answer": "A",
+    "explanation": "Hamkorlik – eshitish va umumiy maqsad.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d7-20-s7",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kasbga yo'naltirishning asosiy maqsadi nima?",
+    "image": null,
+    "options": {
+      "A": "Kasbni o'qituvchi tanlashi",
+      "B": "Faqat bitta kasbga majburlash",
+      "C": "Kasb haqida gapirmaslik",
+      "D": "O'quvchining qiziqish va qobiliyatiga mos kasb tanlashiga yordam berish"
+    },
+    "answer": "D",
+    "explanation": "Kasb tanlash o'quvchining qobiliyati va qiziqishiga tayanadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-m7-1-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Samarali baholashning asosiy tamoyillari qaysi qatorda to'g'ri ko'rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Validlik, ishonchlilik, adolatlilik va shaffoflik",
+      "B": "Qat'iylik, yodlash, takrorlash va nazorat",
+      "C": "Tezkorlik, jazolash, taqqoslash va yashirinlik",
+      "D": "Ommaviylik, raqobat, reyting va mukofot"
+    },
+    "answer": "A",
+    "explanation": "Baholashning asosiy tamoyillari: validlik, ishonchlilik, adolatlilik, shaffoflik.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tex-m7-2-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash topshirig'i aynan o'lchanishi kerak bo'lgan kompetensiyani o'lchasa, bu baholashning qaysi tamoyiliga mos keladi?",
+    "image": null,
+    "options": {
+      "A": "Shaffoflik",
+      "B": "Qat'iylik",
+      "C": "Validlik",
+      "D": "Ishonchlilik"
+    },
+    "answer": "C",
+    "explanation": "Validlik – baholash vositasi o'lchanishi lozim bo'lgan natijani aniq o'lchashi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tex-m7-3-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Bir xil ishni turli o'qituvchilar tekshirganda ham deyarli bir xil natija chiqishi baholashning qaysi tamoyilini ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "Tezkorlik",
+      "B": "Validlik",
+      "C": "Shaffoflik",
+      "D": "Ishonchlilik"
+    },
+    "answer": "D",
+    "explanation": "Ishonchlilik – natijalarning barqaror va takrorlanuvchan bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tex-m7-4-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash mezonlari va ball berish tartibining topshiriq boshlanmasdan oldin o'quvchilarga ma'lum qilinishi qaysi tamoyilga tegishli?",
+    "image": null,
+    "options": {
+      "A": "Shaffoflik",
+      "B": "Ishonchlilik",
+      "C": "Validlik",
+      "D": "Taqqoslash"
+    },
+    "answer": "A",
+    "explanation": "Shaffoflik – mezonlar o'quvchiga oldindan ochiq bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tex-m7-5-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Quyidagilardan qaysi biri o'quvchi rivojlanishiga qaratilgan samarali fikr-mulohazaga (feedback) xos?",
+    "image": null,
+    "options": {
+      "A": "Aniq, o'z vaqtida berilgan va o'quvchini keyingi qadamga yo'naltiruvchi bo'lishi",
+      "B": "Xatolarni sinf oldida muhokama qilish",
+      "C": "Natijani eng so'nggi imtihondan keyin aytish",
+      "D": "Faqat umumiy baho qo'yish bilan cheklanishi"
+    },
+    "answer": "A",
+    "explanation": "Samarali feedback aniq, o'z vaqtida va yo'naltiruvchi bo'ladi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tex-d7-1-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ish joyida xavfsizlik texnikasiga rioya qilishning birinchi qoidasi nima?",
+    "image": null,
+    "options": {
+      "A": "Asboblarni tekshirmasdan ishlash",
+      "B": "Shoshilib ishlash",
+      "C": "Boshqalarga xalaqit berish",
+      "D": "Ishni boshlashdan oldin asboblarni tekshirish va yo'riqnomani o'rganish"
+    },
+    "answer": "D",
+    "explanation": "Xavfsizlik – tayyorgarlikdan boshlanadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-2-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Chizmada ko'rinmas chiziqlar qanday chiziladi?",
+    "image": null,
+    "options": {
+      "A": "Nuqta-shtrix chiziq bilan",
+      "B": "Yo'g'on yaxlit chiziq bilan",
+      "C": "To'lqinsimon chiziq bilan",
+      "D": "Shtrix (uzuq) chiziq bilan"
+    },
+    "answer": "D",
+    "explanation": "Ko'rinmas kontur shtrix chiziq bilan chiziladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-3-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Chizmada o'lchamlar qanday birlikda ko'rsatiladi (aksariyat hollarda)?",
+    "image": null,
+    "options": {
+      "A": "Dyuymda",
+      "B": "Millimetrda",
+      "C": "Santimetrda",
+      "D": "Metrda"
+    },
+    "answer": "B",
+    "explanation": "Mashinasozlik chizmalarida o'lchamlar mm da.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-4-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mato tikishda ip uzilmasligi uchun nimaga e'tibor beriladi?",
+    "image": null,
+    "options": {
+      "A": "Ip uzunligiga",
+      "B": "Ip va igna o'lchamining matoga mosligiga",
+      "C": "Faqat ip rangiga",
+      "D": "Mashina tezligiga"
+    },
+    "answer": "B",
+    "explanation": "Ip, igna va mato o'zaro mos bo'lishi kerak.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-5-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yog'ochni kesishda qaysi asbob ishlatiladi?",
+    "image": null,
+    "options": {
+      "A": "Reysmus",
+      "B": "Bolg'a",
+      "C": "Pichoq-kesgich",
+      "D": "Arra"
+    },
+    "answer": "D",
+    "explanation": "Arra yog'ochni kesish uchun mo'ljallangan.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-6-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Elektr toki bilan ishlashda qaysi qoida to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Ochiq simga tegish",
+      "B": "Ho'l qo'l bilan rozetkaga tegish",
+      "C": "Quruq qo'l bilan, izolyatsiyalangan asbob bilan ishlash",
+      "D": "Simni tortib rozetkadan chiqarish"
+    },
+    "answer": "C",
+    "explanation": "Namlik tok urish xavfini oshiradi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-7-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ovqat tayyorlashda sabzavotlarni yuvish nega muhim?",
+    "image": null,
+    "options": {
+      "A": "Vaznini oshirish uchun",
+      "B": "Hid berish uchun",
+      "C": "Mikroblar va tuproqni yo'qotish uchun",
+      "D": "Rangini o'zgartirish uchun"
+    },
+    "answer": "C",
+    "explanation": "Gigiyena qoidasi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-8-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi material qayta ishlanadigan (qayta tiklanadigan) hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Tabiiy gaz",
+      "B": "Ko'mir",
+      "C": "Qog'oz",
+      "D": "Neft"
+    },
+    "answer": "C",
+    "explanation": "Qog'ozni qayta ishlash mumkin; qolganlari tugaydigan resurs.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-9-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Loyihani bajarishning to'g'ri tartibi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Baholash – g'oya – tayyorlash",
+      "B": "Faqat tayyorlash",
+      "C": "Tayyorlash – g'oya – reja",
+      "D": "G'oya – reja – materiallar – tayyorlash – baholash"
+    },
+    "answer": "D",
+    "explanation": "Loyiha bosqichma-bosqich amalga oshiriladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-10-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mahsulot sifati nimaga bog'liq?",
+    "image": null,
+    "options": {
+      "A": "Faqat o'lchamiga",
+      "B": "Faqat narxga",
+      "C": "Material, texnologiya va bajaruvchi mahorati",
+      "D": "Faqat rangiga"
+    },
+    "answer": "C",
+    "explanation": "Sifat – bir necha omil natijasi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-11-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mashinada tikishdan oldin nima qilinadi?",
+    "image": null,
+    "options": {
+      "A": "Mato yoqiladi",
+      "B": "Ip o'tkazilib, ilashtirish tekshiriladi",
+      "C": "Igna olib tashlanadi",
+      "D": "Mashina namlanadi"
+    },
+    "answer": "B",
+    "explanation": "Tikuv sifati ip tarangligiga bog'liq.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-12-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Chizmada masshtab 1 : 2 bo'lsa, bu nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Kichraytirilgan: chizmadagi o'lcham haqiqiyning yarmi",
+      "B": "Kattalashtirilgan: 2 marta",
+      "C": "O'lcham ko'rsatilmaydi",
+      "D": "Haqiqiy o'lcham"
+    },
+    "answer": "A",
+    "explanation": "1 : 2 – 2 marta kichraytirish.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-13-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yog'och sirtini silliqlash uchun qanday vosita ishlatiladi?",
+    "image": null,
+    "options": {
+      "A": "Bo'yoq",
+      "B": "Zimpara (shliflash qog'ozi)",
+      "C": "Yelim",
+      "D": "Mix"
+    },
+    "answer": "B",
+    "explanation": "Zimpara g'adir-budurlikni tekislaydi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-14-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Idish-tovoqni yuvishda xavfsizlik qoidasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Shoshilish",
+      "B": "Tutqichsiz issiq idishni ushlash",
+      "C": "Issiq suvni qo'l bilan tekshirmay quyish",
+      "D": "Sinishi mumkin buyumlarni ehtiyotkorlik bilan tutish"
+    },
+    "answer": "D",
+    "explanation": "Ehtiyotkorlik jarohatni oldini oladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-15-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Texnologik xarita nimani o'z ichiga oladi?",
+    "image": null,
+    "options": {
+      "A": "Faqat narx",
+      "B": "Faqat o'lcham",
+      "C": "Faqat rasm",
+      "D": "Operatsiyalar ketma-ketligi, asboblar va materiallar"
+    },
+    "answer": "D",
+    "explanation": "Xarita ishni rejalashtirishga yordam beradi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-16-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi kasb texnologiya fanining natijalari bilan bevosita bog'liq?",
+    "image": null,
+    "options": {
+      "A": "Faqat yozuvchi",
+      "B": "Faqat o'qituvchi",
+      "C": "Duradgor, tikuvchi, oshpaz",
+      "D": "Faqat shifokor"
+    },
+    "answer": "C",
+    "explanation": "Amaliy mehnat kasblari texnologiya bilan bog'liq.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-17-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Energiyani tejash usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Keraksiz joyda chiroqni o'chirish",
+      "B": "Doim hamma chiroqni yoqib qo'yish",
+      "C": "Isitgichni ochiq eshik bilan ishlatish",
+      "D": "Suvni oqizib qo'yish"
+    },
+    "answer": "A",
+    "explanation": "Energiya tejash – oqilona foydalanish.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-18-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ishlab chiqarishda brak nima?",
+    "image": null,
+    "options": {
+      "A": "Qadoq",
+      "B": "Yangi mahsulot",
+      "C": "Talabga javob bermaydigan mahsulot",
+      "D": "Sifatli mahsulot"
+    },
+    "answer": "C",
+    "explanation": "Brak – sifatsiz mahsulot.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-19-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Matoni kesishdan oldin nima qilinadi?",
+    "image": null,
+    "options": {
+      "A": "Yuviladi va ivitiladi",
+      "B": "Bichim (andoza) bo'yicha belgilanadi",
+      "C": "Hech nima",
+      "D": "Kuydiriladi"
+    },
+    "answer": "B",
+    "explanation": "Bichim belgilash aniq o'lcham beradi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d7-20-s7",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Loyiha mahsulotini baholashning to'g'ri mezoni qaysi?",
+    "image": null,
+    "options": {
+      "A": "Faqat chiroyi",
+      "B": "Maqsadga muvofiqlik, sifat va xavfsizlik",
+      "C": "Faqat bajarilish tezligi",
+      "D": "Faqat narxi"
+    },
+    "answer": "B",
+    "explanation": "Mezonlar oldindan aniq bo'lishi kerak.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-m7-1-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Samarali baholashning asosiy tamoyillari qaysi qatorda to'g'ri ko'rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Validlik, ishonchlilik, adolatlilik va shaffoflik",
+      "B": "Ommaviylik, raqobat, reyting va mukofot",
+      "C": "Qat'iylik, yodlash, takrorlash va nazorat",
+      "D": "Tezkorlik, jazolash, taqqoslash va yashirinlik"
+    },
+    "answer": "A",
+    "explanation": "Baholashning asosiy tamoyillari: validlik, ishonchlilik, adolatlilik, shaffoflik.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tas-m7-2-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash topshirig'i aynan o'lchanishi kerak bo'lgan kompetensiyani o'lchasa, bu baholashning qaysi tamoyiliga mos keladi?",
+    "image": null,
+    "options": {
+      "A": "Ishonchlilik",
+      "B": "Validlik",
+      "C": "Qat'iylik",
+      "D": "Shaffoflik"
+    },
+    "answer": "B",
+    "explanation": "Validlik – baholash vositasi o'lchanishi lozim bo'lgan natijani aniq o'lchashi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tas-m7-3-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Bir xil ishni turli o'qituvchilar tekshirganda ham deyarli bir xil natija chiqishi baholashning qaysi tamoyilini ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "Ishonchlilik",
+      "B": "Validlik",
+      "C": "Shaffoflik",
+      "D": "Tezkorlik"
+    },
+    "answer": "A",
+    "explanation": "Ishonchlilik – natijalarning barqaror va takrorlanuvchan bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tas-m7-4-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Baholash mezonlari va ball berish tartibining topshiriq boshlanmasdan oldin o'quvchilarga ma'lum qilinishi qaysi tamoyilga tegishli?",
+    "image": null,
+    "options": {
+      "A": "Ishonchlilik",
+      "B": "Shaffoflik",
+      "C": "Taqqoslash",
+      "D": "Validlik"
+    },
+    "answer": "B",
+    "explanation": "Shaffoflik – mezonlar o'quvchiga oldindan ochiq bo'lishi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tas-m7-5-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Baholash tamoyillari",
+    "question": "Quyidagilardan qaysi biri o'quvchi rivojlanishiga qaratilgan samarali fikr-mulohazaga (feedback) xos?",
+    "image": null,
+    "options": {
+      "A": "Natijani eng so'nggi imtihondan keyin aytish",
+      "B": "Xatolarni sinf oldida muhokama qilish",
+      "C": "Aniq, o'z vaqtida berilgan va o'quvchini keyingi qadamga yo'naltiruvchi bo'lishi",
+      "D": "Faqat umumiy baho qo'yish bilan cheklanishi"
+    },
+    "answer": "C",
+    "explanation": "Samarali feedback aniq, o'z vaqtida va yo'naltiruvchi bo'ladi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tas-d7-1-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Asosiy (birlamchi) ranglar qaysilar?",
+    "image": null,
+    "options": {
+      "A": "Qizil, sariq, ko'k",
+      "B": "Yashil, to'q sariq, binafsha",
+      "C": "Oq, qora, kulrang",
+      "D": "Qizil, yashil, oq"
+    },
+    "answer": "A",
+    "explanation": "Birlamchi ranglar aralashtirib hosil qilinmaydi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-2-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qizil va sariq ranglarni aralashtirsak qaysi rang hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Jigarrang",
+      "B": "Binafsha",
+      "C": "To'q sariq",
+      "D": "Yashil"
+    },
+    "answer": "C",
+    "explanation": "Qizil + sariq = to'q sariq.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-3-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ko'k va sariq ranglar aralashmasi qanday rang beradi?",
+    "image": null,
+    "options": {
+      "A": "Binafsha",
+      "B": "Pushti",
+      "C": "Yashil",
+      "D": "To'q sariq"
+    },
+    "answer": "C",
+    "explanation": "Ko'k + sariq = yashil.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-4-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Iliq ranglarga qaysilar kiradi?",
+    "image": null,
+    "options": {
+      "A": "Faqat oq va qora",
+      "B": "Ko'k, havorang, binafsha",
+      "C": "Faqat yashil",
+      "D": "Qizil, sariq, to'q sariq"
+    },
+    "answer": "D",
+    "explanation": "Iliq ranglar olov va quyoshni eslatadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-5-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sovuq ranglarga qaysi biri kiradi?",
+    "image": null,
+    "options": {
+      "A": "Sariq",
+      "B": "Qizil",
+      "C": "Havorang",
+      "D": "To'q sariq"
+    },
+    "answer": "C",
+    "explanation": "Havorang, ko'k, binafsha – sovuq ranglar.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-6-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kompozitsiya nima?",
+    "image": null,
+    "options": {
+      "A": "Rasm o'lchami",
+      "B": "Faqat qalam turi",
+      "C": "Asar qismlarining o'zaro uyg'un joylashuvi",
+      "D": "Faqat rang tanlash"
+    },
+    "answer": "C",
+    "explanation": "Kompozitsiya – asarning tuzilishi, uyg'unligi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-7-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Perspektiva qanday ta'sir beradi?",
+    "image": null,
+    "options": {
+      "A": "Faqat shaklni",
+      "B": "Faqat yorug'likni",
+      "C": "Faqat rangni",
+      "D": "Tekis yuzada hajm va masofa ta'sirini"
+    },
+    "answer": "D",
+    "explanation": "Perspektiva – bo'shliq tasviri.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-8-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Natyurmort nima?",
+    "image": null,
+    "options": {
+      "A": "Tabiat manzarasi",
+      "B": "Odam portreti",
+      "C": "Jonsiz narsalar (meva, idish) tasvirlangan rasm",
+      "D": "Hayvonlar tasviri"
+    },
+    "answer": "C",
+    "explanation": "Natyurmort – jonsiz narsalar tasviri.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-9-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Peyzaj janri nimani tasvirlaydi?",
+    "image": null,
+    "options": {
+      "A": "Tarixiy voqea",
+      "B": "Tabiat manzarasini",
+      "C": "Jonsiz narsalarni",
+      "D": "Odam yuzini"
+    },
+    "answer": "B",
+    "explanation": "Peyzaj – manzara janri.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-10-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Portret nimani tasvirlaydi?",
+    "image": null,
+    "options": {
+      "A": "Binoni",
+      "B": "Manzarani",
+      "C": "Odam (yoki hayvon)ning yuzi va siymosini",
+      "D": "Faqat gul"
+    },
+    "answer": "C",
+    "explanation": "Portret – shaxs siymosi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-11-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Akvarel bo'yog'ining xususiyati qaysi?",
+    "image": null,
+    "options": {
+      "A": "Moyli, qalin",
+      "B": "Quruq bo'ladi",
+      "C": "Suv bilan suyultirilib shaffof qatlam beradi",
+      "D": "Qattiq tayoqcha"
+    },
+    "answer": "C",
+    "explanation": "Akvarel suvda eriydi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-12-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qalamtasvirda soya va yorug'likni ifodalash nima deyiladi?",
+    "image": null,
+    "options": {
+      "A": "Kesish",
+      "B": "Shtrix berish (shtrixlash)",
+      "C": "Bo'yash",
+      "D": "Yopishtirish"
+    },
+    "answer": "B",
+    "explanation": "Shtrix chiziqlar bilan tus beriladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-13-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbek milliy naqshlaridan qaysi biri o'simliksimon?",
+    "image": null,
+    "options": {
+      "A": "Girih",
+      "B": "Geometrik",
+      "C": "Zig-zag",
+      "D": "Islimiy"
+    },
+    "answer": "D",
+    "explanation": "Islimiy – o'simliksimon naqsh.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-14-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Girih naqshi nimaga asoslangan?",
+    "image": null,
+    "options": {
+      "A": "Geometrik shakllarga",
+      "B": "Odam tasviriga",
+      "C": "Hayvon shakllariga",
+      "D": "O'simlik novdalariga"
+    },
+    "answer": "A",
+    "explanation": "Girih – geometrik naqsh.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-15-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Miniatura san'ati qaysi kitob tasvirlari bilan bog'liq?",
+    "image": null,
+    "options": {
+      "A": "Qo'lyozma kitoblar tasvirlari",
+      "B": "Devor rasmlari",
+      "C": "Me'morchilik",
+      "D": "Haykaltaroshlik"
+    },
+    "answer": "A",
+    "explanation": "Miniatura – qo'lyozma bezagi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-16-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kamolidin Behzod qaysi san'at turining mashhur ustasi?",
+    "image": null,
+    "options": {
+      "A": "Raqs",
+      "B": "Musiqa",
+      "C": "Miniatura",
+      "D": "Haykaltaroshlik"
+    },
+    "answer": "C",
+    "explanation": "Behzod – o'rta asr miniaturachisi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-17-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Rang kontrasti nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Bir xil ranglarni",
+      "B": "Faqat oq rangni",
+      "C": "Faqat qora rangni",
+      "D": "Bir-biriga qarama-qarshi ranglarning yonma-yon turishini"
+    },
+    "answer": "D",
+    "explanation": "Kontrast – o'zaro keskin farq.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-18-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Naqsh ritmi nima?",
+    "image": null,
+    "options": {
+      "A": "Elementlarning muntazam takrorlanishi",
+      "B": "Tartibsiz joylashuv",
+      "C": "Faqat bitta element",
+      "D": "Faqat rang"
+    },
+    "answer": "A",
+    "explanation": "Ritm – takrorlanish tartibi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-19-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Amaliy san'at namunasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Kulolchilik buyumi",
+      "B": "Kino",
+      "C": "Plakat",
+      "D": "Fotosurat"
+    },
+    "answer": "A",
+    "explanation": "Amaliy san'at – kundalik buyumlarni bezash.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d7-20-s7",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'quvchi ijodiy ishini baholashda qaysi mezon eng muhim?",
+    "image": null,
+    "options": {
+      "A": "Originalligi, kompozitsiya va rang uyg'unligi",
+      "B": "Faqat tezligi",
+      "C": "Faqat o'lchami",
+      "D": "Faqat qog'oz turi"
+    },
+    "answer": "A",
+    "explanation": "Ijodiy ish mezonlari oldindan ma'lum bo'lishi kerak.",
+    "session": 7,
+    "difficulty": "hard"
   }
 ];
