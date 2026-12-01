@@ -49260,5 +49260,2885 @@ window.QUESTIONS_DB = [
     "explanation": "Mezonlar oldindan ma'lum – shaffoflik.",
     "session": 7,
     "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-m8-1-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Murakkab mavzularni o'zlashtirishdagi qiyinchiliklar",
+    "question": "O'quvchi mavzuni o'zlashtira olmayotganda o'qituvchi birinchi navbatda nimani aniqlaydi?",
+    "image": null,
+    "options": {
+      "A": "Faqat davomatini",
+      "B": "Faqat bahosini",
+      "C": "Faqat uy vazifasi hajmini",
+      "D": "Qiyinchilikning aniq sababini (tushuncha bo'shlig'i, hisoblash, matematik til, motivatsiya)"
+    },
+    "answer": "D",
+    "explanation": "Sabab aniqlansa, mos yechim tanlanadi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-m8-2-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Murakkab mavzularni o'zlashtirishdagi qiyinchiliklar",
+    "question": "Tashxislovchi qisqa formativ topshiriqning maqsadi nima?",
+    "image": null,
+    "options": {
+      "A": "O'quvchilarni jazolash",
+      "B": "Dars vaqtini to'ldirish",
+      "C": "Yakuniy baho qo'yish",
+      "D": "Bilim bo'shlig'ini tezda aniqlash"
+    },
+    "answer": "D",
+    "explanation": "Formativ topshiriq darsni yo'naltiradi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-m8-3-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Murakkab mavzularni o'zlashtirishdagi qiyinchiliklar",
+    "question": "Xatolar ustida ishlashning samarali usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Xatoni e'tiborsiz qoldirish",
+      "B": "Xato turini tasniflab, sababini birgalikda tahlil qilish",
+      "C": "Faqat javobni ko'chirib yozish",
+      "D": "Xatoni qizil qalam bilan chizish"
+    },
+    "answer": "B",
+    "explanation": "Xato tahlili tushunishni chuqurlashtiradi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-m8-4-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Murakkab mavzularni o'zlashtirishdagi qiyinchiliklar",
+    "question": "Tabaqalashtirilgan (differensial) topshiriq nima uchun qo'llanadi?",
+    "image": null,
+    "options": {
+      "A": "Darsni qisqartirish uchun",
+      "B": "Turli darajadagi o'quvchilar bir dars doirasida o'sishi uchun",
+      "C": "Baholashni osonlashtirish uchun",
+      "D": "Faqat kuchli o'quvchilar uchun"
+    },
+    "answer": "B",
+    "explanation": "Differensial topshiriqlar individual ehtiyojni hisobga oladi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-m8-5-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Murakkab mavzularni o'zlashtirishdagi qiyinchiliklar",
+    "question": "Matematik tilni o'zlashtirishga yordam beradigan usul qaysi?",
+    "image": null,
+    "options": {
+      "A": "Atamalarni yodlatish",
+      "B": "Muhokamani cheklash",
+      "C": "Atamalar ustida maqsadli ishlash va matematik muhokamani tashkil etish",
+      "D": "Faqat formulalarni yozdirish"
+    },
+    "answer": "C",
+    "explanation": "Til – matematik fikrlash vositasi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-d8-1-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kubning qirrasi 4 sm bo'lsa, uning to'la sirti yuzi necha sm²?",
+    "image": null,
+    "options": {
+      "A": "64",
+      "B": "16",
+      "C": "48",
+      "D": "96"
+    },
+    "answer": "D",
+    "explanation": "S = 6a² = 6·16 = 96.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d8-2-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hajmi 27 sm³ bo'lgan kubning diagonali (fazoviy) necha sm?",
+    "image": null,
+    "options": {
+      "A": "3√3",
+      "B": "6",
+      "C": "9",
+      "D": "3√2"
+    },
+    "answer": "A",
+    "explanation": "Qirra a = 3; fazoviy diagonal a√3 = 3√3.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d8-3-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "To'g'ri burchakli parallelepipedning o'lchamlari 3, 4 va 12 bo'lsa, fazoviy diagonali necha?",
+    "image": null,
+    "options": {
+      "A": "15",
+      "B": "19",
+      "C": "13",
+      "D": "12"
+    },
+    "answer": "C",
+    "explanation": "d = √(9 + 16 + 144) = 13.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d8-4-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "sin²α + cos²α ifodaning qiymati nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "0",
+      "B": "sin2α",
+      "C": "1",
+      "D": "2"
+    },
+    "answer": "C",
+    "explanation": "Asosiy trigonometrik ayniyat.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d8-5-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "tg α = 3/4 va α – o'tkir burchak bo'lsa, cos α nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "3/5",
+      "B": "3/4",
+      "C": "5/4",
+      "D": "4/5"
+    },
+    "answer": "D",
+    "explanation": "Katetlar 3 va 4, gipotenuza 5; cos = 4/5.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d8-6-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "cos 120° ning qiymati qanday?",
+    "image": null,
+    "options": {
+      "A": "−√3/2",
+      "B": "√3/2",
+      "C": "1/2",
+      "D": "−1/2"
+    },
+    "answer": "D",
+    "explanation": "cos120° = −cos60° = −1/2.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d8-7-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "sin 15°·cos 15° ifodaning qiymati nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "1/8",
+      "B": "1/2",
+      "C": "√3/4",
+      "D": "1/4"
+    },
+    "answer": "D",
+    "explanation": "sinα·cosα = (1/2)·sin2α = (1/2)·sin30° = 1/4.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d8-8-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "5 ta turli kitobni javonga necha xil usul bilan terish mumkin?",
+    "image": null,
+    "options": {
+      "A": "60",
+      "B": "25",
+      "C": "120",
+      "D": "24"
+    },
+    "answer": "C",
+    "explanation": "5! = 120.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d8-9-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "10 kishilik guruhdan 2 kishilik delegatsiyani necha usulda tanlash mumkin?",
+    "image": null,
+    "options": {
+      "A": "90",
+      "B": "20",
+      "C": "100",
+      "D": "45"
+    },
+    "answer": "D",
+    "explanation": "C(10;2) = 45.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d8-10-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tanga ketma-ket 3 marta tashlanganda kamida bitta gerb chiqish ehtimoli nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "7/8",
+      "B": "1/2",
+      "C": "1/8",
+      "D": "3/8"
+    },
+    "answer": "A",
+    "explanation": "1 − (1/2)³ = 7/8.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d8-11-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qutida 3 ta qizil va 5 ta ko'k shar bor. Tasodifiy olingan sharning qizil bo'lish ehtimoli nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "3/5",
+      "B": "3/8",
+      "C": "5/8",
+      "D": "1/3"
+    },
+    "answer": "B",
+    "explanation": "3 : 8.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d8-12-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Maxrajida ildiz bo'lgan ifodani soddalashtiring: 6/√3.",
+    "image": null,
+    "options": {
+      "A": "3√2",
+      "B": "6√3",
+      "C": "√3",
+      "D": "2√3"
+    },
+    "answer": "D",
+    "explanation": "6/√3 = 6√3/3 = 2√3.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d8-13-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Funksiya f(x) = x² − 4x + 3 ning eng kichik qiymati nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "−4",
+      "B": "−1",
+      "C": "3",
+      "D": "0"
+    },
+    "answer": "B",
+    "explanation": "Uchi x = 2: f(2) = 4 − 8 + 3 = −1.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d8-14-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tengsizlikni yeching: x² − 5x + 6 < 0.",
+    "image": null,
+    "options": {
+      "A": "x < 2 yoki x > 3",
+      "B": "x > 3",
+      "C": "x < 2",
+      "D": "2 < x < 3"
+    },
+    "answer": "D",
+    "explanation": "Ildizlar 2 va 3; parabola shoxlari yuqoriga, manfiy qiymat ildizlar orasida.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d8-15-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Prizmaning asosi tomoni 6 sm bo'lgan kvadrat, balandligi 5 sm. Hajmi necha sm³?",
+    "image": null,
+    "options": {
+      "A": "360",
+      "B": "60",
+      "C": "150",
+      "D": "180"
+    },
+    "answer": "D",
+    "explanation": "V = 6²·5 = 180.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-mat-200077-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Stereometriya (fazoviy geometriya)",
+    "question": "Binoning 6-qavatigacha bo‘lgan zinaning uzunligi 2-qavatgacha bo‘lgan zinaning uzunligidan necha marta uzun? (qavatlar orasidagi zinalar soni bir xil deb hisoblansin)",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "4",
+      "D": "2.5"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 5",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-mat-200080-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Ikki yil oldin Yusuf va Ahmad birgalikda 15 yosh edilar. Hozir Ahmad 13 yoshda. Yusuf necha yildan keyin 9 yoshga to‘ladi?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "5",
+      "D": "2"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 3",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200082-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Avtobus ertalab soat 08:19 da kelishi kerak. Kecha men soatim bo‘yicha bekatga 2 daqiqa kechikib keldim. Biroq soatim 6 daqiqa oldinga surilib qolgan ekan. Avtobus esa o‘z vaqtidan 3 daqiqa kechikib keldi. Kecha ertalab avtobusni necha daqiqa kutdim?",
+    "image": null,
+    "options": {
+      "A": "9 daqiqa",
+      "B": "7 daqiqa",
+      "C": "5 daqiqa",
+      "D": "11 daqiqa"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 7 daqiqa",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200084-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Vertolyot shamolga qarshi 170 km/soat tezlik bilan, shamol yo‘nalishida 210 km/soat tezlik bilan uchdi. U shamolsiz kuni 2 soatda qancha masofa uchadi?",
+    "image": null,
+    "options": {
+      "A": "360",
+      "B": "420",
+      "C": "400",
+      "D": "380"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 380",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200085-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Azamjonning akasi va singlisi bor. Uchalasining yoshini qo‘shib hisoblaganda 37 yosh. 6 yildan keyin ularning yoshini qo‘shganda qancha bo‘ladi?",
+    "image": null,
+    "options": {
+      "A": "43",
+      "B": "61",
+      "C": "55",
+      "D": "49"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 55",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200086-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "2 nafar ishchi 2 soatda 2 ta kalit yasasa, 4 nafar ishchi 4 soatda nechta kalit yasaydi?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "8",
+      "D": "6"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 8",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200091-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Ikki poyezd bir-biriga qarab harakatlanmoqda. Birinchisining tezligi 10 m/s, ikkinchisiniki esa 15 m/s. Poyezdlarning uzunliklari mos ravishda 350 m va 400 m bo'lsa, ular bir-birining yonidan to'liq o'tib ketishi uchun qancha vaqt ketadi?",
+    "image": null,
+    "options": {
+      "A": "25 sekund",
+      "B": "30 sekund",
+      "C": "20 sekund",
+      "D": "35 sekund"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 30 sekund",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200092-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Durdonada 9 dona qog‘oz bor edi. U ba’zi qog‘ozlarni har birini uch bo‘lakka kesdi. Shundan so‘ng hammasi bo‘lib 15 dona qog‘oz bo‘lagi (kesilmaganlari ham hisobda) hosil bo‘ldi. Durdona nechta qog‘ozni kesmagan?",
+    "image": null,
+    "options": {
+      "A": "7 ta",
+      "B": "3 ta",
+      "C": "6 ta",
+      "D": "2 ta"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 6 ta",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200093-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Kombinatorika, ehtimollar va statistika",
+    "question": "Abdulloh Bahodir aldayotganligini aytmoqda. Bahodir Doniyor aldayotganligini aytmoqda. Doniyor Firdavsning aldayotganligini aytmoqda. Firdavs esa Abdulloh aldayotganligini aytmoqda. Bolalardan nechtasi aldamoqda?",
+    "image": null,
+    "options": {
+      "A": "hech biri",
+      "B": "bittasi",
+      "C": "ikkitasi",
+      "D": "hammasi"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: ikkitasi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200096-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
+    "question": "Restoran kassasining ikki bosqichli parolining birinchisi 6847K, ikkinchisi 684K7. Birinchi parol ikkinchisidan 18 ga katta bo‘lsa, K sonini toping.",
+    "image": null,
+    "options": {
+      "A": "6",
+      "B": "7",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 5",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200103-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Shilliqqurt 9 metr uzunlikdagi daraxtga o‘rmalab chiqyapti. U bir kunda 3 metr yuqoriga chiqadi va 2 metr pastga tushadi. Shilliqqurt necha kunda ilk bora daraxt tepasiga chiqadi?",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "11",
+      "C": "7",
+      "D": "6"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 7",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200108-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Sinfdagi o‘g‘il bolalar soni qizlar sonidan 4 baravar ko‘p. Qiz bolalar o‘g‘il bolalarga nisbatan 21 nafarga kam bo‘lsa, bu sinfda nechta o‘quvchi bor?",
+    "image": null,
+    "options": {
+      "A": "42",
+      "B": "28",
+      "C": "35",
+      "D": "32"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 35",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200111-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Hasan Zuhradan 3 soat kam, Toxir esa Zuhradan 2 soat ko‘p uxladi. Ularning uchtasi jami 26 soat uxlagan bo‘lsa, Zuhra necha soat uxlagan?",
+    "image": null,
+    "options": {
+      "A": "10 soat",
+      "B": "7 soat",
+      "C": "8 soat",
+      "D": "9 soat"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 9 soat",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200112-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Nodir bozordan faqat kilogrami 4 dollarlik va 5 dollarlik qulupnay xarid qilmoqchi (kilogrammlar butun son). U jami 108 dollar evaziga eng ko‘pi bilan necha kilogramm 5 dollarlik qulupnay xarid qilishi mumkin?",
+    "image": null,
+    "options": {
+      "A": "20",
+      "B": "19",
+      "C": "18",
+      "D": "21"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 20",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200113-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Sinfda 11 ta qiz va 16 ta o‘g‘il bola bor. Agar sinfdagi o‘quvchilarning uchdan ikki qismi sayrga chiqsa, ulardan eng kamida nechtasi o‘g‘il bola bo‘ladi?",
+    "image": null,
+    "options": {
+      "A": "7",
+      "B": "6",
+      "C": "2",
+      "D": "5"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 7",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200114-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Kombinatorika, ehtimollar va statistika",
+    "question": "Agar ziyofatda yigirma to‘rt kishi bo‘lsa va har bir kishi qolganlarning har biri bilan bir marta qo‘l siqib so‘rashgan bo‘lsa, qancha qo‘l siqib salomlashish hosil bo‘ladi?",
+    "image": null,
+    "options": {
+      "A": "552",
+      "B": "276",
+      "C": "274",
+      "D": "576"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 276",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200118-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Agar Alisher maktabga avtomobilda borib, piyoda qaytib kelsa, u jami 3 soat yo‘lda bo‘ladi. Agar faqat avtomobilda borib kelsa, 1 soat yo‘lda bo‘ladi. Agar u maktabga piyoda borib yana piyoda qaytsa, qancha vaqt ketadi?",
+    "image": null,
+    "options": {
+      "A": "3,5 soat",
+      "B": "4,5 soat",
+      "C": "5 soat",
+      "D": "4 soat"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 5 soat",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200130-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
+    "question": "2021 sonidagi raqamlar yig‘indisi 5 ga teng. Shu xossaga ega 2021 dan katta bo‘lgan eng kichik sonni toping",
+    "image": null,
+    "options": {
+      "A": "2030",
+      "B": "2300",
+      "C": "2210",
+      "D": "2023"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 2030",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200142-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Planimetriya (tekislikdagi geometriya)",
+    "question": "Rombning uchidan tushirilgan balandligi uning tomonini, o‘tkir burchagi uchidan boshlab hisoblaganda, 3 va 2 ga teng kesmalarga bo‘ladi. Rombning yuzini toping.",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "20",
+      "C": "30",
+      "D": "40"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 20",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200146-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Sharbat belgilangan narxdan 40% chegirma bilan sotilsa, 20% zarar qilinadi. Bu zarar 600 soʻm ekanligi maʻlum. Sharbatni chegirma qilinmasdan sotilganda necha soʻm foyda qilinadi?",
+    "image": null,
+    "options": {
+      "A": "800",
+      "B": "1200",
+      "C": "1000",
+      "D": "600"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 1000",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-m8-1-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Informatikada PBL",
+    "question": "Loyihaga asoslangan ta'lim (PBL) nima?",
+    "image": null,
+    "options": {
+      "A": "Faqat test yechish",
+      "B": "Faqat ma'ruza",
+      "C": "Faqat yodlash",
+      "D": "O'quvchilar real muammoni hal qilib, mahsulot yaratadigan ta'lim"
+    },
+    "answer": "D",
+    "explanation": "PBL – amaliy, muammoga yo'naltirilgan o'rganish.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-m8-2-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Informatikada PBL",
+    "question": "PBL da «muammoli (driving) savol»ning vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Loyihani yo'naltiruvchi va izlanishga undovchi asosiy savol bo'lish",
+      "B": "Dars mavzusini almashtirish",
+      "C": "Faqat baho berish",
+      "D": "Natijani oldindan aytib berish"
+    },
+    "answer": "A",
+    "explanation": "Driving question loyiha mazmunini belgilaydi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-m8-3-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Informatikada PBL",
+    "question": "Loyihada oraliq nazorat (milestone) nima uchun kerak?",
+    "image": null,
+    "options": {
+      "A": "Jarayonni kuzatib, kechikish va xatolarni o'z vaqtida aniqlash uchun",
+      "B": "Faqat yakuniy baho uchun",
+      "C": "O'quvchini jazolash uchun",
+      "D": "Loyihani qisqartirish uchun"
+    },
+    "answer": "A",
+    "explanation": "Milestone – oraliq nazorat nuqtasi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-m8-4-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Informatikada PBL",
+    "question": "Loyihani baholashning eng to'g'ri vositasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Tasodifiy baho",
+      "B": "Faqat taqdimot vaqti",
+      "C": "Faqat o'qituvchining taassuroti",
+      "D": "Oldindan ma'lum rubrika"
+    },
+    "answer": "D",
+    "explanation": "Rubrika mezonlarni shaffof qiladi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-m8-5-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Informatikada PBL",
+    "question": "PBL dagi tipik qiyinchilik qaysi?",
+    "image": null,
+    "options": {
+      "A": "Sinfning kattaligi",
+      "B": "Internetning yo'qligi",
+      "C": "Mavzuning yuzakiligi va o'quvchilar faolligining notekisligi",
+      "D": "Darslikning yo'qligi"
+    },
+    "answer": "C",
+    "explanation": "Bu qiyinchiliklar loyiha rejasi va rollar bilan kamaytiriladi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-d8-1-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python'da a = [3, 1, 2]; a.sort(); print(a) nimani chiqaradi?",
+    "image": null,
+    "options": {
+      "A": "[3, 2, 1]",
+      "B": "[3, 1, 2]",
+      "C": "[1, 2, 3]",
+      "D": "None"
+    },
+    "answer": "C",
+    "explanation": "sort() ro'yxatni o'sish tartibida tartiblaydi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d8-2-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python'da len('Salom dunyo') qiymati nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "12",
+      "B": "9",
+      "C": "10",
+      "D": "11"
+    },
+    "answer": "D",
+    "explanation": "Bo'sh joy ham belgi: 5 + 1 + 5 = 11.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d8-3-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "x = 17; print(x % 5, x // 5) nimani chiqaradi?",
+    "image": null,
+    "options": {
+      "A": "3 2",
+      "B": "2 2",
+      "C": "2 3",
+      "D": "3 3"
+    },
+    "answer": "C",
+    "explanation": "17 % 5 = 2, 17 // 5 = 3.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d8-4-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "while sikli qanday vaziyatda to'xtamaydi?",
+    "image": null,
+    "options": {
+      "A": "break yozilsa",
+      "B": "Sikl tanasi bo'sh bo'lsa",
+      "C": "Shart doim rost qolsa",
+      "D": "Shart yolg'on bo'lsa"
+    },
+    "answer": "C",
+    "explanation": "Doim rost shart cheksiz siklni beradi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d8-5-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python'da d = {'a': 1, 'b': 2}; print(d['b']) nimani chiqaradi?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "Xato",
+      "D": "'b'"
+    },
+    "answer": "B",
+    "explanation": "Kalit 'b' qiymati 2.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d8-6-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagilardan qaysi biri Python'da ro'yxat (list) hosil qiladi?",
+    "image": null,
+    "options": {
+      "A": "[1, 2, 3]",
+      "B": "{1, 2, 3}",
+      "C": "(1, 2, 3)",
+      "D": "'1, 2, 3'"
+    },
+    "answer": "A",
+    "explanation": "Kvadrat qavs – list.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d8-7-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Binar qidiruv algoritmi ishlashi uchun massiv qanday bo'lishi shart?",
+    "image": null,
+    "options": {
+      "A": "Tartiblangan",
+      "B": "Faqat butun sonli",
+      "C": "Teskari",
+      "D": "Bo'sh"
+    },
+    "answer": "A",
+    "explanation": "Binar qidiruv tartiblangan massivda ishlaydi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d8-8-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "16 elementli tartiblangan massivda binar qidiruv eng ko'pi bilan taxminan nechta solishtirish qiladi?",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "5",
+      "C": "16",
+      "D": "2"
+    },
+    "answer": "B",
+    "explanation": "log₂16 + 1 = 5.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d8-9-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Rekursiv funksiyada to'xtash sharti (bazaviy holat) nima uchun kerak?",
+    "image": null,
+    "options": {
+      "A": "Hech narsa uchun",
+      "B": "Tezlikni oshirish uchun",
+      "C": "Cheksiz chaqirilishning oldini olish uchun",
+      "D": "Xotirani ko'paytirish uchun"
+    },
+    "answer": "C",
+    "explanation": "Bazaviy holatsiz rekursiya tugamaydi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d8-10-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "SQL'da jadvaldan barcha qatorlarni tanlash buyrug'i qaysi?",
+    "image": null,
+    "options": {
+      "A": "GET ALL jadval",
+      "B": "PICK * jadval",
+      "C": "SHOW jadval",
+      "D": "SELECT * FROM jadval"
+    },
+    "answer": "D",
+    "explanation": "SELECT * – barcha ustunlarni tanlash.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d8-11-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "HTML'da gipermurojaat yaratish uchun qaysi teg ishlatiladi?",
+    "image": null,
+    "options": {
+      "A": "<a>",
+      "B": "<table>",
+      "C": "<img>",
+      "D": "<p>"
+    },
+    "answer": "A",
+    "explanation": "<a href=...> – havola.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d8-12-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ikkilik sanoq sistemasida 1111₂ + 1₂ natijasi qanday?",
+    "image": null,
+    "options": {
+      "A": "10000₂",
+      "B": "11110₂",
+      "C": "10001₂",
+      "D": "1112₂"
+    },
+    "answer": "A",
+    "explanation": "15 + 1 = 16 = 10000₂.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d8-13-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Axborot hajmi 3 Kbayt nechta bitga teng (ikkilik hisobda)?",
+    "image": null,
+    "options": {
+      "A": "3 072",
+      "B": "8 000",
+      "C": "24 576",
+      "D": "3 000"
+    },
+    "answer": "C",
+    "explanation": "3·1024·8 = 24 576.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d8-14-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi tarmoq protokoli veb-sahifalarni uzatadi?",
+    "image": null,
+    "options": {
+      "A": "SSH",
+      "B": "FTP",
+      "C": "HTTP",
+      "D": "SMTP"
+    },
+    "answer": "C",
+    "explanation": "HTTP – gipermatn uzatish protokoli.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d8-15-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "PBL loyihasida dasturiy mahsulotning ishlashini tekshiruvchi bosqich nima deyiladi?",
+    "image": null,
+    "options": {
+      "A": "Testlash",
+      "B": "Rejalashtirish",
+      "C": "Ideya yig'ish",
+      "D": "Taqdimot"
+    },
+    "answer": "A",
+    "explanation": "Testlash – xatolarni aniqlash bosqichi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3115-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Operatsion tizimda jarayon holatlari (process states) qanday ketma-ketlikda o'zgaradi?",
+    "image": null,
+    "options": {
+      "A": "Yangi (New) → Tayyor (Ready) → Ishlamoqda (Running) → Kutish (Waiting) / Tugallangan (Terminated)",
+      "B": "Yangi → Ishlamoqda → Tayyor → Tugallangan",
+      "C": "Kutish → Tayyor → Tugallangan → Yangi",
+      "D": "Ishlamoqda → Tayyor → Yangi → Tugallangan"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Yangi (New) → Tayyor (Ready) → Ishlamoqda (Running) → Kutish (Waiting) / Tugallangan (Terminated)",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3116-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Kesh xotiraning L1, L2, L3 darajalari o'rtasidagi farq nima va protsessor ulardan qaysi tartibda foydalanadi?",
+    "image": null,
+    "options": {
+      "A": "L1 eng kichik va eng tez (protsessor yadrosida), L2 o'rta, L3 eng katta va nisbatan sekin; protsessor L1 → L2 → L3 → RAM tartibida qidiradi",
+      "B": "L1 faqat operatsion tizim uchun, L2 foydalanuvchi dasturlari uchun, L3 internet uchun",
+      "C": "L3 eng kichik va eng tez, L1 eng katta va eng sekin; teskari tartibda qidiradi",
+      "D": "Ularning hajmi bir xil, faqat ishlatilishi farqli"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: L1 eng kichik va eng tez (protsessor yadrosida), L2 o'rta, L3 eng katta va nisbatan sekin; protsessor L1 → L2 → L3 → RAM tartibida qidiradi",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3117-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Shannon axborot nazariyasida \"entropiya\" tushunchasi axborot miqdori bilan qanday bog'liq?",
+    "image": null,
+    "options": {
+      "A": "Entropiya faqat termodynamikaga taalluqli, axborot nazariyasida ishlatilmaydi",
+      "B": "Entropiya yuqori bo'lganda axborot miqdori kamayadi",
+      "C": "Entropiya doimo 0 ga teng bo'ladi, axborot miqdori bilan bog'liq emas",
+      "D": "Entropiya qanchalik yuqori bo'lsa, xabar tarkibidagi noaniqlik va shu bilan birga axborot miqdori shunchalik ko'p; bir xilda takrorlanadigan xabar minimal entropiyaga ega"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Entropiya qanchalik yuqori bo'lsa, xabar tarkibidagi noaniqlik va shu bilan birga axborot miqdori shunchalik ko'p; bir xilda takrorlanadigan xabar minimal entropiyaga ega",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3118-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "RISC va CISC protsessor arxitekturalari o'rtasidagi asosiy falsafiy farq nima?",
+    "image": null,
+    "options": {
+      "A": "RISC faqat mobil qurilmalar uchun, CISC faqat serverlar uchun",
+      "B": "RISC — oddiy, kam sonli ko'rsatmalar, har biri bir taktda bajariladi, kompilyator murakkablikni hal qiladi; CISC — murakkab, ko'p sonli ko'rsatmalar, bitta ko'rsatma bir necha amallarni bajarishi mumkin",
+      "C": "Ikkisi bir xil, faqat nomi farqli",
+      "D": "RISC — ko'p va murakkab ko'rsatmalar; CISC — kam va oddiy ko'rsatmalar"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: RISC — oddiy, kam sonli ko'rsatmalar, har biri bir taktda bajariladi, kompilyator murakkablikni hal qiladi; CISC — murakkab, ko'p sonli ko'rsatmalar, bitta ko'rsatma bir necha amallarni bajarishi mumkin",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3119-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Disk fragmentatsiyasi (disk fragmentation) nima va u kompyuter unumdorligiga qanday ta'sir qiladi?",
+    "image": null,
+    "options": {
+      "A": "Diskni to'ldirib qo'yish va yangi joy qolmasligi",
+      "B": "Disk haroratining ortib ketishi natijasida ma'lumotlar buzilishi",
+      "C": "Diskdagi fayllarning o'z-o'zidan o'chib ketishi",
+      "D": "Fayllar diskda ketma-ket emas, balki tarqoq joylarda saqlanishi; HDD ning o'qish-yozish boshi ko'proq harakatlanishi kerak bo'lib, kirish vaqtini oshiradi (SSD da amaliy ta'siri minimal)"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Fayllar diskda ketma-ket emas, balki tarqoq joylarda saqlanishi; HDD ning o'qish-yozish boshi ko'proq harakatlanishi kerak bo'lib, kirish vaqtini oshiradi (SSD da amaliy ta'siri minimal)",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3120-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Operatsion tizimda \"deadlock\" (o'lik qulf) holati qachon yuzaga keladi va Coffman shartlariga ko'ra uni oldini olish uchun qaysi shart buzilishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Jarayon juda ko'p xotira ishlatganda; faqat xotirani cheklab hal qilinadi",
+      "B": "Bir necha jarayon bir-birini cheksiz kutganda; Coffman shartlari: o'zaro istisno, ushlab turish va kutish, majburiy olib qo'ymaslik, doiraviy kutish — bittasini buzish deadlock ni bartaraf etadi",
+      "C": "Protsessor juda isib ketganda; sovutish tizimi orqali hal qilinadi",
+      "D": "Internet aloqasi uzilganda; tarmoqni qayta ulash orqali hal qilinadi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Bir necha jarayon bir-birini cheksiz kutganda; Coffman shartlari: o'zaro istisno, ushlab turish va kutish, majburiy olib qo'ymaslik, doiraviy kutish — bittasini buzish deadlock ni bartaraf etadi",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3121-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Zamonaviy kompyuterlarda \"moore qonuni\" nima va u hozirgi kunda qay darajada o'z kuchini saqlab qolmoqda?",
+    "image": null,
+    "options": {
+      "A": "Kompyuter xotirasi har yili 10 barobarga ortadi; hozir ham to'liq kuchida",
+      "B": "Internet tezligi har 6 oyda ikki baravar ortadi; hali ham ishlaydi",
+      "C": "Protsessor tezligi har 5 yilda ikki baravar ortadi; texnologiya cheklamasiz rivojlanmoqda",
+      "D": "Mikrosxemadagi tranzistorlar soni taxminan har 2 yilda ikki baravar ortadi (Gordon Moore, 1965); fizik chegaralar — atom o'lchami va issiqliq dissipatsiyasi — tufayli bu sur'at sekinlashib, sanoat katta qiyinliklarga duch kelmoqda"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Mikrosxemadagi tranzistorlar soni taxminan har 2 yilda ikki baravar ortadi (Gordon Moore, 1965); fizik chegaralar — atom o'lchami va issiqliq dissipatsiyasi — tufayli bu sur'at sekinlashib, sanoat katta qiyinliklarga duch kelmoqda",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3122-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Fayl tizimida inode (index node) tushunchasi Unix/Linux tizimlarida qanday vazifani bajaradi?",
+    "image": null,
+    "options": {
+      "A": "Fayllarni zichlashtirish uchun ishlatiladigan maxsus format",
+      "B": "Faqat fayl hajmini saqlaydi",
+      "C": "Fayl nomi va uning kengaytmasini saqlaydi",
+      "D": "Har bir fayl uchun metama'lumotlarni (o'lcham, huquqlar, yaratilgan vaqt, disk bloklariga ko'rsatgichlar) saqlaydi; fayl nomi inode ga ko'rsatgich bo'lib, bir inode bir necha nomlarga (hard link) ega bo'lishi mumkin"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Har bir fayl uchun metama'lumotlarni (o'lcham, huquqlar, yaratilgan vaqt, disk bloklariga ko'rsatgichlar) saqlaydi; fayl nomi inode ga ko'rsatgich bo'lib, bir inode bir necha nomlarga (hard link) ega bo'lishi mumkin",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3123-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Kompyuter arxitekturasida \"bottleneck\" (von Neumann to'sig'i) muammosi nima va zamonaviy tizimlar uni qanday yengillashtiradi?",
+    "image": null,
+    "options": {
+      "A": "Qattiq diskning sekin ishlashi; SSD orqali hal qilinadi",
+      "B": "Operatsion tizimning haddan tashqari ko'p xotira egalllashi; kam xotira ishlatish orqali hal qilinadi",
+      "C": "Internet tarmoqidagi sekinlik; kuchli serverlar orqali hal qilinadi",
+      "D": "Protsessor va RAM o'rtasidagi shina o'tkazuvchanligining cheklanganligi; kesh xotira ierarxiyasi, memory interleaving va keng shinali xotira (DRAM) texnologiyalari orqali yengillanadi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Protsessor va RAM o'rtasidagi shina o'tkazuvchanligining cheklanganligi; kesh xotira ierarxiyasi, memory interleaving va keng shinali xotira (DRAM) texnologiyalari orqali yengillanadi",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3124-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Littleendian va bigendian bayt tartibi nima va bu farq qachon amaliy ahamiyat kasb etadi?",
+    "image": null,
+    "options": {
+      "A": "Little-endian faqat Windows da, Big-endian faqat Linux da qo'llaniladi",
+      "B": "Little-endian — eng kichik bayt past manzilda saqlanadi (x86); Big-endian — eng katta bayt past manzilda (tarmoq protokollari); turli arxitekturalar o'rtasida ma'lumot almashganda yoki tarmoq protokollarida endianness muvofiqlashtirilishi lozim",
+      "C": "Ikkisi bir xil ma'noni anglatadi, faqat turli kompaniyalar terminologiyasi",
+      "D": "Little-endian — faqat little fayllar uchun; Big-endian — katta fayllar uchun; faylni o'qishda farq qilmaydi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Little-endian — eng kichik bayt past manzilda saqlanadi (x86); Big-endian — eng katta bayt past manzilda (tarmoq protokollari); turli arxitekturalar o'rtasida ma'lumot almashganda yoki tarmoq protokollarida endianness muvofiqlashtirilishi lozim",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3125-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Operatsion tizimda sahifali xotira (paging) va segmentli xotira (segmentation) o'rtasidagi konseptual farq hamda zamonaviy tizimlardagi kombinatsiyalashgan yondashuv qanday?",
+    "image": null,
+    "options": {
+      "A": "Paging — antivirus texnologiyasi; Segmentation — fayl tizimi texnologiyasi",
+      "B": "Paging va Segmentation bir xil tushuncha, faqat turli operatsion tizimlarda turlicha nomlanadi",
+      "C": "Paging — faqat diskda, Segmentation — faqat RAMda; ikkalasi birlashtirilmaydi",
+      "D": "Paging — xotirani bir xil o'lchamli bloklarga (sahifalar) bo'ladi, tashqi fragmentatsiyani bartaraf etadi; Segmentation — mantiqiy bloklarga (kod, stek, data) bo'ladi, ichki fragmentatsiyani kamaytiradi; zamonaviy CPU lar (x86-64) ikkalasini birlashtiradi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Paging — xotirani bir xil o'lchamli bloklarga (sahifalar) bo'ladi, tashqi fragmentatsiyani bartaraf etadi; Segmentation — mantiqiy bloklarga (kod, stek, data) bo'ladi, ichki fragmentatsiyani kamaytiradi; zamonaviy CPU lar (x86-64) ikkalasini birlashtiradi",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3127-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Kompyuter arxitekturasida \"branch prediction\" (tarmoq bashorati) nima va noto'g'ri bashorat pipeline unumdorligiga qanday ta'sir qiladi?",
+    "image": null,
+    "options": {
+      "A": "Shartli o'tish ko'rsatmasi natijasini oldindan taxmin qilib, pipeline ni to'xtatmasdan davom ettirish texnikasi; noto'g'ri bashoratda pipeline tozalanadi (pipeline flush) va bir necha takt jazosi (penalty) yuklanadi",
+      "B": "Disk da ma'lumot qaysi sektorda ekanini oldindan taxmin qilish; xato bo'lsa disk qayta o'qiladi",
+      "C": "Tarmoqda keyingi paket qayerga borishini bashorat qilish texnikasi; noto'g'ri bo'lsa internet sekinlashadi",
+      "D": "Foydalanuvchi qaysi dasturni ochishini oldindan bilish; noto'g'ri bo'lsa dastur avtomatik yopiladi"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Shartli o'tish ko'rsatmasi natijasini oldindan taxmin qilib, pipeline ni to'xtatmasdan davom ettirish texnikasi; noto'g'ri bashoratda pipeline tozalanadi (pipeline flush) va bir necha takt jazosi (penalty) yuklanadi",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3129-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Operatsion tizimda \"thrashing\" hodisasi qachon yuzaga keladi va u tizim unumdorligiga qanday halokatli ta'sir ko'rsatadi?",
+    "image": null,
+    "options": {
+      "A": "Juda ko'p faylni bir vaqtda ochganda disk to'lib ketishi; fayllarni o'chirish orqali hal qilinadi",
+      "B": "Jarayonlar uchun RAM etarli bo'lmaganda, OS page swapping ga o'ta ko'p vaqt sarflaydi — foydali ish bajarilishi deyarli nolga tushadi, disk I/O to'yinadi va tizim deyarli muzlab qoladi",
+      "C": "Protsessor juda ko'p ish bajarganda haddan tashqari qizib ketishi; sovutish orqali hal qilinadi",
+      "D": "Internet aloqasi to'yinganda tarmoq ishlashining sekinlashishi; tarmoqni yangilash orqali hal qilinadi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Jarayonlar uchun RAM etarli bo'lmaganda, OS page swapping ga o'ta ko'p vaqt sarflaydi — foydali ish bajarilishi deyarli nolga tushadi, disk I/O to'yinadi va tizim deyarli muzlab qoladi",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3193-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python tilida for i in range(3, 10): tsikl tanasi necha marta bajariladi?",
+    "image": null,
+    "options": {
+      "A": "6 marta",
+      "B": "10 marta",
+      "C": "8 marta",
+      "D": "7 marta"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 7 marta",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3198-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Algoritmlar",
+    "question": "Python kodi: n = 100; c = 0; while n > 1: n = n // 2; c += 1. Tsikl tugagach c nimaga teng?",
+    "image": null,
+    "options": {
+      "A": "7",
+      "B": "6",
+      "C": "5",
+      "D": "50"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 6",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3211-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Algoritmlar",
+    "question": "Psevdokod: k = 0; for i = 1 to 4: for j = 1 to i: k = k + 1. Tsikl tugagach k nimaga teng?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "10",
+      "C": "6",
+      "D": "16"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 10",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3212-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Algoritmlar",
+    "question": "Quyidagi psevdokod necha marta \"Salom\" chiqaradi? for i = 1 to 3: for j = 1 to 4: print(\"Salom\")",
+    "image": null,
+    "options": {
+      "A": "3 marta",
+      "B": "12 marta",
+      "C": "4 marta",
+      "D": "7 marta"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 12 marta",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3213-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Algoritmlar",
+    "question": "C tilidagi kod: int s = 0, x = 2; switch (x) { case 1: s += 1; case 2: s += 2; case 3: s += 3; break; default: s += 10; }. Oxirida s nimaga teng?",
+    "image": null,
+    "options": {
+      "A": "15",
+      "B": "6",
+      "C": "2",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 5",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3214-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Algoritmlar",
+    "question": "for i in range(n): for j in range(n): amal() ko'rinishidagi ikki ichma-ich tsikl Big-O notatsiyasida qanday vaqt murakkabligiga ega?",
+    "image": null,
+    "options": {
+      "A": "O(log n)",
+      "B": "O(n^2)",
+      "C": "O(n)",
+      "D": "O(2^n)"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: O(n^2)",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3215-s8",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Algoritmlar",
+    "question": "Chiziqli qidiruv (linear search) algoritmining vaqt murakkabligi qanday?",
+    "image": null,
+    "options": {
+      "A": "O(log n)",
+      "B": "O(n²)",
+      "C": "O(1)",
+      "D": "O(n)"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: O(n)",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-m8-1-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Ekologik savodxonlik nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Atrof-muhitga ta'sirni tushunish va mas'uliyat bilan harakat qila olish",
+      "B": "Faqat o'simlik nomlarini yodlash",
+      "C": "Faqat daraxt ekish",
+      "D": "Faqat sanoatni to'xtatish"
+    },
+    "answer": "A",
+    "explanation": "Ekologik savodxonlik – bilim, qadriyat va xatti-harakat uyg'unligi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-m8-2-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Ekotizim nima?",
+    "image": null,
+    "options": {
+      "A": "Tirik organizmlar va ularning yashash muhitining o'zaro bog'liq majmuasi",
+      "B": "Faqat o'simliklar jamoasi",
+      "C": "Faqat suv havzasi",
+      "D": "Faqat hayvonlar guruhi"
+    },
+    "answer": "A",
+    "explanation": "Ekotizim – biotik va abiotik omillar birligi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-m8-3-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Iqlim o'zgarishining asosiy sabablaridan biri qaysi?",
+    "image": null,
+    "options": {
+      "A": "Okeanlarning qurishi",
+      "B": "Yer o'qining yo'qolishi",
+      "C": "Quyoshning o'chishi",
+      "D": "Atmosferada issiqxona gazlari (CO₂, CH₄) miqdorining oshishi"
+    },
+    "answer": "D",
+    "explanation": "Issiqxona gazlari harorat oshishiga olib keladi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-m8-4-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Barqaror rivojlanish tamoyili nimani nazarda tutadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat iqtisodiy o'sish",
+      "B": "Hozirgi ehtiyojlarni kelajak avlod imkoniyatiga zarar yetkazmasdan qondirish",
+      "C": "Faqat tabiatni muhofaza qilish",
+      "D": "Resurslarni tezroq sarflash"
+    },
+    "answer": "B",
+    "explanation": "Barqarorlik – ehtiyojlar va imkoniyatlar muvozanati.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-m8-5-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Tabiiy resurslardan oqilona foydalanishga qaysi misol to'g'ri keladi?",
+    "image": null,
+    "options": {
+      "A": "Suvni tejash va chiqindini qayta ishlash",
+      "B": "Chiqindini yoqib yuborish",
+      "C": "Suvni oqizib qo'yish",
+      "D": "O'rmonni to'liq kesish"
+    },
+    "answer": "A",
+    "explanation": "Tejash va qayta ishlash resurslarni asraydi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-d8-1-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Oziq zanjirida ishlab chiqaruvchilar (produtsentlar) qaysi organizmlar?",
+    "image": null,
+    "options": {
+      "A": "Zamburug'lar-destruentlar",
+      "B": "Yashil o'simliklar",
+      "C": "Yirtqichlar",
+      "D": "Otxo'r hayvonlar"
+    },
+    "answer": "B",
+    "explanation": "Produtsentlar fotosintez orqali organik modda hosil qiladi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d8-2-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ekologik piramidada har keyingi trofik darajada energiya qanday o'zgaradi?",
+    "image": null,
+    "options": {
+      "A": "Ortadi",
+      "B": "Taxminan 10 % ga kamayib boradi",
+      "C": "Ikki baravar ortadi",
+      "D": "O'zgarmaydi"
+    },
+    "answer": "B",
+    "explanation": "Lindeman qoidasi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d8-3-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Biosfera haqidagi ta'limotning asoschisi kim?",
+    "image": null,
+    "options": {
+      "A": "G. Mendel",
+      "B": "V.I. Vernadskiy",
+      "C": "I. Pavlov",
+      "D": "Ch. Darvin"
+    },
+    "answer": "B",
+    "explanation": "Vernadskiy «Biosfera» asarini yozgan.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d8-4-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fotosintez natijasida atmosferaga qaysi gaz chiqariladi?",
+    "image": null,
+    "options": {
+      "A": "Karbonat angidrid",
+      "B": "Kislorod",
+      "C": "Metan",
+      "D": "Azot"
+    },
+    "answer": "B",
+    "explanation": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d8-5-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Simbioz (o'zaro foydali hamjihatlik)ga misol qaysi?",
+    "image": null,
+    "options": {
+      "A": "Qurt va qush",
+      "B": "Burgut va quyon",
+      "C": "Dukkakli o'simlik va tuganak bakteriyalari",
+      "D": "Bit va odam"
+    },
+    "answer": "C",
+    "explanation": "Tuganak bakteriyalar azot to'playdi, o'simlik oziq beradi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d8-6-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mitoz bo'linish natijasida bitta hujayradan nechta hujayra hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "2 ta, genetik jihatdan bir xil",
+      "B": "4 ta, gaploid",
+      "C": "4 ta, turlicha",
+      "D": "2 ta, gaploid"
+    },
+    "answer": "A",
+    "explanation": "Mitoz – somatik hujayralar bo'linishi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d8-7-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "RNK tarkibida timinning o'rnini qaysi azot asosi egallaydi?",
+    "image": null,
+    "options": {
+      "A": "Uratsil",
+      "B": "Guanin",
+      "C": "Sitozin",
+      "D": "Adenin"
+    },
+    "answer": "A",
+    "explanation": "RNKda timin o'rniga uratsil bor.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d8-8-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Odam yuragida nechta kamera bor?",
+    "image": null,
+    "options": {
+      "A": "4 ta",
+      "B": "2 ta",
+      "C": "5 ta",
+      "D": "3 ta"
+    },
+    "answer": "A",
+    "explanation": "Ikki bo'lmacha va ikki qorincha.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d8-9-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qon aylanishining kichik doirasida qon qayerda kislorodga boyiydi?",
+    "image": null,
+    "options": {
+      "A": "Yurakda",
+      "B": "O'pkada",
+      "C": "Buyrakda",
+      "D": "Jigarda"
+    },
+    "answer": "B",
+    "explanation": "O'pka alveolalarida gazlar almashinuvi sodir bo'ladi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d8-10-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fermentlarning kimyoviy tabiati qanday?",
+    "image": null,
+    "options": {
+      "A": "Vitamin",
+      "B": "Asosan oqsil",
+      "C": "Uglevod",
+      "D": "Yog'"
+    },
+    "answer": "B",
+    "explanation": "Ko'pchilik fermentlar oqsildir.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d8-11-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Genotipi Aabb bo'lgan organizm nechta tur gameta hosil qiladi?",
+    "image": null,
+    "options": {
+      "A": "3 ta",
+      "B": "2 ta",
+      "C": "1 ta",
+      "D": "4 ta"
+    },
+    "answer": "B",
+    "explanation": "Ab va ab.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d8-12-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Global isish natijalaridan biri qaysi?",
+    "image": null,
+    "options": {
+      "A": "Yer o'qining o'zgarishi",
+      "B": "Muzliklarning ko'payishi",
+      "C": "Muzliklarning erishi va dengiz sathining ko'tarilishi",
+      "D": "Atmosfera bosimining nolga tushishi"
+    },
+    "answer": "C",
+    "explanation": "Harorat ortishi muzliklarni eritadi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d8-13-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ozon qatlamining asosiy vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Ultrabinafsha nurlarni yutish",
+      "B": "Kislorod ishlab chiqarish",
+      "C": "Yomg'ir hosil qilish",
+      "D": "Shamolni to'xtatish"
+    },
+    "answer": "A",
+    "explanation": "Ozon UB nurlarining zararli qismini ushlaydi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d8-14-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xlorofill qaysi organoidda joylashgan?",
+    "image": null,
+    "options": {
+      "A": "Xloroplastda",
+      "B": "Yadroda",
+      "C": "Mitoxondriyada",
+      "D": "Ribosomada"
+    },
+    "answer": "A",
+    "explanation": "Xloroplast fotosintez joyi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d8-15-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tabiiy tanlanish ta'limotini kim yaratgan?",
+    "image": null,
+    "options": {
+      "A": "G. Mendel",
+      "B": "J.B. Lamark",
+      "C": "K. Linney",
+      "D": "Ch. Darvin"
+    },
+    "answer": "D",
+    "explanation": "1859-yil «Turlarning kelib chiqishi».",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-bio-328-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Umurtqali hayvonlar zoologiyasi",
+    "question": "Qaysi hayvonning bo‘yin umurtqalari soni odamniki bilan bir xil (7 ta)?",
+    "image": null,
+    "options": {
+      "A": "Sichqon",
+      "B": "Jirafa",
+      "C": "It",
+      "D": "Hammasi to‘g‘ri"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Hammasi to‘g‘ri",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-bio-329-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Hujayra biologiyasi va sitologiya",
+    "question": "Hujayra nazariyasini kimlar yaratgan?",
+    "image": null,
+    "options": {
+      "A": "Guk va Levenguk",
+      "B": "Mendel va Morgan",
+      "C": "Shleyden va Shvann",
+      "D": "Darvin va Linney"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Shleyden va Shvann",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-330-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Umurtqasiz hayvonlar zoologiyasi",
+    "question": "Qaysi organizm kosmosda (vakuumni) ham tirik qola oladi?",
+    "image": null,
+    "options": {
+      "A": "Hamirturush",
+      "B": "Gidra",
+      "C": "Tardigrad (Suv ayig‘i)",
+      "D": "Kalamush"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Tardigrad (Suv ayig‘i)",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-bio-332-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Sog'liq, gigiyena va kasalliklar",
+    "question": "Qaysi meva tarkibida Vitamin C eng ko‘p?",
+    "image": null,
+    "options": {
+      "A": "Uzum",
+      "B": "Na'matak",
+      "C": "Olma",
+      "D": "Limon"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Na'matak",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-334-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Hujayra biologiyasi va sitologiya",
+    "question": "Qaysi hujayra organoidi oqsil sintez qiladi?",
+    "image": null,
+    "options": {
+      "A": "Plastida",
+      "B": "Vakuola",
+      "C": "Lizosoma",
+      "D": "Ribosoma"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Ribosoma",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-337-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Bakteriyalar, viruslar va zamburug'lar",
+    "question": "Bakteriyalar qanday ko‘payadi?",
+    "image": null,
+    "options": {
+      "A": "Urug‘ orqali",
+      "B": "Ikkiga bo‘linish orqali",
+      "C": "Tuxum qo‘yish orqali",
+      "D": "G‘unchalash orqali"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Ikkiga bo‘linish orqali",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-338-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "O'simliklar tuzilishi va fiziologiyasi (botanika)",
+    "question": "Kartoshkaning yeyiladigan qismi nima?",
+    "image": null,
+    "options": {
+      "A": "Meva",
+      "B": "Shakl o‘zgargan yerosti poyasi (tugunak)",
+      "C": "Barg",
+      "D": "Ildiz"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Shakl o‘zgargan yerosti poyasi (tugunak)",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-340-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Umurtqali hayvonlar zoologiyasi",
+    "question": "Qaysi hayvonning barmoq izlari odamnikiga juda o‘xshash?",
+    "image": null,
+    "options": {
+      "A": "Yenot",
+      "B": "Maymun",
+      "C": "Koala",
+      "D": "Ayiq"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Koala",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-bio-341-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Odam anatomiyasi va fiziologiyasi",
+    "question": "Qon aylanish tizimini kim kashf etgan?",
+    "image": null,
+    "options": {
+      "A": "Galen",
+      "B": "Uilyam Garvey",
+      "C": "Gippokrat",
+      "D": "Avitsenna"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Uilyam Garvey",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-bio-344-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Bakteriyalar, viruslar va zamburug'lar",
+    "question": "Lishaynik nimalarning simbiozidan hosil bo‘ladi?",
+    "image": null,
+    "options": {
+      "A": "Daraxt va mox",
+      "B": "Bakteriya va virus",
+      "C": "G‘o‘za va beda",
+      "D": "Zamburug‘ va suv o‘ti"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Zamburug‘ va suv o‘ti",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-345-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Sog'liq, gigiyena va kasalliklar",
+    "question": "OIV (SPID) qaysi tizimni ishdan chiqaradi?",
+    "image": null,
+    "options": {
+      "A": "Immun tizimi",
+      "B": "Suyak tizimi",
+      "C": "Hazm qilish tizimi",
+      "D": "Nerv tizimi"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Immun tizimi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-346-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Umurtqali hayvonlar zoologiyasi",
+    "question": "Qaysi hayvon bir ko‘zi ochiq holda uxlaydi?",
+    "image": null,
+    "options": {
+      "A": "Boyqush",
+      "B": "Akula",
+      "C": "Ot",
+      "D": "Delfin"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Delfin",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-347-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Odam anatomiyasi va fiziologiyasi",
+    "question": "Gipofiz bezi qayerda joylashgan?",
+    "image": null,
+    "options": {
+      "A": "Bosh miyada",
+      "B": "Buyrak ustida",
+      "C": "Qorin bo‘shlig‘ida",
+      "D": "Bo‘yinda"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Bosh miyada",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-1791-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Hujayra biologiyasi va sitologiya",
+    "question": "Fosfolipid ikki qavatda fosfolipid molekulasining «bosh» qismi qayerga yo'nalgan va nima uchun?",
+    "image": null,
+    "options": {
+      "A": "Faqat tashqariga, chunki u gidrofil",
+      "B": "Membrana o'rtasiga, chunki u neytral",
+      "C": "Tashqariga va ichkariga (suvga qarab), chunki u gidrofil",
+      "D": "Ichkariga, chunki u gidrofob"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Tashqariga va ichkariga (suvga qarab), chunki u gidrofil",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-1792-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Hujayra biologiyasi va sitologiya",
+    "question": "Mitoxondriyadagi «cristae» (kristalar) ning biologik ahamiyati nima?",
+    "image": null,
+    "options": {
+      "A": "Ichki membrana yuzasini kengaytirish — ATF sintezi uchun ko'proq joy",
+      "B": "DNK saqlash uchun",
+      "C": "Kalsiy ionlarini chiqarish",
+      "D": "Ribosomalarni joylashtirish"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Ichki membrana yuzasini kengaytirish — ATF sintezi uchun ko'proq joy",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-1793-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Evolyutsion ta'limot",
+    "question": "Endosimbiotik nazariyaga ko'ra mitoxondriya va xloroplastlar qanday kelib chiqqan?",
+    "image": null,
+    "options": {
+      "A": "Golji apparatining o'zgarishi orqali",
+      "B": "Yadrodan bo'linib chiqish orqali",
+      "C": "Silliq EPT dan ajralib chiqish orqali",
+      "D": "Qadimgi eukariot hujayra tomonidan yutilgan prokariot bakteriyalardan"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Qadimgi eukariot hujayra tomonidan yutilgan prokariot bakteriyalardan",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-1794-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Moddalar almashinuvi (fotosintez, nafas olish, energiya)",
+    "question": "Sitoplazmatik membrana orqali moddalar harakatining «faol transport» va «passiv transport» ning farqi nima?",
+    "image": null,
+    "options": {
+      "A": "Faol transport faqat ionlar uchun, passiv — faqat oqsillar uchun",
+      "B": "Ikkalasi ham ATF sarflaydi",
+      "C": "Faol transport konsentratsiya gradiyentiga qarshi, ATF sarflaydi; passiv — gradiyent bo'yicha, ATF sarflamaydi",
+      "D": "Passiv transport tezroq va kuchliroq"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Faol transport konsentratsiya gradiyentiga qarshi, ATF sarflaydi; passiv — gradiyent bo'yicha, ATF sarflamaydi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-1795-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Hujayra biologiyasi va sitologiya",
+    "question": "Yadrocha (nucleolus) ning asosiy vazifasi nima va qachon yo'qoladi?",
+    "image": null,
+    "options": {
+      "A": "Oqsil saqlash; metabolizm pasayganda yo'qoladi",
+      "B": "mRNK sintezi; DNK replikatsiyasida yo'qoladi",
+      "C": "rRNK sintezi va ribosoma subbirliklarini yig'ish; mitoz profazasida yo'qoladi",
+      "D": "tRNK sintezi; interfazada yo'qoladi"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: rRNK sintezi va ribosoma subbirliklarini yig'ish; mitoz profazasida yo'qoladi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-1796-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Molekulyar biologiya (oqsil, DNK, RNK, fermentlar)",
+    "question": "Na⁺/K⁺-ATPaza nasosi bir sikl davomida qancha ion almashinadi va qancha ATF sarflaydi?",
+    "image": null,
+    "options": {
+      "A": "2 Na⁺ chiqaradi, 2 K⁺ kiritadi, 1 ATF",
+      "B": "3 Na⁺ chiqaradi, 2 K⁺ kiritadi, 1 ATF",
+      "C": "2 Na⁺ chiqaradi, 3 K⁺ kiritadi, 1 ATF",
+      "D": "3 Na⁺ chiqaradi, 3 K⁺ kiritadi, 2 ATF"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 3 Na⁺ chiqaradi, 2 K⁺ kiritadi, 1 ATF",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-1797-s8",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Molekulyar biologiya (oqsil, DNK, RNK, fermentlar)",
+    "question": "Giston oqsillar va DNK ning birlashmasi nima deyiladi va u qanday tuzilishga ega?",
+    "image": null,
+    "options": {
+      "A": "Nukleosoma; DNK H2A, H2B, H3, H4 — 8 ta giston oqsil atrofida 1,65 marta o'ralgan",
+      "B": "Xromatin; DNK bitta H1 giston atrofida o'ralgan",
+      "C": "Xromonema; DNK ferment atrofida o'ralgan",
+      "D": "Ribonukleoprotein; to'g'ri zanjir"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Nukleosoma; DNK H2A, H2B, H3, H4 — 8 ta giston oqsil atrofida 1,65 marta o'ralgan",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-m8-1-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Ekologik savodxonlik nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat daraxt ekish",
+      "B": "Faqat sanoatni to'xtatish",
+      "C": "Faqat o'simlik nomlarini yodlash",
+      "D": "Atrof-muhitga ta'sirni tushunish va mas'uliyat bilan harakat qila olish"
+    },
+    "answer": "D",
+    "explanation": "Ekologik savodxonlik – bilim, qadriyat va xatti-harakat uyg'unligi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-m8-2-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Ekotizim nima?",
+    "image": null,
+    "options": {
+      "A": "Faqat suv havzasi",
+      "B": "Tirik organizmlar va ularning yashash muhitining o'zaro bog'liq majmuasi",
+      "C": "Faqat o'simliklar jamoasi",
+      "D": "Faqat hayvonlar guruhi"
+    },
+    "answer": "B",
+    "explanation": "Ekotizim – biotik va abiotik omillar birligi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-m8-3-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Iqlim o'zgarishining asosiy sabablaridan biri qaysi?",
+    "image": null,
+    "options": {
+      "A": "Quyoshning o'chishi",
+      "B": "Yer o'qining yo'qolishi",
+      "C": "Okeanlarning qurishi",
+      "D": "Atmosferada issiqxona gazlari (CO₂, CH₄) miqdorining oshishi"
+    },
+    "answer": "D",
+    "explanation": "Issiqxona gazlari harorat oshishiga olib keladi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-m8-4-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Barqaror rivojlanish tamoyili nimani nazarda tutadi?",
+    "image": null,
+    "options": {
+      "A": "Resurslarni tezroq sarflash",
+      "B": "Hozirgi ehtiyojlarni kelajak avlod imkoniyatiga zarar yetkazmasdan qondirish",
+      "C": "Faqat iqtisodiy o'sish",
+      "D": "Faqat tabiatni muhofaza qilish"
+    },
+    "answer": "B",
+    "explanation": "Barqarorlik – ehtiyojlar va imkoniyatlar muvozanati.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-m8-5-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Tabiiy resurslardan oqilona foydalanishga qaysi misol to'g'ri keladi?",
+    "image": null,
+    "options": {
+      "A": "Suvni tejash va chiqindini qayta ishlash",
+      "B": "Suvni oqizib qo'yish",
+      "C": "O'rmonni to'liq kesish",
+      "D": "Chiqindini yoqib yuborish"
+    },
+    "answer": "A",
+    "explanation": "Tejash va qayta ishlash resurslarni asraydi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-d8-1-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jism 20 m/s boshlang'ich tezlik bilan yuqoriga otildi (g = 10 m/s²). U qancha vaqtdan keyin eng yuqori nuqtaga yetadi?",
+    "image": null,
+    "options": {
+      "A": "4 s",
+      "B": "20 s",
+      "C": "2 s",
+      "D": "1 s"
+    },
+    "answer": "C",
+    "explanation": "t = v₀/g = 20 : 10 = 2 s.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d8-2-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yuqoriga 20 m/s tezlik bilan otilgan jism qanday maksimal balandlikka ko'tariladi (g = 10 m/s²)?",
+    "image": null,
+    "options": {
+      "A": "200 m",
+      "B": "40 m",
+      "C": "20 m",
+      "D": "10 m"
+    },
+    "answer": "C",
+    "explanation": "h = v₀²/(2g) = 400 : 20 = 20 m.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d8-3-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Zanjirdagi ketma-ket ulangan 3 Om va 5 Om rezistorlarning umumiy qarshiligi qancha?",
+    "image": null,
+    "options": {
+      "A": "15 Om",
+      "B": "15/8 Om",
+      "C": "2 Om",
+      "D": "8 Om"
+    },
+    "answer": "D",
+    "explanation": "R = R₁ + R₂ = 8 Om.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d8-4-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quvvati 2 kW bo'lgan asbob 3 soatda qancha energiya sarflaydi?",
+    "image": null,
+    "options": {
+      "A": "6 kW·soat",
+      "B": "2 kW·soat",
+      "C": "1,5 kW·soat",
+      "D": "12 kW·soat"
+    },
+    "answer": "A",
+    "explanation": "A = P·t = 2·3 = 6.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d8-5-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Elektr energiyasini tejashning to'g'ri usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "LED lampalardan foydalanish",
+      "B": "Yoritgichni kunduzi yoqib qo'yish",
+      "C": "Asboblarni uzoq vaqt tarmoqda qoldirish",
+      "D": "Eski cho'g'lanma lampalar"
+    },
+    "answer": "A",
+    "explanation": "LED lampalar kam energiya sarflaydi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d8-6-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyosh energiyasini elektr energiyasiga aylantiruvchi qurilma qaysi?",
+    "image": null,
+    "options": {
+      "A": "Reostat",
+      "B": "Transformator",
+      "C": "Fotoelement (quyosh paneli)",
+      "D": "Kondensator"
+    },
+    "answer": "C",
+    "explanation": "Fotoelement yorug'lik energiyasini elektrga aylantiradi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d8-7-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi energiya manbai qayta tiklanadigan hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Neft",
+      "B": "Toshko'mir",
+      "C": "Shamol energiyasi",
+      "D": "Tabiiy gaz"
+    },
+    "answer": "C",
+    "explanation": "Shamol – tugamaydigan manba.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d8-8-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Issiqlik dvigatelining FIK ni oshirish uchun nima qilish kerak?",
+    "image": null,
+    "options": {
+      "A": "Qizdirgich va sovitgich haroratlari farqini oshirish",
+      "B": "Sovitgichni isitish",
+      "C": "Bosimni kamaytirish",
+      "D": "Haroratlar farqini kamaytirish"
+    },
+    "answer": "A",
+    "explanation": "η = 1 − T₂/T₁.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d8-9-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tovush qaysi muhitda eng tez tarqaladi?",
+    "image": null,
+    "options": {
+      "A": "Havoda",
+      "B": "Vakuumda",
+      "C": "Suvda sekinroq, havoda tezroq",
+      "D": "Qattiq jismda"
+    },
+    "answer": "D",
+    "explanation": "Qattiq jismlarda tovush tezligi eng katta.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d8-10-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yorug'lik suvdan havoga o'tganda singan nur normaldan qanday og'adi?",
+    "image": null,
+    "options": {
+      "A": "Normaldan uzoqlashadi",
+      "B": "Qaytib ketadi",
+      "C": "Normalga yaqinlashadi",
+      "D": "O'zgarmaydi"
+    },
+    "answer": "A",
+    "explanation": "Zich muhitdan siyrak muhitga o'tganda nur normaldan uzoqlashadi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d8-11-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Massasi 2 kg jism 5 m balandlikdan tushadi (g = 10 m/s²). Yer sirtida kinetik energiyasi qancha?",
+    "image": null,
+    "options": {
+      "A": "10 J",
+      "B": "200 J",
+      "C": "50 J",
+      "D": "100 J"
+    },
+    "answer": "D",
+    "explanation": "E = mgh = 2·10·5 = 100 J.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d8-12-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Suvning solishtirma issiqlik sig'imi 4200 J/(kg·°C). 0,5 kg suvni 20 °C ga isitish uchun qancha issiqlik kerak?",
+    "image": null,
+    "options": {
+      "A": "4 200 J",
+      "B": "21 000 J",
+      "C": "42 000 J",
+      "D": "84 000 J"
+    },
+    "answer": "C",
+    "explanation": "Q = 4200·0,5·20 = 42 000.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d8-13-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kuchlanish 6 V, qarshilik 3 Om. Tok kuchi qancha?",
+    "image": null,
+    "options": {
+      "A": "9 A",
+      "B": "0,5 A",
+      "C": "2 A",
+      "D": "18 A"
+    },
+    "answer": "C",
+    "explanation": "I = U/R = 2.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d8-14-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Radioaktiv yemirilishda atom yadrosidan chiqadigan α-zarra nima?",
+    "image": null,
+    "options": {
+      "A": "Geliy yadrosi",
+      "B": "Elektron",
+      "C": "Proton",
+      "D": "Foton"
+    },
+    "answer": "A",
+    "explanation": "α-zarra ikki proton va ikki neytrondan iborat.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d8-15-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Atom elektr stansiyalarining ekologik muammosi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Suv yetishmasligi",
+      "B": "Radioaktiv chiqindilarni saqlash",
+      "C": "Karbonat angidrid ko'p chiqishi",
+      "D": "Shovqin"
+    },
+    "answer": "B",
+    "explanation": "Radioaktiv chiqindilarni xavfsiz saqlash zarur.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-fiz-188-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Molekulyar fizika va termodinamika (gaz qonunlari, issiqlik)",
+    "question": "Vakuumda tovush tarqaladimi?",
+    "image": null,
+    "options": {
+      "A": "Faqat baland tovushlar",
+      "B": "Ha, sekin",
+      "C": "Yo‘q, tarqalmaydi",
+      "D": "Ha, juda tez"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Yo‘q, tarqalmaydi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-190-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Saqlanish qonunlari (impuls, energiya, ish, quvvat)",
+    "question": "1 kVt soat qancha Joulga teng?",
+    "image": null,
+    "options": {
+      "A": "1 000 J",
+      "B": "3 600 J",
+      "C": "60,000 J",
+      "D": "3 600 000 J"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 3 600 000 J",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-fiz-191-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Optika (yorug'lik, linza, nur, interferensiya)",
+    "question": "Linzaning optik kuchi birligi nima?",
+    "image": null,
+    "options": {
+      "A": "Lyuks",
+      "B": "Radian",
+      "C": "Metr",
+      "D": "Dioptriya"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Dioptriya",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-193-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "O'zgarmas tok (Om qonuni, elektr zanjiri)",
+    "question": "Elektr zanjiridagi Voltmetr qanday ulanadi?",
+    "image": null,
+    "options": {
+      "A": "Ketma-ket",
+      "B": "Aralash",
+      "C": "Parallel",
+      "D": "Farqi yo‘q"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Parallel",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200179-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Kinematika (harakat, tezlik, tezlanish)",
+    "question": "Metro eskalatori tinch turgan odamni 20 s da yuqoriga olib chiqadi. harakatlanmayotgan eskalatordan esa u 1 minutda yuqoriga chiqadi. Odam harakatlanayotgan eskalatordan qancha vaqtda (s) yuqoriga chiqadi?",
+    "image": null,
+    "options": {
+      "A": "15",
+      "B": "30",
+      "C": "40",
+      "D": "7"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 15",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200180-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Fizik asoslar, kattaliklar va o'lchash birliklari",
+    "question": "Quyida fizik kattaliklardan qaysi biri vektor kattalik?",
+    "image": null,
+    "options": {
+      "A": "energiya",
+      "B": "massa",
+      "C": "quvvat",
+      "D": "impuls"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: impuls",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200181-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Molekulyar fizika va termodinamika (gaz qonunlari, issiqlik)",
+    "question": "Adibiatik jarayon deb qanday jarayonga aytiladi?",
+    "image": null,
+    "options": {
+      "A": "issiqlik almashmasdan kechuvchi jarayonlar adiabatik jarayon deb ataladi",
+      "B": "doimiy haroratda",
+      "C": "doimiy hajmda",
+      "D": "doimiy bosim ostida"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: issiqlik almashmasdan kechuvchi jarayonlar adiabatik jarayon deb ataladi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200182-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Optika (yorug'lik, linza, nur, interferensiya)",
+    "question": "To‘lqin uzunligi 404 nm bo‘lgan ikkita kogorent nur ekrandagi bir nuqtada kesishadi. Nurlarning o‘tgan yo‘llar farqi 17,17 μm bo‘lsa, kuzatuvchi bu nuqtada yorug‘likning kuchayganini ko‘radimi yoki susayganinimi?",
+    "image": null,
+    "options": {
+      "A": "kuchayadi",
+      "B": "o‘zgarmaydi",
+      "C": "oldin kuchayib keyin susayadi",
+      "D": "susayadi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: susayadi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200187-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Dinamika (Nyuton qonunlari, kuchlar)",
+    "question": "Avtomobilning botiq va qavariq ko‘prik o‘rtasidagi bosim kuchlari o‘zaro qanday nisbatda bo‘ladi? Ikkala holda avtomobil tezligi 36 km/h , ko‘prikni egrilik radiusi 20 m . g=10 m/s2",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "0,5",
+      "C": "3",
+      "D": "1,5"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 3",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200188-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Saqlanish qonunlari (impuls, energiya, ish, quvvat)",
+    "question": "5 m/s tezlik bilan sirpanishsiz harakatlanayotgan g‘ildirakni kinetik energiyasini aniqlang (J)? G‘ildirak massasi 2 kg bo‘lib, hamma massa uning gardishida mujassamlashgan.",
+    "image": null,
+    "options": {
+      "A": "12,5",
+      "B": "100",
+      "C": "25",
+      "D": "50"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 50",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200191-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Saqlanish qonunlari (impuls, energiya, ish, quvvat)",
+    "question": "Asosining uzunligi 5 m va balandligi 1 m bo‘lgan muz tepalikdan chana sirpanib tushdi va gorizontal yo‘nalishda 95 m masofa o‘tib to‘xtadi. Ishqalanish koeffitsientini toping ? Ishqalanish koeffitsientini yo‘l davomida o‘zgarmas.",
+    "image": null,
+    "options": {
+      "A": "0,02",
+      "B": "0,01",
+      "C": "0,1",
+      "D": "0,05"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 0,01",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200192-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Optika (yorug'lik, linza, nur, interferensiya)",
+    "question": "Laboratoriya sharoitida birinchi marta yorug‘lik bosimi kim tomonidan aniqlangan?",
+    "image": null,
+    "options": {
+      "A": "Lebedov",
+      "B": "Fermi",
+      "C": "Gyugens",
+      "D": "Chedvik"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Lebedov",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200193-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "O'zgarmas tok (Om qonuni, elektr zanjiri)",
+    "question": "Tortish kuchi F=350 N , tezligi 108 km/h bo‘lgan matatsiklni quvvati necha kW?",
+    "image": null,
+    "options": {
+      "A": "25",
+      "B": "10,5",
+      "C": "12,5",
+      "D": "5"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 10,5",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200199-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Dinamika (Nyuton qonunlari, kuchlar)",
+    "question": "Massasi 70 kg bo‘lgan odam uzunligi 5 m bo‘lgan qayiqni bir uchida turibti, odam qayiqni ikkinchi uchiga yurib o‘tganda ozi qirg‘oqqa nisbatan qanchaga siljiydi (m)? Qayiq massasi 280 kg",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "1,5",
+      "D": "1"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 4",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200201-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Molekulyar fizika va termodinamika (gaz qonunlari, issiqlik)",
+    "question": "Bir atomli 12 mol gaz 100 K ga qizdirilganda uning ichki energiyasi qanchaga ortadi (kJ) ?",
+    "image": null,
+    "options": {
+      "A": "15",
+      "B": "5",
+      "C": "10",
+      "D": "25"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 15",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200204-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Saqlanish qonunlari (impuls, energiya, ish, quvvat)",
+    "question": "Gidravlik presning kichik porsheniga 500 N kuch ta`sir etib u 15 sm masofaga tushdi, katta porshen 5 sm ga ko‘tarilgan bo‘lsa, unga qanday kuch ta`sir etadi (kN)?",
+    "image": null,
+    "options": {
+      "A": "0,5",
+      "B": "1,5",
+      "C": "3",
+      "D": "2"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 1,5",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200205-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Kinematika (harakat, tezlik, tezlanish)",
+    "question": "Val tinch holatdan aylana boshladi va 10 s ichida 50 marta aylandi. Valning aylanishini tekis tezlanuvchan deb hisoblab, uning burchak tezlanishini aniqlang (rad/s2)?",
+    "image": null,
+    "options": {
+      "A": "6,28",
+      "B": "1,57",
+      "C": "4",
+      "D": "3,14"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 6,28",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200207-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Molekulyar fizika va termodinamika (gaz qonunlari, issiqlik)",
+    "question": "Ideal gaz molekulalari orasidagi o‘zaro ta`sir potensial energiya nimaga teng?",
+    "image": null,
+    "options": {
+      "A": "1000 J",
+      "B": "t.j.y",
+      "C": "∞",
+      "D": "0"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 0",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200208-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Optika (yorug'lik, linza, nur, interferensiya)",
+    "question": "Bo‘yining uzunligi L bo‘lgan odam boshni vaziyatini o‘zgartirmasdan o‘z tasvirini to‘la ko‘rishi uchun vertikal turgan ko‘zguning uzunligi eng kamida qanday bo‘lishi kerak?",
+    "image": null,
+    "options": {
+      "A": "L",
+      "B": "L/3",
+      "C": "L/2",
+      "D": "2L"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: L/2",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200211-s8",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Molekulyar fizika va termodinamika (gaz qonunlari, issiqlik)",
+    "question": "Harorat pasaysa absolut va nisbiy namlik qanday o‘zgaradi?",
+    "image": null,
+    "options": {
+      "A": "kamayadi, kamaydi",
+      "B": "o‘zgarmaydi, ortadi",
+      "C": "o‘zgarmaydi, kamayadi",
+      "D": "ortadi, ortadi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: o‘zgarmaydi, ortadi",
+    "session": 8,
+    "difficulty": "medium"
   }
 ];
