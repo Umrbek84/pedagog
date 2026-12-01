@@ -38009,5 +38009,2885 @@
     "explanation": "To'g'ri javob: tosh-kent",
     "session": 7,
     "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-m7-1-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Raqamli vositalar va sun'iy intellekt",
+    "question": "Matematika o'qituvchisi sun'iy intellektdan sifatli natija olishi uchun so'rovda (prompt) nimalarni aniq ko'rsatishi lozim?",
+    "image": null,
+    "options": {
+      "A": "Faqat mavzu nomini",
+      "B": "Maqsad, sinf darajasi, mavzu, murakkablik darajasi va format",
+      "C": "Hech narsa ko'rsatmasdan umumiy so'rov berish kifoya",
+      "D": "Faqat savollar sonini"
+    },
+    "answer": "B",
+    "explanation": "Samarali prompt maqsad, sinf, mavzu, murakkablik va formatni aniq ko'rsatadi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-m7-2-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Raqamli vositalar va sun'iy intellekt",
+    "question": "Sun'iy intellekt bergan matematik yechimga nisbatan o'qituvchining to'g'ri yondashuvi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Sun'iy intellektdan butunlay voz kechish",
+      "B": "Faqat yakuniy javobga qarab ishonish",
+      "C": "Yechimni qadam-baqadam tekshirib, xatolarni aniqlab, so'ng foydalanish",
+      "D": "Natijani tekshirmasdan darhol o'quvchilarga berish"
+    },
+    "answer": "C",
+    "explanation": "AI yechimlarida xato bo'lishi mumkin, shuning uchun ularni tekshirish shart.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-m7-3-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Raqamli vositalar va sun'iy intellekt",
+    "question": "Sun'iy intellekt yordamida bir mavzu bo'yicha turli murakkablikdagi topshiriqlar tayyorlashning asosiy pedagogik maqsadi nima?",
+    "image": null,
+    "options": {
+      "A": "Baholashni bekor qilish",
+      "B": "Tabaqalashtirilgan (differensial) yondashuvni yo'lga qo'yish",
+      "C": "Darsni tezroq tugatish",
+      "D": "O'quvchilar sonini kamaytirish"
+    },
+    "answer": "B",
+    "explanation": "Turli darajadagi topshiriqlar tabaqalashtirilgan ta'limga xizmat qiladi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-m7-4-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Raqamli vositalar va sun'iy intellekt",
+    "question": "Pedagogning vaqt va kuch talab qiladigan takroriy ishlariga qaysi biri kiradi?",
+    "image": null,
+    "options": {
+      "A": "O'quvchilar bilan muloqot qilish",
+      "B": "Dars davomida tushuntirish",
+      "C": "Sinfda intizomni saqlash",
+      "D": "Dars ishlanmasi tayyorlash, variantlar tuzish, tekshirish va hisobot yuritish"
+    },
+    "answer": "D",
+    "explanation": "Takroriy jarayonlar raqamli yechimlar orqali optimallashtiriladi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-m7-5-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Raqamli vositalar va sun'iy intellekt",
+    "question": "Sun'iy intellekt yordamida o'quvchilarning tipik xatolarini oldindan modellashtirishdan maqsad nima?",
+    "image": null,
+    "options": {
+      "A": "Xatolarga mos tushuntirishlar tayyorlash",
+      "B": "O'quvchilarni jazolash",
+      "C": "Topshiriqlarni murakkablashtirish",
+      "D": "Darsni qisqartirish"
+    },
+    "answer": "A",
+    "explanation": "Tipik xatolarni oldindan bilish mos tushuntirish ishlab chiqishga yordam beradi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-d7-1-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "12, 18 va 30 sonlarining eng kichik umumiy karralisi (EKUK) nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "180",
+      "B": "90",
+      "C": "360",
+      "D": "60"
+    },
+    "answer": "A",
+    "explanation": "12 = 2²·3, 18 = 2·3², 30 = 2·3·5; EKUK = 2²·3²·5 = 180.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d7-2-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "84 va 126 sonlarining eng katta umumiy bo'luvchisi (EKUB) nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "21",
+      "B": "14",
+      "C": "28",
+      "D": "42"
+    },
+    "answer": "D",
+    "explanation": "84 = 2²·3·7, 126 = 2·3²·7; EKUB = 2·3·7 = 42.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d7-3-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "x : 12 = 15 : 20 proporsiyada x nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "9",
+      "C": "16",
+      "D": "8"
+    },
+    "answer": "B",
+    "explanation": "x = 12·15 : 20 = 9.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d7-4-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mahsulot narxi avval 20 % ga oshirildi, keyin yangi narx 20 % ga arzonlashtirildi. Oxirgi narx dastlabkisidan qanday farq qiladi?",
+    "image": null,
+    "options": {
+      "A": "Farq yo'q",
+      "B": "4 % ga kam",
+      "C": "4 % ga ko'p",
+      "D": "2 % ga kam"
+    },
+    "answer": "B",
+    "explanation": "1,2 · 0,8 = 0,96, ya'ni dastlabkidan 4 % kam.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d7-5-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "|2x − 3| = 7 tenglama ildizlarining yig'indisi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "−2",
+      "B": "3",
+      "C": "7",
+      "D": "5"
+    },
+    "answer": "B",
+    "explanation": "2x − 3 = 7 → x = 5; 2x − 3 = −7 → x = −2; yig'indi 3.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d7-6-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "x² − 7x + 12 = 0 tenglama ildizlari kvadratlarining yig'indisi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "13",
+      "B": "25",
+      "C": "7",
+      "D": "49"
+    },
+    "answer": "B",
+    "explanation": "Ildizlar 3 va 4; 9 + 16 = 25.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d7-7-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Birinchi hadi 5, ayirmasi 3 bo'lgan arifmetik progressiyaning dastlabki 10 ta hadi yig'indisi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "200",
+      "B": "185",
+      "C": "155",
+      "D": "170"
+    },
+    "answer": "B",
+    "explanation": "S₁₀ = 10·(2·5 + 9·3)/2 = 185.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d7-8-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Birinchi hadi 2, maxraji 3 bo'lgan geometrik progressiyaning beshinchi hadi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "32",
+      "B": "54",
+      "C": "162",
+      "D": "486"
+    },
+    "answer": "C",
+    "explanation": "b₅ = 2·3⁴ = 162.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d7-9-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Katetlari 9 sm va 12 sm bo'lgan to'g'ri burchakli uchburchakda gipotenuzaga tushirilgan balandlik necha sm?",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "6",
+      "C": "7,2",
+      "D": "9"
+    },
+    "answer": "C",
+    "explanation": "Gipotenuza 15 sm; h = 9·12 : 15 = 7,2.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d7-10-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Radiusi 6 sm bo'lgan doiraning markaziy burchagi 60° bo'lgan sektorining yuzi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "6π sm²",
+      "B": "36π sm²",
+      "C": "3π sm²",
+      "D": "12π sm²"
+    },
+    "answer": "A",
+    "explanation": "S = (60/360)·π·6² = 6π.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d7-11-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "sin 30° + cos 60° + tg 45° ifodaning qiymati nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "2,5",
+      "D": "1,5"
+    },
+    "answer": "B",
+    "explanation": "0,5 + 0,5 + 1 = 2.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d7-12-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "log₂32 + log₃9 ifodaning qiymatini toping.",
+    "image": null,
+    "options": {
+      "A": "7",
+      "B": "6",
+      "C": "8",
+      "D": "5"
+    },
+    "answer": "A",
+    "explanation": "log₂32 = 5, log₃9 = 2; yig'indi 7.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d7-13-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "f(x) = x³ − 3x² funksiyaning x = 2 nuqtadagi hosilasi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "6",
+      "B": "12",
+      "C": "−12",
+      "D": "0"
+    },
+    "answer": "D",
+    "explanation": "f'(x) = 3x² − 6x; f'(2) = 12 − 12 = 0.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d7-14-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ikkita o'yin soqqasi tashlanganda tushgan ochkolar yig'indisi 8 bo'lish ehtimoli nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "5/36",
+      "B": "1/6",
+      "C": "1/9",
+      "D": "7/36"
+    },
+    "answer": "A",
+    "explanation": "Qulay holatlar: (2;6), (3;5), (4;4), (5;3), (6;2) – 5 ta; jami 36 ta.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d7-15-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "8 ta o'quvchidan 3 tasini tanlash usullari soni nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "56",
+      "B": "48",
+      "C": "336",
+      "D": "24"
+    },
+    "answer": "A",
+    "explanation": "C(8;3) = 8·7·6 : 6 = 56.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-mat-200002-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Karvonda 50 ta tovuq, 45 ta echki, 10 ta tuya va bir necha qo'riqchi bor. Agar oyoqlarning umumiy soni karvondagi boshlar sonidan 224 ta ko'p bo'lsa, qo'riqchilar soni nechta?",
+    "image": null,
+    "options": {
+      "A": "12",
+      "B": "10",
+      "C": "6",
+      "D": "9"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 9",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200003-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Sardorning otasi aprel oyi boshida kommunal to‘lovlar uchun 180 000 so‘m to‘lagan edi. So‘ng oyning o‘rtasida yana 120 000 so‘m to‘ladi. Sardorning xonadonida kommunal to‘lov uchun kuniga o‘rtacha qanchadan pul ishlatilgan?",
+    "image": null,
+    "options": {
+      "A": "8 000 so‘m",
+      "B": "12 000 so‘m",
+      "C": "10 000 so‘m",
+      "D": "6 000 so‘m"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 10 000 so‘m",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200005-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Eski soat har soatda 20 sekund orqada qoladi. Agar uni soat 12:00 to‘g‘irlab ishlashga qo‘yib yuborib bir kundan keyin qaralsa u nechani ko‘rsatayotgan bo‘ladi?",
+    "image": null,
+    "options": {
+      "A": "11:52",
+      "B": "12:10",
+      "C": "11:10",
+      "D": "12:08"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 11:52",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200008-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Planimetriya (tekislikdagi geometriya)",
+    "question": "Uzunligi 28 sm bo'lgan kesma 3 ta kesmaga bo'lingan. Chetki kesmalar o'rtalari orasidagi masofa 16 sm ga teng. O'rtadagi kesmaning uzunligini toping.",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "4",
+      "C": "12",
+      "D": "8"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 4",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200010-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Kombinatorika, ehtimollar va statistika",
+    "question": "Tergov qilish uchun Braun, Jon va Smit olib kelindi. Ulardan biri jinoyat qilgan. Ularning har biri ikkitadan ko'rsatma berdi.Braun: \"Buni men qilganim yo'q. Buni Smit qildi.\"Jon: \"Smit aybdor emas. Buni Braun qilgan.\"Smit: \"Buni men qilmadim. Jon ham qilgani yo'q.\"Sud xulosasiga ko'ra, ko'rsatma berganlardan birining har ikki gapi to'g'ri, ikkinchisining bir gapi to'g'ri, bir gapi yolg'on, uchinchisining har ikki gapi yolg'on ekani isbotlandi. Jinoyatni kim qilganini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Hech biri jinoyat qilmagan",
+      "B": "Braun",
+      "C": "Jon",
+      "D": "Smit"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Smit",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200018-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Kombinatorika, ehtimollar va statistika",
+    "question": "100 kishidan 85 tasi ingliz, 80 tasi ispan, 75 tasi nemis tilini biladi. Hamma kamida bitta chet tilini biladi. Ular orasida ikki chet tilini biladiganlar yoʻq, lekin uchta tilni biladiganlar bor. 100 kishidan nechta odam uchala tilni biladi?",
+    "image": null,
+    "options": {
+      "A": "80 ta odam",
+      "B": "70 ta odam",
+      "C": "60 ta odam",
+      "D": "50 ta odam"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 70 ta odam",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200020-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Avtobusda 30 nafar yo‘lovchi bor edi. A bekatda avtobusga 2 kishi chiqdi. Avtobus A bekatdan B bekatga bordi, u yerda esa 8 kishi avtobusdan tushdi va 7 kishi avtobusga chiqdi. Ayni paytda avtobusdagi odamlar soni jami tushib ketganlar sonidan qancha ko‘p.",
+    "image": null,
+    "options": {
+      "A": "23",
+      "B": "22",
+      "C": "24",
+      "D": "25"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 23",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200023-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Kombinatorika, ehtimollar va statistika",
+    "question": "0 dan 109 gacha sonlarni hosil qilishda qaysi raqam ko‘p ishlatilad?",
+    "image": null,
+    "options": {
+      "A": "0",
+      "B": "9",
+      "C": "1",
+      "D": "2"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 1",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200032-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Dastlab ikki xonali sonning chap tomoniga, so‘ngra o‘ng tomoniga 7 raqami yozildi. Hosil bo‘lgan ikkita uch xonali sonning ayirmasi 351 ga teng. Shu ikki xonali sonning raqamlari yig‘indisini toping.",
+    "image": null,
+    "options": {
+      "A": "9",
+      "B": "11",
+      "C": "10",
+      "D": "12"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 11",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200036-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
+    "question": "91 dan kichik bo‘lmagan barcha 2 xonali sonlar yig‘indisi qanday raqam bilan tugaydi?",
+    "image": null,
+    "options": {
+      "A": "5",
+      "B": "0",
+      "C": "1",
+      "D": "9"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 5",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200043-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Planimetriya (tekislikdagi geometriya)",
+    "question": "ABC teng yonli uchburchakning BC asosida D nuqta olingan. Agar AB = AC = 20, BD = 21, DC = 11 bo'lsa, AD kesma uzunligini toping.",
+    "image": null,
+    "options": {
+      "A": "13",
+      "B": "10",
+      "C": "14",
+      "D": "12"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 13",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200046-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Planimetriya (tekislikdagi geometriya)",
+    "question": "Agar rombning bir diagonali 32% ga uzaytirilib, ikkinchi diagonali 25% ga qisqartirilsa, romb yuzi qanday o'zgaradi?",
+    "image": null,
+    "options": {
+      "A": "1% ortadi",
+      "B": "2% ortadi",
+      "C": "2% kamayadi",
+      "D": "1% kamayadi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 1% kamayadi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200053-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Agar kamayuvchini 16ta va ayriluvchini 20 ta orttirilsa, ayirma qanday o‘zgaradi?",
+    "image": null,
+    "options": {
+      "A": "4 ta kamayadi",
+      "B": "36 ta kamayadi",
+      "C": "36 ta ortadi",
+      "D": "26 ta kamayadi"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 4 ta kamayadi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200061-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Toshbaqa ertalab 17 metrli chuqurlikka tushib ketdi. Har kuni kunduzi 5 metrga ko‘tariladi, kechasi esa 2 metrga sirg‘alib pastga tushadi. Toshbaqa necha kunda chuqurlikdan chiqadi?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "7",
+      "C": "6",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 5",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200076-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Kombinatorika, ehtimollar va statistika",
+    "question": "Tushib qoldirilgan sonni aniqlang: 1, 2, 5, 10, 13, ?, 29, 58",
+    "image": null,
+    "options": {
+      "A": "To‘g‘ri javob yo‘q",
+      "B": "25",
+      "C": "26",
+      "D": "21"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 26",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-mat-200077-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Stereometriya (fazoviy geometriya)",
+    "question": "Binoning 6-qavatigacha bo‘lgan zinaning uzunligi 2-qavatgacha bo‘lgan zinaning uzunligidan necha marta uzun? (qavatlar orasidagi zinalar soni bir xil deb hisoblansin)",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "4",
+      "D": "2.5"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 5",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-mat-200080-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Ikki yil oldin Yusuf va Ahmad birgalikda 15 yosh edilar. Hozir Ahmad 13 yoshda. Yusuf necha yildan keyin 9 yoshga to‘ladi?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "5",
+      "D": "2"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 3",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200082-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Avtobus ertalab soat 08:19 da kelishi kerak. Kecha men soatim bo‘yicha bekatga 2 daqiqa kechikib keldim. Biroq soatim 6 daqiqa oldinga surilib qolgan ekan. Avtobus esa o‘z vaqtidan 3 daqiqa kechikib keldi. Kecha ertalab avtobusni necha daqiqa kutdim?",
+    "image": null,
+    "options": {
+      "A": "9 daqiqa",
+      "B": "7 daqiqa",
+      "C": "5 daqiqa",
+      "D": "11 daqiqa"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 7 daqiqa",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200084-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Vertolyot shamolga qarshi 170 km/soat tezlik bilan, shamol yo‘nalishida 210 km/soat tezlik bilan uchdi. U shamolsiz kuni 2 soatda qancha masofa uchadi?",
+    "image": null,
+    "options": {
+      "A": "360",
+      "B": "420",
+      "C": "400",
+      "D": "380"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 380",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200085-s7",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Azamjonning akasi va singlisi bor. Uchalasining yoshini qo‘shib hisoblaganda 37 yosh. 6 yildan keyin ularning yoshini qo‘shganda qancha bo‘ladi?",
+    "image": null,
+    "options": {
+      "A": "43",
+      "B": "61",
+      "C": "55",
+      "D": "49"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 55",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-m7-1-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tabiiy fanlarda tadqiqotchilik jarayonining to'g'ri ketma-ketligi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Faqat nazariyani yodlash",
+      "B": "Muammoni aniqlash, savol va gipoteza, tajribani rejalashtirish, ma'lumot to'plash, tahlil va xulosa",
+      "C": "Xulosa chiqarish, so'ng gipoteza, so'ng muammo aniqlash",
+      "D": "Faqat ma'lumot to'plash, xulosasiz"
+    },
+    "answer": "B",
+    "explanation": "Tadqiqot: muammo → savol/gipoteza → rejalashtirish → kuzatish/o'lchash → tahlil → xulosa.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-m7-2-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tajribada o'zgaruvchilarni boshqarish nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "O'lchovlarni o'tkazmaslik",
+      "B": "Natijani oldindan belgilab qo'yish",
+      "C": "Barcha omillarni bir vaqtda o'zgartirish",
+      "D": "Faqat tekshirilayotgan omilni o'zgartirib, qolganlarini doimiy saqlash"
+    },
+    "answer": "D",
+    "explanation": "Adolatli tajribada bitta omil o'zgartiriladi, boshqalari doimiy saqlanadi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-m7-3-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Gipoteza nima?",
+    "image": null,
+    "options": {
+      "A": "Tajriba natijasi",
+      "B": "Isbotlangan qonun",
+      "C": "Tasodifiy fikr",
+      "D": "Tajriba orqali tekshiriladigan ilmiy taxmin"
+    },
+    "answer": "D",
+    "explanation": "Gipoteza – tekshiriladigan ilmiy taxmin.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-m7-4-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "PISA va TIMSS mezonlari asosida tadqiqotchilik ko'nikmalarini rivojlantirishda o'qituvchi nimaga e'tibor qaratadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat tayyor javobni ko'chirishga",
+      "B": "Dalillarga asoslangan ilmiy xulosa chiqarish ko'nikmasiga",
+      "C": "Faqat ta'rifni yodlashga",
+      "D": "Faqat test ballariga"
+    },
+    "answer": "B",
+    "explanation": "Dalillarga asoslangan xulosa chiqarish tadqiqotchilikning asosi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-m7-5-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tadqiqot natijalarini baholashda qaysi yondashuv to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Natijani gipotezaga moslab o'zgartirish",
+      "B": "Ma'lumotlarni tahlil qilib, xulosaning dalillarga mosligini tekshirish",
+      "C": "Kutilmagan natijani tashlab yuborish",
+      "D": "Faqat birinchi o'lchovga ishonish"
+    },
+    "answer": "B",
+    "explanation": "Xulosa to'plangan ma'lumotlarga mos bo'lishi kerak.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-d7-1-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "DNK nukleotidi tarkibiga qaysi birikmalar kiradi?",
+    "image": null,
+    "options": {
+      "A": "Azot asosi, riboza va fosfat kislota qoldig'i",
+      "B": "Azot asosi, dezoksiriboza va fosfat kislota qoldig'i",
+      "C": "Aminokislota, dezoksiriboza va fosfat",
+      "D": "Azot asosi, glyukoza va sulfat qoldig'i"
+    },
+    "answer": "B",
+    "explanation": "DNK nukleotidi: azot asosi + dezoksiriboza + fosfat kislota qoldig'i.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d7-2-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "DNK molekulasida adenin (A) 20 % ni tashkil etsa, guanin (G) necha foizni tashkil etadi?",
+    "image": null,
+    "options": {
+      "A": "40 %",
+      "B": "30 %",
+      "C": "60 %",
+      "D": "20 %"
+    },
+    "answer": "B",
+    "explanation": "Chargaff qoidasi: A = T = 20 %, G = C = (100 − 40) : 2 = 30 %.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d7-3-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Meyoz natijasida bitta diploid hujayradan nechta va qanday hujayra hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "2 ta diploid hujayra",
+      "B": "2 ta gaploid hujayra",
+      "C": "4 ta diploid hujayra",
+      "D": "4 ta gaploid hujayra"
+    },
+    "answer": "D",
+    "explanation": "Meyoz – xromosomalar soni ikki marta kamayadigan bo'linish, 4 ta gaploid hujayra hosil bo'ladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d7-4-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hujayrada oqsil sintezi qaysi organoidda amalga oshadi?",
+    "image": null,
+    "options": {
+      "A": "Lizosomada",
+      "B": "Ribosomada",
+      "C": "Mitoxondriyada",
+      "D": "Golji apparatida"
+    },
+    "answer": "B",
+    "explanation": "Ribosomalar oqsil sintezlaydi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d7-5-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hujayra nafas olishida ko'p miqdorda ATF hosil bo'ladigan organoid qaysi?",
+    "image": null,
+    "options": {
+      "A": "Yadro",
+      "B": "Xloroplast",
+      "C": "Vakuol",
+      "D": "Mitoxondriya"
+    },
+    "answer": "D",
+    "explanation": "Mitoxondriya – hujayraning energetik stansiyasi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d7-6-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fotosintez jarayoni hujayraning qaysi organoidida kechadi?",
+    "image": null,
+    "options": {
+      "A": "Mitoxondriyada",
+      "B": "Xloroplastda",
+      "C": "Ribosomada",
+      "D": "Endoplazmatik to'rda"
+    },
+    "answer": "B",
+    "explanation": "Fotosintez xloroplastlarda yorug'lik energiyasi hisobiga boradi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d7-7-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Geterozigota (Aa) ota-onalar chatishtirilganda (Aa × Aa) avlodda fenotip bo'yicha qanday nisbat kuzatiladi?",
+    "image": null,
+    "options": {
+      "A": "3 : 1",
+      "B": "9 : 3 : 3 : 1",
+      "C": "1 : 2 : 1",
+      "D": "1 : 1"
+    },
+    "answer": "A",
+    "explanation": "Mendelning ikkinchi qonuni: fenotip bo'yicha 3 : 1 (genotip bo'yicha 1 : 2 : 1).",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d7-8-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ekosistemada oziq zanjiri bo'ylab bir trofik darajadan keyingisiga o'tuvchi energiya taxminan necha foiz?",
+    "image": null,
+    "options": {
+      "A": "50 %",
+      "B": "1 %",
+      "C": "10 %",
+      "D": "90 %"
+    },
+    "answer": "C",
+    "explanation": "Lindeman qoidasi: taxminan 10 % energiya keyingi darajaga o'tadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d7-9-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Odam qonida kislorodni tashuvchi gemoglobin tarkibida qaysi element bor?",
+    "image": null,
+    "options": {
+      "A": "Yod",
+      "B": "Kalsiy",
+      "C": "Magniy",
+      "D": "Temir"
+    },
+    "answer": "D",
+    "explanation": "Gemoglobinning gem qismida temir atomi bor.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d7-10-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Katta qon aylanish doirasi yurakning qaysi qismidan boshlanadi?",
+    "image": null,
+    "options": {
+      "A": "Chap qorinchadan",
+      "B": "O'ng bo'lmachadan",
+      "C": "Chap bo'lmachadan",
+      "D": "O'ng qorinchadan"
+    },
+    "answer": "A",
+    "explanation": "Katta doira chap qorinchadan aortaga chiqish bilan boshlanadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d7-11-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qand miqdorini tartibga soluvchi insulin gormoni qaysi bezda ishlab chiqariladi?",
+    "image": null,
+    "options": {
+      "A": "Qalqonsimon bezda",
+      "B": "Gipofizda",
+      "C": "Oshqozon osti bezida",
+      "D": "Buyrak usti bezida"
+    },
+    "answer": "C",
+    "explanation": "Insulin oshqozon osti bezining Langergans orolchalarida hosil bo'ladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d7-12-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ch. Darvin ta'limotiga ko'ra evolyutsiyaning asosiy harakatlantiruvchi kuchlari qaysi qatorda to'g'ri berilgan?",
+    "image": null,
+    "options": {
+      "A": "Faqat mutatsiya va modda almashinuvi",
+      "B": "Faqat ko'payish va o'sish",
+      "C": "Faqat yashash uchun kurash",
+      "D": "Irsiyat, o'zgaruvchanlik va tabiiy tanlanish"
+    },
+    "answer": "D",
+    "explanation": "Darvin: irsiyat, o'zgaruvchanlik, yashash uchun kurash va tabiiy tanlanish.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d7-13-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Odamning somatik hujayralarida nechta xromosoma bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "46",
+      "B": "44",
+      "C": "48",
+      "D": "23"
+    },
+    "answer": "A",
+    "explanation": "Odam diploid to'plami 46 ta (23 juft).",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d7-14-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'simlik ildizidagi ildiz tuklarining asosiy vazifasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Tuproqdan suv va mineral tuzlarni so'rish",
+      "B": "Modda to'plash",
+      "C": "Fotosintez qilish",
+      "D": "Gul hosil qilish"
+    },
+    "answer": "A",
+    "explanation": "Ildiz tuklari so'rish yuzasini oshiradi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d7-15-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Birinchi qon guruhi (0) egalari haqida qaysi fikr to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Ular universal donor hisoblanadi",
+      "B": "Ular universal retsipient hisoblanadi",
+      "C": "Ularning eritrotsitlarida A va B antigenlari bor",
+      "D": "Ularning qoni boshqalarga mos kelmaydi"
+    },
+    "answer": "A",
+    "explanation": "I guruh eritrotsitlarida A va B antigenlari yo'q, shuning uchun ular universal donor.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-bio-300-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Bakteriyalar, viruslar va zamburug'lar",
+    "question": "Qaysi hayvonning qoni qizil emas, balki ko‘k rangda bo‘ladi?",
+    "image": null,
+    "options": {
+      "A": "Kit",
+      "B": "Akula",
+      "C": "Toshbaqa",
+      "D": "Sakkizoyoq (Osminog)"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Sakkizoyoq (Osminog)",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-bio-302-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "O'simliklar sistematikasi va xilma-xilligi",
+    "question": "Dunyodagi eng katta gul qaysi?",
+    "image": null,
+    "options": {
+      "A": "Lotos",
+      "B": "Raffleziya",
+      "C": "Atirgul",
+      "D": "Kaktus"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Raffleziya",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-303-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Odam anatomiyasi va fiziologiyasi",
+    "question": "Odam organizmidagi eng katta ichki organ (bez) qaysi?",
+    "image": null,
+    "options": {
+      "A": "Yurak",
+      "B": "Oshqozon",
+      "C": "O‘pka",
+      "D": "Jigar"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Jigar",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-304-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Molekulyar biologiya (oqsil, DNK, RNK, fermentlar)",
+    "question": "DNK molekulasining tuzilishini kimlar kashf etgan?",
+    "image": null,
+    "options": {
+      "A": "Darvin va Lamark",
+      "B": "Uotson va Krik",
+      "C": "Pavlov",
+      "D": "Mendel"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Uotson va Krik",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-bio-305-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Umurtqali hayvonlar zoologiyasi",
+    "question": "Qaysi qush orqaga qarab ham ucha oladi?",
+    "image": null,
+    "options": {
+      "A": "Burgut",
+      "B": "To‘tiqush",
+      "C": "Qaldirg‘och",
+      "D": "Kolibri"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Kolibri",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-306-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Odam anatomiyasi va fiziologiyasi",
+    "question": "Qonning ivishini ta’minlovchi hujayralar qaysilar?",
+    "image": null,
+    "options": {
+      "A": "Leykotsitlar",
+      "B": "Fagotsitlar",
+      "C": "Trombotsitlar",
+      "D": "Eritrotsitlar"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Trombotsitlar",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-307-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Bakteriyalar, viruslar va zamburug'lar",
+    "question": "Viruslar qanday organizmlar hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Hujayrasiz",
+      "B": "Bir hujayrali",
+      "C": "Zamburug‘simon",
+      "D": "Ko‘p hujayrali"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Hujayrasiz",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-310-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Sog'liq, gigiyena va kasalliklar",
+    "question": "Qaysi vitamin yetishmasligi 'Shapko‘rlik' (tovuqko‘zlik) kasalligini keltirib chiqaradi?",
+    "image": null,
+    "options": {
+      "A": "Vitamin B",
+      "B": "Vitamin D",
+      "C": "Vitamin C",
+      "D": "Vitamin A"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Vitamin A",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-311-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "O'simliklar sistematikasi va xilma-xilligi",
+    "question": "Dunyodagi eng tez o‘sadigan o‘simlik qaysi?",
+    "image": null,
+    "options": {
+      "A": "Makkajo‘xori",
+      "B": "Eman",
+      "C": "Terak",
+      "D": "Bambuk"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Bambuk",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-312-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Genetika va irsiyat",
+    "question": "Genetika fanining asoschisi kim?",
+    "image": null,
+    "options": {
+      "A": "I. Pavlov",
+      "B": "G. Mendel",
+      "C": "Ch. Darvin",
+      "D": "L. Paster"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: G. Mendel",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-314-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Umurtqali hayvonlar zoologiyasi",
+    "question": "Qaysi hayvonning 3 ta yuragi bor?",
+    "image": null,
+    "options": {
+      "A": "Jirafa",
+      "B": "Delfin",
+      "C": "Fil",
+      "D": "Sakkizoyoq (Osminog)"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Sakkizoyoq (Osminog)",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-bio-315-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Odam anatomiyasi va fiziologiyasi",
+    "question": "Insulin gormoni qaysi bezdan ajralib chiqadi?",
+    "image": null,
+    "options": {
+      "A": "Buyrak usti bezi",
+      "B": "Oshqozon osti bezi",
+      "C": "Qalqonsimon bez",
+      "D": "Jigar"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Oshqozon osti bezi",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-bio-316-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Bakteriyalar, viruslar va zamburug'lar",
+    "question": "Zamburug‘lar o‘simlikmi yoki hayvon?",
+    "image": null,
+    "options": {
+      "A": "O‘simlik",
+      "B": "Alohida dunyo",
+      "C": "Bakteriya",
+      "D": "Hayvon"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Alohida dunyo",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-317-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Umurtqali hayvonlar zoologiyasi",
+    "question": "Qaysi hayvon umrida umuman suv ichmaydi (suvni ovqatdan oladi)?",
+    "image": null,
+    "options": {
+      "A": "Kenguru",
+      "B": "Tuya",
+      "C": "Oq ayiq",
+      "D": "Koala"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Koala",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-bio-318-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Odam anatomiyasi va fiziologiyasi",
+    "question": "Odam skeletidagi eng kichik suyak qayerda joylashgan?",
+    "image": null,
+    "options": {
+      "A": "Burunda",
+      "B": "Barmoqda",
+      "C": "Quloqda (Uzangi)",
+      "D": "Ko‘zda"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Quloqda (Uzangi)",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-319-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Bakteriyalar, viruslar va zamburug'lar",
+    "question": "Penitsillin (antibiotik) nimalardan olinadi?",
+    "image": null,
+    "options": {
+      "A": "Viruslardan",
+      "B": "Zamburug‘lardan (Mog‘or)",
+      "C": "O‘simliklardan",
+      "D": "Bakteriyalardan"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Zamburug‘lardan (Mog‘or)",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-321-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "O'simliklar tuzilishi va fiziologiyasi (botanika)",
+    "question": "Banan o‘simlikshunoslik nuqtai nazaridan nima hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Sabzavot",
+      "B": "Meva",
+      "C": "Rezavor (Yagoda)",
+      "D": "Yong‘oq"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Rezavor (Yagoda)",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-bio-323-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "O'simliklar tuzilishi va fiziologiyasi (botanika)",
+    "question": "Hasharotxo‘r o‘simlikni toping.",
+    "image": null,
+    "options": {
+      "A": "Nilufar",
+      "B": "Qirqquloq",
+      "C": "Venera pashshatutari",
+      "D": "Kaktus"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Venera pashshatutari",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-324-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Odam anatomiyasi va fiziologiyasi",
+    "question": "Qaysi qon guruhi 'universal donor' (hammaga tushadigan) hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "I guruh (O)",
+      "B": "IV guruh (AB)",
+      "C": "III guruh (B)",
+      "D": "II guruh (A)"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: I guruh (O)",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-bio-325-s7",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Umurtqasiz hayvonlar zoologiyasi",
+    "question": "O‘rgimchaklar qaysi sinfga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Qisqichbaqasimonlar",
+      "B": "O‘rgimchaksimonlar",
+      "C": "Hasharotlar",
+      "D": "Sudralib yuruvchilar"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: O‘rgimchaksimonlar",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-m7-1-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tabiiy fanlarda tadqiqotchilik jarayonining to'g'ri ketma-ketligi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Faqat ma'lumot to'plash, xulosasiz",
+      "B": "Faqat nazariyani yodlash",
+      "C": "Muammoni aniqlash, savol va gipoteza, tajribani rejalashtirish, ma'lumot to'plash, tahlil va xulosa",
+      "D": "Xulosa chiqarish, so'ng gipoteza, so'ng muammo aniqlash"
+    },
+    "answer": "C",
+    "explanation": "Tadqiqot: muammo → savol/gipoteza → rejalashtirish → kuzatish/o'lchash → tahlil → xulosa.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-m7-2-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tajribada o'zgaruvchilarni boshqarish nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Natijani oldindan belgilab qo'yish",
+      "B": "Barcha omillarni bir vaqtda o'zgartirish",
+      "C": "Faqat tekshirilayotgan omilni o'zgartirib, qolganlarini doimiy saqlash",
+      "D": "O'lchovlarni o'tkazmaslik"
+    },
+    "answer": "C",
+    "explanation": "Adolatli tajribada bitta omil o'zgartiriladi, boshqalari doimiy saqlanadi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-m7-3-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Gipoteza nima?",
+    "image": null,
+    "options": {
+      "A": "Tajriba orqali tekshiriladigan ilmiy taxmin",
+      "B": "Tajriba natijasi",
+      "C": "Isbotlangan qonun",
+      "D": "Tasodifiy fikr"
+    },
+    "answer": "A",
+    "explanation": "Gipoteza – tekshiriladigan ilmiy taxmin.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-m7-4-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "PISA va TIMSS mezonlari asosida tadqiqotchilik ko'nikmalarini rivojlantirishda o'qituvchi nimaga e'tibor qaratadi?",
+    "image": null,
+    "options": {
+      "A": "Dalillarga asoslangan ilmiy xulosa chiqarish ko'nikmasiga",
+      "B": "Faqat tayyor javobni ko'chirishga",
+      "C": "Faqat test ballariga",
+      "D": "Faqat ta'rifni yodlashga"
+    },
+    "answer": "A",
+    "explanation": "Dalillarga asoslangan xulosa chiqarish tadqiqotchilikning asosi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-m7-5-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Tadqiqotchilik ko'nikmalari",
+    "question": "Tadqiqot natijalarini baholashda qaysi yondashuv to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Kutilmagan natijani tashlab yuborish",
+      "B": "Natijani gipotezaga moslab o'zgartirish",
+      "C": "Ma'lumotlarni tahlil qilib, xulosaning dalillarga mosligini tekshirish",
+      "D": "Faqat birinchi o'lchovga ishonish"
+    },
+    "answer": "C",
+    "explanation": "Xulosa to'plangan ma'lumotlarga mos bo'lishi kerak.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-d7-1-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "72 km/soat tezlik necha m/s ga teng?",
+    "image": null,
+    "options": {
+      "A": "72 m/s",
+      "B": "20 m/s",
+      "C": "25 m/s",
+      "D": "7,2 m/s"
+    },
+    "answer": "B",
+    "explanation": "72 · 1000 : 3600 = 20 m/s.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d7-2-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jism 5 s davomida erkin tushsa (g = 10 m/s²), bosib o'tgan yo'li necha metr?",
+    "image": null,
+    "options": {
+      "A": "100 m",
+      "B": "50 m",
+      "C": "125 m",
+      "D": "250 m"
+    },
+    "answer": "C",
+    "explanation": "h = gt²/2 = 10 · 25 : 2 = 125 m.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d7-3-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Massasi 2 kg jism 3 m/s² tezlanish bilan harakatlanishi uchun unga qanday kuch ta'sir qilishi kerak?",
+    "image": null,
+    "options": {
+      "A": "5 N",
+      "B": "6 N",
+      "C": "1,5 N",
+      "D": "12 N"
+    },
+    "answer": "B",
+    "explanation": "Nyutonning ikkinchi qonuni: F = ma = 2 · 3 = 6 N.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d7-4-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kuch 200 N, yuza 0,5 m² bo'lsa, hosil bo'ladigan bosim qancha?",
+    "image": null,
+    "options": {
+      "A": "200 Pa",
+      "B": "40 Pa",
+      "C": "100 Pa",
+      "D": "400 Pa"
+    },
+    "answer": "D",
+    "explanation": "p = F / S = 200 : 0,5 = 400 Pa.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d7-5-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Zanjirning bir qismida kuchlanish 12 V, tok kuchi 3 A bo'lsa, qarshilik necha Om?",
+    "image": null,
+    "options": {
+      "A": "4 Om",
+      "B": "36 Om",
+      "C": "15 Om",
+      "D": "9 Om"
+    },
+    "answer": "A",
+    "explanation": "Om qonuni: R = U / I = 12 : 3 = 4 Om.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d7-6-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qarshiliklari 6 Om va 3 Om bo'lgan ikkita rezistor parallel ulanganda umumiy qarshilik qancha?",
+    "image": null,
+    "options": {
+      "A": "18 Om",
+      "B": "9 Om",
+      "C": "4,5 Om",
+      "D": "2 Om"
+    },
+    "answer": "D",
+    "explanation": "1/R = 1/6 + 1/3 = 1/2, R = 2 Om.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d7-7-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "220 V kuchlanishga ulangan, 5 A tok iste'mol qiluvchi asbobning quvvati qancha?",
+    "image": null,
+    "options": {
+      "A": "1100 W",
+      "B": "44 W",
+      "C": "225 W",
+      "D": "1100 kW"
+    },
+    "answer": "A",
+    "explanation": "P = U · I = 220 · 5 = 1100 W.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d7-8-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "2 kg suvni 10 °C ga isitish uchun qancha issiqlik miqdori kerak (c = 4200 J/(kg·°C))?",
+    "image": null,
+    "options": {
+      "A": "8400 J",
+      "B": "84 000 J",
+      "C": "420 000 J",
+      "D": "42 000 J"
+    },
+    "answer": "B",
+    "explanation": "Q = c · m · Δt = 4200 · 2 · 10 = 84 000 J.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d7-9-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Massasi 4 kg, tezligi 5 m/s bo'lgan jismning kinetik energiyasi qancha?",
+    "image": null,
+    "options": {
+      "A": "100 J",
+      "B": "10 J",
+      "C": "50 J",
+      "D": "20 J"
+    },
+    "answer": "C",
+    "explanation": "E = mv²/2 = 4 · 25 : 2 = 50 J.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d7-10-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyoshdan Yergacha masofa 150 mln km, yorug'lik tezligi 3·10⁸ m/s bo'lsa, yorug'lik Yerga necha sekundda yetib keladi?",
+    "image": null,
+    "options": {
+      "A": "500 s",
+      "B": "50 s",
+      "C": "300 s",
+      "D": "5000 s"
+    },
+    "answer": "A",
+    "explanation": "t = 1,5·10¹¹ : 3·10⁸ = 500 s.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d7-11-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hajmi 0,002 m³ bo'lgan jism suvga to'liq botirilganda unga ta'sir qiluvchi Arximed kuchi qancha (ρ = 1000 kg/m³, g = 10 m/s²)?",
+    "image": null,
+    "options": {
+      "A": "2000 N",
+      "B": "200 N",
+      "C": "2 N",
+      "D": "20 N"
+    },
+    "answer": "D",
+    "explanation": "F = ρ·g·V = 1000 · 10 · 0,002 = 20 N.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d7-12-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tebranish davri 0,5 s bo'lgan jismning tebranish chastotasi qancha?",
+    "image": null,
+    "options": {
+      "A": "5 Hz",
+      "B": "0,5 Hz",
+      "C": "2 Hz",
+      "D": "0,2 Hz"
+    },
+    "answer": "C",
+    "explanation": "ν = 1 / T = 1 : 0,5 = 2 Hz.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d7-13-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fokus masofasi 0,25 m bo'lgan yig'uvchi linzaning optik kuchi necha dioptriya?",
+    "image": null,
+    "options": {
+      "A": "0,25",
+      "B": "2,5",
+      "C": "25",
+      "D": "4"
+    },
+    "answer": "D",
+    "explanation": "D = 1 / F = 1 : 0,25 = 4 dptr.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d7-14-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Massasi 3 kg, tezligi 4 m/s bo'lgan jismning impulsi qancha?",
+    "image": null,
+    "options": {
+      "A": "24 kg·m/s",
+      "B": "7 kg·m/s",
+      "C": "1,33 kg·m/s",
+      "D": "12 kg·m/s"
+    },
+    "answer": "D",
+    "explanation": "p = m · v = 3 · 4 = 12 kg·m/s.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d7-15-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kuchlanish 10 V, tok kuchi 2 A bo'lgan zanjirda 30 s davomida tok bajargan ish qancha?",
+    "image": null,
+    "options": {
+      "A": "60 J",
+      "B": "300 J",
+      "C": "150 J",
+      "D": "600 J"
+    },
+    "answer": "D",
+    "explanation": "A = U · I · t = 10 · 2 · 30 = 600 J.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-fiz-153-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Fizik asoslar, kattaliklar va o'lchash birliklari",
+    "question": "Zichlikning formulasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "ρ = F/S",
+      "B": "ρ = m·V",
+      "C": "ρ = m/V",
+      "D": "ρ = V/m"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: ρ = m/V",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-156-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Saqlanish qonunlari (impuls, energiya, ish, quvvat)",
+    "question": "Kinetik energiya formulasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "E = mc²",
+      "B": "E = kx²/2",
+      "C": "E = mv²/2",
+      "D": "E = mgh"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: E = mv²/2",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-157-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Saqlanish qonunlari (impuls, energiya, ish, quvvat)",
+    "question": "Potensial energiya (yer sirtida) qanday hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "E = Fs",
+      "B": "E = ma",
+      "C": "E = mgh",
+      "D": "E = mv²/2"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: E = mgh",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-158-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Statika, bosim va gidrostatika (Arximed, suyuqlik)",
+    "question": "Paskal qonuni nimani ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "Suyuqlik yoki gazga berilgan bosim hamma tomonga o‘zgarishsiz uzatiladi",
+      "B": "Jismga ta’sir qiluvchi kuch massaga bog‘liq",
+      "C": "Har qanday ta’sirga teng aks ta’sir bor",
+      "D": "Suyuqlik bosimi chuqurlikka bog‘liq"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Suyuqlik yoki gazga berilgan bosim hamma tomonga o‘zgarishsiz uzatiladi",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-fiz-159-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Statika, bosim va gidrostatika (Arximed, suyuqlik)",
+    "question": "Arximed kuchi qaysi formula orqali topiladi?",
+    "image": null,
+    "options": {
+      "A": "F = kx",
+      "B": "F = ma",
+      "C": "F = ρgv",
+      "D": "F = mg"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: F = ρgv",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-fiz-163-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "O'zgarmas tok (Om qonuni, elektr zanjiri)",
+    "question": "Elektr toki deb nimaga aytiladi?",
+    "image": null,
+    "options": {
+      "A": "Zaryadlangan zarralarning tartibli harakati",
+      "B": "Magnit maydonning o‘zgarishi",
+      "C": "Elektronlarning tartibsiz harakati",
+      "D": "Atomlarning tebranishi"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Zaryadlangan zarralarning tartibli harakati",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-164-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "O'zgarmas tok (Om qonuni, elektr zanjiri)",
+    "question": "Zanjir qismi uchun Om qonuni formulasi?",
+    "image": null,
+    "options": {
+      "A": "I = U·R",
+      "B": "R = U·I",
+      "C": "I = U/R",
+      "D": "U = I/R"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: I = U/R",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-166-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "O'zgarmas tok (Om qonuni, elektr zanjiri)",
+    "question": "Ketma-ket ulangan rezistorlarning umumiy qarshiligi qanday topiladi?",
+    "image": null,
+    "options": {
+      "A": "R = R1 - R2",
+      "B": "R = R1·R2",
+      "C": "1/R = 1/R1 + 1/R2",
+      "D": "R = R1 + R2"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: R = R1 + R2",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-fiz-167-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Optika (yorug'lik, linza, nur, interferensiya)",
+    "question": "Yorug‘lik tezligi vakuumda qancha?",
+    "image": null,
+    "options": {
+      "A": "300 m/s",
+      "B": "300,000 km/s",
+      "C": "30,000 km/s",
+      "D": "3,000 km/s"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 300,000 km/s",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-169-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Optika (yorug'lik, linza, nur, interferensiya)",
+    "question": "Fokus masofasi F bo‘lgan linzaning optik kuchi (D) qanday topiladi?",
+    "image": null,
+    "options": {
+      "A": "D = 2F",
+      "B": "D = F²",
+      "C": "D = 1/F",
+      "D": "D = F"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: D = 1/F",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-fiz-172-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Yadro fizikasi va radioaktivlik",
+    "question": "Atom yadrosi nimalardan tashkil topgan?",
+    "image": null,
+    "options": {
+      "A": "Faqat proton",
+      "B": "Proton va neytron",
+      "C": "Elektron va neytron",
+      "D": "Proton va elektron"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Proton va neytron",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-174-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Yadro fizikasi va radioaktivlik",
+    "question": "Radioaktivlik hodisasini kim kashf etgan?",
+    "image": null,
+    "options": {
+      "A": "Eynshteyn",
+      "B": "Bekkerel",
+      "C": "Nyuton",
+      "D": "Faradey"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Bekkerel",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-fiz-175-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Magnit maydon va elektromagnit induksiya",
+    "question": "Magnit maydon kuch chiziqlari qayerdan chiqadi?",
+    "image": null,
+    "options": {
+      "A": "Shimoliy qutbdan",
+      "B": "O‘rtasidan",
+      "C": "Janubiy qutbdan",
+      "D": "Istalgan joydan"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Shimoliy qutbdan",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-177-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Dinamika (Nyuton qonunlari, kuchlar)",
+    "question": "Massasi 2 kg bo‘lgan jismga 10 N kuch berilsa, u qanday tezlanish oladi?",
+    "image": null,
+    "options": {
+      "A": "0.2 m/s²",
+      "B": "8 m/s²",
+      "C": "5 m/s²",
+      "D": "20 m/s²"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 5 m/s²",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-fiz-179-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Yadro fizikasi va radioaktivlik",
+    "question": "Temir, Kobalt, Nikel qanday moddalar?",
+    "image": null,
+    "options": {
+      "A": "Ferromagnitlar",
+      "B": "Yarimo‘tkazgichlar",
+      "C": "Paramagnitlar",
+      "D": "Dielektriklar"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Ferromagnitlar",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-180-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Dinamika (Nyuton qonunlari, kuchlar)",
+    "question": "Yerdan oyga uchib ketganda jismning massasi o‘zgaradimi?",
+    "image": null,
+    "options": {
+      "A": "Ha, ortadi",
+      "B": "Nolga teng bo‘ladi",
+      "C": "Yo‘q, o‘zgarmaydi",
+      "D": "Ha, kamayadi"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Yo‘q, o‘zgarmaydi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-181-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Molekulyar fizika va termodinamika (gaz qonunlari, issiqlik)",
+    "question": "Absolyut nol harorat Selsiy shkalasida qanchaga teng?",
+    "image": null,
+    "options": {
+      "A": "0°C",
+      "B": "-100°C",
+      "C": "273°C",
+      "D": "-273°C"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: -273°C",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-fiz-182-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "O'zgarmas tok (Om qonuni, elektr zanjiri)",
+    "question": "Transformator nima uchun ishlatiladi?",
+    "image": null,
+    "options": {
+      "A": "Kuchlanishni o‘zgartirish uchun",
+      "B": "Tokni hosil qilish uchun",
+      "C": "Qarshilikni o‘lchash uchun",
+      "D": "Issiqlik hosil qilish uchun"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Kuchlanishni o‘zgartirish uchun",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-183-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Molekulyar fizika va termodinamika (gaz qonunlari, issiqlik)",
+    "question": "Quyoshdan Yerga issiqlik qaysi usulda keladi?",
+    "image": null,
+    "options": {
+      "A": "Nurlanish",
+      "B": "Konveksiya",
+      "C": "Diffuziya",
+      "D": "Issiqlik o‘tkazuvchanlik"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Nurlanish",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-186-s7",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Statika, bosim va gidrostatika (Arximed, suyuqlik)",
+    "question": "Suyuqlikda suzib yurgan jismga ta’sir qiluvchi kuch?",
+    "image": null,
+    "options": {
+      "A": "Kulon kuchi",
+      "B": "Ishqalanish kuchi",
+      "C": "Og‘irlik kuchi",
+      "D": "Arximed kuchi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Arximed kuchi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-m7-1-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Pedagogik refleksiya",
+    "question": "Pedagogik refleksiya nima?",
+    "image": null,
+    "options": {
+      "A": "O'qituvchining o'z faoliyati va dars jarayonini tahlil qilib, takomillashtirishi",
+      "B": "Darsni boshqa o'qituvchiga topshirish",
+      "C": "Dars jadvalini tuzish",
+      "D": "O'quvchilarni baholash jarayoni"
+    },
+    "answer": "A",
+    "explanation": "Refleksiya – o'z faoliyatini xolis tahlil qilish.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-m7-2-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Pedagogik refleksiya",
+    "question": "Informatika darslarida refleksiya obyektlariga qaysi biri kiradi?",
+    "image": null,
+    "options": {
+      "A": "O'quvchilarning kod yozish va xatolarni tuzatish (debugging) jarayoni",
+      "B": "Faqat o'quvchilar davomati",
+      "C": "Maktab binosi holati",
+      "D": "Faqat dars soatlari soni"
+    },
+    "answer": "A",
+    "explanation": "Kod yozish va debugging informatikaga xos refleksiya obyektlari.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-m7-3-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Pedagogik refleksiya",
+    "question": "Dasturlashda uchraydigan tipik noto'g'ri tushunchalar (misconceptions) qanday tahlil qilinadi?",
+    "image": null,
+    "options": {
+      "A": "Xatoning sababini aniqlab, mos tushuntirish va mashq ishlab chiqish orqali",
+      "B": "O'quvchini darsdan chetlatish orqali",
+      "C": "Xatoni e'tiborsiz qoldirish orqali",
+      "D": "Faqat bahoni pasaytirish orqali"
+    },
+    "answer": "A",
+    "explanation": "Misconceptions sababi aniqlanib, ularga mos tushuntirish tayyorlanadi.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-m7-4-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Pedagogik refleksiya",
+    "question": "Quyidagilardan qaysi biri refleksiya vositasi hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Video-tahlil va reflektiv kundalik yuritish",
+      "B": "Faqat o'quvchilar sonini sanash",
+      "C": "Faqat yozma hisobot topshirish",
+      "D": "Dars jadvalini o'zgartirish"
+    },
+    "answer": "A",
+    "explanation": "Video-tahlil, reflektiv kundalik va o'zaro dars kuzatuvi samarali vositalar.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-m7-5-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 7-mavzu: Pedagogik refleksiya",
+    "question": "Refleksiyada yuzaki tahlilning oldini olish uchun nima qilish kerak?",
+    "image": null,
+    "options": {
+      "A": "Odatiy o'qitish andozalariga suyanish",
+      "B": "Tahlil qilmaslik",
+      "C": "Aniq dalillarga (o'quvchi kodi, loyiha natijalari) tayanish",
+      "D": "Faqat o'zini maqtash"
+    },
+    "answer": "C",
+    "explanation": "Tahlil aniq dalillarga asoslanishi kerak.",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-d7-1-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "1011010₂ ikkilik sonning o'nlik sanoq sistemasidagi qiymati nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "90",
+      "B": "82",
+      "C": "86",
+      "D": "94"
+    },
+    "answer": "A",
+    "explanation": "64 + 16 + 8 + 2 = 90.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d7-2-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'nlik 45 sonining ikkilik sanoq sistemasidagi yozuvi qaysi?",
+    "image": null,
+    "options": {
+      "A": "110101",
+      "B": "100111",
+      "C": "101101",
+      "D": "101011"
+    },
+    "answer": "C",
+    "explanation": "45 = 32 + 8 + 4 + 1 = 101101₂.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d7-3-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "2 MB necha kilobaytga (KB) teng?",
+    "image": null,
+    "options": {
+      "A": "4096",
+      "B": "1024",
+      "C": "2000",
+      "D": "2048"
+    },
+    "answer": "D",
+    "explanation": "1 MB = 1024 KB, demak 2 MB = 2048 KB.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d7-4-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python tilida print(7 // 2, 7 % 2, 2 ** 3) buyrug'i qanday natija chiqaradi?",
+    "image": null,
+    "options": {
+      "A": "3.5 1 6",
+      "B": "3 1 8",
+      "C": "4 1 8",
+      "D": "3 1 6"
+    },
+    "answer": "B",
+    "explanation": "7 // 2 = 3 (butun bo'lish), 7 % 2 = 1 (qoldiq), 2 ** 3 = 8.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d7-5-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "for i in range(1, 8, 3): print(i, end=' ') kodi ekranga nimani chiqaradi?",
+    "image": null,
+    "options": {
+      "A": "1 2 3 4 5 6 7",
+      "B": "1 4 7",
+      "C": "1 4 7 8",
+      "D": "1 3 5 7"
+    },
+    "answer": "B",
+    "explanation": "range(1, 8, 3) 1, 4, 7 qiymatlarini hosil qiladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d7-6-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python tilida s = 'informatika' bo'lsa, s[2:6] ifodasi nimani qaytaradi?",
+    "image": null,
+    "options": {
+      "A": "orma",
+      "B": "nform",
+      "C": "form",
+      "D": "forma"
+    },
+    "answer": "C",
+    "explanation": "Indekslar 0 dan boshlanadi: i0 n1 f2 o3 r4 m5; kesim 2 dan 6 gacha (6 kirmaydi) – 'form'.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d7-7-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "s = 0; for i in range(1, 5): s += i * i; print(s) dasturi natijasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "55",
+      "B": "10",
+      "C": "30",
+      "D": "14"
+    },
+    "answer": "C",
+    "explanation": "1 + 4 + 9 + 16 = 30.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d7-8-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Algoritmning qaysi xossasi har bir buyruqning aniq va bir ma'noli bo'lishini bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Natijalilik",
+      "B": "Ommaviylik",
+      "C": "Aniqlik",
+      "D": "Diskretlik"
+    },
+    "answer": "C",
+    "explanation": "Aniqlik – buyruqlar bir ma'noli tushuniladi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d7-9-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "(1 AND 0) OR (NOT 0) mantiqiy ifodaning qiymati qanday?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "Xatolik",
+      "C": "0",
+      "D": "Aniqlab bo'lmaydi"
+    },
+    "answer": "A",
+    "explanation": "1 AND 0 = 0; NOT 0 = 1; 0 OR 1 = 1.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d7-10-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Excelda A1 katakda 5, B1 katakda 3 bo'lsa, =A1^B1 formulasi qanday natija beradi?",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "125",
+      "C": "15",
+      "D": "243"
+    },
+    "answer": "B",
+    "explanation": "^ – darajaga ko'tarish: 5³ = 125.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d7-11-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kompyuter o'chirilganda ham ma'lumotni saqlab qoladigan (energiyaga bog'liq bo'lmagan) xotira turi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Protsessor registrlari",
+      "B": "Flesh-xotira (SSD)",
+      "C": "Operativ xotira (RAM)",
+      "D": "Kesh-xotira"
+    },
+    "answer": "B",
+    "explanation": "RAM, kesh va registrlar energiya o'chganda ma'lumotni yo'qotadi.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d7-12-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "100×100 piksel o'lchamli, 256 rangli (har piksel 1 bayt) rasm xotirada taxminan qancha joy egallaydi?",
+    "image": null,
+    "options": {
+      "A": "10 000 bayt",
+      "B": "2560 bayt",
+      "C": "100 000 bayt",
+      "D": "1000 bayt"
+    },
+    "answer": "A",
+    "explanation": "100·100 = 10 000 piksel, har biri 1 bayt.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d7-13-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "HTTPS protokolidagi 'S' harfi nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Speed – tezkor ulanish",
+      "B": "Simple – oddiy ulanish",
+      "C": "Secure – xavfsiz (shifrlangan) ulanish",
+      "D": "Server – serverga ulanish"
+    },
+    "answer": "C",
+    "explanation": "HTTPS – HTTP ning shifrlangan, xavfsiz varianti.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d7-14-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "HTML tilida <h1> tegi nimani belgilaydi?",
+    "image": null,
+    "options": {
+      "A": "Jadvalni",
+      "B": "Eng yuqori darajali sarlavhani",
+      "C": "Gipermurojaatni",
+      "D": "Paragrafni"
+    },
+    "answer": "B",
+    "explanation": "<h1> – birinchi darajali (eng katta) sarlavha.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d7-15-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Excelda A1 katakda 5 bo'lsa, =IF(A1>3;\"Ha\";\"Yo'q\") formulasi qanday natija beradi?",
+    "image": null,
+    "options": {
+      "A": "5",
+      "B": "Yo'q",
+      "C": "Ha",
+      "D": "Xatolik"
+    },
+    "answer": "C",
+    "explanation": "A1 > 3 sharti to'g'ri, shuning uchun 'Ha'.",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3091-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "FAT32 va NTFS nima?",
+    "image": null,
+    "options": {
+      "A": "Internet protokollari",
+      "B": "Protsessor modellari",
+      "C": "Fayl tizimi (file system) turlari",
+      "D": "Operatsion tizim turlari"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Fayl tizimi (file system) turlari",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3092-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "1 Gigabayt (GB) necha Megabaytga (MB) teng?",
+    "image": null,
+    "options": {
+      "A": "1024 MB",
+      "B": "512 MB",
+      "C": "1000 MB",
+      "D": "100 MB"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 1024 MB",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3093-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Kompyuter tezligi qanday o'lchanadi?",
+    "image": null,
+    "options": {
+      "A": "Megabayt (MB)",
+      "B": "Piksel (px)",
+      "C": "Gigagertz (GHz)",
+      "D": "Kilobayt (KB)"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Gigagertz (GHz)",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3096-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Kompyuter viruslari qanday tarqalishi mumkin?",
+    "image": null,
+    "options": {
+      "A": "Faqat monitor orqali",
+      "B": "Flesh-xotira, internet, elektron pochta orqali",
+      "C": "Faqat elektr toki orqali",
+      "D": "Faqat klaviatura orqali"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Flesh-xotira, internet, elektron pochta orqali",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3097-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Kompyuterda \"drag and drop\" operatsiyasi nima?",
+    "image": null,
+    "options": {
+      "A": "Faylni nusxalash",
+      "B": "Ekranni kattalashtirish",
+      "C": "Ob'ektni sichqoncha bilan tortib boshqa joyga qo'yish",
+      "D": "Faylni o'chirish"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Ob'ektni sichqoncha bilan tortib boshqa joyga qo'yish",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3098-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "SSD va HDD o'rtasidagi asosiy farq nima?",
+    "image": null,
+    "options": {
+      "A": "SSD flash xotiraga asoslangan va HDD ga qaraganda ancha tez ishlaydi, harakatlanuvchi qismlarsiz",
+      "B": "HDD ko'proq energiya tejaydi",
+      "C": "SSD ko'proq ma'lumot saqlaydi",
+      "D": "Ular o'rtasida hech qanday farq yo'q"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: SSD flash xotiraga asoslangan va HDD ga qaraganda ancha tez ishlaydi, harakatlanuvchi qismlarsiz",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3099-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Fayl tizimida \"ildiz katalog\" (root directory) nima?",
+    "image": null,
+    "options": {
+      "A": "Barcha papka va fayllarning boshlanish nuqtasi bo'lgan eng yuqori darajadagi katalog",
+      "B": "O'chirilgan fayllar papkasi",
+      "C": "Tizim viruslari papkasi",
+      "D": "Foydalanuvchi hujjatlari papkasi"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Barcha papka va fayllarning boshlanish nuqtasi bo'lgan eng yuqori darajadagi katalog",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3100-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Multitasking (ko'p vazifalilik) operatsion tizimda nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Kompyuterni tarmoqqa ulash",
+      "B": "Faqat bitta dasturni tez ishlatish",
+      "C": "Fayllarni zichlashtirish",
+      "D": "Bir vaqtning o'zida bir nechta dasturni ishlatish imkoniyati"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Bir vaqtning o'zida bir nechta dasturni ishlatish imkoniyati",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3101-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Input/Output (I/O) qurilmalari deganda nimalar tushuniladi?",
+    "image": null,
+    "options": {
+      "A": "Faqat protsessor va xotira",
+      "B": "Faqat internet qurilmalari",
+      "C": "Faqat saqlash qurilmalari",
+      "D": "Kompyuterga ma'lumot kirituvchi va undan ma'lumot chiqaruvchi qurilmalar"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Kompyuterga ma'lumot kirituvchi va undan ma'lumot chiqaruvchi qurilmalar",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3102-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Kompyuterda piksel nima?",
+    "image": null,
+    "options": {
+      "A": "Protsessor tezligi birligi",
+      "B": "Ekrandagi tasvirning eng kichik elementi",
+      "C": "Internet tezligi birligi",
+      "D": "Xotira o'lchov birligi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Ekrandagi tasvirning eng kichik elementi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3103-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Kompyuter xotirasida ikkilik hisobda 1 Kbayt (KiB) necha baytga teng?",
+    "image": null,
+    "options": {
+      "A": "1024 bayt",
+      "B": "1000 bayt",
+      "C": "512 bayt",
+      "D": "1048 bayt"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 1024 bayt",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3104-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Faylni nusxalash (copy) va ko'chirish (cut) o'rtasidagi farq nima?",
+    "image": null,
+    "options": {
+      "A": "Ular o'rtasida hech qanday farq yo'q",
+      "B": "Nusxalashda asl fayl o'z joyida qoladi, ko'chirishda asl fayl yangi joyga o'tadi",
+      "C": "Ko'chirishda fayl o'chib ketadi",
+      "D": "Nusxalashda fayl o'chib ketadi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Nusxalashda asl fayl o'z joyida qoladi, ko'chirishda asl fayl yangi joyga o'tadi",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3106-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Axborot xavfsizligining asosiy uchta tamoyili qaysilar?",
+    "image": null,
+    "options": {
+      "A": "Maxfiylik (Confidentiality), yaxlitlik (Integrity), mavjudlik (Availability) — CIA triad",
+      "B": "Kirish, chiqish, qayta ishlash",
+      "C": "Saqlash, uzatish, ko'rsatish",
+      "D": "Tezlik, kattahat, narx"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Maxfiylik (Confidentiality), yaxlitlik (Integrity), mavjudlik (Availability) — CIA triad",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3107-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Bit tezligi (bitrate) qanday birlikda o'lchanadi?",
+    "image": null,
+    "options": {
+      "A": "Gigagertz",
+      "B": "Bit/sekund (bps)",
+      "C": "Megabayt/soat",
+      "D": "Piksel"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Bit/sekund (bps)",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3108-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "\"Recycle Bin\" (Axlat savati) qanday ishlaydi?",
+    "image": null,
+    "options": {
+      "A": "Fayllar internetga yuboriladi",
+      "B": "Fayllar RAMga ko'chiriladi",
+      "C": "Fayllar darhol diskdan o'chib ketadi",
+      "D": "O'chirilgan fayllar vaqtincha saqlanadi, qayta tiklash yoki butunlay o'chirish mumkin"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: O'chirilgan fayllar vaqtincha saqlanadi, qayta tiklash yoki butunlay o'chirish mumkin",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3110-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Von Neumann arxitekturasida saqlangan dastur konsepsiyasi (stored-program concept) nima ekanligini, uning zamonaviy protsessor dizayniga ta'sirini va Harvard arxitekturasidan farqini tushuntiring. Quyidagi to'g'ri juft qaysi?",
+    "image": null,
+    "options": {
+      "A": "Von Neumann — ma'lumot va dastur bir xotirada; Harvard — alohida xotira shinalari; zamonaviy CPU lar ko'pincha kesh darajasida Harvard printsipidan foydalanadi",
+      "B": "Von Neumann — faqat ma'lumot xotirasi; Harvard — faqat dastur xotirasi; zamonaviy CPU lar Harvarddan foydalanmaydi",
+      "C": "Ikkisi o'rtasida hech qanday farq yo'q; zamonaviy CPU lar ikkisini ham qo'llamaydi",
+      "D": "Von Neumann — alohida xotira; Harvard — birlashtirilgan xotira; zamonaviy CPU lar faqat Von Neumann dan foydalanadi"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Von Neumann — ma'lumot va dastur bir xotirada; Harvard — alohida xotira shinalari; zamonaviy CPU lar ko'pincha kesh darajasida Harvard printsipidan foydalanadi",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3111-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Virtual xotira (virtual memory) mexanizmi qanday ishlaydi va u real operativ xotira (RAM) etishmasligini qanday muammo sifatida hal qiladi?",
+    "image": null,
+    "options": {
+      "A": "Keraksiz dasturlarni avtomatik o'chirib, xotira bo'shatadi",
+      "B": "Protsessor tezligini oshirib, RAMni kuchaytiradi",
+      "C": "Disk maydonining bir qismini RAMning davomi sifatida ishlatadi; so'rovga ko'ra sahifalarni (pages) diskdan RAMga yoki RAMdan diskka ko'chirish orqali — \"page swapping\" — kattaroq dasturlarni ishlatish imkonini beradi",
+      "D": "Internetdan qo'shimcha xotira oladi"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Disk maydonining bir qismini RAMning davomi sifatida ishlatadi; so'rovga ko'ra sahifalarni (pages) diskdan RAMga yoki RAMdan diskka ko'chirish orqali — \"page swapping\" — kattaroq dasturlarni ishlatish imkonini beradi",
+    "session": 7,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3112-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Ikkilik (binary) sanoq sistemasida 11001010 soni o'nlik (decimal) sistemada qanday qiymatga ega?",
+    "image": null,
+    "options": {
+      "A": "202",
+      "B": "200",
+      "C": "210",
+      "D": "198"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 202",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3113-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "NTFS fayl tizimining FAT32 dan ustunliklaridan biri — maksimal fayl hajmi bo'yicha qaysi juft to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "FAT32 — 16 TB gacha; NTFS — 4 GB gacha",
+      "B": "Ikkalasi ham cheklanmagan",
+      "C": "FAT32 — 4 GB gacha; NTFS — 4 GB dan ancha katta (terabaytlar)",
+      "D": "Ikkalasi ham 4 GB gacha"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: FAT32 — 4 GB gacha; NTFS — 4 GB dan ancha katta (terabaytlar)",
+    "session": 7,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3114-s7",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Axborot va kompyuter asoslari",
+    "question": "Protsessorda pipeline (konveyer) texnologiyasi qanday ishlaydi va u nima uchun zaruratdir?",
+    "image": null,
+    "options": {
+      "A": "Ko'rsatmalarni (instructions) bir necha bosqichga bo'lib parallel bajarish; har bir bosqich boshqa ko'rsatma ustida ishlashi, natijada umumiy unumdorlik oshishi uchun",
+      "B": "Protsessorni sovutish uchun maxsus kanallar tizimi",
+      "C": "Barcha ko'rsatmalarni ketma-ket, to'liq bajarib bo'lgandan keyin keyingisini boshlash",
+      "D": "Xotira va protsessor o'rtasidagi ma'lumot uzatish protokoli"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Ko'rsatmalarni (instructions) bir necha bosqichga bo'lib parallel bajarish; har bir bosqich boshqa ko'rsatma ustida ishlashi, natijada umumiy unumdorlik oshishi uchun",
+    "session": 7,
+    "difficulty": "hard"
   }
 ]
