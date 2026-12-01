@@ -22,9 +22,11 @@
     '#qb-scene s{animation:qb-tw 1.8s ease-in-out infinite}#qb-scene s.qb-l1{animation-delay:.6s}#qb-scene s.qb-l2{animation-delay:1.2s}',
     '@keyframes qb-tw{0%,100%{opacity:1}50%{opacity:.05}}',
     '@media (prefers-reduced-motion:reduce){#qb-snow{display:none}#qb-scene s{animation:none}}',
-    '@media print{#qb-snow,#qb-scene,#qb-side,.brand-icon::before{display:none}}',
+    '@media print{#qb-snow,#qb-scene,#qb-side,.brand-icon::before,.qb-u::before{display:none}}',
     '.app-header .brand-icon{position:relative;overflow:visible}',
     '.app-header .brand-icon::before{content:"";position:absolute;z-index:2;pointer-events:none;width:38px;height:32px;left:-9px;top:-23px;transform:rotate(-20deg);transform-origin:50% 90%;filter:drop-shadow(0 1.5px 1.5px rgba(8,36,84,.35));background:url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 64 54\'%3E%3Cdefs%3E%3ClinearGradient id=\'r\' x1=\'0\' y1=\'0\' x2=\'1\' y2=\'1\'%3E%3Cstop offset=\'0\' stop-color=\'%23ff5a52\'/%3E%3Cstop offset=\'.55\' stop-color=\'%23e3202a\'/%3E%3Cstop offset=\'1\' stop-color=\'%23a80d1c\'/%3E%3C/linearGradient%3E%3CradialGradient id=\'w\' cx=\'.38\' cy=\'.32\' r=\'.75\'%3E%3Cstop offset=\'0\' stop-color=\'%23fff\'/%3E%3Cstop offset=\'.65\' stop-color=\'%23f4f8fd\'/%3E%3Cstop offset=\'1\' stop-color=\'%23c7d5e8\'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath d=\'M17 41C18 26 25 10 39 7C50 5 58 19 59 40Z\' fill=\'url(%23r)\'/%3E%3Cpath d=\'M39 7C27 3 14 8 9 21L12 30C17 20 25 17 34 20C37 14 39 10 39 7Z\' fill=\'url(%23r)\'/%3E%3Cpath d=\'M34 20C37 15 40 12 45 11C40 14 37 19 35 25Z\' fill=\'%238f0a17\' opacity=\'.55\'/%3E%3Cpath d=\'M24 33C26 23 31 15 39 11\' fill=\'none\' stroke=\'%23ff9a92\' stroke-width=\'2.2\' stroke-linecap=\'round\' opacity=\'.75\'/%3E%3Cg fill=\'url(%23w)\'%3E%3Ccircle cx=\'17\' cy=\'43\' r=\'7\'/%3E%3Ccircle cx=\'25\' cy=\'42\' r=\'7.6\'/%3E%3Ccircle cx=\'34\' cy=\'41.5\' r=\'7.8\'/%3E%3Ccircle cx=\'43\' cy=\'41.5\' r=\'7.8\'/%3E%3Ccircle cx=\'51\' cy=\'42\' r=\'7.4\'/%3E%3Ccircle cx=\'57\' cy=\'43.5\' r=\'5.8\'/%3E%3C/g%3E%3Ccircle cx=\'10.5\' cy=\'29\' r=\'8.2\' fill=\'url(%23w)\' stroke=\'%23c3d1e4\' stroke-width=\'.7\'/%3E%3C/svg%3E") center/contain no-repeat}',
+    '.qb-u{position:relative;display:inline-block;font-size:1.55em;line-height:.8;margin-right:.03em}',
+    '.qb-u::before{content:"";position:absolute;z-index:2;pointer-events:none;width:1em;height:.84em;left:-.14em;top:-.78em;transform:rotate(-18deg);transform-origin:50% 90%;filter:drop-shadow(0 1.5px 1.5px rgba(0,0,0,.35));background:url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 64 54\'%3E%3Cdefs%3E%3ClinearGradient id=\'r\' x1=\'0\' y1=\'0\' x2=\'1\' y2=\'1\'%3E%3Cstop offset=\'0\' stop-color=\'%23ff5a52\'/%3E%3Cstop offset=\'.55\' stop-color=\'%23e3202a\'/%3E%3Cstop offset=\'1\' stop-color=\'%23a80d1c\'/%3E%3C/linearGradient%3E%3CradialGradient id=\'w\' cx=\'.38\' cy=\'.32\' r=\'.75\'%3E%3Cstop offset=\'0\' stop-color=\'%23fff\'/%3E%3Cstop offset=\'.65\' stop-color=\'%23f4f8fd\'/%3E%3Cstop offset=\'1\' stop-color=\'%23c7d5e8\'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath d=\'M17 41C18 26 25 10 39 7C50 5 58 19 59 40Z\' fill=\'url(%23r)\'/%3E%3Cpath d=\'M39 7C27 3 14 8 9 21L12 30C17 20 25 17 34 20C37 14 39 10 39 7Z\' fill=\'url(%23r)\'/%3E%3Cpath d=\'M34 20C37 15 40 12 45 11C40 14 37 19 35 25Z\' fill=\'%238f0a17\' opacity=\'.55\'/%3E%3Cpath d=\'M24 33C26 23 31 15 39 11\' fill=\'none\' stroke=\'%23ff9a92\' stroke-width=\'2.2\' stroke-linecap=\'round\' opacity=\'.75\'/%3E%3Cg fill=\'url(%23w)\'%3E%3Ccircle cx=\'17\' cy=\'43\' r=\'7\'/%3E%3Ccircle cx=\'25\' cy=\'42\' r=\'7.6\'/%3E%3Ccircle cx=\'34\' cy=\'41.5\' r=\'7.8\'/%3E%3Ccircle cx=\'43\' cy=\'41.5\' r=\'7.8\'/%3E%3Ccircle cx=\'51\' cy=\'42\' r=\'7.4\'/%3E%3Ccircle cx=\'57\' cy=\'43.5\' r=\'5.8\'/%3E%3C/g%3E%3Ccircle cx=\'10.5\' cy=\'29\' r=\'8.2\' fill=\'url(%23w)\' stroke=\'%23c3d1e4\' stroke-width=\'.7\'/%3E%3C/svg%3E") center/contain no-repeat}',
     '#qb-side{display:none}',
     '@media (min-width:1320px){#qb-side{display:block;position:absolute;left:calc(50% + 435px);top:190px;width:190px;pointer-events:none;line-height:0;z-index:1}#qb-scene{display:none}}',
     'body.exam-active-mode #qb-snow,body.exam-active-mode #qb-scene,body.exam-active-mode #qb-side{display:none}'
@@ -59,5 +61,12 @@
     if (getComputedStyle(setup).position === 'static') setup.style.position = 'relative';
     var side = d.createElement('div'); side.id = 'qb-side'; side.setAttribute('aria-hidden', 'true'); side.innerHTML = SCENE;
     setup.appendChild(side);
+  }
+  // Pastki qismdagi «Umrbek» ismining «U» harfi katta va qalpoq kiygan
+  var fn = d.querySelector('.f-name');
+  if (fn && fn.firstChild && fn.firstChild.nodeType === 3 && /^U/.test(fn.firstChild.nodeValue)) {
+    var t = fn.firstChild.nodeValue, u = d.createElement('span');
+    u.className = 'qb-u'; u.textContent = 'U';
+    fn.firstChild.nodeValue = t.slice(1); fn.insertBefore(u, fn.firstChild);
   }
 })();
