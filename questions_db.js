@@ -61230,5 +61230,11975 @@ window.QUESTIONS_DB = [
     "explanation": "To'g'ri javob: Bosh miyada",
     "session": 8,
     "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-m9-1-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Matematik fikrlash va dars diskursini faollashtirish",
+    "question": "Number Talks metodi nimaga qaratilgan?",
+    "image": null,
+    "options": {
+      "A": "Test javoblarini jimgina belgilab chiqishga",
+      "B": "Formulalarni tez yoddan yozish bo'yicha musobaqaga",
+      "C": "Uy vazifasini doskaga ko'chirib yozdirishga",
+      "D": "Og'zaki hisoblab, turli strategiyalarni muhokama qilishga"
+    },
+    "answer": "D",
+    "explanation": "Number Talks o'quvchilarning hisoblash strategiyalarini ochiq muhokama qiladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-m9-2-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Matematik fikrlash va dars diskursini faollashtirish",
+    "question": "Notice and Wonder metodida o'quvchilar nima qiladi?",
+    "image": null,
+    "options": {
+      "A": "Tayyor yechimni o'z daftariga ko'chirib oladi",
+      "B": "Tasvirda nimani payqaganini va qanday savol tug'ilganini aytadi",
+      "C": "Formulalarni ketma-ket yodlab, darsda takrorlaydi",
+      "D": "Yagona to'g'ri javobni topib, tezda aytadi"
+    },
+    "answer": "B",
+    "explanation": "Metod kuzatish va savol qo'yishni rivojlantiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-m9-3-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Matematik fikrlash va dars diskursini faollashtirish",
+    "question": "Which One Doesn't Belong? topshirig'ining maqsadi nima?",
+    "image": null,
+    "options": {
+      "A": "Nima uchun biri ortiqcha ekanini turli asoslar bilan izohlash",
+      "B": "Raqamlarni o'sish tartibida joylashtirish",
+      "C": "Berilgan ta'rifni yodlab aytish",
+      "D": "Bitta to'g'ri javobni tezda topish"
+    },
+    "answer": "A",
+    "explanation": "Topshiriqda bir nechta to'g'ri asos bo'lishi mumkin.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-m9-4-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Matematik fikrlash va dars diskursini faollashtirish",
+    "question": "Productive Struggle (samarali intellektual qiyinchilik) nima?",
+    "image": null,
+    "options": {
+      "A": "O'quvchini masalani yechishdan butunlay ozod etish",
+      "B": "O'quvchi tayyor yechimsiz, qiyin masalani mustaqil o'ylab yechishi",
+      "C": "Qiyin masalalarni dasturdan butunlay chiqarib tashlash",
+      "D": "Masalani o'qituvchi to'liq yechib berib qo'yishi"
+    },
+    "answer": "B",
+    "explanation": "Qiyinchilik o'rganish uchun foydali bo'lishi uchun o'quvchi uni mustaqil yengadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-m9-5-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Matematik fikrlash va dars diskursini faollashtirish",
+    "question": "Three-Act Math topshirig'i qanday tuzilgan?",
+    "image": null,
+    "options": {
+      "A": "Savol berish, tayyor javobni aytish, baho qo'yish",
+      "B": "Qoidani yodlash, takrorlash, nazorat ishi o'tkazish",
+      "C": "Qiziqarli vaziyat, ma'lumot izlab yechish, natijani ochish",
+      "D": "Ma'ruza eshitish, savol-javob qilish, uyga vazifa"
+    },
+    "answer": "C",
+    "explanation": "Metod uch bosqichda qiziqish uyg'otib, o'quvchini yechimga yetaklaydi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mat-d9-1-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Arifmetik progressiyada a₁ = 3, d = 4 bo'lsa, a₁₀ nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "43",
+      "B": "40",
+      "C": "36",
+      "D": "39"
+    },
+    "answer": "D",
+    "explanation": "a₁₀ = 3 + 9·4 = 39.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-2-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Geometrik progressiyada b₁ = 2, q = 3 bo'lsa, dastlabki 4 hadining yig'indisi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "54",
+      "B": "78",
+      "C": "160",
+      "D": "80"
+    },
+    "answer": "D",
+    "explanation": "2 + 6 + 18 + 54 = 80.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-3-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "log₂32 + log₃9 ifodaning qiymati nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "10",
+      "C": "7",
+      "D": "6"
+    },
+    "answer": "C",
+    "explanation": "log₂32 = 5, log₃9 = 2; yig'indi 7.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-4-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "2^(x+1) = 32 tenglamani yeching.",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "16",
+      "D": "5"
+    },
+    "answer": "B",
+    "explanation": "2^(x+1) = 2⁵, shuning uchun x + 1 = 5, x = 4.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-5-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "f(x) = x⁴ − 2x² funksiyaning x = 1 nuqtadagi hosilasi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "0",
+      "C": "−2",
+      "D": "2"
+    },
+    "answer": "B",
+    "explanation": "f′(x) = 4x³ − 4x, f′(1) = 4 − 4 = 0.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-6-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "∫ (0 dan 2 gacha) 3x² dx ning qiymati nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "6",
+      "B": "12",
+      "C": "4",
+      "D": "8"
+    },
+    "answer": "D",
+    "explanation": "Boshlang'ich funksiya x³; 2³ − 0³ = 8.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-7-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Radiusi 5 sm bo'lgan doirada markaziy burchagi 72° bo'lgan yoyning uzunligi necha sm?",
+    "image": null,
+    "options": {
+      "A": "4π",
+      "B": "π",
+      "C": "2π",
+      "D": "5π"
+    },
+    "answer": "C",
+    "explanation": "l = 2π·5·72/360 = 2π.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-8-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tomonlari 5, 12 va 13 bo'lgan uchburchakka tashqi chizilgan aylananing radiusi necha?",
+    "image": null,
+    "options": {
+      "A": "7,5",
+      "B": "6",
+      "C": "6,5",
+      "D": "13"
+    },
+    "answer": "C",
+    "explanation": "Uchburchak to'g'ri burchakli, R = gipotenuza/2 = 6,5.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-9-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Asoslari 6 va 14, balandligi 5 bo'lgan trapetsiyaning yuzi necha?",
+    "image": null,
+    "options": {
+      "A": "70",
+      "B": "100",
+      "C": "35",
+      "D": "50"
+    },
+    "answer": "D",
+    "explanation": "S = (6 + 14)/2 · 5 = 50.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-10-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "x² − 7x + 10 = 0 tenglama ildizlarining kvadratlari yig'indisi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "9",
+      "B": "49",
+      "C": "29",
+      "D": "39"
+    },
+    "answer": "C",
+    "explanation": "x₁ + x₂ = 7, x₁x₂ = 10; 49 − 20 = 29.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-11-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "|2x − 3| = 5 tenglama ildizlarining yig'indisi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "5",
+      "C": "3",
+      "D": "1"
+    },
+    "answer": "C",
+    "explanation": "2x − 3 = 5 yoki 2x − 3 = −5; x = 4 va x = −1, yig'indi 3.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-12-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "a + b = 7 va ab = 12 bo'lsa, a² + b² nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "25",
+      "B": "49",
+      "C": "19",
+      "D": "37"
+    },
+    "answer": "A",
+    "explanation": "a² + b² = (a + b)² − 2ab = 49 − 24 = 25.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-13-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "a(2; −1) va b(3; 4) vektorlarning skalyar ko'paytmasi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "5",
+      "B": "2",
+      "C": "−2",
+      "D": "10"
+    },
+    "answer": "B",
+    "explanation": "2·3 + (−1)·4 = 2.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-14-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ikki o'yin kubigi tashlanganda tushgan ochkolar yig'indisi 7 bo'lish ehtimoli qancha?",
+    "image": null,
+    "options": {
+      "A": "1/12",
+      "B": "1/6",
+      "C": "7/36",
+      "D": "5/36"
+    },
+    "answer": "B",
+    "explanation": "Qulay holatlar 6 ta, jami 36 ta: 6/36 = 1/6.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-15-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Arifmetik progressiyaning ikkinchi hadi 8, beshinchi hadi 17 bo'lsa, ayirmasi d nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "4",
+      "D": "2"
+    },
+    "answer": "A",
+    "explanation": "3d = 17 − 8 = 9, d = 3.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-16-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "x² + px + q = 0 tenglamaning ildizlari 2 va −5 bo'lsa, p + q nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "−13",
+      "B": "7",
+      "C": "13",
+      "D": "−7"
+    },
+    "answer": "D",
+    "explanation": "Viyet teoremasi: −p = 2 + (−5) = −3, p = 3; q = 2·(−5) = −10; p + q = −7.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d9-17-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ikkita ketma-ket juft sonning ko'paytmasi 48 ga teng. Ularning yig'indisi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "12",
+      "B": "16",
+      "C": "14",
+      "D": "10"
+    },
+    "answer": "C",
+    "explanation": "6·8 = 48, yig'indi 14.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-mat-200154-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Progressiyalar (arifmetik va geometrik)",
+    "question": "5 va 1 sonlari orasiga bir necha sonlar joylashtirildi, shundan keyin bu sonlar ketma-ketligi arifmetik progressiya tashkil qildi. Agar oraga qo‘yilgan sonlarning yig‘indisi 33 bo‘lsa, jami nechta son qo‘yilgan?",
+    "image": null,
+    "options": {
+      "A": "9",
+      "B": "11",
+      "C": "12",
+      "D": "10"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 11",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200156-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Bir guruh bolalar koptok olish uchun pul yig‘ishmoqchi. Ular 4000 so‘mdan pul yig‘ishsa, koptok olish uchun 17000 so‘m yetmay qoladi. Agar 7000 so‘mdan pul yig‘ishsa 34000 so‘m ortiq pul to‘planadi. Guruhdagi bolalar sonini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "17",
+      "B": "11",
+      "C": "8",
+      "D": "10"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 17",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200159-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Yig‘ilgan 600 kg mevaning 70%i suvdan iborat. Bir necha kundan so‘ng bu meva og‘irligi 300 kg ga tushdi. Endi uning tarkibida necha foiz suv bor?",
+    "image": null,
+    "options": {
+      "A": "42%",
+      "B": "48%",
+      "C": "40%",
+      "D": "35%"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 40%",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200165-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Sement va qumdan iborat 30 kg qorishmaning 60% qismini sement tashkil etadi. Qorishmaning 40% qismi sementdan iborat bo‘lishi uchun qorishmaga qancha qum qo‘shish kerak?",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "12",
+      "C": "15",
+      "D": "18"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 15",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200171-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
+    "question": "17725, 13084 va 9899 sonlarining har birini bo‘lganda qoldiqlari bir xil bo‘ladigan eng katta natural sonni toping.",
+    "image": null,
+    "options": {
+      "A": "91",
+      "B": "13",
+      "C": "273",
+      "D": "7"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 91",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200173-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Sotuvchi mahsulotning 40% ini 20% zarar bilan sotdi. U qolgan mahsulotni qancha foiz foydasi bilan sotsa umumiy foydasi 16% ga teng bo‘ladi?",
+    "image": null,
+    "options": {
+      "A": "20%",
+      "B": "50%",
+      "C": "40%",
+      "D": "30%"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 40%",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-200177-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "800 kg mevaning tarkibida 80% suv bor. Bir necha kundan keyin mevaning og‘irligi 500 kg ga tushdi. Endi uning tarkibida necha foiz suv bor?",
+    "image": null,
+    "options": {
+      "A": "60",
+      "B": "66",
+      "C": "68",
+      "D": "62"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 68",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-230657-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Kombinatorika, ehtimollar va statistika",
+    "question": "1 dan 85 gacha bo'lgan sonlar ichida 6 raqami necha marta qatnashgan?",
+    "image": null,
+    "options": {
+      "A": "18",
+      "B": "16",
+      "C": "17",
+      "D": "19"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 18",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-230659-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Akmal va ukasida jami 112 ta yong'oq bor. Akmal ukasiga 19 ta yong'oq bersa, ularning yong'oqlari soni teng bo'ladi. Dastlab Akmalda nechta yong'oq bo'lgan?",
+    "image": null,
+    "options": {
+      "A": "80",
+      "B": "60",
+      "C": "45",
+      "D": "75"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 75",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-230660-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Planimetriya (tekislikdagi geometriya)",
+    "question": "To'g'ri to'rtburchakning eni bo'yidan 2 marta uzun. To'g'ri to'rtburchak yuzasi 18 kvadrat santimetr bo'lsa, uning bo'yini toping.",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "6",
+      "C": "12",
+      "D": "8"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 3",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-230661-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
+    "question": "Tegirmonda bug'doyning 75 foizini unga aylantirsa, 6 sentner bug'doydan necha kilogramm un hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "450",
+      "B": "600",
+      "C": "800",
+      "D": "300"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 450",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-230662-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
+    "question": "Asosi yettiburchak bo'lgan piramidaning nechta yoqi mavjud?",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "10",
+      "C": "7",
+      "D": "6"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 8",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-230663-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Kombinatorika, ehtimollar va statistika",
+    "question": "1 dan 85 gacha bo'lgan sonlar ichida 8 raqami qatnashgan nechta ikki xonali son bor?",
+    "image": null,
+    "options": {
+      "A": "12",
+      "B": "13",
+      "C": "15",
+      "D": "10"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 13",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-230664-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Tenglamalar va tenglamalar sistemasi",
+    "question": "Tenglamani yeching: 16x - 3 = 12x + 13",
+    "image": null,
+    "options": {
+      "A": "x = 2,5",
+      "B": "x = -4",
+      "C": "x = 4",
+      "D": "x = -2,5"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: x = 4",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-230666-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Algebraik ifodalar va ayniyatlar",
+    "question": "a = 15,5 va b = 14,5 bo'lsa, a kvadrat minus b kvadrat ifodaning son qiymatini toping.",
+    "image": null,
+    "options": {
+      "A": "47,25",
+      "B": "16,48",
+      "C": "46",
+      "D": "30"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 30",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-230748-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Daraja, ildiz va logarifm",
+    "question": "Hisoblang: 7 ning 10-darajasi 49 ning 4-darajasiga ko'paytirilib, 343 ning 6-darajasiga bo'linsa, natija nechaga teng bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "0",
+      "B": "7",
+      "C": "49",
+      "D": "1"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 1",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-230749-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
+    "question": "Hisoblang: (6,25 - 1,25) - 6,25 : 1,25",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "0",
+      "C": "5",
+      "D": "2,5"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 0",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-mat-230753-s9",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
+    "question": "Aziza 1739 va 234 sonlarini qo'shishi kerak edi, lekin ularning o'rniga 1379 va 324 ni qo'shdi. Aziza chiqargan yig'indi to'g'ri yig'indidan nechaga farq qiladi?",
+    "image": null,
+    "options": {
+      "A": "100",
+      "B": "170",
+      "C": "360",
+      "D": "270"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 270",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-m9-1-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "TIMSS nima?",
+    "image": null,
+    "options": {
+      "A": "O'qituvchilar attestatsiyasining milliy dasturi",
+      "B": "Matematika va tabiiy fanlar bo'yicha xalqaro baholash tadqiqoti",
+      "C": "Xorijiy tillar bo'yicha xalqaro imtihon tizimi",
+      "D": "Maktab darsliklarini reytinglash usuli"
+    },
+    "answer": "B",
+    "explanation": "TIMSS o'quvchilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda solishtiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-m9-2-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Mulohaza yuritish ko'nikmasiga qaysi faoliyat xos?",
+    "image": null,
+    "options": {
+      "A": "Jadvaldagi sonni daftarga ko'chirish",
+      "B": "Dalillar asosida xulosa chiqarib, fikrni asoslash",
+      "C": "Tayyor javobni takrorlab aytish",
+      "D": "Ta'rifni so'zma-so'z yodlab olish"
+    },
+    "answer": "B",
+    "explanation": "Mulohaza dalilga tayanib fikr yuritishni talab qiladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-m9-3-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Tadqiqotni loyihalashda dastlabki qadam qaysi?",
+    "image": null,
+    "options": {
+      "A": "Xulosani e'lon qilish",
+      "B": "Savol yoki gipotezani shakllantirish",
+      "C": "Ma'lumotni tahlil qilmasdan yakunlash",
+      "D": "Natijani oldindan yozib qo'yish"
+    },
+    "answer": "B",
+    "explanation": "Tadqiqot aniq savol yoki gipotezadan boshlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-m9-4-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Dalilga asoslangan xulosaning belgisi qaysi?",
+    "image": null,
+    "options": {
+      "A": "U o'qituvchining shaxsiy fikriga asoslanadi",
+      "B": "U ma'lumotlarsiz, taxmin bilan chiqariladi",
+      "C": "U kuzatilgan ma'lumotlarga tayanadi va qayta tekshirilishi mumkin",
+      "D": "U bitta kuzatuvga qarab shoshilib chiqariladi"
+    },
+    "answer": "C",
+    "explanation": "Ishonchli xulosa ma'lumotlar bilan tasdiqlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-m9-5-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Muqobil tushuntirishlarni baholash nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Bir hodisaning bir necha izohini dalil bilan solishtirish",
+      "B": "Barcha izohlarni tekshirib ko'rmasdan rad etish",
+      "C": "Birinchi eshitilgan izohni to'g'ri deb qabul qilish",
+      "D": "Izohlarni sinf ovoziga qo'yib hal qilish"
+    },
+    "answer": "A",
+    "explanation": "Tanlov dalillarning kuchiga qarab amalga oshiriladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fiz-d9-1-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Boshlang'ich tezligi 4 m/s bo'lgan jism 3 m/s² tezlanish bilan 2 s harakatlansa, tezligi necha m/s bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "14",
+      "B": "8",
+      "C": "10",
+      "D": "6"
+    },
+    "answer": "C",
+    "explanation": "v = v₀ + at = 4 + 3·2 = 10 m/s.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d9-2-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Massasi 5 kg bo'lgan jismga 2 m/s² tezlanish beruvchi kuch necha N?",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "2,5",
+      "C": "25",
+      "D": "7"
+    },
+    "answer": "A",
+    "explanation": "F = ma = 5·2 = 10 N.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d9-3-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Massasi 2 kg bo'lgan jismning tezligi 3 m/s bo'lsa, kinetik energiyasi necha J?",
+    "image": null,
+    "options": {
+      "A": "9",
+      "B": "3",
+      "C": "6",
+      "D": "18"
+    },
+    "answer": "A",
+    "explanation": "E = mv²/2 = 2·9/2 = 9 J.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d9-4-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qarshiligi 44 Ω bo'lgan cho'g'lanma 220 V kuchlanishga ulansa, quvvati necha W?",
+    "image": null,
+    "options": {
+      "A": "1100",
+      "B": "5000",
+      "C": "220",
+      "D": "484"
+    },
+    "answer": "A",
+    "explanation": "P = U²/R = 48400/44 = 1100 W.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d9-5-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Zanjirning kuchlanishi 12 V, qarshiligi 4 Ω bo'lsa, tok kuchi necha A?",
+    "image": null,
+    "options": {
+      "A": "48",
+      "B": "3",
+      "C": "16",
+      "D": "8"
+    },
+    "answer": "B",
+    "explanation": "I = U/R = 12/4 = 3 A.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d9-6-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "3 Ω va 6 Ω qarshiliklar parallel ulansa, umumiy qarshilik necha Ω bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "4,5",
+      "B": "2",
+      "C": "18",
+      "D": "9"
+    },
+    "answer": "B",
+    "explanation": "R = 3·6/(3 + 6) = 2 Ω.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d9-7-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Suvning 5 m chuqurlikdagi gidrostatik bosimi taxminan qancha (ρ = 1000 kg/m³, g = 10 m/s²)?",
+    "image": null,
+    "options": {
+      "A": "50 kPa",
+      "B": "10 kPa",
+      "C": "500 kPa",
+      "D": "5 kPa"
+    },
+    "answer": "A",
+    "explanation": "p = ρgh = 1000·10·5 = 50000 Pa.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d9-8-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "2 kg suvni 10 °C ga isitish uchun qancha issiqlik kerak (c = 4200 J/(kg·°C))?",
+    "image": null,
+    "options": {
+      "A": "840 kJ",
+      "B": "84 kJ",
+      "C": "42 kJ",
+      "D": "8,4 kJ"
+    },
+    "answer": "B",
+    "explanation": "Q = cmΔt = 4200·2·10 = 84000 J.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d9-9-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Linzaning fokus masofasi 0,5 m bo'lsa, optik kuchi necha dioptriya?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "5",
+      "D": "0,5"
+    },
+    "answer": "B",
+    "explanation": "D = 1/F = 1/0,5 = 2 dptr.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d9-10-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tovush to'lqinining tezligi 340 m/s, chastotasi 170 Hz bo'lsa, to'lqin uzunligi necha m?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "1",
+      "D": "0,5"
+    },
+    "answer": "B",
+    "explanation": "λ = v/ν = 340/170 = 2 m.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d9-11-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jism 3 s davomida erkin tushsa (g = 10 m/s²), necha metr yo'l bosadi?",
+    "image": null,
+    "options": {
+      "A": "45",
+      "B": "30",
+      "C": "15",
+      "D": "90"
+    },
+    "answer": "A",
+    "explanation": "h = gt²/2 = 10·9/2 = 45 m.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d9-12-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Massasi 3 kg jism 4 m/s tezlik bilan harakatlansa, impulsi necha kg·m/s?",
+    "image": null,
+    "options": {
+      "A": "7",
+      "B": "1,33",
+      "C": "48",
+      "D": "12"
+    },
+    "answer": "D",
+    "explanation": "p = mv = 3·4 = 12 kg·m/s.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d9-13-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hajmi 0,002 m³ bo'lgan jism suvga to'liq botirilsa, unga ta'sir etuvchi Arximed kuchi necha N (ρ = 1000 kg/m³, g = 10 m/s²)?",
+    "image": null,
+    "options": {
+      "A": "0,2",
+      "B": "2",
+      "C": "200",
+      "D": "20"
+    },
+    "answer": "D",
+    "explanation": "F = ρgV = 1000·10·0,002 = 20 N.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d9-14-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "10 V kuchlanishda 2 A tok 5 s davomida o'tsa, tok bajargan ish necha J?",
+    "image": null,
+    "options": {
+      "A": "50",
+      "B": "100",
+      "C": "20",
+      "D": "10"
+    },
+    "answer": "B",
+    "explanation": "A = UIt = 10·2·5 = 100 J.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d9-15-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gaz izobarik isitilganda 300 K da 2 l hajm egallagan edi. 600 K da hajmi necha litr bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "1",
+      "C": "8",
+      "D": "4"
+    },
+    "answer": "D",
+    "explanation": "V₁/T₁ = V₂/T₂; V₂ = 2·600/300 = 4 l.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-fiz-200212-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Statika, bosim va gidrostatika (Arximed, suyuqlik)",
+    "question": "Balandligi 6 cm va tubining yuzasi 38 cm2 bo‘lgan 76 g massali to‘g‘ri burchakli metal quticha suvda suzmoqda. Qutichaning suv sirtidagi qismini balandligini aniqlang (cm) ? Suv zichligi 1000 kg/m3",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "2,5",
+      "C": "4",
+      "D": "2"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 4",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200214-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Elektrostatika (zaryad, elektr maydon, kondensator)",
+    "question": "Elektr maydonga kiritilgan o‘tkazgich ichida elektr maydonning bo‘lmasligi kim tomonidan aniqlangan?",
+    "image": null,
+    "options": {
+      "A": "Lorens",
+      "B": "Ersted",
+      "C": "Kulon",
+      "D": "Faradey"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Faradey",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200215-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Dinamika (Nyuton qonunlari, kuchlar)",
+    "question": "Jismga bir vaqtning o‘zida 4 N va 5 N kuchlar ta’sir qilishi mumkin. Quyidagilarning qaysi biri shu kuchlarning teng ta’sir etuvchisi bo‘la olmaydi?",
+    "image": null,
+    "options": {
+      "A": "6 N",
+      "B": "9,5 N",
+      "C": "1 N",
+      "D": "7,2 N"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 9,5 N",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200216-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Kinematika (harakat, tezlik, tezlanish)",
+    "question": "Tinch turgan mashina 1 m/s2 tezlanish bilan harakatlanibm 72 km/h tezlikka erishganida qancha masofa (m) bosib o‘tgan bo‘ladi?",
+    "image": null,
+    "options": {
+      "A": "400",
+      "B": "80",
+      "C": "250",
+      "D": "200"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 200",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200218-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Dinamika (Nyuton qonunlari, kuchlar)",
+    "question": "Ishqalanishi bilan gorizontal tekislik ustida turgan 2 kg massali jism turtib yuborildi. Keyin u qanday harakat qiladi? (µ=0,02).",
+    "image": null,
+    "options": {
+      "A": "tekis harakatlanadi",
+      "B": "tekis sekinlanuvchan harakatlanadi",
+      "C": "tekis tezlanuvchan harakatlanadi",
+      "D": "aylanma harakatlanadi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: tekis sekinlanuvchan harakatlanadi",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200224-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Dinamika (Nyuton qonunlari, kuchlar)",
+    "question": "Gorizontal sirtda turgan ikki jismlarning massalari 3 kg va 5 kg, ular o‘zaro ip bilan bog‘langan. Agar 5 kg massali jismga 24 N kuch ta’sir qilsa, ular orasidagi ipda hosil bo‘ladigan taranglik kuchini (N) toping. Ishqalanish hisobga olinmasin.",
+    "image": null,
+    "options": {
+      "A": "24",
+      "B": "12",
+      "C": "9",
+      "D": "15"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 9",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200225-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Kinematika (harakat, tezlik, tezlanish)",
+    "question": "Mashina o‘z tezligini har 3 s da 9 m/s ga oshiradi. U o‘z tezligini 3 m/s dan 18 m/s gacha oshirguncha qancha yo‘l (m) yuradi?",
+    "image": null,
+    "options": {
+      "A": "50 m",
+      "B": "36 m",
+      "C": "45 m",
+      "D": "52,5 m"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 52,5 m",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200226-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Kinematika (harakat, tezlik, tezlanish)",
+    "question": "Oy – Yerning yo‘ldoshi. Agar Yer bilan Oy orasidagi o‘zaro tortishish kuchi birdan yo‘qolsa, Oyning keyingi harakati qanday bo‘ladi?",
+    "image": null,
+    "options": {
+      "A": "spiralsimon harakatlanib, Yerga qulab tushadi",
+      "B": "Yer atrofidagi aylanma harakatini davom ettiradi",
+      "C": "Yerga qulab tushadi",
+      "D": "to‘g‘ri chiziqli tekis harakatlanadi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: to‘g‘ri chiziqli tekis harakatlanadi",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200227-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Dinamika (Nyuton qonunlari, kuchlar)",
+    "question": "Mashinaning tormozlanish vaqtini 3 marta kamaytirish uchun boshlang‘ich tezlikni necha marta kamaytirish kerak (tormozlovchi kuch o‘zgarmas)?",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "1,73",
+      "C": "5,2",
+      "D": "9"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 3",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200234-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Dinamika (Nyuton qonunlari, kuchlar)",
+    "question": "Massasi 1 tonna bo‘lgan avtomobil egrilik radiusi 100 m bo‘lgan qavariq ko‘prikning o‘rtasidan 10 m/s tezlik bilan o‘tayotganda, ko‘prikni qanday kuch bilan bosadi? (g = 10 m/s²)",
+    "image": null,
+    "options": {
+      "A": "10 kN",
+      "B": "3 kN",
+      "C": "9 kN",
+      "D": "7,5 kN"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 9 kN",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200236-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Saqlanish qonunlari (impuls, energiya, ish, quvvat)",
+    "question": "Uzunligi 10 sm, bikrligi 900 N/m bo‘lgan prujina uzunliklari 2,5 sm va 7,5 sm bo‘lgan ikki bo‘lakka bo‘lindi. Kichik bo‘lakning bikrligini (N/m) toping.",
+    "image": null,
+    "options": {
+      "A": "900",
+      "B": "4800",
+      "C": "3600",
+      "D": "1200"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 3600",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200237-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Statika, bosim va gidrostatika (Arximed, suyuqlik)",
+    "question": "Suvli idish tubiga muz yopishgan (u butunlay suv ichida). Muz erib ketsa, suv sathi qanday o‘zgaradi?",
+    "image": null,
+    "options": {
+      "A": "ko‘tarilishi ham, pasayishi ham mumkin",
+      "B": "ko‘tariladi",
+      "C": "pasayadi",
+      "D": "o‘zgarmaydi"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: pasayadi",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200238-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Elektrostatika (zaryad, elektr maydon, kondensator)",
+    "question": "Neon 2010Ne atomining yadro zaryadini aniqlang (C). Elektron zaryadi e=−1,6∙10-19 C",
+    "image": null,
+    "options": {
+      "A": "−1,6∙10-15 C",
+      "B": "−3,2∙10-18 C",
+      "C": "−1,6∙10-18 C",
+      "D": "1,6∙10-18 C"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 1,6∙10-18 C",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200242-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "O'zgarmas tok (Om qonuni, elektr zanjiri)",
+    "question": "EYuK 3 V bo‘lgan batareyaga 1 Ω tashqi qarshilik ulanganda, batareya qutblaridagi kuchlanish 1,5 V ga teng bo‘ldi. Batareyaga 2 Ω tashqi qarshilik ulansa, uning qutblaridagi kuchlanish qanday bo‘ladi?",
+    "image": null,
+    "options": {
+      "A": "4 V",
+      "B": "10 V",
+      "C": "2 V",
+      "D": "5 V"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 2 V",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200249-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Molekulyar fizika va termodinamika (gaz qonunlari, issiqlik)",
+    "question": "300 kPa bosimli ideal gaz temperaturasi doimiy bosimda 3 marta ortdi. Gaz kengayishda 18 kJ ish bajargan bo‘lsa, gazning boshlang‘ich hajmini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "30 l",
+      "B": "7.5 l",
+      "C": "15 l",
+      "D": "60 l"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 30 l",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200250-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Dinamika (Nyuton qonunlari, kuchlar)",
+    "question": "Aylanayotgan g‘ildirak chetki nuqtasining tezligi 0.5 m/s ga teng, bu nuqtadan aylanish o‘qiga 4 sm yaqin bo‘lgan nuqtaning tezligi 0.3 m/s bo‘lsa, g‘ildirak radiusini toping.",
+    "image": null,
+    "options": {
+      "A": "5 sm",
+      "B": "10 sm",
+      "C": "20 sm",
+      "D": "30 sm"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 10 sm",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200252-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Molekulyar fizika va termodinamika (gaz qonunlari, issiqlik)",
+    "question": "Temperaturasi 300 K bo‘lgan, 1 mol miqdordagi bir atomli ideal gaz izoxorik sovish natijasida bosimi 3 marta kamaydi. Gazdan ajralgan issiqlik miqdorini aniqlang. (R = 8,31 J/(mol·K))",
+    "image": null,
+    "options": {
+      "A": "2,5 kJ",
+      "B": "25 kJ",
+      "C": "10 kJ",
+      "D": "5 kJ"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 2,5 kJ",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200256-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Molekulyar fizika va termodinamika (gaz qonunlari, issiqlik)",
+    "question": "2 kg vodorod necha kmol? Vodorodning molyar massasi 0.002 kg/mol.",
+    "image": null,
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "0.5",
+      "D": "1"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 1",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200258-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Statika, bosim va gidrostatika (Arximed, suyuqlik)",
+    "question": "Sterjenning o‘qi bo‘ylab yo‘nalgan qanday kuch ta’sirida unda 15·10⁷ Pa mexanik kuchlanish hosil bo‘ladi? Sterjenning diametri 0,4 cm. (π = 3,14)",
+    "image": null,
+    "options": {
+      "A": "1,9 kN",
+      "B": "1,69 kN",
+      "C": "1,21 kN",
+      "D": "2,25 kN"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 1,9 kN",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-fiz-200259-s9",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "O'zgarmas tok (Om qonuni, elektr zanjiri)",
+    "question": "Uzunligi 300 m va diametri 3mm bo‘lgan mis o‘tkazgichdan 2 A tok o‘tayotgan bo‘lsa, undagi kuchlanish tushishini aniqlang? Misning solishtirma qarshiligi 1,7∙10-8 Om∙m.",
+    "image": null,
+    "options": {
+      "A": "144 V",
+      "B": "1.69 V",
+      "C": "1,44 V",
+      "D": "100 V"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 1,44 V",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-m9-1-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "TIMSS nima?",
+    "image": null,
+    "options": {
+      "A": "Maktab darsliklarini reytinglash usuli",
+      "B": "Matematika va tabiiy fanlar bo'yicha xalqaro baholash tadqiqoti",
+      "C": "Xorijiy tillar bo'yicha xalqaro imtihon tizimi",
+      "D": "O'qituvchilar attestatsiyasining milliy dasturi"
+    },
+    "answer": "B",
+    "explanation": "TIMSS o'quvchilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda solishtiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-m9-2-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Mulohaza yuritish ko'nikmasiga qaysi faoliyat xos?",
+    "image": null,
+    "options": {
+      "A": "Jadvaldagi sonni daftarga ko'chirish",
+      "B": "Ta'rifni so'zma-so'z yodlab olish",
+      "C": "Tayyor javobni takrorlab aytish",
+      "D": "Dalillar asosida xulosa chiqarib, fikrni asoslash"
+    },
+    "answer": "D",
+    "explanation": "Mulohaza dalilga tayanib fikr yuritishni talab qiladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-m9-3-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Tadqiqotni loyihalashda dastlabki qadam qaysi?",
+    "image": null,
+    "options": {
+      "A": "Xulosani e'lon qilish",
+      "B": "Natijani oldindan yozib qo'yish",
+      "C": "Ma'lumotni tahlil qilmasdan yakunlash",
+      "D": "Savol yoki gipotezani shakllantirish"
+    },
+    "answer": "D",
+    "explanation": "Tadqiqot aniq savol yoki gipotezadan boshlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-m9-4-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Dalilga asoslangan xulosaning belgisi qaysi?",
+    "image": null,
+    "options": {
+      "A": "U bitta kuzatuvga qarab shoshilib chiqariladi",
+      "B": "U ma'lumotlarsiz, taxmin bilan chiqariladi",
+      "C": "U o'qituvchining shaxsiy fikriga asoslanadi",
+      "D": "U kuzatilgan ma'lumotlarga tayanadi va qayta tekshirilishi mumkin"
+    },
+    "answer": "D",
+    "explanation": "Ishonchli xulosa ma'lumotlar bilan tasdiqlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-m9-5-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Muqobil tushuntirishlarni baholash nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Barcha izohlarni tekshirib ko'rmasdan rad etish",
+      "B": "Bir hodisaning bir necha izohini dalil bilan solishtirish",
+      "C": "Izohlarni sinf ovoziga qo'yib hal qilish",
+      "D": "Birinchi eshitilgan izohni to'g'ri deb qabul qilish"
+    },
+    "answer": "B",
+    "explanation": "Tanlov dalillarning kuchiga qarab amalga oshiriladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-d9-1-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "0,5 mol sulfat kislota (H₂SO₄) ning massasi necha gramm (Mr = 98)?",
+    "image": null,
+    "options": {
+      "A": "49",
+      "B": "24,5",
+      "C": "98",
+      "D": "196"
+    },
+    "answer": "A",
+    "explanation": "m = n·M = 0,5·98 = 49 g.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d9-2-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "0,1 mol Na₂CO₃ ortiqcha xlorid kislota bilan reaksiyaga kirishsa, n.sh.da necha litr CO₂ ajraladi?",
+    "image": null,
+    "options": {
+      "A": "1,12",
+      "B": "4,48",
+      "C": "22,4",
+      "D": "2,24"
+    },
+    "answer": "D",
+    "explanation": "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂↑; 0,1 mol · 22,4 l/mol = 2,24 l.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d9-3-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "pH = 3 bo'lgan eritmada vodorod ionlari konsentratsiyasi qancha?",
+    "image": null,
+    "options": {
+      "A": "3 mol/l",
+      "B": "10³ mol/l",
+      "C": "10⁻³ mol/l",
+      "D": "10⁻¹¹ mol/l"
+    },
+    "answer": "C",
+    "explanation": "pH = −lg[H⁺], [H⁺] = 10⁻³ mol/l.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d9-4-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "20 g NaOH 500 ml eritmada erigan bo'lsa, molyar konsentratsiya necha mol/l (Mr = 40)?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "0,04",
+      "C": "0,5",
+      "D": "2"
+    },
+    "answer": "A",
+    "explanation": "n = 20/40 = 0,5 mol; C = 0,5/0,5 = 1 mol/l.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d9-5-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fe + CuSO₄ → FeSO₄ + Cu reaksiyasi qaysi turga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Neytrallanish reaksiyasi",
+      "B": "Parchalanish reaksiyasi",
+      "C": "O'rin olish reaksiyasi",
+      "D": "Birikish reaksiyasi"
+    },
+    "answer": "C",
+    "explanation": "Aktiv metall boshqa metallni tuz eritmasidan siqib chiqaradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d9-6-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "H₂SO₄ tarkibida oltingugurtning oksidlanish darajasi qanday?",
+    "image": null,
+    "options": {
+      "A": "+4",
+      "B": "+2",
+      "C": "−2",
+      "D": "+6"
+    },
+    "answer": "D",
+    "explanation": "2·(+1) + x + 4·(−2) = 0, x = +6.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d9-7-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "2SO₂ + O₂ ⇌ 2SO₃ muvozanat sistemasida bosim oshirilsa, muvozanat qanday siljiydi?",
+    "image": null,
+    "options": {
+      "A": "O₂ hosil bo'lish tomoniga",
+      "B": "SO₃ hosil bo'lish tomoniga",
+      "C": "Siljimaydi",
+      "D": "SO₂ hosil bo'lish tomoniga"
+    },
+    "answer": "B",
+    "explanation": "Bosim oshganda gaz molekulalari soni kam tomonga (o'ngga) siljiydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d9-8-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "C₄H₁₀ tarkibli modda nechta izomerga ega?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "B",
+    "explanation": "Butan va izobutan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d9-9-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Alkanlarning umumiy formulasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "CₙH₂ₙ₊₂",
+      "B": "CₙH₂ₙ₋₂",
+      "C": "CₙH₂ₙ",
+      "D": "CₙHₙ"
+    },
+    "answer": "A",
+    "explanation": "To'yingan uglevodorodlar CₙH₂ₙ₊₂ formulaga ega.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d9-10-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagi moddalardan qaysi biri bromli suvni rangsizlantiradi?",
+    "image": null,
+    "options": {
+      "A": "C₆H₆",
+      "B": "C₂H₄",
+      "C": "CH₄",
+      "D": "C₂H₆"
+    },
+    "answer": "B",
+    "explanation": "Etilen qo'sh bog'i bor, brom unga birikadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d9-11-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagilardan qaysi biri kuchli elektrolit?",
+    "image": null,
+    "options": {
+      "A": "CH₃COOH",
+      "B": "H₂O",
+      "C": "HCl",
+      "D": "H₂CO₃"
+    },
+    "answer": "C",
+    "explanation": "Xlorid kislota suvli eritmada to'liq dissotsilanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d9-12-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xlor atomining (Z = 17) tashqi energetik pog'onasida nechta elektron bor?",
+    "image": null,
+    "options": {
+      "A": "5",
+      "B": "7",
+      "C": "1",
+      "D": "8"
+    },
+    "answer": "B",
+    "explanation": "Konfiguratsiya 1s²2s²2p⁶3s²3p⁵; tashqi pog'onada 7 ta elektron.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d9-13-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "NaCl eritmasi inert elektrodlarda elektroliz qilinganda katodda nima ajraladi?",
+    "image": null,
+    "options": {
+      "A": "O₂",
+      "B": "Na",
+      "C": "H₂",
+      "D": "Cl₂"
+    },
+    "answer": "C",
+    "explanation": "Faol metall ionlari o'rniga katodda suv qaytarilib, vodorod hosil bo'ladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d9-14-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "10% li 200 g eritmada erigan modda massasi necha gramm?",
+    "image": null,
+    "options": {
+      "A": "50",
+      "B": "10",
+      "C": "20",
+      "D": "2"
+    },
+    "answer": "C",
+    "explanation": "m = 200·0,10 = 20 g.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d9-15-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "3,01·10²³ ta suv molekulasining massasi necha gramm?",
+    "image": null,
+    "options": {
+      "A": "36",
+      "B": "18",
+      "C": "9",
+      "D": "4,5"
+    },
+    "answer": "C",
+    "explanation": "n = 0,5 mol; m = 0,5·18 = 9 g.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d9-16-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Al₂O₃ qaysi oksidlar guruhiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Tuz hosil qilmaydigan oksid",
+      "B": "Kislotali oksid",
+      "C": "Asosli oksid",
+      "D": "Amfoter oksid"
+    },
+    "answer": "D",
+    "explanation": "Al₂O₃ kislota va ishqor bilan reaksiyaga kirishadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-kim-200708-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Oksidlanish-qaytarilish reaksiyalari",
+    "question": "0,6 mol Cr₂O₇²⁻ ioni Cr³⁺ ionlariga aylanishi uchun necha mol (Nₐ ta) elektron biriktiradi?",
+    "image": null,
+    "options": {
+      "A": "1,8·Nₐ",
+      "B": "1·Nₐ",
+      "C": "3,6·Nₐ",
+      "D": "2·Nₐ"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 3,6·Nₐ",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200709-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
+    "question": "Me(NO3)2 ning 200 ml (ρ = 1,5 g/ml) 45% eritmasida anionlarning konsentratsiyasi 6 mol/l bo‘lsa, nomalum metalni toping? (α =80%)",
+    "image": null,
+    "options": {
+      "A": "Fe",
+      "B": "Cr",
+      "C": "Zn",
+      "D": "Cu"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Fe",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200710-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Metallar va ularning birikmalari",
+    "question": "Ishqoriy metall sulfatining bitta formula birligida 122 ta elektron bo'lsa, metallni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Rb",
+      "B": "Na",
+      "C": "Cs",
+      "D": "K"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Rb",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200711-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Kimyoviy reaksiyalar turlari",
+    "question": "Quyidagi hodisalarning qaysi guruhi kimyoviy jarayonga taalluqli?",
+    "image": null,
+    "options": {
+      "A": "oq qog‘ozga suvsiz sulfat kislota tomizish, vodoroddan geliy olish",
+      "B": "suvning elektrolizi, yog‘ning sovuqda qotishi",
+      "C": "suvning bug‘lanishi, qo‘rg‘oshinning suyuqlanishi",
+      "D": "kislotadan vodorodning siqib chiqarilishi, ammoniy tuzlarning sublimatlanishi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: kislotadan vodorodning siqib chiqarilishi, ammoniy tuzlarning sublimatlanishi",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200713-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
+    "question": "Propan va neon gazlarini aralashtirib, massasi 304 g bo'lgan gazlar aralashmasi hosil qilindi. Shu aralashmaning o'rtacha molyar massasi 38 g/mol bo'lsa, undagi propanning massasini (g) aniqlang.",
+    "image": null,
+    "options": {
+      "A": "80",
+      "B": "220",
+      "C": "40",
+      "D": "264"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 264",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200718-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Atom tuzilishi va davriy qonun",
+    "question": "Quyidagi elementlar ketma-ketligida atom radiusi qanday o‘zgaradi:Li, Na, K, Rb, I, Br, Cl, F",
+    "image": null,
+    "options": {
+      "A": "faqat kamayadi.",
+      "B": "rubidiygacha ortadi, keyin kamayadi.",
+      "C": "faqat ortadi.",
+      "D": "rubidiygacha kamayadi, keyin ortadi."
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: rubidiygacha ortadi, keyin kamayadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200719-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Organik kimyo: uglevodorodlar",
+    "question": "Polimerlanish darajasi nechaga teng bo'lganda propilen nisbiy molekulyar massasi 17220 ga teng bo'lgan polipropilen molekulalarini hosil qiladi?",
+    "image": null,
+    "options": {
+      "A": "300",
+      "B": "350",
+      "C": "410",
+      "D": "270"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 410",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200721-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
+    "question": "25,6 g kisloroddan foydalanib kalsiy va is gazi yondirildi. Shunda 22,4 g kalsiy oksid va X g karbonat angidrid hosil bo‘ldi. Hosil bo‘lgan karbonat angidrid massasini (g) aniqlang.",
+    "image": null,
+    "options": {
+      "A": "35,2.",
+      "B": "52,8.",
+      "C": "61,6.",
+      "D": "48,4."
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 52,8.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200726-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Eritmalar va konsentratsiya",
+    "question": "CaBr₂ ning massa ulushi 60% bo'lgan suvli eritmasining zichligi 1,2 g/ml bo'lsa, shu eritmaning molyar konsentratsiyasini (mol/l) aniqlang.",
+    "image": null,
+    "options": {
+      "A": "3,6",
+      "B": "2,0",
+      "C": "4,8",
+      "D": "2,4"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 3,6",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200729-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
+    "question": "Kalsiy karbonat va natriy karbonat aralashmasi qizdirilganda 33,6 litr (n.sh.) karbonat angidrid ajralib chiqib, massasi 296 g bo‘lgan ikki modda aralashmasi hosil bo‘ldi. Dastlabki aralashmadagi metall karbonatlarining miqdorlari (mol) nisbatini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "3:5.",
+      "B": "1:1.",
+      "C": "2:1.",
+      "D": "3:4."
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 3:4.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200731-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
+    "question": "198 g suvga 69 g natriy maydalanib solinsa, necha gramm natriy gidroksid hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "80",
+      "B": "160",
+      "C": "40",
+      "D": "120"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 120",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200735-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Oksidlanish-qaytarilish reaksiyalari",
+    "question": "2Na + O₂ → Na₂O₂ reaksiyasida 78 g natriy peroksid hosil bo'lganda necha mol elektron o'tadi?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "3",
+      "D": "1"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 2",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200736-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Eritmalar va konsentratsiya",
+    "question": "Sulfat kislota eritmasiga 312 g BaCl2 qo‘shildi. Olingan eritmaning hajmi 10 litr va pH qiymati 1 ga teng bo‘lsa, boshlang‘ich eritmada necha gramm sulfat kislota bo‘lgan?",
+    "image": null,
+    "options": {
+      "A": "147",
+      "B": "98",
+      "C": "196",
+      "D": "49"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 49",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200737-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
+    "question": "2 hajm 6 M HCl va 3 hajm 4 M H2SO4 eritmalarini aralashtirilishidan olingan 50 ml eritma 3,51 g Mg va Al qotishmasini to‘la eritish uchun sarflandi. Qotishma tarkibidagi metallarning atomlar soni nisbatini aniqlang. α =100%",
+    "image": null,
+    "options": {
+      "A": "3 : 1",
+      "B": "4 : 1",
+      "C": "1 : 2",
+      "D": "2 : 3"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 1 : 2",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200739-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
+    "question": "100 g 40% li NaOH eritmasi elektroliz qilindi. Elektroliz jarayonida 0,6 mol suv sarflangan bo‘lsa, eritmadan qancha faraday tok o‘tgan?",
+    "image": null,
+    "options": {
+      "A": "1,2",
+      "B": "0,8",
+      "C": "0,4",
+      "D": "0,6"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 1,2",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200740-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Kimyoviy bog'lanish va molekula tuzilishi",
+    "question": "H–E birikmasida E o'rnida F, Cl, Br, I qatorida (HF → HI) bog' uzunligi va bog' energiyasi qanday o'zgaradi?",
+    "image": null,
+    "options": {
+      "A": "kamayadi, kamayadi",
+      "B": "ortadi, kamayadi",
+      "C": "kamayadi, ortadi",
+      "D": "ortadi, ortadi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: ortadi, kamayadi",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200741-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
+    "question": "Miqdori m/M=3:4 ga teng bo‘lgan gaz (273 K; 101,325 Kpa) da qanday hajimni egallaydi.",
+    "image": null,
+    "options": {
+      "A": "16,8",
+      "B": "11,2",
+      "C": "28",
+      "D": "22,4"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 16,8",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200742-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Oksidlanish-qaytarilish reaksiyalari",
+    "question": "Quyidagi reaksiya tenglamasida n=3 bo‘lsa, qaytaruvchi yo‘qotgan elektronlar sonini aniqlang. CnH2n+2 + O2 → CO2 + H2O",
+    "image": null,
+    "options": {
+      "A": "20",
+      "B": "24",
+      "C": "18",
+      "D": "4"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 20",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200745-s9",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Eritmalar va konsentratsiya",
+    "question": "Molar konsentratsiyalari nisbati 4:3 bo‘lgan ikki eritmaning umumiy hajmi 28 litr. Agar ikkala eritmadagi erigan modda miqdori nisbati mos ravishda. 4:3 bo‘lsa, konsentratsiyasi katta eritma hajmini (litr) aniqlang.",
+    "image": null,
+    "options": {
+      "A": "14",
+      "B": "4",
+      "C": "16",
+      "D": "24"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 14",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-m9-1-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "TIMSS nima?",
+    "image": null,
+    "options": {
+      "A": "Xorijiy tillar bo'yicha xalqaro imtihon tizimi",
+      "B": "Matematika va tabiiy fanlar bo'yicha xalqaro baholash tadqiqoti",
+      "C": "O'qituvchilar attestatsiyasining milliy dasturi",
+      "D": "Maktab darsliklarini reytinglash usuli"
+    },
+    "answer": "B",
+    "explanation": "TIMSS o'quvchilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda solishtiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-m9-2-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Mulohaza yuritish ko'nikmasiga qaysi faoliyat xos?",
+    "image": null,
+    "options": {
+      "A": "Tayyor javobni takrorlab aytish",
+      "B": "Dalillar asosida xulosa chiqarib, fikrni asoslash",
+      "C": "Jadvaldagi sonni daftarga ko'chirish",
+      "D": "Ta'rifni so'zma-so'z yodlab olish"
+    },
+    "answer": "B",
+    "explanation": "Mulohaza dalilga tayanib fikr yuritishni talab qiladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-m9-3-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Tadqiqotni loyihalashda dastlabki qadam qaysi?",
+    "image": null,
+    "options": {
+      "A": "Xulosani e'lon qilish",
+      "B": "Natijani oldindan yozib qo'yish",
+      "C": "Ma'lumotni tahlil qilmasdan yakunlash",
+      "D": "Savol yoki gipotezani shakllantirish"
+    },
+    "answer": "D",
+    "explanation": "Tadqiqot aniq savol yoki gipotezadan boshlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-m9-4-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Dalilga asoslangan xulosaning belgisi qaysi?",
+    "image": null,
+    "options": {
+      "A": "U kuzatilgan ma'lumotlarga tayanadi va qayta tekshirilishi mumkin",
+      "B": "U bitta kuzatuvga qarab shoshilib chiqariladi",
+      "C": "U ma'lumotlarsiz, taxmin bilan chiqariladi",
+      "D": "U o'qituvchining shaxsiy fikriga asoslanadi"
+    },
+    "answer": "A",
+    "explanation": "Ishonchli xulosa ma'lumotlar bilan tasdiqlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-m9-5-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Muqobil tushuntirishlarni baholash nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Barcha izohlarni tekshirib ko'rmasdan rad etish",
+      "B": "Bir hodisaning bir necha izohini dalil bilan solishtirish",
+      "C": "Izohlarni sinf ovoziga qo'yib hal qilish",
+      "D": "Birinchi eshitilgan izohni to'g'ri deb qabul qilish"
+    },
+    "answer": "B",
+    "explanation": "Tanlov dalillarning kuchiga qarab amalga oshiriladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bio-d9-1-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "AaBb × AaBb chatishtirilganda F₂ da fenotipik nisbat qanday bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "1:2:1",
+      "B": "3:1",
+      "C": "1:1:1:1",
+      "D": "9:3:3:1"
+    },
+    "answer": "D",
+    "explanation": "Ikki belgi bo'yicha dihibrid chatishtirishda fenotip nisbati 9:3:3:1.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-2-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "100 ta aminokislotadan iborat oqsilni kodlovchi mRNK qismida nechta nukleotid bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "200",
+      "B": "300",
+      "C": "600",
+      "D": "100"
+    },
+    "answer": "B",
+    "explanation": "Har bir aminokislotani 3 ta nukleotid (kodon) kodlaydi: 100·3 = 300.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-3-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Transkripsiya jarayonida nima sintezlanadi?",
+    "image": null,
+    "options": {
+      "A": "Ribosomada oqsil",
+      "B": "DNKning ikkinchi zanjiri",
+      "C": "DNK matritsasida mRNK",
+      "D": "Hujayra membranasi"
+    },
+    "answer": "C",
+    "explanation": "Transkripsiya — DNKdagi genetik axborotni mRNKga ko'chirish.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-4-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Oqsil sintezi (translyatsiya) hujayraning qaysi organoidida amalga oshadi?",
+    "image": null,
+    "options": {
+      "A": "Golji kompleksida",
+      "B": "Vakuolada",
+      "C": "Ribosomada",
+      "D": "Lizosomada"
+    },
+    "answer": "C",
+    "explanation": "Aminokislotalar ribosomada mRNK asosida birikadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-5-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Daltonizm X xromosomaga birikkan retsessiv belgi. Daltonik ona va sog' ota farzandlari orasida o'g'illarning necha foizi daltonik bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "25%",
+      "B": "0%",
+      "C": "50%",
+      "D": "100%"
+    },
+    "answer": "D",
+    "explanation": "Ona X^dX^d, ota X^DY: o'g'illar onadan X^d oladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-6-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Oqsil sintezi boshlanishini bildiruvchi start kodon qaysi?",
+    "image": null,
+    "options": {
+      "A": "AUG",
+      "B": "UGA",
+      "C": "UAA",
+      "D": "UAG"
+    },
+    "answer": "A",
+    "explanation": "AUG metionin aminokislotasini kodlaydi va sintezni boshlaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-7-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Golji kompleksining asosiy vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Yorug'lik energiyasini o'zlashtirish",
+      "B": "Irsiy axborotni saqlab, nasldan naslga berish",
+      "C": "Aminokislotalardan oqsil sintez qilish",
+      "D": "Moddalarni to'plash va hujayradan chiqarish"
+    },
+    "answer": "D",
+    "explanation": "Golji kompleksi sekretor jarayonlarda ishtirok etadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-8-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Lizosomalarning vazifasi qanday?",
+    "image": null,
+    "options": {
+      "A": "Yorug'likda fotosintez o'tkazish",
+      "B": "Hujayra bo'linishini boshqarib turish",
+      "C": "Fermentlar yordamida moddalarni parchalash",
+      "D": "Moddalarni ribosomaga yetkazib berish"
+    },
+    "answer": "C",
+    "explanation": "Lizosomalar hujayra ichki hazm jarayonini bajaradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-9-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Transpiratsiya nima?",
+    "image": null,
+    "options": {
+      "A": "Urug'ning unib chiqishi",
+      "B": "Fotosintez mahsulotlarining tashilishi",
+      "C": "Ildizdan suvning so'rilishi",
+      "D": "Barglardan og'izchalar orqali suv bug'lanishi"
+    },
+    "answer": "D",
+    "explanation": "Transpiratsiya suvning ko'tarilishini ta'minlaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-10-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gulning urug'chi qaysi qismlardan iborat?",
+    "image": null,
+    "options": {
+      "A": "Ipcha va chang xaltachasi",
+      "B": "Tumshuqcha, ustuncha va tugunchak",
+      "C": "Gul o'rni va gul bandi",
+      "D": "Kosachabarg va tojbarg"
+    },
+    "answer": "B",
+    "explanation": "Urug'chi gulning urg'ochi organi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-11-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qo'sh urug'lanish qaysi o'simliklarga xos?",
+    "image": null,
+    "options": {
+      "A": "Qirqquloqlarga",
+      "B": "Yopiq urug'lilarga",
+      "C": "Ochiq urug'lilarga",
+      "D": "Yo'sinlarga"
+    },
+    "answer": "B",
+    "explanation": "Qo'sh urug'lanishda ikki spermiydan biri tuxum hujayra, ikkinchisi markaziy hujayra bilan qo'shiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-12-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sudralib yuruvchilar terisining xususiyati qanday?",
+    "image": null,
+    "options": {
+      "A": "Nam va shilimshiq bo'ladi",
+      "B": "Quruq bo'lib, shoxsimon tangachalar bilan qoplangan",
+      "C": "Pat bilan qoplangan bo'ladi",
+      "D": "Mayin jun bilan qoplangan bo'ladi"
+    },
+    "answer": "B",
+    "explanation": "Bu ularni quruqlikda suv yo'qotishdan saqlaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-13-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qushlarning yuragi nechta kameradan iborat?",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "1",
+      "C": "4",
+      "D": "2"
+    },
+    "answer": "C",
+    "explanation": "Ikki bo'lmacha va ikki qorincha; qon aralashmaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-14-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kapalakning to'liq o'zgarish (metamorfoz) bosqichlari qaysi tartibda keladi?",
+    "image": null,
+    "options": {
+      "A": "Tuxum, lichinka, g'umbak, voyaga yetgan zot",
+      "B": "Tuxum, g'umbak, lichinka, voyaga yetgan zot",
+      "C": "Tuxum, lichinka, voyaga yetgan zot, g'umbak",
+      "D": "Lichinka, tuxum, g'umbak, voyaga yetgan zot"
+    },
+    "answer": "A",
+    "explanation": "To'liq o'zgarishda g'umbak bosqichi mavjud.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-15-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Buyrakda birlamchi siydik qaysi qismda hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Nefron kapsulasida, qon filtrlanganda",
+      "B": "Buyrak jomchasi bo'shlig'ida to'planib",
+      "C": "Siydik pufagining devor qismida",
+      "D": "Siydik chiqarish yo'llarining ichida"
+    },
+    "answer": "A",
+    "explanation": "Qon plazmasi kapillyar koptokchadan filtrlanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-16-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Neyronning aksoni qanday vazifani bajaradi?",
+    "image": null,
+    "options": {
+      "A": "Qon tomirlarini hosil qiladi",
+      "B": "Hujayra uchun oziq to'playdi",
+      "C": "Nerv impulsini hujayra tanasidan boshqa hujayraga o'tkazadi",
+      "D": "Impulsni tashqaridan hujayra tanasiga olib keladi"
+    },
+    "answer": "C",
+    "explanation": "Akson impulsni hujayra tanasidan uzoqlashtiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-17-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ko'zning to'r pardasidagi tayoqchalar qanday vazifani bajaradi?",
+    "image": null,
+    "options": {
+      "A": "Ranglarni bir-biridan ajratib ko'radi",
+      "B": "Ko'z yoshi suyuqligini ishlab chiqaradi",
+      "C": "Ko'z ichidagi bosimni boshqarib turadi",
+      "D": "Kuchsiz yorug'likda ko'rishni ta'minlaydi"
+    },
+    "answer": "D",
+    "explanation": "Rangni ajratish kolbachalarning vazifasi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-18-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tiroksin gormoni yetishmasligi bolalik davrida qanday kasallikka olib keladi?",
+    "image": null,
+    "options": {
+      "A": "Qandli diabet (qonda qand ko'payishi)",
+      "B": "Akromegaliya (a'zolarning kattalashishi)",
+      "C": "Gigantizm (haddan tashqari bo'y o'sish)",
+      "D": "Kretinizm (jismoniy va aqliy rivojlanishdan ortda qolish)"
+    },
+    "answer": "D",
+    "explanation": "Tiroksin yetishmasa, bola rivojlanishdan orqada qoladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-19-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Me'dada pepsin fermenti qanday moddalarni parchalaydi?",
+    "image": null,
+    "options": {
+      "A": "Nuklein kislotalarni",
+      "B": "Uglevodlarni",
+      "C": "Yog'larni",
+      "D": "Oqsillarni"
+    },
+    "answer": "D",
+    "explanation": "Pepsin kislotali muhitda oqsillarni parchalaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-20-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O't suyuqligi (safro) yog'larni hazm qilishda qanday rol o'ynaydi?",
+    "image": null,
+    "options": {
+      "A": "Uglevodlarni so'radi",
+      "B": "Yog'larni to'liq glyukozaga aylantiradi",
+      "C": "Yog'larni mayda tomchilarga ajratadi (emulsiyalaydi)",
+      "D": "Oqsillarni parchalaydi"
+    },
+    "answer": "C",
+    "explanation": "Emulsiyalangan yog' lipaza ta'siriga qulay bo'ladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-21-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gomologik a'zolarga qaysi juftlik misol bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Kaktus tikani va rezavor mevasi",
+      "B": "Qush qanoti va odamning qo'li",
+      "C": "Qush qanoti va kapalak qanoti",
+      "D": "Baliq suzgichi va kitning dumi"
+    },
+    "answer": "B",
+    "explanation": "Tuzilishi va kelib chiqishi o'xshash, vazifasi turlicha.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-22-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagilardan qaysi biri aromorfozga misol bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Qutb tulkisi junining oq rangga o'tishi",
+      "B": "Hasharotlarning o'simlikka o'xshash rangi",
+      "C": "Qushlarda issiqqonlilikning paydo bo'lishi",
+      "D": "Kaktus bargining tikanga aylanishi"
+    },
+    "answer": "C",
+    "explanation": "Aromorfoz — organizmning umumiy darajasini oshiruvchi katta o'zgarish.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-23-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ishlab chiqaruvchilarda 10 000 kJ energiya bo'lsa, 10% qoidasiga ko'ra uchinchi tartibli iste'molchiga qancha energiya o'tadi?",
+    "image": null,
+    "options": {
+      "A": "1000 kJ",
+      "B": "10 kJ",
+      "C": "100 kJ",
+      "D": "1 kJ"
+    },
+    "answer": "B",
+    "explanation": "10 000 → 1000 → 100 → 10 kJ.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-24-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Populyatsiya nima?",
+    "image": null,
+    "options": {
+      "A": "Bir turga mansub, ma'lum hududda birga yashovchi individlar guruhi",
+      "B": "Bir xil oziq yeydigan turlar guruhi",
+      "C": "Bir oilaga mansub hayvonlar guruhi",
+      "D": "Bir hududdagi barcha turlar yig'indisi"
+    },
+    "answer": "A",
+    "explanation": "Populyatsiya turning tuzilish birligi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-25-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Viruslar qanday tuzilgan va qanday ko'payadi?",
+    "image": null,
+    "options": {
+      "A": "Ko'p hujayrali, urug'idan ko'payadi",
+      "B": "Hujayrasiz, tirik hujayra ichida ko'payadi",
+      "C": "Hujayrali, mustaqil bo'linib ko'payadi",
+      "D": "Hujayrasiz, suvda mustaqil ko'payadi"
+    },
+    "answer": "B",
+    "explanation": "Viruslar hujayra tuzilishiga ega emas, parazit hayot kechiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-26-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Qizil kitob»ga qanday turlar kiritiladi?",
+    "image": null,
+    "options": {
+      "A": "Yo'qolib borayotgan va muhofazaga muhtoj turlar",
+      "B": "Xonakilashtirilgan turlar",
+      "C": "Eng ko'p tarqalgan turlar",
+      "D": "Zararkunanda turlar"
+    },
+    "answer": "A",
+    "explanation": "Qizil kitob noyob turlarni muhofaza qilish uchun tuziladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-27-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xemosintez qanday jarayon?",
+    "image": null,
+    "options": {
+      "A": "Hayvonlarning oziqni hazm qilishi",
+      "B": "O'simliklarning yorug'likda organik modda hosil qilishi",
+      "C": "Zamburug'larning sporadan ko'payishi",
+      "D": "Bakteriyalarning noorganik moddalarni oksidlab, organik modda hosil qilishi"
+    },
+    "answer": "D",
+    "explanation": "Energiya yorug'likdan emas, kimyoviy oksidlanishdan olinadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-28-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fotosintezning qorong'ilik fazasi (Kalvin sikli) hujayraning qaysi qismida kechadi?",
+    "image": null,
+    "options": {
+      "A": "Mitoxondriya matriksida",
+      "B": "Yadro shirasida",
+      "C": "Xloroplast stromasida",
+      "D": "Sitoplazma membranasida"
+    },
+    "answer": "C",
+    "explanation": "Qorong'ilik fazasida CO₂ dan glyukoza sintezlanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-29-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Osmos hodisasi nima?",
+    "image": null,
+    "options": {
+      "A": "Gazlarning havoda bir tekis tarqalishi",
+      "B": "Moddalarning ATF sarflab faol tashilishi",
+      "C": "Suvning membrana orqali quyuq eritma tomon o'tishi",
+      "D": "Qattiq zarralarning hujayraga yutilishi"
+    },
+    "answer": "C",
+    "explanation": "Osmos suvning membrana orqali harakatidir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-30-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Monogibrid chatishtirishda (Aa × Aa) F₂ avlodda genotip bo'yicha nisbat qanday bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "1:2:1",
+      "B": "3:1",
+      "C": "9:3:3:1",
+      "D": "1:1"
+    },
+    "answer": "A",
+    "explanation": "AA : Aa : aa = 1 : 2 : 1.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-31-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi vitamin yetishmasligi singa (sinqa) kasalligini keltirib chiqaradi?",
+    "image": null,
+    "options": {
+      "A": "A vitamini",
+      "B": "C vitamini",
+      "C": "D vitamini",
+      "D": "B₁ vitamini"
+    },
+    "answer": "B",
+    "explanation": "C vitamini yetishmasa, milk qonaydi va tishlar qimirlaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-32-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fotosintezda suv va karbonat angidriddan nima hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Yog' va metan",
+      "B": "Oqsil va azot",
+      "C": "Kraxmal va vodorod",
+      "D": "Glyukoza va kislorod"
+    },
+    "answer": "D",
+    "explanation": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-33-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qon plazmasining qancha qismini suv tashkil etadi?",
+    "image": null,
+    "options": {
+      "A": "Taxminan 10%",
+      "B": "Taxminan 90%",
+      "C": "Taxminan 30%",
+      "D": "Taxminan 50%"
+    },
+    "answer": "B",
+    "explanation": "Plazma tarkibining asosiy qismi suvdir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-34-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi qon guruhi universal donor hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "II (A) guruh",
+      "B": "I (0) guruh",
+      "C": "III (B) guruh",
+      "D": "IV (AB) guruh"
+    },
+    "answer": "B",
+    "explanation": "I guruh eritrotsitlarida A va B antigenlari bo'lmaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d9-35-s9",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hujayra nazariyasini yaratishda qaysi olimlar ishtirok etgan?",
+    "image": null,
+    "options": {
+      "A": "Pasteur va Koch",
+      "B": "Darvin va Lamark",
+      "C": "Shleyden va Shvann",
+      "D": "Mendel va Morgan"
+    },
+    "answer": "C",
+    "explanation": "Shleyden o'simlik, Shvann hayvon hujayrasini o'rgangan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-m9-1-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Bloom taksonomiyasida kognitiv darajalar oddiydan murakkabga qanday joylashadi?",
+    "image": null,
+    "options": {
+      "A": "Yaratish, baholash, tahlil qilish, qo'llash, tushunish, eslab qolish",
+      "B": "Tushunish, eslab qolish, baholash, qo'llash, tahlil qilish, yaratish",
+      "C": "Qo'llash, eslab qolish, tahlil qilish, tushunish, yaratish, baholash",
+      "D": "Eslab qolish, tushunish, qo'llash, tahlil qilish, baholash, yaratish"
+    },
+    "answer": "D",
+    "explanation": "Taksonomiya eslab qolishdan boshlanib, yaratish bilan yakunlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-m9-2-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Dars rejalashtirishda qaysi to'rt element o'zaro uyg'un bo'lishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Dars vaqti, sinf xonasi, o'quv jadvali va yo'qlama",
+      "B": "O'qituvchi tajribasi, sinf tarkibi, dars soati va o'quv yili",
+      "C": "Ta'lim maqsadi, o'quv mazmuni, bilish faoliyati va baholash",
+      "D": "Darslik hajmi, uyga vazifa, daftar tekshiruvi va jurnal"
+    },
+    "answer": "C",
+    "explanation": "Maqsad, mazmun, faoliyat va baholash konstruktiv uyg'unlikda bo'ladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-m9-3-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Quyidagilardan qaysi biri Bloom bo'yicha «tahlil qilish» darajasiga mos topshiriq?",
+    "image": null,
+    "options": {
+      "A": "Ikki manbani taqqoslab, farqli jihatlarini aniqlash",
+      "B": "Mavzu bo'yicha yangi loyiha ishlab chiqish",
+      "C": "O'rganilgan qoidani yangi mashqda qo'llab ko'rish",
+      "D": "Berilgan ta'rifni yoddan aytib berib o'tish"
+    },
+    "answer": "A",
+    "explanation": "Taqqoslash va farqlash tahlil darajasini bildiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-m9-4-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "«Yaratish» darajasidagi topshiriq qaysi?",
+    "image": null,
+    "options": {
+      "A": "Misolni tayyor qoida bo'yicha yechish",
+      "B": "Mavzu bo'yicha o'z loyihasini ishlab chiqish",
+      "C": "Ikki fikrni o'zaro solishtirib chiqish",
+      "D": "Berilgan ta'rifni eslab aytib berish"
+    },
+    "answer": "B",
+    "explanation": "Yangi g'oya yoki mahsulot ishlab chiqish eng yuqori darajadir.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-m9-5-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Formativ va summativ baholash o'rtasidagi asosiy farq nimada?",
+    "image": null,
+    "options": {
+      "A": "Formativ baholash ball qo'yib boradi, summativ esa fikr-mulohaza beradi",
+      "B": "Formativ baholash o'rganish jarayonida fikr-mulohaza beradi, summativ esa yakuniy natijani aniqlaydi",
+      "C": "Formativ va summativ baholash o'zaro hech qanday farq qilmaydi",
+      "D": "Formativ baholash bo'lim oxirida o'tkaziladi, summativ esa dars davomida beriladi"
+    },
+    "answer": "B",
+    "explanation": "Formativ baholash rivojlantiradi, summativ baholash yakunni qayd etadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-d9-1-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston Respublikasida davlat hokimiyati qaysi tarmoqlarga bo'linadi?",
+    "image": null,
+    "options": {
+      "A": "Siyosiy, iqtisodiy va ijtimoiy",
+      "B": "Moliyaviy, harbiy va diniy",
+      "C": "Qonun chiqaruvchi, ijro etuvchi va sud",
+      "D": "Mahalliy, hududiy va xalqaro"
+    },
+    "answer": "C",
+    "explanation": "Hokimiyatning bo'linishi tamoyili Konstitutsiyada mustahkamlangan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d9-2-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston Respublikasining qonun chiqaruvchi organi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Oliy sud",
+      "B": "Vazirlar Mahkamasi",
+      "C": "Prokuratura",
+      "D": "Oliy Majlis"
+    },
+    "answer": "D",
+    "explanation": "Oliy Majlis Qonunchilik palatasi va Senatdan iborat.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d9-3-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Konstitutsiyaga ko'ra Prezident nechta yilga saylanadi?",
+    "image": null,
+    "options": {
+      "A": "4 yilga",
+      "B": "10 yilga",
+      "C": "5 yilga",
+      "D": "7 yilga"
+    },
+    "answer": "D",
+    "explanation": "Prezident 7 yil muddatga saylanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d9-4-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fuqaroning to'liq fuqarolik muomala layoqati odatda necha yoshdan boshlanadi?",
+    "image": null,
+    "options": {
+      "A": "14 yoshdan",
+      "B": "16 yoshdan",
+      "C": "18 yoshdan",
+      "D": "21 yoshdan"
+    },
+    "answer": "C",
+    "explanation": "Voyaga yetish yoshi 18 yosh.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d9-5-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Huquqbuzarliklarning ijtimoiy xavfliligi eng yuqori bo'lgan turi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Intizomiy huquqbuzarlik",
+      "B": "Fuqarolik huquqbuzarligi",
+      "C": "Jinoyat",
+      "D": "Ma'muriy huquqbuzarlik"
+    },
+    "answer": "C",
+    "explanation": "Jinoyat jinoyat qonunchiligi bilan taqiqlangan, xavfi katta qilmishdir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d9-6-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mehnat kodeksiga ko'ra ishga qabul qilishning umumiy yoshi necha?",
+    "image": null,
+    "options": {
+      "A": "18 yosh",
+      "B": "14 yosh",
+      "C": "21 yosh",
+      "D": "16 yosh"
+    },
+    "answer": "D",
+    "explanation": "Umumiy qoidaga ko'ra 16 yoshdan ishga qabul qilinadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d9-7-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bola huquqlari to'g'risidagi Konvensiyani qaysi tashkilot qabul qilgan?",
+    "image": null,
+    "options": {
+      "A": "Birlashgan Millatlar Tashkiloti",
+      "B": "Yevropa Ittifoqi",
+      "C": "Xalqaro Olimpiya qo'mitasi",
+      "D": "Jahon savdo tashkiloti"
+    },
+    "answer": "A",
+    "explanation": "Konvensiya BMT Bosh Assambleyasi tomonidan 1989-yilda qabul qilingan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d9-8-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Shartnoma nima?",
+    "image": null,
+    "options": {
+      "A": "Tomonlarning huquq va majburiyatlar haqidagi o'zaro kelishuvi",
+      "B": "Bir tomonning bildirgan yakka irodasi",
+      "C": "Davlat organining qaror loyihasi matni",
+      "D": "Sud hukmining rasmiy nusxasi"
+    },
+    "answer": "A",
+    "explanation": "Shartnoma tomonlar o'rtasidagi o'zaro kelishuvga asoslanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d9-9-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fuqarolik huquqiy layoqati qaysi paytdan boshlanadi?",
+    "image": null,
+    "options": {
+      "A": "7 yoshdan",
+      "B": "18 yoshdan",
+      "C": "14 yoshdan",
+      "D": "Tug'ilgan paytdan"
+    },
+    "answer": "D",
+    "explanation": "Huquqiy layoqat insonning tug'ilishi bilan paydo bo'ladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d9-10-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jinoyat qonuni qaysi holatda orqaga qaytish kuchiga ega bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Hech qachon, hech qanday holatda qo'llanilmasa",
+      "B": "Qilmishning jinoiyligini yo'qotsa yoki jazoni yengillashtirsa",
+      "C": "Jazoni og'irlashtirib, yangi jinoyatni joriy etsa",
+      "D": "Qonun e'lon qilingan kundan keyingi voqealargagina tegishli bo'lsa"
+    },
+    "answer": "B",
+    "explanation": "Faqat shaxsning ahvolini yengillashtiruvchi qonun orqaga kuchga ega.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d9-11-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Konstitutsiyaviy sudning asosiy vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Jinoyat ishlarini birinchi instansiyada ko'rib chiqish",
+      "B": "Soliq va bojlarni undirish ishini tashkil etish",
+      "C": "Qonunlarning Konstitutsiyaga muvofiqligini tekshirish",
+      "D": "Fuqarolarni yashash joyida ro'yxatga olish"
+    },
+    "answer": "C",
+    "explanation": "Konstitutsiyaviy sud konstitutsiyaviy nazoratni amalga oshiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d9-12-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mulk huquqi qanday vakolatlarni o'z ichiga oladi?",
+    "image": null,
+    "options": {
+      "A": "Egalik qilish, foydalanish va tasarruf etish",
+      "B": "Meros qoldirish va sovg'a qilish vakolati",
+      "C": "Saqlash va hisobga olishdan iborat vakolat",
+      "D": "Sotib olish va xarid qilish vakolati"
+    },
+    "answer": "A",
+    "explanation": "Mulkdor uchta asosiy vakolatga ega.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d9-13-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston Respublikasining davlat tili qaysi?",
+    "image": null,
+    "options": {
+      "A": "Ingliz tili",
+      "B": "Qoraqalpoq tili",
+      "C": "Rus tili",
+      "D": "O'zbek tili"
+    },
+    "answer": "D",
+    "explanation": "Davlat tili — o'zbek tili (Konstitutsiya 4-moddasi).",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d9-14-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagilardan qaysi biri qonun hujjatlari ichida eng yuqori yuridik kuchga ega?",
+    "image": null,
+    "options": {
+      "A": "Konstitutsiya",
+      "B": "Vazirlik buyrug'i",
+      "C": "Hokim qarori",
+      "D": "Mahalliy kengash qarori"
+    },
+    "answer": "A",
+    "explanation": "Konstitutsiya asosiy qonun bo'lib, boshqa hujjatlar unga zid bo'lmasligi shart.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d9-15-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qonunbuzarlik uchun javobgarlikning asosiy maqsadi nima?",
+    "image": null,
+    "options": {
+      "A": "Fuqarolarni jazo bilan qo'rqitib turish",
+      "B": "Shaxsni jamiyatdan uzoq vaqtga chetlatib qo'yish",
+      "C": "Fuqarolarning mol-mulkini musodara qilib olish",
+      "D": "Adolatni tiklash va huquqbuzarlikning oldini olish"
+    },
+    "answer": "D",
+    "explanation": "Javobgarlik tarbiyaviy va oldini olish vazifasini bajaradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d9-16-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ombudsman (Inson huquqlari bo'yicha vakil) qanday faoliyat yuritadi?",
+    "image": null,
+    "options": {
+      "A": "Fuqarolar huquqlarining himoyasi va buzilishlarni tekshirish bo'yicha",
+      "B": "Sud hukmlarini ijro etish bo'yicha",
+      "C": "Soliqlarni undirish bo'yicha",
+      "D": "Qonunlarni qabul qilish bo'yicha"
+    },
+    "answer": "A",
+    "explanation": "Ombudsman fuqarolarning huquq va erkinliklarini himoya qiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-huq-226357-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "Xalqaro amaliyotda saylov tizimining qanday modellari mavjud ?",
+    "image": null,
+    "options": {
+      "A": "majoritar va nomutanosiblik",
+      "B": "majoritar va proporsional",
+      "C": "monitoring va proporsional",
+      "D": "majoritar va parlamentar"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: majoritar va proporsional",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226358-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Konstitutsiya asoslari",
+    "question": "Lotinchadan tarjima qilinganda “ko‘zdan kechirilgan” degan ma’noni anglatuvchi atamani aniqlang ?",
+    "image": null,
+    "options": {
+      "A": "Apellatsiya",
+      "B": "Oferta",
+      "C": "Konsensus",
+      "D": "Viza"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Viza",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226359-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "Quyidagilardan qaysi biri quyi sudlar sudlov faoliyati ustidan nazorat qilishi huquqiga ega va nazorat tartibida ishlarni ko‘rib chiqadi.",
+    "image": null,
+    "options": {
+      "A": "Oliy sud",
+      "B": "Konstitutsiyaviy sud",
+      "C": "DXX",
+      "D": "Bosh prokuratura"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Oliy sud",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226360-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "Xalq deputatlari Kengashlarining vakolat muddati — nechi yil ?",
+    "image": null,
+    "options": {
+      "A": "7 yil",
+      "B": "5 yil",
+      "C": "2.5 yil",
+      "D": "10 yil"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 5 yil",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226363-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Fuqarolik huquqi",
+    "question": "Kim sud ishi bayonnomasini yuritadi ?",
+    "image": null,
+    "options": {
+      "A": "Kotib",
+      "B": "Ekspert",
+      "C": "Sudya",
+      "D": "Prokuror"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Kotib",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226367-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Konstitutsiya asoslari",
+    "question": "Faqat grek tilidan olingan so‘zlarni aniqlang ?",
+    "image": null,
+    "options": {
+      "A": "Amnistiya , Apatrid",
+      "B": "Konsensus , Apatrid",
+      "C": "Amnistiya, Emansipatsiya",
+      "D": "Affekt , Amnistiya"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Amnistiya , Apatrid",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226368-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Mehnat va oila huquqi",
+    "question": "Mehnat daftarchasida asosan quyidagilardan qaysi biri ko‘rsatilmaydi ?",
+    "image": null,
+    "options": {
+      "A": "oylik maoshi",
+      "B": "mutaxassisligi",
+      "C": "ishga qabul qilish sanasi",
+      "D": "rag‘batlantirishlar"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: oylik maoshi",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226369-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "Konstitutsiyaviy sudning vakolati qaysi javobda to‘g‘ri berilgan ?",
+    "image": null,
+    "options": {
+      "A": "Prezident faoliyatini tekshirish",
+      "B": "Sudlar ishlarini tekshirib chiqish",
+      "C": "Qonun chiqaruvchi va ijro etuvchi hokimiyatlar hujjatlarini Konstitutsiyaga qanchalik mosligiga doir ishlarni ko‘radi",
+      "D": "Vazirlar Mahkamasi faoliyatini nazorat qilish"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Qonun chiqaruvchi va ijro etuvchi hokimiyatlar hujjatlarini Konstitutsiyaga qanchalik mosligiga doir ishlarni ko‘radi",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226370-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Inson huquqlari va erkinliklari",
+    "question": "O‘zbekiston qachon SHHT (Shanxay hamkorlik tashkiloti)ga qabul qilindi ?",
+    "image": null,
+    "options": {
+      "A": "2001-yil 15-iyun",
+      "B": "2001-yil 12-iyun",
+      "C": "2000-yil 15-iyun",
+      "D": "2000-yil 12-iyun"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 2001-yil 15-iyun",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226371-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Inson huquqlari va erkinliklari",
+    "question": "BMT shtab kvartirasi qaysi shaharda joylashgan ?",
+    "image": null,
+    "options": {
+      "A": "San-Fransisko",
+      "B": "Moskva",
+      "C": "Jeneva",
+      "D": "Nyu-York"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Nyu-York",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226373-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Jinoyat va ma'muriy huquq",
+    "question": "Huquqbuzarni muayyan huquq va erkinliklardan mahrum qilishdan iborat majburlov chorasi ?",
+    "image": null,
+    "options": {
+      "A": "jazoga loyiqlik",
+      "B": "ayblilik",
+      "C": "javobgarlik",
+      "D": "jazo"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: jazo",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226374-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Konstitutsiya asoslari",
+    "question": "Huquq tizimining eng asosiy, dastlabki elementini aniqlang ?",
+    "image": null,
+    "options": {
+      "A": "Konstitutsiya",
+      "B": "Huquq normasi",
+      "C": "Axloq",
+      "D": "Huquqiy ong"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Huquq normasi",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226375-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Fuqarolik huquqi",
+    "question": "Ilk marotaba qaysi davlatda fuqarolik huquqi vujudga kelgan?",
+    "image": null,
+    "options": {
+      "A": "Qadimgi Gretsiyada",
+      "B": "Rossiyada",
+      "C": "Mesopotamiyada",
+      "D": "Qadimgi Rimda"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Qadimgi Rimda",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226376-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Konstitutsiya asoslari",
+    "question": "Kibernetika fanining asoschilaridan biri ko‘rsatilgan javobni aniqlang ?",
+    "image": null,
+    "options": {
+      "A": "A. Smit,",
+      "B": "N. Viner",
+      "C": "N. Smit,",
+      "D": "A. Viner"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: N. Viner",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226377-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Inson huquqlari va erkinliklari",
+    "question": "«Dunyoning madaniy va tabiiy merosini himoya qilish to‘g‘risida»gi Konvensiya qachon qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "1976-yilda",
+      "B": "1972-yilda",
+      "C": "1992-yilda",
+      "D": "1995-yilda"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 1972-yilda",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226378-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Fuqarolik huquqi",
+    "question": "Sud ishi qatnashchilari xato berilgan javobni aniqlang ?",
+    "image": null,
+    "options": {
+      "A": "Da’vogar",
+      "B": "Tergovchi",
+      "C": "Prokuror",
+      "D": "Ekspert"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Tergovchi",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226379-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Jinoyat va ma'muriy huquq",
+    "question": "Qasddan odam o‘ldirishda jinoyat obyekti nima ?",
+    "image": null,
+    "options": {
+      "A": "Hodisa joyi",
+      "B": "Jinoyat quroli",
+      "C": "to‘g‘ri javob yo‘q",
+      "D": "Shaxsning hayoti"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Shaxsning hayoti",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226381-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Mehnat va oila huquqi",
+    "question": "Huquq tizimining qaysi tarmog‘i orqali korxonalar, tashkilotlar va ularning xodimlari o‘rtasidagi mehnat munosabatlari tartibga solinadi?",
+    "image": null,
+    "options": {
+      "A": "Oila huquqi sohasi orqali;",
+      "B": "Fuqarolik huquqi sohasi orqali;",
+      "C": "Mehnat huquqi sohasi orqali;",
+      "D": "Ijtimoiy munosabatlar huquqi sohasi orqali;"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Mehnat huquqi sohasi orqali;",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226383-s9",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "Quyidagilardan qaysi biri huquqni muhofaza qiluvchi davlat organlari qatoriga kirmaydi ?",
+    "image": null,
+    "options": {
+      "A": "Davlat bojxona qo‘mitasi",
+      "B": "Moliya vazirligi",
+      "C": "Adliya vazirligi",
+      "D": "Prokuratura"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Moliya vazirligi",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-m9-1-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Организация уроков и повышение учебной мотивации",
+    "question": "Что является примером внутренней мотивации ученика?",
+    "image": null,
+    "options": {
+      "A": "Интерес к самому предмету и желание узнавать новое",
+      "B": "Требование родителей хорошо учиться",
+      "C": "Стремление получить награду за ответ",
+      "D": "Страх получить плохую оценку"
+    },
+    "answer": "A",
+    "explanation": "Внутренняя мотивация исходит от самого интереса к деятельности.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-m9-2-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Организация уроков и повышение учебной мотивации",
+    "question": "Что относится к приёмам создания ситуации успеха?",
+    "image": null,
+    "options": {
+      "A": "Дозирование трудности задания и поддержка слабого ученика",
+      "B": "Одинаковое сложное задание для всех учащихся",
+      "C": "Исключение оценивания на уроке",
+      "D": "Публичное сравнение результатов учеников"
+    },
+    "answer": "A",
+    "explanation": "Посильная трудность и поддержка помогают ученику поверить в себя.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-m9-3-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Организация уроков и повышение учебной мотивации",
+    "question": "Как можно диагностировать уровень учебной мотивации?",
+    "image": null,
+    "options": {
+      "A": "Анкеты, шкалы самооценки интереса, наблюдение за учениками",
+      "B": "Результат одного итогового теста в конце четверти",
+      "C": "Внешний вид тетрадей учащихся на проверке",
+      "D": "Количество заданий, заданных на дом ученикам"
+    },
+    "answer": "A",
+    "explanation": "Диагностика опирается на анкеты, шкалы и наблюдение.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-m9-4-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Организация уроков и повышение учебной мотивации",
+    "question": "Что такое когнитивный конфликт на уроке?",
+    "image": null,
+    "options": {
+      "A": "Разногласие между учителем и родителями",
+      "B": "Столкновение знаний с новым фактом, вызывающее интерес",
+      "C": "Спор между учениками из-за выставленной оценки",
+      "D": "Нарушение дисциплины на уроке из-за шума"
+    },
+    "answer": "B",
+    "explanation": "Когнитивный конфликт пробуждает интерес и потребность разобраться.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-m9-5-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Организация уроков и повышение учебной мотивации",
+    "question": "В чём заключается тайм-менеджмент на уроке?",
+    "image": null,
+    "options": {
+      "A": "В проведении урока только в быстром темпе",
+      "B": "В переносе всех заданий на домашнюю работу",
+      "C": "В рациональном распределении времени между этапами урока",
+      "D": "В сокращении количества заданий до минимума"
+    },
+    "answer": "C",
+    "explanation": "Рациональное распределение времени помогает удерживать внимание.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-rus-d9-1-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Какое из слов является существительным 2-го склонения?",
+    "image": null,
+    "options": {
+      "A": "мышь",
+      "B": "стена",
+      "C": "тетрадь",
+      "D": "окно"
+    },
+    "answer": "D",
+    "explanation": "К 2-му склонению относятся существительные мужского рода с нулевым окончанием и среднего рода на -о, -е.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d9-2-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Сколько склонений у имён существительных в русском языке?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "6",
+      "D": "2"
+    },
+    "answer": "B",
+    "explanation": "Выделяют три склонения: 1-е, 2-е и 3-е.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d9-3-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "К какой части речи относится слово «бегом» в предложении «Он шёл бегом»?",
+    "image": null,
+    "options": {
+      "A": "существительное",
+      "B": "глагол",
+      "C": "наречие",
+      "D": "прилагательное"
+    },
+    "answer": "C",
+    "explanation": "Слово отвечает на вопрос «как?» и является обстоятельством образа действия.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d9-4-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Какое из предложений является сложным?",
+    "image": null,
+    "options": {
+      "A": "Солнце село, и стало прохладно.",
+      "B": "Дети играли во дворе и пели песни.",
+      "C": "Над лугом тихо плыл туман.",
+      "D": "Мы пришли и сели у костра."
+    },
+    "answer": "A",
+    "explanation": "В сложном предложении две и более грамматические основы.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d9-5-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Какое из слов является причастием?",
+    "image": null,
+    "options": {
+      "A": "читая",
+      "B": "читающий",
+      "C": "читал",
+      "D": "читать"
+    },
+    "answer": "B",
+    "explanation": "Причастие обозначает признак по действию и отвечает на вопрос «какой?».",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d9-6-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Подберите антоним к слову «смелый».",
+    "image": null,
+    "options": {
+      "A": "отважный",
+      "B": "решительный",
+      "C": "трусливый",
+      "D": "храбрый"
+    },
+    "answer": "C",
+    "explanation": "Антонимы — слова с противоположным значением.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d9-7-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Что означает фразеологизм «попасть впросак»?",
+    "image": null,
+    "options": {
+      "A": "получить неожиданную награду",
+      "B": "выиграть спор благодаря уму",
+      "C": "успешно завершить трудную работу",
+      "D": "оказаться в неловком положении из-за ошибки"
+    },
+    "answer": "D",
+    "explanation": "Выражение означает попасть в неловкое, глупое положение.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d9-8-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Что такое эпиграф?",
+    "image": null,
+    "options": {
+      "A": "Заключительная часть произведения",
+      "B": "Краткое изречение или цитата перед текстом",
+      "C": "Название главы в книге",
+      "D": "Список использованных источников"
+    },
+    "answer": "B",
+    "explanation": "Эпиграф помещают в начале произведения или его части.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d9-9-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Каким способом образовано слово «самолёт»?",
+    "image": null,
+    "options": {
+      "A": "суффиксальным",
+      "B": "приставочным",
+      "C": "сложением основ",
+      "D": "переходом из одной части речи в другую"
+    },
+    "answer": "C",
+    "explanation": "Слово образовано сложением основ «сам» и «лёт» с соединительной гласной.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d9-10-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "К какому типу речи относится текст, в котором рассказывается о последовательных событиях?",
+    "image": null,
+    "options": {
+      "A": "повествование",
+      "B": "рассуждение",
+      "C": "описание",
+      "D": "доказательство"
+    },
+    "answer": "A",
+    "explanation": "Повествование передаёт ход событий во времени.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d9-11-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Сколько слогов в слове «яблоко»?",
+    "image": null,
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "5",
+      "D": "4"
+    },
+    "answer": "B",
+    "explanation": "Я-бло-ко: три гласных — три слога.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d9-12-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Сколько звуков в слове «ёлка»?",
+    "image": null,
+    "options": {
+      "A": "5",
+      "B": "4",
+      "C": "6",
+      "D": "3"
+    },
+    "answer": "A",
+    "explanation": "[й'] [о] [л] [к] [а] — пять звуков.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d9-13-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком слове пишется разделительный мягкий знак?",
+    "image": null,
+    "options": {
+      "A": "мальчик",
+      "B": "день",
+      "C": "конь",
+      "D": "семья"
+    },
+    "answer": "D",
+    "explanation": "Разделительный ь пишется перед буквами е, ё, ю, я, и.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d9-14-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком падеже стоит существительное в сочетании «иду к другу»?",
+    "image": null,
+    "options": {
+      "A": "родительный",
+      "B": "предложный",
+      "C": "творительный",
+      "D": "дательный"
+    },
+    "answer": "D",
+    "explanation": "Предлог «к» требует дательного падежа.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d9-15-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "К какому спряжению относится глагол «видеть»?",
+    "image": null,
+    "options": {
+      "A": "разноспрягаемый",
+      "B": "ко второму",
+      "C": "не изменяется по спряжениям",
+      "D": "к первому"
+    },
+    "answer": "B",
+    "explanation": "Глагол на -еть (кроме брить, стелить) относится ко 2-му спряжению.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-rus-226457-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите вариант с наречием в простой форме сравнительной степени.",
+    "image": null,
+    "options": {
+      "A": "говорил наиболее убедительно",
+      "B": "звенеть более звонко",
+      "C": "относился более ответственно",
+      "D": "держаться увереннее"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: держаться увереннее",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226458-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "В каком варианте наречия пишутся через дефис?",
+    "image": null,
+    "options": {
+      "A": "радоваться (по)детски, мыслить (по)новому",
+      "B": "выполнять (не)хотя, повернуть (на)лево",
+      "C": "задеть (не)взначай, быть правым (от)части",
+      "D": "действовать (в)слепую, (по)среди поля"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: радоваться (по)детски, мыслить (по)новому",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226459-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите ряд наречий меры и степени.",
+    "image": null,
+    "options": {
+      "A": "допоздна, вниз",
+      "B": "весьма, слишком",
+      "C": "сгоряча, поневоле",
+      "D": "нарочно, вдребезги"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: весьма, слишком",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226460-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Лексика и фразеология",
+    "question": "Какая из данных пар наречий не является синонимичной?",
+    "image": null,
+    "options": {
+      "A": "оригинально - неординарно",
+      "B": "регулярно – постоянно",
+      "C": "внезапно - неожиданно",
+      "D": "кубарем - вприпрыжку"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: кубарем - вприпрыжку",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226461-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "Укажите наречие, которое пишется раздельно.",
+    "image": null,
+    "options": {
+      "A": "разделить (по)ровну",
+      "B": "прийти (за)полночь",
+      "C": "запеть (по)тихоньку",
+      "D": "подойти (в)плотную"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: прийти (за)полночь",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226463-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите разряд наречий по значению: нарочно, в шутку.",
+    "image": null,
+    "options": {
+      "A": "цели",
+      "B": "причины",
+      "C": "меры и степени",
+      "D": "образа действия"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: цели",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226464-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "В каком варианте все слова пишутся через дефис?",
+    "image": null,
+    "options": {
+      "A": "(до)упору, (на)ходу",
+      "B": "(в)ничью, (за)частую",
+      "C": "(в)третьих, (мало)помалу",
+      "D": "(в)плотную, (по)моему"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: (в)третьих, (мало)помалу",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226465-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите разряд наречий по значению: набело, басом.",
+    "image": null,
+    "options": {
+      "A": "образа действия",
+      "B": "причины",
+      "C": "меры и степени",
+      "D": "места"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: образа действия",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226466-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите ряд наречий времени.",
+    "image": null,
+    "options": {
+      "A": "быстро, надвое",
+      "B": "медленно, вполне",
+      "C": "смолоду, рано",
+      "D": "очень, сгоряча"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: смолоду, рано",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226467-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Фонетика и орфография",
+    "question": "В каком варианте все слова пишутся раздельно?",
+    "image": null,
+    "options": {
+      "A": "(с)горяча, (на)верное",
+      "B": "(на)двое, (до)упаду",
+      "C": "(из)далека, (по)дружески",
+      "D": "(в)отместку, (без)устали"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: (в)отместку, (без)устали",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226468-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите частицы, которые выражают сомнение:",
+    "image": null,
+    "options": {
+      "A": "что за, как",
+      "B": "только, ведь",
+      "C": "вряд ли, едва ли",
+      "D": "ни, пускай"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: вряд ли, едва ли",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226470-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "В каком варианте все слова образованы суффиксальным способом?",
+    "image": null,
+    "options": {
+      "A": "беспомощный, подснежник, разбежаться",
+      "B": "пакетик, звёздный, искренность",
+      "C": "во-вторых, навсегда, сверхнизкий",
+      "D": "по-настоящему, никогда, воздействует"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: пакетик, звёздный, искренность",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226471-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Какое слово соответствует схеме: корень + суффикс + суффикс + окончание ?",
+    "image": null,
+    "options": {
+      "A": "молчание",
+      "B": "сдержанный",
+      "C": "далеко",
+      "D": "раскалить"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: молчание",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226472-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите способ образования существительного «рабочий».",
+    "image": null,
+    "options": {
+      "A": "переход из одной части речи в другую",
+      "B": "суффиксальный",
+      "C": "приставочно-суффиксальный",
+      "D": "сложение"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: переход из одной части речи в другую",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226473-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите, какое слово образовано приставочным способом.",
+    "image": null,
+    "options": {
+      "A": "синь",
+      "B": "взлететь",
+      "C": "управление",
+      "D": "прибрежный"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: взлететь",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226474-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите вариант, в котором слова являются однокоренными (родственными).",
+    "image": null,
+    "options": {
+      "A": "упрашивать, просить",
+      "B": "выгодный, годовалый",
+      "C": "мощный, мощёный",
+      "D": "водный, вводный"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: упрашивать, просить",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226475-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите слово с двумя суффиксами.",
+    "image": null,
+    "options": {
+      "A": "водяной",
+      "B": "ленивица",
+      "C": "львица",
+      "D": "лесок"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: ленивица",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226476-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите, каким способом образовано слово «напутствие».",
+    "image": null,
+    "options": {
+      "A": "приставочно-суффиксальный",
+      "B": "суффиксальный",
+      "C": "сложение",
+      "D": "приставочный"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: приставочно-суффиксальный",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226477-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите способ образования слов «поэтесса», «приоритетный».",
+    "image": null,
+    "options": {
+      "A": "переход слов из одной части речи в другую",
+      "B": "бессуффиксный",
+      "C": "суффиксальный",
+      "D": "приставочный"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: суффиксальный",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-rus-226478-s9",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Морфология (части речи)",
+    "question": "Укажите способ образования слов «заведующий» (строгий заведующий) и «мостовая» (каменная мостовая).",
+    "image": null,
+    "options": {
+      "A": "приставочный",
+      "B": "сложение",
+      "C": "переход слов из одной части речи в другую",
+      "D": "суффиксальный"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: переход слов из одной части речи в другую",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-m9-1-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Bloom taksonomiyasida kognitiv darajalar oddiydan murakkabga qanday joylashadi?",
+    "image": null,
+    "options": {
+      "A": "Yaratish, baholash, tahlil qilish, qo'llash, tushunish, eslab qolish",
+      "B": "Qo'llash, eslab qolish, tahlil qilish, tushunish, yaratish, baholash",
+      "C": "Tushunish, eslab qolish, baholash, qo'llash, tahlil qilish, yaratish",
+      "D": "Eslab qolish, tushunish, qo'llash, tahlil qilish, baholash, yaratish"
+    },
+    "answer": "D",
+    "explanation": "Taksonomiya eslab qolishdan boshlanib, yaratish bilan yakunlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-m9-2-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Dars rejalashtirishda qaysi to'rt element o'zaro uyg'un bo'lishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Darslik hajmi, uyga vazifa, daftar tekshiruvi va jurnal",
+      "B": "Dars vaqti, sinf xonasi, o'quv jadvali va yo'qlama",
+      "C": "Ta'lim maqsadi, o'quv mazmuni, bilish faoliyati va baholash",
+      "D": "O'qituvchi tajribasi, sinf tarkibi, dars soati va o'quv yili"
+    },
+    "answer": "C",
+    "explanation": "Maqsad, mazmun, faoliyat va baholash konstruktiv uyg'unlikda bo'ladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-m9-3-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Quyidagilardan qaysi biri Bloom bo'yicha «tahlil qilish» darajasiga mos topshiriq?",
+    "image": null,
+    "options": {
+      "A": "O'rganilgan qoidani yangi mashqda qo'llab ko'rish",
+      "B": "Mavzu bo'yicha yangi loyiha ishlab chiqish",
+      "C": "Ikki manbani taqqoslab, farqli jihatlarini aniqlash",
+      "D": "Berilgan ta'rifni yoddan aytib berib o'tish"
+    },
+    "answer": "C",
+    "explanation": "Taqqoslash va farqlash tahlil darajasini bildiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-m9-4-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "«Yaratish» darajasidagi topshiriq qaysi?",
+    "image": null,
+    "options": {
+      "A": "Ikki fikrni o'zaro solishtirib chiqish",
+      "B": "Mavzu bo'yicha o'z loyihasini ishlab chiqish",
+      "C": "Berilgan ta'rifni eslab aytib berish",
+      "D": "Misolni tayyor qoida bo'yicha yechish"
+    },
+    "answer": "B",
+    "explanation": "Yangi g'oya yoki mahsulot ishlab chiqish eng yuqori darajadir.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-m9-5-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Formativ va summativ baholash o'rtasidagi asosiy farq nimada?",
+    "image": null,
+    "options": {
+      "A": "Formativ baholash o'rganish jarayonida fikr-mulohaza beradi, summativ esa yakuniy natijani aniqlaydi",
+      "B": "Formativ baholash ball qo'yib boradi, summativ esa fikr-mulohaza beradi",
+      "C": "Formativ va summativ baholash o'zaro hech qanday farq qilmaydi",
+      "D": "Formativ baholash bo'lim oxirida o'tkaziladi, summativ esa dars davomida beriladi"
+    },
+    "answer": "A",
+    "explanation": "Formativ baholash rivojlantiradi, summativ baholash yakunni qayd etadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-d9-1-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Amir Temur davlatining poytaxti qaysi shahar bo'lgan?",
+    "image": null,
+    "options": {
+      "A": "Buxoro",
+      "B": "Shahrisabz",
+      "C": "Samarqand",
+      "D": "Hirot"
+    },
+    "answer": "C",
+    "explanation": "Poytaxt Samarqand bo'lib, shahar Temur davrida obod qilingan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d9-2-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Temur tuzuklari»da keltirilgan mashhur shior qaysi?",
+    "image": null,
+    "options": {
+      "A": "Bilim – kuchdadir",
+      "B": "Kuch – birlikdadir",
+      "C": "Kuch – adolatdadir",
+      "D": "Adolat – kuchdadir"
+    },
+    "answer": "C",
+    "explanation": "Bu shior Amir Temurning davlat boshqaruvi tamoyilini ifodalaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d9-3-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Registondagi Ulug'bek madrasasi qaysi asrda qurilgan?",
+    "image": null,
+    "options": {
+      "A": "XII asrda",
+      "B": "X asrda",
+      "C": "XVIII asrda",
+      "D": "XV asrda"
+    },
+    "answer": "D",
+    "explanation": "Madrasa 1417–1420-yillarda bunyod etilgan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d9-4-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bobur Hindistonda Boburiylar saltanatiga qaysi yilda asos solgan?",
+    "image": null,
+    "options": {
+      "A": "1556-yil",
+      "B": "1504-yil",
+      "C": "1483-yil",
+      "D": "1526-yil"
+    },
+    "answer": "D",
+    "explanation": "Panipat jangidan so'ng (1526) Bobur Dehlida hokimiyatni qo'lga oldi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d9-5-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Alisher Navoiyning turkiy tilning boyligini asoslab bergan asari qaysi?",
+    "image": null,
+    "options": {
+      "A": "Mahbub ul-qulub",
+      "B": "Muhokamat ul-lug'atayn",
+      "C": "Hayrat ul-abror",
+      "D": "Lison ut-tayr"
+    },
+    "answer": "B",
+    "explanation": "Asarda turkiy til va forsiy tilning imkoniyatlari taqqoslanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d9-6-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Buxoro amirligiga qaysi sulola asos solgan?",
+    "image": null,
+    "options": {
+      "A": "Shayboniylar",
+      "B": "Manguytlar",
+      "C": "Ashtarxoniylar",
+      "D": "Qo'ng'irotlar"
+    },
+    "answer": "B",
+    "explanation": "Amirlik 1785-yildan Manguytlar sulolasi tomonidan boshqarilgan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d9-7-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Rossiya imperiyasi qo'shinlari Toshkentni qaysi yilda bosib oldi?",
+    "image": null,
+    "options": {
+      "A": "1881-yil",
+      "B": "1865-yil",
+      "C": "1850-yil",
+      "D": "1876-yil"
+    },
+    "answer": "B",
+    "explanation": "Bosqinga general M. Chernyayev rahbarlik qilgan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d9-8-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Padarkush» dramasining muallifi kim?",
+    "image": null,
+    "options": {
+      "A": "Cho'lpon",
+      "B": "Mahmudxo'ja Behbudiy",
+      "C": "Fitrat",
+      "D": "Abdulla Avloniy"
+    },
+    "answer": "B",
+    "explanation": "Drama 1911-yilda yozilgan, o'zbek milliy dramaturgiyasining boshlanishi hisoblanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d9-9-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston Respublikasi Konstitutsiyasi qaysi sanada qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "1991-yil 31-avgust",
+      "B": "1992-yil 2-mart",
+      "C": "1991-yil 1-sentabr",
+      "D": "1992-yil 8-dekabr"
+    },
+    "answer": "D",
+    "explanation": "8-dekabr – Konstitutsiya kuni.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d9-10-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ikkinchi jahon urushi qaysi sanada boshlangan?",
+    "image": null,
+    "options": {
+      "A": "1945-yil 9-may",
+      "B": "1939-yil 1-sentabr",
+      "C": "1941-yil 22-iyun",
+      "D": "1914-yil 28-iyul"
+    },
+    "answer": "B",
+    "explanation": "Germaniyaning Polshaga hujumi urush boshlanishi hisoblanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d9-11-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Buyuk ipak yo'li qaysi mintaqalarni bog'lagan?",
+    "image": null,
+    "options": {
+      "A": "Avstraliya va Yaponiyani",
+      "B": "Hindiston va Janubiy Amerikani",
+      "C": "Skandinaviya va Afrikani",
+      "D": "Sharqiy Osiyo va O'rta yer dengizi mintaqasini"
+    },
+    "answer": "D",
+    "explanation": "U Xitoydan G'arbga, Markaziy Osiyo orqali o'tgan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d9-12-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Somoniylar davlatining poytaxti qaysi shahar bo'lgan?",
+    "image": null,
+    "options": {
+      "A": "Buxoro",
+      "B": "Marv",
+      "C": "Urganch",
+      "D": "Termiz"
+    },
+    "answer": "A",
+    "explanation": "Ismoil Somoniy davlatni Buxoro markazida mustahkamlagan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d9-13-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xorazmshohlar davlatiga qarshi mo'g'ullar yurishi qaysi yillarda bo'lgan?",
+    "image": null,
+    "options": {
+      "A": "1700–1720-yillarda",
+      "B": "1219–1221-yillarda",
+      "C": "1370–1405-yillarda",
+      "D": "1500–1510-yillarda"
+    },
+    "answer": "B",
+    "explanation": "Chingizxon qo'shinlari Movarounnahr va Xorazmni bosib oldi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d9-14-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Muhammad al-Xorazmiy qaysi fanning asoschilaridan biri hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Astronomik fizika",
+      "B": "Algebra",
+      "C": "Tibbiyot",
+      "D": "Kimyo"
+    },
+    "answer": "B",
+    "explanation": "«Al-jabr val-muqobala» asari algebraga asos solgan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d9-15-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston Respublikasi Davlat bayrog'i qaysi yilda qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "1991-yil",
+      "B": "1992-yil",
+      "C": "1995-yil",
+      "D": "1989-yil"
+    },
+    "answer": "A",
+    "explanation": "Davlat bayrog'i 1991-yil 18-noyabrda tasdiqlangan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-tar-552-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Sanoat to'ntarishi va imperiyalar",
+    "question": "Internet qachon paydo bo‘lgan (ARPANET)?",
+    "image": null,
+    "options": {
+      "A": "1990-yil",
+      "B": "1980-yil",
+      "C": "1950-yil",
+      "D": "1969-yil"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 1969-yil",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-tar-554-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Mo'g'ullar istilosi va Temuriylar davri",
+    "question": "Mirzo Ulug‘bek qachon vafot etgan?",
+    "image": null,
+    "options": {
+      "A": "1449-yil",
+      "B": "1409-yil",
+      "C": "1450-yil",
+      "D": "1494-yil"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 1449-yil",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-555-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Eng yangi tarix va xalqaro munosabatlar",
+    "question": "Yevropa Ittifoqi (YeI) qachon tashkil topgan (Maastrixt shartnomasi)?",
+    "image": null,
+    "options": {
+      "A": "1992-yil (kuchga kirgan 1993)",
+      "B": "1945-yil",
+      "C": "2000-yil",
+      "D": "1957-yil"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 1992-yil (kuchga kirgan 1993)",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-tar-556-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Mustaqillik davri (1991-hozir)",
+    "question": "O‘zbekiston Respublikasi qurolli kuchlari qachon tashkil etilgan?",
+    "image": null,
+    "options": {
+      "A": "1992-yil 8-dekabr",
+      "B": "1991-yil 31-avgust",
+      "C": "1993-yil 1-oktyabr",
+      "D": "1992-yil 14-yanvar"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 1992-yil 14-yanvar",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203338-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Qadimgi rimliklar madaniy taraqqiyotning ancha quyi pog’onasida turuvchi xalqlarni qanday nomlashgan?",
+    "image": null,
+    "options": {
+      "A": "plebeylar",
+      "B": "varvarlar",
+      "C": "xunnlar",
+      "D": "patritsiylar"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: varvarlar",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203340-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Madaniyat, me'morchilik va allomalar",
+    "question": "Ma’lumki, Iisus Xristos (Iso Masih) havoriylar bilan Falastin bo’ylab sayohat qilib, Xudo oyatlari haqida ularga hikoya qilib beradi, turli mo’jizalar ko’rsatadi. U bilan birga sayohat qilgan havoriylarning soni necha nafarni tashkil etgan?",
+    "image": null,
+    "options": {
+      "A": "12 nafar",
+      "B": "15 nafar",
+      "C": "30 nafar",
+      "D": "10 nafar"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 12 nafar",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203341-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Ma’lumki, milodiy 410-yilda gotlar Rimni qurshab olib tor-mor etadilar. Ularning boschisi kim edi?",
+    "image": null,
+    "options": {
+      "A": "Odoakr",
+      "B": "Alarix",
+      "C": "Romul",
+      "D": "Atilla"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Alarix",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203342-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Qadimgi dunyodagi eng ommaviy va uyushgan qo’zg’olon bo’lmish Rimdagi qullar qo’zg’olonchilari yo’lboshchisini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Gamilkar Barka",
+      "B": "Demosfen",
+      "C": "Spartak",
+      "D": "Gannibal"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Spartak",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203343-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Qadimgi Rimdagi eng katta amfiteatr nomini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Kolizey amfiteatri",
+      "B": "Trayan kolonnasi",
+      "C": "Pompey amfiteatri",
+      "D": "Delfa amfiteatri"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Kolizey amfiteatri",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203345-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Qaysi imperator zamonidan keyin Rim imperiyasi G’arbiy va Sharqiy qismlarga taqsimlandi?",
+    "image": null,
+    "options": {
+      "A": "Konstantin",
+      "B": "Yuliy Sezar",
+      "C": "Oktavian",
+      "D": "Feodesiy"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Feodesiy",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203349-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Xristianlik dinining asoschisi Iisus (Iso) qaysi shaharda tavallud topgan?",
+    "image": null,
+    "options": {
+      "A": "Vifleemda",
+      "B": "Konstantinopol",
+      "C": "Rim",
+      "D": "Vizantiya"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Vifleemda",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203350-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Milodiy 313-yilda qaysi Rim imperatori xristianlik davlatning boshqa dinlari bilan teng bir din deb e’lon qilingan farmon chiqardi?",
+    "image": null,
+    "options": {
+      "A": "Konstantin",
+      "B": "Feodesey",
+      "C": "Oktavian",
+      "D": "Valentinian II"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Konstantin",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203355-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Ma’lumki, qadimgi rimliklarning sevimli tomoshalaridan biri gladiatorlar jangi bo’lgan. Undagi aksariyat gladiatorlar kimlar bo’lishgan?",
+    "image": null,
+    "options": {
+      "A": "pontifiklar va jinoyatchilar",
+      "B": "qullar va goplitlar",
+      "C": "qullar va jinoyatchilar",
+      "D": "qullar va kolonlar"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: qullar va jinoyatchilar",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203358-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Yunoncha ‘barcha xudolar ibodatxonasi\" ma`nosini anglatuvchi atamani belgilang.",
+    "image": null,
+    "options": {
+      "A": "Kolizey",
+      "B": "Panteon",
+      "C": "Apostol",
+      "D": "Parfenon"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Panteon",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203360-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Rim imperatori Oktavian nechanchi yilda senatdan imperator va Avgust nomini olgan?",
+    "image": null,
+    "options": {
+      "A": "mil. avv. 23-yilda",
+      "B": "mil. avv. 27-yilda",
+      "C": "mil. avv. 29-yilda",
+      "D": "mil. avv. 31-yilda"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: mil. avv. 27-yilda",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203362-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Iso payg’ambar ta’limotining izdoshlari nima deb ataladi?",
+    "image": null,
+    "options": {
+      "A": "avgurlar",
+      "B": "apostollar",
+      "C": "pontifiklar",
+      "D": "xristianlar"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: xristianlar",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203364-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Qaysi asrda xristianlik (nasroniylik) vujudga kelgan?",
+    "image": null,
+    "options": {
+      "A": "milodiy II asr",
+      "B": "milodiy I asr",
+      "C": "mil.avv I asrda",
+      "D": "milodiy III asr"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: milodiy I asr",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203365-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Qaysi mashhur Rim sarkardasi Spartak qo’zg’olonini bostirishga muvaffaq bo’lgan?",
+    "image": null,
+    "options": {
+      "A": "Mark Krass",
+      "B": "Pompey",
+      "C": "Sezar",
+      "D": "Yuliz Sezar"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Mark Krass",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203366-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "‘Boqiy shahar\" deya ta`riflangan shahar qaysi javobda to‘g‘ri ko‘rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Memfis",
+      "B": "Rim",
+      "C": "Nineviya",
+      "D": "Afina"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Rim",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-203367-s9",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Spartak qaysi shahardagi gladiatorlik maktabidan chiqqan edi?",
+    "image": null,
+    "options": {
+      "A": "Frakiya",
+      "B": "Neapol",
+      "C": "Sirakuza",
+      "D": "Kapuya"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Kapuya",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-m9-1-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Kommunikativ va kompetensiyaga asoslangan til o'qitish",
+    "question": "Kommunikativ til o'qitish (CLT) ning asosiy maqsadi nima?",
+    "image": null,
+    "options": {
+      "A": "Grammatik qoidalarni lug'at bilan birga yodlatish",
+      "B": "Barcha matnlarni ona tiliga yozma tarjima qildirish",
+      "C": "Imlo diktantlariga tayyorlab, ballarni oshirish",
+      "D": "O'quvchida real vaziyatlarda muloqot qila olishni shakllantirish"
+    },
+    "answer": "D",
+    "explanation": "CLT tilni muloqot vositasi sifatida o'rgatadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-m9-2-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Kommunikativ va kompetensiyaga asoslangan til o'qitish",
+    "question": "Topshiriqqa asoslangan til o'qitish (TBLT) da dars nima atrofida quriladi?",
+    "image": null,
+    "options": {
+      "A": "Tarjima mashqlarini bajarish atrofida",
+      "B": "Lug'atni alifbo bo'yicha o'rganish atrofida",
+      "C": "Grammatik jadvallarni yodlash atrofida",
+      "D": "Haqiqiy hayotiy vazifani bajarish atrofida"
+    },
+    "answer": "D",
+    "explanation": "TBLTda til vazifani bajarish jarayonida o'zlashtiriladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-m9-3-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Kommunikativ va kompetensiyaga asoslangan til o'qitish",
+    "question": "CEFR doirasida «mediatsiya» nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Darslik tuzishning rasmiy qoidalarini yodlab olish",
+      "B": "Matnni so'zma-so'z to'liq tarjima qilib berish",
+      "C": "Imtihon natijalarini ballarga aylantirib hisoblash",
+      "D": "Ma'lumot yoki fikrni boshqalar uchun tushunarli yetkazish"
+    },
+    "answer": "D",
+    "explanation": "Mediatsiya tushuntirish, qisqartirish va moslashtirishni o'z ichiga oladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-m9-4-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Kommunikativ va kompetensiyaga asoslangan til o'qitish",
+    "question": "Autentik va multimodal materiallarni tanlashda nimaga e'tibor beriladi?",
+    "image": null,
+    "options": {
+      "A": "Bitta shakldagi (matn) manbaga tayanishga",
+      "B": "O'quvchi qiziqishini butunlay hisobga olmaslikka",
+      "C": "Material hajmining kattaligiga qarab tanlashga",
+      "D": "O'quvchi darajasi va dars maqsadiga moslashtirish imkoniga"
+    },
+    "answer": "D",
+    "explanation": "Material daraja va maqsadga mos moslashtirilishi kerak.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-m9-5-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Kommunikativ va kompetensiyaga asoslangan til o'qitish",
+    "question": "O'quvchiga yo'naltirilgan ta'limda o'qituvchining roli qanday?",
+    "image": null,
+    "options": {
+      "A": "Baho qo'yib boruvchi nazoratchi",
+      "B": "Faoliyatni tashkil etuvchi va yo'naltiruvchi fasilitator",
+      "C": "Bilimni yagona manba sifatida yetkazuvchi",
+      "D": "Darsda ishtirok etmaydigan kuzatuvchi"
+    },
+    "answer": "B",
+    "explanation": "O'qituvchi o'quvchi faolligini qo'llab-quvvatlaydi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-eng-d9-1-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "If she ___ harder, she would pass the exam.",
+    "image": null,
+    "options": {
+      "A": "studied",
+      "B": "will study",
+      "C": "has studied",
+      "D": "studies"
+    },
+    "answer": "A",
+    "explanation": "Second conditional: If + Past Simple, would + verb.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-2-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "By the time we arrived, the film ___.",
+    "image": null,
+    "options": {
+      "A": "is already starting",
+      "B": "has already started",
+      "C": "will already start",
+      "D": "had already started"
+    },
+    "answer": "D",
+    "explanation": "Past Perfect shows an action completed before another past action.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-3-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "She suggested ___ to the cinema.",
+    "image": null,
+    "options": {
+      "A": "going",
+      "B": "go",
+      "C": "to go",
+      "D": "went"
+    },
+    "answer": "A",
+    "explanation": "Suggest is followed by a gerund (-ing form).",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-4-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "He is used to ___ up early.",
+    "image": null,
+    "options": {
+      "A": "to get",
+      "B": "get",
+      "C": "got",
+      "D": "getting"
+    },
+    "answer": "D",
+    "explanation": "Be used to + gerund means 'be accustomed to'.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-5-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "I wish I ___ more time.",
+    "image": null,
+    "options": {
+      "A": "will have",
+      "B": "had",
+      "C": "have",
+      "D": "would have"
+    },
+    "answer": "B",
+    "explanation": "Wish + Past Simple expresses a present regret.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-6-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "This is the man ___ car was stolen.",
+    "image": null,
+    "options": {
+      "A": "whose",
+      "B": "which",
+      "C": "whom",
+      "D": "who"
+    },
+    "answer": "A",
+    "explanation": "Whose shows possession.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-7-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Each of the students ___ a book.",
+    "image": null,
+    "options": {
+      "A": "have",
+      "B": "are having",
+      "C": "has",
+      "D": "having"
+    },
+    "answer": "C",
+    "explanation": "Each takes a singular verb.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-8-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "The report ___ by Friday.",
+    "image": null,
+    "options": {
+      "A": "must be submitted",
+      "B": "must be submit",
+      "C": "must submit",
+      "D": "must submitted"
+    },
+    "answer": "A",
+    "explanation": "Passive modal: must + be + past participle.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-9-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choose the correct meaning of the phrasal verb 'put off'.",
+    "image": null,
+    "options": {
+      "A": "continue",
+      "B": "prepare",
+      "C": "postpone",
+      "D": "cancel"
+    },
+    "answer": "C",
+    "explanation": "Put off means 'delay to a later time'.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-10-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "I have to ___ my homework before dinner.",
+    "image": null,
+    "options": {
+      "A": "take",
+      "B": "make",
+      "C": "give",
+      "D": "do"
+    },
+    "answer": "D",
+    "explanation": "The standard collocation is 'do homework'.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-11-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "She is very good ___ mathematics.",
+    "image": null,
+    "options": {
+      "A": "at",
+      "B": "on",
+      "C": "with",
+      "D": "in"
+    },
+    "answer": "A",
+    "explanation": "Good at + noun/gerund.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-12-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "He is a very ___ person; he always has new ideas.",
+    "image": null,
+    "options": {
+      "A": "creation",
+      "B": "create",
+      "C": "creatively",
+      "D": "creative"
+    },
+    "answer": "D",
+    "explanation": "An adjective is needed before the noun 'person'.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-13-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "He asked me where I ___.",
+    "image": null,
+    "options": {
+      "A": "did I live",
+      "B": "do I live",
+      "C": "lived",
+      "D": "I living"
+    },
+    "answer": "C",
+    "explanation": "In reported questions the word order is not inverted.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-14-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "___ Sun rises in the east.",
+    "image": null,
+    "options": {
+      "A": "No article",
+      "B": "An",
+      "C": "A",
+      "D": "The"
+    },
+    "answer": "D",
+    "explanation": "Unique objects like the Sun take 'the'.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-15-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "The letter ___ yesterday.",
+    "image": null,
+    "options": {
+      "A": "wrote",
+      "B": "is written",
+      "C": "was written",
+      "D": "has written"
+    },
+    "answer": "C",
+    "explanation": "Past Simple Passive: was/were + past participle.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-16-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "The meeting was called off because of the storm. What does \"called off\" mean?",
+    "image": null,
+    "options": {
+      "A": "moved to another room",
+      "B": "postponed until later",
+      "C": "started",
+      "D": "cancelled"
+    },
+    "answer": "D",
+    "explanation": "Call off means to cancel something planned.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-17-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Which sentence is grammatically correct?",
+    "image": null,
+    "options": {
+      "A": "They have been friends for ten years.",
+      "B": "They have friends for ten years.",
+      "C": "They were friends for ten years now.",
+      "D": "They are friends since ten years."
+    },
+    "answer": "A",
+    "explanation": "For + a period of time is used with the Present Perfect.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-18-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "I look forward to ___ you next week.",
+    "image": null,
+    "options": {
+      "A": "be seeing",
+      "B": "saw",
+      "C": "see",
+      "D": "seeing"
+    },
+    "answer": "D",
+    "explanation": "Look forward to is followed by a gerund.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-19-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "He denied ___ the window.",
+    "image": null,
+    "options": {
+      "A": "broke",
+      "B": "breaking",
+      "C": "to break",
+      "D": "break"
+    },
+    "answer": "B",
+    "explanation": "Deny is followed by a gerund.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-20-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Neither Ali ___ Vali was at home.",
+    "image": null,
+    "options": {
+      "A": "or",
+      "B": "but",
+      "C": "and",
+      "D": "nor"
+    },
+    "answer": "D",
+    "explanation": "Neither is paired with nor.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-21-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "She spoke so quietly that I ___ hear her.",
+    "image": null,
+    "options": {
+      "A": "couldn't",
+      "B": "can't",
+      "C": "mustn't",
+      "D": "needn't"
+    },
+    "answer": "A",
+    "explanation": "Past ability or inability is expressed with could / couldn't.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-22-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "There isn't ___ milk in the fridge.",
+    "image": null,
+    "options": {
+      "A": "many",
+      "B": "any",
+      "C": "a",
+      "D": "some"
+    },
+    "answer": "B",
+    "explanation": "Any is used in negative sentences with uncountable nouns.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d9-23-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "He ___ TV when the phone rang.",
+    "image": null,
+    "options": {
+      "A": "has watched",
+      "B": "was watching",
+      "C": "watches",
+      "D": "watched"
+    },
+    "answer": "B",
+    "explanation": "Past Continuous describes an action in progress interrupted by another.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-730-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "Scientists ___ a new species of fish that ___ only in deep ocean waters.",
+    "image": null,
+    "options": {
+      "A": "have discovered / lives",
+      "B": "have discovered / is living",
+      "C": "discover / has lived",
+      "D": "discovered / lives"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: have discovered / lives",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-733-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "Since the merger, the company ___ its workforce and ___ into new markets.",
+    "image": null,
+    "options": {
+      "A": "doubled / has expanded",
+      "B": "has doubled / was expanding",
+      "C": "doubled / expanded",
+      "D": "has doubled / has expanded"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: has doubled / has expanded",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-735-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "Technology ___ the way we communicate in recent decades; as a result, we ___ more connected than ever before.",
+    "image": null,
+    "options": {
+      "A": "has transformed / were",
+      "B": "transformed / are",
+      "C": "transforms / are",
+      "D": "has transformed / are"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: has transformed / are",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-736-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "This is the best performance I ___ ever ___. The lead actor ___ truly magnificent last night.",
+    "image": null,
+    "options": {
+      "A": "have / witnessed / is",
+      "B": "had / witnessed / was",
+      "C": "has / witnessed / is",
+      "D": "have / witnessed / was"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: have / witnessed / was",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-eng-737-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "Never before ___ a single technological innovation ___ such a profound and irreversible transformation across every stratum of human civilization.",
+    "image": null,
+    "options": {
+      "A": "have / wrought",
+      "B": "has / wrought",
+      "C": "has / brings",
+      "D": "did / brought"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: has / wrought",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-738-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "The tribunal examined the evidence and concluded that the defendant ___ in breach of international humanitarian law at the time of the attack.",
+    "image": null,
+    "options": {
+      "A": "will be",
+      "B": "has been",
+      "C": "is",
+      "D": "was"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: was",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-740-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "The ramifications of what the minister ___ set into motion are yet to be fully comprehended by those affected most.",
+    "image": null,
+    "options": {
+      "A": "does",
+      "B": "has",
+      "C": "have",
+      "D": "is"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: has",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-741-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "Scholars have published extensively on the matter, yet no consensus ___ emerged so far as to whether globalization has yielded net positive outcomes for developing nations.",
+    "image": null,
+    "options": {
+      "A": "is",
+      "B": "has",
+      "C": "had been",
+      "D": "have"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: has",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-743-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "The extent to which misinformation ___ public discourse ___ a question that democratic institutions ___ yet to adequately address.",
+    "image": null,
+    "options": {
+      "A": "corrupts / has remained / have",
+      "B": "corrupted / remains / have",
+      "C": "has corrupted / remains / have",
+      "D": "has corrupted / remained / has"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: has corrupted / remains / have",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-744-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "Rarely ___ a policy decision ___ such far-reaching consequences as the sanctions that the coalition ___ upon the regime.",
+    "image": null,
+    "options": {
+      "A": "has / carried / has imposed",
+      "B": "have / carried / have imposed",
+      "C": "has / carried / have imposed",
+      "D": "have / carried / has imposed"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: has / carried / has imposed",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-745-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "It is only now that the full magnitude of what this generation ___ to the planet ___ becoming apparent to those who ___ willfully ignored the warnings.",
+    "image": null,
+    "options": {
+      "A": "has done / is / have",
+      "B": "has done / has / have",
+      "C": "done / is / have",
+      "D": "did / is / had"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: has done / is / have",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-eng-757-s9",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Tenses (verb tenses)",
+    "question": "The researchers ___ ___ ___ on this vaccine for over a decade, and they ___ still no closer to a breakthrough.",
+    "image": null,
+    "options": {
+      "A": "have / been / working / is",
+      "B": "has / been / working / are",
+      "C": "has / been / working / is",
+      "D": "have / been / working / are"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: have / been / working / are",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-m9-1-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Milliy kitobxonlik madaniyatini shakllantirish",
+    "question": "Mutolaa motivatsiyasini oshirishning samarali yo'li qaysi?",
+    "image": null,
+    "options": {
+      "A": "O'qilgan asarni so'zma-so'z yodlatib, so'rab chiqish",
+      "B": "Mutolaa natijasini ball qo'yib baholab borish",
+      "C": "Qiziqishiga mos asarni tanlash imkonini berib, muhokama qilish",
+      "D": "Barcha o'quvchilarga bir xil asarni majburan o'qitib chiqish"
+    },
+    "answer": "C",
+    "explanation": "Tanlov erkinligi va muhokama o'qishga qiziqishni oshiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-m9-2-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Milliy kitobxonlik madaniyatini shakllantirish",
+    "question": "Asarni o'qigach, o'quvchini ijodiy faoliyatga yo'naltiruvchi topshiriq qaysi?",
+    "image": null,
+    "options": {
+      "A": "Asardagi so'zlarni alifbo tartibida yozish",
+      "B": "Muallifning tug'ilgan yilini yodlash",
+      "C": "Qahramonga xat yozish yoki voqeaning davomini o'ylab topish",
+      "D": "Asar matnini daftarga ko'chirib chiqish"
+    },
+    "answer": "C",
+    "explanation": "Ijodiy topshiriq o'quvchining tasavvuri va fikrini ochadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-m9-3-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Milliy kitobxonlik madaniyatini shakllantirish",
+    "question": "Esse nima?",
+    "image": null,
+    "options": {
+      "A": "Asardagi so'zlarning alifbo tartibidagi lug'ati",
+      "B": "Mavzuga oid sana va nomlarning qisqa ro'yxati",
+      "C": "Asardan to'liq ko'chirib olingan uzun matn",
+      "D": "Muallifning mavzu bo'yicha erkin shakldagi shaxsiy fikri"
+    },
+    "answer": "D",
+    "explanation": "Esse — erkin shakldagi, shaxsiy qarashni ifodalovchi yozma ish.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-m9-4-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Milliy kitobxonlik madaniyatini shakllantirish",
+    "question": "Kitobxonlik tanlovlariga tayyorlashda dastlab nimaga tayaniladi?",
+    "image": null,
+    "options": {
+      "A": "Tanlov nizomi va uning talablariga",
+      "B": "O'qituvchining shaxsiy xohishiga",
+      "C": "O'tgan yilgi ishtirokchilar soniga",
+      "D": "Tasodifan tanlangan mavzuga"
+    },
+    "answer": "A",
+    "explanation": "Nizom ishtirokchiga qo'yiladigan talablarni belgilaydi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-m9-5-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Milliy kitobxonlik madaniyatini shakllantirish",
+    "question": "«Jadidlar izidan» tanlovi qaysi yo'nalishga bag'ishlangan?",
+    "image": null,
+    "options": {
+      "A": "Xorijiy tillarni chuqurlashtirib o'rganishga",
+      "B": "Zamonaviy sport yutuqlarini keng o'rganishga",
+      "C": "Tabiiy fanlardan tajribalar o'tkazishga",
+      "D": "Jadid ma'rifatparvarlarining hayoti va ijodini o'rganishga"
+    },
+    "answer": "D",
+    "explanation": "Tanlov o'quvchilarni jadidlar merosi bilan tanishtiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-ona-d9-1-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Yaxshiroq» so'zidagi sifat qaysi darajada?",
+    "image": null,
+    "options": {
+      "A": "Qiyosiy daraja",
+      "B": "Orttirma daraja",
+      "C": "Ozaytirma daraja",
+      "D": "Oddiy daraja"
+    },
+    "answer": "A",
+    "explanation": "-roq qo'shimchasi qiyosiy darajani hosil qiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-2-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Yuvindi» fe'li qaysi nisbat shaklida?",
+    "image": null,
+    "options": {
+      "A": "Majhul nisbat",
+      "B": "Birgalik nisbat",
+      "C": "O'zlik nisbat",
+      "D": "Orttirma nisbat"
+    },
+    "answer": "C",
+    "explanation": "-in qo'shimchasi harakatning o'ziga qaytishini bildiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-3-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Yozdirdi» fe'li qaysi nisbatda?",
+    "image": null,
+    "options": {
+      "A": "Birgalik nisbat",
+      "B": "Majhul nisbat",
+      "C": "O'zlik nisbat",
+      "D": "Orttirma nisbat"
+    },
+    "answer": "D",
+    "explanation": "-dir qo'shimchasi harakatni boshqaga bajartirishni bildiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-4-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Kitob o'qildi» gapidagi fe'l qaysi nisbatda?",
+    "image": null,
+    "options": {
+      "A": "Majhul nisbat",
+      "B": "Orttirma nisbat",
+      "C": "Aniq nisbat",
+      "D": "O'zlik nisbat"
+    },
+    "answer": "A",
+    "explanation": "Harakat egasi noma'lum yoki ahamiyatsiz bo'lganda majhul nisbat qo'llanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-5-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Agar yomg'ir yog'sa, biz uyda qolamiz» gapi qaysi turdagi ergash gapli qo'shma gap?",
+    "image": null,
+    "options": {
+      "A": "Payt ergash gapli",
+      "B": "Maqsad ergash gapli",
+      "C": "Sabab ergash gapli",
+      "D": "Shart ergash gapli"
+    },
+    "answer": "D",
+    "explanation": "«Agar» bog'lovchisi shart ma'nosini bildiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-6-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Garchi charchagan bo'lsa-da, ishini davom ettirdi» gapida ergash gap qaysi turga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Natija ergash gap",
+      "B": "O'rin ergash gap",
+      "C": "Payt ergash gap",
+      "D": "To'siqsiz ergash gap"
+    },
+    "answer": "D",
+    "explanation": "«Garchi ... -da» to'siqsiz ma'noni bildiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-7-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sabab ergash gapni bosh gapga qaysi bog'lovchi bog'laydi?",
+    "image": null,
+    "options": {
+      "A": "Agar",
+      "B": "Chunki",
+      "C": "Garchi",
+      "D": "Toki"
+    },
+    "answer": "B",
+    "explanation": "«Chunki» sabab ma'nosini ifodalaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-8-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Shahar» so'zida nechta tovush bor?",
+    "image": null,
+    "options": {
+      "A": "6",
+      "B": "7",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "Sh-a-h-a-r: «sh» harf birikmasi bitta tovushni bildiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-9-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Maktab» so'zi qaysi javobda to'g'ri bo'g'inlarga ajratilgan?",
+    "image": null,
+    "options": {
+      "A": "ma-ktab",
+      "B": "makt-ab",
+      "C": "mak-tab",
+      "D": "m-aktab"
+    },
+    "answer": "C",
+    "explanation": "Ikki unlisi yo'q bo'lgani uchun ikki bo'g'inli: mak-tab.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-10-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi gapda tinish belgilari to'g'ri qo'yilgan?",
+    "image": null,
+    "options": {
+      "A": "Ukam, bu yerga kel.",
+      "B": "Ukam bu yerga kel,.",
+      "C": "Ukam bu, yerga kel.",
+      "D": "Ukam bu yerga, kel."
+    },
+    "answer": "A",
+    "explanation": "Undalma gapning boshida vergul bilan ajratiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-11-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Go'zal» so'ziga ma'nodosh so'z qaysi?",
+    "image": null,
+    "options": {
+      "A": "Chiroyli",
+      "B": "Sekin",
+      "C": "Katta",
+      "D": "Yomon"
+    },
+    "answer": "A",
+    "explanation": "Go'zal va chiroyli — sinonimlar.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-12-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Ko'zi to'rt bo'lmoq» iborasining ma'nosi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Ko'p narsa ko'rib yurmoq",
+      "B": "Intizorlik bilan kutmoq",
+      "C": "Darhol e'tibor bermoq",
+      "D": "Juda charchab qolmoq"
+    },
+    "answer": "B",
+    "explanation": "Ibora kutishning kuchli intizorligini bildiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-13-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Og'zi qulog'ida» iborasining ma'nosi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Juda xursand bo'lmoq",
+      "B": "Juda charchamoq",
+      "C": "Uyquga ketmoq",
+      "D": "G'azablanmoq"
+    },
+    "answer": "A",
+    "explanation": "Ibora quvonch va tabassumni ifodalaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-14-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Til» so'zining ham tana a'zosi, ham nutq vositasi ma'nosida qo'llanishi qanday hodisa?",
+    "image": null,
+    "options": {
+      "A": "Omonimiya",
+      "B": "Antonimiya",
+      "C": "Sinonimiya",
+      "D": "Ko'p ma'nolilik"
+    },
+    "answer": "D",
+    "explanation": "Bir so'zning bir necha bog'liq ma'nosi — polisemiya.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-15-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Yoz» (fasl) va «yoz» (yozmoq fe'li) so'zlari o'zaro qanday so'zlar?",
+    "image": null,
+    "options": {
+      "A": "Omonim",
+      "B": "Sinonim",
+      "C": "Antonim",
+      "D": "Paronim"
+    },
+    "answer": "A",
+    "explanation": "Shakli bir xil, ma'nosi bir-biriga bog'liq bo'lmagan so'zlar omonimdir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-16-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Oltin qo'l usta» birikmasidagi «oltin qo'l» nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Mohir, ishning ko'zini biladigan",
+      "B": "Juda baland bo'yli",
+      "C": "Qo'li sariq rangli",
+      "D": "Qimmatbaho zeb-ziynat taqqan"
+    },
+    "answer": "A",
+    "explanation": "Bu — ko'chma ma'noda ishlatilgan ibora.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-17-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi fe'l buyruq maylida?",
+    "image": null,
+    "options": {
+      "A": "Yozgan",
+      "B": "Yozmoq",
+      "C": "Yozadi",
+      "D": "Yoz"
+    },
+    "answer": "D",
+    "explanation": "Buyruq mayli harakatni bajarishga buyruqni bildiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-18-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Birinchi» so'zi qaysi son turiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Jamlovchi son",
+      "B": "Tartib son",
+      "C": "Dona son",
+      "D": "Sanoq son"
+    },
+    "answer": "B",
+    "explanation": "-inchi qo'shimchasi tartib sonni yasaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-19-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi so'z so'roq olmoshi?",
+    "image": null,
+    "options": {
+      "A": "Hamma",
+      "B": "Bu",
+      "C": "Men",
+      "D": "Kim"
+    },
+    "answer": "D",
+    "explanation": "«Kim?» shaxsga nisbatan so'roq olmoshidir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-20-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi so'z payt ravishi?",
+    "image": null,
+    "options": {
+      "A": "Shu yerda",
+      "B": "Ertaga",
+      "C": "Ko'p",
+      "D": "Tez"
+    },
+    "answer": "B",
+    "explanation": "Payt ravishi «qachon?» so'rog'iga javob beradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-21-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi so'z undov so'z hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Voy",
+      "B": "Uchun",
+      "C": "Va",
+      "D": "Bilan"
+    },
+    "answer": "A",
+    "explanation": "Undov so'z his-hayajonni bildiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-22-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi so'z ko'makchi?",
+    "image": null,
+    "options": {
+      "A": "Ammo",
+      "B": "Va",
+      "C": "Uchun",
+      "D": "Ham"
+    },
+    "answer": "C",
+    "explanation": "Ko'makchi so'zlarning kelishik qo'shimchalari ma'nosiga yordam beradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-23-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi qo'shimcha so'roq yuklamasi?",
+    "image": null,
+    "options": {
+      "A": "-mi",
+      "B": "-ni",
+      "C": "-lar",
+      "D": "-ning"
+    },
+    "answer": "A",
+    "explanation": "-mi yuklamasi gapga so'roq ma'nosini beradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-24-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Kitobni o'qidingmi?» gapi maqsadiga ko'ra qaysi turga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Buyruq gap",
+      "B": "So'roq gap",
+      "C": "Darak gap",
+      "D": "His-hayajon gap"
+    },
+    "answer": "B",
+    "explanation": "Gap javob olishga qaratilgan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-25-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bosh bo'laklardan tuzilgan gap qanday ataladi?",
+    "image": null,
+    "options": {
+      "A": "Yig'iq gap",
+      "B": "To'liqsiz gap",
+      "C": "To'liq gap",
+      "D": "Yoyiq gap"
+    },
+    "answer": "A",
+    "explanation": "Ikkinchi darajali bo'laksiz gap yig'iq gap deyiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-26-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qismlari ohang yordamida bog'lanadigan qo'shma gap qanday ataladi?",
+    "image": null,
+    "options": {
+      "A": "Ergash gapli qo'shma gap",
+      "B": "Bog'lovchisiz qo'shma gap",
+      "C": "Sodda yig'iq gap",
+      "D": "Bog'langan qo'shma gap"
+    },
+    "answer": "B",
+    "explanation": "Bunday gaplarda qismlar bog'lovchisiz, ohang va ma'no orqali bog'lanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-27-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Mehrobdan chayon» romani qaysi davlat davri voqealari haqida?",
+    "image": null,
+    "options": {
+      "A": "Xiva xonligi",
+      "B": "Qo'qon xonligi",
+      "C": "Temuriylar davlati",
+      "D": "Buxoro amirligi"
+    },
+    "answer": "B",
+    "explanation": "Roman Xudoyorxon davridagi Qo'qon xonligi hayotini aks ettiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-28-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbek adabiy tilining asoschisi hisoblangan ulug' shoir kim?",
+    "image": null,
+    "options": {
+      "A": "Zahiriddin Bobur",
+      "B": "Alisher Navoiy",
+      "C": "Furqat",
+      "D": "Muqimiy"
+    },
+    "answer": "B",
+    "explanation": "Navoiy turkiy tilni badiiy asarlarda yuksak darajaga ko'targan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-29-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Kecha va kunduz» romanining muallifi kim?",
+    "image": null,
+    "options": {
+      "A": "Cho'lpon",
+      "B": "Oybek",
+      "C": "Abdulla Qahhor",
+      "D": "G'afur G'ulom"
+    },
+    "answer": "A",
+    "explanation": "Roman Cho'lponning mashhur asaridir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-30-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston Respublikasi Davlat madhiyasining so'zlari muallifi kim?",
+    "image": null,
+    "options": {
+      "A": "Muhammad Yusuf",
+      "B": "Hamid Olimjon",
+      "C": "Abdulla Oripov",
+      "D": "Erkin Vohidov"
+    },
+    "answer": "C",
+    "explanation": "Madhiya matni Abdulla Oripov qalamiga mansub.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-31-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "She'rda qofiyadan keyin takrorlanuvchi so'z yoki birikma nima deyiladi?",
+    "image": null,
+    "options": {
+      "A": "Radif",
+      "B": "Vazn",
+      "C": "Misra",
+      "D": "Band"
+    },
+    "answer": "A",
+    "explanation": "Radif qofiyadan keyin kelib, takrorlanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-32-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Kitobning» so'zi qaysi kelishikda?",
+    "image": null,
+    "options": {
+      "A": "Tushum kelishigi",
+      "B": "O'rin-payt kelishigi",
+      "C": "Qaratqich kelishigi",
+      "D": "Jo'nalish kelishigi"
+    },
+    "answer": "C",
+    "explanation": "-ning qo'shimchasi qaratqich kelishigi shaklini yasaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-33-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Kitobimiz» so'zidagi egalik qo'shimchasi qaysi shaxs va sonni bildiradi?",
+    "image": null,
+    "options": {
+      "A": "I shaxs, ko'plik",
+      "B": "III shaxs, birlik",
+      "C": "II shaxs, ko'plik",
+      "D": "I shaxs, birlik"
+    },
+    "answer": "A",
+    "explanation": "-imiz qo'shimchasi «bizning» ma'nosini beradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-34-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi so'z so'z yasovchi qo'shimcha bilan yasalgan?",
+    "image": null,
+    "options": {
+      "A": "Bordim",
+      "B": "Kitoblar",
+      "C": "Ishchi",
+      "D": "Uyga"
+    },
+    "answer": "C",
+    "explanation": "-chi qo'shimchasi yangi ma'noli so'z yasaydi, qolganlari shakl yasovchi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d9-35-s9",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Orfoepiya nimani o'rgatadi?",
+    "image": null,
+    "options": {
+      "A": "So'z ma'nolarini",
+      "B": "Gap bo'laklari tartibini",
+      "C": "So'zlarning to'g'ri yozilish qoidalarini",
+      "D": "So'zlarning to'g'ri talaffuz me'yorlarini"
+    },
+    "answer": "D",
+    "explanation": "Orfoepiya adabiy talaffuz qoidalarini belgilaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-m9-1-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Tadqiqotchilik ko'nikmalari va STEAM yondashuvi",
+    "question": "Tadqiqot savolining vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Tajriba natijasini oldindan e'lon qilish",
+      "B": "Tajribani o'tkazishdan voz kechish",
+      "C": "Nimani o'rganish kerakligini belgilash",
+      "D": "Yig'ilgan ma'lumotlarni yashirib qo'yish"
+    },
+    "answer": "C",
+    "explanation": "Savol tadqiqot yo'nalishini belgilaydi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bosh-m9-2-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Tadqiqotchilik ko'nikmalari va STEAM yondashuvi",
+    "question": "Gipoteza nima?",
+    "image": null,
+    "options": {
+      "A": "Tajribada tekshiriladigan ilmiy taxmin",
+      "B": "Asossiz, tasodifan aytilgan fikr",
+      "C": "Tajriba natijalari yozilgan jadval",
+      "D": "Isbotlangan va yakuniy ilmiy xulosa"
+    },
+    "answer": "A",
+    "explanation": "Gipoteza tekshirilishi mumkin bo'lgan taxmindir.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bosh-m9-3-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Tadqiqotchilik ko'nikmalari va STEAM yondashuvi",
+    "question": "Tajribada o'zgaruvchilarni nazorat qilish nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Bitta omilni o'zgartirib, qolganlarini bir xil saqlash",
+      "B": "Barcha omillarni bir vaqtda o'zgartirib ko'rish",
+      "C": "Tajribani hech qachon qayta o'tkazmaslik",
+      "D": "Natijani o'zgartirib, boshqacha yozib qo'yish"
+    },
+    "answer": "A",
+    "explanation": "Shunda ta'sirni aniq baholash mumkin bo'ladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bosh-m9-4-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Tadqiqotchilik ko'nikmalari va STEAM yondashuvi",
+    "question": "Tadqiqot natijalarini tahlil qilishda xatolarni aniqlash nima uchun kerak?",
+    "image": null,
+    "options": {
+      "A": "Tajribani o'rtasida to'xtatib qo'yish uchun",
+      "B": "Xulosa ishonchliligini oshirish va tajribani yaxshilash uchun",
+      "C": "Barcha natijalarni bekor qilib tashlash uchun",
+      "D": "O'quvchini baholashdan butunlay qochish uchun"
+    },
+    "answer": "B",
+    "explanation": "Xatolarni topish natijani aniqroq qiladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bosh-m9-5-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Tadqiqotchilik ko'nikmalari va STEAM yondashuvi",
+    "question": "STEAM yondashuvi nimani birlashtiradi?",
+    "image": null,
+    "options": {
+      "A": "Tarix, adabiyot, huquq va iqtisodni",
+      "B": "Fizika, kimyo, biologiya va geografiyani",
+      "C": "Fan, texnologiya, muhandislik, san'at va matematikani",
+      "D": "Musiqa, jismoniy tarbiya va tasviriy san'atni"
+    },
+    "answer": "C",
+    "explanation": "STEAM fanlararo integratsiyaga asoslanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-bosh-d9-1-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "7 × 8 ifodaning qiymati nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "56",
+      "B": "63",
+      "C": "54",
+      "D": "49"
+    },
+    "answer": "A",
+    "explanation": "7 × 8 = 56.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-2-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "144 ni 12 ga bo'lsak, nechchi chiqadi?",
+    "image": null,
+    "options": {
+      "A": "14",
+      "B": "11",
+      "C": "16",
+      "D": "12"
+    },
+    "answer": "D",
+    "explanation": "12 × 12 = 144.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-3-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "1 km necha metrga teng?",
+    "image": null,
+    "options": {
+      "A": "100 m",
+      "B": "10 m",
+      "C": "1000 m",
+      "D": "10 000 m"
+    },
+    "answer": "C",
+    "explanation": "1 km = 1000 m.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-4-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tomoni 6 sm bo'lgan kvadratning perimetri necha sm?",
+    "image": null,
+    "options": {
+      "A": "36",
+      "B": "24",
+      "C": "18",
+      "D": "12"
+    },
+    "answer": "B",
+    "explanation": "P = 4 · 6 = 24 sm.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-5-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "3 soat 20 daqiqa necha daqiqa bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "320",
+      "B": "200",
+      "C": "180",
+      "D": "80"
+    },
+    "answer": "B",
+    "explanation": "3 · 60 + 20 = 200 daqiqa.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-6-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Eng katta uch xonali son qaysi?",
+    "image": null,
+    "options": {
+      "A": "1000",
+      "B": "990",
+      "C": "999",
+      "D": "909"
+    },
+    "answer": "C",
+    "explanation": "Uch xonali sonlarning eng kattasi 999.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-7-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Eni 4 sm, bo'yi 7 sm bo'lgan to'g'ri to'rtburchakning yuzi necha sm²?",
+    "image": null,
+    "options": {
+      "A": "28",
+      "B": "14",
+      "C": "22",
+      "D": "11"
+    },
+    "answer": "A",
+    "explanation": "S = 4 · 7 = 28 sm².",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-8-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "12 ning to'rtdan bir qismi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "8",
+      "C": "6",
+      "D": "3"
+    },
+    "answer": "D",
+    "explanation": "12 : 4 = 3.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-9-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "XII Rim raqami qaysi sonni bildiradi?",
+    "image": null,
+    "options": {
+      "A": "15",
+      "B": "7",
+      "C": "11",
+      "D": "12"
+    },
+    "answer": "D",
+    "explanation": "X = 10, II = 2, ya'ni 12.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-10-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "1 so'm necha tiyinga teng?",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "1000",
+      "C": "50",
+      "D": "100"
+    },
+    "answer": "D",
+    "explanation": "1 so'm = 100 tiyin.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-11-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "99 dan keyingi natural son qaysi?",
+    "image": null,
+    "options": {
+      "A": "990",
+      "B": "101",
+      "C": "100",
+      "D": "98"
+    },
+    "answer": "C",
+    "explanation": "99 + 1 = 100.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-12-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ot qaysi so'roqlarga javob beradi?",
+    "image": null,
+    "options": {
+      "A": "Qanday? Qaysi?",
+      "B": "Necha? Nechta?",
+      "C": "Kim? Nima?",
+      "D": "Nima qildi?"
+    },
+    "answer": "C",
+    "explanation": "Ot narsa va shaxs nomini bildiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-13-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi so'z ot turkumiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Daftar",
+      "B": "Yugurdi",
+      "C": "Chiroyli",
+      "D": "Tez"
+    },
+    "answer": "A",
+    "explanation": "«Daftar» — narsa nomi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-14-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Quyosh» so'zida nechta bo'g'in bor?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "4",
+      "C": "3",
+      "D": "2"
+    },
+    "answer": "D",
+    "explanation": "Qu-yosh — ikki bo'g'in.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-15-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Suv qancha haroratda qaynaydi (normal bosimda)?",
+    "image": null,
+    "options": {
+      "A": "100 °C",
+      "B": "0 °C",
+      "C": "50 °C",
+      "D": "37 °C"
+    },
+    "answer": "A",
+    "explanation": "Suv 100 °C da qaynaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-16-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'simlik yorug'likda qaysi gazni chiqaradi?",
+    "image": null,
+    "options": {
+      "A": "Vodorod",
+      "B": "Kislorod",
+      "C": "Azot",
+      "D": "Karbonat angidrid"
+    },
+    "answer": "B",
+    "explanation": "Fotosintezda o'simlik kislorod chiqaradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-17-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yoz fasli qaysi oylardan iborat?",
+    "image": null,
+    "options": {
+      "A": "Mart, aprel, may",
+      "B": "Iyun, iyul, avgust",
+      "C": "Sentyabr, oktyabr, noyabr",
+      "D": "Dekabr, yanvar, fevral"
+    },
+    "answer": "B",
+    "explanation": "Yoz — iyun, iyul va avgust oylari.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-18-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagilardan qaysi biri sutemizuvchi?",
+    "image": null,
+    "options": {
+      "A": "Qurbaqa",
+      "B": "Kit",
+      "C": "Burgut",
+      "D": "Baliq"
+    },
+    "answer": "B",
+    "explanation": "Kit bolasini sut bilan boqadi, shuning uchun sutemizuvchilarga kiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-19-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagi hayvonlardan qaysi biri yirtqich?",
+    "image": null,
+    "options": {
+      "A": "Sigir",
+      "B": "Qo'y",
+      "C": "Echki",
+      "D": "Bo'ri"
+    },
+    "answer": "D",
+    "explanation": "Bo'ri boshqa hayvonlar bilan oziqlanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d9-20-s9",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Uchburchakning nechta tomoni bor?",
+    "image": null,
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": "B",
+    "explanation": "Uchburchak uch tomonli shakldir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-m9-1-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Bloom taksonomiyasida kognitiv darajalar oddiydan murakkabga qanday joylashadi?",
+    "image": null,
+    "options": {
+      "A": "Eslab qolish, tushunish, qo'llash, tahlil qilish, baholash, yaratish",
+      "B": "Qo'llash, eslab qolish, tahlil qilish, tushunish, yaratish, baholash",
+      "C": "Yaratish, baholash, tahlil qilish, qo'llash, tushunish, eslab qolish",
+      "D": "Tushunish, eslab qolish, baholash, qo'llash, tahlil qilish, yaratish"
+    },
+    "answer": "A",
+    "explanation": "Taksonomiya eslab qolishdan boshlanib, yaratish bilan yakunlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tarb-m9-2-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Dars rejalashtirishda qaysi to'rt element o'zaro uyg'un bo'lishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Darslik hajmi, uyga vazifa, daftar tekshiruvi va jurnal",
+      "B": "Ta'lim maqsadi, o'quv mazmuni, bilish faoliyati va baholash",
+      "C": "O'qituvchi tajribasi, sinf tarkibi, dars soati va o'quv yili",
+      "D": "Dars vaqti, sinf xonasi, o'quv jadvali va yo'qlama"
+    },
+    "answer": "B",
+    "explanation": "Maqsad, mazmun, faoliyat va baholash konstruktiv uyg'unlikda bo'ladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tarb-m9-3-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Quyidagilardan qaysi biri Bloom bo'yicha «tahlil qilish» darajasiga mos topshiriq?",
+    "image": null,
+    "options": {
+      "A": "Berilgan ta'rifni yoddan aytib berib o'tish",
+      "B": "Mavzu bo'yicha yangi loyiha ishlab chiqish",
+      "C": "O'rganilgan qoidani yangi mashqda qo'llab ko'rish",
+      "D": "Ikki manbani taqqoslab, farqli jihatlarini aniqlash"
+    },
+    "answer": "D",
+    "explanation": "Taqqoslash va farqlash tahlil darajasini bildiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tarb-m9-4-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "«Yaratish» darajasidagi topshiriq qaysi?",
+    "image": null,
+    "options": {
+      "A": "Berilgan ta'rifni eslab aytib berish",
+      "B": "Mavzu bo'yicha o'z loyihasini ishlab chiqish",
+      "C": "Ikki fikrni o'zaro solishtirib chiqish",
+      "D": "Misolni tayyor qoida bo'yicha yechish"
+    },
+    "answer": "B",
+    "explanation": "Yangi g'oya yoki mahsulot ishlab chiqish eng yuqori darajadir.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tarb-m9-5-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Formativ va summativ baholash o'rtasidagi asosiy farq nimada?",
+    "image": null,
+    "options": {
+      "A": "Formativ va summativ baholash o'zaro hech qanday farq qilmaydi",
+      "B": "Formativ baholash o'rganish jarayonida fikr-mulohaza beradi, summativ esa yakuniy natijani aniqlaydi",
+      "C": "Formativ baholash bo'lim oxirida o'tkaziladi, summativ esa dars davomida beriladi",
+      "D": "Formativ baholash ball qo'yib boradi, summativ esa fikr-mulohaza beradi"
+    },
+    "answer": "B",
+    "explanation": "Formativ baholash rivojlantiradi, summativ baholash yakunni qayd etadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tarb-d9-1-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekistonda Mustaqillik kuni qachon nishonlanadi?",
+    "image": null,
+    "options": {
+      "A": "9-may",
+      "B": "8-dekabr",
+      "C": "1-sentabr",
+      "D": "21-mart"
+    },
+    "answer": "C",
+    "explanation": "1991-yil 31-avgustda e'lon qilingan, bayram 1-sentabrda nishonlanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-2-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Konstitutsiya kuni qaysi sanada nishonlanadi?",
+    "image": null,
+    "options": {
+      "A": "14-yanvar",
+      "B": "8-dekabr",
+      "C": "1-oktyabr",
+      "D": "1-sentabr"
+    },
+    "answer": "B",
+    "explanation": "1992-yil 8-dekabrda Konstitutsiya qabul qilingan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-3-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Navro'z bayrami qaysi sanada nishonlanadi?",
+    "image": null,
+    "options": {
+      "A": "21-mart",
+      "B": "9-may",
+      "C": "1-iyun",
+      "D": "1-yanvar"
+    },
+    "answer": "A",
+    "explanation": "Navro'z — bahor va yangilanish bayrami.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-4-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'qituvchi va murabbiylar kuni qachon nishonlanadi?",
+    "image": null,
+    "options": {
+      "A": "1-sentabr",
+      "B": "8-dekabr",
+      "C": "1-oktyabr",
+      "D": "14-yanvar"
+    },
+    "answer": "C",
+    "explanation": "Bu kun ustozlarni hurmat qilish bayramidir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-5-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Vatan himoyachilari kuni qachon nishonlanadi?",
+    "image": null,
+    "options": {
+      "A": "1-iyun",
+      "B": "14-yanvar",
+      "C": "21-mart",
+      "D": "9-may"
+    },
+    "answer": "B",
+    "explanation": "14-yanvar — Vatan himoyachilari kuni.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-6-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xotira va qadrlash kuni qachon nishonlanadi?",
+    "image": null,
+    "options": {
+      "A": "1-sentabr",
+      "B": "9-may",
+      "C": "14-yanvar",
+      "D": "8-dekabr"
+    },
+    "answer": "B",
+    "explanation": "Bu kun urush qurbonlari xotirasiga bag'ishlanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-7-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tarbiya jarayonining asosiy maqsadi nima?",
+    "image": null,
+    "options": {
+      "A": "Har tomonlama barkamol shaxsni shakllantirish",
+      "B": "Jismoniy tayyorgarlikni imtihon darajasiga yetkazish",
+      "C": "O'quvchilarni imtihonga tayyorlab, ballni oshirish",
+      "D": "Bilim miqdorini ko'paytirib, nazoratni kuchaytirish"
+    },
+    "answer": "A",
+    "explanation": "Tarbiya axloqiy, intellektual va jismoniy rivojlanishni o'z ichiga oladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-8-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sinf rahbarining eng muhim vazifasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Barcha fanlardan o'quvchilarga dars o'tish",
+      "B": "Sinf jurnalini yuritib, hisobotlarni topshirish",
+      "C": "O'quvchilar shaxsini o'rganib, ularni tarbiyalash",
+      "D": "Uy vazifalarini kunlik tekshirib borish"
+    },
+    "answer": "C",
+    "explanation": "Sinf rahbari sinf jamoasi va har bir o'quvchi bilan ishlaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-9-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Vatanparvarlik tuyg'usini shakllantirishda qaysi usul samarali?",
+    "image": null,
+    "options": {
+      "A": "Hech qanday tadbir o'tkazmay kuzatib borish",
+      "B": "Uzun ma'ruzalarni majburan tinglatish",
+      "C": "Tarixiy meros va qahramonlar bilan tanishtirish",
+      "D": "O'quvchilarni qattiq jazolab tartibga solish"
+    },
+    "answer": "C",
+    "explanation": "Tarixiy xotira Vatanga muhabbatni mustahkamlaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-10-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Oilaning tarbiyadagi roli nimadan iborat?",
+    "image": null,
+    "options": {
+      "A": "Bolani maktabga olib borib, topshirib qaytish",
+      "B": "Tarbiya jarayoniga umuman aralashmaslik",
+      "C": "Bolada dastlabki axloqiy qadriyatlarni shakllantirish",
+      "D": "Bolaning moddiy ehtiyojlarini qondirish bilan cheklanish"
+    },
+    "answer": "C",
+    "explanation": "Oila — tarbiyaning birinchi muhiti.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-11-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ekologik tarbiyaning mazmuni nima?",
+    "image": null,
+    "options": {
+      "A": "Tabiat resurslaridan cheksiz miqdorda foydalanish odati",
+      "B": "Tabiatni asrash va undan oqilona foydalanish madaniyati",
+      "C": "Uy hayvonlarini boqish ko'nikmasini shakllantirish",
+      "D": "Atrof-muhit holatiga e'tibor bermaslik ko'nikmasi"
+    },
+    "answer": "B",
+    "explanation": "Ekologik madaniyat atrof-muhitni saqlashga undaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-12-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sog'lom turmush tarziga nima kiradi?",
+    "image": null,
+    "options": {
+      "A": "Tunda uxlamasdan, kunduzi uzoq vaqt dam olish",
+      "B": "To'g'ri ovqatlanish, harakat va yomon odatlardan voz kechish",
+      "C": "Kunning ko'p qismini kompyuter oldida o'tkazish",
+      "D": "Shirinlik va gazlangan ichimliklarni ko'p iste'mol qilish"
+    },
+    "answer": "B",
+    "explanation": "Sog'lom turmush tarzi salomatlikni saqlaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-13-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Internetda shaxsiy ma'lumotlarni himoya qilishning to'g'ri usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Kuchli parol qo'yish va uni begonalarga bermaslik",
+      "B": "Parolni do'stlarga aytish",
+      "C": "Bir xil oddiy parolni hamma joyda ishlatish",
+      "D": "Barcha ma'lumotni ijtimoiy tarmoqqa joylash"
+    },
+    "answer": "A",
+    "explanation": "Kuchli parol akkauntni himoya qiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-14-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bolalar huquqlari to'g'risidagi qonunga ko'ra bola kim hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "14 yoshga to'lmagan shaxs",
+      "B": "16 yoshga to'lmagan shaxs",
+      "C": "18 yoshga to'lmagan shaxs",
+      "D": "21 yoshga to'lmagan shaxs"
+    },
+    "answer": "C",
+    "explanation": "Bola — 18 yoshga to'lmagan shaxs.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-15-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bag'rikenglik nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Kelishmovchilikda o'z fikrini kuch bilan o'tkazish",
+      "B": "Boshqalarning fikri, madaniyati va e'tiqodiga hurmat",
+      "C": "Boshqa fikrdagilarni e'tiborsiz qoldirish",
+      "D": "O'z fikrini yagona to'g'ri deb hisoblash"
+    },
+    "answer": "B",
+    "explanation": "Bag'rikenglik tinch hamjihatlikning asosidir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-16-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ustozga hurmat qaysi xatti-harakatda ko'rinadi?",
+    "image": null,
+    "options": {
+      "A": "Darsga kechikib kelish",
+      "B": "Gapini bo'lib, o'z fikrini o'tkazish",
+      "C": "Topshiriqlarni e'tiborsiz qoldirish",
+      "D": "Salom berib, tinglab, ko'rsatmalariga amal qilish"
+    },
+    "answer": "D",
+    "explanation": "Hurmat odob-axloqning asosiy ko'rinishidir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-17-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Zo'ravonlik (bulling)ga qarshi kurashishda o'quvchi nima qilishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Voqea haqida ustoz yoki ota-onaga xabar berish",
+      "B": "O'zi ham zo'ravonlik qilish",
+      "C": "Hech kimga aytmaslik",
+      "D": "Zo'ravonga jim bo'lish"
+    },
+    "answer": "A",
+    "explanation": "Xabar berish zo'ravonlikni to'xtatishga yordam beradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-18-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jamoada ishlashning asosiy qoidasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Barcha qarorlarni rahbarning yakka o'zi qabul qilishi",
+      "B": "Har bir a'zoning fikrini tinglash va hurmat qilish",
+      "C": "Mas'uliyatni o'zgalar zimmasiga yuklab qo'yish",
+      "D": "Fikri farq qilgan a'zolarni jamoadan chetlatish"
+    },
+    "answer": "B",
+    "explanation": "Hamkorlik o'zaro hurmatga asoslanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-19-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Axloqiy tarbiyada namuna ko'rsatishning ahamiyati nima?",
+    "image": null,
+    "options": {
+      "A": "Bolalar so'zni tinglab, harakatga e'tibor bermaydi",
+      "B": "Bolalar kattalarning xatti-harakatidan o'rnak oladi",
+      "C": "Namunaning tarbiyaga hech qanday ta'siri yo'q",
+      "D": "Namuna maktab doirasidagina kerak bo'ladi"
+    },
+    "answer": "B",
+    "explanation": "Shaxsiy o'rnak eng kuchli tarbiya vositalaridan biri.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d9-20-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi qadriyat milliy qadriyatlarga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Befarqlik",
+      "B": "Beparvolik",
+      "C": "Dangasalik",
+      "D": "Mehmondo'stlik"
+    },
+    "answer": "D",
+    "explanation": "Mehmondo'stlik o'zbek xalqining azaliy xususiyati.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-m9-1-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Texnologiya darslarida zamonaviy yondashuvlar",
+    "question": "RPDO qisqartmasi nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Read–Print–Draw–Obey: o'qish, bosish, chizish, bo'ysunish",
+      "B": "Reflect–Plan–Do–Observe: fikrlash, rejalashtirish, bajarish, kuzatish",
+      "C": "Rest–Prepare–Deliver–Open: dam olish, tayyorlash, yetkazish, ochish",
+      "D": "Rule–Pay–Divide–Order: qoida, to'lov, bo'lish, buyurtma"
+    },
+    "answer": "B",
+    "explanation": "RPDO amaliy mashg'ulotni tahlil asosida tashkil etadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tex-m9-2-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Texnologiya darslarida zamonaviy yondashuvlar",
+    "question": "Design Thinking yondashuvining bosqichlari qaysi?",
+    "image": null,
+    "options": {
+      "A": "Yodlash, takrorlash, nazorat qilish, baholash",
+      "B": "Muammoni aniqlash, g'oya ishlab chiqish, prototip yaratish, sinash",
+      "C": "Ma'ruza eshitish, yozish, topshirish, yopish",
+      "D": "Tanlash, sotib olish, yig'ish, sotish"
+    },
+    "answer": "B",
+    "explanation": "Dizayn fikrlash prototip yaratish va sinashga asoslanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tex-m9-3-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Texnologiya darslarida zamonaviy yondashuvlar",
+    "question": "Prototip nima?",
+    "image": null,
+    "options": {
+      "A": "Mahsulot nomi va uning qisqa tavsifi",
+      "B": "Mahsulotning sinov uchun dastlabki namunasi",
+      "C": "Tayyor mahsulotning bozorga chiqarilgan varianti",
+      "D": "Mahsulotlar narxining umumiy ro'yxati"
+    },
+    "answer": "B",
+    "explanation": "Prototip g'oyani sinab ko'rish va takomillashtirish imkonini beradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tex-m9-4-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Texnologiya darslarida zamonaviy yondashuvlar",
+    "question": "Project-Based Learning da o'quvchi nimani bajaradi?",
+    "image": null,
+    "options": {
+      "A": "Test savollariga javob berib chiqadi",
+      "B": "Mustaqil yoki jamoada loyiha yaratib, uni taqdim etadi",
+      "C": "Tayyor matnni yodlab olib, takrorlab aytadi",
+      "D": "O'qituvchi ko'rsatmasini kuzatib o'tiradi"
+    },
+    "answer": "B",
+    "explanation": "Loyihaviy ta'lim amaliy mahsulot yaratishga yo'naltiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tex-m9-5-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Texnologiya darslarida zamonaviy yondashuvlar",
+    "question": "Amaliy mashg'ulot natijasini tahlil qilishning maqsadi nima?",
+    "image": null,
+    "options": {
+      "A": "Kamchiliklarni aniqlab, keyingi bajarishni yaxshilash",
+      "B": "Mashg'ulotni boshqa takrorlamaslikka qaror qilish",
+      "C": "O'quvchilarni bir-biriga qarama-qarshi qo'yish",
+      "D": "Natijani boshqalardan yashirib qo'yish"
+    },
+    "answer": "A",
+    "explanation": "Tahlil takomillashtirishga xizmat qiladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tex-d9-1-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mehnat xavfsizligi qoidasiga ko'ra, arralash ishlarida qaysi vosita ishlatiladi?",
+    "image": null,
+    "options": {
+      "A": "Yengil kiyim",
+      "B": "Himoya ko'zoynagi",
+      "C": "Qo'lqopsiz ishlash",
+      "D": "Musiqa tinglagich"
+    },
+    "answer": "B",
+    "explanation": "Ko'zni qipiqdan himoya qilish uchun ko'zoynak taqiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-2-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Detalning uzunligini aniq o'lchash uchun qaysi asbob ishlatiladi?",
+    "image": null,
+    "options": {
+      "A": "Randa",
+      "B": "Qaychi",
+      "C": "Bolg'a",
+      "D": "Shtangensirkul"
+    },
+    "answer": "D",
+    "explanation": "Shtangensirkul millimetrning o'ndan bir ulushigacha aniqlik beradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-3-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yog'ochni tekislash uchun qaysi asbob qo'llaniladi?",
+    "image": null,
+    "options": {
+      "A": "Tesha",
+      "B": "Bolg'a",
+      "C": "Ombur",
+      "D": "Randa"
+    },
+    "answer": "D",
+    "explanation": "Randa yog'och sirtini silliqlaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-4-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Elektr zanjirining asosiy qismlari qaysilar?",
+    "image": null,
+    "options": {
+      "A": "Tok manbai, iste'molchi, o'tkazgich va kalit",
+      "B": "Lampochka va uning ichidagi spirali",
+      "C": "Sim va uning izolyatsion qoplamasi",
+      "D": "Batareya va uning qutblari to'plami"
+    },
+    "answer": "A",
+    "explanation": "Zanjir yopiq bo'lgandagina tok o'tadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-5-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Matoni ikki qism qilib tikishda qaysi chok bo'ylab tikiladi?",
+    "image": null,
+    "options": {
+      "A": "Matoning chetidan uzoq joydan",
+      "B": "Chiziqsiz holda",
+      "C": "Tasodifiy joydan",
+      "D": "Tikish chizig'i bo'ylab"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri chok chizig'i chiroyli va mustahkam bo'ladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-6-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Pazandalikda mahsulotni uzoq vaqt saqlash usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Issiq joyda saqlash",
+      "B": "Muzlatish",
+      "C": "Ochiq havoda qoldirish",
+      "D": "Namlikda qoldirish"
+    },
+    "answer": "B",
+    "explanation": "Past harorat mikroblar ko'payishini sekinlashtiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-7-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagi materiallardan qaysi biri o'zidan tokni yaxshi o'tkazadi?",
+    "image": null,
+    "options": {
+      "A": "Shisha",
+      "B": "Rezina",
+      "C": "Mis",
+      "D": "Plastmassa"
+    },
+    "answer": "C",
+    "explanation": "Metallar yaxshi elektr o'tkazgichdir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-8-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Dizayn fikrlash (Design Thinking) bosqichlaridan qaysi biri «prototip»dan keyin keladi?",
+    "image": null,
+    "options": {
+      "A": "Muammoni aniqlash",
+      "B": "Sinash",
+      "C": "Empatiya",
+      "D": "G'oya yaratish"
+    },
+    "answer": "B",
+    "explanation": "Prototip sinab ko'riladi va takomillashtiriladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-9-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Loyiha ishini boshlashda birinchi navbatda nima aniqlanadi?",
+    "image": null,
+    "options": {
+      "A": "Tayyor mahsulot narxi",
+      "B": "Muammo va maqsad",
+      "C": "Reklama matni",
+      "D": "Mahsulotning rangi"
+    },
+    "answer": "B",
+    "explanation": "Loyiha aniq maqsad va muammodan boshlanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-10-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi asbob matoni kesish uchun mo'ljallangan?",
+    "image": null,
+    "options": {
+      "A": "Dazmol",
+      "B": "Angishvona",
+      "C": "Ignador",
+      "D": "Qaychi"
+    },
+    "answer": "D",
+    "explanation": "Mato kesishga maxsus qaychi ishlatiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-11-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ish joyidagi tartibning asosiy talabi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Hamma narsani stol ustiga yig'ish",
+      "B": "Ish joyini tozalamaslik",
+      "C": "Asboblarni o'z joyiga qo'yish va toza saqlash",
+      "D": "Asboblarni tartibsiz tashlash"
+    },
+    "answer": "C",
+    "explanation": "Tartib baxtsiz hodisalar oldini oladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-12-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qo'l bilan tikishda ignaga ip o'tkazilgandan keyin ipning uchiga nima qilinadi?",
+    "image": null,
+    "options": {
+      "A": "Tugun bog'lanadi",
+      "B": "Qaychi bilan kesiladi",
+      "C": "Hech narsa qilinmaydi",
+      "D": "Ip ikkiga bo'linadi"
+    },
+    "answer": "A",
+    "explanation": "Tugun ipning mato orqali tortilib ketishini oldini oladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-13-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "1 kg muzqaymoqni tayyorlashda taxminan 3 stakan sut kerak bo'lsa, 2 kg uchun nechta stakan kerak?",
+    "image": null,
+    "options": {
+      "A": "9",
+      "B": "3",
+      "C": "5",
+      "D": "6"
+    },
+    "answer": "D",
+    "explanation": "Miqdor ikki barobar ko'payadi: 3 · 2 = 6.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-14-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagilardan qaysi biri qayta ishlanadigan material hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Chiqindi qoldiqlari",
+      "B": "Qog'oz",
+      "C": "Yonib ketgan ko'mir",
+      "D": "Singan shisha parchasi"
+    },
+    "answer": "B",
+    "explanation": "Qog'oz qayta ishlanib, yangi qog'oz olish mumkin.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-15-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sovun va suv bilan qo'l yuvishdan maqsad nima?",
+    "image": null,
+    "options": {
+      "A": "Mikroblardan tozalanish",
+      "B": "Terini qizartirish",
+      "C": "Qo'lni quritish",
+      "D": "Hech qanday maqsad yo'q"
+    },
+    "answer": "A",
+    "explanation": "Gigiena kasalliklarning oldini oladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-16-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Chizmada ko'rinadigan kontur chiziqlar qanday chiziladi?",
+    "image": null,
+    "options": {
+      "A": "Yo'g'on yaxlit chiziq bilan",
+      "B": "Ingichka nuqtali chiziq bilan",
+      "C": "To'lqinsimon chiziq bilan",
+      "D": "Shtrix chiziq bilan"
+    },
+    "answer": "A",
+    "explanation": "Ko'rinadigan kontur asosiy yo'g'on yaxlit chiziq bilan chiziladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-17-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mahsulot tannarxi nimadan tashkil topadi?",
+    "image": null,
+    "options": {
+      "A": "Davlatga to'langan soliq to'lovlaridan",
+      "B": "Mahsulot reklamasiga ketgan xarajatdan",
+      "C": "Mahsulotning bozordagi sotilish bahosidan",
+      "D": "Material va mehnat xarajatlaridan"
+    },
+    "answer": "D",
+    "explanation": "Tannarx ishlab chiqarishga ketgan jami xarajatlardir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-18-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yangi mahsulotni yaratishdan avval bozorni o'rganish nima uchun kerak?",
+    "image": null,
+    "options": {
+      "A": "Mahsulot tannarxini oshirish uchun",
+      "B": "Mahsulotni sinamaslik uchun",
+      "C": "Raqobatchilardan qochish uchun",
+      "D": "Xaridorlar ehtiyojini aniqlash uchun"
+    },
+    "answer": "D",
+    "explanation": "Bozor tadqiqoti mahsulot muvaffaqiyatini oshiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-19-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagilardan qaysi biri ishlab chiqarishda xavfsizlik qoidasiga zid?",
+    "image": null,
+    "options": {
+      "A": "Asbobni ishlatishdan oldin tekshirish",
+      "B": "Ish joyini toza saqlash",
+      "C": "Himoya vositalaridan foydalanish",
+      "D": "Aylanayotgan qismga qo'l tekkizish"
+    },
+    "answer": "D",
+    "explanation": "Aylanuvchi qismlar jarohat yetkazishi mumkin.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d9-20-s9",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "RPDO yondashuvidagi «Observe» bosqichi nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Natijani kuzatish va tahlil qilish",
+      "B": "Ishni rejalashtirish",
+      "C": "O'zgarishlarni o'ylash",
+      "D": "Ishni bajarish"
+    },
+    "answer": "A",
+    "explanation": "Observe — kuzatish va natijani baholash.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-m9-1-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Perspektiv tafakkur va fazoviy tasavvur",
+    "question": "Perspektivada ufq chizig'i nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Qog'ozning o'rta chizig'ini",
+      "B": "Rasmning pastki chegarasini",
+      "C": "Kuzatuvchi ko'zi balandligidagi chiziqni",
+      "D": "Eng yaqin predmetning chetini"
+    },
+    "answer": "C",
+    "explanation": "Ufq chizig'i kuzatuvchi ko'zi balandligiga to'g'ri keladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tas-m9-2-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Perspektiv tafakkur va fazoviy tasavvur",
+    "question": "Yo'qolish nuqtasi nima?",
+    "image": null,
+    "options": {
+      "A": "Rasmdagi eng yorug' va ravshan nuqta",
+      "B": "Parallel chiziqlar birlashib ko'ringan nuqta",
+      "C": "Predmetning kuzatuvchiga eng yaqin burchagi",
+      "D": "Qog'ozning aniq markaziy nuqtasi"
+    },
+    "answer": "B",
+    "explanation": "Parallel chiziqlar uzoqlashgan sari bir nuqtaga yaqinlashadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tas-m9-3-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Perspektiv tafakkur va fazoviy tasavvur",
+    "question": "Perspektiv qisqarish deganda nima tushuniladi?",
+    "image": null,
+    "options": {
+      "A": "Rasmdagi rang tuslari sonining kamayishi",
+      "B": "Rasmni qog'ozga kichraytirib qayta ko'chirish",
+      "C": "Uzoqlashgan sari predmet o'lchamining kichrayib ko'rinishi",
+      "D": "Chiziqlar qalinligining butunlay o'zgarmasligi"
+    },
+    "answer": "C",
+    "explanation": "Uzoqdagi obyektlar kichikroq ko'rinadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tas-m9-4-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Perspektiv tafakkur va fazoviy tasavvur",
+    "question": "Perspektiv tasvir ortogonal proyeksiyadan nimasi bilan farq qiladi?",
+    "image": null,
+    "options": {
+      "A": "Unda barcha o'lchamlar chizmada buzilmay beriladi",
+      "B": "Unda predmetning chuqurligi umuman ifodalanmaydi",
+      "C": "Unda predmet har doim yuqoridan ko'rinishda beriladi",
+      "D": "Unda predmet ko'z nuqtasidan, chuqurlik bilan tasvirlanadi"
+    },
+    "answer": "D",
+    "explanation": "Perspektiv tasvir insonning ko'rishiga yaqin va hajmli bo'ladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tas-m9-5-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Perspektiv tafakkur va fazoviy tasavvur",
+    "question": "Markaziy proyeksiyada proyeksiyalovchi nurlar qanday joylashadi?",
+    "image": null,
+    "options": {
+      "A": "Bitta nuqtadan (markazdan) chiqadi",
+      "B": "Tasvir tekisligiga parallel bo'ladi",
+      "C": "O'zaro parallel bo'ladi",
+      "D": "Bir-biriga perpendikulyar bo'ladi"
+    },
+    "answer": "A",
+    "explanation": "Markaziy proyeksiyada nurlar markaz nuqtadan tarqaladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tas-d9-1-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kolorit nima?",
+    "image": null,
+    "options": {
+      "A": "Asar ranglarining uyg'unligi",
+      "B": "Chiziqlarning yo'g'onligi",
+      "C": "Qog'ozning qalinligi",
+      "D": "Rasmning umumiy o'lchami"
+    },
+    "answer": "A",
+    "explanation": "Kolorit asarning rang bo'yicha yagona tuzilishini bildiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-2-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Chiaroscuro (yorug'-soya) nimani ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "Bo'yoqning quruq bo'lishini",
+      "B": "Yorug'lik va soya orqali hajmni",
+      "C": "Konturning bir xil yo'g'onligini",
+      "D": "Qog'ozning g'adir-budurligini"
+    },
+    "answer": "B",
+    "explanation": "Soya va yorug'lik narsaga hajm beradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-3-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Rishton kulolchiligi qaysi viloyatda rivojlangan?",
+    "image": null,
+    "options": {
+      "A": "Surxondaryo viloyatida",
+      "B": "Xorazm viloyatida",
+      "C": "Farg'ona viloyatida",
+      "D": "Navoiy viloyatida"
+    },
+    "answer": "C",
+    "explanation": "Rishton sopollari ko'k-yashil sirli naqshlari bilan mashhur.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-4-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ikat (abr) nima?",
+    "image": null,
+    "options": {
+      "A": "Qog'ozga bosilgan naqsh turi",
+      "B": "Sirlangan sopol idish turi",
+      "C": "Iplarni bo'yab to'qilgan naqshli mato",
+      "D": "Ganchdan yasalgan devor bezagi"
+    },
+    "answer": "C",
+    "explanation": "Abr — ip bo'yash orqali naqsh hosil qilinadigan qadimiy mato.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-5-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Grafikaning asosiy tasviriy vositalari qaysi?",
+    "image": null,
+    "options": {
+      "A": "Rang, shakl va hajm",
+      "B": "Chiziq, shtrix va dog'",
+      "C": "Matn, rasm va jadval",
+      "D": "Soya, hajm va fazo"
+    },
+    "answer": "B",
+    "explanation": "Grafika odatda oq-qora tasvir bilan ishlaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-6-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Haykaltaroshlik san'ati nimani yaratadi?",
+    "image": null,
+    "options": {
+      "A": "Matn va kitoblarni",
+      "B": "Rangli tekis tasvirlarni",
+      "C": "Musiqiy asarlarni",
+      "D": "Hajmli, uch o'lchamli tasvirlarni"
+    },
+    "answer": "D",
+    "explanation": "Haykal tosh, yog'och, metalldan yasaladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-7-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mozaika san'ati qanday amalga oshiriladi?",
+    "image": null,
+    "options": {
+      "A": "Yog'ochni o'yib naqsh solib",
+      "B": "Qog'ozga matn bosib chiqarib",
+      "C": "Mayda rangli bo'laklarni yig'ib",
+      "D": "Bo'yoq bilan mo'yqalamda chizib"
+    },
+    "answer": "C",
+    "explanation": "Mozaika devor va pollarni bezashda qo'llanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-8-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kompozitsiyada «birinchi reja» nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Kuzatuvchiga eng yaqin qism",
+      "B": "Rasm o'rtasidagi bo'sh joy",
+      "C": "Rasm atrofidagi ramka",
+      "D": "Eng uzoqdagi tasvir qismi"
+    },
+    "answer": "A",
+    "explanation": "Reja tasvirning fazoviy qatlamlarini bildiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-9-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Proporsiya nima?",
+    "image": null,
+    "options": {
+      "A": "Chiziqning yo'nalishi turi",
+      "B": "Rangning to'qligi darajasi",
+      "C": "Shakl qismlarining o'zaro nisbati",
+      "D": "Rasmning janri nomi"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri proporsiya tasvirni haqqoniy qiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-10-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Rassom g'oyani sinash uchun chizadigan dastlabki chizma nima deyiladi?",
+    "image": null,
+    "options": {
+      "A": "Natyurmort",
+      "B": "Plakat",
+      "C": "Ornament",
+      "D": "Eskiz"
+    },
+    "answer": "D",
+    "explanation": "Eskiz g'oyani sinab ko'rish uchun chiziladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-11-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Narsaga hajm berish uchun nimadan foydalaniladi?",
+    "image": null,
+    "options": {
+      "A": "Yorug'lik va soya o'yinidan",
+      "B": "Qog'oz turidan",
+      "C": "Rasm o'lchamidan",
+      "D": "Kontur chiziq yo'g'onligidan"
+    },
+    "answer": "A",
+    "explanation": "Soya narsa shaklini bo'rttirib ko'rsatadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-12-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kubizm yo'nalishining yirik vakili kim?",
+    "image": null,
+    "options": {
+      "A": "Kamoliddin Behzod",
+      "B": "Pablo Pikasso",
+      "C": "Leonardo da Vinchi",
+      "D": "Klod Mone"
+    },
+    "answer": "B",
+    "explanation": "Kubizmda narsalar geometrik shakllarga ajratib tasvirlanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-13-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qizil rang odatda qanday his-tuyg'uni uyg'otadi?",
+    "image": null,
+    "options": {
+      "A": "Sokinlik va xotirjamlikni",
+      "B": "Sovuqlik va yolg'izlikni",
+      "C": "Faollik va energiyani",
+      "D": "Befarqlik va charchoqni"
+    },
+    "answer": "C",
+    "explanation": "Qizil — kuchli ta'sirli, issiq rang.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-14-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kalligrafiya nima?",
+    "image": null,
+    "options": {
+      "A": "Chiroyli yozuv san'ati",
+      "B": "Qurilish usuli",
+      "C": "Haykaltaroshlik turi",
+      "D": "Musiqa janri"
+    },
+    "answer": "A",
+    "explanation": "Kalligrafiyada harflar san'at darajasida yoziladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-15-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Plakat nima?",
+    "image": null,
+    "options": {
+      "A": "Shaxsiy yozilgan xat",
+      "B": "Sopol idishning bir turi",
+      "C": "Kitobning tashqi muqovasi",
+      "D": "Ommaga mo'ljallangan tasvirli e'lon"
+    },
+    "answer": "D",
+    "explanation": "Plakat qisqa matn va yorqin tasvirdan iborat.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-16-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Naqshda ritm nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Elementlarning muntazam takrori",
+      "B": "Qog'oz o'lchamini",
+      "C": "Rassom ismini",
+      "D": "Rang tanlash tartibini"
+    },
+    "answer": "A",
+    "explanation": "Takrorlanish naqshga uyg'unlik beradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-17-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qo'shimcha ranglar juftligi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Yashil va havorang",
+      "B": "Qizil va sariq",
+      "C": "Qizil va yashil",
+      "D": "Ko'k va binafsha"
+    },
+    "answer": "C",
+    "explanation": "Qo'shimcha ranglar rang doirasida qarama-qarshi joylashadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-18-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kulolchilikda sirlash nima uchun qilinadi?",
+    "image": null,
+    "options": {
+      "A": "Idish sirtini yaltiratish uchun",
+      "B": "Idishni sovitish uchun",
+      "C": "Idishni yengillashtirish uchun",
+      "D": "Idishni mo'rt qilish uchun"
+    },
+    "answer": "A",
+    "explanation": "Sir idishning sirtini qoplab, suv o'tkazmaydigan qiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-19-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Rangtasvir (jivopis) nimaga asoslanadi?",
+    "image": null,
+    "options": {
+      "A": "Ranglar bilan tasvir yaratishga",
+      "B": "Chiroyli yozuvga",
+      "C": "Chiziq bilan chizmaga",
+      "D": "Hajmli shakl yasashga"
+    },
+    "answer": "A",
+    "explanation": "Rangtasvir bo'yoqlar yordamida ishlanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d9-20-s9",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Dekorativ-amaliy san'atga qaysi misol bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Sopol, kashta, zargarlik buyumlari",
+      "B": "Kompyuter dasturi kodi",
+      "C": "Qurilish loyihasi chizmasi",
+      "D": "Rassomlik mashinasi uskunasi"
+    },
+    "answer": "A",
+    "explanation": "Bu san'at kundalik hayot buyumlarini bezaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-m9-1-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "TIMSS nima?",
+    "image": null,
+    "options": {
+      "A": "Xorijiy tillar bo'yicha xalqaro imtihon tizimi",
+      "B": "O'qituvchilar attestatsiyasining milliy dasturi",
+      "C": "Matematika va tabiiy fanlar bo'yicha xalqaro baholash tadqiqoti",
+      "D": "Maktab darsliklarini reytinglash usuli"
+    },
+    "answer": "C",
+    "explanation": "TIMSS o'quvchilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda solishtiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tad-m9-2-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Mulohaza yuritish ko'nikmasiga qaysi faoliyat xos?",
+    "image": null,
+    "options": {
+      "A": "Ta'rifni so'zma-so'z yodlab olish",
+      "B": "Jadvaldagi sonni daftarga ko'chirish",
+      "C": "Tayyor javobni takrorlab aytish",
+      "D": "Dalillar asosida xulosa chiqarib, fikrni asoslash"
+    },
+    "answer": "D",
+    "explanation": "Mulohaza dalilga tayanib fikr yuritishni talab qiladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tad-m9-3-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Tadqiqotni loyihalashda dastlabki qadam qaysi?",
+    "image": null,
+    "options": {
+      "A": "Ma'lumotni tahlil qilmasdan yakunlash",
+      "B": "Savol yoki gipotezani shakllantirish",
+      "C": "Xulosani e'lon qilish",
+      "D": "Natijani oldindan yozib qo'yish"
+    },
+    "answer": "B",
+    "explanation": "Tadqiqot aniq savol yoki gipotezadan boshlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tad-m9-4-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Dalilga asoslangan xulosaning belgisi qaysi?",
+    "image": null,
+    "options": {
+      "A": "U o'qituvchining shaxsiy fikriga asoslanadi",
+      "B": "U kuzatilgan ma'lumotlarga tayanadi va qayta tekshirilishi mumkin",
+      "C": "U ma'lumotlarsiz, taxmin bilan chiqariladi",
+      "D": "U bitta kuzatuvga qarab shoshilib chiqariladi"
+    },
+    "answer": "B",
+    "explanation": "Ishonchli xulosa ma'lumotlar bilan tasdiqlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tad-m9-5-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Muqobil tushuntirishlarni baholash nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Barcha izohlarni tekshirib ko'rmasdan rad etish",
+      "B": "Birinchi eshitilgan izohni to'g'ri deb qabul qilish",
+      "C": "Bir hodisaning bir necha izohini dalil bilan solishtirish",
+      "D": "Izohlarni sinf ovoziga qo'yib hal qilish"
+    },
+    "answer": "C",
+    "explanation": "Tanlov dalillarning kuchiga qarab amalga oshiriladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tad-d9-1-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Lizing nima?",
+    "image": null,
+    "options": {
+      "A": "Davlat byudjetidan berilgan kredit",
+      "B": "Tovarni bozorda sotish usuli",
+      "C": "Ish haqi to'lashning bir usuli",
+      "D": "Uskunani ijaraga olib, keyin sotib olish"
+    },
+    "answer": "D",
+    "explanation": "Lizing mablag' yetishmaganda uskuna olishga yordam beradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-2-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Venchur kapital qanday mablag'ni anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Davlat tomonidan subsidiya",
+      "B": "Xodimlarga beriladigan bonus",
+      "C": "Xavfli yangi loyihalarga investitsiya",
+      "D": "Banklardan olingan arzon kredit"
+    },
+    "answer": "C",
+    "explanation": "Venchur investor yuqori foyda umidida xavf qiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-3-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Crowdfunding (ommaviy moliyalashtirish) nima?",
+    "image": null,
+    "options": {
+      "A": "Xodimlarga aksiya taqsimlash",
+      "B": "Bitta bankdan katta kredit olish",
+      "C": "Ko'pchilikdan mablag' yig'ib loyihani moliyalash",
+      "D": "Davlatning loyihani to'liq to'lashi"
+    },
+    "answer": "C",
+    "explanation": "Odatda internet platformalari orqali amalga oshiriladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-4-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Business Model Canvas nimani tasvirlaydi?",
+    "image": null,
+    "options": {
+      "A": "Biznes-modelning asosiy 9 blokini",
+      "B": "Soliq to'lash tartibi bosqichlarini",
+      "C": "Ish haqi hisobi usullarini",
+      "D": "Mahsulot qadog'ining dizaynini"
+    },
+    "answer": "A",
+    "explanation": "Canvas mijoz, taklif, daromad kabi bloklarni bir sahifada ko'rsatadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-5-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Maqsadli auditoriya nima?",
+    "image": null,
+    "options": {
+      "A": "Raqobatchilarning to'liq ro'yxati",
+      "B": "Mahsulot mo'ljallangan mijozlar guruhi",
+      "C": "Davlat nazorat organlari tizimi",
+      "D": "Kompaniyaning barcha xodimlari soni"
+    },
+    "answer": "B",
+    "explanation": "Maqsadli auditoriya marketingni aniq yo'naltirishga yordam beradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-6-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "USP (noyob savdo taklifi) nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Sotuvchining shaxsiy ismi",
+      "B": "Mahsulot qadog'ining rangi",
+      "C": "Mahsulotning eng past narxi",
+      "D": "Raqobatchidan ajratuvchi xususiyat"
+    },
+    "answer": "D",
+    "explanation": "USP mijozga nima uchun aynan shu mahsulotni tanlashini tushuntiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-7-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Pul oqimi (cash flow) nima?",
+    "image": null,
+    "options": {
+      "A": "Xodimlarning umumiy soni",
+      "B": "Korxonaning yillik sof foydasi",
+      "C": "To'langan soliq summasi",
+      "D": "Korxonaga pul kirishi va chiqishi harakati"
+    },
+    "answer": "D",
+    "explanation": "Pul oqimi korxona to'lov qobiliyatini ko'rsatadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-8-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kreditor qarzdorlik nima?",
+    "image": null,
+    "options": {
+      "A": "Bankdagi omonat summasi",
+      "B": "Davlat byudjetining ortiqcha qismi",
+      "C": "Korxonaning boshqalar oldidagi qarzi",
+      "D": "Boshqalarning korxona oldidagi qarzi"
+    },
+    "answer": "C",
+    "explanation": "Kreditor — korxona qarzdor bo'lgan tomon.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-9-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Buxgalteriya balansining asosiy tengligi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Foyda = daromad + xarajat",
+      "B": "Aktivlar = soliq + foyda",
+      "C": "Kapital = majburiyat − foyda",
+      "D": "Aktivlar = majburiyatlar + kapital"
+    },
+    "answer": "D",
+    "explanation": "Balans korxona mulki va uning manbalarini ko'rsatadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-10-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tovar belgisini (brendni) huquqiy himoya qilish usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Uni boshqalarga bepul berish",
+      "B": "Uning narxini pasaytirish",
+      "C": "Uni ro'yxatdan o'tkazish",
+      "D": "Uni reklama qilmaslik"
+    },
+    "answer": "C",
+    "explanation": "Ro'yxatdan o'tgan belgi egasiga mutlaq huquq beradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-11-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "CRM tizimi nima uchun ishlatiladi?",
+    "image": null,
+    "options": {
+      "A": "Soliq hisoboti topshirish",
+      "B": "Xomashyo xaridini rasmiylashtirish",
+      "C": "Mijozlar bilan aloqani boshqarish",
+      "D": "Xodimlar davomatini yuritish"
+    },
+    "answer": "C",
+    "explanation": "CRM mijozlar ma'lumotini bir joyda saqlaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-12-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Pitch (taqdimot) nima?",
+    "image": null,
+    "options": {
+      "A": "Loyihani investorga qisqa taqdim etish",
+      "B": "Bank kreditini rasmiylashtirish",
+      "C": "Soliq deklaratsiyasini topshirish",
+      "D": "Mahsulotni to'g'ridan-to'g'ri sotish"
+    },
+    "answer": "A",
+    "explanation": "Pitch odatda bir necha daqiqaga mo'ljallanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-13-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "MVP (minimal ishlaydigan mahsulot) nima?",
+    "image": null,
+    "options": {
+      "A": "Reklama kampaniyasining nomi",
+      "B": "Mahsulotning yakuniy to'liq versiyasi",
+      "C": "Bozorda sinash uchun dastlabki versiya",
+      "D": "Mahsulot narxlari ro'yxati nomi"
+    },
+    "answer": "C",
+    "explanation": "MVP g'oyani kam xarajat bilan sinashga imkon beradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-14-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Outsorsing nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Mahsulotni chet elga eksport qilish",
+      "B": "Vazifalarni tashqi tashkilotga topshirish",
+      "C": "Yangi ishlab chiqarish binosini qurish",
+      "D": "Barcha xodimlarni ishdan qisqartirish"
+    },
+    "answer": "B",
+    "explanation": "Masalan, buxgalteriyani tashqi kompaniyaga berish.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-15-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "SMART maqsad qo'yishda «M» harfi nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "O'lchanadigan (Measurable)",
+      "B": "Ko'p (Many)",
+      "C": "Pul (Money)",
+      "D": "Mashhur (Mighty)"
+    },
+    "answer": "A",
+    "explanation": "Maqsad natijasini raqamlarda o'lchash mumkin bo'lishi kerak.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-16-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mahsulot hayot tsiklining to'g'ri tartibi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Kirish, o'sish, yetuklik, tanazzul",
+      "B": "Yetuklik, kirish, o'sish, tanazzul",
+      "C": "O'sish, kirish, tanazzul, yetuklik",
+      "D": "Tanazzul, kirish, o'sish, yetuklik"
+    },
+    "answer": "A",
+    "explanation": "Mahsulot bozorda turli bosqichlardan o'tadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-17-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Lean (tejamkor) yondashuvining asosiy g'oyasi nima?",
+    "image": null,
+    "options": {
+      "A": "Isrofni kamaytirib, qiymat yaratish",
+      "B": "Mahsulot narxini doimo oshirish",
+      "C": "Xodimlar sonini ko'paytirib borish",
+      "D": "Ishlab chiqarishni butunlay to'xtatish"
+    },
+    "answer": "A",
+    "explanation": "Lean isrofni kamaytirib, samaradorlikni oshiradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-18-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Elektron tijorat (e-commerce) nima?",
+    "image": null,
+    "options": {
+      "A": "Bank kartasi chiqarish tizimi",
+      "B": "Davlat xizmatlarini ko'rsatish",
+      "C": "Tovarni internet orqali sotish",
+      "D": "Qog'ozli hujjat almashinuvi"
+    },
+    "answer": "C",
+    "explanation": "Onlayn do'konlar elektron tijoratga misol.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-19-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "SMM (ijtimoiy tarmoq marketingi) nimaga yo'naltirilgan?",
+    "image": null,
+    "options": {
+      "A": "Soliqlarni hisoblab chiqishga",
+      "B": "Ijtimoiy tarmoqda mijoz jalb qilishga",
+      "C": "Bosma reklamalarni tarqatishga",
+      "D": "Tovarlarni yetkazib berishga"
+    },
+    "answer": "B",
+    "explanation": "Ijtimoiy tarmoqlar mijozlarga tez yetib borish imkonini beradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d9-20-s9",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Biznesning ijtimoiy mas'uliyati nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Foyda ko'rishni birinchi o'ringa qo'yishni",
+      "B": "Soliq to'lashdan bosh tortishni",
+      "C": "Raqobatchini siqib chiqarishni",
+      "D": "Jamiyat oldidagi mas'uliyatni"
+    },
+    "answer": "D",
+    "explanation": "Mas'uliyatli biznes jamiyat manfaatini ham hisobga oladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-m9-1-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Bloom taksonomiyasida kognitiv darajalar oddiydan murakkabga qanday joylashadi?",
+    "image": null,
+    "options": {
+      "A": "Qo'llash, eslab qolish, tahlil qilish, tushunish, yaratish, baholash",
+      "B": "Eslab qolish, tushunish, qo'llash, tahlil qilish, baholash, yaratish",
+      "C": "Tushunish, eslab qolish, baholash, qo'llash, tahlil qilish, yaratish",
+      "D": "Yaratish, baholash, tahlil qilish, qo'llash, tushunish, eslab qolish"
+    },
+    "answer": "B",
+    "explanation": "Taksonomiya eslab qolishdan boshlanib, yaratish bilan yakunlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mus-m9-2-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Dars rejalashtirishda qaysi to'rt element o'zaro uyg'un bo'lishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Ta'lim maqsadi, o'quv mazmuni, bilish faoliyati va baholash",
+      "B": "Darslik hajmi, uyga vazifa, daftar tekshiruvi va jurnal",
+      "C": "O'qituvchi tajribasi, sinf tarkibi, dars soati va o'quv yili",
+      "D": "Dars vaqti, sinf xonasi, o'quv jadvali va yo'qlama"
+    },
+    "answer": "A",
+    "explanation": "Maqsad, mazmun, faoliyat va baholash konstruktiv uyg'unlikda bo'ladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mus-m9-3-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Quyidagilardan qaysi biri Bloom bo'yicha «tahlil qilish» darajasiga mos topshiriq?",
+    "image": null,
+    "options": {
+      "A": "Berilgan ta'rifni yoddan aytib berib o'tish",
+      "B": "Ikki manbani taqqoslab, farqli jihatlarini aniqlash",
+      "C": "Mavzu bo'yicha yangi loyiha ishlab chiqish",
+      "D": "O'rganilgan qoidani yangi mashqda qo'llab ko'rish"
+    },
+    "answer": "B",
+    "explanation": "Taqqoslash va farqlash tahlil darajasini bildiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mus-m9-4-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "«Yaratish» darajasidagi topshiriq qaysi?",
+    "image": null,
+    "options": {
+      "A": "Misolni tayyor qoida bo'yicha yechish",
+      "B": "Ikki fikrni o'zaro solishtirib chiqish",
+      "C": "Mavzu bo'yicha o'z loyihasini ishlab chiqish",
+      "D": "Berilgan ta'rifni eslab aytib berish"
+    },
+    "answer": "C",
+    "explanation": "Yangi g'oya yoki mahsulot ishlab chiqish eng yuqori darajadir.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mus-m9-5-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
+    "question": "Formativ va summativ baholash o'rtasidagi asosiy farq nimada?",
+    "image": null,
+    "options": {
+      "A": "Formativ baholash bo'lim oxirida o'tkaziladi, summativ esa dars davomida beriladi",
+      "B": "Formativ baholash o'rganish jarayonida fikr-mulohaza beradi, summativ esa yakuniy natijani aniqlaydi",
+      "C": "Formativ va summativ baholash o'zaro hech qanday farq qilmaydi",
+      "D": "Formativ baholash ball qo'yib boradi, summativ esa fikr-mulohaza beradi"
+    },
+    "answer": "B",
+    "explanation": "Formativ baholash rivojlantiradi, summativ baholash yakunni qayd etadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-mus-d9-1-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Musiqada lad (tovushqator)ning ikki asosiy turi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Forte va piano",
+      "B": "Mazhor va minor",
+      "C": "Dur va tempo",
+      "D": "Legato va staccato"
+    },
+    "answer": "B",
+    "explanation": "Mazhor yorqin, minor esa mungli jaranglaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-2-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Akkord nima?",
+    "image": null,
+    "options": {
+      "A": "Qo'shiqning birinchi misrasi",
+      "B": "Uch yoki undan ortiq tovushning bir vaqtda jaranglashi",
+      "C": "Musiqa tezligini ko'rsatuvchi belgi",
+      "D": "Bitta tovushning uzoq cho'zilishi"
+    },
+    "answer": "B",
+    "explanation": "Akkord garmoniyaning asosiy elementi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-3-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bastakor kim?",
+    "image": null,
+    "options": {
+      "A": "Orkestrni boshqaruvchi shaxs",
+      "B": "Cholg'u asbobini yasovchi usta",
+      "C": "Qo'shiq aytuvchi xonanda",
+      "D": "Musiqa asari yaratuvchi shaxs"
+    },
+    "answer": "D",
+    "explanation": "Bastakor kuy va musiqiy asarlarni ijod qiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-4-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Staccato usulida ijro qanday bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Ijro asta-sekin balandlashadi",
+      "B": "Tovushlar qisqa va uzilib ijro etiladi",
+      "C": "Tovushlar bog'lanib ijro etiladi",
+      "D": "Ijro asta-sekin sekinlashadi"
+    },
+    "answer": "B",
+    "explanation": "Staccato legatoga qarama-qarshi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-5-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Legato usulida ijro qanday bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Tovushlar qisqa, uzilib ijro etiladi",
+      "B": "Tovushlar uzilishsiz, bog'lanib ijro etiladi",
+      "C": "Ijro juda tez tempda bo'ladi",
+      "D": "Ijro juda baland ovozda bo'ladi"
+    },
+    "answer": "B",
+    "explanation": "Legato silliq va bog'langan jaranglash beradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-6-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Simfoniya nima?",
+    "image": null,
+    "options": {
+      "A": "Xalq raqsi uchun musiqa",
+      "B": "Bitta cholg'u uchun pyesa",
+      "C": "Bolalar uchun qo'shiq",
+      "D": "Orkestr uchun ko'p qismli asar"
+    },
+    "answer": "D",
+    "explanation": "Simfoniya odatda to'rt qismdan iborat.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-7-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Violonchel qaysi guruh cholg'u asboblariga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Urma cholg'ular",
+      "B": "Klavishli cholg'ular",
+      "C": "Damli cholg'ular",
+      "D": "Kamonli torli cholg'ular"
+    },
+    "answer": "D",
+    "explanation": "Violonchelning torlari kamon bilan chalinadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-8-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yunus Rajabiy qaysi sohada katta xizmat ko'rsatgan?",
+    "image": null,
+    "options": {
+      "A": "Balet sahnalashtirishda",
+      "B": "Orkestr dirijyorligida",
+      "C": "Xor ijrochiligida",
+      "D": "Shashmaqomni nota yozuviga tushirishda"
+    },
+    "answer": "D",
+    "explanation": "Rajabiy o'zbek maqomlarini nota asosida saqlashga hissa qo'shgan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-9-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Katta ashula qanday janr?",
+    "image": null,
+    "options": {
+      "A": "Bolalar raqsi musiqasi",
+      "B": "Xalq vokal ijrosining yirik janri",
+      "C": "Opera aryasidan parcha",
+      "D": "Cholg'u uchun virtuoz pyesa"
+    },
+    "answer": "B",
+    "explanation": "Katta ashula o'zbek xalqining klassik ashula yo'lidir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-10-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Kichik kecha serenadasi» asarining muallifi kim?",
+    "image": null,
+    "options": {
+      "A": "Lyudvig van Betxoven",
+      "B": "Volfgang Amadey Motsart",
+      "C": "Pyotr Chaykovskiy",
+      "D": "Yohann Sebastyan Bax"
+    },
+    "answer": "B",
+    "explanation": "Bu asar Motsartning mashhur kamerali asari.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-11-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Oqqush ko'li» baleti musiqasining muallifi kim?",
+    "image": null,
+    "options": {
+      "A": "Pyotr Chaykovskiy",
+      "B": "Frans Shubert",
+      "C": "Yohann Shtraus",
+      "D": "Volfgang Amadey Motsart"
+    },
+    "answer": "A",
+    "explanation": "Chaykovskiy uch mashhur baletni yaratgan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-12-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Betxovenning to'qqizinchi simfoniyasi finali qaysi nom bilan mashhur?",
+    "image": null,
+    "options": {
+      "A": "«Qish»",
+      "B": "«Quvonchga madhiya»",
+      "C": "«Yangi dunyodan»",
+      "D": "«Oy nuri sonatasi»"
+    },
+    "answer": "B",
+    "explanation": "Finalda Shillerning «Quvonchga» she'ri xor ijrosida kuylanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-13-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Vals qaysi o'lchamdagi raqs?",
+    "image": null,
+    "options": {
+      "A": "Besh chorakli (5/4)",
+      "B": "To'rt chorakli (4/4)",
+      "C": "Ikki chorakli (2/4)",
+      "D": "Uch chorakli (3/4)"
+    },
+    "answer": "D",
+    "explanation": "Valsda har taktda uchta urg'u bo'ladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-14-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Diapazon nima?",
+    "image": null,
+    "options": {
+      "A": "Musiqaning ijro tezligi",
+      "B": "Qo'shiqdagi misralar soni",
+      "C": "Dirijyorning qo'l harakati",
+      "D": "Eng past va eng yuqori tovush oralig'i"
+    },
+    "answer": "D",
+    "explanation": "Diapazon ijrochi imkoniyatini ko'rsatadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-15-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ayollarning eng yuqori ovozi qanday ataladi?",
+    "image": null,
+    "options": {
+      "A": "Tenor",
+      "B": "Bas",
+      "C": "Bariton",
+      "D": "Soprano"
+    },
+    "answer": "D",
+    "explanation": "Soprano ayol ovozlarining eng yuqorisidir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-16-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Erkaklarning eng past ovozi qanday ataladi?",
+    "image": null,
+    "options": {
+      "A": "Alt",
+      "B": "Bas",
+      "C": "Tenor",
+      "D": "Soprano"
+    },
+    "answer": "B",
+    "explanation": "Bas erkak ovozlarining eng pastidir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-17-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Musiqada dinamika nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Qo'shiqning mavzusini",
+      "B": "Tovush kuchi va uning o'zgarishini",
+      "C": "Cholg'uning turini",
+      "D": "Tovushning uzunligini"
+    },
+    "answer": "B",
+    "explanation": "Dinamika forte, piano kabi belgilar bilan ifodalanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-18-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ansambl nima?",
+    "image": null,
+    "options": {
+      "A": "Cholg'u asbobining turi",
+      "B": "Katta xorning ijrosi",
+      "C": "Bir necha ijrochining birgalikdagi ijrosi",
+      "D": "Yakka ijrochining chiqishi"
+    },
+    "answer": "C",
+    "explanation": "Duet, trio, kvartet — ansambl turlari.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-19-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Marsh qanday musiqa turi?",
+    "image": null,
+    "options": {
+      "A": "Sekin uyqu qo'shig'i",
+      "B": "Erkin ritmli improvizatsiya",
+      "C": "Pichirlab aytiladigan vokal",
+      "D": "Aniq ritmli, yurishga mos musiqa"
+    },
+    "answer": "D",
+    "explanation": "Marsh yurish va saflar uchun mo'ljallangan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d9-20-s9",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Piano belgisi musiqada nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Ijroni to'xtatishni",
+      "B": "Baland, kuchli ijro etishni",
+      "C": "Tezlashtirib ijro etishni",
+      "D": "Sekin, kuchsiz ijro etishni"
+    },
+    "answer": "D",
+    "explanation": "Piano — sekin; forte — baland ijro belgisi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-m9-1-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "TIMSS nima?",
+    "image": null,
+    "options": {
+      "A": "Matematika va tabiiy fanlar bo'yicha xalqaro baholash tadqiqoti",
+      "B": "Maktab darsliklarini reytinglash usuli",
+      "C": "O'qituvchilar attestatsiyasining milliy dasturi",
+      "D": "Xorijiy tillar bo'yicha xalqaro imtihon tizimi"
+    },
+    "answer": "A",
+    "explanation": "TIMSS o'quvchilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda solishtiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-iqt-m9-2-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Mulohaza yuritish ko'nikmasiga qaysi faoliyat xos?",
+    "image": null,
+    "options": {
+      "A": "Tayyor javobni takrorlab aytish",
+      "B": "Dalillar asosida xulosa chiqarib, fikrni asoslash",
+      "C": "Ta'rifni so'zma-so'z yodlab olish",
+      "D": "Jadvaldagi sonni daftarga ko'chirish"
+    },
+    "answer": "B",
+    "explanation": "Mulohaza dalilga tayanib fikr yuritishni talab qiladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-iqt-m9-3-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Tadqiqotni loyihalashda dastlabki qadam qaysi?",
+    "image": null,
+    "options": {
+      "A": "Savol yoki gipotezani shakllantirish",
+      "B": "Natijani oldindan yozib qo'yish",
+      "C": "Ma'lumotni tahlil qilmasdan yakunlash",
+      "D": "Xulosani e'lon qilish"
+    },
+    "answer": "A",
+    "explanation": "Tadqiqot aniq savol yoki gipotezadan boshlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-iqt-m9-4-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Dalilga asoslangan xulosaning belgisi qaysi?",
+    "image": null,
+    "options": {
+      "A": "U o'qituvchining shaxsiy fikriga asoslanadi",
+      "B": "U bitta kuzatuvga qarab shoshilib chiqariladi",
+      "C": "U ma'lumotlarsiz, taxmin bilan chiqariladi",
+      "D": "U kuzatilgan ma'lumotlarga tayanadi va qayta tekshirilishi mumkin"
+    },
+    "answer": "D",
+    "explanation": "Ishonchli xulosa ma'lumotlar bilan tasdiqlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-iqt-m9-5-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Muqobil tushuntirishlarni baholash nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Bir hodisaning bir necha izohini dalil bilan solishtirish",
+      "B": "Birinchi eshitilgan izohni to'g'ri deb qabul qilish",
+      "C": "Izohlarni sinf ovoziga qo'yib hal qilish",
+      "D": "Barcha izohlarni tekshirib ko'rmasdan rad etish"
+    },
+    "answer": "A",
+    "explanation": "Tanlov dalillarning kuchiga qarab amalga oshiriladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-iqt-d9-1-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Narx 10% oshganda talab 20% kamaygan bo'lsa, talab qanday hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Elastik talab",
+      "B": "Noelastik talab",
+      "C": "Birlik elastiklikdagi talab",
+      "D": "To'liq noelastik talab"
+    },
+    "answer": "A",
+    "explanation": "Elastiklik koeffitsienti 20 : 10 = 2 > 1, demak talab elastik.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-2-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Oligopoliya bozori qanday xususiyatga ega?",
+    "image": null,
+    "options": {
+      "A": "Yagona sotuvchi bozorni nazorat qiladi",
+      "B": "Bir necha yirik sotuvchi bozorni nazorat qiladi",
+      "C": "Ko'plab kichik sotuvchilar erkin raqobat qiladi",
+      "D": "Yagona xaridor bozorni nazorat qiladi"
+    },
+    "answer": "B",
+    "explanation": "Oligopoliyada bozor bir necha yirik kompaniya qo'lida bo'ladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-3-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Markaziy bankning asosiy vazifasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Pul-kredit siyosatini yuritish",
+      "B": "Qonunlarni qabul qilish",
+      "C": "Aholiga tijoriy kredit berish",
+      "D": "Soliqlarni undirish"
+    },
+    "answer": "A",
+    "explanation": "Markaziy bank pul muomalasi barqarorligini ta'minlaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-4-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Progressiv soliq tizimida soliq stavkasi qanday o'zgaradi?",
+    "image": null,
+    "options": {
+      "A": "Daromad oshgan sari stavka ham oshadi",
+      "B": "Stavka hamma uchun bir xil qoladi",
+      "C": "Stavka daromadga bog'liq bo'lmaydi",
+      "D": "Daromad oshgan sari stavka kamayadi"
+    },
+    "answer": "A",
+    "explanation": "Progressiv tizim yuqori daromadlilarga ko'proq yuk soladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-5-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kamayib boruvchi marjinal naflilik qonuni nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Har keyingi birlikdan olinadigan qoniqish ortib boradi",
+      "B": "Tovar narxi har safar oshib boradi",
+      "C": "Iste'molchi daromadi har safar kamayib boradi",
+      "D": "Har keyingi birlikdan olinadigan qoniqish kamayib boradi"
+    },
+    "answer": "D",
+    "explanation": "Masalan, to'yingan odam uchun navbatdagi ovqat kamroq naf beradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-6-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Friksion ishsizlik nima?",
+    "image": null,
+    "options": {
+      "A": "Iqtisodiy tanazzul sabab yuzaga keluvchi ishsizlik",
+      "B": "Texnologiya tufayli kasbning yo'qolishi",
+      "C": "Mavsumga bog'liq ishsizlik",
+      "D": "Ish almashtirish jarayonidagi vaqtinchalik ishsizlik"
+    },
+    "answer": "D",
+    "explanation": "Friksion ishsizlik yangi ish qidirish davrida kuzatiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-7-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Iqtisodiyotda kapital deganda nima tushuniladi?",
+    "image": null,
+    "options": {
+      "A": "Aholining kundalik iste'mol buyumlari",
+      "B": "Tabiatdagi mavjud suv va yer resurslari",
+      "C": "Ishchilarning ish soatlari soni",
+      "D": "Ishlab chiqarishda ishlatiladigan mashina, uskuna va binolar"
+    },
+    "answer": "D",
+    "explanation": "Kapital ishlab chiqarish omillaridan biridir.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-8-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Diversifikatsiya nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Soliqlarni oshirish",
+      "B": "Ishlab chiqarishni bitta tarmoqqa jamlash",
+      "C": "Eksportni to'xtatish",
+      "D": "Iqtisodiyot yoki ishlab chiqarishni turlantirish"
+    },
+    "answer": "D",
+    "explanation": "Turli tarmoqlar iqtisodiyotni xavfdan himoya qiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-9-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tashqi savdo balansi nimani ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "Davlat byudjeti daromadi va xarajati farqini",
+      "B": "Ish haqi va narx farqini",
+      "C": "Eksport va import qiymatlari o'rtasidagi farqni",
+      "D": "Aholi va ishchi kuchi nisbatini"
+    },
+    "answer": "C",
+    "explanation": "Eksport import dan ko'p bo'lsa, balans ijobiy bo'ladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-10-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Aksiz solig'i nimaga solinadi?",
+    "image": null,
+    "options": {
+      "A": "Aholining olgan ish haqiga",
+      "B": "Barcha tovarlarning qo'shilgan qiymatiga",
+      "C": "Mol-mulk merosiga",
+      "D": "Ayrim tovarlar narxiga qo'shimcha tarzda"
+    },
+    "answer": "D",
+    "explanation": "Aksiz ayrim tovarlar iste'molini tartibga soladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-11-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bojxona boji nima?",
+    "image": null,
+    "options": {
+      "A": "Bankka to'lanadigan foiz",
+      "B": "Ish beruvchi to'laydigan sug'urta",
+      "C": "Chegaradan o'tuvchi tovarlar uchun olinadigan to'lov",
+      "D": "Yer uchun to'lanadigan soliq"
+    },
+    "answer": "C",
+    "explanation": "Boj eksport yoki import tovarlariga qo'llanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-12-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Deflyatsiya nima?",
+    "image": null,
+    "options": {
+      "A": "Narxlarning umumiy darajasi oshishi",
+      "B": "Pul massasining oshishi",
+      "C": "Narxlarning umumiy darajasi pasayishi",
+      "D": "Ish haqining oshishi"
+    },
+    "answer": "C",
+    "explanation": "Deflyatsiyada pulning xarid qobiliyati oshadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-13-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jini koeffitsienti nimani o'lchaydi?",
+    "image": null,
+    "options": {
+      "A": "Mamlakat YaIM hajmini",
+      "B": "Ishsizlik darajasini",
+      "C": "Inflyatsiya sur'atini",
+      "D": "Daromadlar tengsizligi darajasini"
+    },
+    "answer": "D",
+    "explanation": "Koeffitsient 0 dan 1 gacha bo'ladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-14-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagilardan qaysi biri ishlab chiqarish omillari qatoriga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Soliq, bojxona, byudjet, kredit",
+      "B": "Pul, aksiya, obligatsiya, omonat",
+      "C": "Narx, talab, taklif, foyda",
+      "D": "Yer, mehnat, kapital, tadbirkorlik qobiliyati"
+    },
+    "answer": "D",
+    "explanation": "Ishlab chiqarish omillari mahsulot yaratish uchun zarur.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-15-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mehnat unumdorligi nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Ishchilarning umumiy sonini",
+      "B": "Ish kunining davomiyligini",
+      "C": "Vaqt birligidagi mahsulot miqdorini",
+      "D": "Ish haqining umumiy miqdorini"
+    },
+    "answer": "C",
+    "explanation": "Unumdorlik oshsa, bir xil mehnatda ko'proq mahsulot olinadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-16-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Pulning qaysi vazifasi tovar qiymatini o'lchash bilan bog'liq?",
+    "image": null,
+    "options": {
+      "A": "Qiymat o'lchovi",
+      "B": "Xalqaro hisob-kitob vositasi",
+      "C": "Jamg'arish vositasi",
+      "D": "Ayirboshlash vositasi"
+    },
+    "answer": "A",
+    "explanation": "Narxlar pul orqali ifodalanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-17-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Iqtisodiy tsiklning to'g'ri tartibi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Yuksalish, cho'qqi, tanazzul, pastlik",
+      "B": "Tanazzul, yuksalish, pastlik, cho'qqi",
+      "C": "Cho'qqi, yuksalish, pastlik, tanazzul",
+      "D": "Pastlik, tanazzul, yuksalish, cho'qqi"
+    },
+    "answer": "A",
+    "explanation": "Iqtisodiy tsikl to'lqinsimon harakatdan iborat.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-18-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sof eksport qanday hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Eksport ko'paytirilgan importga",
+      "B": "Import minus soliq",
+      "C": "Eksport plyus import",
+      "D": "Eksport minus import"
+    },
+    "answer": "D",
+    "explanation": "Sof eksport tashqi savdo natijasini ko'rsatadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-19-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sug'urtaning iqtisodiy mohiyati nimada?",
+    "image": null,
+    "options": {
+      "A": "Foyda olishni kafolatlash",
+      "B": "Narxlarni pasaytirish",
+      "C": "Xavfni ko'pchilik o'rtasida taqsimlash",
+      "D": "Soliqdan ozod bo'lish"
+    },
+    "answer": "C",
+    "explanation": "Sug'urta kutilmagan zararlarni qoplaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d9-20-s9",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Davlat qarzi nima?",
+    "image": null,
+    "options": {
+      "A": "Davlatning ichki va tashqi qarzlari yig'indisi",
+      "B": "Byudjet daromadining ortiqcha qismi",
+      "C": "Ish haqi fondining umumiy hajmi",
+      "D": "Aholining bank jamg'armalari"
+    },
+    "answer": "A",
+    "explanation": "Davlat qarzi byudjet taqchilligi tufayli yuzaga keladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-m9-1-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: B1 darajadagi o'qib tushunish",
+    "question": "B1 darajada o'qishdan oldingi bosqich (vor dem Lesen) ning vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Matn bo'yicha yakuniy baho qo'yib chiqish",
+      "B": "Matnni yodlab, so'zma-so'z aytib berish",
+      "C": "Matndagi barcha so'zlarni tarjima qilish",
+      "D": "Mavzuga doir oldingi bilimni faollashtirish"
+    },
+    "answer": "D",
+    "explanation": "Bu bosqichda o'quvchi mavzuga kirishadi va taxmin qiladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-nem-m9-2-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: B1 darajadagi o'qib tushunish",
+    "question": "O'qish jarayonidagi (während des Lesens) faoliyatga nima kiradi?",
+    "image": null,
+    "options": {
+      "A": "Matnni yopib, mavzudan butunlay chetga chiqish",
+      "B": "Matnni ketma-ket ovoz chiqarib o'qib chiqish",
+      "C": "Asosiy fikrni topish va kalit so'zlarni belgilash",
+      "D": "Matn mazmuni haqida hech narsa so'ramaslik"
+    },
+    "answer": "C",
+    "explanation": "Jarayon davomida o'quvchi matn bilan faol ishlaydi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-nem-m9-3-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: B1 darajadagi o'qib tushunish",
+    "question": "Selektiv o'qish (selektives Lesen) nima?",
+    "image": null,
+    "options": {
+      "A": "Matnni so'zma-so'z batafsil tahlil qilish",
+      "B": "Matnni yoddan to'liq takrorlab berish",
+      "C": "Matndan kerakli aniq ma'lumotni topib o'qish",
+      "D": "Matn sarlavhasini o'qib to'xtash"
+    },
+    "answer": "C",
+    "explanation": "Selektiv o'qishda aniq ma'lumot qidiriladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-nem-m9-4-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: B1 darajadagi o'qib tushunish",
+    "question": "Autentik matnlar bilan ishlashning afzalligi nimada?",
+    "image": null,
+    "options": {
+      "A": "O'quvchi real tilga duch kelib, strategiyalarni rivojlantiradi",
+      "B": "Matn grammatik mashqlardan iborat bo'lib, mashq uchun beriladi",
+      "C": "Matn doim sodda va darslik uchun maxsus yozilgan bo'ladi",
+      "D": "Matn o'quvchi uchun tushunarli bo'lishi shart emas, deb hisoblanadi"
+    },
+    "answer": "A",
+    "explanation": "Autentik matn haqiqiy muloqot muhitini aks ettiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-nem-m9-5-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: B1 darajadagi o'qib tushunish",
+    "question": "Differensial topshiriqlar nima uchun beriladi?",
+    "image": null,
+    "options": {
+      "A": "Har bir o'quvchining tayyorgarligiga mos qiyinlik taklif etish uchun",
+      "B": "Barcha o'quvchilarga aynan bir xil topshiriq berish uchun",
+      "C": "Dars davomidagi topshiriqlar sonini kamaytirish uchun",
+      "D": "Kuchli o'quvchilarni boshqalardan ajratib baholash uchun"
+    },
+    "answer": "A",
+    "explanation": "Differensiatsiya individual yondashuvni ta'minlaydi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-nem-d9-1-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Wir ___ heute ins Kino.» (biz bugun kinoga boramiz)",
+    "image": null,
+    "options": {
+      "A": "geht",
+      "B": "gehe",
+      "C": "gehen",
+      "D": "gehst"
+    },
+    "answer": "C",
+    "explanation": "«wir» olmoshi bilan fe'l -en shaklida: wir gehen.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-2-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Das Kind» so'zining ko'plik shakli qaysi?",
+    "image": null,
+    "options": {
+      "A": "die Kinder",
+      "B": "die Kindes",
+      "C": "die Kinds",
+      "D": "das Kinder"
+    },
+    "answer": "A",
+    "explanation": "Kind — Kinder, ko'plikda artikl die.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-3-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Er ___ ein Buch gelesen.»",
+    "image": null,
+    "options": {
+      "A": "ist",
+      "B": "wird",
+      "C": "hat",
+      "D": "hast"
+    },
+    "answer": "C",
+    "explanation": "lesen fe'li Perfektda haben bilan: er hat gelesen.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-4-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Ich fahre ___ Schule.»",
+    "image": null,
+    "options": {
+      "A": "zu den",
+      "B": "zur",
+      "C": "zum",
+      "D": "bei"
+    },
+    "answer": "B",
+    "explanation": "zu + der Schule = zur Schule.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-5-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Sie ___ gestern nach Berlin gefahren.»",
+    "image": null,
+    "options": {
+      "A": "hat",
+      "B": "war",
+      "C": "ist",
+      "D": "wird"
+    },
+    "answer": "C",
+    "explanation": "Harakat fe'li (fahren) Perfektda sein bilan keladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-6-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "To'g'ri so'z tartibli gapni toping.",
+    "image": null,
+    "options": {
+      "A": "Heute gehe ich in die Schule.",
+      "B": "Gehe heute ich in die Schule.",
+      "C": "Ich heute in die Schule gehe.",
+      "D": "Heute ich gehe in die Schule."
+    },
+    "answer": "A",
+    "explanation": "Fe'l gapda ikkinchi o'rinda turadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-7-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Ich ___ gut schwimmen.» (men yaxshi suza olaman)",
+    "image": null,
+    "options": {
+      "A": "können",
+      "B": "kann",
+      "C": "könnt",
+      "D": "kannst"
+    },
+    "answer": "B",
+    "explanation": "ich bilan: ich kann.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-8-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Ich sehe ___ Mann.» (erkakni ko'raman)",
+    "image": null,
+    "options": {
+      "A": "dem",
+      "B": "den",
+      "C": "des",
+      "D": "der"
+    },
+    "answer": "B",
+    "explanation": "Akkusativda erkak jinsi: der Mann → den Mann.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-9-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Ich wohne mit ___ Eltern.» (ota-onam bilan)",
+    "image": null,
+    "options": {
+      "A": "mein",
+      "B": "meinen",
+      "C": "meiner",
+      "D": "meine"
+    },
+    "answer": "B",
+    "explanation": "mit Dativni talab qiladi; ko'plik Dativda: meinen Eltern.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-10-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«aufstehen» ajraluvchi fe'li gapda qanday ishlatiladi?",
+    "image": null,
+    "options": {
+      "A": "Ich stehe auf um sieben Uhr.",
+      "B": "Ich aufstehe um sieben Uhr.",
+      "C": "Ich auf stehe um sieben Uhr.",
+      "D": "Ich stehe um sieben Uhr auf."
+    },
+    "answer": "D",
+    "explanation": "Old qo'shimcha (auf) gap oxiriga o'tadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-11-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "13 soni nemischa qanday yoziladi?",
+    "image": null,
+    "options": {
+      "A": "dreißig",
+      "B": "dreizig",
+      "C": "dreizehn",
+      "D": "dreiundzehn"
+    },
+    "answer": "C",
+    "explanation": "13 = dreizehn, 30 = dreißig.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-12-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Ich habe ___ Geschwister.» (mening aka-ukam yo'q)",
+    "image": null,
+    "options": {
+      "A": "kein",
+      "B": "nichts",
+      "C": "nicht",
+      "D": "keine"
+    },
+    "answer": "D",
+    "explanation": "Ko'plikdagi otni inkor qilish: keine.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-13-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Gestern ___ ich krank.»",
+    "image": null,
+    "options": {
+      "A": "war",
+      "B": "wurde",
+      "C": "bin",
+      "D": "hatte"
+    },
+    "answer": "A",
+    "explanation": "sein fe'lining o'tgan zamoni: ich war.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-14-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«schnell» sifatining qiyosiy darajasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "schnellerer",
+      "B": "mehr schnell",
+      "C": "am schnellsten",
+      "D": "schneller"
+    },
+    "answer": "D",
+    "explanation": "Qiyosiy daraja: sifat + -er.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-15-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Das ist ___ Buch.» (mening kitobim)",
+    "image": null,
+    "options": {
+      "A": "meiner",
+      "B": "meinen",
+      "C": "mein",
+      "D": "meine"
+    },
+    "answer": "C",
+    "explanation": "Buch — o'rta jins: mein Buch.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-16-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Der Tisch» so'zida artikl qaysi jinsni bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Erkak jins",
+      "B": "Ayol jins",
+      "C": "Ko'plik",
+      "D": "O'rta jins"
+    },
+    "answer": "A",
+    "explanation": "der — erkak jins artikli.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-17-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Wann ___ du Geburtstag?»",
+    "image": null,
+    "options": {
+      "A": "bist",
+      "B": "habt",
+      "C": "hast",
+      "D": "hat"
+    },
+    "answer": "C",
+    "explanation": "du bilan haben: du hast.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-18-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Ich esse gern ___.» (olma yeyishni yaxshi ko'raman)",
+    "image": null,
+    "options": {
+      "A": "Apfeln",
+      "B": "Apfels",
+      "C": "Äpfeln",
+      "D": "Äpfel"
+    },
+    "answer": "D",
+    "explanation": "Apfel ko'pligi Äpfel.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-19-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Entschuldigung» so'zi qachon aytiladi?",
+    "image": null,
+    "options": {
+      "A": "Minnatdorchilik bildirganda",
+      "B": "Xayrlashganda",
+      "C": "Uzr so'rash yoki murojaat qilishda",
+      "D": "Tabriklaganda"
+    },
+    "answer": "C",
+    "explanation": "Entschuldigung — kechirasiz.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d9-20-s9",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Savolga mos javobni toping: «Wie heißt du?»",
+    "image": null,
+    "options": {
+      "A": "Ich heiße Anna.",
+      "B": "Ich bin zwanzig.",
+      "C": "Ich komme aus Polen.",
+      "D": "Mir geht es gut."
+    },
+    "answer": "A",
+    "explanation": "Ism so'ralganda heißen fe'li ishlatiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-m9-1-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Til kompetensiyalarini rivojlantiruvchi faoliyatlar",
+    "question": "Til kompetensiyalarini rivojlantiruvchi topshiriqni loyihalashda dastlab nima belgilanadi?",
+    "image": null,
+    "options": {
+      "A": "Topshiriq hajmining kattaligi",
+      "B": "Uyga vazifa miqdori",
+      "C": "Aniq maqsad va kutilayotgan natija",
+      "D": "Sinfdagi o'tirish tartibi"
+    },
+    "answer": "C",
+    "explanation": "Topshiriq aniq maqsadga xizmat qilishi kerak.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fra-m9-2-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Til kompetensiyalarini rivojlantiruvchi faoliyatlar",
+    "question": "Topshiriq yo'riqnomasi (consigne) qanday bo'lishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Aniq, qisqa va o'quvchiga tushunarli",
+      "B": "Dars yakunida berilgan, kechikkan",
+      "C": "Uzun va ko'p ma'noli ifodali",
+      "D": "O'qituvchigagina tushunarli bo'ladigan"
+    },
+    "answer": "A",
+    "explanation": "Tushunarli yo'riqnoma topshiriqning to'g'ri bajarilishini ta'minlaydi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fra-m9-3-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Til kompetensiyalarini rivojlantiruvchi faoliyatlar",
+    "question": "Fransuz tili darsida hamkorlikda ishlash qaysi kompetensiyani rivojlantiradi?",
+    "image": null,
+    "options": {
+      "A": "Muloqot va birgalikda muammo hal etish ko'nikmasini",
+      "B": "Imlo qoidalarini tezda yozish ko'nikmasini",
+      "C": "Matnni so'zma-so'z tarjima qilish ko'nikmasini",
+      "D": "Yakka tartibda matnni yodlash ko'nikmasini"
+    },
+    "answer": "A",
+    "explanation": "Juftlik va guruh ishlari muloqotga undaydi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fra-m9-4-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Til kompetensiyalarini rivojlantiruvchi faoliyatlar",
+    "question": "Baholash mezonlari nima uchun oldindan ma'lum qilinadi?",
+    "image": null,
+    "options": {
+      "A": "O'quvchi nimani kutishini bilib, o'zini baholay olishi uchun",
+      "B": "O'qituvchining dars tayyorlash vazifasini kamaytirish uchun",
+      "C": "Baholash natijasini keyingi choragacha kechiktirish uchun",
+      "D": "Topshiriqni ancha murakkablashtirib qo'yish uchun"
+    },
+    "answer": "A",
+    "explanation": "Mezon baholashni shaffof va adolatli qiladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fra-m9-5-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Til kompetensiyalarini rivojlantiruvchi faoliyatlar",
+    "question": "Madaniyatlararo kompetensiyani rivojlantiruvchi faoliyat qaysi?",
+    "image": null,
+    "options": {
+      "A": "Fransuz madaniyatini o'z madaniyati bilan solishtirish",
+      "B": "Lug'atdagi so'zlarni alifbo tartibida ko'chirish",
+      "C": "Grammatik qoidalarni yodlab, tezda aytib berish",
+      "D": "Matnni so'zma-so'z yozma tarjima qilib chiqish"
+    },
+    "answer": "A",
+    "explanation": "Solishtirish boshqa madaniyatni tushunishga yordam beradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-fra-d9-1-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Nous ___ étudiants.» (biz talabamiz)",
+    "image": null,
+    "options": {
+      "A": "suis",
+      "B": "êtes",
+      "C": "sont",
+      "D": "sommes"
+    },
+    "answer": "D",
+    "explanation": "être fe'li nous bilan: nous sommes.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-2-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Le livre» so'zining ko'plik shakli qaysi?",
+    "image": null,
+    "options": {
+      "A": "des livre",
+      "B": "les livre",
+      "C": "le livres",
+      "D": "les livres"
+    },
+    "answer": "D",
+    "explanation": "Ko'plikda artikl les, otga -s qo'shiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-3-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Cheval» otining ko'plik shakli qaysi?",
+    "image": null,
+    "options": {
+      "A": "chevales",
+      "B": "chevaux",
+      "C": "chevals",
+      "D": "chevauxs"
+    },
+    "answer": "B",
+    "explanation": "-al bilan tugagan otlar -aux bilan ko'plik hosil qiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-4-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Inkor gapni toping.",
+    "image": null,
+    "options": {
+      "A": "Je pas parle anglais.",
+      "B": "Je parle ne pas anglais.",
+      "C": "Je ne parle pas anglais.",
+      "D": "Je ne pas parle anglais."
+    },
+    "answer": "C",
+    "explanation": "Inkor fe'lni ne ... pas o'rab oladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-5-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Hier, j'___ une pomme.» (kecha olma yedim)",
+    "image": null,
+    "options": {
+      "A": "suis mangé",
+      "B": "ai mangé",
+      "C": "ai manger",
+      "D": "a mangé"
+    },
+    "answer": "B",
+    "explanation": "manger fe'li passé composéda avoir bilan: j'ai mangé.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-6-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Elle est ___ au marché.» (u bozorga bordi)",
+    "image": null,
+    "options": {
+      "A": "allée",
+      "B": "allés",
+      "C": "aller",
+      "D": "allé"
+    },
+    "answer": "A",
+    "explanation": "être bilan kelganda ega jinsiga moslashadi: elle est allée.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-7-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Je bois ___ l'eau.» (men suv ichaman)",
+    "image": null,
+    "options": {
+      "A": "d'",
+      "B": "de",
+      "C": "du",
+      "D": "des"
+    },
+    "answer": "B",
+    "explanation": "Aniq so'zdan keyin partitiv: de l'eau.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-8-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Elle est ___.» (u kichkina)",
+    "image": null,
+    "options": {
+      "A": "petites",
+      "B": "petite",
+      "C": "petits",
+      "D": "petit"
+    },
+    "answer": "B",
+    "explanation": "Sifat ayol jinsga moslashadi: petite.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-9-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «C'est ___ frère.» (bu mening akam)",
+    "image": null,
+    "options": {
+      "A": "ma",
+      "B": "mes",
+      "C": "mien",
+      "D": "mon"
+    },
+    "answer": "D",
+    "explanation": "frère — erkak jins: mon frère.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-10-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Ils ___ à Paris.» (ular Parijda yashaydi)",
+    "image": null,
+    "options": {
+      "A": "habite",
+      "B": "habitons",
+      "C": "habitent",
+      "D": "habitez"
+    },
+    "answer": "C",
+    "explanation": "ils bilan fe'l -ent bilan tugaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-11-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Nous allons ___ France.» (biz Fransiyaga boramiz)",
+    "image": null,
+    "options": {
+      "A": "en",
+      "B": "au",
+      "C": "à la",
+      "D": "dans"
+    },
+    "answer": "A",
+    "explanation": "Ayol jinsdagi mamlakat oldidan en ishlatiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-12-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "80 soni fransuzcha qanday yoziladi?",
+    "image": null,
+    "options": {
+      "A": "quatre-vingt-dix",
+      "B": "quatre-vingts",
+      "C": "soixante-dix",
+      "D": "septante"
+    },
+    "answer": "B",
+    "explanation": "Fransiyada 80 = quatre-vingts.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-13-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Quand j'étais petit, je ___ au foot.»",
+    "image": null,
+    "options": {
+      "A": "joue",
+      "B": "jouais",
+      "C": "ai joué",
+      "D": "jouerai"
+    },
+    "answer": "B",
+    "explanation": "Odat o'tgan zamon imparfaitda ifodalanadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-14-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Nous ___ le bus tous les jours.»",
+    "image": null,
+    "options": {
+      "A": "prends",
+      "B": "prenez",
+      "C": "prennent",
+      "D": "prenons"
+    },
+    "answer": "D",
+    "explanation": "prendre fe'li nous bilan: nous prenons.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-15-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Je ___ aime.» (men seni sevaman)",
+    "image": null,
+    "options": {
+      "A": "ton",
+      "B": "te",
+      "C": "tu",
+      "D": "t'"
+    },
+    "answer": "D",
+    "explanation": "Olmosh unlidan oldin qisqaradi: je t'aime.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-16-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Bonsoir» so'zi qachon aytiladi?",
+    "image": null,
+    "options": {
+      "A": "Kechqurun salomlashganda",
+      "B": "Ertalab salomlashganda",
+      "C": "Tushlikda minnatdorchilik bildirganda",
+      "D": "Tunda xayrlashganda"
+    },
+    "answer": "A",
+    "explanation": "Bonsoir — xayrli kech.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-17-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Une fille» so'zida artikl qaysi jinsni bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Erkak jins",
+      "B": "Ayol jins",
+      "C": "O'rta jins",
+      "D": "Ko'plik"
+    },
+    "answer": "B",
+    "explanation": "une — ayol jins noaniq artikli.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-18-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Il ___ froid aujourd'hui.» (bugun sovuq)",
+    "image": null,
+    "options": {
+      "A": "va",
+      "B": "fait",
+      "C": "est",
+      "D": "a"
+    },
+    "answer": "B",
+    "explanation": "Ob-havo ifodasi: il fait froid.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-19-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Savolga mos javobni toping: «Comment tu t'appelles?»",
+    "image": null,
+    "options": {
+      "A": "Je viens de Lyon.",
+      "B": "Ça va bien.",
+      "C": "J'ai vingt ans.",
+      "D": "Je m'appelle Paul."
+    },
+    "answer": "D",
+    "explanation": "Ism so'ralganda s'appeler fe'li ishlatiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d9-20-s9",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gapni to'ldiring: «Tu ___ du sport?» (sen sport bilan shug'ullanasanmi)",
+    "image": null,
+    "options": {
+      "A": "faisons",
+      "B": "faites",
+      "C": "fais",
+      "D": "fait"
+    },
+    "answer": "C",
+    "explanation": "faire fe'li tu bilan: tu fais.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-m9-1-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Raqamli vositalarda vizual o'quv materiallari",
+    "question": "Kognitiv yuklama nazariyasiga ko'ra, vizual materialda nimadan qochish kerak?",
+    "image": null,
+    "options": {
+      "A": "Asosiy fikrni aniq ajratib ko'rsatishdan",
+      "B": "Axborotning haddan ziyod zichligi va mazmundan ustun bezakdan",
+      "C": "Rang va shriftni tartibli tanlashdan",
+      "D": "Murakkab jarayonni bosqichlarga ajratishdan"
+    },
+    "answer": "B",
+    "explanation": "Ortiqcha ma'lumot va bezak idrokni qiyinlashtiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-m9-2-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Raqamli vositalarda vizual o'quv materiallari",
+    "question": "Vizual iyerarxiya nima uchun kerak?",
+    "image": null,
+    "options": {
+      "A": "Muhim ma'lumotni ajratib, o'qish tartibini belgilash uchun",
+      "B": "Barcha elementlarni bir xil o'lchamda joylash uchun",
+      "C": "Matnni bezak bilan to'ldirib chiroyli qilish uchun",
+      "D": "Slaydga imkon qadar ko'proq rasm joylash uchun"
+    },
+    "answer": "A",
+    "explanation": "Iyerarxiya ko'zni muhimdan ikkinchi darajalisiga yo'naltiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-m9-3-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Raqamli vositalarda vizual o'quv materiallari",
+    "question": "Infografika qanday vazifani bajaradi?",
+    "image": null,
+    "options": {
+      "A": "Axborotni musiqa va ovoz orqali yetkazib beradi",
+      "B": "Axborotni jadvalsiz va rasmsiz bayon etib beradi",
+      "C": "Murakkab axborotni rasm va qisqa matn orqali ko'rsatadi",
+      "D": "Uzun matnni sahifaga zich joylashtirib beradi"
+    },
+    "answer": "C",
+    "explanation": "Infografika abstrakt tushunchani ko'rgazmali qiladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-m9-4-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Raqamli vositalarda vizual o'quv materiallari",
+    "question": "Ochiq litsenziyali media resurslardan foydalanishning afzalligi nimada?",
+    "image": null,
+    "options": {
+      "A": "Ularni mualliflik huquqini buzmay ta'limda ishlatish mumkin",
+      "B": "Ularni kompyuterdan boshqa qurilmada ochib bo'lmaydi",
+      "C": "Ulardan foydalanish uchun har safar to'lov kerak",
+      "D": "Ularni ta'limiy maqsadda ishlatish butunlay taqiqlanadi"
+    },
+    "answer": "A",
+    "explanation": "Ochiq litsenziya ruxsat etilgan foydalanish shartlarini belgilaydi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-m9-5-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Raqamli vositalarda vizual o'quv materiallari",
+    "question": "Murakkab jarayonni (masalan, internet ishlashini) ko'rsatishda qaysi usul samarali?",
+    "image": null,
+    "options": {
+      "A": "Jarayonni matnli ta'rif bilan cheklab qo'yish",
+      "B": "Jarayonni umuman ko'rsatmasdan aytib o'tish",
+      "C": "Uni ketma-ket sodda bosqichlarga ajratib ko'rsatish",
+      "D": "Barcha bosqichlarni bitta slaydga zich joylash"
+    },
+    "answer": "C",
+    "explanation": "Bosqichlarga ajratish kognitiv yuklamani kamaytiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-inf-d9-1-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ikkilik sanoq sistemasidagi 1011₂ soni o'nlik sanoq sistemasida nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "11",
+      "B": "9",
+      "C": "13",
+      "D": "10"
+    },
+    "answer": "A",
+    "explanation": "1·8 + 0·4 + 1·2 + 1 = 11.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d9-2-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'nlik sanoq sistemasidagi 25 sonining ikkilik ko'rinishi qaysi?",
+    "image": null,
+    "options": {
+      "A": "11001",
+      "B": "10011",
+      "C": "11010",
+      "D": "10101"
+    },
+    "answer": "A",
+    "explanation": "25 = 16 + 8 + 1, ya'ni 11001₂.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d9-3-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "2 KB necha bitga teng?",
+    "image": null,
+    "options": {
+      "A": "8192",
+      "B": "16384",
+      "C": "4096",
+      "D": "2048"
+    },
+    "answer": "B",
+    "explanation": "2 KB = 2·1024 bayt = 2048 bayt; 2048·8 = 16384 bit.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d9-4-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Excelda A1 = 5, B1 = 3 bo'lsa, =A1*B1+A1 formulaning natijasi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "15",
+      "B": "13",
+      "C": "20",
+      "D": "25"
+    },
+    "answer": "C",
+    "explanation": "5·3 + 5 = 20.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d9-5-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python tilida print(7 // 2) ifodasi qanday natija chiqaradi?",
+    "image": null,
+    "options": {
+      "A": "3.5",
+      "B": "4",
+      "C": "3",
+      "D": "2"
+    },
+    "answer": "C",
+    "explanation": "// butun qismga bo'lish amali: 7 // 2 = 3.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d9-6-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python tilida print(2 ** 5 % 7) ifodasi nimani chiqaradi?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "3",
+      "D": "2"
+    },
+    "answer": "A",
+    "explanation": "2 ** 5 = 32, 32 % 7 = 4.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d9-7-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "s = 0; for i in range(1, 4): s += i — tsikldan keyin s nechaga teng bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "6",
+      "B": "10",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "A",
+    "explanation": "1 + 2 + 3 = 6.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d9-8-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagilardan qaysi biri to'g'ri yozilgan IPv4 manzil?",
+    "image": null,
+    "options": {
+      "A": "192.168.1.256",
+      "B": "192.168.1.15",
+      "C": "192.168.1.1.5",
+      "D": "192.168.1"
+    },
+    "answer": "B",
+    "explanation": "IPv4 manzil 4 ta 0–255 oralig'idagi sondan iborat.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d9-9-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "3 ta o'zgaruvchili mantiqiy ifodaning rostlik jadvali necha qatordan iborat?",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "8",
+      "C": "6",
+      "D": "9"
+    },
+    "answer": "B",
+    "explanation": "2³ = 8 ta turli kombinatsiya mavjud.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d9-10-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "8 bitli ikkilik kod yordamida nechta turli qiymatni ifodalash mumkin?",
+    "image": null,
+    "options": {
+      "A": "255",
+      "B": "256",
+      "C": "512",
+      "D": "128"
+    },
+    "answer": "B",
+    "explanation": "2⁸ = 256.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d9-11-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ma'lumotlar bazasida birlamchi kalitning vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Jadvaldagi barcha maydonlarni yashirish",
+      "B": "Jadvaldagi har bir yozuvni yagona aniqlash",
+      "C": "Jadvaldagi yozuvlarni nusxalash",
+      "D": "Jadval nomini o'zgartirish"
+    },
+    "answer": "B",
+    "explanation": "Birlamchi kalit qiymatlari takrorlanmaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d9-12-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "HTMLda gipermurojaat (havola) yaratish uchun qaysi teg ishlatiladi?",
+    "image": null,
+    "options": {
+      "A": "<a>",
+      "B": "<img>",
+      "C": "<b>",
+      "D": "<p>"
+    },
+    "answer": "A",
+    "explanation": "<a href=\"...\"> havola hosil qiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d9-13-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "DNS serverining asosiy vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Tarmoq tezligini oshirish",
+      "B": "Fayllarni arxivlash",
+      "C": "Elektron pochtani shifrlash",
+      "D": "Domen nomini IP-manzilga aylantirish"
+    },
+    "answer": "D",
+    "explanation": "DNS saytning nomini raqamli manzilga o'giradi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d9-14-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "5, 2, 4, 1 massivga «pufakchali saralash»ning birinchi o'tishi qo'llanilsa, natija qanday bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "2 5 4 1",
+      "B": "1 2 4 5",
+      "C": "5 4 2 1",
+      "D": "2 4 1 5"
+    },
+    "answer": "D",
+    "explanation": "Qo'shni elementlar almashinib, eng katta son (5) oxirga o'tadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d9-15-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kompyuter tarmog'ida «protokol» nima?",
+    "image": null,
+    "options": {
+      "A": "Foydalanuvchi parol ro'yxati",
+      "B": "Tarmoq kabelining turi",
+      "C": "Ma'lumot almashish qoidalari to'plami",
+      "D": "Brauzer dasturi nomi"
+    },
+    "answer": "C",
+    "explanation": "Protokol qurilmalar o'zaro qanday muloqot qilishini belgilaydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3570-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python da quyidagi kod qanday natija beradi?def kvadrat(x): return x * xprint(kvadrat(4))",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "16",
+      "C": "Xato",
+      "D": "44"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 16",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3572-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Quyidagi Python kodining natijasi nima?arr = [10, 20, 30, 40, 50]print(arr[2])",
+    "image": null,
+    "options": {
+      "A": "40",
+      "B": "20",
+      "C": "10",
+      "D": "30"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 30",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3574-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python da quyidagi kod natijasi nima?narx = [3, 1, 4, 1, 5, 9, 2, 6]narx.sort()print(narx[0])",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "3",
+      "C": "6",
+      "D": "9"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 1",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3576-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python da quyidagi kod nima chiqaradi?sonlar = [1, 2, 3, 4, 5]natija = [x**2 for x in sonlar if x % 2 == 0]print(natija)",
+    "image": null,
+    "options": {
+      "A": "[1, 4, 9, 16, 25]",
+      "B": "[2, 4]",
+      "C": "[4, 16]",
+      "D": "[1, 9, 25]"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: [4, 16]",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3579-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python da quyidagi kod natijasi nima?def son(a, b, c=10): return a + b + cprint(son(1, 2))",
+    "image": null,
+    "options": {
+      "A": "12",
+      "B": "3",
+      "C": "Xato",
+      "D": "13"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 13",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3581-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python da dictionary (lug'at) da qiymatga qanday murojaat qilinadi?",
+    "image": null,
+    "options": {
+      "A": "d.get[\"kalit\"]",
+      "B": "d.value(\"kalit\")",
+      "C": "d[0]",
+      "D": "d[\"kalit\"]"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: d[\"kalit\"]",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3582-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python da quyidagi kod natijasi nima?roʻyxat = [1, 2, 3]roʻyxat.append(4)roʻyxat.remove(2)print(roʻyxat)",
+    "image": null,
+    "options": {
+      "A": "[2, 3, 4]",
+      "B": "[1, 2, 3, 4]",
+      "C": "[1, 3, 4]",
+      "D": "[1, 3]"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: [1, 3, 4]",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3583-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Funksiyadan funksiyani qaytarish (higher-order function) qanday nomlanadi?",
+    "image": null,
+    "options": {
+      "A": "Lambda funksiya",
+      "B": "Rekursiya",
+      "C": "Yuqori tartibli funksiya (higher-order function)",
+      "D": "Dekorator"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Yuqori tartibli funksiya (higher-order function)",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3584-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python da quyidagi kod nima chiqaradi?s = \"Informatika\"print(s[0:4])",
+    "image": null,
+    "options": {
+      "A": "Inform",
+      "B": "Infor",
+      "C": "Info",
+      "D": "nfor"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Info",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3585-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python da try-except bloki nima uchun ishlatiladi?",
+    "image": null,
+    "options": {
+      "A": "O'zgaruvchi e'lon qilish uchun",
+      "B": "Xatolarni (exception) ushlash va dastur to'xtab qolmasligini ta'minlash uchun",
+      "C": "Tsikl yaratish uchun",
+      "D": "Funksiya chaqirish uchun"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Xatolarni (exception) ushlash va dastur to'xtab qolmasligini ta'minlash uchun",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3586-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python da quyidagi kod natijasi nima?print(type(3.14))",
+    "image": null,
+    "options": {
+      "A": "<class 'double'>",
+      "B": "<class 'string'>",
+      "C": "<class 'int'>",
+      "D": "<class 'float'>"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: <class 'float'>",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3588-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Quyidagi Python kodi nima chiqaradi?sonlar = list(range(1, 6))print(sum(sonlar))",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "6",
+      "C": "14",
+      "D": "15"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 15",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3589-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python da tuple va list o'rtasidagi asosiy farq nima?",
+    "image": null,
+    "options": {
+      "A": "List o'zgarmas, tuple o'zgaruvchan",
+      "B": "Tuple o'zgarmas (immutable), list o'zgaruvchan (mutable)",
+      "C": "Tuple faqat raqam, list har qanday tur saqlaydi",
+      "D": "Ular o'rtasida hech qanday farq yo'q"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Tuple o'zgarmas (immutable), list o'zgaruvchan (mutable)",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3590-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python da quyidagi kod natijasi nima?def f(lst): lst.append(99)arr = [1, 2, 3]f(arr)print(arr)",
+    "image": null,
+    "options": {
+      "A": "[1, 2, 3, 99]",
+      "B": "[]",
+      "C": "[1, 2, 3]",
+      "D": "Xato"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: [1, 2, 3, 99]",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-inf-3591-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python da closures (yopilmalar) nima va qachon hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Global o'zgaruvchilarni funksiya ichida ishlatish usuli",
+      "B": "Ichki funksiya tashqi funksiyaning o'zgaruvchilarini \"yodlab\" qolishi; tashqi funksiya tugagandan keyin ham ichki funksiya unga murojaat qila oladi",
+      "C": "Dasturni xatolardan himoya qilish mexanizmi",
+      "D": "Funksiyaning o'zini o'zi chaqirishi — rekursiyaning boshqa nomi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Ichki funksiya tashqi funksiyaning o'zgaruvchilarini \"yodlab\" qolishi; tashqi funksiya tugagandan keyin ham ichki funksiya unga murojaat qila oladi",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3592-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Quyidagi Python kodining natijasini aniqlang:def make_adder(n): def adder(x): return x + n return adderadd5 = make_adder(5)print(add5(10))",
+    "image": null,
+    "options": {
+      "A": "50",
+      "B": "5",
+      "C": "15",
+      "D": "10"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 15",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3594-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Quyidagi Python kodining chiqishi nima?arr = [1, 2, 3, 4, 5]print(arr[::-1])",
+    "image": null,
+    "options": {
+      "A": "[1, 2, 3, 4, 5]",
+      "B": "Xato",
+      "C": "[5, 4, 3, 2, 1]",
+      "D": "[]"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: [5, 4, 3, 2, 1]",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3595-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python da quyidagi kod chiqishini aniqlang:def gen(): yield 1 yield 2 yield 3g = gen()print(next(g))print(next(g))",
+    "image": null,
+    "options": {
+      "A": "3 va 3",
+      "B": "Xato",
+      "C": "1 va 1",
+      "D": "1 va 2"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 1 va 2",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3597-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python da quyidagi kod natijasi nima?matrix = [[i*j for j in range(1,4)] for i in range(1,4)]print(matrix[1][2])",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "6",
+      "C": "2",
+      "D": "3"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 6",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-inf-3599-s9",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Dasturlash asoslari",
+    "question": "Python da quyidagi kod natijasi nima?a = [1, 2, 3]b = ab.append(4)print(a)",
+    "image": null,
+    "options": {
+      "A": "[4]",
+      "B": "[1, 2, 3, 4]",
+      "C": "Xato",
+      "D": "[1, 2, 3]"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: [1, 2, 3, 4]",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-m9-1-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "TIMSS nima?",
+    "image": null,
+    "options": {
+      "A": "Xorijiy tillar bo'yicha xalqaro imtihon tizimi",
+      "B": "Matematika va tabiiy fanlar bo'yicha xalqaro baholash tadqiqoti",
+      "C": "Maktab darsliklarini reytinglash usuli",
+      "D": "O'qituvchilar attestatsiyasining milliy dasturi"
+    },
+    "answer": "B",
+    "explanation": "TIMSS o'quvchilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda solishtiradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-m9-2-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Mulohaza yuritish ko'nikmasiga qaysi faoliyat xos?",
+    "image": null,
+    "options": {
+      "A": "Dalillar asosida xulosa chiqarib, fikrni asoslash",
+      "B": "Tayyor javobni takrorlab aytish",
+      "C": "Jadvaldagi sonni daftarga ko'chirish",
+      "D": "Ta'rifni so'zma-so'z yodlab olish"
+    },
+    "answer": "A",
+    "explanation": "Mulohaza dalilga tayanib fikr yuritishni talab qiladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-m9-3-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Tadqiqotni loyihalashda dastlabki qadam qaysi?",
+    "image": null,
+    "options": {
+      "A": "Natijani oldindan yozib qo'yish",
+      "B": "Savol yoki gipotezani shakllantirish",
+      "C": "Xulosani e'lon qilish",
+      "D": "Ma'lumotni tahlil qilmasdan yakunlash"
+    },
+    "answer": "B",
+    "explanation": "Tadqiqot aniq savol yoki gipotezadan boshlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-m9-4-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Dalilga asoslangan xulosaning belgisi qaysi?",
+    "image": null,
+    "options": {
+      "A": "U kuzatilgan ma'lumotlarga tayanadi va qayta tekshirilishi mumkin",
+      "B": "U ma'lumotlarsiz, taxmin bilan chiqariladi",
+      "C": "U o'qituvchining shaxsiy fikriga asoslanadi",
+      "D": "U bitta kuzatuvga qarab shoshilib chiqariladi"
+    },
+    "answer": "A",
+    "explanation": "Ishonchli xulosa ma'lumotlar bilan tasdiqlanadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-m9-5-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "question": "Muqobil tushuntirishlarni baholash nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Izohlarni sinf ovoziga qo'yib hal qilish",
+      "B": "Birinchi eshitilgan izohni to'g'ri deb qabul qilish",
+      "C": "Bir hodisaning bir necha izohini dalil bilan solishtirish",
+      "D": "Barcha izohlarni tekshirib ko'rmasdan rad etish"
+    },
+    "answer": "C",
+    "explanation": "Tanlov dalillarning kuchiga qarab amalga oshiriladi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-d9-1-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Maydoni jihatidan O'zbekistonning eng katta viloyati qaysi?",
+    "image": null,
+    "options": {
+      "A": "Buxoro viloyati",
+      "B": "Xorazm viloyati",
+      "C": "Qashqadaryo viloyati",
+      "D": "Navoiy viloyati"
+    },
+    "answer": "D",
+    "explanation": "Navoiy viloyati maydoni 100 ming km² dan ortiq.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d9-2-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ekvatorning uzunligi taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "10 000 km",
+      "B": "80 000 km",
+      "C": "40 000 km",
+      "D": "20 000 km"
+    },
+    "answer": "C",
+    "explanation": "Ekvator uzunligi 40 075 km atrofida.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d9-3-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Boshlang'ich (nolinchi) meridian qaysi shahar yaqinidan o'tadi?",
+    "image": null,
+    "options": {
+      "A": "Parij",
+      "B": "Moskva",
+      "C": "Nyu-York",
+      "D": "Grinvich"
+    },
+    "answer": "D",
+    "explanation": "Grinvich meridiani 0° deb qabul qilingan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d9-4-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Atmosfera havosida eng ko'p miqdorni qaysi gaz tashkil etadi?",
+    "image": null,
+    "options": {
+      "A": "Azot (taxminan 78%)",
+      "B": "Kislorod (taxminan 21%)",
+      "C": "Argon (0,93%)",
+      "D": "Karbonat angidrid (0,04%)"
+    },
+    "answer": "A",
+    "explanation": "Azot hajmi bo'yicha taxminan 78% ni tashkil etadi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d9-5-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Londonda (UTC+0) soat 12:00 bo'lsa, Toshkentda (UTC+5) soat necha bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "07:00",
+      "B": "15:00",
+      "C": "12:00",
+      "D": "17:00"
+    },
+    "answer": "D",
+    "explanation": "Toshkent London vaqtidan 5 soat oldinda.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d9-6-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Masshtab 1:100 000 bo'lgan xaritada 3 sm masofa haqiqatda necha km ga teng?",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "0,3",
+      "C": "30",
+      "D": "300"
+    },
+    "answer": "A",
+    "explanation": "1 sm xaritada 1 km ga teng, 3 sm = 3 km.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d9-7-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Dunyodagi eng chuqur ko'l qaysi?",
+    "image": null,
+    "options": {
+      "A": "Baykal ko'li",
+      "B": "Viktoriya ko'li",
+      "C": "Yuqori ko'l",
+      "D": "Tanganika ko'li"
+    },
+    "answer": "A",
+    "explanation": "Baykalning chuqurligi 1600 m dan ortiq.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d9-8-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Amudaryo qaysi suv havzasiga quyiladi?",
+    "image": null,
+    "options": {
+      "A": "Orol dengizi",
+      "B": "Qora dengiz",
+      "C": "Kaspiy dengizi",
+      "D": "Balxash ko'li"
+    },
+    "answer": "A",
+    "explanation": "Amudaryo tarixan Orol dengiziga quyilgan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d9-9-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston bilan nechta davlat quruqlik chegarasiga ega?",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "6",
+      "D": "4"
+    },
+    "answer": "B",
+    "explanation": "Qozog'iston, Qirg'iziston, Tojikiston, Afg'oniston va Turkmaniston.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d9-10-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Eng kichik okean qaysi?",
+    "image": null,
+    "options": {
+      "A": "Shimoliy Muz okeani",
+      "B": "Hind okeani",
+      "C": "Atlantika okeani",
+      "D": "Tinch okean"
+    },
+    "answer": "A",
+    "explanation": "Shimoliy Muz okeani maydoni jihatidan eng kichigi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d9-11-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Magmatik tog' jinslari qanday hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Cho'kindilarning to'planishidan",
+      "B": "Organizmlar qoldig'idan",
+      "C": "Magmaning sovib qotishidan",
+      "D": "Jinslarning yuqori bosimda o'zgarishidan"
+    },
+    "answer": "C",
+    "explanation": "Qotgan magmadan granit, bazalt kabi jinslar hosil bo'ladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d9-12-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Pasttekisliklar dengiz sathidan qancha balandlikkacha bo'lgan yerlarni o'z ichiga oladi?",
+    "image": null,
+    "options": {
+      "A": "1000 m gacha",
+      "B": "200 m gacha",
+      "C": "500 m gacha",
+      "D": "2000 m gacha"
+    },
+    "answer": "B",
+    "explanation": "Pasttekisliklar 0–200 m balandlikda joylashgan.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d9-13-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tundra zonasi asosan qaysi iqlim mintaqalarida joylashgan?",
+    "image": null,
+    "options": {
+      "A": "Arktik va subarktik",
+      "B": "Tropik",
+      "C": "Subtropik",
+      "D": "Ekvatorial"
+    },
+    "answer": "A",
+    "explanation": "Tundra sovuq, yer osti muzlagan hududlarda uchraydi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d9-14-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyoshdan Yerga yorug'lik taxminan necha daqiqada yetib keladi?",
+    "image": null,
+    "options": {
+      "A": "8 soatda",
+      "B": "8 daqiqada",
+      "C": "8 soniyada",
+      "D": "80 daqiqada"
+    },
+    "answer": "B",
+    "explanation": "Masofa 150 mln km, yorug'lik tezligi bilan taxminan 8 daqiqa.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d9-15-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yer o'z o'qi atrofida bir marta to'liq aylanishi uchun qancha vaqt sarflaydi?",
+    "image": null,
+    "options": {
+      "A": "Taxminan 30 kun",
+      "B": "Taxminan 24 soat",
+      "C": "Taxminan 12 soat",
+      "D": "Taxminan 365 kun"
+    },
+    "answer": "B",
+    "explanation": "Yerning o'z o'qi atrofida aylanishi sutkani hosil qiladi.",
+    "session": 9,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-geo-3792-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
+    "question": "Dengiz sathidan hisoblaganda Yerdagi eng baland cho'qqi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Kanchenjanga",
+      "B": "K2 (Chogori)",
+      "C": "Everest (Chomolungma)",
+      "D": "Lxotse"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Everest (Chomolungma)",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3794-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Gidrosfera (okean, daryo, ko'l, suv resurslari)",
+    "question": "Dunyo bo'yicha eng chuqur okean o'yiqligi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Java o'yiqligi",
+      "B": "Mariana o'yiqligi",
+      "C": "Puerto-Riko o'yiqligi",
+      "D": "Tonga o'yiqligi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Mariana o'yiqligi",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3795-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Gidrosfera (okean, daryo, ko'l, suv resurslari)",
+    "question": "Mariana cho'kmasining eng chuqur nuqtasi (Challenger chuqurligi) taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "Taxminan 11 000 m",
+      "B": "Taxminan 9200 m",
+      "C": "Taxminan 7500 m",
+      "D": "Taxminan 5000 m"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Taxminan 11 000 m",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3796-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
+    "question": "Yirik tog' tizmalarini hosil qiluvchi asosiy ichki (endogen) jarayon qaysi?",
+    "image": null,
+    "options": {
+      "A": "Plitalar to'qnashuvi va ko'tarilish",
+      "B": "Shamol eroziyasi",
+      "C": "Muzlik erishi",
+      "D": "Oqar suv eroziyasi"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Plitalar to'qnashuvi va ko'tarilish",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3805-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
+    "question": "Ob va Irtish daryolari oqadigan, Ural bilan Yenisey oralig'idagi keng tekislik qaysi?",
+    "image": null,
+    "options": {
+      "A": "Markaziy Sibir platosi",
+      "B": "Sharqiy Yevropa tekisligi",
+      "C": "Turon tekisligi",
+      "D": "G'arbiy Sibir tekisligi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: G'arbiy Sibir tekisligi",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3808-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Tabiiy resurslar va ekologik muammolar",
+    "question": "Foydali qazilmalar xossasi va ishlatilishiga ko'ra qanday guruhlarga bo'linadi?",
+    "image": null,
+    "options": {
+      "A": "Dengiz va quruqlik",
+      "B": "Katta va kichik",
+      "C": "Yonuvchan, rudali va norudali",
+      "D": "Eski va yangi"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Yonuvchan, rudali va norudali",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3810-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
+    "question": "Litosfera plitalarining harakatlanish o'rtacha tezligi qancha?",
+    "image": null,
+    "options": {
+      "A": "Yiliga 1-5 m",
+      "B": "Yiliga 10-50 m",
+      "C": "Yiliga 2-10 sm",
+      "D": "Yiliga 1 mm"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Yiliga 2-10 sm",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3812-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
+    "question": "\"Olovli halqa\" nima?",
+    "image": null,
+    "options": {
+      "A": "Tinch okeani atrofidagi vulqon va zilzila zonasi",
+      "B": "Afrikadagi vulqon tizmalari",
+      "C": "Atlantikadagi o'rta okean tizmasi",
+      "D": "Hindiston plitasining shimoliy chegarasi"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Tinch okeani atrofidagi vulqon va zilzila zonasi",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3813-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
+    "question": "Graben nima?",
+    "image": null,
+    "options": {
+      "A": "Vulqon krateri",
+      "B": "Dengiz tubidagi tog' tizmasi",
+      "C": "Yoriqlar orasida cho'kkan blok",
+      "D": "Tog' tizmasining eng baland nuqtasi"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Yoriqlar orasida cho'kkan blok",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3814-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "O'zbekiston tabiiy geografiyasi",
+    "question": "O'rta Osiyo tog' tizmalari qaysi tektonik plitalar to'qnashuvidan hosil bo'lgan?",
+    "image": null,
+    "options": {
+      "A": "Hindiston va Yevrosiyo plitalari",
+      "B": "Afrika va Yevropa plitalari",
+      "C": "Tinch okeani va Shimoliy Amerika plitalari",
+      "D": "Arab va Afrika plitalari"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Hindiston va Yevrosiyo plitalari",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3815-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Tabiiy resurslar va ekologik muammolar",
+    "question": "Neft va gaz qaysi jins turida ko'proq to'planadi?",
+    "image": null,
+    "options": {
+      "A": "Metamorfik jinslarda",
+      "B": "Magmatik jinslarda",
+      "C": "G'ovak cho'kindi jinslarda",
+      "D": "Kristall jinslarda"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: G'ovak cho'kindi jinslarda",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3816-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
+    "question": "Horst nima?",
+    "image": null,
+    "options": {
+      "A": "Okean o'yig'i",
+      "B": "Cho'kindi jins qatlami",
+      "C": "Yoriqlar orasida ko'tarilgan blok",
+      "D": "Vulqon konusi"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Yoriqlar orasida ko'tarilgan blok",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3817-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
+    "question": "Karst relyefi qanday hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Muzlik harakatidan",
+      "B": "Vulqon otilishidan",
+      "C": "Shamol eroziyasidan",
+      "D": "Eruvchan jinslarning suvda erishidan"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Eruvchan jinslarning suvda erishidan",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3819-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
+    "question": "Metamorfik jinslar qanday hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Cho'kindilarning suv ostida qatlanishidan",
+      "B": "Jinslarning bosim va harorat ta'sirida qayta kristallanishidan",
+      "C": "Vulqon kulining qotishidan",
+      "D": "Magmaning yer yuzasida sovishidan"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Jinslarning bosim va harorat ta'sirida qayta kristallanishidan",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3820-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
+    "question": "Zilzilaning magnitudasi qaysi asbob ma'lumotlari asosida aniqlanadi?",
+    "image": null,
+    "options": {
+      "A": "Barometr",
+      "B": "Seysmograf",
+      "C": "Anemometr",
+      "D": "Gigrometr"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Seysmograf",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3821-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Tabiiy resurslar va ekologik muammolar",
+    "question": "Karbon (toshko'mir) davri qaysi foydali qazilma bilan bog'liq?",
+    "image": null,
+    "options": {
+      "A": "Toshko'mir",
+      "B": "Temir rudasi",
+      "C": "Oltin rudasi",
+      "D": "Tuz"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Toshko'mir",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3822-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Tabiiy resurslar va ekologik muammolar",
+    "question": "Gidrotermik rudali konlar qanday hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Meteorit yotqiziqlaridan",
+      "B": "Shamol chang to'plashidan",
+      "C": "Dengiz suvi bug'lanishidan",
+      "D": "Issiq eritmalar yoriqlarda sovib metall cho'ktirishidan"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Issiq eritmalar yoriqlarda sovib metall cho'ktirishidan",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3823-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "O'zbekiston iqtisodiy va ijtimoiy geografiyasi",
+    "question": "Muruntov oltin koni (dunyodagi eng yirik ochiq konlardan biri) qaysi viloyatda joylashgan?",
+    "image": null,
+    "options": {
+      "A": "Jizzax",
+      "B": "Navoiy",
+      "C": "Qashqadaryo",
+      "D": "Samarqand"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Navoiy",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3825-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Tabiiy resurslar va ekologik muammolar",
+    "question": "Stratiform (qatlamsimon) kon qanday joylashadi?",
+    "image": null,
+    "options": {
+      "A": "Jins qatlamlariga parallel keng zona bo'lib",
+      "B": "Vulqon konusi ichida",
+      "C": "Mayda tarqoq linzalar shaklida",
+      "D": "Granit massivini kesib o'tuvchi tomir bo'lib"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Jins qatlamlariga parallel keng zona bo'lib",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3826-s9",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
+    "question": "Lyoss (loess) jinsi qanday hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Vulqon kuli yog'ilib",
+      "B": "Muzlik erishidan yirik toshlar to'planib",
+      "C": "Dengizda suv bilan cho'kib",
+      "D": "Shamol mayda changni to'plab"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Shamol mayda changni to'plab",
+    "session": 9,
+    "difficulty": "medium"
   }
 ];
