@@ -52139,5 +52139,2885 @@
     "explanation": "To'g'ri javob: o‘zgarmaydi, ortadi",
     "session": 8,
     "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-m8-1-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Ekologik savodxonlik nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat daraxt ekish",
+      "B": "Faqat sanoatni to'xtatish",
+      "C": "Atrof-muhitga ta'sirni tushunish va mas'uliyat bilan harakat qila olish",
+      "D": "Faqat o'simlik nomlarini yodlash"
+    },
+    "answer": "C",
+    "explanation": "Ekologik savodxonlik – bilim, qadriyat va xatti-harakat uyg'unligi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-m8-2-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Ekotizim nima?",
+    "image": null,
+    "options": {
+      "A": "Tirik organizmlar va ularning yashash muhitining o'zaro bog'liq majmuasi",
+      "B": "Faqat hayvonlar guruhi",
+      "C": "Faqat suv havzasi",
+      "D": "Faqat o'simliklar jamoasi"
+    },
+    "answer": "A",
+    "explanation": "Ekotizim – biotik va abiotik omillar birligi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-m8-3-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Iqlim o'zgarishining asosiy sabablaridan biri qaysi?",
+    "image": null,
+    "options": {
+      "A": "Yer o'qining yo'qolishi",
+      "B": "Quyoshning o'chishi",
+      "C": "Atmosferada issiqxona gazlari (CO₂, CH₄) miqdorining oshishi",
+      "D": "Okeanlarning qurishi"
+    },
+    "answer": "C",
+    "explanation": "Issiqxona gazlari harorat oshishiga olib keladi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-m8-4-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Barqaror rivojlanish tamoyili nimani nazarda tutadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat iqtisodiy o'sish",
+      "B": "Hozirgi ehtiyojlarni kelajak avlod imkoniyatiga zarar yetkazmasdan qondirish",
+      "C": "Resurslarni tezroq sarflash",
+      "D": "Faqat tabiatni muhofaza qilish"
+    },
+    "answer": "B",
+    "explanation": "Barqarorlik – ehtiyojlar va imkoniyatlar muvozanati.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-m8-5-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Tabiiy resurslardan oqilona foydalanishga qaysi misol to'g'ri keladi?",
+    "image": null,
+    "options": {
+      "A": "Suvni tejash va chiqindini qayta ishlash",
+      "B": "Suvni oqizib qo'yish",
+      "C": "Chiqindini yoqib yuborish",
+      "D": "O'rmonni to'liq kesish"
+    },
+    "answer": "A",
+    "explanation": "Tejash va qayta ishlash resurslarni asraydi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-geo-d8-1-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Orol dengizi tubining qurishi natijasida hosil bo'lgan cho'l qaysi?",
+    "image": null,
+    "options": {
+      "A": "Qizilqum",
+      "B": "Qoraqum",
+      "C": "Moyunqum",
+      "D": "Orolqum"
+    },
+    "answer": "D",
+    "explanation": "Orolqum – Orol dengizi o'rnidagi yangi cho'l.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d8-2-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Orol dengizi muammosining asosiy sababi nima?",
+    "image": null,
+    "options": {
+      "A": "Amudaryo va Sirdaryo suvining sug'orishga ko'p olinishi",
+      "B": "Dengiz oqimlari",
+      "C": "Zilzila",
+      "D": "Yog'inning ko'payishi"
+    },
+    "answer": "A",
+    "explanation": "Daryolar suvi dengizga yetib bormay qolgan.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d8-3-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ekologik izdagi «uglerod izi» nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Yerdagi kumush miqdorini",
+      "B": "O'rmon zichligini",
+      "C": "Faoliyat natijasida chiqadigan issiqxona gazlari miqdorini",
+      "D": "Tuproq qatlami qalinligini"
+    },
+    "answer": "C",
+    "explanation": "Uglerod izi – CO₂-ekvivalent chiqindilar.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d8-4-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Cho'llanish jarayoniga qaysi omil sabab bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Yog'inning ko'payishi",
+      "B": "Haddan tashqari o'tlatish va o'rmonlarning kesilishi",
+      "C": "Sug'orishni optimallashtirish",
+      "D": "Daraxt ekish"
+    },
+    "answer": "B",
+    "explanation": "Antropogen ta'sir cho'llanishni kuchaytiradi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d8-5-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Iqlim o'zgarishi bo'yicha xalqaro bitim qaysi?",
+    "image": null,
+    "options": {
+      "A": "Parij kelishuvi",
+      "B": "Bern konventsiyasi",
+      "C": "Montevideo shartnomasi",
+      "D": "Vena konventsiyasi"
+    },
+    "answer": "A",
+    "explanation": "2015-yil Parij kelishuvi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d8-6-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yer atmosferasining qaysi qatlamida ozon qatlami joylashgan?",
+    "image": null,
+    "options": {
+      "A": "Ekzosferada",
+      "B": "Stratosferada",
+      "C": "Troposferada",
+      "D": "Mezosferada"
+    },
+    "answer": "B",
+    "explanation": "Ozon qatlami stratosferada.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d8-7-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Dunyodagi eng katta chuchuk suv zaxirasi qaerda to'plangan?",
+    "image": null,
+    "options": {
+      "A": "Atmosferada",
+      "B": "Ko'llarda",
+      "C": "Muzliklarda",
+      "D": "Daryolarda"
+    },
+    "answer": "C",
+    "explanation": "Muzliklarda chuchuk suvning katta qismi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d8-8-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tropik yomg'ir o'rmonlari asosan qaysi qit'ada eng katta maydonni egallaydi?",
+    "image": null,
+    "options": {
+      "A": "Avstraliya",
+      "B": "Shimoliy Amerika",
+      "C": "Yevropa",
+      "D": "Janubiy Amerika (Amazoniya)"
+    },
+    "answer": "D",
+    "explanation": "Amazoniya – eng katta tropik o'rmon.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d8-9-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekistonning ekologik muammosi bo'lgan hudud qaysi?",
+    "image": null,
+    "options": {
+      "A": "Toshkent botanika bog'i",
+      "B": "Fargona vodiysi markazi",
+      "C": "Zarafshon o'rmoni",
+      "D": "Orolbo'yi"
+    },
+    "answer": "D",
+    "explanation": "Orolbo'yi – ekologik halokat hududi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d8-10-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Barqaror rivojlanish maqsadlari (SDG) nechta?",
+    "image": null,
+    "options": {
+      "A": "8 ta",
+      "B": "25 ta",
+      "C": "10 ta",
+      "D": "17 ta"
+    },
+    "answer": "D",
+    "explanation": "BMT 2030 kun tartibi – 17 maqsad.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d8-11-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tuproq eroziyasining oldini oluvchi chora qaysi?",
+    "image": null,
+    "options": {
+      "A": "O'tlatishni ko'paytirish",
+      "B": "O'rmonlarni kesish",
+      "C": "Yerlarni shudgorlamasdan qoldirish",
+      "D": "Daraxt va butalar ekish (himoya o'rmon polosalari)"
+    },
+    "answer": "D",
+    "explanation": "O'simlik tuproqni mustahkamlaydi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d8-12-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Eng ko'p karbonat angidrid chiqaradigan sanoat tarmog'i qaysi?",
+    "image": null,
+    "options": {
+      "A": "Qishloq xo'jaligi bog'dorchiligi",
+      "B": "Hunarmandchilik",
+      "C": "Turizm xizmati",
+      "D": "Energetika (yoqilg'i yoqish)"
+    },
+    "answer": "D",
+    "explanation": "Fotoqazilma yoqilg'i yonishi asosiy manba.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d8-13-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi okean oqimi iliq oqim hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Labrador oqimi",
+      "B": "Golfstrim",
+      "C": "Peru oqimi",
+      "D": "Bengal sovuq oqimi"
+    },
+    "answer": "B",
+    "explanation": "Golfstrim – Yevropa iqlimini yumshatadi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d8-14-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yer yuzida o'rtacha harorat oshganda dengiz sathining ko'tarilishiga sabab nima?",
+    "image": null,
+    "options": {
+      "A": "Quyosh tutilishi",
+      "B": "Yer o'qining og'ishi",
+      "C": "Muzliklar erishi va suvning kengayishi",
+      "D": "Yog'inning kamayishi"
+    },
+    "answer": "C",
+    "explanation": "Issiqlik suv hajmini oshiradi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d8-15-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Qizil kitob»ga qaysi organizmlar kiritiladi?",
+    "image": null,
+    "options": {
+      "A": "Faqat o'simlik turlari",
+      "B": "Yo'qolib ketish xavfi ostidagi turlar",
+      "C": "Faqat uy hayvonlari",
+      "D": "Faqat zararkunandalar"
+    },
+    "answer": "B",
+    "explanation": "Qizil kitob noyob va xavf ostidagi turlar ro'yxati.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-geo-3365-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Ellipsoid va geoid o'rtasidagi farq (undulation) nima uchun muhim?",
+    "image": null,
+    "options": {
+      "A": "GPS balandliklarini dengiz sathiga nisbatan to'g'ri balandliklarga aylantirish uchun zarur bo'lgan tuzatishni beradi",
+      "B": "Faqat badiiy xaritachilik uchun ahamiyati bor",
+      "C": "Faqat okeanografiyada qo'llaniladi",
+      "D": "Atmosfera bosimini hisoblashda ishlatiladi"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: GPS balandliklarini dengiz sathiga nisbatan to'g'ri balandliklarga aylantirish uchun zarur bo'lgan tuzatishni beradi",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-geo-3367-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Kartometriya nima va u qanday amaliy ahamiyatga ega?",
+    "image": null,
+    "options": {
+      "A": "Xaritalardan masofa, maydon, balandlik va boshqa miqdoriy ko'rsatkichlarni o'lchash fani; transport, qurilish va harbiy rejalashtirishda qo'llaniladi",
+      "B": "Koordinata tizimlarini standartlashtirish fani",
+      "C": "Xarita ko'paytirishning sanoat usuli",
+      "D": "Xaritalar tarixini o'rganuvchi fan"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Xaritalardan masofa, maydon, balandlik va boshqa miqdoriy ko'rsatkichlarni o'lchash fani; transport, qurilish va harbiy rejalashtirishda qo'llaniladi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3369-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Kartografiya va geografik koordinatalar",
+    "question": "Antimeridian (180° meridian) xalqaro amaliyotda qanday muammo tug'diradi va u qanday hal etilgan?",
+    "image": null,
+    "options": {
+      "A": "U faqat dengiz navigatsiyasida muammo keltirib chiqaradi",
+      "B": "Bu muammo hali ham hal etilmagan va xalqaro standart yo'q",
+      "C": "U iqlim hisob-kitoblarida qiyinchilik tug'diradi; havo harorati o'rtacha ko'rsatkichi hisoblab chiqiladi",
+      "D": "U koordinata tizimida musbat va manfiy uzunliklar chegarasi bo'lib, xaritalar va navigatsiya dasturlarida maxsus matematik muolajalar bilan hal etiladi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: U koordinata tizimida musbat va manfiy uzunliklar chegarasi bo'lib, xaritalar va navigatsiya dasturlarida maxsus matematik muolajalar bilan hal etiladi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3442-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "Oy tutilishida Yer soyasining doira shaklini dalil qilib, Yerning sharsimonligini asoslagan qadimgi yunon olimi kim?",
+    "image": null,
+    "options": {
+      "A": "Nyuton",
+      "B": "Kopernik",
+      "C": "Galiley",
+      "D": "Aristotel"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Aristotel",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3445-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "Yerning Quyoshdan o'rtacha masofasi qancha?",
+    "image": null,
+    "options": {
+      "A": "50 mln km",
+      "B": "300 mln km",
+      "C": "100 mln km",
+      "D": "150 mln km"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 150 mln km",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3447-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "Mantiya Yerning ichki qatlamlari orasida qayerda joylashgan?",
+    "image": null,
+    "options": {
+      "A": "Gidrosfera va biosfera orasida",
+      "B": "Yadro va markaz orasida",
+      "C": "Litosfera va atmosfera orasida",
+      "D": "Po'st va yadro orasida"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Po'st va yadro orasida",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3448-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "21-iyunda Shimoliy yarim sharda qaysi astronomik hodisa kuzatiladi?",
+    "image": null,
+    "options": {
+      "A": "Qishki kunduzgi to'xtash",
+      "B": "Yozgi kunduzgi to'xtash",
+      "C": "Bahorgi tengkunlik",
+      "D": "Kuzgi tengkunlik"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Yozgi kunduzgi to'xtash",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3450-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "Yer ellipsoidining ekvatorial radiusi a = 6378,137 km, qutbiy radiusi b = 6356,752 km. Yassilanish (siqilish) f = (a - b) / a taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "1/298",
+      "B": "1/30",
+      "C": "1/150",
+      "D": "1/1000"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 1/298",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3452-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "Kepler 1-qonuniga ko'ra Yer orbitasi qanday shaklda?",
+    "image": null,
+    "options": {
+      "A": "Spiral",
+      "B": "Parabola",
+      "C": "Aniq doira",
+      "D": "Ellips"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Ellips",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3453-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "Astenosfera nima?",
+    "image": null,
+    "options": {
+      "A": "Yer po'stining yuqori qatlami",
+      "B": "Yuqori mantiyadagi plastik, qisman erigan qatlam",
+      "C": "Tashqi yadroning bir qismi",
+      "D": "Litosferaning ustki chegarasi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Yuqori mantiyadagi plastik, qisman erigan qatlam",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3454-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "Yerning orbital tezligi (Quyosh atrofida) taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "3 km/s",
+      "B": "29,8 km/s",
+      "C": "11 km/s",
+      "D": "50 km/s"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 29,8 km/s",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3455-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "Moxorovichich (Moho) chegarasi qaysi qatlamlar orasida o'tadi?",
+    "image": null,
+    "options": {
+      "A": "Yer po'sti va mantiya orasidagi chegara",
+      "B": "Tashqi yadro va ichki yadro chegarasi",
+      "C": "Mantiya va yadro orasidagi chegara",
+      "D": "Atmosfera va kosmos orasidagi chegara"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Yer po'sti va mantiya orasidagi chegara",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3456-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "Kepler qonuniga ko'ra sayyora orbitaning qaysi qismida eng tez harakatlanadi?",
+    "image": null,
+    "options": {
+      "A": "Har joyda bir xil tezlikda",
+      "B": "Ekvator tekisligida",
+      "C": "Afeliyda",
+      "D": "Perigeliyda"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Perigeliyda",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-geo-3457-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "22-dekabrda Quyosh nurlari qaysi parallelga tik tushadi?",
+    "image": null,
+    "options": {
+      "A": "Shimoliy qutb doirasi",
+      "B": "Shimoliy tropik (23,5° sh.k.)",
+      "C": "Janubiy tropik (23,5° j.k.)",
+      "D": "Ekvator"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Janubiy tropik (23,5° j.k.)",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3458-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "Ko'ndalang (S) seysmik to'lqinlarning tashqi yadro orqali o'tmasligi Yer ichi haqida nimani isbotlaydi?",
+    "image": null,
+    "options": {
+      "A": "Yer po'stining yupqa ekanligini",
+      "B": "Ichki yadroning suyuq ekanligini",
+      "C": "Tashqi yadroning suyuq ekanligini",
+      "D": "Mantiyaning suyuq ekanligini"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Tashqi yadroning suyuq ekanligini",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3460-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "Okean po'sti va materik po'stining farqi nimada?",
+    "image": null,
+    "options": {
+      "A": "Okean po'sti granit, materik po'sti bazalt",
+      "B": "Ikkalasi bir xil",
+      "C": "Materik po'sti qalinroq va yengilroq",
+      "D": "Okean po'sti qalinroq va yengilroq"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Materik po'sti qalinroq va yengilroq",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3461-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "Yerning magnit maydoni qanday paydo bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Granit jinslari ta'siridan",
+      "B": "Tashqi yadro suyuq metali oqimidan",
+      "C": "Mantiya haroratidan",
+      "D": "Quyosh shamoli ta'siridan"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Tashqi yadro suyuq metali oqimidan",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-geo-3462-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "Yerning o'z o'qi atrofida aylanishi yo'nalishi qanday (yuqoridan, shimoliy qutbdan)?",
+    "image": null,
+    "options": {
+      "A": "Shimoldan janubga",
+      "B": "Soat strelkasiga teskari",
+      "C": "Janubdan shimolga",
+      "D": "Soat strelkasi bo'yicha"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Soat strelkasiga teskari",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3464-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
+    "question": "Yer po'sti va yuqori mantiyaning qattiq qismidan iborat qobiq qanday ataladi?",
+    "image": null,
+    "options": {
+      "A": "Biosfera",
+      "B": "Gidrosfera",
+      "C": "Litosfera",
+      "D": "Astenosfera"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Litosfera",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-geo-3465-s8",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
+    "question": "Yer yadrosi markazining taxminiy harorati qancha?",
+    "image": null,
+    "options": {
+      "A": "10 000 °C",
+      "B": "1000 °C",
+      "C": "5000-6000 °C",
+      "D": "3000 °C"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 5000-6000 °C",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-m8-1-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Takomillashtirilgan o'quv dasturlarining asosiy yondashuvi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Faqat nazorat ishlari",
+      "B": "Kompetensiyaviy yondashuv",
+      "C": "Faqat axborot yodlatish",
+      "D": "Faqat tarjima usuli"
+    },
+    "answer": "B",
+    "explanation": "Dasturlar kompetensiyaga yo'naltirilgan ta'limga asoslanadi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-m8-2-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "O'quv maqsadlari, kutilayotgan natijalar va darslik mazmuni qanday bo'lishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Bir-biridan mustaqil bo'lishi",
+      "B": "Faqat sinov ishiga bog'liq bo'lishi",
+      "C": "Faqat o'qituvchi tanlovi bilan belgilanishi",
+      "D": "O'zaro uyg'un bo'lishi"
+    },
+    "answer": "D",
+    "explanation": "Uyg'unlik dars samaradorligini ta'minlaydi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-m8-3-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Yangi avlod darsliklarining didaktik afzalligi nimada?",
+    "image": null,
+    "options": {
+      "A": "Topshiriqlar tizimi, vizual materiallar va amaliy mashqlarning uyg'unligida",
+      "B": "Faqat savollarning yo'qligida",
+      "C": "Faqat rasmlarning ko'pligida",
+      "D": "Faqat matn hajmining ko'pligida"
+    },
+    "answer": "A",
+    "explanation": "Yangi darsliklar o'quvchini faol o'rganishga yo'naltiradi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-m8-4-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Darslik bilan ishlashning innovatsion usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Darslikni faqat uyga vazifa uchun berish",
+      "B": "Darslik matnini so'zma-so'z yodlatish",
+      "C": "Darslik asosida formativ va summativ baholash topshiriqlarini ishlab chiqish",
+      "D": "Darslikdan butunlay voz kechish"
+    },
+    "answer": "C",
+    "explanation": "Darslik baholash topshiriqlari manbai ham bo'lishi mumkin.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-m8-5-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Tanqidiy fikrlashni rivojlantirishga xizmat qiluvchi topshiriq qaysi?",
+    "image": null,
+    "options": {
+      "A": "Manbani tahlil qilib, o'z fikrini dalil bilan asoslash",
+      "B": "Matnni ko'chirib yozish",
+      "C": "Tayyor javobni takrorlash",
+      "D": "Qoidani yodlash"
+    },
+    "answer": "A",
+    "explanation": "Tahlil va asoslash tanqidiy fikrlashni rivojlantiradi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-tar-d8-1-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Temuriylar davlatiga asos solgan hukmdor kim?",
+    "image": null,
+    "options": {
+      "A": "Husayn Boyqaro",
+      "B": "Shohruh",
+      "C": "Mirzo Ulug'bek",
+      "D": "Amir Temur"
+    },
+    "answer": "D",
+    "explanation": "Temuriylar saltanati 1370-yilda Amir Temur tomonidan tuzilgan.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d8-2-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Amir Temurning mashhur harbiy-siyosiy asari qaysi?",
+    "image": null,
+    "options": {
+      "A": "Shajarai turk",
+      "B": "Temur tuzuklari",
+      "C": "Boburnoma",
+      "D": "Zafarnoma"
+    },
+    "answer": "B",
+    "explanation": "«Temur tuzuklari» – davlat boshqaruvi qoidalari.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d8-3-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mirzo Ulug'bek Samarqandda qurdirgan ilmiy markaz qaysi?",
+    "image": null,
+    "options": {
+      "A": "Go'ri Amir",
+      "B": "Bibi Xonim masjidi",
+      "C": "Registon madrasasi",
+      "D": "Rasadxona"
+    },
+    "answer": "D",
+    "explanation": "1424–1429-yillar, Ulug'bek rasadxonasi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d8-4-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Alisher Navoiy qaysi davlat hukmdori saroyida yashagan?",
+    "image": null,
+    "options": {
+      "A": "Shohruh",
+      "B": "Ulug'bek",
+      "C": "Abu Said",
+      "D": "Husayn Boyqaro"
+    },
+    "answer": "D",
+    "explanation": "Navoiy Husayn Boyqaro (Hirot) saroyida xizmat qilgan.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d8-5-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Zahiriddin Muhammad Bobur qaysi shaharda tug'ilgan?",
+    "image": null,
+    "options": {
+      "A": "Buxoroda",
+      "B": "Andijonda",
+      "C": "Hirotda",
+      "D": "Samarqandda"
+    },
+    "answer": "B",
+    "explanation": "Bobur 1483-yil Andijonda tug'ilgan.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d8-6-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Buxoro amirligi qaysi sulola tomonidan boshqarilgan (XVIII asr oxiridan)?",
+    "image": null,
+    "options": {
+      "A": "Mang'itlar",
+      "B": "Ashtarxoniylar",
+      "C": "Temuriylar",
+      "D": "Shayboniylar"
+    },
+    "answer": "A",
+    "explanation": "1785-yildan mang'itlar sulolasi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d8-7-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qo'qon xonligi qaysi sulola tomonidan asos solingan?",
+    "image": null,
+    "options": {
+      "A": "Qo'ng'irot",
+      "B": "Mingl",
+      "C": "Shayboniylar",
+      "D": "Ashtarxoniylar"
+    },
+    "answer": "B",
+    "explanation": "Qo'qon xonligi 1709-yil Shohruxbiy tomonidan asos solingan (ming urug'i).",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d8-8-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Turkiston general-gubernatorligi qachon tashkil etilgan?",
+    "image": null,
+    "options": {
+      "A": "1900-yil",
+      "B": "1867-yil",
+      "C": "1881-yil",
+      "D": "1850-yil"
+    },
+    "answer": "B",
+    "explanation": "Rossiya imperiyasi bosqinidan so'ng tuzilgan.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d8-9-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jadidlarning asosiy maqsadi nima edi?",
+    "image": null,
+    "options": {
+      "A": "Savdoni cheklash",
+      "B": "Ma'rifat, yangi usul maktablari va milliy uyg'onish",
+      "C": "Faqat siyosiy hokimiyatni egallash",
+      "D": "Diniy to'qnashuvlar"
+    },
+    "answer": "B",
+    "explanation": "Jadidchilik ma'rifatparvarlik harakati.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d8-10-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Turkiston Muxtoriyati qachon e'lon qilingan?",
+    "image": null,
+    "options": {
+      "A": "1920-yil",
+      "B": "1905-yil",
+      "C": "1917-yil noyabr",
+      "D": "1924-yil"
+    },
+    "answer": "C",
+    "explanation": "Qo'qon muxtoriyati – 1917-yil 27-noyabr.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d8-11-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston SSR qachon tuzilgan?",
+    "image": null,
+    "options": {
+      "A": "1936-yil",
+      "B": "1991-yil",
+      "C": "1924-yil",
+      "D": "1917-yil"
+    },
+    "answer": "C",
+    "explanation": "Milliy-hududiy chegaralanish natijasida.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d8-12-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ikkinchi jahon urushi qachon tugagan?",
+    "image": null,
+    "options": {
+      "A": "1939-yil",
+      "B": "1944-yil",
+      "C": "1950-yil",
+      "D": "1945-yil"
+    },
+    "answer": "D",
+    "explanation": "Yaponiya taslimi – 1945-yil 2-sentabr.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d8-13-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston Respublikasi Prezidenti lavozimi qachon joriy etilgan?",
+    "image": null,
+    "options": {
+      "A": "1991-yil 31-avgust",
+      "B": "1990-yil",
+      "C": "1992-yil",
+      "D": "1995-yil"
+    },
+    "answer": "B",
+    "explanation": "1990-yil 24-martda joriy etilgan.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d8-14-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston qaysi yili BMTga a'zo bo'lgan?",
+    "image": null,
+    "options": {
+      "A": "1995-yil",
+      "B": "1993-yil",
+      "C": "1992-yil 2-mart",
+      "D": "1991-yil 1-sentabr"
+    },
+    "answer": "C",
+    "explanation": "BMTga qabul qilingan sana 1992-yil 2-mart.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d8-15-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Yangi O'zbekiston» taraqqiyot strategiyasi qaysi yillar uchun qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "2022–2026",
+      "B": "2000–2005",
+      "C": "2010–2015",
+      "D": "2030–2035"
+    },
+    "answer": "A",
+    "explanation": "Taraqqiyot strategiyasi 2022–2026.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-tar-495-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Madaniyat, me'morchilik va allomalar",
+    "question": "Al-Xorazmiyning 'Al-jabr' asari qaysi tilda yozilgan?",
+    "image": null,
+    "options": {
+      "A": "Yunon",
+      "B": "Turk",
+      "C": "Arab",
+      "D": "Fors"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Arab",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-496-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Boburiylar va O'zbek xonliklari (Buxoro, Xiva, Qo'qon)",
+    "question": "Mang‘itlar sulolasi qaysi xonlikda hukmronlik qilgan?",
+    "image": null,
+    "options": {
+      "A": "Xiva xonligi",
+      "B": "Qo‘qon xonligi",
+      "C": "Buxoro amirligi",
+      "D": "Temuriylar"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Buxoro amirligi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-501-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Yangi davr va buyuk geografik kashfiyotlar",
+    "question": "Buyuk Fransiya inqilobi qachon boshlangan?",
+    "image": null,
+    "options": {
+      "A": "1789-yil",
+      "B": "1812-yil",
+      "C": "1776-yil",
+      "D": "1799-yil"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 1789-yil",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-509-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Mo'g'ullar istilosi va Temuriylar davri",
+    "question": "Amir Temurning onasining ismi nima edi?",
+    "image": null,
+    "options": {
+      "A": "Takina xotun",
+      "B": "Gavharshodbegim",
+      "C": "Bibixonim",
+      "D": "Saroymulkxonim"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Takina xotun",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-510-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Yangi davr va buyuk geografik kashfiyotlar",
+    "question": "Amerika Qo‘shma Shtatlari (AQSH) qachon mustaqil bo‘lgan?",
+    "image": null,
+    "options": {
+      "A": "1861-yil",
+      "B": "1789-yil",
+      "C": "1492-yil",
+      "D": "1776-yil"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 1776-yil",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-tar-511-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Mustaqillik davri (1991-hozir)",
+    "question": "O‘zbekistonda lotin yozuviga asoslangan o‘zbek alifbosi qachon qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "1991-yil",
+      "B": "1995-yil",
+      "C": "2000-yil",
+      "D": "1993-yil"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 1993-yil",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-513-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Boburiylar va O'zbek xonliklari (Buxoro, Xiva, Qo'qon)",
+    "question": "Buxoro xonligida Shayboniylar sulolasiga kim asos solgan?",
+    "image": null,
+    "options": {
+      "A": "Abdullaxon II",
+      "B": "Muhammad Shayboniyxon",
+      "C": "Ubaydullaxon",
+      "D": "Imomqulixon"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Muhammad Shayboniyxon",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-514-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Madaniyat, me'morchilik va allomalar",
+    "question": "Toshkentdagi 'Ko‘kaldosh' madrasasi qaysi asrda qurilgan?",
+    "image": null,
+    "options": {
+      "A": "XVIII asr",
+      "B": "XIX asr",
+      "C": "XIV asr",
+      "D": "XVI asr"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: XVI asr",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-tar-516-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Ibtidoiy jamiyat va qadimgi O'rta Osiyo",
+    "question": "O‘rta Osiyo xalqlari islomdan oldin asosan qaysi dinga e’tiqod qilgan?",
+    "image": null,
+    "options": {
+      "A": "Zardushtiylik",
+      "B": "Buddaviylik",
+      "C": "Xristianlik",
+      "D": "Shamanizm"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Zardushtiylik",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-518-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Turkiston mustamlaka davri va Jadidchilik",
+    "question": "Rossiya imperiyasi Toshkentni qachon bosib olgan?",
+    "image": null,
+    "options": {
+      "A": "1865-yil",
+      "B": "1868-yil",
+      "C": "1873-yil",
+      "D": "1860-yil"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 1865-yil",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-523-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Eng yangi tarix va xalqaro munosabatlar",
+    "question": "Jahon tarixidagi eng qisqa urush qaysi davlatlar o‘rtasida bo‘lgan?",
+    "image": null,
+    "options": {
+      "A": "Angliya va Zanzibar",
+      "B": "Germaniya va Polsha",
+      "C": "AQSH va Ispaniya",
+      "D": "Isroil va Misr"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Angliya va Zanzibar",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-tar-527-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Sharq (Misr, Mesopotamiya, Hindiston, Xitoy)",
+    "question": "Qadimgi Xorazm yozuvi qaysi yozuv asosida shakllangan?",
+    "image": null,
+    "options": {
+      "A": "Sanskrt",
+      "B": "Lotin",
+      "C": "Oromiy",
+      "D": "Yunon"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Oromiy",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-tar-530-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Sharq (Misr, Mesopotamiya, Hindiston, Xitoy)",
+    "question": "Qadimgi Hindistonda kastalarga bo‘linish tizimi qaysi din bilan bog‘liq?",
+    "image": null,
+    "options": {
+      "A": "Islom",
+      "B": "Hinduizm",
+      "C": "Xristianlik",
+      "D": "Buddaviylik"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Hinduizm",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-532-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Mustaqillik davri (1991-hozir)",
+    "question": "O‘zbekiston Shanxay Hamkorlik Tashkilotiga (SHHT) qachon a'zo bo‘lgan?",
+    "image": null,
+    "options": {
+      "A": "2001-yil",
+      "B": "2010-yil",
+      "C": "2005-yil",
+      "D": "1996-yil"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 2001-yil",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-tar-536-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Qadimgi Yunon afsonalariga ko‘ra, Troya urushi nima sababdan boshlangan?",
+    "image": null,
+    "options": {
+      "A": "Oltin uchun",
+      "B": "Go‘zal Yelena uchun",
+      "C": "Diniy sabablar",
+      "D": "Yer uchun"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Go‘zal Yelena uchun",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-538-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Mustaqillik davri (1991-hozir)",
+    "question": "O‘zbekiston Respublikasining pul birligi - So‘m qachon muomalaga kiritilgan?",
+    "image": null,
+    "options": {
+      "A": "1995-yil",
+      "B": "1992-yil",
+      "C": "1994-yil 1-iyul",
+      "D": "1993-yil"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 1994-yil 1-iyul",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-540-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Sovet hokimiyati davri",
+    "question": "Ikkinchi jahon urushida O‘zbekistondan qancha odam qatnashgan?",
+    "image": null,
+    "options": {
+      "A": "1 milliondan ortiq",
+      "B": "2 million",
+      "C": "500 ming",
+      "D": "1.5 milliondan ortiq"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 1.5 milliondan ortiq",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-tar-544-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Turkiston mustamlaka davri va Jadidchilik",
+    "question": "O‘rta Osiyoda birinchi bosmaxona qachon va qayerda ochilgan?",
+    "image": null,
+    "options": {
+      "A": "1868-yil, Toshkent",
+      "B": "1874-yil, Xiva",
+      "C": "1910-yil, Buxoro",
+      "D": "1905-yil, Samarqand"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 1868-yil, Toshkent",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-tar-545-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Mo'g'ullar istilosi va Temuriylar davri",
+    "question": "Qaysi xon 'Shoir va hukmdor' sifatida tanilgan?",
+    "image": null,
+    "options": {
+      "A": "Xudoyorxon",
+      "B": "Umarxon (Amiriy)",
+      "C": "Amir Temur",
+      "D": "Abdullaxon"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Umarxon (Amiriy)",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-tar-546-s8",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Qadimgi Yunoniston va Rim",
+    "question": "Spartak qo‘zg‘oloni qaysi davlatda bo‘lgan?",
+    "image": null,
+    "options": {
+      "A": "Misr",
+      "B": "Rim",
+      "C": "Fors",
+      "D": "Yunoniston"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Rim",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-m8-1-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Takomillashtirilgan o'quv dasturlarining asosiy yondashuvi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Kompetensiyaviy yondashuv",
+      "B": "Faqat nazorat ishlari",
+      "C": "Faqat tarjima usuli",
+      "D": "Faqat axborot yodlatish"
+    },
+    "answer": "A",
+    "explanation": "Dasturlar kompetensiyaga yo'naltirilgan ta'limga asoslanadi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-m8-2-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "O'quv maqsadlari, kutilayotgan natijalar va darslik mazmuni qanday bo'lishi kerak?",
+    "image": null,
+    "options": {
+      "A": "O'zaro uyg'un bo'lishi",
+      "B": "Faqat o'qituvchi tanlovi bilan belgilanishi",
+      "C": "Faqat sinov ishiga bog'liq bo'lishi",
+      "D": "Bir-biridan mustaqil bo'lishi"
+    },
+    "answer": "A",
+    "explanation": "Uyg'unlik dars samaradorligini ta'minlaydi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-m8-3-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Yangi avlod darsliklarining didaktik afzalligi nimada?",
+    "image": null,
+    "options": {
+      "A": "Faqat rasmlarning ko'pligida",
+      "B": "Faqat matn hajmining ko'pligida",
+      "C": "Faqat savollarning yo'qligida",
+      "D": "Topshiriqlar tizimi, vizual materiallar va amaliy mashqlarning uyg'unligida"
+    },
+    "answer": "D",
+    "explanation": "Yangi darsliklar o'quvchini faol o'rganishga yo'naltiradi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-m8-4-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Darslik bilan ishlashning innovatsion usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Darslik matnini so'zma-so'z yodlatish",
+      "B": "Darslik asosida formativ va summativ baholash topshiriqlarini ishlab chiqish",
+      "C": "Darslikdan butunlay voz kechish",
+      "D": "Darslikni faqat uyga vazifa uchun berish"
+    },
+    "answer": "B",
+    "explanation": "Darslik baholash topshiriqlari manbai ham bo'lishi mumkin.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-m8-5-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Tanqidiy fikrlashni rivojlantirishga xizmat qiluvchi topshiriq qaysi?",
+    "image": null,
+    "options": {
+      "A": "Matnni ko'chirib yozish",
+      "B": "Qoidani yodlash",
+      "C": "Tayyor javobni takrorlash",
+      "D": "Manbani tahlil qilib, o'z fikrini dalil bilan asoslash"
+    },
+    "answer": "D",
+    "explanation": "Tahlil va asoslash tanqidiy fikrlashni rivojlantiradi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-huq-d8-1-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Huquqiy davlatning asosiy belgisi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Hokimiyat markazlashuvi",
+      "B": "Yagona partiya",
+      "C": "Faqat kuchli armiya",
+      "D": "Qonun ustuvorligi"
+    },
+    "answer": "D",
+    "explanation": "Huquqiy davlatda qonun hamma uchun majburiy.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d8-2-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Inson huquqlari umumjahon deklaratsiyasi qachon qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "1948-yil 10-dekabr",
+      "B": "1992-yil",
+      "C": "1966-yil",
+      "D": "1991-yil"
+    },
+    "answer": "A",
+    "explanation": "BMT Bosh Assambleyasi 1948-yil 10-dekabrda.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d8-3-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fuqarolik huquqining asosiy manbai qaysi?",
+    "image": null,
+    "options": {
+      "A": "Fuqarolik kodeksi",
+      "B": "Mehnat kodeksi",
+      "C": "Soliq kodeksi",
+      "D": "Jinoyat kodeksi"
+    },
+    "answer": "A",
+    "explanation": "Mulkiy va shaxsiy nomulkiy munosabatlarni tartibga soladi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d8-4-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jinoiy javobgarlik qanday huquqbuzarlik uchun belgilanadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat ma'muriy huquqbuzarlik uchun",
+      "B": "Faqat intizomiy uchun",
+      "C": "Jinoyat kodeksida nazarda tutilgan ijtimoiy xavfli qilmish uchun",
+      "D": "Har qanday xato uchun"
+    },
+    "answer": "C",
+    "explanation": "Jinoyat qonunda ko'rsatilgan bo'lishi shart.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d8-5-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mehnat shartnomasi yozma tuzilishi shartmi?",
+    "image": null,
+    "options": {
+      "A": "Faqat yirik korxonada",
+      "B": "Yo'q, og'zaki yetarli",
+      "C": "Faqat davlat xizmatida",
+      "D": "Ha, yozma shaklda tuziladi"
+    },
+    "answer": "D",
+    "explanation": "Mehnat kodeksiga ko'ra yozma tuziladi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d8-6-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qonun ijodkorligi tashabbusi huquqiga ega bo'lmagan subyekt qaysi?",
+    "image": null,
+    "options": {
+      "A": "Vazirlar Mahkamasi",
+      "B": "Konstitutsiyaviy sud",
+      "C": "Prezident",
+      "D": "Oddiy mansabdor bo'lmagan alohida fuqaro (qonuniy tashabbus tartibisiz)"
+    },
+    "answer": "D",
+    "explanation": "Tashabbus huquqi aniq subyektlarga berilgan.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d8-7-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Saylovda ovoz berish tamoyillaridan biri qaysi?",
+    "image": null,
+    "options": {
+      "A": "Yashirin ovoz berish",
+      "B": "Ovozni sotish",
+      "C": "Ovoz berish yoshi 16",
+      "D": "Ochiq majburiy ovoz berish"
+    },
+    "answer": "A",
+    "explanation": "Umumiy, teng, to'g'ridan-to'g'ri va yashirin ovoz berish.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d8-8-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mulkni tasarruf etish huquqi nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Faqat egalik",
+      "B": "Faqat foydalanish",
+      "C": "Faqat saqlash",
+      "D": "Mulk taqdirini hal qilish: sotish, hadya qilish, meros qoldirish"
+    },
+    "answer": "D",
+    "explanation": "Tasarruf – mulkning huquqiy taqdirini hal etish.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d8-9-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekistonda ma'muriy javobgarlik qaysi hujjatda belgilangan?",
+    "image": null,
+    "options": {
+      "A": "Ma'muriy javobgarlik to'g'risidagi kodeks",
+      "B": "Soliq kodeksi",
+      "C": "Fuqarolik kodeksi",
+      "D": "Oila kodeksi"
+    },
+    "answer": "A",
+    "explanation": "Ma'muriy huquqbuzarliklar kodeksi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d8-10-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sudning ochiq (oshkora) bo'lishi tamoyili nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Sud majlislari umumiy tartibda ommaga ochiq o'tadi",
+      "B": "Hamma sud yopiq",
+      "C": "Sud faqat yozma ishlaydi",
+      "D": "Faqat gumonlanuvchi qatnashadi"
+    },
+    "answer": "A",
+    "explanation": "Qonunda ko'rsatilgan hollardan tashqari sud ochiq.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d8-11-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Voyaga yetmaganlar uchun maksimal ish vaqti 16 yoshda haftasiga necha soat?",
+    "image": null,
+    "options": {
+      "A": "24 soat",
+      "B": "36 soat",
+      "C": "40 soat",
+      "D": "48 soat"
+    },
+    "answer": "B",
+    "explanation": "14–16 yoshda 24, 16–18 yoshda 36 soat.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d8-12-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Huquq normasi» nima?",
+    "image": null,
+    "options": {
+      "A": "Diniy qoida",
+      "B": "Shaxsiy fikr",
+      "C": "Faqat odat",
+      "D": "Davlat tomonidan o'rnatilgan va ta'minlanadigan umumiy majburiy xulq-atvor qoidasi"
+    },
+    "answer": "D",
+    "explanation": "Huquq normasi davlat majburlovi bilan ta'minlanadi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d8-13-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Notarius nimani amalga oshiradi?",
+    "image": null,
+    "options": {
+      "A": "Jinoyatni tergov qilish",
+      "B": "Hujjatlarni tasdiqlash va notarial harakatlar",
+      "C": "Soliq undirish",
+      "D": "Sud hukmi chiqarish"
+    },
+    "answer": "B",
+    "explanation": "Notarial tasdiqlash, ishonchnoma va boshqalar.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d8-14-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ota-onasi yo'q bolalarning huquqlarini kim himoya qiladi?",
+    "image": null,
+    "options": {
+      "A": "Faqat qo'shnilar",
+      "B": "Hech kim",
+      "C": "Faqat xususiy shaxslar",
+      "D": "Vasiylik va homiylik organlari"
+    },
+    "answer": "D",
+    "explanation": "Vasiylik va homiylik organlari.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d8-15-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Iste'molchilar huquqini himoya qiluvchi qonun qaysi?",
+    "image": null,
+    "options": {
+      "A": "Mehnat kodeksi",
+      "B": "Saylov kodeksi",
+      "C": "Iste'molchilarning huquqlarini himoya qilish to'g'risidagi qonun",
+      "D": "Jinoyat kodeksi"
+    },
+    "answer": "C",
+    "explanation": "Sifatsiz tovarni almashtirish va qaytarish huquqi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d8-16-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Korrupsiyaga qarshi kurashishda eng muhim tamoyil qaysi?",
+    "image": null,
+    "options": {
+      "A": "Oshkoralik va javobgarlikning muqarrarligi",
+      "B": "Imtiyoz berish",
+      "C": "Shaxsiy aloqalar",
+      "D": "Yashirinlik"
+    },
+    "answer": "A",
+    "explanation": "Shaffoflik korrupsiya xavfini kamaytiradi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-huq-226331-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "Vazirlar Mahkamasi o‘z faoliyati davomida qaysi davlat organlari oldida javobgar hisoblanadi ?",
+    "image": null,
+    "options": {
+      "A": "Konstitutsiyaviy Sud",
+      "B": "Oliy Majlis va Prezident",
+      "C": "Oliy Majlis",
+      "D": "Prezident"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Oliy Majlis va Prezident",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226332-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Mehnat va oila huquqi",
+    "question": "Nikohlanuvchi shaxslarning yoki er va xotinning nikohda bo‘lgan davrida yoki er va xotin nikohdan ajratilgan taqdirda ularning mulkiy huquq hamda majburiyatlarini belgilovchi kelishuvi ?",
+    "image": null,
+    "options": {
+      "A": "barchasi",
+      "B": "Nikoh shartnomasi",
+      "C": "Nikoh dalolatnomasi",
+      "D": "Nikoh guvohnomasi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Nikoh shartnomasi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226333-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "Agar sud hokimiyati ijro hokimiyati bilan birlashsa, u holda sud hakami sitamgarga aylanishiga imkoniyat tug‘iladi – ushbu fikrlar kimga tegishli ?",
+    "image": null,
+    "options": {
+      "A": "Mark Tulliy",
+      "B": "Abdulloh Muqni",
+      "C": "Monteskiyo",
+      "D": "A.Smith"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Monteskiyo",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226336-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Fuqarolik huquqi",
+    "question": "Bir shaxsdan qarz olib, uni vaqtida qaytarmaslik huquqbuzarlikning qaysi turiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "jinoiy huquqbuzarlik",
+      "B": "ma’muriy huquqbuzarlik",
+      "C": "intizomiy huquqbuzarlik",
+      "D": "fuqarolik huquqbuzarligi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: fuqarolik huquqbuzarligi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226338-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Jinoyat va ma'muriy huquq",
+    "question": "“Vandalizm” atamasining ma’nosi to‘g‘ri berilgan javobni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "kichik xatolar evaziga vujudga kelgan muommo",
+      "B": "moddiy va madaniy boyliklarni be’manilarcha yo‘q qilish",
+      "C": "mansabdor shaxsning ularga berilgan huquqidan noqonuniy foydalanishi",
+      "D": "hukumatlar darajasida tuzilgan xalqaro shartnoma"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: moddiy va madaniy boyliklarni be’manilarcha yo‘q qilish",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226339-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasining vakolat muddatini aniqlang.",
+    "image": null,
+    "options": {
+      "A": "uch yil",
+      "B": "besh yil",
+      "C": "o‘n yil",
+      "D": "yetti yil"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: besh yil",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226340-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Fuqarolik huquqi",
+    "question": "“Paritet” atamasiga berilgan to‘g‘ri izohni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "davlat va boshqa organlar tomonidan bajarilgan operatsiyalar uchun undiriladigan pul yig‘imi;",
+      "B": "tenglik, turli davlatlarning pul birligi yoki og‘irlik o‘lchovlaridagi mutanosiblik;",
+      "C": "vafot etgan shaxsning mulkni o‘z qarindoshlari va boshqa yaqin kishilari ixtiyoriga o‘tishi;",
+      "D": "ma’lum muddat mobaynida qandaydir faoliyat bilan shug‘ullanish uchun berilgan mutlaq hujjat;"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: tenglik, turli davlatlarning pul birligi yoki og‘irlik o‘lchovlaridagi mutanosiblik;",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226342-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Inson huquqlari va erkinliklari",
+    "question": "Qaysi shaharda Birlashgan Millatlar Tashkiloti (BMT) Nizomi imzolagan edi ?",
+    "image": null,
+    "options": {
+      "A": "Parij",
+      "B": "San-Fransisko",
+      "C": "Moskva",
+      "D": "Nyu-york"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: San-Fransisko",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226343-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Konstitutsiya asoslari",
+    "question": "Fuqarolik jamiyatining asosiy belgilari berilmagan javobni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "adolatli huquqiy hokimiyatning mavjudligi",
+      "B": "erkin mеhnat qilish",
+      "C": "o‘zini-o‘zi boshqarish organlarining rivojlanganligi",
+      "D": "bir xil mulkchilik shakllarining mavjudligi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: bir xil mulkchilik shakllarining mavjudligi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226344-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Konstitutsiya asoslari",
+    "question": "Sudning umummajburiy ahamiyatga ega bo‘lgan aniq bir ish bo‘yicha qarori nima ?",
+    "image": null,
+    "options": {
+      "A": "Huquqiy odat",
+      "B": "Yuridik fakt",
+      "C": "Yuridik akt",
+      "D": "Yuridik pretsedent"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Yuridik pretsedent",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226345-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Inson huquqlari va erkinliklari",
+    "question": "Inson huquqlari bo‘yicha Vakillik institut qachon tashkil qilingan ?",
+    "image": null,
+    "options": {
+      "A": "1994-yil",
+      "B": "1991-yil",
+      "C": "1995-yil",
+      "D": "1992-yil"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 1995-yil",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226346-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Fuqarolik huquqi",
+    "question": "O‘zbekiston Respublikasidagi barcha shaxslar (jismoniy va yuridik) mulkka oid va oid bo‘lmagan munosabatlarini hamda tovar-pul munosabatlarini tartibga solib turuvchi huquqiy normalarini o‘zida jamlagan soha bu ?",
+    "image": null,
+    "options": {
+      "A": "Fuqarolik huquqi sohasi",
+      "B": "Ma’muriy huquqi sohasi",
+      "C": "Iqtisodiy huquqi sohasi",
+      "D": "Jinoyat huquqi sohasi"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: Fuqarolik huquqi sohasi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226348-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Inson huquqlari va erkinliklari",
+    "question": "O‘z g‘oyalari va fikr-mulohazalarini matbuotda, tasviriy san’at asarlari, badiiy adabiyotda va boshqalarda ham bayon etish imkoniyati nima deb yuritiladi ?",
+    "image": null,
+    "options": {
+      "A": "Shaxsiy huquq",
+      "B": "So‘z erkinligi",
+      "C": "Ijtimoiy huquq",
+      "D": "Vijdon erkinligi"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: So‘z erkinligi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226349-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Jinoyat va ma'muriy huquq",
+    "question": "Mol-mulkni ochiqdan ochiq o‘g‘irlash ?",
+    "image": null,
+    "options": {
+      "A": "O‘g‘irlik",
+      "B": "Tovlamachilik",
+      "C": "Talonchilik",
+      "D": "Firibgarlik"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Talonchilik",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226352-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Inson huquqlari va erkinliklari",
+    "question": "O‘z maqsad va vazifalarini amalga oshirish uchun BMT nechta bosh organdan iborat tuzilmaga ega ?",
+    "image": null,
+    "options": {
+      "A": "oltita",
+      "B": "uchta",
+      "C": "beshta",
+      "D": "ikkita"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: oltita",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226353-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Konstitutsiya asoslari",
+    "question": "Huquqiy davlatning asosiy belgisi berilmagan javobni aniqlang ?",
+    "image": null,
+    "options": {
+      "A": "Hokimiyatning qonuniyligi.",
+      "B": "Sudning mustaqilligi.",
+      "C": "Huquqning ustuvorligi.",
+      "D": "Fuqarolik jamiyatining rivojlanganligi"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: Fuqarolik jamiyatining rivojlanganligi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226354-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Konstitutsiya asoslari",
+    "question": "Davlatning huquqqa bo‘lgan munosabatiga qarab quyidagi qaysi turlarga ajratish mumkin ?",
+    "image": null,
+    "options": {
+      "A": "etatik / unitar",
+      "B": "huquqiy / monarxiya",
+      "C": "etatik / huquqiy",
+      "D": "unitar va huquqiy"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: etatik / huquqiy",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226355-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "Xalq davlat idoralariga emas, davlat idoralari xalqimizga xizmat qilishi kerak – ushbu fikrlar kimga tegishli ?",
+    "image": null,
+    "options": {
+      "A": "A.Smith",
+      "B": "Sh.Mirziyoyev",
+      "C": "I.Karimov",
+      "D": "Sitseron"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Sh.Mirziyoyev",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-huq-226356-s8",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Davlat ramzlari va tuzilishi",
+    "question": "Qonunga muvofiq ravishda o‘z tizimiga, ijtimoiy hayotning muayyan sohasini boshqarish bo‘yicha aniq belgilangan vakolatiga ega bo‘lgan davlat idorasi yoki muassasasi nima deb yuritiladi ?",
+    "image": null,
+    "options": {
+      "A": "Davlat uyushmasi",
+      "B": "Davlat tashkiloti",
+      "C": "Davlat organi",
+      "D": "Davlat mexanizmi"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Davlat organi",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-m8-1-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Ekologik savodxonlik nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat o'simlik nomlarini yodlash",
+      "B": "Faqat sanoatni to'xtatish",
+      "C": "Atrof-muhitga ta'sirni tushunish va mas'uliyat bilan harakat qila olish",
+      "D": "Faqat daraxt ekish"
+    },
+    "answer": "C",
+    "explanation": "Ekologik savodxonlik – bilim, qadriyat va xatti-harakat uyg'unligi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-m8-2-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Ekotizim nima?",
+    "image": null,
+    "options": {
+      "A": "Tirik organizmlar va ularning yashash muhitining o'zaro bog'liq majmuasi",
+      "B": "Faqat hayvonlar guruhi",
+      "C": "Faqat o'simliklar jamoasi",
+      "D": "Faqat suv havzasi"
+    },
+    "answer": "A",
+    "explanation": "Ekotizim – biotik va abiotik omillar birligi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-m8-3-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Iqlim o'zgarishining asosiy sabablaridan biri qaysi?",
+    "image": null,
+    "options": {
+      "A": "Quyoshning o'chishi",
+      "B": "Yer o'qining yo'qolishi",
+      "C": "Okeanlarning qurishi",
+      "D": "Atmosferada issiqxona gazlari (CO₂, CH₄) miqdorining oshishi"
+    },
+    "answer": "D",
+    "explanation": "Issiqxona gazlari harorat oshishiga olib keladi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-m8-4-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Barqaror rivojlanish tamoyili nimani nazarda tutadi?",
+    "image": null,
+    "options": {
+      "A": "Faqat iqtisodiy o'sish",
+      "B": "Hozirgi ehtiyojlarni kelajak avlod imkoniyatiga zarar yetkazmasdan qondirish",
+      "C": "Resurslarni tezroq sarflash",
+      "D": "Faqat tabiatni muhofaza qilish"
+    },
+    "answer": "B",
+    "explanation": "Barqarorlik – ehtiyojlar va imkoniyatlar muvozanati.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-m8-5-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Ekologik savodxonlik",
+    "question": "Tabiiy resurslardan oqilona foydalanishga qaysi misol to'g'ri keladi?",
+    "image": null,
+    "options": {
+      "A": "Suvni tejash va chiqindini qayta ishlash",
+      "B": "O'rmonni to'liq kesish",
+      "C": "Chiqindini yoqib yuborish",
+      "D": "Suvni oqizib qo'yish"
+    },
+    "answer": "A",
+    "explanation": "Tejash va qayta ishlash resurslarni asraydi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "auth-kim-d8-1-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kislotali yomg'irlar hosil bo'lishiga asosan qaysi gazlar sabab bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Ar va He",
+      "B": "N₂ va O₂",
+      "C": "SO₂ va NOₓ",
+      "D": "H₂ va CH₄ aralashmasi"
+    },
+    "answer": "C",
+    "explanation": "Oltingugurt va azot oksidlari suv bilan kislota hosil qiladi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d8-2-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Issiqxona effektini kuchaytiruvchi gaz qaysi?",
+    "image": null,
+    "options": {
+      "A": "Argon",
+      "B": "Neon",
+      "C": "Azot",
+      "D": "Karbonat angidrid CO₂"
+    },
+    "answer": "D",
+    "explanation": "CO₂ va CH₄ issiqlikni ushlab qoladi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d8-3-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ozon qatlamini yemiruvchi moddalar qaysi?",
+    "image": null,
+    "options": {
+      "A": "Azot",
+      "B": "Freonlar (xlorftoruglerodlar)",
+      "C": "Karbonat angidrid",
+      "D": "Suv bug'i"
+    },
+    "answer": "B",
+    "explanation": "Freonlar stratosferada ozonni parchalaydi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d8-4-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ozonning molekular formulasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "O₃",
+      "B": "H₂O₂",
+      "C": "O₂",
+      "D": "O"
+    },
+    "answer": "A",
+    "explanation": "Ozon – kislorodning allotropik shakli.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d8-5-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "pH = 5,6 dan past bo'lgan yog'in qanday atalada?",
+    "image": null,
+    "options": {
+      "A": "Neytral yomg'ir",
+      "B": "Distillangan suv",
+      "C": "Kislotali yomg'ir",
+      "D": "Ishqoriy yomg'ir"
+    },
+    "answer": "C",
+    "explanation": "Oddiy yomg'ir pH ≈ 5,6; undan past – kislotali.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d8-6-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Suvni xlorlash nima uchun qilinadi?",
+    "image": null,
+    "options": {
+      "A": "Rangini o'zgartirish uchun",
+      "B": "Qattiqligini oshirish uchun",
+      "C": "Sovitish uchun",
+      "D": "Mikroblarni o'ldirish (dezinfeksiya) uchun"
+    },
+    "answer": "D",
+    "explanation": "Xlor suvni zararsizlantiradi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d8-7-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Suvning vaqtincha qattiqligi qaysi tuzlar bilan bog'liq?",
+    "image": null,
+    "options": {
+      "A": "Ca(HCO₃)₂ va Mg(HCO₃)₂",
+      "B": "KNO₃",
+      "C": "Na₂SO₄",
+      "D": "NaCl"
+    },
+    "answer": "A",
+    "explanation": "Gidrokarbonatlar qaynatilganda cho'kadi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d8-8-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi yoqilg'i yonganda eng kam CO₂ ajratadi (bir xil energiyaga nisbatan)?",
+    "image": null,
+    "options": {
+      "A": "Mazut",
+      "B": "Ko'mir",
+      "C": "Torf",
+      "D": "Tabiiy gaz (metan)"
+    },
+    "answer": "D",
+    "explanation": "Metan CH₄ da vodorod ulushi yuqori.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d8-9-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Plastmassa chiqindilarining ekologik xavfi nimada?",
+    "image": null,
+    "options": {
+      "A": "Tabiatda juda sekin parchalanadi",
+      "B": "Kislorod ajratadi",
+      "C": "Suvni tozalaydi",
+      "D": "Tez chiriydi"
+    },
+    "answer": "A",
+    "explanation": "Polimerlar asrlar davomida saqlanadi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d8-10-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qayta ishlanadigan (qayta tiklanadigan) energiya manbai qaysi?",
+    "image": null,
+    "options": {
+      "A": "Neft",
+      "B": "Gaz",
+      "C": "Quyosh energiyasi",
+      "D": "Ko'mir"
+    },
+    "answer": "C",
+    "explanation": "Quyosh, shamol, suv – tugamaydigan manbalar.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d8-11-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Organik moddalar yonganda to'liq yonish mahsulotlari qaysilar?",
+    "image": null,
+    "options": {
+      "A": "CO₂ va H₂O",
+      "B": "NH₃ va CH₄",
+      "C": "CO va C",
+      "D": "H₂ va N₂"
+    },
+    "answer": "A",
+    "explanation": "To'liq yonishda CO₂ va H₂O hosil bo'ladi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d8-12-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Atmosferaga CO ning (is gazi) asosiy manbai nima?",
+    "image": null,
+    "options": {
+      "A": "Yoqilg'ining to'liq yonmasligi",
+      "B": "O'simliklar nafasi",
+      "C": "Vulkanlar yo'q",
+      "D": "Fotosintez"
+    },
+    "answer": "A",
+    "explanation": "Kislorod yetishmasa, CO hosil bo'ladi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d8-13-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yashil kimyo tamoyiliga mos kelgan yondashuv qaysi?",
+    "image": null,
+    "options": {
+      "A": "Chiqindi ko'mish",
+      "B": "Energiyani ko'p sarflash",
+      "C": "Chiqindini kamaytiradigan va xavfsiz reagentlardan foydalanadigan jarayon",
+      "D": "Zaharli erituvchilarni ko'paytirish"
+    },
+    "answer": "C",
+    "explanation": "Yashil kimyo ekologik zararni kamaytiradi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d8-14-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Natriy xlorid (NaCl) eritmasi elektr tokini o'tkazadimi?",
+    "image": null,
+    "options": {
+      "A": "Faqat sovuqda",
+      "B": "Yo'q, molekulalar neytral",
+      "C": "Faqat qizdirilganda",
+      "D": "Ha, chunki unda erkin ionlar bor"
+    },
+    "answer": "D",
+    "explanation": "NaCl suvda Na⁺ va Cl⁻ ionlariga ajraladi.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d8-15-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "0,1 mol HCl dagi molekulalar soni nechta (Nₐ = 6,02·10²³)?",
+    "image": null,
+    "options": {
+      "A": "6,02·10²¹",
+      "B": "6,02·10²⁴",
+      "C": "6,02·10²²",
+      "D": "6,02·10²³"
+    },
+    "answer": "C",
+    "explanation": "N = 0,1·6,02·10²³.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d8-16-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mis(II) sulfat eritmasiga temir bo'lagi tushirilsa nima kuzatiladi?",
+    "image": null,
+    "options": {
+      "A": "Gaz ajraladi",
+      "B": "Eritma qoraydi",
+      "C": "Temir sirtida qizil mis ajraladi",
+      "D": "Hech narsa"
+    },
+    "answer": "C",
+    "explanation": "Fe + CuSO₄ → FeSO₄ + Cu.",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-kim-200673-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Eritmalar va konsentratsiya",
+    "question": "Moddalarning qaynash temperaturasi ortib borish tartibida joylashtiring.?1.O2 2.Si 3.H2O 4.H2S",
+    "image": null,
+    "options": {
+      "A": "1<2<3<4",
+      "B": "3<2<4<1",
+      "C": "1<4<3<2",
+      "D": "2<3<1<4"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 1<4<3<2",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200674-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Termokimyo va energiya",
+    "question": "4 Al + 3O2=2Al2O3 + 3240 kJYuqoridagi reaksiyadan 1620 kJ issiqlik ajralsa, reaksiya uchun olingan kislorodning miqdorini (mol) aniqlang.?",
+    "image": null,
+    "options": {
+      "A": "2",
+      "B": "1",
+      "C": "1,5",
+      "D": "0,5"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 1,5",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200680-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
+    "question": "Mis (II)-sulfid va xrom (III)-sulfiddan iborat aralashma 0,1 l suvga qo‘shildi. Bunda 0,4 mol cho‘kma va 0,3 mol gaz ajraldi. Dastlabki aralashmadagi xrom (III)-sulfidning massasini (g) hisoblang.",
+    "image": null,
+    "options": {
+      "A": "20",
+      "B": "5",
+      "C": "15",
+      "D": "10"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 20",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200681-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
+    "question": "0,8 mol moddaning massasi 128 g ga teng bo'lsa, ushbu moddaning molar massasini (g/mol) aniqlang.",
+    "image": null,
+    "options": {
+      "A": "80",
+      "B": "160",
+      "C": "100",
+      "D": "74"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 160",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200684-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Anorganik birikmalar sinflari (oksid, kislota, asos, tuz)",
+    "question": "6 g kalsiy temperatura ta’sirida A modda bilan birikish reaksiyasiga kirishib 7,4 g birikma hosil qildi. Noma’lum A moddani toping.",
+    "image": null,
+    "options": {
+      "A": "uglerod",
+      "B": "fosfor",
+      "C": "oltingugurt",
+      "D": "azot"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: azot",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200688-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Organik kimyo: kislorodli va azotli birikmalar",
+    "question": "35,2 g modda natriy metali bilan reaksiyaga kirishganda 0,2 mol vodorod ajraldi. Boshlan-g‘ich modda mis (II) oksid bilan oksidlanganda “kumush ko‘zgu” reaksiyasida qatnashadigan modda hosil bo‘lsa, boshlang‘ich moddani aniqlang.",
+    "image": null,
+    "options": {
+      "A": "pentanol-2",
+      "B": "pentanol-3",
+      "C": "pentanol-1",
+      "D": "butanol-1"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: pentanol-1",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200689-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Kimyoviy kinetika va muvozanat",
+    "question": "X(g) ↔︎ Y(g) + Z(g) reaksiya tenglamasi bo‘yicha muvozanat holatidagi X moddaning konsentratsiyasi 4 mol/l bo‘lsa, X moddaning dastlabki konsentratsiyasini (mol/l) aniqlang (KM=1).",
+    "image": null,
+    "options": {
+      "A": "5",
+      "B": "10",
+      "C": "8",
+      "D": "6"
+    },
+    "answer": "D",
+    "explanation": "To'g'ri javob: 6",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200690-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
+    "question": "1 mol 1-xlorbutanga KOH ning spirtdagi eritmasi ta’sir ettirilganda 22,4 g alken olindi. Reaksiya unumini (%) aniqlang.",
+    "image": null,
+    "options": {
+      "A": "50",
+      "B": "40",
+      "C": "25",
+      "D": "75"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 40",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200692-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Organik kimyo: kislorodli va azotli birikmalar",
+    "question": "Teng miqdorda (mol) olingan etilenglikol va glitserin tarkibidagi vodorod atomlari sonlari nisbatini toping.",
+    "image": null,
+    "options": {
+      "A": "4:1",
+      "B": "2:1",
+      "C": "3:4",
+      "D": "1:1"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: 3:4",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200693-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Eritmalar va konsentratsiya",
+    "question": "40 g natriy sulfat (Na₂SO₄) necha gramm suvda eritilganda 25 % li eritma hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "120",
+      "B": "80",
+      "C": "160",
+      "D": "200"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: 120",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200696-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Organik kimyo: uglevodorodlar",
+    "question": "Tarkibida 6 ta birlamchi, 2 ta uchlamchi va 1 ta to‘rtlamchi uglerod atomlari bo‘lgan uglevodorodni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "2,4-dimetilpentan",
+      "B": "2,3,3,4-tetrametilpentan",
+      "C": "2,4,4-trimetilpentan",
+      "D": "3,4-dimetilgeksan"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 2,3,3,4-tetrametilpentan",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200697-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Metallar va ularning birikmalari",
+    "question": "0,6 mol alyuminiy va 0,6 mol oltingugurt havosiz sharoitda qizdirildi. Hosil bo'lgan aralashma mo'l miqdordagi xlorid kislota eritmasida eritilganda necha litr (n.sh.) gaz(lar) hosil bo'ladi? (Al₂S₃ + 6HCl → 2AlCl₃ + 3H₂S)",
+    "image": null,
+    "options": {
+      "A": "11,2",
+      "B": "20,16",
+      "C": "8,96",
+      "D": "13,44"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 20,16",
+    "session": 8,
+    "difficulty": "hard"
+  },
+  {
+    "id": "tmk-kim-200699-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Metallar va ularning birikmalari",
+    "question": "Qaysi metall temir(II) xlorid eritmasidan temirni siqib chiqara olmaydi?",
+    "image": null,
+    "options": {
+      "A": "Zn",
+      "B": "Cd",
+      "C": "Mn",
+      "D": "Cr"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Cd",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200700-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Elektrolitik dissotsiatsiya va ionlar",
+    "question": "Agar 200 ta molekuladan 40 tasi ionlarga dissotsialansa , elektrolitning dissotsialanish darajasi (%) qanchaga teng bo‘ladi?",
+    "image": null,
+    "options": {
+      "A": "30",
+      "B": "20",
+      "C": "40",
+      "D": "10"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 20",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200701-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Anorganik birikmalar sinflari (oksid, kislota, asos, tuz)",
+    "question": "III valentli metal sulfidida metal bilan oltingugurtning massa nisbati 26:24 bo‘lsa, metallni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Mg",
+      "B": "Cr",
+      "C": "Fe",
+      "D": "Ni"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: Cr",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200702-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Metallar va ularning birikmalari",
+    "question": "II valentli metal gidridi suvda to‘liq eritilganda olingan ishqorning massasi metall gidridi massasidan 3,2 g ga ko‘p. Agar metall gidridi va ishqorning massa yig‘indisi 11,6 g ga teng bo‘lsa metallni aniqlang.",
+    "image": null,
+    "options": {
+      "A": "Mg",
+      "B": "Ba",
+      "C": "Ca",
+      "D": "Sr"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: Ca",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200703-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Organik kimyo: kislorodli va azotli birikmalar",
+    "question": "Trotilning nomlanishi qanday?",
+    "image": null,
+    "options": {
+      "A": "2, 4, 6-­ trinitrofеnol",
+      "B": "1­- mеtil­- 2, 4, 6­- trinitrobеnzol",
+      "C": "2, 4­- dtitrotoluol",
+      "D": "m­- nitrotoluol"
+    },
+    "answer": "B",
+    "explanation": "To'g'ri javob: 1­- mеtil­- 2, 4, 6­- trinitrobеnzol",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200704-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Elektrolitik dissotsiatsiya va ionlar",
+    "question": "Quyidagi reaksiyaning ionli tenglamasini molekular shaklda yozisli uchun keltirilgan ion juftlarning qaysilaridan foydalanish mumkin?Pb2+ + SO42- → Pb SO4",
+    "image": null,
+    "options": {
+      "A": "NO3- va Sr2+",
+      "B": "CO32- va Cu2+",
+      "C": "CH3COO- va Li+",
+      "D": "SO3va Na+"
+    },
+    "answer": "C",
+    "explanation": "To'g'ri javob: CH3COO- va Li+",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tmk-kim-200705-s8",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Atom tuzilishi va davriy qonun",
+    "question": "Qaysi javobda berilgan elementlar juftligida birinchisining oksidlovchilik xossasi ikkinchisinikidan yuqori?",
+    "image": null,
+    "options": {
+      "A": "P va As",
+      "B": "Te va Se",
+      "C": "Si va C",
+      "D": "I va Br"
+    },
+    "answer": "A",
+    "explanation": "To'g'ri javob: P va As",
+    "session": 8,
+    "difficulty": "medium"
   }
 ]
