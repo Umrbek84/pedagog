@@ -1975,6 +1975,7 @@ function renderQuestion() {
   document.getElementById('currentQTopic').textContent = `Mavzu: ${q.topic || 'Darslik bo\'yicha'}`;
   document.getElementById('qProgressText').textContent = `${state.currentIndex + 1} / ${state.activeQuestions.length}`;
   document.getElementById('questionText').textContent = `${state.currentIndex + 1}. ${formatCleanMath(q.question)}`;
+  document.getElementById('questionText').style.whiteSpace = 'pre-wrap';
 
   const imgBox = document.getElementById('questionImageBox');
   const imgTag = document.getElementById('questionImage');

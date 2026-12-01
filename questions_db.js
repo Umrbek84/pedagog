@@ -64530,7 +64530,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Davlat ramzlari va tuzilishi",
-    "question": "Quyidagilardan qaysi biri quyi sudlar sudlov faoliyati ustidan nazorat qilishi huquqiga ega va nazorat tartibida ishlarni ko‘rib chiqadi.",
+    "question": "Quyidagilardan qaysi biri quyi sudlar sudlov faoliyati ustidan nazorat olib borish huquqiga ega?",
     "image": null,
     "options": {
       "A": "Oliy sud",
@@ -65187,7 +65187,7 @@ window.QUESTIONS_DB = [
       "D": "к первому"
     },
     "answer": "B",
-    "explanation": "Глагол на -еть (кроме брить, стелить) относится ко 2-му спряжению.",
+    "explanation": "Глагол «видеть» — исключение на -еть, он относится ко 2-му спряжению.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -66222,13 +66222,13 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Qadimgi Yunoniston va Rim",
-    "question": "Qaysi mashhur Rim sarkardasi Spartak qo’zg’olonini bostirishga muvaffaq bo’lgan?",
+    "question": "Qaysi mashhur Rim sarkardasi Spartak qo‘zg‘olonining asosiy qo‘shinini tor-mor etgan?",
     "image": null,
     "options": {
       "A": "Mark Krass",
-      "B": "Pompey",
-      "C": "Sezar",
-      "D": "Yuliz Sezar"
+      "B": "Gay Marius",
+      "C": "Sulla",
+      "D": "Yuliy Sezar"
     },
     "answer": "A",
     "explanation": "To'g'ri javob: Mark Krass",
@@ -66786,7 +66786,7 @@ window.QUESTIONS_DB = [
       "A": "have discovered / lives",
       "B": "have discovered / is living",
       "C": "discover / has lived",
-      "D": "discovered / lives"
+      "D": "discovered / living"
     },
     "answer": "A",
     "explanation": "To'g'ri javob: have discovered / lives",
@@ -66927,8 +66927,8 @@ window.QUESTIONS_DB = [
     "question": "The extent to which misinformation ___ public discourse ___ a question that democratic institutions ___ yet to adequately address.",
     "image": null,
     "options": {
-      "A": "corrupts / has remained / have",
-      "B": "corrupted / remains / have",
+      "A": "corrupts / has remained / has",
+      "B": "corrupted / remain / have",
       "C": "has corrupted / remains / have",
       "D": "has corrupted / remained / has"
     },
@@ -66942,7 +66942,7 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Tenses (verb tenses)",
-    "question": "Rarely ___ a policy decision ___ such far-reaching consequences as the sanctions that the coalition ___ upon the regime.",
+    "question": "Rarely ___ a policy decision ___ such far-reaching consequences as the sanctions that the president ___ upon the regime.",
     "image": null,
     "options": {
       "A": "has / carried / has imposed",
@@ -67239,7 +67239,7 @@ window.QUESTIONS_DB = [
       "D": "m-aktab"
     },
     "answer": "C",
-    "explanation": "Ikki unlisi yo'q bo'lgani uchun ikki bo'g'inli: mak-tab.",
+    "explanation": "So'zda ikkita unli tovush (a, a) bor, shuning uchun ikki bo'g'inli: mak-tab.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68778,16 +68778,16 @@ window.QUESTIONS_DB = [
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Matoni ikki qism qilib tikishda qaysi chok bo'ylab tikiladi?",
+    "question": "Ikki mato detalini o'zaro biriktirib tikishda qaysi chok qo'llaniladi?",
     "image": null,
     "options": {
-      "A": "Matoning chetidan uzoq joydan",
-      "B": "Chiziqsiz holda",
-      "C": "Tasodifiy joydan",
-      "D": "Tikish chizig'i bo'ylab"
+      "A": "Bezak chok",
+      "B": "Chetini ishlovchi chok",
+      "C": "Naqshli chok",
+      "D": "Biriktirma chok"
     },
     "answer": "D",
-    "explanation": "To'g'ri chok chizig'i chiroyli va mustahkam bo'ladi.",
+    "explanation": "Detallarni biriktirish uchun biriktirma chok tikiladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68946,7 +68946,7 @@ window.QUESTIONS_DB = [
       "A": "Chiqindi qoldiqlari",
       "B": "Qog'oz",
       "C": "Yonib ketgan ko'mir",
-      "D": "Singan shisha parchasi"
+      "D": "Termoreaktiv plastmassa qoldig'i"
     },
     "answer": "B",
     "explanation": "Qog'oz qayta ishlanib, yangi qog'oz olish mumkin.",
@@ -69282,7 +69282,7 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Kompozitsiyada «birinchi reja» nimani anglatadi?",
+    "question": "Kompozitsiyada «birinchi plan» nimani anglatadi?",
     "image": null,
     "options": {
       "A": "Kuzatuvchiga eng yaqin qism",
@@ -69291,7 +69291,7 @@ window.QUESTIONS_DB = [
       "D": "Eng uzoqdagi tasvir qismi"
     },
     "answer": "A",
-    "explanation": "Reja tasvirning fazoviy qatlamlarini bildiradi.",
+    "explanation": "Plan tasvirning fazoviy qatlamini bildiradi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -70056,16 +70056,16 @@ window.QUESTIONS_DB = [
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Musiqada lad (tovushqator)ning ikki asosiy turi qaysi?",
+    "question": "Musiqada ladning ikki asosiy turi qaysi?",
     "image": null,
     "options": {
       "A": "Forte va piano",
-      "B": "Mazhor va minor",
+      "B": "Major va minor",
       "C": "Dur va tempo",
       "D": "Legato va staccato"
     },
     "answer": "B",
-    "explanation": "Mazhor yorqin, minor esa mungli jaranglaydi.",
+    "explanation": "Major yorqin, minor esa mungli jaranglaydi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -71032,7 +71032,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "hat",
-      "B": "war",
+      "B": "bin",
       "C": "ist",
       "D": "wird"
     },
@@ -71176,7 +71176,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "war",
-      "B": "wurde",
+      "B": "wirst",
       "C": "bin",
       "D": "hatte"
     },
@@ -72126,7 +72126,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Python da quyidagi kod qanday natija beradi?def kvadrat(x): return x * xprint(kvadrat(4))",
+    "question": "Pythonda quyidagi kod qanday natija beradi?\ndef kvadrat(x):\n    return x * x\nprint(kvadrat(4))",
     "image": null,
     "options": {
       "A": "8",
@@ -72144,7 +72144,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Quyidagi Python kodining natijasi nima?arr = [10, 20, 30, 40, 50]print(arr[2])",
+    "question": "Quyidagi Python kodining natijasi nima?\narr = [10, 20, 30, 40, 50]\nprint(arr[2])",
     "image": null,
     "options": {
       "A": "40",
@@ -72162,7 +72162,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Python da quyidagi kod natijasi nima?narx = [3, 1, 4, 1, 5, 9, 2, 6]narx.sort()print(narx[0])",
+    "question": "Pythonda quyidagi kod natijasi nima?\nnarx = [3, 1, 4, 1, 5, 9, 2, 6]\nnarx.sort()\nprint(narx[0])",
     "image": null,
     "options": {
       "A": "1",
@@ -72180,7 +72180,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Python da quyidagi kod nima chiqaradi?sonlar = [1, 2, 3, 4, 5]natija = [x**2 for x in sonlar if x % 2 == 0]print(natija)",
+    "question": "Pythonda quyidagi kod nima chiqaradi?\nsonlar = [1, 2, 3, 4, 5]\nnatija = [x**2 for x in sonlar if x % 2 == 0]\nprint(natija)",
     "image": null,
     "options": {
       "A": "[1, 4, 9, 16, 25]",
@@ -72198,7 +72198,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Python da quyidagi kod natijasi nima?def son(a, b, c=10): return a + b + cprint(son(1, 2))",
+    "question": "Pythonda quyidagi kod natijasi nima?\ndef son(a, b, c=10):\n    return a + b + c\nprint(son(1, 2))",
     "image": null,
     "options": {
       "A": "12",
@@ -72234,7 +72234,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Python da quyidagi kod natijasi nima?roʻyxat = [1, 2, 3]roʻyxat.append(4)roʻyxat.remove(2)print(roʻyxat)",
+    "question": "Pythonda quyidagi kod natijasi nima?\nroyxat = [1, 2, 3]\nroyxat.append(4)\nroyxat.remove(2)\nprint(royxat)",
     "image": null,
     "options": {
       "A": "[2, 3, 4]",
@@ -72252,13 +72252,13 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Funksiyadan funksiyani qaytarish (higher-order function) qanday nomlanadi?",
+    "question": "Boshqa funksiyani argument sifatida qabul qiladigan funksiya qanday nomlanadi?",
     "image": null,
     "options": {
       "A": "Lambda funksiya",
       "B": "Rekursiya",
-      "C": "Yuqori tartibli funksiya (higher-order function)",
-      "D": "Dekorator"
+      "C": "Yuqori tartibli funksiya",
+      "D": "Generator"
     },
     "answer": "C",
     "explanation": "To'g'ri javob: Yuqori tartibli funksiya (higher-order function)",
@@ -72270,7 +72270,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Python da quyidagi kod nima chiqaradi?s = \"Informatika\"print(s[0:4])",
+    "question": "Pythonda quyidagi kod nima chiqaradi?\ns = \"Informatika\"\nprint(s[0:4])",
     "image": null,
     "options": {
       "A": "Inform",
@@ -72324,7 +72324,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Quyidagi Python kodi nima chiqaradi?sonlar = list(range(1, 6))print(sum(sonlar))",
+    "question": "Quyidagi Python kodi nima chiqaradi?\nsonlar = list(range(1, 6))\nprint(sum(sonlar))",
     "image": null,
     "options": {
       "A": "10",
@@ -72360,7 +72360,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Python da quyidagi kod natijasi nima?def f(lst): lst.append(99)arr = [1, 2, 3]f(arr)print(arr)",
+    "question": "Pythonda quyidagi kod natijasi nima?\ndef f(lst):\n    lst.append(99)\narr = [1, 2, 3]\nf(arr)\nprint(arr)",
     "image": null,
     "options": {
       "A": "[1, 2, 3, 99]",
@@ -72396,7 +72396,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Quyidagi Python kodining natijasini aniqlang:def make_adder(n): def adder(x): return x + n return adderadd5 = make_adder(5)print(add5(10))",
+    "question": "Quyidagi Python kodining natijasini aniqlang:\ndef make_adder(n):\n    def adder(x):\n        return x + n\n    return adder\nadd5 = make_adder(5)\nprint(add5(10))",
     "image": null,
     "options": {
       "A": "50",
@@ -72414,7 +72414,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Quyidagi Python kodining chiqishi nima?arr = [1, 2, 3, 4, 5]print(arr[::-1])",
+    "question": "Quyidagi Python kodining chiqishi nima?\narr = [1, 2, 3, 4, 5]\nprint(arr[::-1])",
     "image": null,
     "options": {
       "A": "[1, 2, 3, 4, 5]",
@@ -72432,7 +72432,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Python da quyidagi kod chiqishini aniqlang:def gen(): yield 1 yield 2 yield 3g = gen()print(next(g))print(next(g))",
+    "question": "Pythonda quyidagi kod chiqishini aniqlang:\ndef gen():\n    yield 1\n    yield 2\n    yield 3\ng = gen()\nprint(next(g))\nprint(next(g))",
     "image": null,
     "options": {
       "A": "3 va 3",
@@ -72450,7 +72450,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Python da quyidagi kod natijasi nima?matrix = [[i*j for j in range(1,4)] for i in range(1,4)]print(matrix[1][2])",
+    "question": "Pythonda quyidagi kod natijasi nima?\nmatrix = [[i*j for j in range(1, 4)] for i in range(1, 4)]\nprint(matrix[1][2])",
     "image": null,
     "options": {
       "A": "4",
@@ -72468,7 +72468,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Python da quyidagi kod natijasi nima?a = [1, 2, 3]b = ab.append(4)print(a)",
+    "question": "Pythonda quyidagi kod natijasi nima?\na = [1, 2, 3]\nb = a\nb.append(4)\nprint(a)",
     "image": null,
     "options": {
       "A": "[4]",
