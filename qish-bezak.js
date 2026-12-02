@@ -1,6 +1,8 @@
 /* Qiş bezagi (pedagog.umamatov.uz): yoğayotgan qor va bezatilgan arça.
    Bahorda olib taşlaş: şu fayl, qish-archa.webp va index.html dagi qish-bezak.js qatorini öçiriş kifoya. */
 (function () {
+  // 2027-yil 10-yanvardan boshlab bezak (qor, arça, qalpoq) o'zi öçadi
+  if (new Date() >= new Date(2027, 0, 10)) return;
   if (document.getElementById('qb-snow')) return;
   var d = document;
   var IMG = '<img src="qish-archa.webp" width="480" height="579" alt="" decoding="async">';
