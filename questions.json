@@ -20167,16 +20167,16 @@
     "subject": "Fransuz tili",
     "topic": "Fransuz tili: So'z yasalishi (Ot yasovchi qo'shimchalar)",
     "grades": "1-11",
-    "question": "Combien font 10 + 5 ?",
+    "question": "Regardez le tableau. Quel numéro correspond à « mercredi » ?",
     "options": {
-      "A": "Quinze",
-      "B": "Cinq",
-      "C": "Douze",
-      "D": "Vingt"
+      "A": "3 (trois)",
+      "B": "4 (quatre)",
+      "C": "1 (un)",
+      "D": "5 (cinq)"
     },
-    "explanation": "10 + 5 = 15 — quinze.",
+    "explanation": "Lundi = 1, mardi = 2, mercredi = 3 (trois).",
     "answer": "A",
-    "image": "assets/questions/s6_fra_somme.svg"
+    "image": "assets/questions/s14_fra_jours.svg"
   },
   {
     "id": "fr-25-s6",
@@ -97810,16 +97810,16 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmda 5-raqam bilan ko'rsatilgan organoidning asosiy vazifasi nima?",
-    "image": "assets/questions/s12_bio_hujayra.svg",
+    "question": "Jadvalda ribosomaning vazifasi o'rniga «?» qo'yilgan. Ribosoma hujayrada nima bilan shug'ullanadi?",
+    "image": "assets/questions/s14_bio_organoid.svg",
     "options": {
-      "A": "Fotosintez qilish",
-      "B": "ATF sintezi (nafas olish)",
-      "C": "Irsiy axborotni saqlash va uzatish",
-      "D": "Hujayra shirasini to'plash"
+      "A": "Fotosintez",
+      "B": "Oqsil sintezi",
+      "C": "Suv saqlash",
+      "D": "Hujayra qobig'ini hosil qilish"
     },
     "answer": "B",
-    "explanation": "5 — mitoxondriya: hujayra nafas olishi va ATF sintezi.",
+    "explanation": "Ribosomalarda aminokislotalardan oqsil sintezlanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -101644,16 +101644,16 @@
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi davlat bayrog'ining eng pastki keng yo'lagi qaysi rangda?",
-    "image": "assets/questions/s13_huq_bayroq.svg",
+    "question": "Jadvalda fuqarolik sudi ko'radigan ishlar o'rniga «?» qo'yilgan. Qaysi javob to'g'ri?",
+    "image": "assets/questions/s14_huq_sud.svg",
     "options": {
-      "A": "Ko'k",
-      "B": "Oq",
-      "C": "Yashil",
-      "D": "Qizil"
+      "A": "Jinoyat ishlari",
+      "B": "Soliq undirish",
+      "C": "Mulk, oila kabi fuqarolik nizolari",
+      "D": "Saylov o'tkazish"
     },
     "answer": "C",
-    "explanation": "Bayroq ranglari yuqoridan pastga: ko'k, oq, yashil; ular qizil ingichka chiziqlar bilan ajratilgan.",
+    "explanation": "Fuqarolik sudi mulk, oila, shartnoma kabi fuqarolik nizolarini hal qiladi.",
     "session": 12,
     "difficulty": "hard"
   },
