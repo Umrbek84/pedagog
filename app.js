@@ -646,7 +646,7 @@ function refreshSessionDropdown(subjectVal) {
 
   let matchedDates = [];
   if (typeof KRS_SCHEDULE !== 'undefined') {
-    const krsName = mapSubjectToKrs(subjectVal || '');
+    const krsName = mapSubjectToKrs(subjectVal || '') || (subjectVal || '');
     const item = KRS_SCHEDULE.find(x => 
       x.targetSubjects && x.targetSubjects.some(s => s.toLowerCase() === krsName.toLowerCase() || s.toLowerCase() === (subjectVal || '').toLowerCase())
     );
@@ -724,6 +724,7 @@ function mapSubjectToKrs(raw) {
   if (s.includes('kimyo')) return "Kimyo";
   if (s.includes('geograf') || s.includes('iqtisod') || s.includes('иқтисод')) return "Geografiya";
   if (s.includes('huquq') || s.includes('давлат') || s.includes('ҳуқуқ')) return "Huquq";
+  if (s.includes('tadbirkor')) return "Tadbirkorlik asoslari";
   if (s.includes('tarix') || s.includes('тарих') || s.includes('tarbiya') || s.includes('ориентация') || s.includes('тадбиркор')) return "Tarix";
   if (s.includes('tasviriy') || s.includes('chizma') || s.includes('тасвирий') || s.includes('чизма')) return "Tasviriy san'at";
   if (s.includes('texnolog') || s.includes('mehnat') || s.includes('технолог') || s.includes('меҳнат') || s.includes('musiqa') || s.includes('jismoniy') || s.includes('касбий') || s.includes('военная')) return "Texnologiya";
