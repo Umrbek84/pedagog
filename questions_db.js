@@ -41615,16 +41615,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Kartografiya va geografik koordinatalar",
-    "question": "Rasmdagi qizil strelka shamolning esish yo'nalishini ko'rsatadi. Shamol qaysi tomonga esmoqda?",
-    "image": "assets/questions/s7_geo_shamol.svg",
+    "question": "Rasmda Yerning Quyosh nuri tushayotgan yarmi och, qarama-qarshi yarmi to'q rangda ko'rsatilgan. B nuqtada hozir qanday vaqt?",
+    "image": "assets/questions/s14_geo_kunkecha.svg",
     "options": {
-      "A": "Janubi-g'arbga",
-      "B": "Shimoli-g'arbga",
-      "C": "Shimoli-sharqqa",
-      "D": "Janubi-sharqqa"
+      "A": "Kunduz",
+      "B": "Tong",
+      "C": "Kecha",
+      "D": "Peshin"
     },
     "answer": "C",
-    "explanation": "Strelka shimol (Sh) va sharq oralig'ida — shimoli-sharqqa qaragan.",
+    "explanation": "B nuqta Quyoshdan qaragan tomonda, ya'ni Yerning qorong'i yarmida — u yerda kecha.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -44477,16 +44477,16 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Prepositions and linking words",
-    "question": "Look at the picture. Where is the red ball?",
-    "image": "assets/questions/s7_eng_prep.svg",
+    "question": "Complete the table. What is the opposite of «fast»?",
+    "image": "assets/questions/s14_eng_opposite.svg",
     "options": {
-      "A": "It is on the table.",
-      "B": "It is in the table.",
-      "C": "It is behind the table.",
-      "D": "It is under the table."
+      "A": "quick",
+      "B": "small",
+      "C": "early",
+      "D": "slow"
     },
     "answer": "D",
-    "explanation": "The ball is below the table top — under the table.",
+    "explanation": "The opposite of fast is slow.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -96714,15 +96714,15 @@ window.QUESTIONS_DB = [
     "grade_span": "5-11",
     "topic": "Darslik asosida",
     "question": "Quelle heure est-il ? (L'horloge dans l'image.)",
-    "image": "assets/questions/s11_fra_heure2.svg",
+    "image": "assets/questions/s14_fra_heure.svg",
     "options": {
-      "A": "Il est dix heures moins le quart.",
-      "B": "Il est neuf heures et quart.",
-      "C": "Il est neuf heures et demie.",
-      "D": "Il est dix heures et quart."
+      "A": "Il est trois heures moins le quart.",
+      "B": "Il est deux heures et quart.",
+      "C": "Il est trois heures et quart.",
+      "D": "Il est deux heures et demie."
     },
     "answer": "A",
-    "explanation": "L'horloge indique 9 h 45 : « dix heures moins le quart ».",
+    "explanation": "Grande aiguille sur 9 (45 minutes), petite aiguille près de 3 : trois heures moins le quart.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -97164,15 +97164,15 @@ window.QUESTIONS_DB = [
     "grade_span": "5-11",
     "topic": "Darslik asosida",
     "question": "Wie spät ist es? (Die Uhr im Bild.)",
-    "image": "assets/questions/s11_nem_uhr2.svg",
+    "image": "assets/questions/s14_nem_uhr.svg",
     "options": {
-      "A": "Es ist Viertel nach neun.",
-      "B": "Es ist halb zehn.",
-      "C": "Es ist Viertel vor neun.",
-      "D": "Es ist Viertel vor zehn."
+      "A": "Es ist halb elf.",
+      "B": "Es ist Viertel nach elf.",
+      "C": "Es ist zwölf Uhr.",
+      "D": "Es ist halb zwölf."
     },
     "answer": "D",
-    "explanation": "Die Uhr zeigt 9:45: «Viertel vor zehn».",
+    "explanation": "Der große Zeiger zeigt auf 6, der kleine steht zwischen 11 und 12: halb zwölf.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -100871,16 +100871,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi sxemada B shahar A shaharga nisbatan qaysi tomonda joylashgan? (Yuqoriga — shimol)",
-    "image": "assets/questions/s13_geo_yonalish.svg",
+    "question": "Rasmdagi diagrammaga ko'ra, quruqlik ulushi okean ulushidan necha foiz bandi (punkt) ga kam?",
+    "image": "assets/questions/s14_geo_quruqlik.svg",
     "options": {
-      "A": "Shimoli-g'arbda",
-      "B": "Janubi-sharqda",
-      "C": "Shimoli-sharqda",
-      "D": "Janubi-g'arbda"
+      "A": "29",
+      "B": "71",
+      "C": "42",
+      "D": "21"
     },
     "answer": "C",
-    "explanation": "B nuqta A dan yuqorida (shimol) va o'ngda (sharq) — shimoli-sharqda.",
+    "explanation": "71 − 29 = 42 foiz punkt.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108593,16 +108593,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Sariq va ko'k bo'yoqlar aralashtirilganda (doiralarning kesishgan qismi) qanday rang hosil bo'ladi?",
-    "image": "assets/questions/s13_tas_aralash.svg",
+    "question": "Rasm ramkaga solingan: ramka bilan birga o'lcham 34 × 24 sm, ramkaning qalinligi har tomondan 2 sm. Rasmning o'zi (ramkasiz) eni necha sm?",
+    "image": "assets/questions/s14_tas_ramka.svg",
     "options": {
-      "A": "Binafsha",
-      "B": "To'q sariq",
-      "C": "Qo'ng'ir",
-      "D": "Yashil"
+      "A": "34",
+      "B": "32",
+      "C": "28",
+      "D": "30"
     },
     "answer": "D",
-    "explanation": "Sariq + ko'k = yashil.",
+    "explanation": "Eni: 34 − 2 − 2 = 30 sm.",
     "session": 12,
     "difficulty": "hard"
   },
