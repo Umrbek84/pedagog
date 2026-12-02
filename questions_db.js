@@ -1280,340 +1280,360 @@ window.QUESTIONS_DB = [
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "1-sinf Alifbe. Tovush va harf",
-    "question": "Nutq tovushlari nechta asosiy guruhga bo'linadi?",
+    "question": "Rasmda rim raqami XIV yozilgan (I = 1, V = 5, X = 10). U qaysi sonni bildiradi?",
     "options": {
-      "A": "2 guruhga: unli va undosh",
-      "B": "4 guruhga: qattiq, yumshoq, uzun, qisqa",
-      "C": "3 guruhga: jarangli, jarangsiz, portlovchi",
-      "D": "Faqat bir guruhga"
+      "A": "16",
+      "B": "4",
+      "C": "14",
+      "D": "6"
     },
-    "answer": "A",
-    "explanation": "1-sinf Alifbe: Nutq tovushlari unli va undosh tovushlarga bo'linadi.",
+    "answer": "C",
+    "explanation": "X = 10, IV = 4; 10 + 4 = 14.",
     "session": 4,
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "image": "assets/questions/s4_bosh_rim.svg"
   },
   {
     "id": "bt-2-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "1-sinf Matematika. 20 ichida amallar",
-    "question": "Ifodaning qiymatini toping: 14 - 6 + 5 = ?",
+    "question": "Tort 8 ta teng bo'lakka bo'lingan. Rasmda kulrang rangdagi 3 ta bo'lak yeb bo'lingan. Tortning nechta bo'lagi qoldi?",
     "options": {
-      "B": "13",
-      "A": "14",
-      "C": "12",
-      "D": "15"
+      "A": "5",
+      "B": "3",
+      "C": "8",
+      "D": "4"
     },
-    "answer": "B",
-    "explanation": "1-sinf Matematika: 14 - 6 = 8, 8 + 5 = 13.",
+    "answer": "A",
+    "explanation": "8 − 3 = 5 bo'lak.",
     "session": 4,
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "image": "assets/questions/s4_bosh_tort.svg"
   },
   {
     "id": "bt-3-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "1-sinf Alifbe. Bo'g'in",
-    "question": "So'zdagi bo'g'inlar soni nimaga qarab aniqlanadi?",
+    "question": "Avtobusda 12 yo'lovchi bor edi. Bekatda 5 kishi tushdi, 3 kishi chiqdi. Endi avtobusda necha yo'lovchi bor?",
     "options": {
-      "C": "So'zdagi unlilar soniga qarab",
-      "A": "So'zdagi undoshlar soniga qarab",
-      "B": "So'zning hajmiga qarab",
-      "D": "Tutuq belgisiga qarab"
+      "A": "14",
+      "B": "4",
+      "C": "20",
+      "D": "10"
     },
-    "answer": "C",
-    "explanation": "1-sinf Alifbe qoidasi: So'zda nechta unli bo'lsa, shuncha bo'g'in bo'ladi.",
+    "answer": "D",
+    "explanation": "12 − 5 + 3 = 10.",
     "session": 4,
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "image": "assets/questions/s4_bosh_avtobus.svg"
   },
   {
     "id": "bt-4-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "1-sinf Atrofimizdagi olam",
-    "question": "Quyidagilardan qaysi biri jonsiz tabiat jismiga kiradi?",
+    "question": "Rasmdagi diagrammaga ko'ra, mushuklar itlardan nechta ko'p?",
     "options": {
-      "D": "Quyosh nuri, suv va tog' jinsi",
-      "A": "Maysa",
-      "B": "Qayin daraxti",
-      "C": "Qaldirg'och"
+      "A": "3",
+      "B": "5",
+      "C": "12",
+      "D": "2"
     },
     "answer": "D",
-    "explanation": "1-sinf Tabiatshunoslik: Suv, havo, tosh va quyosh jonsiz tabiatdir.",
+    "explanation": "7 − 5 = 2.",
     "session": 4,
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "image": "assets/questions/s4_bosh_hayvon.svg"
   },
   {
     "id": "bt-5-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "2-sinf Ona tili. So'z turkumlari (Ot)",
-    "question": "Shaxs, narsa va tushunchalar nomini bildirib, 'Kim?', 'Nima?' so'rog'iga javob bo'lgan so'zlar qanday ataladi?",
+    "question": "Rasmda ikkita doira shaklidagi tag va egri yon sirtga ega jism tasvirlangan. Bu qanday jism?",
     "options": {
-      "B": "Ot",
-      "A": "Fe'l",
-      "C": "Sifat",
-      "D": "Son"
+      "A": "Kub",
+      "B": "Silindr",
+      "C": "Shar",
+      "D": "Piramida"
     },
     "answer": "B",
-    "explanation": "2-sinf Ona tili: Kim? yoki Nima? so'rog'iga javob bo'luvchi so'zlar ot deyiladi.",
+    "explanation": "Ikkita doira asos va egri yon sirt — silindr (masalan, konserva bankasi).",
     "session": 4,
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "image": "assets/questions/s4_bosh_silindr.svg"
   },
   {
     "id": "bt-6-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "2-sinf Matematika. Ko'paytirish jadvali",
-    "question": "Ko'paytmani hisoblang: 8 × 7 = ?",
+    "question": "Rasmda A, B va C qalamlari berilgan. Qaysi qalam eng uzun?",
     "options": {
-      "C": "56",
-      "A": "63",
-      "B": "54",
-      "D": "48"
+      "A": "A",
+      "B": "C",
+      "C": "Hammasi teng",
+      "D": "B"
     },
-    "answer": "C",
-    "explanation": "2-sinf Matematika: 8 × 7 = 56.",
+    "answer": "D",
+    "explanation": "B qalam eng uzun, C esa eng qisqa.",
     "session": 4,
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "image": "assets/questions/s4_bosh_qalam.svg"
   },
   {
     "id": "bt-7-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "2-sinf O'qish savodxonligi. Maqollar",
-    "question": "'Hunar — oqar buloq, ... — so'nmas chiroq'. Maqoldagi bo'sh o'rinni to'ldiring:",
+    "question": "Sonlar ma'lum qonuniyat bilan joylashgan: 2, 4, 6, ?, 10. «?» o'rniga qaysi son qo'yiladi?",
     "options": {
-      "D": "bilim",
-      "A": "mehnat",
-      "B": "oltin",
-      "C": "boylik"
+      "A": "7",
+      "B": "9",
+      "C": "12",
+      "D": "8"
     },
     "answer": "D",
-    "explanation": "2-sinf O'qish savodxonligi: 'Hunar — oqar buloq, bilim — so'nmas chiroq'.",
+    "explanation": "Har safar 2 qo'shiladi: 6 + 2 = 8.",
     "session": 4,
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "image": "assets/questions/s4_bosh_qator.svg"
   },
   {
     "id": "bt-8-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "2-sinf Matematika. Noma'lum sonni topish",
-    "question": "Tenglamani yeching: 72 : X = 9. X ning qiymatini toping:",
+    "question": "Rasmda 2 ta tovuq (har birida 2 ta oyoq) va 1 ta sigir (4 ta oyoq) bor. Ularning hammasida jami nechta oyoq bor?",
     "options": {
-      "A": "8",
-      "B": "9",
-      "C": "6",
-      "D": "7"
+      "A": "6",
+      "B": "8",
+      "C": "10",
+      "D": "5"
     },
-    "answer": "A",
-    "explanation": "2-sinf Matematika: X = 72 : 9 = 8.",
+    "answer": "B",
+    "explanation": "2 + 2 + 4 = 8 ta oyoq.",
     "session": 4,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s4_bosh_oyoq.svg"
   },
   {
     "id": "bt-9-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "2-sinf Tabiiy fan. O'simlik qismlari",
-    "question": "O'simlikning urug' va meva hosil qiluvchi a'zosi qaysi?",
+    "question": "Rasmda daraxt barglari sarg'ayib to'kilmoqda. Bu yilning qaysi fasli?",
     "options": {
-      "C": "Gul",
-      "A": "Ildiz",
-      "B": "Po'stloq",
-      "D": "Poya"
+      "A": "Bahor",
+      "B": "Kuz",
+      "C": "Yoz",
+      "D": "Qish"
     },
-    "answer": "C",
-    "explanation": "2-sinf Tabiiy fan: Gul changlangach, undan meva va urug' yetiladi.",
+    "answer": "B",
+    "explanation": "Barglarning sarg'ayib to'kilishi — kuz belgisi.",
     "session": 4,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s4_bosh_fasl.svg"
   },
   {
     "id": "bt-10-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "3-sinf Ona tili. Sifat darajalari",
-    "question": "Predmetning belgisini (rangi, shakli, ta'mi) bildiruvchi so'zlar qaysi qatorda berilgan?",
+    "question": "Rasmdagi uchta so'zdan qaysi biri «Nima qildi?» savoliga javob beradi?",
     "options": {
-      "D": "Shirin, qizil, dumaloq",
-      "A": "Yozdi, o'qidi, keldi",
-      "B": "Kitob, daftar, qalam",
-      "C": "Besh, o'n, yuzta"
+      "A": "qizil",
+      "B": "olma",
+      "C": "pishdi",
+      "D": "Hech biri"
     },
-    "answer": "D",
-    "explanation": "3-sinf Ona tili: Sifat qanday? qanaqa? so'roqlariga javob bo'ladi (shirin, qizil, dumaloq).",
+    "answer": "C",
+    "explanation": "«Pishdi» — harakatni bildiradi, u fe'l.",
     "session": 4,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s4_bosh_fel.svg"
   },
   {
     "id": "bt-11-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "3-sinf Matematika. Qoldiqli bo'lish",
-    "question": "53 sonini 6 ga bo'lganda bo'linma va qoldiq necha bo'ladi?",
+    "question": "Rasmdagi mevaning nomi «olma». Bu so'z nechta bo'g'inga bo'linadi?",
     "options": {
-      "A": "Bo'linma 8, qoldiq 5",
-      "B": "Bo'linma 7, qoldiq 11",
-      "C": "Bo'linma 9, qoldiq 1",
-      "D": "Bo'linma 8, qoldiq 3"
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
     },
-    "answer": "A",
-    "explanation": "3-sinf Matematika: 53 = 6 × 8 + 5. Bo'linma 8, qoldiq 5.",
+    "answer": "B",
+    "explanation": "Ol-ma: 2 ta unli — 2 ta bo'g'in.",
     "session": 4,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s4_bosh_bogin.svg"
   },
   {
     "id": "bt-12-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "3-sinf Ona tili. Fe'l zamonlari",
-    "question": "'Bolalar bog'da daraxt ekyaptilar' gapidagi fe'l qaysi zamonga tegishli?",
+    "question": "Sig'imi 5 litr bo'lgan idishda 2 litr suv bor. Idish to'lishi uchun yana necha litr suv quyish kerak?",
     "options": {
-      "B": "Hozirgi zamon",
-      "A": "O'tgan zamon",
-      "C": "Zamon bildirmaydi",
-      "D": "Kelasi zamon"
+      "A": "2 litr",
+      "B": "3 litr",
+      "C": "5 litr",
+      "D": "7 litr"
     },
     "answer": "B",
-    "explanation": "3-sinf Ona tili: 'Ekyaptilar' fe'li ayni paytda sodir bo'layotgan ish-harakatni bildiradi.",
+    "explanation": "5 − 2 = 3 litr.",
     "session": 4,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s4_bosh_litr.svg"
   },
   {
     "id": "bt-13-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "3-sinf Matematika. To'g'ri to'rtburchak perimetri",
-    "question": "To'g'ri to'rtburchakning bo'yi 9 sm, eni 4 sm. Uning perimetrini (P) toping:",
+    "question": "Tarozi muvozanatda: chap pallada 1 kg (1000 g) olma, o'ng pallada 500 g li toshcha va yana bir toshcha. Ikkinchi toshcha necha gramm?",
     "options": {
-      "D": "26 sm",
-      "A": "36 sm",
-      "B": "28 sm",
-      "C": "13 sm"
+      "A": "500 g",
+      "B": "1000 g",
+      "C": "250 g",
+      "D": "1500 g"
     },
-    "answer": "D",
-    "explanation": "3-sinf Matematika: P = 2 × (a + b) = 2 × (9 + 4) = 26 sm.",
+    "answer": "A",
+    "explanation": "1000 − 500 = 500 g.",
     "session": 4,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s4_bosh_tarozi.svg"
   },
   {
     "id": "bt-14-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "3-sinf Tabiiy fan. Suv aylanishi",
-    "question": "Suvning bug'lanib, bulut hosil qilishi va yog'in sifatida qaytib tushishi nima deyiladi?",
+    "question": "Rasmdagi termometrda qizil ustun 30 belgisiga yetgan, ya'ni harorat 30°. Agar harorat 10° ga pasaysa, termometr necha gradusni ko'rsatadi?",
     "options": {
-      "A": "Tabiatda suvning doiraviy aylanishi",
-      "B": "Daryo oqimi",
-      "C": "Namlikning yo'qolishi",
-      "D": "Suv toshqini"
+      "A": "40°",
+      "B": "10°",
+      "C": "20°",
+      "D": "30°"
     },
-    "answer": "A",
-    "explanation": "3-sinf Tabiiy fan darsligi: Suvning tabiatda uzluksiz aylanish jarayoni.",
+    "answer": "C",
+    "explanation": "30° − 10° = 20°.",
     "session": 4,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s4_bosh_termometr.svg"
   },
   {
     "id": "bt-15-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "4-sinf Ona tili. Gapning bosh bo'laklari",
-    "question": "Gapda bosh bo'laklar qaysi qatorda to'g'ri ko'rsatilgan?",
+    "question": "Rasmdagi uchburchakning tomonlari 5 sm, 6 sm va 7 sm. Uning perimetri necha sm?",
     "options": {
-      "B": "Ega va kesim",
-      "A": "Undalma va kiritma",
-      "C": "Hol va to'ldiruvchi",
-      "D": "Aniqlovchi va ega"
+      "A": "18",
+      "B": "11",
+      "C": "15",
+      "D": "210"
     },
-    "answer": "B",
-    "explanation": "4-sinf Ona tili: Fikrning asosiy markazi bo'lgan bosh bo'laklar ega va kesimdir.",
+    "answer": "A",
+    "explanation": "5 + 6 + 7 = 18 sm.",
     "session": 4,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s4_bosh_uchperimetr.svg"
   },
   {
     "id": "bt-16-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "4-sinf Matematika. Harakatga doir masalalar",
-    "question": "Poyezd 80 km/soat tezlik bilan 4 soatda qancha masofani bosib o'tadi?",
+    "question": "Kalendarda 3-sana chorshanba. «?» bilan belgilangan 10-sana haftaning qaysi kuniga to'g'ri keladi?",
     "options": {
-      "C": "320 km",
-      "A": "360 km",
-      "B": "20 km",
-      "D": "240 km"
+      "A": "Dushanba",
+      "B": "Payshanba",
+      "C": "Yakshanba",
+      "D": "Chorshanba"
     },
-    "answer": "C",
-    "explanation": "4-sinf Matematika: S = v × t = 80 × 4 = 320 km.",
+    "answer": "D",
+    "explanation": "Bir haftadan keyin kun nomi takrorlanadi: 3 + 7 = 10, shuning uchun 10-sana ham chorshanba.",
     "session": 4,
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "image": "assets/questions/s4_bosh_kalendar.svg"
   },
   {
     "id": "bt-17-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "4-sinf O'qish savodxonligi. Allomalar",
-    "question": "'Al-jabr val-muqobala' asari orqali algebra faniga asos solgan buyuk bobomiz kim?",
+    "question": "12 ta konfet 3 ta likopchaga teng bo'lib solindi. Har bir likopchada nechta konfet bo'ladi?",
     "options": {
-      "A": "Muhammad al-Xorazmiy",
-      "B": "Abu Ali ibn Sino",
-      "C": "Ahmad al-Farg'oniy",
-      "D": "Abu Rayhon Beruniy"
+      "A": "3",
+      "B": "6",
+      "C": "4",
+      "D": "9"
     },
-    "answer": "A",
-    "explanation": "4-sinf O'qish kitobi: Al-Xorazmiy algebra asoschisi va nufuzli allomadir.",
+    "answer": "C",
+    "explanation": "12 : 3 = 4 ta.",
     "session": 4,
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "image": "assets/questions/s4_bosh_bolish.svg"
   },
   {
     "id": "bt-18-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "4-sinf Matematika. Yuza hisoblash",
-    "question": "Tomoni 6 metr bo'lgan kvadrat shaklidagi xonaning yuzasi necha kvadrat metr?",
+    "question": "Rasmda doiralar 4 qator va 5 ustun qilib terilgan. Hammasi bo'lib nechta doira bor?",
     "options": {
-      "B": "36 m²",
-      "A": "12 m²",
-      "C": "24 m²",
-      "D": "30 m²"
+      "A": "9",
+      "B": "16",
+      "C": "20",
+      "D": "25"
     },
-    "answer": "B",
-    "explanation": "4-sinf Matematika: S = a × a = 6 × 6 = 36 m².",
+    "answer": "C",
+    "explanation": "4 · 5 = 20 ta doira.",
     "session": 4,
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "image": "assets/questions/s4_bosh_massiv.svg"
   },
   {
     "id": "bt-19-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "4-sinf Tabiatshunoslik. Quyosh sistemasi",
-    "question": "Quyosh sistemasida hayot mavjud bo'lgan, 'ko'k sayyora' deb ataluvchi uchinchi sayyora qaysi?",
+    "question": "Rasmdagi narxlarga ko'ra, daftar va qalam birga necha so'm turadi?",
     "options": {
-      "C": "Yer",
-      "A": "Venera",
-      "B": "Mars",
-      "D": "Yupiter"
+      "A": "4500",
+      "B": "4000",
+      "C": "3500",
+      "D": "5500"
     },
-    "answer": "C",
-    "explanation": "4-sinf Tabiatshunoslik: Yer sayyorasi Quyoshdan uchinchi o'rinda joylashgan.",
+    "answer": "A",
+    "explanation": "3000 + 1500 = 4500 so'm.",
     "session": 4,
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "image": "assets/questions/s4_bosh_narx.svg"
   },
   {
     "id": "bt-20-s4",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "1-4",
     "topic": "4-sinf Ona tili. Uyushiq bo'laklar",
-    "question": "Bir xil so'roqqa javob bo'lib, bir xil sintaktik vazifani bajaruvchi bo'laklar nima deyiladi?",
+    "question": "Rasmdagi sharlarda 2, 5, 8, 10 va 13 sonlari yozilgan. Ularning nechtasi juft son?",
     "options": {
-      "D": "Uyushiq bo'laklar",
-      "A": "Ajratilgan bo'laklar",
-      "B": "Undalmalar",
-      "C": "Kirish so'zlar"
+      "A": "3",
+      "B": "2",
+      "C": "4",
+      "D": "5"
     },
-    "answer": "D",
-    "explanation": "4-sinf Ona tili: Gapda bir xil so'roqqa javob bo'lgan bo'laklar uyushiq bo'laklar deyiladi.",
+    "answer": "A",
+    "explanation": "Juft sonlar: 2, 8, 10 — uchta.",
     "session": 4,
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "image": "assets/questions/s4_bosh_juft.svg"
   },
   {
     "id": "bt-krs-1-s4",
