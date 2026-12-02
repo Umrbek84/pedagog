@@ -97758,16 +97758,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "IV qon guruhli ota va I guruhli onadan tug'ilgan bolalarda qaysi guruhlar uchraydi?",
-    "image": null,
+    "question": "Rasmda 2-raqam bilan ko'rsatilgan organoidda qaysi jarayon kechadi?",
+    "image": "assets/questions/s12_bio_hujayra.svg",
     "options": {
-      "A": "I va IV guruhlar",
-      "B": "I, II, III va IV guruhlar",
-      "C": "Hammasi IV guruhga ega bo'ladi",
-      "D": "II va III guruhlar"
+      "A": "ATF sintezi",
+      "B": "Oqsil sintezi",
+      "C": "Fotosintez",
+      "D": "Suv va tuzlarni to'plash"
     },
-    "answer": "D",
-    "explanation": "IᴬIᴮ × ii → Iᴬi (II) va Iᴮi (III).",
+    "answer": "C",
+    "explanation": "2 — xloroplast: yorug'lik energiyasi hisobiga fotosintez kechadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -97776,16 +97776,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Odam embrionida asab nayi qaysi zarodish varag'idan hosil bo'ladi?",
-    "image": null,
+    "question": "Rasmda 5-raqam bilan ko'rsatilgan organoidning asosiy vazifasi nima?",
+    "image": "assets/questions/s12_bio_hujayra.svg",
     "options": {
-      "A": "Entodermadan",
-      "B": "Mezodermadan",
-      "C": "Ektodermadan",
-      "D": "Trofoblastdan"
+      "A": "Fotosintez qilish",
+      "B": "ATF sintezi (nafas olish)",
+      "C": "Irsiy axborotni saqlash va uzatish",
+      "D": "Hujayra shirasini to'plash"
     },
-    "answer": "C",
-    "explanation": "Asab sistemasi va teri epidermisi ektoderma hosilasi.",
+    "answer": "B",
+    "explanation": "5 — mitoxondriya: hujayra nafas olishi va ATF sintezi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -99648,16 +99648,16 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "²³⁸₉₂U yadrosi α-yemirilishdan keyin hosil bo'lgan yadroning zaryad va massa sonlari qaysi javobda to'g'ri?",
-    "image": null,
+    "question": "Rasmdagi ketma-ket zanjirda tok kuchi necha A?",
+    "image": "assets/questions/s12_fiz_ketma.svg",
     "options": {
-      "A": "Z = 91, A = 238",
-      "B": "Z = 92, A = 234",
-      "C": "Z = 90, A = 234",
-      "D": "Z = 94, A = 242"
+      "A": "3 A",
+      "B": "6 A",
+      "C": "1 A",
+      "D": "2 A"
     },
-    "answer": "C",
-    "explanation": "α-zarra Z ni 2 ga, A ni 4 ga kamaytiradi.",
+    "answer": "D",
+    "explanation": "R = 2 + 4 = 6 Ω; I = 12 / 6 = 2 A.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -99666,16 +99666,16 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zgarmas hajmda gazning harorati 300 K dan 400 K ga ko'tarilganda bosimi 3 atm bo'lgan edi. Yangi bosim qancha?",
-    "image": null,
+    "question": "Rasmdagi parallel zanjirning umumiy qarshiligi necha Ω?",
+    "image": "assets/questions/s12_fiz_parallel.svg",
     "options": {
-      "A": "2,25 atm",
-      "B": "3,5 atm",
-      "C": "4 atm",
-      "D": "5 atm"
+      "A": "2 Ω",
+      "B": "9 Ω",
+      "C": "4,5 Ω",
+      "D": "18 Ω"
     },
-    "answer": "C",
-    "explanation": "Sharl qonuni: P₂ = P₁T₂/T₁ = 3·400/300 = 4 atm.",
+    "answer": "A",
+    "explanation": "R = (6 · 3) / (6 + 3) = 2 Ω.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -100818,16 +100818,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekistonda 1 km² ga aholi zichligi eng yuqori bo'lgan viloyat qaysi?",
-    "image": null,
+    "question": "Koordinata to'ridagi P nuqtaning geografik koordinatalari qanday?",
+    "image": "assets/questions/s12_geo_koordinata.svg",
     "options": {
-      "A": "Andijon viloyati",
-      "B": "Navoiy viloyati",
-      "C": "Buxoro viloyati",
-      "D": "Qoraqalpog'iston Respublikasi"
+      "A": "75° sh.k., 25° sh.u.",
+      "B": "25° sh.k., 75° sh.u.",
+      "C": "25° j.k., 75° g'.u.",
+      "D": "30° sh.k., 70° sh.u."
     },
-    "answer": "A",
-    "explanation": "Farg'ona vodiysida zichlik eng yuqori, Andijon — birinchi.",
+    "answer": "B",
+    "explanation": "P nuqta 20° va 30° sh.k. orasida (25°), 70° va 80° sh.u. orasida (75°).",
     "session": 12,
     "difficulty": "hard"
   },
@@ -104148,16 +104148,16 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "(x + 2)⁵ yoyilmasida x³ oldidagi koeffitsiyent nimaga teng?",
-    "image": null,
+    "question": "Rasmdagi to'g'ri to'rtburchakning diagonali (d) necha sm?",
+    "image": "assets/questions/s12_mat_diagonal.svg",
     "options": {
-      "A": "40",
-      "B": "80",
-      "C": "20",
-      "D": "10"
+      "A": "12 sm",
+      "B": "17 sm",
+      "C": "13 sm",
+      "D": "15 sm"
     },
-    "answer": "A",
-    "explanation": "C(5, 3)·2² = 10·4 = 40.",
+    "answer": "C",
+    "explanation": "d² = 12² + 5² = 144 + 25 = 169, d = 13 sm.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -104166,16 +104166,16 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Radiusi 13 bo'lgan sharni markazdan 12 masofada o'tuvchi tekislik kessa, kesim yuzi qancha bo'ladi?",
-    "image": null,
+    "question": "Rasmdagi uchburchakning yuzi necha kvadrat sm?",
+    "image": "assets/questions/s12_mat_uchburchak.svg",
     "options": {
-      "A": "144π",
-      "B": "169π",
-      "C": "5π",
-      "D": "25π"
+      "A": "126",
+      "B": "63",
+      "C": "23",
+      "D": "31,5"
     },
-    "answer": "D",
-    "explanation": "Kesim radiusi √(169 − 144) = 5; yuzi 25π.",
+    "answer": "B",
+    "explanation": "S = 14 · 9 / 2 = 63 sm².",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108306,16 +108306,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi juftlik qo'shimcha (komplementar) ranglardan iborat?",
-    "image": null,
+    "question": "Rasmdagi rang doirasida qizil rang qarshisidagi («?» belgili) sektor qaysi rang?",
+    "image": "assets/questions/s12_tas_rang.svg",
     "options": {
-      "A": "Qizil va to'q sariq",
-      "B": "Qizil va yashil",
-      "C": "Ko'k va yashil",
-      "D": "Sariq va qizil"
+      "A": "Ko'k",
+      "B": "Yashil",
+      "C": "Sariq",
+      "D": "Binafsha"
     },
     "answer": "B",
-    "explanation": "Rang doirasida bir-biriga qarama-qarshi turgan ranglar qo'shimcha bo'ladi.",
+    "explanation": "Qizilning qo'shimcha (komplementar) rangi — yashil.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108360,16 +108360,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Chiziqli perspektivada parallel chiziqlar qayerda tutashadi?",
-    "image": null,
+    "question": "Rasmda yo'lning ikki chetidagi chiziqlar qaysi nuqtada tutashadi?",
+    "image": "assets/questions/s12_tas_perspektiva.svg",
     "options": {
-      "A": "Rasm markazida doimo",
-      "B": "Rasmning pastki chetida",
-      "C": "Old planning o'rtasida",
-      "D": "Ufqdagi qochish nuqtasida"
+      "A": "A nuqtada",
+      "B": "B nuqtada",
+      "C": "C nuqtada",
+      "D": "D nuqtada"
     },
-    "answer": "D",
-    "explanation": "Qochish nuqtasi ufq chizig'ida joylashadi.",
+    "answer": "C",
+    "explanation": "Chiziqli perspektivada parallel chiziqlar ufqdagi qochish nuqtasida (C) tutashadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108576,16 +108576,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Predmetning soyali tomonida atrofdan qaytgan nur hosil qiladigan nisbatan ochroq joy qanday ataladi?",
-    "image": null,
+    "question": "Rasmda shar yuzasidagi refleks qaysi raqam bilan ko'rsatilgan?",
+    "image": "assets/questions/s12_tas_soya.svg",
     "options": {
-      "A": "Blik",
-      "B": "Refleks",
-      "C": "Tushuvchi soya",
-      "D": "Yarim soya"
+      "A": "3-raqam",
+      "B": "1-raqam",
+      "C": "2-raqam",
+      "D": "4-raqam"
     },
-    "answer": "B",
-    "explanation": "Refleks — qaytgan nur ta'siri.",
+    "answer": "A",
+    "explanation": "Refleks — soyali tomonda atrofdan qaytgan nur hosil qilgan ochroq joy (3).",
     "session": 12,
     "difficulty": "hard"
   },
