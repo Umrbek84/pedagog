@@ -97140,5 +97140,11975 @@ window.QUESTIONS_DB = [
     "explanation": "Im dass-Satz steht das Verb am Ende.",
     "session": 11,
     "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-m12-1-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Biologiyadan tajribali loyiha nazorat guruhisiz o'tkazilsa, qanday asosiy kamchilik yuzaga keladi?",
+    "image": null,
+    "options": {
+      "A": "Loyiha mavzusi ilmiy mavzu sifatida qabul qilinmaydi",
+      "B": "Tajriba ma'lumotlarini jadvalga kiritishning imkoni qolmaydi",
+      "C": "Tajribani boshqa o'quvchi tomonidan takrorlab bo'lmay qoladi",
+      "D": "Natija aynan o'rganilayotgan omil ta'sirida ekani isbotlanmaydi"
+    },
+    "answer": "D",
+    "explanation": "Nazorat guruhi taqqoslash uchun asos bo'lib, omilning ta'sirini ajratib ko'rsatadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-m12-2-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Tirik obyektlar bilan bajariladigan loyihada qaysi etik talab majburiy hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Natijani tezroq olish uchun jonzotlar sonini ko'paytirib borish",
+      "B": "Qo'riqlanadigan turlarni yig'ib, ko'rgazmada namoyish qilish",
+      "C": "Tirik organizmga zarar yetkazmaslik va qonuniy muhofazaga rioya qilish",
+      "D": "Tajribani ota-onadan va maktabdan yashirin ravishda o'tkazish"
+    },
+    "answer": "C",
+    "explanation": "Etik talablar tirik tabiatni va ishtirokchilar xavfsizligini himoya qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-m12-3-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Hakam ishtirokchining gipotezasi tasdiqlanmagan natijaga qanday munosabatda bo'lishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Bunday loyihani avtomatik ravishda past baholashi lozim",
+      "B": "Ishtirokchidan natijani o'zgartirib taqdim etishni talab qilishi",
+      "C": "Loyihani ko'rgazma ishtirokchilari ro'yxatidan chiqarib tashlashi",
+      "D": "To'g'ri hujjatlangan bo'lsa, uni ham ilmiy natija deb qadrlashi"
+    },
+    "answer": "D",
+    "explanation": "Salbiy natija ham ilmiy bilimga hissa qo'shadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-m12-4-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Loyiha taqdimotining ilmiy mantiqiy tuzilishi qaysi qatorda to'g'ri ko'rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Xulosa – usul – muammo – natija – gipoteza",
+      "B": "Muammo – gipoteza – usul – natija – xulosa",
+      "C": "Natija – muammo – xulosa – usul – gipoteza",
+      "D": "Usul – xulosa – gipoteza – natija – muammo"
+    },
+    "answer": "B",
+    "explanation": "Ilmiy ish muammodan boshlanib, xulosa bilan yakunlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-m12-5-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Raqamli arxiv va onlayn jadvallar loyihani baholashda qaysi jihatdan foydali?",
+    "image": null,
+    "options": {
+      "A": "Dastlabki ma'lumotlarni saqlab, ekspertga tekshirish uchun ochiq taqdim etadi",
+      "B": "Ekspertning mustaqil fikrini bildirish zaruratini bekor qiladi",
+      "C": "Ma'lumotlarni muallifdan boshqa hech kimga ko'rsatmaslikni ta'minlaydi",
+      "D": "Natijalarni ko'rgazmagacha o'zgartirib chiqish imkonini beradi"
+    },
+    "answer": "A",
+    "explanation": "Raqamli yozuvlar shaffoflik va qayta tekshiruvni ta'minlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-1-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "AaBb × AaBb chatishtirishda ikkala dominant belgi ham namoyon bo'lgan avlod ulushi qancha?",
+    "image": null,
+    "options": {
+      "A": "3/16",
+      "B": "1/16",
+      "C": "3/4",
+      "D": "9/16"
+    },
+    "answer": "D",
+    "explanation": "Fenotip nisbati 9:3:3:1; ikkala dominant belgi — 9/16.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-2-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ona geterozigota A (IᴬI⁰), ota geterozigota B (Iᴮi). I guruhli bola tug'ilish ehtimoli qancha?",
+    "image": null,
+    "options": {
+      "A": "25 %",
+      "B": "50 %",
+      "C": "0 %",
+      "D": "75 %"
+    },
+    "answer": "A",
+    "explanation": "Gametalar: Iᴬ, i va Iᴮ, i; ii kombinatsiyasi 1/4.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-3-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gemofiliya geni X xromosomada retsessiv. Tashuvchi ona va sog'lom otadan tug'ilgan o'g'il bolaning kasal bo'lish ehtimoli qancha?",
+    "image": null,
+    "options": {
+      "A": "25 %",
+      "B": "100 %",
+      "C": "50 %",
+      "D": "0 %"
+    },
+    "answer": "C",
+    "explanation": "O'g'il onadan X xromosomani 1/2 ehtimol bilan kasal genli oladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-4-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Populyatsiyada retsessiv gomozigotalar 4 % ni tashkil etsa (Hardi–Vaynberg), geterozigotalar ulushi qancha?",
+    "image": null,
+    "options": {
+      "A": "16 %",
+      "B": "32 %",
+      "C": "20 %",
+      "D": "64 %"
+    },
+    "answer": "B",
+    "explanation": "q² = 0,04, q = 0,2, p = 0,8; 2pq = 0,32.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-5-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "DNK molekulasida adeninning ulushi 30 % bo'lsa, sitozinning ulushi qancha bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "30 %",
+      "B": "20 %",
+      "C": "40 %",
+      "D": "70 %"
+    },
+    "answer": "B",
+    "explanation": "A = T = 30 %, G + C = 40 %, C = 20 %.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-6-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tarkibida 900 nukleotid bo'lgan strukturali gen kodlaydigan polipeptiddagi aminokislotalar soni qancha? (stop-kodon hisobga olinmaydi)",
+    "image": null,
+    "options": {
+      "A": "300",
+      "B": "900",
+      "C": "150",
+      "D": "100"
+    },
+    "answer": "A",
+    "explanation": "900/3 = 300 triplet.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-7-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "3 mol glukoza hosil bo'lishi uchun fotosintezda necha mol CO₂ o'zlashtiriladi?",
+    "image": null,
+    "options": {
+      "A": "3 mol",
+      "B": "18 mol",
+      "C": "6 mol",
+      "D": "9 mol"
+    },
+    "answer": "B",
+    "explanation": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂; 3·6 = 18.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-8-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Anaerob glikolizda bitta glukoza molekulasidan sof necha ATF hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "36",
+      "C": "38",
+      "D": "2"
+    },
+    "answer": "D",
+    "explanation": "Glikoliz natijasida 4 ATF hosil bo'ladi, 2 tasi sarflanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-9-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tana hujayrasida 2n = 46 bo'lsa, mitoz anafazasida hujayradagi xromosomalar soni qancha bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "46",
+      "B": "92",
+      "C": "23",
+      "D": "184"
+    },
+    "answer": "B",
+    "explanation": "Xromatidlar ajralib, mustaqil xromosomalarga aylanadi: 2·46 = 92.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-10-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ishlab chiqaruvchilarda 10 000 kJ energiya bo'lsa, ozuqa zanjirining uchinchi tartibli iste'molchisiga taxminan qancha energiya o'tadi? (10 % qoidasi)",
+    "image": null,
+    "options": {
+      "A": "10 kJ",
+      "B": "100 kJ",
+      "C": "1 kJ",
+      "D": "1000 kJ"
+    },
+    "answer": "A",
+    "explanation": "10 000 → 1000 → 100 → 10 kJ.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-11-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi misol konvergent evolyutsiyaga to'g'ri keladi?",
+    "image": null,
+    "options": {
+      "A": "Delfin va akula tana shaklining o'xshashligi",
+      "B": "Odam qo'li va kit suzgichi skeleti tuzilishining o'xshashligi",
+      "C": "Ot oldingi oyog'i va ko'rshapalak qanoti suyaklarining o'xshashligi",
+      "D": "Odam dum suyagi va maymun dumi qoldig'ining o'xshashligi"
+    },
+    "answer": "A",
+    "explanation": "Turli kelib chiqishli organlar bir xil muhitda o'xshash shakl oladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-12-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Chala dominantlikda monogibrid chatishtirishda F₂ avlodining fenotip bo'yicha ajralishi qanday?",
+    "image": null,
+    "options": {
+      "A": "1 : 2 : 1",
+      "B": "3 : 1",
+      "C": "9 : 3 : 3 : 1",
+      "D": "1 : 1"
+    },
+    "answer": "A",
+    "explanation": "Geterozigotalar oraliq fenotip beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-13-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qoqshol zardobi yuborilganda qanday immunitet hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Faol sun'iy immunitet",
+      "B": "Passiv sun'iy immunitet",
+      "C": "Faol tabiiy immunitet",
+      "D": "Passiv tabiiy immunitet"
+    },
+    "answer": "B",
+    "explanation": "Tayyor antitanalar kiritilgani uchun passiv sun'iy.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-14-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Insulin qaysi hujayralar tomonidan ishlab chiqariladi?",
+    "image": null,
+    "options": {
+      "A": "Oshqozon osti bezi orolchalarining α-hujayralari",
+      "B": "Jigar parenximasi hujayralari",
+      "C": "Oshqozon osti bezi orolchalarining β-hujayralari",
+      "D": "Buyrak usti bezi po'stloq hujayralari"
+    },
+    "answer": "C",
+    "explanation": "α-hujayralar glyukagon, β-hujayralar insulin ishlab chiqaradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-15-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Neyronda harakat potensialining boshlanishida (depolarizatsiya) qaysi jarayon yuz beradi?",
+    "image": null,
+    "options": {
+      "A": "K⁺ ionlarining hujayra ichiga kirishi",
+      "B": "Cl⁻ ionlarining hujayradan chiqishi",
+      "C": "Na⁺ ionlarining hujayra ichiga kirishi",
+      "D": "Na⁺ ionlarining hujayradan chiqishi"
+    },
+    "answer": "C",
+    "explanation": "Na⁺ kanallari ochilib, ichki zaryad musbatlashadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-16-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Odam organizmida kislorodga boy qon qaysi tomirda oqadi?",
+    "image": null,
+    "options": {
+      "A": "O'pka venasida",
+      "B": "O'pka arteriyasida",
+      "C": "Yuqori kovak venada",
+      "D": "Pastki kovak venada"
+    },
+    "answer": "A",
+    "explanation": "O'pkadan chap bo'lmachaga qaytuvchi tomir — o'pka venasi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-17-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Pepsin fermenti uchun optimal pH qiymati taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "≈ 7",
+      "B": "≈ 8",
+      "C": "≈ 2",
+      "D": "≈ 11"
+    },
+    "answer": "C",
+    "explanation": "Pepsin oshqozonning kislotali muhitida faol.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-18-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ksilema orqali suvning yuqoriga ko'tarilishini asosan qaysi omillar ta'minlaydi?",
+    "image": null,
+    "options": {
+      "A": "Floema orqali pastga qarab oqayotgan suyuqlik bosimi",
+      "B": "Transpiratsiyaning so'rish kuchi va suv molekulalari kogeziyasi",
+      "C": "Sitoplazmaning faqat ildiz hujayralaridagi aylanma harakati",
+      "D": "Ildiz bosimi yagona va yetarli kuch hisoblanadi"
+    },
+    "answer": "B",
+    "explanation": "Barg bug'lanishi suv ustunini tortadi, kogeziya uni uzilmaydigan qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-19-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gulli o'simliklarda qo'sh urug'lanishdan so'ng hosil bo'luvchi endosperm hujayralarining xromosomalar to'plami qanday?",
+    "image": null,
+    "options": {
+      "A": "Diploid (2n)",
+      "B": "Triploid (3n)",
+      "C": "Haploid (n)",
+      "D": "Tetraploid (4n)"
+    },
+    "answer": "B",
+    "explanation": "Spermiy ikki qutb yadrosi bilan qo'shiladi: n + n + n = 3n.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-20-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi hayvonlar guruhida to'rt kamerali yurak va doimiy tana harorati mustaqil rivojlangan?",
+    "image": null,
+    "options": {
+      "A": "Sudralib yuruvchilar va qushlar",
+      "B": "Ikki yashar va sut emizuvchilar",
+      "C": "Baliqlar va qushlar",
+      "D": "Qushlar va sut emizuvchilar"
+    },
+    "answer": "D",
+    "explanation": "Bu belgilar ikki guruhda bir-biridan mustaqil paydo bo'lgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-21-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Odam gemoglobinining oqsil strukturasi qanday?",
+    "image": null,
+    "options": {
+      "A": "Bitta uzun α-spiral zanjirdan iborat ikkilamchi struktura",
+      "B": "Uchta zanjir o'ralgan kollagen kabi spiral tuzilma",
+      "C": "Ikki zanjirli DNK kabi qo'sh spiral tuzilma",
+      "D": "Ikki α va ikki β zanjirdan iborat to'rtlamchi struktura"
+    },
+    "answer": "D",
+    "explanation": "Gemoglobin to'rt subbirlikdan tashkil topgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-22-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "ATF-sintaza fermenti mitoxondriyaning qaysi qismida joylashgan?",
+    "image": null,
+    "options": {
+      "A": "Tashqi membranasida",
+      "B": "Matriks suyuqligida",
+      "C": "Ichki membranasida",
+      "D": "Membranalararo bo'shliqda"
+    },
+    "answer": "C",
+    "explanation": "Ichki membranadagi proton gradiyenti ATF sintezini harakatlantiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-23-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bakteriofagning lizogen siklida nima sodir bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Faj hujayrani darhol parchalab, yangi fajlarni chiqaradi",
+      "B": "Faj oqsil qobig'i hujayra ichida yangi ribosomalar hosil qiladi",
+      "C": "Faj bakteriyaning DNKsini to'liq yo'q qilib, o'zi o'rniga o'tadi",
+      "D": "Faj DNKsi bakteriya xromosomasiga qo'shilib, profaj sifatida ko'payadi"
+    },
+    "answer": "D",
+    "explanation": "Lizogenda faj genomi xo'jayin genomi bilan birga bo'linadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-24-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Atrof-muhit sig'imi (K) nimani ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "Populyatsiyada bir yil ichida tug'ilgan shaxslarning umumiy soni",
+      "B": "Populyatsiya a'zolarining o'rtacha yashash davomiyligi",
+      "C": "Muhit haroratining yuqori va quyi chegaralari",
+      "D": "Muhit uzoq ta'minlay oladigan populyatsiyaning eng ko'p soni"
+    },
+    "answer": "D",
+    "explanation": "K logistik o'sishdagi to'yinish darajasi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-25-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yangi tur hosil bo'lishida geografik izolyatsiyaning roli nimadan iborat?",
+    "image": null,
+    "options": {
+      "A": "Mutatsiyalar tezligini keskin oshirib yuboradi",
+      "B": "Populyatsiyalar orasida gen almashinuvini to'xtatadi",
+      "C": "Tabiiy tanlanishni butunlay to'xtatadi",
+      "D": "Barcha shaxslarni bir xil genotipga keltirib qo'yadi"
+    },
+    "answer": "B",
+    "explanation": "Izolyatsiya natijasida populyatsiyalar mustaqil evolyutsiyalanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-26-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Restriktaza fermentining vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "DNK zanjirini nukleotidlardan sintez qiladi",
+      "B": "DNK bo'laklarini bir-biriga ulaydi",
+      "C": "DNKni muayyan nukleotid ketma-ketlikda kesadi",
+      "D": "RNK matritsasida DNK sintez qiladi"
+    },
+    "answer": "C",
+    "explanation": "Restriktazalar — «molekulyar qaychi».",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-27-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "PZR (polimeraza zanjirli reaksiya) da DNK zanjirlari qaysi bosqichda ajratiladi?",
+    "image": null,
+    "options": {
+      "A": "Cho'zilish bosqichida (≈ 72 °C)",
+      "B": "Praymerlar birikish bosqichida (≈ 55 °C)",
+      "C": "Ligaza bilan ulash bosqichida",
+      "D": "Denaturatsiya bosqichida (≈ 95 °C)"
+    },
+    "answer": "D",
+    "explanation": "Yuqori haroratda vodorod bog'lar uziladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-28-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hujayra siklida DNK reduplikatsiyasi qaysi davrda amalga oshadi?",
+    "image": null,
+    "options": {
+      "A": "Interfazaning S-davrida",
+      "B": "Profazada",
+      "C": "Interfazaning G₁ davrida",
+      "D": "Anafazada"
+    },
+    "answer": "A",
+    "explanation": "S — sintez davri.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-29-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Eritrotsitlarning odam qonida yashash muddati taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "≈ 120 kun",
+      "B": "≈ 10 kun",
+      "C": "≈ 30 kun",
+      "D": "≈ 1 yil"
+    },
+    "answer": "A",
+    "explanation": "Eskirgan eritrotsitlar taloq va jigarda parchalanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-30-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "IV qon guruhli ota va I guruhli onadan tug'ilgan bolalarda qaysi guruhlar uchraydi?",
+    "image": null,
+    "options": {
+      "A": "I va IV guruhlar",
+      "B": "I, II, III va IV guruhlar",
+      "C": "Hammasi IV guruhga ega bo'ladi",
+      "D": "II va III guruhlar"
+    },
+    "answer": "D",
+    "explanation": "IᴬIᴮ × ii → Iᴬi (II) va Iᴮi (III).",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-31-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Odam embrionida asab nayi qaysi zarodish varag'idan hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Entodermadan",
+      "B": "Mezodermadan",
+      "C": "Ektodermadan",
+      "D": "Trofoblastdan"
+    },
+    "answer": "C",
+    "explanation": "Asab sistemasi va teri epidermisi ektoderma hosilasi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-32-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'simlik ildizi va zamburug' gifalari orasidagi mikoriza qanday simbiotik munosabat hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Parazitizm",
+      "B": "Komensalizm",
+      "C": "Mutualizm",
+      "D": "Raqobat"
+    },
+    "answer": "C",
+    "explanation": "Ikkala tomon ham foyda ko'radi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-33-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Pavlov bo'yicha shartli refleks hosil bo'lishi uchun qaysi shart zarur?",
+    "image": null,
+    "options": {
+      "A": "Shartli signal shartsiz qo'zg'atuvchidan sal oldin berilishi",
+      "B": "Shartli signal shartsiz qo'zg'atuvchidan keyin berilishi",
+      "C": "Shartsiz qo'zg'atuvchi signalsiz ko'p marta takrorlanishi",
+      "D": "Signal bir marta berilishi yetarli bo'lishi"
+    },
+    "answer": "A",
+    "explanation": "Signal va mustahkamlash vaqt jihatidan mos tushishi kerak.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-34-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Rekombinant insulin olishda inson insulin geni bakteriya hujayrasiga qaysi tuzilma orqali kiritiladi?",
+    "image": null,
+    "options": {
+      "A": "Mitoxondriya DNKsi",
+      "B": "Nukleoid",
+      "C": "Plazmida",
+      "D": "Ribosoma"
+    },
+    "answer": "C",
+    "explanation": "Plazmida vektor sifatida xizmat qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bio-d12-35-s12",
+    "subject": "Biologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Dukkakli o'simliklar ildizidagi tuganaklarda atmosfera azotini bog'lovchi organizmlar qaysilar?",
+    "image": null,
+    "options": {
+      "A": "Mikoriza hosil qiluvchi zamburug'lar",
+      "B": "Tuganak bakteriyalar (Rhizobium)",
+      "C": "Chirituvchi bakteriyalar",
+      "D": "Nitrifikatsiyalovchi bakteriyalar"
+    },
+    "answer": "B",
+    "explanation": "Rhizobium azotni ammiakka aylantiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-m12-1-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'qib tushunishni o'rgatishning beshta didaktik tamoyili asosida o'qish savodxonligini rivojlantirish",
+    "question": "PIRLS xalqaro tadqiqotida o'qish savodxonligi qaysi sinf o'quvchilarida baholanadi?",
+    "image": null,
+    "options": {
+      "A": "1-sinf o'quvchilarida",
+      "B": "4-sinf o'quvchilarida",
+      "C": "7-sinf o'quvchilarida",
+      "D": "11-sinf o'quvchilarida"
+    },
+    "answer": "B",
+    "explanation": "PIRLS to'rtinchi sinf o'quvchilarining o'qish savodxonligini o'lchaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-m12-2-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'qib tushunishni o'rgatishning beshta didaktik tamoyili asosida o'qish savodxonligini rivojlantirish",
+    "question": "PIRLS bo'yicha o'qib tushunishning qaysi jarayoni matnda aniq ifodalangan ma'lumotni topishni bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Aniq ma'lumotni topish",
+      "B": "Matn bo'yicha xulosa chiqarish va umumlashtirish",
+      "C": "Matn tili va uslubini tahlil qilib, baho berish",
+      "D": "Matndagi fikrlarni baholash va asoslash"
+    },
+    "answer": "A",
+    "explanation": "Bu jarayon matnda to'g'ridan-to'g'ri berilgan faktni topishdir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-m12-3-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'qib tushunishni o'rgatishning beshta didaktik tamoyili asosida o'qish savodxonligini rivojlantirish",
+    "question": "O'qishdan oldingi bosqichda qo'llaniladigan strategiya qaysi?",
+    "image": null,
+    "options": {
+      "A": "Matn yakunida qisqa nazorat testini o'tkazish",
+      "B": "Matnni xotiradan batafsil qayta so'zlab berish",
+      "C": "Asar muallifi haqida kichik insho yozib kelish",
+      "D": "Sarlavha va rasmga qarab mazmunni taxmin qilish"
+    },
+    "answer": "D",
+    "explanation": "Bashorat qilish o'quvchida qiziqish va fon bilimini uyg'otadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-m12-4-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'qib tushunishni o'rgatishning beshta didaktik tamoyili asosida o'qish savodxonligini rivojlantirish",
+    "question": "Differensiallashtirilgan o'qitishda o'qib tushunish topshirig'i qanday tuziladi?",
+    "image": null,
+    "options": {
+      "A": "Barcha o'quvchilarga bir xil murakkablikda va bir xil hajmda",
+      "B": "Birgina kuchli o'quvchilar guruhiga mo'ljallab beriladi",
+      "C": "Og'zaki shaklda va faqat bir marta tinglatiladi",
+      "D": "Tayyorgarlik darajasiga qarab turli murakkablikda"
+    },
+    "answer": "D",
+    "explanation": "Bunda har bir o'quvchi o'z darajasida ishlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-m12-5-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'qib tushunishni o'rgatishning beshta didaktik tamoyili asosida o'qish savodxonligini rivojlantirish",
+    "question": "Matn bo'yicha «nima uchun» deb so'raydigan savollar o'qib tushunishning qaysi darajasini tekshiradi?",
+    "image": null,
+    "options": {
+      "A": "Sabab-oqibatni tushunish va xulosa chiqarishni",
+      "B": "Faktni xotiradan aytib berishni",
+      "C": "So'zlarni bo'g'inlarga ajratish ko'nikmasini",
+      "D": "Matnni ravon va ovoz chiqarib o'qishni"
+    },
+    "answer": "A",
+    "explanation": "Sabab-oqibat savollari mustaqil fikrlashni talab qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-1-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'qish texnikasi va o'qib tushunish o'rtasidagi asosiy farq nimada?",
+    "image": null,
+    "options": {
+      "A": "Ular bir xil tushuncha bo'lib, o'rtasida hech qanday farq yo'q",
+      "B": "Texnika — mazmunni anglash, tushunish — tez o'qish ko'nikmasi",
+      "C": "Texnika — to'g'ri o'qish, tushunish — mazmunni anglash",
+      "D": "Tushunish faqat ovoz chiqarib o'qish chog'ida yuzaga keladi"
+    },
+    "answer": "C",
+    "explanation": "Ravon o'qigan o'quvchi ham mazmunni tushunmasligi mumkin.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-2-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Fikrlab o'qish» (modellashtirish) strategiyasida o'qituvchi nimani bajaradi?",
+    "image": null,
+    "options": {
+      "A": "O'z fikrlash yo'lini ovoz chiqarib ko'rsatadi",
+      "B": "Matnni o'quvchilar o'rniga yodlab, sinfga aytib beradi",
+      "C": "Matn yuzasidan faqat yozma savollarga javob yozdiradi",
+      "D": "Barcha so'zlarning ma'nosini lug'atdan topishni buyuradi"
+    },
+    "answer": "A",
+    "explanation": "Bu usulda o'qituvchi fikrlash jarayonini namoyish etadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-3-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Matnning asosiy g'oyasini aniqlashga qaysi savol yordam beradi?",
+    "image": null,
+    "options": {
+      "A": "Matnda jami nechta gap va nechta so'z bor?",
+      "B": "Muallif bu matn orqali nimani aytmoqchi?",
+      "C": "Birinchi gap nechta so'zdan tashkil topgan?",
+      "D": "Matn kitobning qaysi sahifasida bosilgan?"
+    },
+    "answer": "B",
+    "explanation": "Asosiy g'oya matnning umumiy mazmunini ifodalaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-4-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Venn diagrammasi o'qib tushunishda qanday qo'llanadi?",
+    "image": null,
+    "options": {
+      "A": "O'xshash va farqli jihatlarni solishtirish uchun",
+      "B": "Matn so'zlarini alifbo tartibida joylashtirish uchun",
+      "C": "Matnni qismlarga bo'lib, tartib raqami berish uchun",
+      "D": "Matndagi imlo xatolarini sanab chiqish uchun"
+    },
+    "answer": "A",
+    "explanation": "Venn diagrammasi ikki obyektni taqqoslashga xizmat qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-5-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'qib tushunishni rivojlantirishda «savol berish» strategiyasi nimaga xizmat qiladi?",
+    "image": null,
+    "options": {
+      "A": "Matn bilan faol muloqotni kuchaytiradi",
+      "B": "Matnning o'qib tugatilish vaqtini ancha qisqartiradi",
+      "C": "O'qituvchining dars davomidagi ish yukini kamaytiradi",
+      "D": "Matn hajmini qisqartirib, o'quvchiga yengillik beradi"
+    },
+    "answer": "A",
+    "explanation": "O'quvchi o'zi savol tuzganda matnni diqqat bilan o'qiydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-6-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagilardan qaysi biri matndagi aniq faktni topishni talab qiladigan savol?",
+    "image": null,
+    "options": {
+      "A": "Hikoyada asosiy qahramonning ismi nima?",
+      "B": "Qahramon nima uchun aynan shunday qaror qabul qildi?",
+      "C": "Hikoya sizga hayotdagi qaysi voqeani eslatdi?",
+      "D": "Muallifning maqsadi to'g'ri tanlanganmi?"
+    },
+    "answer": "A",
+    "explanation": "Bu savolning javobi matnning o'zida aniq yozilgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-7-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi savol o'quvchidan matnga o'z munosabatini bildirishni talab qiladi?",
+    "image": null,
+    "options": {
+      "A": "Hikoya nechta qismdan tashkil topgan?",
+      "B": "Qahramon hikoyada qaysi shaharda yashaydi?",
+      "C": "Qahramon qilmishini baholang va asoslang",
+      "D": "Hikoyadagi voqealar qaysi yili boshlangan?"
+    },
+    "answer": "C",
+    "explanation": "Baholash savollari shaxsiy fikr va asoslashni talab qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-8-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'qib tushunishni baholashda qaysi usul formativ baholashga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Chorak oxiridagi yakuniy nazorat ishi",
+      "B": "Dars davomida kuzatuv va qisqa savollar",
+      "C": "O'quv yili oxirida o'tkaziladigan imtihon",
+      "D": "Maktabga qabul vaqtidagi saralash testi"
+    },
+    "answer": "B",
+    "explanation": "Formativ baholash o'qitish jarayonida o'tkaziladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-9-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Matn bilan ishlashda «to'xtab o'ylash» bosqichining vazifasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Matnning barcha qismlarini so'zma-so'z yodlab olish",
+      "B": "Tushunarsiz bo'lgan matndan butunlay voz kechish",
+      "C": "O'qilganni tushunganini tekshirib, davomini taxmin qilish",
+      "D": "Matnni o'quvchi bilgan boshqa tilga o'girish"
+    },
+    "answer": "C",
+    "explanation": "To'xtab o'ylash tushunishni nazorat qilishga yordam beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-10-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi holatda o'quvchi matnni ma'noli o'qiyotgan hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Barcha so'zlarni juda tez va xatosiz o'qib chiqsa",
+      "B": "Tushunmagan so'zini payqab, ma'nosini aniqlasa",
+      "C": "Matnni bir xil ohangda to'xtovsiz o'qib tugatsa",
+      "D": "Birinchi gapni o'qib, qolganini o'qimay qo'ysa"
+    },
+    "answer": "B",
+    "explanation": "O'z tushunishini kuzatish — ma'noli o'qishning belgisi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-11-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ijodiy o'qish topshirig'iga qaysi misol kiradi?",
+    "image": null,
+    "options": {
+      "A": "Hikoyadagi gaplar sonini sanab chiqish",
+      "B": "Hikoyaning davomini o'ylab topib yozish",
+      "C": "Hikoyani daftarga so'zma-so'z ko'chirib yozish",
+      "D": "Hikoyadagi unli harflar sonini aniqlash"
+    },
+    "answer": "B",
+    "explanation": "Ijodiy topshiriq tasavvur va mustaqil fikrni rivojlantiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-12-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kitobxonlik muhitini yaratish nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Darslik bilan ishlashni qat'iy talab qilish",
+      "B": "O'qishni to'liq uyga mustaqil topshiriq sifatida berish",
+      "C": "Sinfda kitob burchagi va o'qishga qiziqtiruvchi vaziyat yaratish",
+      "D": "Kitoblarni faqat maktab kutubxonasida saqlab turish"
+    },
+    "answer": "C",
+    "explanation": "Qulay muhit o'qishga ishtiyoqni oshiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-13-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qisqa hikoyani o'qiganidan so'ng «qayta so'zlash» topshirig'i nimani tekshiradi?",
+    "image": null,
+    "options": {
+      "A": "Qo'l yozuvining chiroyli va tushunarli ekanini",
+      "B": "Voqealar ketma-ketligini va asosiy mazmunni anglashni",
+      "C": "Ovozning balandligi va nutq tezligini",
+      "D": "Daftarning toza va ozoda yuritilishini"
+    },
+    "answer": "B",
+    "explanation": "Qayta so'zlash mazmun o'zlashtirilganini ko'rsatadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-14-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Matnning mavzusi va g'oyasi o'rtasidagi farq nima?",
+    "image": null,
+    "options": {
+      "A": "Ikkalasi bir xil bo'lib, o'rtasida farq yo'q",
+      "B": "Mavzu — muallif fikri, g'oya — voqea sodir bo'lgan joy",
+      "C": "Mavzu — nima haqida, g'oya — muallif aytmoqchi bo'lgan fikr",
+      "D": "Mavzu — sarlavhaning uzunligi, g'oya — sahifalar soni"
+    },
+    "answer": "C",
+    "explanation": "Mavzu matn nima haqida ekanini, g'oya esa asosiy fikrni bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-15-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Klaster» usuli o'qib tushunishda qanday qo'llanadi?",
+    "image": null,
+    "options": {
+      "A": "Matn so'zlari alifbo tartibida ustun qilib yoziladi",
+      "B": "Matn alohida tovushlarga ajratib, tahlil qilinadi",
+      "C": "Matn mazmuni bitta rasm bilan to'liq almashtiriladi",
+      "D": "Mavzuga oid tushunchalar tarmoq shaklida bog'lanadi"
+    },
+    "answer": "D",
+    "explanation": "Klaster fikrlarni tizimlashtirishga yordam beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-16-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "test.avloniy.uz platformasidan o'qish savodxonligini baholashda foydalanishning afzalligi nima?",
+    "image": null,
+    "options": {
+      "A": "Matnlarni qog'ozga bosib chiqarish va tarqatish",
+      "B": "Darsliklarni elektron shaklga to'liq almashtirish",
+      "C": "Natijalarni tezkor tahlil qilish",
+      "D": "Dars soatlarini qisqartirib, o'qituvchi yukini kamaytirish"
+    },
+    "answer": "C",
+    "explanation": "Platforma natijani tez ko'rish va tahlil qilishga yordam beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-17-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'qib tushunishni o'rgatishda qaysi yondashuv samarasiz hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Mazmunni muhokama qilmay, faqat ovoz chiqarib o'qitish",
+      "B": "Matn ustida savol-javob va muhokama tashkil etish",
+      "C": "Matnni qismlarga bo'lib, har bir qismni tahlil qilish",
+      "D": "O'qishdan oldin mazmunni taxmin qildirish"
+    },
+    "answer": "A",
+    "explanation": "Mazmun muhokama qilinmasa, tushunish rivojlanmaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-18-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Muallifning matn yozishdan maqsadini aniqlash o'qib tushunishning qaysi darajasiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Matndagi aniq faktni topib olish ko'nikmasiga",
+      "B": "Harflarni tanish va bo'g'inlab o'qish bosqichiga",
+      "C": "Matndagi gaplar sonini sanash ko'nikmasiga",
+      "D": "Mazmun, tuzilish va uslubni tahlil qilish hamda baholash"
+    },
+    "answer": "D",
+    "explanation": "Muallif maqsadi chuqur tahlilni talab qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-19-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mustaqil o'qishga o'tishda o'qituvchi yordami qanday o'zgarishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Butunlay bir xil darajada, o'zgarishsiz qolishi kerak",
+      "B": "Birdaniga to'liq to'xtatilishi va qaytarilmasligi kerak",
+      "C": "Barcha o'quvchilar uchun darhol oshirib borilishi kerak",
+      "D": "Bosqichma-bosqich kamayishi kerak"
+    },
+    "answer": "D",
+    "explanation": "Bu qo'llab-quvvatlashning bosqichma-bosqich kamayishi tamoyili.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d12-20-s12",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Matnni o'qiyotgan o'quvchi «Bu so'z menga tanish emas» deb to'xtadi. Qaysi harakat eng to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Shu so'zni o'tkazib yuborib, matnni to'xtovsiz davom ettirish",
+      "B": "Matnni o'qishni tugatib, boshqa matnga o'tib ketish",
+      "C": "Hech narsa qilmasdan o'qituvchining tushuntirishini kutib turish",
+      "D": "Gap mazmunidan va atrofdagi so'zlardan ma'noni taxmin qilishga urinish"
+    },
+    "answer": "D",
+    "explanation": "Kontekstdan ma'no topish — muhim o'qish strategiyasi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-m12-1-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Sun'iy intellekt yordamida o'quv materiallari va baholash instrumentlarini yaratishning samarali usullari",
+    "question": "Sun'iy intellekt orqali CEFR B1 darajasiga mos o'qish matni yaratishda promptda nimalar aniq ko'rsatilishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Mavzuning nomi va matn muallifining ismi hamda uning yoshi",
+      "B": "Dastur versiyasi, matn shrifti va sahifa rangi bo'yicha talablar",
+      "C": "Daraja, mavzu, hajm, maqsad va leksik-grammatik doira",
+      "D": "Matn qancha vaqtda yaratilishi va qancha so'rov berilishi"
+    },
+    "answer": "C",
+    "explanation": "Aniq prompt daraja va maqsadga mos natija olishni ta'minlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-m12-2-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Sun'iy intellekt yordamida o'quv materiallari va baholash instrumentlarini yaratishning samarali usullari",
+    "question": "Sun'iy intellekt yaratgan test savolining validligini tekshirish nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Savollar sonining rejadagi miqdorga yetganini sanab chiqish",
+      "B": "Savol matnining badiiy jihatdan chiroyli yozilganini baholab ko'rish",
+      "C": "Savollar qancha tez yaratilganini aniqlab, sarflangan vaqtni hisoblash",
+      "D": "Savol aynan o'lchanishi kerak bo'lgan ko'nikmani o'lchashini tasdiqlash"
+    },
+    "answer": "D",
+    "explanation": "Validlik — test o'lchashi lozim bo'lgan narsani o'lchashi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-m12-3-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Sun'iy intellekt yordamida o'quv materiallari va baholash instrumentlarini yaratishning samarali usullari",
+    "question": "Sun'iy intellekt asosidagi baholash instrumentining adolatliligi uchun nima muhim?",
+    "image": null,
+    "options": {
+      "A": "Barcha savollarning bir xil uzunlikda bo'lishi va bir xil shaklda yozilishi",
+      "B": "Savollar madaniy, jinsiy yoki til darajasi jihatidan bir guruhga afzallik bermasligi",
+      "C": "Savollarning faqat zamonaviy texnologiyalar haqida bo'lishi",
+      "D": "Natijalarning faqat dastur tomonidan avtomatik chiqarilishi"
+    },
+    "answer": "B",
+    "explanation": "Adolatli baholash barcha o'quvchilarga teng imkoniyat beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-m12-4-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Sun'iy intellekt yordamida o'quv materiallari va baholash instrumentlarini yaratishning samarali usullari",
+    "question": "AI yaratgan o'quv materialini darsda qo'llashdan oldin o'qituvchi eng avval nima qilishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Materialni hech qanday o'zgartirmasdan darhol sinfda qo'llashi",
+      "B": "Materialni o'quvchilarga ko'rsatib, xatolarni ulardan topishlarini kutishi",
+      "C": "Material xato bo'lsa, ayb dasturda ekanini bildirib qo'yishi",
+      "D": "Mazmun to'g'riligi va daraja mosligini tekshirib, tahrir qilishi"
+    },
+    "answer": "D",
+    "explanation": "AI chiqargan natija pedagogik tekshiruvdan o'tkazilishi shart.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-m12-5-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Sun'iy intellekt yordamida o'quv materiallari va baholash instrumentlarini yaratishning samarali usullari",
+    "question": "Mediatsiya ko'nikmasini baholash topshirig'ini AI yordamida loyihalashda qaysi element zarur?",
+    "image": null,
+    "options": {
+      "A": "Grammatik qoidalar ro'yxati va bo'sh joylar to'plami",
+      "B": "Manba matn, aniq maqsad, tinglovchi va mediatsiya mezonlari",
+      "C": "Bir xil javobga ega, tayyor kalitli tanlov savollari",
+      "D": "Matnning so'zma-so'z tarjima qilingan variantlari"
+    },
+    "answer": "B",
+    "explanation": "Mediatsiya ma'lumotni maqsad va auditoriyaga moslab uzatishni baholaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-1-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hardly ___ the platform when the train pulled out.",
+    "image": null,
+    "options": {
+      "A": "she had reached",
+      "B": "did she reach",
+      "C": "she reached",
+      "D": "had she reached"
+    },
+    "answer": "D",
+    "explanation": "«Hardly» boshlanganda yordamchi fe'l oldinga chiqadi (inversiya).",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-2-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "No sooner had he sat down ___ the phone rang.",
+    "image": null,
+    "options": {
+      "A": "when",
+      "B": "then",
+      "C": "than",
+      "D": "that"
+    },
+    "answer": "C",
+    "explanation": "«No sooner … than» qolipi qo'llanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-3-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "If only I ___ the truth back then.",
+    "image": null,
+    "options": {
+      "A": "knew",
+      "B": "had known",
+      "C": "would know",
+      "D": "have known"
+    },
+    "answer": "B",
+    "explanation": "O'tmishdagi afsus uchun past perfect ishlatiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-4-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "She suggested ___ the meeting until Monday.",
+    "image": null,
+    "options": {
+      "A": "to postpone",
+      "B": "postponed",
+      "C": "to postponing",
+      "D": "postponing"
+    },
+    "answer": "D",
+    "explanation": "«Suggest» dan keyin gerund keladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-5-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "By the time you arrive, we ___ dinner.",
+    "image": null,
+    "options": {
+      "A": "will finish",
+      "B": "are finishing",
+      "C": "had finished",
+      "D": "will have finished"
+    },
+    "answer": "D",
+    "explanation": "Kelajakdagi ma'lum paytgacha tugagan ish — future perfect.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-6-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "If I had taken that job, I ___ in London now.",
+    "image": null,
+    "options": {
+      "A": "would have lived",
+      "B": "will be living",
+      "C": "had lived",
+      "D": "would be living"
+    },
+    "answer": "D",
+    "explanation": "O'tmishdagi shart, hozirgi natija — aralash shartli gap.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-7-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "He is said ___ the country last year.",
+    "image": null,
+    "options": {
+      "A": "to leave",
+      "B": "leaving",
+      "C": "having left",
+      "D": "to have left"
+    },
+    "answer": "D",
+    "explanation": "O'tgan voqea uchun perfect infinitive ishlatiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-8-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "I'd rather you ___ smoke in here.",
+    "image": null,
+    "options": {
+      "A": "didn't",
+      "B": "don't",
+      "C": "wouldn't",
+      "D": "won't"
+    },
+    "answer": "A",
+    "explanation": "«Would rather» + ega bo'lsa, o'tgan zamon shakli ishlatiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-9-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Rarely ___ such a talented student in my whole career.",
+    "image": null,
+    "options": {
+      "A": "I have taught",
+      "B": "have I taught",
+      "C": "did I taught",
+      "D": "I taught"
+    },
+    "answer": "B",
+    "explanation": "«Rarely» gap boshida kelganda inversiya talab qilinadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-10-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "It is high time we ___ a decision about the budget.",
+    "image": null,
+    "options": {
+      "A": "make",
+      "B": "made",
+      "C": "will make",
+      "D": "have made"
+    },
+    "answer": "B",
+    "explanation": "«It's high time» dan keyin o'tgan zamon shakli keladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-11-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "His explanation was so ___ that nobody could follow it.",
+    "image": null,
+    "options": {
+      "A": "concise",
+      "B": "lucid",
+      "C": "convoluted",
+      "D": "succinct"
+    },
+    "answer": "C",
+    "explanation": "Convoluted — o'ta chigal va tushunarsiz.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-12-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "The committee decided to ___ the proposal until more data was available.",
+    "image": null,
+    "options": {
+      "A": "endorse",
+      "B": "shelve",
+      "C": "expedite",
+      "D": "ratify"
+    },
+    "answer": "B",
+    "explanation": "Shelve — vaqtincha to'xtatib qo'ymoq.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-13-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "The project fell ___ because of a lack of funding.",
+    "image": null,
+    "options": {
+      "A": "over",
+      "B": "away",
+      "C": "through",
+      "D": "off"
+    },
+    "answer": "C",
+    "explanation": "Fall through — amalga oshmay qolmoq.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-14-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "She plays ___ guitar and he is ___ university student.",
+    "image": null,
+    "options": {
+      "A": "a / a",
+      "B": "the / a",
+      "C": "the / an",
+      "D": "– / a"
+    },
+    "answer": "B",
+    "explanation": "Cholg'u asbobi oldida «the», «university» undosh tovush bilan boshlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-15-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "The house, ___ roof was damaged in the storm, was sold last month.",
+    "image": null,
+    "options": {
+      "A": "which",
+      "B": "that",
+      "C": "whose",
+      "D": "who's"
+    },
+    "answer": "C",
+    "explanation": "Egalik ma'nosini «whose» bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-16-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "I regret ___ you that the position has been filled.",
+    "image": null,
+    "options": {
+      "A": "informing",
+      "B": "to inform",
+      "C": "to have informed",
+      "D": "inform"
+    },
+    "answer": "B",
+    "explanation": "«Regret to inform» — rasmiy xabar iborasi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-17-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "I remember ___ the door, so I don't know why it was open.",
+    "image": null,
+    "options": {
+      "A": "locking",
+      "B": "to lock",
+      "C": "to have locked",
+      "D": "lock"
+    },
+    "answer": "A",
+    "explanation": "«Remember + gerund» — o'tmishda bajarilgan ishni eslash.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-18-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "It is essential that every student ___ the form by Friday.",
+    "image": null,
+    "options": {
+      "A": "completes",
+      "B": "completed",
+      "C": "complete",
+      "D": "will complete"
+    },
+    "answer": "C",
+    "explanation": "«Essential that» dan keyin subjunktiv (fe'lning oddiy shakli) keladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-19-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "___ the heavy rain, the match went ahead as planned.",
+    "image": null,
+    "options": {
+      "A": "Although",
+      "B": "Because of",
+      "C": "In spite of",
+      "D": "Despite of"
+    },
+    "answer": "C",
+    "explanation": "Predlog bilan ot oldidan «in spite of» ishlatiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-20-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "The report ___ by the time the board met.",
+    "image": null,
+    "options": {
+      "A": "has submitted",
+      "B": "was submitting",
+      "C": "had been submitted",
+      "D": "had submitted"
+    },
+    "answer": "C",
+    "explanation": "O'tgan paytgacha tugagan ish passiv past perfect bilan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-21-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "The ___ of the new policy surprised everyone. (IMPLEMENT)",
+    "image": null,
+    "options": {
+      "A": "implementing",
+      "B": "implemental",
+      "C": "implementer",
+      "D": "implementation"
+    },
+    "answer": "D",
+    "explanation": "Ot yasash uchun -ation qo'shimchasi qo'shiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-22-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "He was accused ___ stealing company data.",
+    "image": null,
+    "options": {
+      "A": "of",
+      "B": "for",
+      "C": "with",
+      "D": "about"
+    },
+    "answer": "A",
+    "explanation": "«Accuse somebody of» qolipi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-23-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "What does the idiom «to cut corners» mean?",
+    "image": null,
+    "options": {
+      "A": "To take a shortcut on the road to arrive earlier",
+      "B": "To organise a meeting more efficiently",
+      "C": "To do something cheaply or carelessly",
+      "D": "To trim the edges of a sheet of paper"
+    },
+    "answer": "C",
+    "explanation": "Idioma ish sifatini tushirib, tejab qolishni anglatadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-24-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "What does «to bite the bullet» mean?",
+    "image": null,
+    "options": {
+      "A": "To complain loudly about a bad situation",
+      "B": "To face an unpleasant situation with courage",
+      "C": "To avoid a difficult task as long as possible",
+      "D": "To act quickly without thinking"
+    },
+    "answer": "B",
+    "explanation": "Bu ibora noxush ishni jasorat bilan bajarishni bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-25-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«A blessing in disguise» is something that…",
+    "image": null,
+    "options": {
+      "A": "seems bad at first but turns out to be good",
+      "B": "is a hidden gift in a box",
+      "C": "is a lucky guess in a test",
+      "D": "is a surprise planned with great care"
+    },
+    "answer": "A",
+    "explanation": "Yomondek ko'ringan, lekin foyda keltirgan hodisa.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-26-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "In the PPP framework, which stage gives learners freer, more communicative use of the target language?",
+    "image": null,
+    "options": {
+      "A": "Production",
+      "B": "Presentation",
+      "C": "Practice",
+      "D": "Preparation"
+    },
+    "answer": "A",
+    "explanation": "PPP: Presentation – Practice – Production.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-27-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Which activity best develops the skill of scanning?",
+    "image": null,
+    "options": {
+      "A": "Finding specific dates or names in a timetable quickly",
+      "B": "Reading a novel chapter slowly for pleasure",
+      "C": "Summarising the writer's main argument",
+      "D": "Guessing meanings of unknown words from context"
+    },
+    "answer": "A",
+    "explanation": "Scanning — kerakli aniq ma'lumotni tez topish.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-28-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Which of the following is an example of formative assessment?",
+    "image": null,
+    "options": {
+      "A": "An end-of-year final examination",
+      "B": "A national certificate test",
+      "C": "Exit tickets used during the lesson",
+      "D": "A placement test taken before a course starts"
+    },
+    "answer": "C",
+    "explanation": "Formative baholash o'qitish jarayonida tahlil va tuzatish uchun o'tkaziladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-29-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Which CEFR level describes a learner who can express ideas fluently and spontaneously without much obvious searching for expressions?",
+    "image": null,
+    "options": {
+      "A": "B1",
+      "B": "B2",
+      "C": "A2",
+      "D": "C1"
+    },
+    "answer": "D",
+    "explanation": "Bu C1 darajasining umumiy tavsifi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-30-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "The term «scaffolding» in teaching refers to…",
+    "image": null,
+    "options": {
+      "A": "a fixed set of rules that must never be changed",
+      "B": "the physical structure of a classroom",
+      "C": "punishment for incorrect answers",
+      "D": "temporary support that is gradually withdrawn"
+    },
+    "answer": "D",
+    "explanation": "Scaffolding — Vygotskiy g'oyasiga asoslangan bosqichma-bosqich yordam.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-31-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Washback effect» in language testing is…",
+    "image": null,
+    "options": {
+      "A": "the influence of a test on teaching and learning",
+      "B": "the reliability of marks across different raters",
+      "C": "the use of a test to place students in groups",
+      "D": "the number of items in a test"
+    },
+    "answer": "A",
+    "explanation": "Test o'qitish va o'rganish jarayoniga ta'sir ko'rsatadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-32-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "He has ___ friends, so he often feels lonely.",
+    "image": null,
+    "options": {
+      "A": "few",
+      "B": "a few",
+      "C": "little",
+      "D": "a little"
+    },
+    "answer": "A",
+    "explanation": "«Few» — deyarli yo'q, salbiy ma'no.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-33-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "By next year, she ___ here for ten years.",
+    "image": null,
+    "options": {
+      "A": "will work",
+      "B": "will have been working",
+      "C": "has worked",
+      "D": "is working"
+    },
+    "answer": "B",
+    "explanation": "Davomiylikni kelajakdagi nuqtagacha ko'rsatish uchun future perfect continuous ishlatiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-34-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "He ___ have left already; his coat is gone.",
+    "image": null,
+    "options": {
+      "A": "must",
+      "B": "can't",
+      "C": "needn't",
+      "D": "shouldn't"
+    },
+    "answer": "A",
+    "explanation": "Kuchli taxmin uchun «must have + V3» ishlatiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-eng-d12-35-s12",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "She insisted ___ paying for the meal.",
+    "image": null,
+    "options": {
+      "A": "on",
+      "B": "to",
+      "C": "for",
+      "D": "in"
+    },
+    "answer": "A",
+    "explanation": "«Insist on + gerund» qolipi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-m12-1-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Ilmiy loyihalar ko'rgazmasini baholash mezonlarini ishlab chiqishda dastlab nima aniqlanishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Ko'rgazma maqsadi va kutiladigan natijalar",
+      "B": "Ishtirokchilar soni hamda zalning hajmi",
+      "C": "Sovrinlar ro'yxati va miqdori",
+      "D": "Ko'rgazma o'tkaziladigan hafta kuni"
+    },
+    "answer": "A",
+    "explanation": "Mezonlar maqsad va kutilayotgan natijalardan kelib chiqib shakllantiriladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-m12-2-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Fizikadan loyihada eksperiment natijalarining ishonchliligini eng ko'p qaysi belgi ko'rsatadi?",
+    "image": null,
+    "options": {
+      "A": "O'lchashlarning takrorlanishi va xatolikni baholash",
+      "B": "Qurilmaning tashqi ko'rinishi jozibadorligi",
+      "C": "Natijaning kutilgan javobga to'liq mos kelishi",
+      "D": "Taqdimotdagi slaydlar soni va dizayni"
+    },
+    "answer": "A",
+    "explanation": "Takroriy o'lchash va xatolik tahlili natijaning ishonchliligini tasdiqlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-m12-3-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Loyihalarni baholashda xolislikni ta'minlashning eng samarali yo'li qaysi?",
+    "image": null,
+    "options": {
+      "A": "Baholashni faqat bitta tajribali o'qituvchining ixtiyoriga topshirish",
+      "B": "Ishtirokchilar shaxsiga qarab, umumiy taassurot asosida baho qo'yish",
+      "C": "Oldindan e'lon qilingan rubrika bo'yicha bir necha ekspert mustaqil baholashi",
+      "D": "Baholash mezonlarini ko'rgazma tugagandan so'ng e'lon qilish"
+    },
+    "answer": "C",
+    "explanation": "Shaffof mezon va mustaqil ekspertiza subyektivlikni kamaytiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-m12-4-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Ko'rgazmani tashkil etish bosqichlari qaysi qatorda to'g'ri tartibda berilgan?",
+    "image": null,
+    "options": {
+      "A": "Baholash – rejalashtirish – taqdimot – tayyorgarlik – refleksiya",
+      "B": "Rejalashtirish – tayyorgarlik – taqdimot – baholash – refleksiya",
+      "C": "Taqdimot – rejalashtirish – refleksiya – baholash – tayyorgarlik",
+      "D": "Tayyorgarlik – baholash – rejalashtirish – taqdimot – refleksiya"
+    },
+    "answer": "B",
+    "explanation": "Refleksiya yakuniy bosqich bo'lib, keyingi ko'rgazmani takomillashtirishga xizmat qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-m12-5-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Loyiha ekspertizasida ma'lumotni soxtalashtirish xavfini kamaytirish uchun nima talab qilinadi?",
+    "image": null,
+    "options": {
+      "A": "Yakuniy xulosani yozma ravishda topshirish bilan cheklanish",
+      "B": "Loyiha muallifining taqdimot paytidagi ishonchli ohangini inobatga olish",
+      "C": "Natijalarni faqat diagramma shaklida ko'rsatishga ruxsat berish",
+      "D": "Dastlabki o'lchash ma'lumotlari va tajriba jurnalini taqdim etish"
+    },
+    "answer": "D",
+    "explanation": "Xom ma'lumotlar va jurnal natijaning haqiqiyligini tekshirish imkonini beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-1-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Isitgich harorati 127 °C, sovitgich harorati 27 °C bo'lgan ideal Karno sikli FIK qancha?",
+    "image": null,
+    "options": {
+      "A": "21 %",
+      "B": "75 %",
+      "C": "33 %",
+      "D": "25 %"
+    },
+    "answer": "D",
+    "explanation": "η = 1 − T₂/T₁ = 1 − 300/400 = 0,25.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-2-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "L = 1 mH va C = 10 μF bo'lgan tebranish konturining xususiy chastotasi taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "≈ 1,59 kHz",
+      "B": "≈ 10 kHz",
+      "C": "≈ 159 Hz",
+      "D": "≈ 15,9 kHz"
+    },
+    "answer": "A",
+    "explanation": "f = 1/(2π√(LC)) = 1/(2π·10⁻⁴) ≈ 1592 Hz.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-3-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fokus masofasi 20 sm bo'lgan yig'uvchi linzadan 30 sm masofaga buyum qo'yildi. Tasvir qanday bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "60 sm masofada, mavhum, 2 marta kattalashgan",
+      "B": "60 sm masofada, haqiqiy, 2 marta kattalashgan",
+      "C": "12 sm masofada, haqiqiy, 0,4 marta kichiklashgan",
+      "D": "30 sm masofada, haqiqiy, buyumga teng o'lchamda"
+    },
+    "answer": "B",
+    "explanation": "1/f′ = 1/20 − 1/30 = 1/60; f′ = 60 sm, Γ = 60/30 = 2.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-4-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Chiqish ishi 2 eV bo'lgan metallga energiyasi 5 eV li foton tushganda to'xtatuvchi kuchlanish qancha bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "5 V",
+      "B": "7 V",
+      "C": "3 V",
+      "D": "2 V"
+    },
+    "answer": "C",
+    "explanation": "eU = hν − A = 5 − 2 = 3 eV.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-5-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yarim yemirilish davri 8 kun bo'lgan izotopning boshlang'ich miqdoridan 24 kundan keyin qancha ulushi qoladi?",
+    "image": null,
+    "options": {
+      "A": "1/3",
+      "B": "1/6",
+      "C": "1/4",
+      "D": "1/8"
+    },
+    "answer": "D",
+    "explanation": "24 kun = 3 ta yarim yemirilish davri; (1/2)³ = 1/8.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-6-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gorizontal yo'nalishda 12 m/s tezlik bilan 45 m balandlikdan otilgan jism qancha gorizontal masofaga uchib boradi? (g = 10 m/s²)",
+    "image": null,
+    "options": {
+      "A": "27 m",
+      "B": "54 m",
+      "C": "18 m",
+      "D": "36 m"
+    },
+    "answer": "D",
+    "explanation": "t = √(2h/g) = 3 s; s = v·t = 36 m.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-7-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "2 kg massali jism 6 m/s tezlik bilan harakatlanib, tinch turgan 4 kg massali jismga urilib, birga harakatlanadi. Mexanik energiya yo'qotilishi qancha?",
+    "image": null,
+    "options": {
+      "A": "24 J",
+      "B": "12 J",
+      "C": "36 J",
+      "D": "18 J"
+    },
+    "answer": "A",
+    "explanation": "Umumiy tezlik 2 m/s; 36 J − 12 J = 24 J.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-8-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tashqi qarshilik 2 Ω va 8 Ω bo'lganda manbaning foydali quvvati bir xil chiqadi. Manbaning ichki qarshiligi qancha?",
+    "image": null,
+    "options": {
+      "A": "5 Ω",
+      "B": "4 Ω",
+      "C": "10 Ω",
+      "D": "3 Ω"
+    },
+    "answer": "B",
+    "explanation": "Foydali quvvatlar teng bo'lganda r² = R₁R₂ = 16, r = 4 Ω.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-9-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yung tajribasida λ = 600 nm, tirqishlar orasi 0,3 mm, ekran 1,5 m uzoqlikda bo'lsa, interferension yo'llar oralig'i qancha?",
+    "image": null,
+    "options": {
+      "A": "0,3 mm",
+      "B": "6 mm",
+      "C": "1,5 mm",
+      "D": "3 mm"
+    },
+    "answer": "D",
+    "explanation": "Δx = λL/d = 6·10⁻⁷·1,5/3·10⁻⁴ = 3 mm.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-10-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bir atomli ideal gaz izobarik kengayib, 200 J ish bajargan. Gaz olgan issiqlik miqdori qancha?",
+    "image": null,
+    "options": {
+      "A": "300 J",
+      "B": "200 J",
+      "C": "700 J",
+      "D": "500 J"
+    },
+    "answer": "D",
+    "explanation": "Q = ΔU + A = 1,5A + A = 2,5A = 500 J.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-11-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Induksiyasi 0,5 T bo'lgan magnit maydonga 2·10⁶ m/s tezlik bilan perpendikulyar uchib kirgan protonning aylana radiusi taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "≈ 4,2 sm",
+      "B": "≈ 0,42 sm",
+      "C": "≈ 42 sm",
+      "D": "≈ 8,4 sm"
+    },
+    "answer": "A",
+    "explanation": "R = mv/(qB) = 1,67·10⁻²⁷·2·10⁶/(1,6·10⁻¹⁹·0,5) ≈ 0,042 m.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-12-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Davri 2 s bo'lgan («sekundli») matematik mayatnikning uzunligi taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "≈ 1 m",
+      "B": "≈ 0,25 m",
+      "C": "≈ 2 m",
+      "D": "≈ 4 m"
+    },
+    "answer": "A",
+    "explanation": "l = gT²/(4π²) ≈ 10·4/39,5 ≈ 1 m.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-13-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Zichligi 600 kg/m³ bo'lgan yog'och brusok suvda suzganda hajmining necha foizi suv ostida bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "40 %",
+      "B": "60 %",
+      "C": "75 %",
+      "D": "6 %"
+    },
+    "answer": "B",
+    "explanation": "Suzish sharti: ρ_jism/ρ_suv = 0,6.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-14-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Atmosfera bosimi 100 kPa bo'lsa, ko'lda 20 m chuqurlikdagi to'liq bosim qancha? (ρ = 1000 kg/m³, g = 10 m/s²)",
+    "image": null,
+    "options": {
+      "A": "200 kPa",
+      "B": "120 kPa",
+      "C": "2 MPa",
+      "D": "300 kPa"
+    },
+    "answer": "D",
+    "explanation": "Gidrostatik bosim 200 kPa, atmosfera bosimi 100 kPa qo'shiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-15-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Transformatorning birlamchi chulg'ami 1100 o'ramli va 220 V ga ulangan. Ikkilamchi chulg'amdan 11 V olish uchun u necha o'ramli bo'lishi kerak?",
+    "image": null,
+    "options": {
+      "A": "22",
+      "B": "55",
+      "C": "110",
+      "D": "5500"
+    },
+    "answer": "B",
+    "explanation": "n₂ = n₁·U₂/U₁ = 1100·11/220 = 55.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-16-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "220 V, 100 W li cho'g'lanma lampa spiralining qarshiligi qancha?",
+    "image": null,
+    "options": {
+      "A": "2,2 Ω",
+      "B": "242 Ω",
+      "C": "484 Ω",
+      "D": "968 Ω"
+    },
+    "answer": "C",
+    "explanation": "R = U²/P = 220²/100 = 484 Ω.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-17-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "80 °C li 200 g suvga 20 °C li 300 g suv aralashtirildi. Aralashmaning muvozanat harorati qancha?",
+    "image": null,
+    "options": {
+      "A": "50 °C",
+      "B": "56 °C",
+      "C": "40 °C",
+      "D": "44 °C"
+    },
+    "answer": "D",
+    "explanation": "T = (200·80 + 300·20)/500 = 44 °C.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-18-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Shishada (n = 1,5) yorug'lik tezligi taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "4,5·10⁸ m/s",
+      "B": "2·10⁸ m/s",
+      "C": "1,5·10⁸ m/s",
+      "D": "3·10⁸ m/s"
+    },
+    "answer": "B",
+    "explanation": "v = c/n = 3·10⁸/1,5 = 2·10⁸ m/s.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-19-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Vodorod atomida elektron n = 3 sathdan n = 2 sathga o'tganda chiqariladigan foton energiyasi taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "≈ 10,2 eV",
+      "B": "≈ 1,89 eV",
+      "C": "≈ 12,1 eV",
+      "D": "≈ 0,66 eV"
+    },
+    "answer": "B",
+    "explanation": "E = 13,6·(1/4 − 1/9) ≈ 1,89 eV.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-20-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qiyalik burchagi 30° bo'lgan, ishqalanish koeffitsiyenti 0,2 bo'lgan qiya tekislikdan sirpanayotgan jism tezlanishi qancha? (g = 10 m/s²)",
+    "image": null,
+    "options": {
+      "A": "5 m/s²",
+      "B": "≈ 3,3 m/s²",
+      "C": "≈ 6,7 m/s²",
+      "D": "≈ 1,7 m/s²"
+    },
+    "answer": "B",
+    "explanation": "a = g(sin30° − μ·cos30°) = 10(0,5 − 0,173) ≈ 3,3 m/s².",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-21-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yerning birinchi kosmik tezligi taxminan qancha? (R = 6400 km, g = 10 m/s²)",
+    "image": null,
+    "options": {
+      "A": "11,2 km/s",
+      "B": "8 km/s",
+      "C": "3,1 km/s",
+      "D": "16,7 km/s"
+    },
+    "answer": "B",
+    "explanation": "v = √(gR) = √(10·6,4·10⁶) = 8000 m/s.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-22-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bikrligi 200 N/m bo'lgan prujinaga osilgan 0,5 kg yuk muvozanat holatida prujinani qanchaga cho'zadi? (g = 10 m/s²)",
+    "image": null,
+    "options": {
+      "A": "0,25 sm",
+      "B": "25 sm",
+      "C": "2,5 sm",
+      "D": "10 sm"
+    },
+    "answer": "C",
+    "explanation": "x = mg/k = 5/200 = 0,025 m.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-23-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sig'imi 2 μF bo'lgan kondensator 100 V gacha zaryadlangan. Uning energiyasi qancha?",
+    "image": null,
+    "options": {
+      "A": "1 mJ",
+      "B": "20 mJ",
+      "C": "10 mJ",
+      "D": "0,2 J"
+    },
+    "answer": "C",
+    "explanation": "W = CU²/2 = 2·10⁻⁶·10⁴/2 = 10⁻² J.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-24-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "5 kg massali jism 4 s davomida tekis 4 m balandlikka ko'tarildi. Ko'taruvchi kuch quvvati qancha? (g = 10 m/s²)",
+    "image": null,
+    "options": {
+      "A": "50 W",
+      "B": "200 W",
+      "C": "80 W",
+      "D": "12,5 W"
+    },
+    "answer": "A",
+    "explanation": "N = mgh/t = 5·10·4/4 = 50 W.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-25-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyoshdan chiqqan yorug'lik Yergacha (150 mln km) taxminan qancha vaqtda yetib keladi?",
+    "image": null,
+    "options": {
+      "A": "≈ 8,3 daqiqa",
+      "B": "≈ 1,3 soniya",
+      "C": "≈ 83 daqiqa",
+      "D": "≈ 8,3 soat"
+    },
+    "answer": "A",
+    "explanation": "t = 1,5·10¹¹/3·10⁸ = 500 s.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-26-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyosh atrofida yarim katta o'qi 4 a.b. bo'lgan orbita bo'ylab aylanuvchi planetaning davri qancha?",
+    "image": null,
+    "options": {
+      "A": "8 yil",
+      "B": "4 yil",
+      "C": "16 yil",
+      "D": "64 yil"
+    },
+    "answer": "A",
+    "explanation": "Kepler III: T² = a³ = 64, T = 8 yil.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-27-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "50 o'ramli ramkadan o'tuvchi magnit oqimi 0,1 s ichida 0,2 Wb dan 0,4 Wb gacha o'zgardi. Induksiya EYuK qancha?",
+    "image": null,
+    "options": {
+      "A": "2 V",
+      "B": "20 V",
+      "C": "100 V",
+      "D": "10 V"
+    },
+    "answer": "C",
+    "explanation": "ε = NΔΦ/Δt = 50·0,2/0,1 = 100 V.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-28-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Uzunligi 2 m bo'lgan po'lat sterjen 100 °C ga isitildi (α = 1,2·10⁻⁵ K⁻¹). Uning uzayishi qancha?",
+    "image": null,
+    "options": {
+      "A": "2,4 mm",
+      "B": "0,24 mm",
+      "C": "24 mm",
+      "D": "1,2 mm"
+    },
+    "answer": "A",
+    "explanation": "Δl = α·l·Δt = 1,2·10⁻⁵·2·100 = 2,4·10⁻³ m.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-29-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ovoz tezligi 340 m/s bo'lsa, aks-sado 1,5 s dan keyin eshitilganda to'siqgacha masofa qancha?",
+    "image": null,
+    "options": {
+      "A": "510 m",
+      "B": "340 m",
+      "C": "255 m",
+      "D": "127,5 m"
+    },
+    "answer": "C",
+    "explanation": "s = vt/2 = 340·1,5/2 = 255 m.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-30-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "²³⁸₉₂U yadrosi α-yemirilishdan keyin hosil bo'lgan yadroning zaryad va massa sonlari qaysi javobda to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Z = 91, A = 238",
+      "B": "Z = 92, A = 234",
+      "C": "Z = 90, A = 234",
+      "D": "Z = 94, A = 242"
+    },
+    "answer": "C",
+    "explanation": "α-zarra Z ni 2 ga, A ni 4 ga kamaytiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-31-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zgarmas hajmda gazning harorati 300 K dan 400 K ga ko'tarilganda bosimi 3 atm bo'lgan edi. Yangi bosim qancha?",
+    "image": null,
+    "options": {
+      "A": "2,25 atm",
+      "B": "3,5 atm",
+      "C": "4 atm",
+      "D": "5 atm"
+    },
+    "answer": "C",
+    "explanation": "Sharl qonuni: P₂ = P₁T₂/T₁ = 3·400/300 = 4 atm.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-32-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Vakuumda 2 nC va 4 nC nuqtaviy zaryadlar 3 sm masofada joylashgan. O'zaro ta'sir kuchi qancha? (k = 9·10⁹ N·m²/C²)",
+    "image": null,
+    "options": {
+      "A": "8 μN",
+      "B": "800 μN",
+      "C": "240 μN",
+      "D": "80 μN"
+    },
+    "answer": "D",
+    "explanation": "F = kq₁q₂/r² = 9·10⁹·8·10⁻¹⁸/9·10⁻⁴ = 8·10⁻⁵ N.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-33-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quvvat birligi vatt SI asosiy birliklarida qanday ifodalanadi?",
+    "image": null,
+    "options": {
+      "A": "kg·m/s²",
+      "B": "kg·m²/s²",
+      "C": "kg·m²/s³",
+      "D": "kg·m/s³"
+    },
+    "answer": "C",
+    "explanation": "W = J/s = kg·m²·s⁻³.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-34-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Nisbiy sindirish ko'rsatkichi 2 bo'lgan shishadan havoga o'tishda to'liq ichki qaytishning chegaraviy burchagi qancha?",
+    "image": null,
+    "options": {
+      "A": "45°",
+      "B": "60°",
+      "C": "90°",
+      "D": "30°"
+    },
+    "answer": "D",
+    "explanation": "sin α = 1/n = 1/2, α = 30°.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fiz-d12-35-s12",
+    "subject": "Fizika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "4 Ω li rezistor 6 Ω va 3 Ω li parallel ulangan rezistorlar guruhiga ketma-ket ulandi. Umumiy qarshilik qancha?",
+    "image": null,
+    "options": {
+      "A": "13 Ω",
+      "B": "6 Ω",
+      "C": "9 Ω",
+      "D": "2,4 Ω"
+    },
+    "answer": "B",
+    "explanation": "Parallel qismi 6·3/9 = 2 Ω; 4 + 2 = 6 Ω.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-m12-1-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda produktiv til ko'nikmalarni rivojlantirishning pedagogik texnologiyalari",
+    "question": "Produktiv til ko'nikmalariga qaysi juftlik kiradi?",
+    "image": null,
+    "options": {
+      "A": "Tinglash va o'qish",
+      "B": "Tinglash va gapirish",
+      "C": "O'qish va yozish",
+      "D": "Gapirish va yozish"
+    },
+    "answer": "D",
+    "explanation": "Produktiv ko'nikmalar — nutq va yozuv ishlab chiqarish.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-m12-2-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda produktiv til ko'nikmalarni rivojlantirishning pedagogik texnologiyalari",
+    "question": "DELF scolaire'da yozma ishlab chiqarish (production écrite) topshirig'i qanday baholanadi?",
+    "image": null,
+    "options": {
+      "A": "Yozuvning chiroyli bo'lishiga qarab xolos",
+      "B": "Mezonlar (vazifa, leksika) bo'yicha",
+      "C": "Matndagi so'zlar soniga qarab",
+      "D": "Topshiriq bajarilgan vaqtga qarab"
+    },
+    "answer": "B",
+    "explanation": "DELF baholashi aniq mezonlarga tayanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-m12-3-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda produktiv til ko'nikmalarni rivojlantirishning pedagogik texnologiyalari",
+    "question": "Og'zaki ishlab chiqarishni rivojlantirishda qaysi usul eng samarali?",
+    "image": null,
+    "options": {
+      "A": "Matnni sukut o'qish",
+      "B": "Qoidani yodlab aytish",
+      "C": "Juftlikda rolli muloqot",
+      "D": "Tarjima diktantini yozish"
+    },
+    "answer": "C",
+    "explanation": "Rolli muloqot haqiqiy nutq vaziyatini yaratadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-m12-4-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda produktiv til ko'nikmalarni rivojlantirishning pedagogik texnologiyalari",
+    "question": "Task-based (vazifaga asoslangan) o'qitishning mohiyati nimada?",
+    "image": null,
+    "options": {
+      "A": "Tilni real vazifa jarayonida ishlatish",
+      "B": "Grammatik qoidalarni alohida yodlash",
+      "C": "Lug'atni alifbo tartibida yodlash",
+      "D": "Matnni so'zma-so'z tarjima qilish"
+    },
+    "answer": "A",
+    "explanation": "Til real maqsadga erishish uchun ishlatiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-m12-5-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda produktiv til ko'nikmalarni rivojlantirishning pedagogik texnologiyalari",
+    "question": "O'quvchi yozma nutqiga tuzatish berishda qaysi yondashuv samarali?",
+    "image": null,
+    "options": {
+      "A": "Xato turini belgilab, o'zi tuzatishiga imkon berish",
+      "B": "Barcha xatolarni o'qituvchi o'zi tuzatish",
+      "C": "Xatolarga e'tibor bermaslik",
+      "D": "Umumiy baho qo'yish bilan cheklanish"
+    },
+    "answer": "A",
+    "explanation": "O'zi tuzatish mustaqil o'rganishni rivojlantiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-1-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez : Hier, nous ___ au cinéma.",
+    "image": null,
+    "options": {
+      "A": "avons allé",
+      "B": "allons",
+      "C": "irons",
+      "D": "sommes allés"
+    },
+    "answer": "D",
+    "explanation": "Aller passé composé'da être bilan tuslanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-2-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choisissez la forme correcte : Elle ___ à Paris depuis 2020.",
+    "image": null,
+    "options": {
+      "A": "habite",
+      "B": "habitait",
+      "C": "a habité",
+      "D": "habitera"
+    },
+    "answer": "A",
+    "explanation": "Depuis bilan davom etayotgan harakat présent'da keladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-3-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez : Si j'avais le temps, je ___ voyager.",
+    "image": null,
+    "options": {
+      "A": "peux",
+      "B": "pourrai",
+      "C": "ai pu",
+      "D": "pourrais"
+    },
+    "answer": "D",
+    "explanation": "Si + imparfait → conditionnel présent.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-4-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez : Il faut que tu ___ ton travail.",
+    "image": null,
+    "options": {
+      "A": "finis",
+      "B": "finiras",
+      "C": "finisses",
+      "D": "finirais"
+    },
+    "answer": "C",
+    "explanation": "Il faut que + subjonctif.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-5-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "« Les livres que j'ai ___ sont intéressants. »",
+    "image": null,
+    "options": {
+      "A": "lus",
+      "B": "lu",
+      "C": "lue",
+      "D": "lues"
+    },
+    "answer": "A",
+    "explanation": "Avoir bilan kelgan passé composé'da to'ldiruvchi oldin kelsa, kelishadi (livres — masculin pluriel).",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-6-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez : Je ne mange ___ de viande.",
+    "image": null,
+    "options": {
+      "A": "jamais pas",
+      "B": "pas",
+      "C": "rien",
+      "D": "personne"
+    },
+    "answer": "B",
+    "explanation": "Ne ... pas inkor shakli.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-7-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez : C'est la maison ___ j'habite.",
+    "image": null,
+    "options": {
+      "A": "où",
+      "B": "que",
+      "C": "dont",
+      "D": "qui"
+    },
+    "answer": "A",
+    "explanation": "Joy bildirganda où ishlatiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-8-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "« Dont » nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "de predlogli nisbiy olmosh",
+      "B": "joy ravishi (adverbe)",
+      "C": "payt ravishi (adverbe)",
+      "D": "inkor yuklamasi (négation)"
+    },
+    "answer": "A",
+    "explanation": "Dont de bilan bog'langan to'ldiruvchini almashtiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-9-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez : Il pleut ___ je sors sans parapluie.",
+    "image": null,
+    "options": {
+      "A": "donc",
+      "B": "car",
+      "C": "parce que",
+      "D": "pourtant"
+    },
+    "answer": "D",
+    "explanation": "Pourtant — qarama-qarshilikni bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-10-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez : Elle parle ___ vite que moi.",
+    "image": null,
+    "options": {
+      "A": "plus",
+      "B": "aussi",
+      "C": "moins",
+      "D": "si"
+    },
+    "answer": "B",
+    "explanation": "Aussi ... que — tenglik qiyosi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-11-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quel est le contraire de « généreux » ?",
+    "image": null,
+    "options": {
+      "A": "gentil",
+      "B": "avare",
+      "C": "riche",
+      "D": "patient"
+    },
+    "answer": "B",
+    "explanation": "Avare — xasis, generoux ning antonimi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-12-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Choisissez le bon pronom : Je ___ ai donné le livre. (à Marie)",
+    "image": null,
+    "options": {
+      "A": "lui",
+      "B": "la",
+      "C": "le",
+      "D": "leur"
+    },
+    "answer": "A",
+    "explanation": "À + shaxs birlikda lui bilan almashtiriladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-13-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez au futur : Demain, il ___ beau.",
+    "image": null,
+    "options": {
+      "A": "fait",
+      "B": "faisait",
+      "C": "fera",
+      "D": "ferait"
+    },
+    "answer": "C",
+    "explanation": "Faire futur simple: fera.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-14-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "« Il a dit qu'il viendrait. » Bu qaysi nutq turi?",
+    "image": null,
+    "options": {
+      "A": "Ko'chirma nutq (discours direct)",
+      "B": "O'zlashtirma nutq",
+      "C": "Majhul nisbat (voix passive)",
+      "D": "Buyruq mayli (impératif)"
+    },
+    "answer": "B",
+    "explanation": "Gap ko'chirma nutqda berilgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-15-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez : Nous ___ français depuis trois ans.",
+    "image": null,
+    "options": {
+      "A": "avons étudié",
+      "B": "étudions",
+      "C": "étudiions",
+      "D": "étudierons"
+    },
+    "answer": "B",
+    "explanation": "Depuis + présent — davom etayotgan harakat.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-16-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi gap passif shaklda?",
+    "image": null,
+    "options": {
+      "A": "Paul écrit la lettre.",
+      "B": "Paul écrivait.",
+      "C": "Paul a écrit.",
+      "D": "La lettre est écrite par Paul."
+    },
+    "answer": "D",
+    "explanation": "Être + participe passé + par — majhul nisbat.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-17-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "« Bien que » dan keyin qaysi mayl ishlatiladi?",
+    "image": null,
+    "options": {
+      "A": "Indicatif",
+      "B": "Impératif",
+      "C": "Subjonctif",
+      "D": "Conditionnel"
+    },
+    "answer": "C",
+    "explanation": "Bien que + subjonctif.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-18-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez : Quand il ___ arrivé, nous avons mangé.",
+    "image": null,
+    "options": {
+      "A": "a",
+      "B": "avait",
+      "C": "est",
+      "D": "serait"
+    },
+    "answer": "C",
+    "explanation": "Arriver être bilan: est arrivé.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-19-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Le mot « rentrer » signifie :",
+    "image": null,
+    "options": {
+      "A": "chiqib ketmoq",
+      "B": "kirmoq",
+      "C": "qaytib kelmoq",
+      "D": "sotmoq"
+    },
+    "answer": "C",
+    "explanation": "Rentrer — uyga qaytmoq.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-fra-d12-20-s12",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez : Il y a ___ eau dans le verre.",
+    "image": null,
+    "options": {
+      "A": "du",
+      "B": "de la",
+      "C": "des",
+      "D": "de l'"
+    },
+    "answer": "D",
+    "explanation": "Eau unli bilan boshlanadi: de l'eau.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-m12-1-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Geografiyadan dala kuzatuvlariga asoslangan loyiha qaysi holatda to'liq baholanadi?",
+    "image": null,
+    "options": {
+      "A": "Sayohat paytida olingan chiroyli fotosuratlar taqdim etilganda",
+      "B": "Kuzatuv usuli, joyi, sanasi va jadvali hujjatlashtirilganda",
+      "C": "Kuzatuv natijalari og'zaki hikoya shaklida aytib berilganda",
+      "D": "Ma'lumotlar internetdagi tayyor maqoladan ko'chirib olinganda"
+    },
+    "answer": "B",
+    "explanation": "Dala loyihasining ishonchliligi usul va ma'lumotlarning hujjatlashtirilishiga bog'liq.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-m12-2-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Loyihadagi xarita va diagrammalarning to'g'riligi qaysi mezon bilan tekshiriladi?",
+    "image": null,
+    "options": {
+      "A": "Xarita rangining jozibadorligi va o'lchamining kattaligi bilan",
+      "B": "Diagrammada ishlatilgan ranglar soni va bezaklarning ko'pligi bilan",
+      "C": "Masshtab, shartli belgilar va ma'lumot manbasi ko'rsatilganligi bilan",
+      "D": "Xarita muallifining sinfdagi boshqa o'quvchilardan yoshi kattaligi bilan"
+    },
+    "answer": "C",
+    "explanation": "Masshtab, belgilar va manba xaritaning ilmiy qiymatini belgilaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-m12-3-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Ilmiy loyiha ko'rgazmasida «ekspertiza» nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Loyiha mazmuni va natijalarining ilmiy asosliligini mezonlar bo'yicha o'rganishni",
+      "B": "Loyiha stendining tashqi bezagi va jozibadorligini baholab chiqishni",
+      "C": "Ko'rgazma ishtirokchilarini ro'yxatdan o'tkazish tartibini yuritib borishni",
+      "D": "Loyihalarni amalga oshirish uchun mablag' ajratish masalasini hal qilishni"
+    },
+    "answer": "A",
+    "explanation": "Ekspertiza — mezonlarga asoslangan ilmiy-metodik tahlil.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-m12-4-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Baholash shaffof bo'lishi uchun mezonlar ishtirokchilarga qachon taqdim etilishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Taqdimot o'tkazilganidan bir kun keyin",
+      "B": "Loyiha tayyorlash boshlanishidan oldin",
+      "C": "Natijalar umumiy e'lon qilinganidan so'ng",
+      "D": "Ishtirokchi e'tiroz bildirgan paytda ko'rsatilishi"
+    },
+    "answer": "B",
+    "explanation": "Mezonni oldindan bilish ishtirokchiga ishni maqsadli rejalashtirishga yordam beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-m12-5-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Ko'rgazmadan keyingi refleksiya bosqichi nima uchun zarur?",
+    "image": null,
+    "options": {
+      "A": "Ishtirokchilar olgan baholarni keyinchalik o'zgartirib chiqish uchun",
+      "B": "Sovrinlarni ishtirokchilar o'rtasida qayta taqsimlab chiqish uchun",
+      "C": "Tajribani tahlil qilib, keyingi ko'rgazmani takomillashtirish uchun",
+      "D": "Ko'rgazmani hujjatlashtirmasdan va tahlilsiz yakunlash uchun"
+    },
+    "answer": "C",
+    "explanation": "Refleksiya kuchli va zaif tomonlarni aniqlab, keyingi ishni yaxshilaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-1-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xaritada 1:50 000 masshtabda 4 sm² yuza haqiqatda necha km² bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "1 km²",
+      "B": "2 km²",
+      "C": "0,5 km²",
+      "D": "4 km²"
+    },
+    "answer": "A",
+    "explanation": "1 sm = 0,5 km; 1 sm² = 0,25 km²; 4 sm² = 1 km².",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-2-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Uzunligi 69° sharqiy bo'lgan punktda mahalliy vaqt Grinvich vaqtidan qancha farq qiladi?",
+    "image": null,
+    "options": {
+      "A": "4 soat 6 daqiqa oldinda",
+      "B": "4 soat 36 daqiqa oldinda",
+      "C": "4 soat 36 daqiqa orqada",
+      "D": "6 soat 9 daqiqa oldinda"
+    },
+    "answer": "B",
+    "explanation": "Har 1° uzunlik 4 daqiqa: 69·4 = 276 daqiqa.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-3-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Dengiz sathida havo harorati +24 °C bo'lsa, balandligi 3500 m bo'lgan cho'qqida harorat taxminan qancha bo'ladi? (har 1000 m da 6 °C pasayadi)",
+    "image": null,
+    "options": {
+      "A": "−3 °C",
+      "B": "+10 °C",
+      "C": "0 °C",
+      "D": "+3 °C"
+    },
+    "answer": "D",
+    "explanation": "24 − 3,5·6 = 24 − 21 = +3 °C.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-4-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "20 °C da 1 m³ havo ko'pi bilan 17 g suv bug'i saqlaydi. Havoda 8,5 g bug' bo'lsa, nisbiy namlik qancha?",
+    "image": null,
+    "options": {
+      "A": "25 %",
+      "B": "80 %",
+      "C": "8,5 %",
+      "D": "50 %"
+    },
+    "answer": "D",
+    "explanation": "8,5/17·100 % = 50 %.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-5-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tug'ilish koeffitsiyenti 25 ‰, o'lim koeffitsiyenti 7 ‰ bo'lsa, aholining tabiiy o'sishi qancha?",
+    "image": null,
+    "options": {
+      "A": "3,2 %",
+      "B": "1,8 %",
+      "C": "18 %",
+      "D": "0,18 %"
+    },
+    "answer": "B",
+    "explanation": "25 − 7 = 18 ‰ = 1,8 %.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-6-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Orol dengizining qurishiga asosiy sabab qaysi?",
+    "image": null,
+    "options": {
+      "A": "Mintaqa iqlimining keskin sovib ketishi va muzlashi",
+      "B": "Daryolar suvining sug'orishga haddan ortiq olinishi",
+      "C": "Dengiz tubining tektonik ko'tarilishi va siljishi",
+      "D": "Yog'in miqdorining keskin ortib ketishi"
+    },
+    "answer": "B",
+    "explanation": "Daryolar oqimi kamayib, bug'lanish quyilishdan oshib ketdi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-7-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Passat shamollari qaysi bosim kamarlaridan qaysi biriga esadi?",
+    "image": null,
+    "options": {
+      "A": "Tropik yuqori bosim kamarlaridan ekvatorial past bosim kamariga",
+      "B": "Ekvatorial past bosim kamaridan tropik yuqori bosim kamarlariga",
+      "C": "Qutbiy yuqori bosim kamarlaridan mo'tadil kengliklarga",
+      "D": "Mo'tadil past bosim kamaridan qutbiy kamarlarga"
+    },
+    "answer": "A",
+    "explanation": "Shamol yuqori bosimdan past bosim tomon esadi, Koriolis kuchi og'diradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-8-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Himolay tog'larining hosil bo'lishiga qaysi plita chegarasi turi sabab bo'lgan?",
+    "image": null,
+    "options": {
+      "A": "Atlantika tizmasidagi plitalarning uzoqlashuvi (divergent)",
+      "B": "San-Andreas yoriq bo'ylab plitalarning yonma-yon siljishi (transform)",
+      "C": "Hindiston va Yevroosiyo plitalari to'qnashuvi (konvergent)",
+      "D": "Okean plitasining qit'a ostiga sho'ng'ishi (And tizmasi kabi)"
+    },
+    "answer": "C",
+    "explanation": "Ikki qit'a plitasining to'qnashuvi eng baland tog'larni hosil qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-9-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Merkator proyeksiyasining xususiyati qaysi javobda to'g'ri ko'rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Burchaklarni saqlaydi, qutblarda yuzalarni kattalashtiradi",
+      "B": "Yuzalarni saqlaydi, lekin burchaklarni qutblarda buzadi",
+      "C": "Barcha masofalarni xaritaning har qismida masshtabga mos saqlaydi",
+      "D": "Qutblarni xaritaning markazida kichraytirib ko'rsatadi"
+    },
+    "answer": "A",
+    "explanation": "Merkator konform proyeksiya; yuzalar kengligi oshgani sari buziladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-10-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mamlakatda YaIM 600 mlrd dollar, aholisi 30 mln kishi bo'lsa, aholi jon boshiga YaIM qancha?",
+    "image": null,
+    "options": {
+      "A": "2 000 dollar",
+      "B": "200 000 dollar",
+      "C": "20 000 dollar",
+      "D": "18 000 dollar"
+    },
+    "answer": "C",
+    "explanation": "600·10⁹/30·10⁶ = 20 000.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-11-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Aglomeratsiya tushunchasi nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Shahar aholisining ommaviy ravishda qishloqqa ko'chib ketishi",
+      "B": "Qishloq xo'jaligi yerlarining shahar hisobiga qisqarib ketishi",
+      "C": "Shahar chegarasining sun'iy ravishda qisqartirib borilishi",
+      "D": "Yirik shahar atrofidagi aholi punktlarining o'zaro bog'langan tizimi"
+    },
+    "answer": "D",
+    "explanation": "Aglomeratsiya — shahar markazi atrofida bir-biriga bog'langan aholi punktlari guruhi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-12-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Nyu-York (UTC−5) da vaqt 12:00 bo'lsa, Toshkent (UTC+5) da vaqt qancha?",
+    "image": null,
+    "options": {
+      "A": "17:00",
+      "B": "02:00 (keyingi kun)",
+      "C": "12:00",
+      "D": "22:00"
+    },
+    "answer": "D",
+    "explanation": "Farq 10 soat; sharqda vaqt oldinda.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-13-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "22-iyun kuni tush payti Quyosh qaysi kenglikda zenitda bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "23°27′ shimoliy kenglikda (Saraton tropigi)",
+      "B": "Ekvatorda",
+      "C": "23°27′ janubiy kenglikda (Uloq tropigi)",
+      "D": "66°33′ shimoliy kenglikda"
+    },
+    "answer": "A",
+    "explanation": "Yozgi kunning to'xtash kuni Quyosh Saraton tropigida zenitda.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-14-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Toshkent (41° sh.k.) da bahorgi tengkunlik kuni tush payti Quyoshning gorizontdan balandligi qancha?",
+    "image": null,
+    "options": {
+      "A": "41°",
+      "B": "49°",
+      "C": "72,5°",
+      "D": "25,5°"
+    },
+    "answer": "B",
+    "explanation": "h = 90° − φ + δ = 90° − 41° + 0° = 49°.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-15-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Atakama cho'lining hosil bo'lishida qaysi omil muhim ahamiyatga ega?",
+    "image": null,
+    "options": {
+      "A": "Issiq Braziliya oqimining ta'siri va nam shamollar",
+      "B": "Sovuq Peru oqimi va tog' to'sig'i tufayli yog'inning kamligi",
+      "C": "Yozgi musson shamollari keltirgan mo'l namlik va yog'in",
+      "D": "Ekvatorial kamarning doimiy kuchli yog'inlari va issiqligi"
+    },
+    "answer": "B",
+    "explanation": "Sovuq oqim ustidagi havo turg'un, yog'in juda kam.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-16-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Karst hodisasi qaysi tog' jinslarida rivojlanadi?",
+    "image": null,
+    "options": {
+      "A": "Ohaktosh, dolomit va gips",
+      "B": "Granit, bazalt va gneys",
+      "C": "Qum va shag'al",
+      "D": "Gil va lyoss"
+    },
+    "answer": "A",
+    "explanation": "Bu jinslar suvda va kislotali yomg'irda eriydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-17-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Chernozem tuprog'i qaysi tabiiy zonaga xos?",
+    "image": null,
+    "options": {
+      "A": "Tayga zonasiga",
+      "B": "Tundra zonasiga",
+      "C": "Dasht (step) zonasiga",
+      "D": "Cho'l zonasiga"
+    },
+    "answer": "C",
+    "explanation": "Chernozem dasht zonasida mo'l chirindi bilan hosil bo'ladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-18-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Inson taraqqiyoti indeksi (HDI) qaysi uch ko'rsatkich asosida hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "YaIM, aholi soni va mamlakat maydoni ko'rsatkichlari",
+      "B": "Umr davomiyligi, ta'lim va daromad",
+      "C": "Sanoat, qishloq xo'jaligi va xizmatlar ulushlari",
+      "D": "Tug'ilish, o'lim va migratsiya ko'rsatkichlari"
+    },
+    "answer": "B",
+    "explanation": "HDI salomatlik, bilim va turmush darajasini birlashtiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-19-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Keng asosli, qirrasi tor yosh-jins piramidasi qanday aholini ko'rsatadi?",
+    "image": null,
+    "options": {
+      "A": "Qarigan va juda sekin o'sayotgan aholini",
+      "B": "Yosh bolalari ko'p, tez o'sayotgan aholini",
+      "C": "O'sishdan to'xtagan va barqaror aholini",
+      "D": "Aholisi kamayib borayotgan aholini"
+    },
+    "answer": "B",
+    "explanation": "Keng asos yuqori tug'ilishni bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-20-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Muruntau koni asosan qaysi qazilma boyligi bilan mashhur?",
+    "image": null,
+    "options": {
+      "A": "Mis",
+      "B": "Uran",
+      "C": "Oltin",
+      "D": "Toshko'mir"
+    },
+    "answer": "C",
+    "explanation": "Muruntau — dunyodagi yirik oltin konlaridan biri.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-21-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "GIS (geoaxborot tizimlari)da vektor va raster ma'lumotlar farqi qaysi javobda to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Vektor — piksellar to'ri; raster — nuqta, chiziq, ko'pburchak",
+      "B": "Vektor matnli, raster raqamli ma'lumotlardan tashkil topadi",
+      "C": "Vektor — nuqta, chiziq, ko'pburchak; raster — piksellar to'ri",
+      "D": "Ikkalasi bir xil bo'lib, faqat fayl kengaytmasi farq qiladi"
+    },
+    "answer": "C",
+    "explanation": "Vektor obyektlarni geometriya bilan, raster esa piksellar bilan ifodalaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-22-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "GPS orqali joylashuvning uch o'lchamli (balandlik bilan) koordinatasini aniqlash uchun kamida nechta sun'iy yo'ldoshdan signal kerak?",
+    "image": null,
+    "options": {
+      "A": "2 ta",
+      "B": "3 ta",
+      "C": "6 ta",
+      "D": "4 ta"
+    },
+    "answer": "D",
+    "explanation": "Uchta koordinata va qabul qilgich soati xatosi uchun 4 ta.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-23-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Suvaysh kanali qaysi dengizlarni bog'laydi?",
+    "image": null,
+    "options": {
+      "A": "Qora dengiz va O'rta dengizni",
+      "B": "Qizil dengiz va Arab dengizini",
+      "C": "O'rta dengiz va Qizil dengizni",
+      "D": "Boltiq va Shimoliy dengizlarni"
+    },
+    "answer": "C",
+    "explanation": "Kanal Afrika va Osiyo orasida joylashgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-24-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi davlat «ikki karra quruqlik bilan o'ralgan» davlatlar qatoriga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Qozog'iston",
+      "B": "Turkmaniston",
+      "C": "Afg'oniston",
+      "D": "O'zbekiston"
+    },
+    "answer": "D",
+    "explanation": "O'zbekiston va uning barcha qo'shnilari ham dengizga chiqishga ega bo'lmagan davlatlardir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-25-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hindistonda yozgi musson qanday yo'nalishda esadi va qanday ob-havo keltiradi?",
+    "image": null,
+    "options": {
+      "A": "Shimoli-sharqdan, quruqlikdan okeanga, quruq havo olib keladi",
+      "B": "Janubi-sharqdan, cho'ldan, issiq quruq havo olib keladi",
+      "C": "Shimoli-g'arbdan, tog'lardan, qor yog'ishini olib keladi",
+      "D": "Janubi-g'arbdan, okeandan quruqlikka, yog'in keltiradi"
+    },
+    "answer": "D",
+    "explanation": "Yozda quruqlik qiziydi, okeandan nam havo oqib keladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-26-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Dunyo okeani suvining o'rtacha sho'rligi taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "3,5 ‰",
+      "B": "70 ‰",
+      "C": "12 ‰",
+      "D": "35 ‰"
+    },
+    "answer": "D",
+    "explanation": "1 litr suvda o'rtacha 35 g tuz erigan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-27-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qutb kunlari va qutb kechalari boshlanadigan kenglik qaysi?",
+    "image": null,
+    "options": {
+      "A": "23°27′",
+      "B": "66°33′",
+      "C": "45°",
+      "D": "90°"
+    },
+    "answer": "B",
+    "explanation": "Qutb doiralaridan boshlab Quyosh uzluksiz ko'rinadi yoki ko'rinmaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-28-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tayga zonasi uchun xos bo'lgan tuproq turi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Chernozem",
+      "B": "Burozem",
+      "C": "Sur tuproq (serozem)",
+      "D": "Podzol"
+    },
+    "answer": "D",
+    "explanation": "Podzol ignabargli o'rmonlar ostida, nordon muhitda shakllanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-29-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hisor tizmasidagi qaysi cho'qqi O'zbekiston hududining eng baland nuqtasi hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Beshtor cho'qqisi",
+      "B": "Chimyon cho'qqisi",
+      "C": "Boysuntog' cho'qqisi",
+      "D": "Hazrati Sulton cho'qqisi"
+    },
+    "answer": "D",
+    "explanation": "Hazrati Sulton (Hisor tizmasi) — 4643 m.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-30-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekistonda 1 km² ga aholi zichligi eng yuqori bo'lgan viloyat qaysi?",
+    "image": null,
+    "options": {
+      "A": "Andijon viloyati",
+      "B": "Navoiy viloyati",
+      "C": "Buxoro viloyati",
+      "D": "Qoraqalpog'iston Respublikasi"
+    },
+    "answer": "A",
+    "explanation": "Farg'ona vodiysida zichlik eng yuqori, Andijon — birinchi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-31-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kunduzi dengiz yoki katta ko'l qirg'og'ida briz qaysi yo'nalishda esadi?",
+    "image": null,
+    "options": {
+      "A": "Suvdan quruqlikka",
+      "B": "Quruqlikdan suvga",
+      "C": "Qirg'oq chizig'iga parallel ravishda",
+      "D": "Kunduzi briz umuman paydo bo'lmaydi"
+    },
+    "answer": "A",
+    "explanation": "Quruqlik tezroq qiziydi, havo ko'tariladi va suvdan sovuq havo oqib keladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-32-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Atmosferada issiqxona effektiga eng katta ulush qo'shuvchi antropogen gaz qaysi?",
+    "image": null,
+    "options": {
+      "A": "CO₂",
+      "B": "O₂",
+      "C": "N₂",
+      "D": "Ar"
+    },
+    "answer": "A",
+    "explanation": "CO₂ yonilg'i yonishi natijasida ko'p miqdorda chiqadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-33-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Miyalar oqimi» (brain drain) tushunchasi nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Mutaxassislarning chet elga ketib qolishini",
+      "B": "Shahar aholisi qishloqqa qaytib ko'chishini",
+      "C": "Aholi sonining tabiiy kamayishini",
+      "D": "Qishloq aholisi malakasining pasayishini"
+    },
+    "answer": "A",
+    "explanation": "Bu hodisa ish haqi va sharoit farqi tufayli yuzaga keladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-34-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekistonning ma'muriy-hududiy tuzilishi qaysi javobda to'g'ri keltirilgan?",
+    "image": null,
+    "options": {
+      "A": "14 viloyat va 1 shahar hamda 2 respublika",
+      "B": "10 viloyat, 2 respublika, 2 shahar",
+      "C": "12 viloyat, 1 respublika, 1 shahar",
+      "D": "12 viloyat va 2 shahar"
+    },
+    "answer": "C",
+    "explanation": "Mamlakat 12 viloyat, 1 respublika va poytaxt shahardan iborat.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-geo-d12-35-s12",
+    "subject": "Geografiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Janubi-g'arb yo'nalishining azimuti qancha?",
+    "image": null,
+    "options": {
+      "A": "135°",
+      "B": "315°",
+      "C": "225°",
+      "D": "180°"
+    },
+    "answer": "C",
+    "explanation": "Azimut shimoldan soat mili bo'yicha o'lchanadi: shimoli-sharq 45°, janubi-g'arb 225°.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-m12-1-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Huquq darsida muammoli vaziyat (keys) tanlashda qaysi mezon eng muhim hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Hayotga yaqin va bir nechta huquqiy yechimga imkon beruvchi vaziyat",
+      "B": "Bitta tayyor javobga ega bo'lgan juda sodda vaziyat",
+      "C": "Darslikdagi moddalar matnini aynan takrorlaydigan vaziyat",
+      "D": "O'quvchilar uchun mutlaqo notanish va xayoliy vaziyat"
+    },
+    "answer": "A",
+    "explanation": "Real, ko'p yechimli keys tanqidiy fikrlashni rivojlantiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-m12-2-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Huquqiy keysni tahlil qilishda harakatlar ketma-ketligi qaysi qatorda to'g'ri berilgan?",
+    "image": null,
+    "options": {
+      "A": "Xulosa chiqarish – faktlarni aniqlash – normani topish – qo'llash",
+      "B": "Normani yodlash – xulosa chiqarish – faktlarni aniqlash – qo'llash",
+      "C": "Faktlarni aniqlash – tegishli normani topish – qo'llash – xulosa chiqarish",
+      "D": "Qo'llash – xulosa chiqarish – faktlarni aniqlash – normani topish"
+    },
+    "answer": "C",
+    "explanation": "Huquqiy tahlil faktlardan boshlanib, xulosa bilan yakunlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-m12-3-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Sokratik muloqot yordamida huquqiy tushunchani o'rganishda o'qituvchi qanday ish tutadi?",
+    "image": null,
+    "options": {
+      "A": "Tayyor ta'rifni aytib, uni yodlashni talab qiladi",
+      "B": "Munozaradagi noto'g'ri fikrlarni darhol rad etib, to'g'risini aytadi",
+      "C": "Savollar berib, o'quvchini ziddiyatni ko'rishga va xulosaga o'zi yetaklaydi",
+      "D": "Mavzuga oid savollarni yozma test shaklida berib chiqadi"
+    },
+    "answer": "C",
+    "explanation": "Savol-javob o'quvchining mustaqil huquqiy fikrini shakllantiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-m12-4-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "«Kvest» metodi huquqiy ta'limda qanday imkoniyat yaratadi?",
+    "image": null,
+    "options": {
+      "A": "O'quvchilar faqat darslik matnidan javob topishga o'rgatiladi",
+      "B": "Barcha vazifalar yakka tartibda va jim holatda bajariladi",
+      "C": "O'quvchilar bosqichli vazifalarni hamkorlikda bajarib, huquqiy bilimni amalda qo'llaydi",
+      "D": "Natija o'qituvchi tomonidan oldindan e'lon qilingan javoblar bilan solishtiriladi"
+    },
+    "answer": "C",
+    "explanation": "Kvest vazifalari hamkorlik va faol ishtirokni talab qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-m12-5-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Fuqarolik faolligini rivojlantirishda muammoli vaziyatdan foydalanishning eng samarali yo'li qaysi?",
+    "image": null,
+    "options": {
+      "A": "O'quvchilar tayyor namunadagi murojaatni ko'chirib yozib topshirishi",
+      "B": "O'qituvchi muammoni tanlab, uning yechimini ham o'zi belgilab berishi",
+      "C": "O'quvchilar muammo haqida faqat axborot tinglab, fikr bildirmasligi",
+      "D": "O'quvchilar tanlagan jamoat muammosi bo'yicha loyiha va takliflar tayyorlashi"
+    },
+    "answer": "D",
+    "explanation": "Real muammo ustida ishlash mas'uliyat va faollikni oshiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-1-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston Respublikasi Jinoyat kodeksiga ko'ra jinoiy javobgarlik umumiy qaysi yoshdan boshlanadi?",
+    "image": null,
+    "options": {
+      "A": "16 yoshdan",
+      "B": "14 yoshdan",
+      "C": "18 yoshdan",
+      "D": "15 yoshdan"
+    },
+    "answer": "A",
+    "explanation": "Ayrim og'ir jinoyatlar uchun 14 yoshdan javobgarlik belgilangan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-2-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "14 yoshdan 18 yoshgacha bo'lgan shaxsning bitim tuzish layoqati qanday?",
+    "image": null,
+    "options": {
+      "A": "Barcha bitimlarni hech qanday ruxsatsiz, o'z xohishiga ko'ra mustaqil tuza oladi",
+      "B": "Hech qanday bitim tuza olmaydi, faqat vakili nomidan ish yuritiladi",
+      "C": "Bitimlarni vakillar roziligi bilan, mayda maishiy bitimlarni mustaqil tuzadi",
+      "D": "Ko'chmas mulk bitimlarini mustaqil tuza oladi, boshqalarini tuza olmaydi"
+    },
+    "answer": "C",
+    "explanation": "14–18 yoshda muomala layoqati qisman bo'ladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-3-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Huquqiy normaning an'anaviy uch qismli tuzilishi qaysi javobda to'g'ri ko'rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Sabab, oqibat, javobgarlik",
+      "B": "Maqsad, vosita, natija",
+      "C": "Subyekt, obyekt, mazmun",
+      "D": "Gipoteza, dispozitsiya, sanksiya"
+    },
+    "answer": "D",
+    "explanation": "Gipoteza — shart, dispozitsiya — qoida, sanksiya — oqibat.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-4-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Huquqbuzarlik tarkibining elementlari qaysilar?",
+    "image": null,
+    "options": {
+      "A": "Gipoteza, dispozitsiya, sanksiya va mazmun",
+      "B": "Sabab, vaqt, joy, usul va oqibat",
+      "C": "Obyekt, obyektiv tomon, subyekt, subyektiv tomon",
+      "D": "Qasd, ehtiyotsizlik, tasodif va zarurat holati"
+    },
+    "answer": "C",
+    "explanation": "Tarkib elementlari to'liq bo'lsa, huquqbuzarlik mavjud hisoblanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-5-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mulkdorning mulk huquqi tarkibiga qaysi vakolatlar kiradi?",
+    "image": null,
+    "options": {
+      "A": "Sotib olish, ijaraga berish va garovga qo'yish",
+      "B": "Soliq to'lash, ro'yxatdan o'tkazish va sug'urtalash",
+      "C": "Meros qoldirish, ayirboshlash va hadya qilish",
+      "D": "Egalik qilish, foydalanish va tasarruf etish"
+    },
+    "answer": "D",
+    "explanation": "Bu uch vakolat mulk huquqining mazmunini tashkil etadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-6-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hujum qilgan shaxsga qarshi zaruriy mudofaa chegarasidan chiqmasdan javob harakatlari qilinsa, bu qanday baholanadi?",
+    "image": null,
+    "options": {
+      "A": "Yengillashtiruvchi holat bo'lib, javobgarlik saqlanadi",
+      "B": "Jinoyat hisoblanmaydi, javobgarlikni istisno etadi",
+      "C": "Ma'muriy javobgarlikka olib keladi",
+      "D": "Fuqarolik javobgarligini keltirib chiqaradi"
+    },
+    "answer": "B",
+    "explanation": "Zaruriy mudofaa harakatning huquqiy ekanini bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-7-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Shaxs o'z harakati oqibatini oldindan ko'rmagan, lekin ko'ra bilishi va ko'rishi lozim edi. Bu aybning qaysi shakli?",
+    "image": null,
+    "options": {
+      "A": "To'g'ri qasd",
+      "B": "Egri qasd",
+      "C": "Tasodif (aybsiz zarar yetkazish)",
+      "D": "Ehtiyotsizlik (beparvolik)"
+    },
+    "answer": "D",
+    "explanation": "Oqibatni ko'ra bilishi lozim bo'lganda — beparvolik.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-8-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yangi tahrirdagi Konstitutsiyaga ko'ra O'zbekiston Respublikasi Prezidenti necha yil muddatga saylanadi?",
+    "image": null,
+    "options": {
+      "A": "5 yil",
+      "B": "7 yil",
+      "C": "6 yil",
+      "D": "10 yil"
+    },
+    "answer": "B",
+    "explanation": "2023-yil 30-aprelda qabul qilingan Konstitutsiyada 7 yil belgilangan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-9-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Oliy Majlis Qonunchilik palatasi nechta deputatdan iborat?",
+    "image": null,
+    "options": {
+      "A": "150 ta",
+      "B": "120 ta",
+      "C": "100 ta",
+      "D": "75 ta"
+    },
+    "answer": "A",
+    "explanation": "Qonunchilik palatasi 150 deputatdan tashkil topadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-10-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Senat a'zolari tarkibi qanday shakllanadi?",
+    "image": null,
+    "options": {
+      "A": "84 nafari hududlardan saylanadi, 16 nafari Prezident tomonidan tayinlanadi",
+      "B": "70 nafari hududlardan, 30 nafari Prezident tomonidan tayinlanadi",
+      "C": "Barcha 100 nafari hududlardan saylanadi",
+      "D": "50 nafari hududlardan, 50 nafari Prezident tomonidan tayinlanadi"
+    },
+    "answer": "A",
+    "explanation": "Senat 100 a'zodan iborat: 84 + 16.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-11-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Inson huquqlari umumjahon deklaratsiyasi qaysi sanada qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "1945-yil 24-oktabr",
+      "B": "1966-yil 16-dekabr",
+      "C": "1948-yil 10-dekabr",
+      "D": "1989-yil 20-noyabr"
+    },
+    "answer": "C",
+    "explanation": "BMT Bosh Assambleyasi uni 1948-yil 10-dekabrda qabul qilgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-12-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bola huquqlari to'g'risidagi BMT Konvensiyasi qaysi yilda qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "1948-yil",
+      "B": "1966-yil",
+      "C": "1989-yil",
+      "D": "1992-yil"
+    },
+    "answer": "C",
+    "explanation": "Konvensiya 1989-yil 20-noyabrda qabul qilingan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-13-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekistonda Konstitutsiyaning yangi tahriri umumxalq referendumida qaysi sanada qabul qilindi?",
+    "image": null,
+    "options": {
+      "A": "2021-yil 24-oktabr",
+      "B": "2016-yil 4-dekabr",
+      "C": "2023-yil 30-aprel",
+      "D": "1992-yil 8-dekabr"
+    },
+    "answer": "C",
+    "explanation": "Referendum 2023-yil 30-aprelda o'tkazildi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-14-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fuqarolik huquqida umumiy da'vo muddati qancha?",
+    "image": null,
+    "options": {
+      "A": "1 yil",
+      "B": "5 yil",
+      "C": "10 yil",
+      "D": "3 yil"
+    },
+    "answer": "D",
+    "explanation": "Fuqarolik kodeksiga ko'ra umumiy da'vo muddati uch yil.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-15-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "14 yoshga to'lmagan bolalar uchun qonunda qanday himoya instituti belgilangan?",
+    "image": null,
+    "options": {
+      "A": "Vasiylik",
+      "B": "Homiylik",
+      "C": "Emansipatsiya",
+      "D": "Reabilitatsiya"
+    },
+    "answer": "A",
+    "explanation": "14 yoshgacha vasiylik, 14–18 yoshda homiylik o'rnatiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-16-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "16 yoshga to'lgan, mehnat shartnomasi bilan ishlayotgan voyaga yetmagan shaxsning to'liq muomala layoqatli deb e'lon qilinishi nima deb ataladi?",
+    "image": null,
+    "options": {
+      "A": "Emansipatsiya",
+      "B": "Reabilitatsiya",
+      "C": "Amnistiya",
+      "D": "Deportatsiya"
+    },
+    "answer": "A",
+    "explanation": "Emansipatsiya sud yoki vasiylik organi qarori bilan amalga oshiriladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-17-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mehnat kodeksiga ko'ra ishga qabul qilishning umumiy yoshi nechada?",
+    "image": null,
+    "options": {
+      "A": "14 yosh",
+      "B": "16 yosh",
+      "C": "15 yosh",
+      "D": "18 yosh"
+    },
+    "answer": "B",
+    "explanation": "Ayrim hollarda 15 yoshdan ota-ona roziligi bilan ruxsat etiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-18-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekistonda nikoh yoshi nechadan belgilangan?",
+    "image": null,
+    "options": {
+      "A": "16 yosh",
+      "B": "17 yosh",
+      "C": "21 yosh",
+      "D": "18 yosh"
+    },
+    "answer": "D",
+    "explanation": "Erkaklar va ayollar uchun nikoh yoshi 18.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-19-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qonun bo'yicha merosxo'rlarning birinchi navbatiga kimlar kiradi?",
+    "image": null,
+    "options": {
+      "A": "Farzandlar, ota-ona va er (xotin)",
+      "B": "Aka-ukalar va opa-singillar",
+      "C": "Bobo va buvilar",
+      "D": "Amakilar va xolalar"
+    },
+    "answer": "A",
+    "explanation": "Birinchi navbat — eng yaqin qarindoshlar.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-20-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hokimiyatlar bo'linishi tamoyiliga ko'ra sud hokimiyatining vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Qonunlarni qabul qilish va ularga o'zgartirish kiritish",
+      "B": "Adolat sudlovini mustaqil ravishda amalga oshirish",
+      "C": "Davlat byudjetini ijro etish va tartibni ta'minlash",
+      "D": "Vazirliklar va idoralar faoliyatini boshqarish"
+    },
+    "answer": "B",
+    "explanation": "Sud hokimiyati mustaqil ishlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-21-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ma'muriy javobgarlikka tortish umumiy qaysi yoshdan mumkin?",
+    "image": null,
+    "options": {
+      "A": "14 yoshdan",
+      "B": "16 yoshdan",
+      "C": "18 yoshdan",
+      "D": "15 yoshdan"
+    },
+    "answer": "B",
+    "explanation": "Ma'muriy huquqbuzarlik uchun javobgarlik 16 yoshdan boshlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-22-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Normativ-huquqiy hujjatlar yuridik kuchi kamayib borish tartibida qaysi qatorda to'g'ri joylashtirilgan?",
+    "image": null,
+    "options": {
+      "A": "Qonun – Konstitutsiya – Prezident farmoni – Vazirlar Mahkamasi qarori",
+      "B": "Konstitutsiya – Prezident farmoni – qonun – Vazirlar Mahkamasi qarori",
+      "C": "Konstitutsiya – qonun – Vazirlar Mahkamasi qarori – Prezident farmoni",
+      "D": "Konstitutsiya – qonun – Prezident farmoni – Vazirlar Mahkamasi qarori"
+    },
+    "answer": "D",
+    "explanation": "Konstitutsiya eng yuqori yuridik kuchga ega.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-23-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qonunning orqaga qaytish kuchi to'g'risida jinoyat huquqidagi qoida qaysi?",
+    "image": null,
+    "options": {
+      "A": "Javobgarlikni og'irlashtiruvchi qonun orqaga qaytish kuchiga ega",
+      "B": "Javobgarlikni yengillashtiruvchi qonun orqaga qaytish kuchiga ega",
+      "C": "Hech bir qonun hech qachon orqaga qaytish kuchiga ega emas",
+      "D": "Prezident farmonlari barcha jinoyatlarga orqaga qaytadi"
+    },
+    "answer": "B",
+    "explanation": "Yengillashtiruvchi qonun shaxs ahvolini yaxshilaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-24-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jinoyat protsessida aybsizlik prezumpsiyasining mazmuni qaysi javobda to'g'ri ko'rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "Gumon qilinuvchi o'zining aybsizligini isbotlashi shartligini",
+      "B": "Tergovchining xulosasi sud hukmi o'rnini bosishini",
+      "C": "Shubha bo'lgan taqdirda shaxs albatta aybdor hisoblanishini",
+      "D": "Sud hukmi kuchga kirguncha shaxs aybsiz deb hisoblanishini"
+    },
+    "answer": "D",
+    "explanation": "Aybni isbotlash yuki ayblovchi zimmasida.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-25-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Aldash ta'sirida tuzilgan bitim qanday bitim hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "O'zidan o'zi haqiqiy emas (ahamiyatsiz) deb hisoblanadigan bitim",
+      "B": "Hech qachon bekor qilib bo'lmaydigan doimiy haqiqiy bitim",
+      "C": "Sud haqiqiy emas deb topishi mumkin bo'lgan (nizoli) bitim",
+      "D": "Og'zaki shaklda berilgan bo'lsa, bekor bo'ladigan bitim"
+    },
+    "answer": "C",
+    "explanation": "Aldanish bitimni da'vo orqali nizolashga asos bo'ladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-26-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qonunlarning Konstitutsiyaga muvofiqligini tekshirish qaysi organning vakolatiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Oliy sud",
+      "B": "Bosh prokuratura",
+      "C": "Konstitutsiyaviy sud",
+      "D": "Adliya vazirligi"
+    },
+    "answer": "C",
+    "explanation": "Konstitutsiyaviy sud konstitutsiyaviy nazoratni amalga oshiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-27-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Oliy Majlisning Inson huquqlari bo'yicha vakili (Ombudsman) qaysi vazifani bajaradi?",
+    "image": null,
+    "options": {
+      "A": "Davlat byudjetini tasdiqlaydi va uni ijro etadi",
+      "B": "Fuqarolar huquqlariga rioya etilishini kuzatadi",
+      "C": "Sud hukmlarini bekor qiladi va qayta ko'radi",
+      "D": "Vazirliklarga topshiriq berib, ularni boshqaradi"
+    },
+    "answer": "B",
+    "explanation": "Ombudsman shikoyatlarni ko'rib chiqadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-28-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Huquqiy munosabatning asosiy elementlari qaysi javobda to'g'ri keltirilgan?",
+    "image": null,
+    "options": {
+      "A": "Gipoteza, dispozitsiya va sanksiya",
+      "B": "Subyekt, obyekt va mazmun",
+      "C": "Sabab, oqibat va javobgarlik",
+      "D": "Qonun, qaror va buyruq"
+    },
+    "answer": "B",
+    "explanation": "Munosabat ishtirokchilari, ularning nimaga yo'nalgani va huquq-burchlaridan iborat.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-29-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagilardan qaysi biri jinoiy jazo turi emas?",
+    "image": null,
+    "options": {
+      "A": "Jarima",
+      "B": "Ogohlantirish",
+      "C": "Axloq tuzatish ishlari",
+      "D": "Ozodlikdan mahrum qilish"
+    },
+    "answer": "B",
+    "explanation": "Ogohlantirish ma'muriy javobgarlik choralaridan biri.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-30-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Shartnoma erkinligi tamoyiliga ko'ra taraflar nima qilishga haqli?",
+    "image": null,
+    "options": {
+      "A": "Shartnomani faqat davlat organi ruxsati bilan tuzish",
+      "B": "Shartnoma shartlarini bir tomonlama istagan vaqtda o'zgartirish",
+      "C": "Qonunga zid shartlarni ham majburiy deb belgilash",
+      "D": "Shartnoma tuzish, shartlarini qonun doirasida belgilash"
+    },
+    "answer": "D",
+    "explanation": "Erkinlik qonun chegarasida amalga oshiriladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-31-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mehnat kodeksiga ko'ra ish vaqtining normal davomiyligi haftasiga nechi soatdan oshmasligi kerak?",
+    "image": null,
+    "options": {
+      "A": "36 soat",
+      "B": "40 soat",
+      "C": "42 soat",
+      "D": "48 soat"
+    },
+    "answer": "B",
+    "explanation": "Normal ish vaqti haftasiga 40 soat.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-32-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jinoyat subyektining majburiy belgilari qaysilar?",
+    "image": null,
+    "options": {
+      "A": "Aqli raso, jinoiy javobgarlik yoshiga to'lgan jismoniy shaxs bo'lishi",
+      "B": "Voyaga yetgan va jinoyat sodir etgan har qanday shaxs bo'lishi",
+      "C": "Qonunni bilgan va avval jazolangan shaxs bo'lishi",
+      "D": "Davlat organi yoki mansabdor shaxs bo'lishi"
+    },
+    "answer": "A",
+    "explanation": "Subyekt — aqli raso va belgilangan yoshga yetgan shaxs.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-33-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gumon qilinuvchi advokat yordamidan foydalanish huquqiga qachondan ega bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Ushlangan paytdan boshlab",
+      "B": "Ayblov xulosasi tuzilgandan keyin",
+      "C": "Sud majlisi boshlanganida",
+      "D": "Hukm e'lon qilinganda"
+    },
+    "answer": "A",
+    "explanation": "Himoya huquqi ushlash paytidan boshlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-34-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fuqarolik huquqiy javobgarlikning asosiy vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Aybdor shaxsni ozodlikdan mahrum qilish yo'li",
+      "B": "Aybdorni ma'muriy hibsga olish",
+      "C": "Mansabdor shaxsni ishdan bo'shatish",
+      "D": "Zararni qoplash va buzilgan huquqni tiklash"
+    },
+    "answer": "D",
+    "explanation": "Fuqarolik javobgarligi mulkiy xususiyatga ega.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-huq-d12-35-s12",
+    "subject": "Huquq",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tug'ilganlik haqidagi guvohnoma qaysi organ tomonidan beriladi?",
+    "image": null,
+    "options": {
+      "A": "FHDYo organi",
+      "B": "Hokimlik moliya bo'limi",
+      "C": "Prokuratura",
+      "D": "Fuqarolik sudi"
+    },
+    "answer": "A",
+    "explanation": "Tug'ilish FHDYo organlarida davlat ro'yxatidan o'tkaziladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-m12-1-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Informatika fanini o'qitishda universal dizayn (UDL) tamoyillari asosida inklyuziv ta'limni tashkil etish",
+    "question": "UDL ning «faoliyat va ifodalashning ko'p variantliligi» tamoyili informatika darsida qaysi amaliyotda namoyon bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "O'quvchi algoritmni blok-sxema, psevdokod yoki dastur shaklida taqdim eta olishida",
+      "B": "Barcha o'quvchidan algoritmni faqat bitta dasturlash tilida yozishni talab qilishda",
+      "C": "Bilimni faqat yozma test orqali va bir xil vaqt chegarasida baholashda",
+      "D": "Topshiriqni faqat tez bajaruvchi o'quvchilarga ixtiyoriy qoldirishda"
+    },
+    "answer": "A",
+    "explanation": "Ifodalash variantlari o'quvchiga bilimini o'ziga qulay yo'l bilan namoyish etishga imkon beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-m12-2-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Informatika fanini o'qitishda universal dizayn (UDL) tamoyillari asosida inklyuziv ta'limni tashkil etish",
+    "question": "Dasturlash tushunchasini UDL tamoyiliga mos taqdim etishda qaysi yondashuv to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Tushunchani faqat og'zaki tushuntirib, yozma va vizual namunalardan voz kechish",
+      "B": "Tushunchani faqat murakkab ixtisoslashgan dasturlash tilidagi kod orqali berish",
+      "C": "Bir tushunchani matn, sxema va vizual bloklar (masalan, Scratch) orqali parallel berish",
+      "D": "Tushunchani darslik matnini ovoz chiqarib o'qish bilan cheklash"
+    },
+    "answer": "C",
+    "explanation": "Mazmunni taqdim etishning ko'p variantliligi turli ehtiyojli o'quvchilarga imkon beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-m12-3-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Informatika fanini o'qitishda universal dizayn (UDL) tamoyillari asosida inklyuziv ta'limni tashkil etish",
+    "question": "Ko'rish imkoniyati cheklangan o'quvchi uchun raqamli kontentni ochiq (accessible) qilishda birinchi navbatda nima zarur?",
+    "image": null,
+    "options": {
+      "A": "Sahifaga ko'proq rasm joylab, matn hajmini keskin qisqartirib yuborish",
+      "B": "Shriftni mayda qilib, bir sahifaga ko'proq ma'lumot sig'dirib chiqish",
+      "C": "Rasm va diagrammalarga muqobil matn berish, ekran o'qish dasturiga mos tuzilma",
+      "D": "Videoni tezlashtirib, davomiyligini qisqartirib taqdim etish"
+    },
+    "answer": "C",
+    "explanation": "Ekran o'qish dasturlari rasmni «ko'ra olmaydi», shuning uchun muqobil matn zarur.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-m12-4-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Informatika fanini o'qitishda universal dizayn (UDL) tamoyillari asosida inklyuziv ta'limni tashkil etish",
+    "question": "UDL nazariyasiga ko'ra, inklyuziv sinfda o'quvchi duch keladigan «to'siq» qanday talqin qilinadi?",
+    "image": null,
+    "options": {
+      "A": "To'siq o'quvchining shaxsiy kamchiligi va qobiliyati sifatida qaraladi",
+      "B": "To'siq faqat texnik jihozlar yetishmasligidan iborat deb qaraladi",
+      "C": "To'siq faqat tibbiy tashxis asosida aniqlanadigan holat deb hisoblanadi",
+      "D": "To'siq o'quvchida emas, qat'iy tuzilgan o'quv muhitida deb qaraladi"
+    },
+    "answer": "D",
+    "explanation": "UDL muammoni muhit dizaynidan qidiradi va uni o'zgartirishni taklif etadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-m12-5-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Informatika fanini o'qitishda universal dizayn (UDL) tamoyillari asosida inklyuziv ta'limni tashkil etish",
+    "question": "Dasturlash ko'nikmasini muqobil usulda baholashning UDL ga mos misoli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Barcha o'quvchilar bir xil yozma test topshiradi, vaqt va shakl birdek bo'ladi",
+      "B": "O'quvchi yechimini dastur, og'zaki izoh yoki portfolio bilan ko'rsatadi, mezon bir xil",
+      "C": "Ayrim o'quvchilar uchun baholash mezoni pasaytirib, soddalashtirib qo'yiladi",
+      "D": "Alohida ehtiyojli o'quvchilar baholashdan butunlay ozod qilinadi"
+    },
+    "answer": "B",
+    "explanation": "Ifoda shakli o'zgaradi, o'quv maqsadi va mezon esa saqlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-1-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python: print(len(set(\"abracadabra\"))) natijasi qanday?",
+    "image": null,
+    "options": {
+      "A": "11",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "answer": "C",
+    "explanation": "Takrorlanmaydigan harflar: a, b, r, c, d — beshta.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-2-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python: x = [1, 2, 3]; y = x; y.append(4); print(len(x)) natijasi nima?",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "7",
+      "C": "4",
+      "D": "Xatolik yuz beradi"
+    },
+    "answer": "C",
+    "explanation": "y va x bitta ro'yxatga ishora qiladi, shuning uchun ro'yxat o'zgaradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-3-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python: print(10 // 3, 10 % 3, -10 // 3) natijasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "3 1 -4",
+      "B": "3 1 -3",
+      "C": "3 1 4",
+      "D": "3.33 1 -3"
+    },
+    "answer": "A",
+    "explanation": "// manfiy cheksizlik tomon yaxlitlaydi: −10 // 3 = −4.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-4-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "1011011₂ sonining o'nlik sanoq tizimidagi qiymati nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "91",
+      "B": "93",
+      "C": "83",
+      "D": "109"
+    },
+    "answer": "A",
+    "explanation": "64 + 16 + 8 + 2 + 1 = 91.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-5-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "3F₁₆ + 1A₁₆ yig'indisi o'n oltilik sanoq tizimida qanday yoziladi?",
+    "image": null,
+    "options": {
+      "A": "5A₁₆",
+      "B": "59₁₆",
+      "C": "49₁₆",
+      "D": "69₁₆"
+    },
+    "answer": "B",
+    "explanation": "63 + 26 = 89 = 5·16 + 9, ya'ni 59₁₆.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-6-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tartiblangan 1 000 000 elementli massivda ikkilik qidiruv eng ko'pi bilan taxminan nechta qadam talab qiladi?",
+    "image": null,
+    "options": {
+      "A": "1 000 000 ta",
+      "B": "Taxminan 20 ta",
+      "C": "500 000 ta",
+      "D": "1000 ta"
+    },
+    "answer": "B",
+    "explanation": "log₂(10⁶) ≈ 19,9.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-7-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Pufakchali saralashda 10 ta elementli massiv uchun eng yomon holatda nechta taqqoslash bajariladi?",
+    "image": null,
+    "options": {
+      "A": "90",
+      "B": "100",
+      "C": "45",
+      "D": "55"
+    },
+    "answer": "C",
+    "explanation": "n(n − 1)/2 = 10·9/2 = 45.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-8-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jadvalda 10 ta yozuv bor, ularning 3 tasida city maydoni NULL. SELECT COUNT(city) FROM t so'rovi nechani qaytaradi?",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "3",
+      "C": "0",
+      "D": "7"
+    },
+    "answer": "D",
+    "explanation": "COUNT(ustun) NULL qiymatlarni hisoblamaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-9-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "SQL da WHERE va HAVING farqi qaysi javobda to'g'ri ko'rsatilgan?",
+    "image": null,
+    "options": {
+      "A": "WHERE guruhlashdan keyin guruhlarni, HAVING guruhlashdan oldin qatorlarni filtrlaydi",
+      "B": "WHERE guruhlashdan oldin qatorlarni, HAVING guruhlashdan keyin guruhlarni filtrlaydi",
+      "C": "WHERE faqat matnli, HAVING faqat sonli maydonlar bilan ishlaydi",
+      "D": "Ular bir xil ishlaydi, faqat yozilish tartibi farq qiladi"
+    },
+    "answer": "B",
+    "explanation": "Agregat funksiya shartlari guruhlashdan keyin HAVING da tekshiriladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-10-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "192.168.1.0/26 tarmog'ida nechta xostga manzil berish mumkin?",
+    "image": null,
+    "options": {
+      "A": "64",
+      "B": "126",
+      "C": "62",
+      "D": "30"
+    },
+    "answer": "C",
+    "explanation": "/26 da 6 bit xost uchun: 2⁶ − 2 = 62.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-11-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tarmoq niqobi 255.255.255.224 bo'lsa, prefiks uzunligi qancha?",
+    "image": null,
+    "options": {
+      "A": "/26",
+      "B": "/27",
+      "C": "/28",
+      "D": "/25"
+    },
+    "answer": "B",
+    "explanation": "224 = 11100000₂, ya'ni 3 ta bir; 24 + 3 = 27.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-12-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "De Morgan qonuniga ko'ra ¬(A ∨ B) ifodasi qaysi ifodaga teng?",
+    "image": null,
+    "options": {
+      "A": "¬A ∧ ¬B",
+      "B": "¬A ∨ ¬B",
+      "C": "A ∧ B",
+      "D": "¬A ∧ B"
+    },
+    "answer": "A",
+    "explanation": "Dizyunksiya inkori — inkorlar konyunksiyasi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-13-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "800×600 piksel o'lchamli, har pikseli 24 bit bo'lgan siqilmagan rasm hajmi taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "≈ 0,46 MB",
+      "B": "≈ 1,37 MB",
+      "C": "≈ 10,98 MB",
+      "D": "≈ 4,12 MB"
+    },
+    "answer": "B",
+    "explanation": "800·600·3 = 1 440 000 bayt ≈ 1,37 MB.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-14-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Chastotasi 44 100 Hz, 16 bitli, stereo (2 kanal) 10 soniyalik siqilmagan audio hajmi taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "≈ 1,68 MB",
+      "B": "≈ 0,84 MB",
+      "C": "≈ 3,36 MB",
+      "D": "≈ 13,5 MB"
+    },
+    "answer": "A",
+    "explanation": "44100·16·2·10 = 14 112 000 bit = 1 764 000 bayt ≈ 1,68 MB.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-15-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "f(0) = 1, f(n) = 2·f(n − 1) + 1 rekursiv funksiya bo'yicha f(3) nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "7",
+      "B": "8",
+      "C": "16",
+      "D": "15"
+    },
+    "answer": "D",
+    "explanation": "f(1) = 3, f(2) = 7, f(3) = 15.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-16-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python: s = 0; for i in range(1, 10, 3): s += i; print(s) natijasi qanday?",
+    "image": null,
+    "options": {
+      "A": "22",
+      "B": "12",
+      "C": "15",
+      "D": "45"
+    },
+    "answer": "B",
+    "explanation": "i = 1, 4, 7; yig'indi 12.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-17-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python: \"informatika\"[2:8:2] ifodasi qanday qiymat qaytaradi?",
+    "image": null,
+    "options": {
+      "A": "orm",
+      "B": "nomt",
+      "C": "fora",
+      "D": "fra"
+    },
+    "answer": "D",
+    "explanation": "2, 4, 6-indekslar: f, r, a.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-18-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python: d = {'a': 1, 'b': 2}; d['c'] = d.get('c', 0) + 5; print(sum(d.values())) natijasi nima?",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "8",
+      "D": "KeyError"
+    },
+    "answer": "C",
+    "explanation": "d['c'] = 5 qo'shiladi; 1 + 2 + 5 = 8.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-19-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python: [x*x for x in range(10) if x % 3 == 0] ifodasi qanday ro'yxat hosil qiladi?",
+    "image": null,
+    "options": {
+      "A": "[0, 3, 6, 9]",
+      "B": "[9, 36, 81]",
+      "C": "[0, 1, 4, 9]",
+      "D": "[0, 9, 36, 81]"
+    },
+    "answer": "D",
+    "explanation": "x = 0, 3, 6, 9 uchun kvadratlar olinadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-20-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Evklid algoritmi bo'yicha gcd(252, 105) nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "21",
+      "B": "7",
+      "C": "42",
+      "D": "63"
+    },
+    "answer": "A",
+    "explanation": "252 = 2·105 + 42; 105 = 2·42 + 21; 42 = 2·21.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-21-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Stekka ketma-ket 1, 2, 3 joylandi, bitta element olindi, 4 joylandi, so'ng ketma-ket ikki marta element olindi. Olingan elementlar tartibi qanday?",
+    "image": null,
+    "options": {
+      "A": "3, 2, 4",
+      "B": "3, 4, 1",
+      "C": "3, 4, 2",
+      "D": "1, 4, 2"
+    },
+    "answer": "C",
+    "explanation": "Avval 3, so'ng 4, undan keyin 2 olinadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-22-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Navbatga 5, 7, 9 qo'yildi, bir element olindi, 11 qo'yildi, yana bir element olindi. Navbat boshidagi element qaysi?",
+    "image": null,
+    "options": {
+      "A": "5",
+      "B": "7",
+      "C": "11",
+      "D": "9"
+    },
+    "answer": "D",
+    "explanation": "FIFO: 5 va 7 chiqadi; qolgan 9, 11; boshida 9 turadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-23-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "To'liq graf K₇ da nechta qirra bor?",
+    "image": null,
+    "options": {
+      "A": "21",
+      "B": "42",
+      "C": "49",
+      "D": "28"
+    },
+    "answer": "A",
+    "explanation": "7·6/2 = 21.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-24-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Excel da C3 katakdagi =$A1+B$2 formula E5 katakka nusxalansa, qanday ko'rinishga keladi?",
+    "image": null,
+    "options": {
+      "A": "=$A1+B$2",
+      "B": "=$C3+D$2",
+      "C": "=$A3+D$2",
+      "D": "=$A3+D$4"
+    },
+    "answer": "C",
+    "explanation": "Ustun $A mutlaq, qator nisbiy (+2); B$2 da ustun nisbiy (+2), qator mutlaq.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-25-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "CSS da quyidagilardan qaysi selektor eng yuqori ustuvorlikka ega?",
+    "image": null,
+    "options": {
+      "A": "ul li a.link",
+      "B": "div.box p span",
+      "C": "#menu a",
+      "D": "a.link:hover"
+    },
+    "answer": "C",
+    "explanation": "ID selektor qatnashgan selektor sinf va element selektorlaridan ustun.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-26-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sezar shifrida (3 o'rin o'ngga siljitish) «INFO» so'zi qanday shifrlanadi?",
+    "image": null,
+    "options": {
+      "A": "LPIR",
+      "B": "LQIR",
+      "C": "LQHR",
+      "D": "MRJS"
+    },
+    "answer": "B",
+    "explanation": "I→L, N→Q, F→I, O→R.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-27-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "40 ta teng ehtimolli belgidan iborat alifboda bitta belgini kodlash uchun kamida nechta bit kerak?",
+    "image": null,
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8"
+    },
+    "answer": "B",
+    "explanation": "2⁵ = 32 < 40 ≤ 64 = 2⁶.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-28-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python: class A: def f(self): return 'A'; class B(A): def f(self): return super().f() + 'B'. print(B().f()) natijasi?",
+    "image": null,
+    "options": {
+      "A": "BA",
+      "B": "A",
+      "C": "B",
+      "D": "AB"
+    },
+    "answer": "D",
+    "explanation": "super().f() 'A' qaytaradi, unga 'B' qo'shiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-29-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fibonachchi ketma-ketligida F₁ = F₂ = 1 bo'lsa, rekursiv funksiya bo'yicha F₆ nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "13",
+      "B": "5",
+      "C": "6",
+      "D": "8"
+    },
+    "answer": "D",
+    "explanation": "1, 1, 2, 3, 5, 8.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-30-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python: print(bool(\"False\"), bool(0), bool([])) qanday natija beradi?",
+    "image": null,
+    "options": {
+      "A": "True False False",
+      "B": "False False False",
+      "C": "True True False",
+      "D": "True False True"
+    },
+    "answer": "A",
+    "explanation": "Bo'sh bo'lmagan satr True; 0 va bo'sh ro'yxat False.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-31-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mantiqiy algebraning yutilish qonuniga ko'ra A ∧ (A ∨ B) ifodasi nimaga teng?",
+    "image": null,
+    "options": {
+      "A": "A ∨ B",
+      "B": "A ∧ B",
+      "C": "B",
+      "D": "A"
+    },
+    "answer": "D",
+    "explanation": "A∧A ∨ A∧B = A ∨ A∧B = A.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-32-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Real vaqtli video konferensiya uchun odatda qaysi protokol afzal va nima uchun?",
+    "image": null,
+    "options": {
+      "A": "TCP — barcha paketlar kafolatli yetkazilishi uchun, kechikish ahamiyatsiz",
+      "B": "UDP — kechikish kam, yo'qolgan paketlar qayta so'ralmaydi",
+      "C": "UDP — paketlar tartibini va yetkazilishini kafolatlagani uchun",
+      "D": "TCP — ulanish o'rnatilmasdan ishlagani uchun"
+    },
+    "answer": "B",
+    "explanation": "Real vaqtda kechikishdan ko'ra ozgina yo'qotish yaxshiroq.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-33-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi saralash usulining eng yomon holatdagi vaqt murakkabligi O(n log n) ga teng?",
+    "image": null,
+    "options": {
+      "A": "Birlashtirish (merge) saralash",
+      "B": "Tezkor (quick) saralash",
+      "C": "Pufakchali saralash",
+      "D": "Tanlash orqali saralash"
+    },
+    "answer": "A",
+    "explanation": "Quick, bubble va selection eng yomon holatda O(n²); merge doim O(n log n).",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-34-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Python: try: int(\"a\") / except ValueError: print(1) / finally: print(2) kodi nima chop etadi?",
+    "image": null,
+    "options": {
+      "A": "Avval 2, so'ng 1",
+      "B": "Xatolik bilan to'xtaydi, hech narsa chop etmaydi",
+      "C": "1 chop etiladi, finally esa bajarilmaydi",
+      "D": "Avval 1, so'ng 2"
+    },
+    "answer": "D",
+    "explanation": "except bloki ishlaydi, finally har doim bajariladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-inf-d12-35-s12",
+    "subject": "Informatika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "for i in range(n): for j in range(i): ... ko'rinishidagi ichma-ich sikllarning vaqt murakkabligi qanday?",
+    "image": null,
+    "options": {
+      "A": "O(n²)",
+      "B": "O(n)",
+      "C": "O(n log n)",
+      "D": "O(2ⁿ)"
+    },
+    "answer": "A",
+    "explanation": "Takrorlar soni n(n − 1)/2.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-m12-1-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Iqtisodiy mavzudagi loyiha ko'rgazmasida tadqiqot sifatini eng yaxshi ko'rsatadigan element qaysi?",
+    "image": null,
+    "options": {
+      "A": "Stenddagi bezaklarning ko'pligi",
+      "B": "Dalillarga tayangan ma'lumot va tahlil",
+      "C": "Taqdimotchining ovoz balandligi",
+      "D": "Loyiha sarlavhasining uzunligi"
+    },
+    "answer": "B",
+    "explanation": "Tahlil dalillarga tayanganda loyiha ishonchli bo'ladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-m12-2-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Ko'rgazmada baholash rubrikasining asosiy afzalligi nima?",
+    "image": null,
+    "options": {
+      "A": "Baholashni shaffof va bir xil qiladi",
+      "B": "Baholash vaqtini ancha uzaytiradi",
+      "C": "Ishtirokchilar sonini cheklab beradi",
+      "D": "Hakamlar fikrini butunlay chetlab o'tadi"
+    },
+    "answer": "A",
+    "explanation": "Rubrika mezonlarni oldindan aniq belgilaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-m12-3-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Iqtisodiy loyihada gipoteza nima?",
+    "image": null,
+    "options": {
+      "A": "Tadqiqot yakunidagi isbotlangan xulosa",
+      "B": "Tekshiriladigan taxminiy tasdiq",
+      "C": "Yig'ilgan ma'lumotlar jadvali",
+      "D": "Loyihaning reklama matni"
+    },
+    "answer": "B",
+    "explanation": "Gipoteza tadqiqotda tekshirib ko'riladigan taxmindir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-m12-4-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "So'rovnomaga asoslangan loyihada tanlanma qanday bo'lishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Umumiy guruhni yetarli ifodalaydigan",
+      "B": "Yaqin do'stlardan iborat bo'lgan",
+      "C": "Bitta sinfning bir necha o'quvchisidan iborat",
+      "D": "Eng faol o'quvchilardan tuzilgan"
+    },
+    "answer": "A",
+    "explanation": "Tanlanma umumiy guruhni ifodalasa, xulosa ishonchli bo'ladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-m12-5-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Ko'rgazma yakunidagi refleksiya nimaga xizmat qiladi?",
+    "image": null,
+    "options": {
+      "A": "Natijalarni ommadan yashirishga",
+      "B": "Ishtirokchilarni jazolashga",
+      "C": "Baholashni qayta ko'rib chiqmaslikka",
+      "D": "Keyingi loyihalarni takomillashtirishga"
+    },
+    "answer": "D",
+    "explanation": "Refleksiya xulosa va yaxshilash yo'nalishini aniqlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-1-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Oylik daromad 800 000 so'm, xarajat 650 000 so'm. Jamg'arma qancha bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "1 450 000 so'm",
+      "B": "50 000 so'm",
+      "C": "250 000 so'm",
+      "D": "150 000 so'm"
+    },
+    "answer": "D",
+    "explanation": "800 000 − 650 000 = 150 000.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-2-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yillik 10% oddiy foiz bilan 1 000 000 so'm omonatga bir yilda qancha foiz qo'shiladi?",
+    "image": null,
+    "options": {
+      "A": "100 000 so'm",
+      "B": "10 000 so'm",
+      "C": "1 100 000 so'm",
+      "D": "1 000 000 so'm"
+    },
+    "answer": "A",
+    "explanation": "1 000 000 × 10% = 100 000.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-3-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ish haqi 2 000 000 so'm, soliq 12% bo'lsa, soliq miqdori qancha?",
+    "image": null,
+    "options": {
+      "A": "240 000 so'm",
+      "B": "120 000 so'm",
+      "C": "24 000 so'm",
+      "D": "2 400 000 so'm"
+    },
+    "answer": "A",
+    "explanation": "2 000 000 × 12% = 240 000.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-4-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "2 000 000 so'm 2 yilga yiliga 10% murakkab foiz bilan qo'yilsa, oxirida qancha bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "2 400 000 so'm",
+      "B": "2 420 000 so'm",
+      "C": "2 200 000 so'm",
+      "D": "2 040 000 so'm"
+    },
+    "answer": "B",
+    "explanation": "2 000 000 × 1,1² = 2 420 000.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-5-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Narx 20% ga oshganda talab 10% ga kamaygan. Talabning narxga elastikligi taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "2",
+      "B": "10",
+      "C": "0,5",
+      "D": "0,1"
+    },
+    "answer": "C",
+    "explanation": "Elastiklik = 10 / 20 = 0,5.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-6-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Narxlar yil boshida 100 birlik, yil oxirida 108 birlik bo'lsa, inflyatsiya darajasi qancha?",
+    "image": null,
+    "options": {
+      "A": "108%",
+      "B": "18%",
+      "C": "8%",
+      "D": "0,8%"
+    },
+    "answer": "C",
+    "explanation": "(108 − 100) / 100 × 100 = 8%.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-7-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tovar 50 000 so'mga olinib, 60 000 so'mga sotildi. Qo'shimcha xarajat 4 000 so'm bo'lsa, sof foyda qancha?",
+    "image": null,
+    "options": {
+      "A": "6 000 so'm",
+      "B": "10 000 so'm",
+      "C": "4 000 so'm",
+      "D": "14 000 so'm"
+    },
+    "answer": "A",
+    "explanation": "60 000 − 50 000 − 4 000 = 6 000.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-8-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Oila byudjetida daromad 3 mln, majburiy xarajat 2,1 mln. Xarajatning daromadga nisbati necha foiz?",
+    "image": null,
+    "options": {
+      "A": "30%",
+      "B": "70%",
+      "C": "21%",
+      "D": "90%"
+    },
+    "answer": "B",
+    "explanation": "2,1 / 3 × 100 = 70%.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-9-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi soliq bilvosita (egri) soliq hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Jismoniy shaxslar daromad solig'i",
+      "B": "Mol-mulk solig'i",
+      "C": "Qo'shilgan qiymat solig'i",
+      "D": "Yer solig'i"
+    },
+    "answer": "C",
+    "explanation": "QQS narx tarkibida to'lanadigan bilvosita soliqdir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-10-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bank 12% yillik stavkada 5 mln so'm kredit berdi. Yillik foiz to'lovi qancha?",
+    "image": null,
+    "options": {
+      "A": "600 000 so'm",
+      "B": "60 000 so'm",
+      "C": "6 000 000 so'm",
+      "D": "1 200 000 so'm"
+    },
+    "answer": "A",
+    "explanation": "5 000 000 × 12% = 600 000.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-11-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Bozorda narx muvozanat narxidan past bo'lsa, qanday holat yuzaga keladi?",
+    "image": null,
+    "options": {
+      "A": "Ortiqcha taklif",
+      "B": "Tanqislik yuzaga keladi",
+      "C": "Muvozanat",
+      "D": "Narxning nolga tushishi"
+    },
+    "answer": "B",
+    "explanation": "Past narxda talab taklifdan oshadi — tanqislik.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-12-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mutlaq ustunlik nazariyasiga ko'ra davlat qaysi tovarni ishlab chiqarishga ixtisoslashadi?",
+    "image": null,
+    "options": {
+      "A": "Narxi eng yuqori bo'lgan tovarni",
+      "B": "Barcha tovarlarni bir xilda",
+      "C": "Ishlab chiqarishni to'xtatadigan tovarni",
+      "D": "Kam xarajat bilan ishlab chiqaradigan tovarni"
+    },
+    "answer": "D",
+    "explanation": "Ixtisoslashuv samaradorlikni oshiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-13-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi holatda oila byudjeti taqchil hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Daromad xarajatdan oshganda",
+      "B": "Daromad va xarajat tenglashganda",
+      "C": "Jamg'arma yo'qligida",
+      "D": "Xarajat daromaddan oshganda"
+    },
+    "answer": "D",
+    "explanation": "Taqchillik xarajat daromaddan ko'p bo'lganda yuzaga keladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-14-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kredit olishdan oldin eng muhim hisobga olinadigan omil qaysi?",
+    "image": null,
+    "options": {
+      "A": "Bank binosining rangi",
+      "B": "Foiz va to'lov imkoniyati",
+      "C": "Bankdagi xodimlar soni",
+      "D": "Bank nomining uzunligi"
+    },
+    "answer": "B",
+    "explanation": "Foiz va to'lov qobiliyati qarz yukini belgilaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-15-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi biri iqtisodiy resurslar qatoriga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Ob-havo",
+      "B": "Mavsum",
+      "C": "Kayfiyat",
+      "D": "Kapital"
+    },
+    "answer": "D",
+    "explanation": "Mehnat, yer, kapital va tadbirkorlik — asosiy resurslar.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-16-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi ko'rsatkich mamlakat iqtisodiy faoliyatini umumiy baholash uchun ishlatiladi?",
+    "image": null,
+    "options": {
+      "A": "Aholi zichligi",
+      "B": "Yo'llar uzunligi",
+      "C": "Yalpi ichki mahsulot",
+      "D": "Maktablar soni"
+    },
+    "answer": "C",
+    "explanation": "YaIM bir yilda yaratilgan tovar va xizmatlar qiymatini ko'rsatadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-17-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Eksport importdan ko'p bo'lsa, savdo balansi qanday bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Ijobiy (profitsit)",
+      "B": "Salbiy (defitsit)",
+      "C": "Nolga teng",
+      "D": "Aniqlab bo'lmaydi"
+    },
+    "answer": "A",
+    "explanation": "Eksport ortiq bo'lsa, savdo balansi ijobiy.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-18-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Raqobat bozorda narx va sifatga qanday ta'sir qiladi?",
+    "image": null,
+    "options": {
+      "A": "Narxni doimo oshiradi",
+      "B": "Sifatni pasaytiradi",
+      "C": "Narx va sifatni yaxshilashga undaydi",
+      "D": "Narx va sifatga ta'sir qilmaydi"
+    },
+    "answer": "C",
+    "explanation": "Raqobat ishlab chiqaruvchini yaxshilanishga majbur qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-19-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Iqtisodiy loyiha natijalarini ko'rgazmali taqdim etishda eng mos vosita qaysi?",
+    "image": null,
+    "options": {
+      "A": "Uzun matnli paragraf",
+      "B": "Og'zaki hikoyaning o'zi",
+      "C": "Mavzuga aloqasiz rasm",
+      "D": "Diagramma va jadvallar"
+    },
+    "answer": "D",
+    "explanation": "Diagramma raqamlarni ko'rgazmali ko'rsatadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-iqt-d12-20-s12",
+    "subject": "Iqtisodiy bilim asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Oila byudjetini rejalashtirishda avval nima aniqlanadi?",
+    "image": null,
+    "options": {
+      "A": "Bayram sovg'alari ro'yxati",
+      "B": "Yozgi dam olish joyi",
+      "C": "Daromad va majburiy sarflar",
+      "D": "Yangi mebel va jihozlar"
+    },
+    "answer": "C",
+    "explanation": "Reja daromad va majburiy xarajatlardan boshlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-m12-1-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Kimyodan loyiha ko'rgazmasida ishtirok etishga qaysi tajriba loyihasi xavfsizlik nuqtai nazaridan mos keladi?",
+    "image": null,
+    "options": {
+      "A": "Tarkibi aniq bo'lmagan moddalar bilan mustaqil bajarilgan tajriba",
+      "B": "Xavfsiz reagentlar bilan, o'qituvchi nazoratida bajarilgan tajriba",
+      "C": "Namoyish paytida portlovchi reaksiya o'tkaziladigan jonli tajriba",
+      "D": "Zaharli bug' ajratuvchi moddalar ishlatiladigan namoyish tajribasi"
+    },
+    "answer": "B",
+    "explanation": "Maktab ko'rgazmasida xavfsiz reagentlar va nazorat asosiy talabdir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-m12-2-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Loyiha baholash mezonlarida «ilmiy yangilik» nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Mavjud ma'lumotlarga yangi nuqtai nazar yoki yangi natija qo'shilishini",
+      "B": "Loyihada ko'p sonli jadval va diagramma qo'llanilgan bo'lishini",
+      "C": "Loyiha mavzusi hech bir darslikda uchramasligini",
+      "D": "Mavzu mashhur olim nomi bilan bog'langan bo'lishini"
+    },
+    "answer": "A",
+    "explanation": "Yangilik — mavjud bilimga yangi natija yoki yondashuv qo'shish.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-m12-3-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Taqdimot paytida ekspert savoliga berilgan javobni baholashda nima muhimroq?",
+    "image": null,
+    "options": {
+      "A": "Javobning oldindan yodlangan matn shaklida bayon etilishi",
+      "B": "Natijani dalillar bilan asoslay olishi va jarayonni tushunishi",
+      "C": "Savolga javob berish tezligi va ovozining baland ohangi",
+      "D": "Savolga javob bermay, boshqa mavzuga o'tib ketishi va davom etishi"
+    },
+    "answer": "B",
+    "explanation": "Asoslay olish loyihani muallif o'zi bajarganini ko'rsatadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-m12-4-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Ko'rgazma stendini tayyorlashda qaysi talab eng muhim?",
+    "image": null,
+    "options": {
+      "A": "Muammo, gipoteza, usul, natija va xulosa ketma-ketligi",
+      "B": "Stendga iloji boricha ko'proq matn joylashtirilishi va to'ldirilishi",
+      "C": "Rangli rasmlar va bezaklardan ko'proq foydalanilishi",
+      "D": "Mualliflar va rahbarlar ro'yxatining birinchi o'rinda turishi"
+    },
+    "answer": "A",
+    "explanation": "Mantiqiy tuzilma ekspertga loyiha mazmunini tez tushunishga yordam beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-m12-5-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Raqamli vositalar ko'rgazma tashkil etishda qaysi vazifani eng samarali bajaradi?",
+    "image": null,
+    "options": {
+      "A": "Ekspertlar fikrisiz, natijani tasodifiy tarzda avtomatik belgilash",
+      "B": "Ishtirokchilar o'rtasidagi bevosita muloqotni bekor qilib yuborish",
+      "C": "Loyihalarni qabul qilish va rubrika bo'yicha baholarni yig'ish",
+      "D": "Loyiha mualliflarining shaxsiy ma'lumotlarini hammaga e'lon qilish"
+    },
+    "answer": "C",
+    "explanation": "Raqamli platforma jarayonni shaffof va tez qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-1-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "0,001 M Ba(OH)₂ eritmasining pH qiymati taxminan qancha? (to'liq dissotsilanadi)",
+    "image": null,
+    "options": {
+      "A": "≈ 11,0",
+      "B": "≈ 11,3",
+      "C": "≈ 2,7",
+      "D": "≈ 12,3"
+    },
+    "answer": "B",
+    "explanation": "[OH⁻] = 0,002 M; pOH ≈ 2,7; pH ≈ 11,3.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-2-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "5,6 g temir xlorid kislota bilan reaksiyaga kirishganda (n.sh.) qancha hajm vodorod ajraladi?",
+    "image": null,
+    "options": {
+      "A": "2,24 L",
+      "B": "4,48 L",
+      "C": "1,12 L",
+      "D": "3,36 L"
+    },
+    "answer": "A",
+    "explanation": "Fe + 2HCl → FeCl₂ + H₂; n(Fe) = 0,1 mol = n(H₂).",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-3-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "50 g CaCO₃ termik parchalanganda n.sh. da qancha hajm CO₂ ajraladi?",
+    "image": null,
+    "options": {
+      "A": "22,4 L",
+      "B": "5,6 L",
+      "C": "2,24 L",
+      "D": "11,2 L"
+    },
+    "answer": "D",
+    "explanation": "n(CaCO₃) = 0,5 mol; V = 0,5·22,4 = 11,2 L.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-4-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "10 % li 400 g eritmani 25 % li qilish uchun necha gramm erigan modda qo'shish kerak?",
+    "image": null,
+    "options": {
+      "A": "60 g",
+      "B": "100 g",
+      "C": "120 g",
+      "D": "80 g"
+    },
+    "answer": "D",
+    "explanation": "40 + x = 0,25(400 + x); 0,75x = 60; x = 80.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-5-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Harorat 30 °C dan 60 °C gacha ko'tarilganda reaksiya tezligi necha marta ortadi? (γ = 2)",
+    "image": null,
+    "options": {
+      "A": "6 marta",
+      "B": "8 marta",
+      "C": "16 marta",
+      "D": "9 marta"
+    },
+    "answer": "B",
+    "explanation": "Tezlik 2^((60−30)/10) = 2³ = 8 marta oshadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-6-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ammiak sintezi (N₂ + 3H₂ ⇌ 2NH₃ + Q) unumini oshirish uchun qaysi shart to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Bosimni oshirish va haroratni pasaytirish",
+      "B": "Bosimni pasaytirish va haroratni oshirish",
+      "C": "Bosim va haroratni birgalikda oshirish",
+      "D": "Bosim va haroratni birgalikda pasaytirish"
+    },
+    "answer": "A",
+    "explanation": "Hajm kamayuvchi ekzotermik reaksiya bosim oshganda va harorat pasayganda o'ngga siljiydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-7-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Na₂S₂O₃ tarkibidagi oltingugurtning o'rtacha oksidlanish darajasi qancha?",
+    "image": null,
+    "options": {
+      "A": "+4",
+      "B": "+2",
+      "C": "+6",
+      "D": "−2"
+    },
+    "answer": "B",
+    "explanation": "2(+1) + 2x + 3(−2) = 0; x = +2.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-8-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "C₆H₁₄ tarkibli to'yingan uglevodorodlarning izomerlari soni nechta?",
+    "image": null,
+    "options": {
+      "A": "5",
+      "B": "4",
+      "C": "6",
+      "D": "3"
+    },
+    "answer": "A",
+    "explanation": "Geksan, 2-metilpentan, 3-metilpentan, 2,2- va 2,3-dimetilbutan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-9-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Etanol 170 °C da konsentrlangan H₂SO₄ ishtirokida qizdirilsa, asosiy mahsulot nima bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Etilen",
+      "B": "Dietil efir",
+      "C": "Sirka aldegid",
+      "D": "Etan"
+    },
+    "answer": "A",
+    "explanation": "Molekula ichi degidratatsiyasi 170 °C da etilen beradi (140 °C da efir).",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-10-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi tuz eritmasi kislotali muhitga ega?",
+    "image": null,
+    "options": {
+      "A": "NH₄Cl",
+      "B": "Na₂CO₃",
+      "C": "KNO₃",
+      "D": "CH₃COONa"
+    },
+    "answer": "A",
+    "explanation": "Kuchsiz asos va kuchli kislota tuzi kation bo'yicha gidrolizlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-11-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "CuSO₄ eritmasi inert elektrodlarda 2 A tok bilan 965 s elektroliz qilinganda katodda necha gramm mis ajraladi? (Cu = 64)",
+    "image": null,
+    "options": {
+      "A": "1,28 g",
+      "B": "0,32 g",
+      "C": "0,64 g",
+      "D": "0,16 g"
+    },
+    "answer": "C",
+    "explanation": "q = 1930 C; n(e⁻) = 0,02 mol; n(Cu) = 0,01 mol.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-12-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "2H₂ + O₂ → 2H₂O + 572 kJ. 8 g vodorod yonganda qancha issiqlik ajraladi?",
+    "image": null,
+    "options": {
+      "A": "572 kJ",
+      "B": "286 kJ",
+      "C": "1144 kJ",
+      "D": "2288 kJ"
+    },
+    "answer": "C",
+    "explanation": "8 g = 4 mol H₂, bu 2·572 = 1144 kJ.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-13-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Normal sharoitda zichligi 1,25 g/L bo'lgan gazning molyar massasi qancha?",
+    "image": null,
+    "options": {
+      "A": "14 g/mol",
+      "B": "28 g/mol",
+      "C": "56 g/mol",
+      "D": "32 g/mol"
+    },
+    "answer": "B",
+    "explanation": "M = ρ·V_m = 1,25·22,4 = 28 g/mol.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-14-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fe³⁺ ionining elektron konfiguratsiyasi qaysi javobda to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "[Ar]3d⁵",
+      "B": "[Ar]3d⁶",
+      "C": "[Ar]3d³4s²",
+      "D": "[Ar]3d⁴4s¹"
+    },
+    "answer": "A",
+    "explanation": "Fe: [Ar]3d⁶4s²; avval 4s, so'ng bitta 3d elektron ketadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-15-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi molekula qutbsiz (dipol momenti nolga teng)?",
+    "image": null,
+    "options": {
+      "A": "H₂O",
+      "B": "NH₃",
+      "C": "CO₂",
+      "D": "SO₂"
+    },
+    "answer": "C",
+    "explanation": "CO₂ chiziqli, bog' dipollari bir-birini yo'qotadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-16-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "4 g NaOH 500 mL eritmada eritilgan. Eritmaning molyar konsentratsiyasi qancha?",
+    "image": null,
+    "options": {
+      "A": "0,2 M",
+      "B": "0,1 M",
+      "C": "0,8 M",
+      "D": "2 M"
+    },
+    "answer": "A",
+    "explanation": "n = 4/40 = 0,1 mol; C = 0,1/0,5 = 0,2 M.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-17-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "20 mL 0,1 M H₂SO₄ ni to'liq neytrallash uchun 0,1 M NaOH eritmasidan necha mL kerak?",
+    "image": null,
+    "options": {
+      "A": "20 mL",
+      "B": "10 mL",
+      "C": "80 mL",
+      "D": "40 mL"
+    },
+    "answer": "D",
+    "explanation": "n(H₂SO₄) = 0,002 mol; NaOH 0,004 mol → 40 mL.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-18-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mis konsentrlangan sulfat kislota bilan qizdirilganda qaysi gaz ajraladi?",
+    "image": null,
+    "options": {
+      "A": "H₂",
+      "B": "SO₃",
+      "C": "SO₂",
+      "D": "H₂S"
+    },
+    "answer": "C",
+    "explanation": "Cu + 2H₂SO₄(k) → CuSO₄ + SO₂ + 2H₂O.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-19-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi metall konsentrlangan nitrat kislotada sovuqda passivlanadi?",
+    "image": null,
+    "options": {
+      "A": "Cu",
+      "B": "Ag",
+      "C": "Al",
+      "D": "Zn"
+    },
+    "answer": "C",
+    "explanation": "Al, Fe, Cr sovuq konsentrlangan HNO₃ da oksid parda hosil qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-20-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "180 g glukozaning spirtli bijg'ishidan hosil bo'ladigan etanol massasi qancha?",
+    "image": null,
+    "options": {
+      "A": "46 g",
+      "B": "90 g",
+      "C": "184 g",
+      "D": "92 g"
+    },
+    "answer": "D",
+    "explanation": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂; 2 mol·46 = 92 g.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-21-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Teflon qaysi monomerning polimerlanishidan olinadi?",
+    "image": null,
+    "options": {
+      "A": "Vinilxlorid",
+      "B": "Stirol",
+      "C": "Tetraftoretilen",
+      "D": "Propilen"
+    },
+    "answer": "C",
+    "explanation": "Teflon — politetraftoretilen (–CF₂–CF₂–)ₙ.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-22-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "n ta aminokislotadan chiziqli polipeptid hosil bo'lganda nechta peptid bog' vujudga keladi?",
+    "image": null,
+    "options": {
+      "A": "n",
+      "B": "n − 1",
+      "C": "n + 1",
+      "D": "2n"
+    },
+    "answer": "B",
+    "explanation": "Har bir qo'shilishda bitta bog' hosil bo'ladi, jami n − 1.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-23-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi juft eritmalar aralashtirilganda cho'kma hosil bo'lmaydi?",
+    "image": null,
+    "options": {
+      "A": "AgNO₃ va NaCl",
+      "B": "NaNO₃ va KCl",
+      "C": "BaCl₂ va Na₂SO₄",
+      "D": "CuSO₄ va NaOH"
+    },
+    "answer": "B",
+    "explanation": "Barcha ionlar bir-biri bilan eruvchan birikma hosil qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-24-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagi gidroksidlardan qaysi biri amfoter xossaga ega?",
+    "image": null,
+    "options": {
+      "A": "Mg(OH)₂",
+      "B": "Ca(OH)₂",
+      "C": "Zn(OH)₂",
+      "D": "NaOH"
+    },
+    "answer": "C",
+    "explanation": "Zn(OH)₂ ham kislota, ham ishqor bilan reaksiyaga kirishadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-25-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "0,1 M sirka kislota eritmasida dissotsilanish darajasi 1 % bo'lsa, eritma pH qiymati nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "D",
+    "explanation": "[H⁺] = 0,1·0,01 = 10⁻³; pH = 3.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-26-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Zn|Zn²⁺ ‖ Cu²⁺|Cu galvanik elementning standart EYuK qancha? (E°(Zn) = −0,76 V, E°(Cu) = +0,34 V)",
+    "image": null,
+    "options": {
+      "A": "0,42 V",
+      "B": "0,34 V",
+      "C": "1,10 V",
+      "D": "−1,10 V"
+    },
+    "answer": "C",
+    "explanation": "E = E°(katod) − E°(anod) = 0,34 − (−0,76) = 1,10 V.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-27-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "CH₄ va C₂H₆ ning teng mol miqdordagi aralashmasining o'rtacha molyar massasi qancha?",
+    "image": null,
+    "options": {
+      "A": "46 g/mol",
+      "B": "24 g/mol",
+      "C": "16 g/mol",
+      "D": "23 g/mol"
+    },
+    "answer": "D",
+    "explanation": "(16 + 30)/2 = 23.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-28-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gazning havoga nisbatan zichligi 1,52 bo'lsa, uning molyar massasi taxminan qancha?",
+    "image": null,
+    "options": {
+      "A": "≈ 19 g/mol",
+      "B": "≈ 87 g/mol",
+      "C": "≈ 44 g/mol",
+      "D": "≈ 29 g/mol"
+    },
+    "answer": "C",
+    "explanation": "M = 1,52·29 ≈ 44 g/mol (masalan, CO₂).",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-29-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "20 °C da 100 g suvda 36 g NaCl eriydi. To'yingan eritmadagi tuzning massa ulushi qancha?",
+    "image": null,
+    "options": {
+      "A": "≈ 26,5 %",
+      "B": "36 %",
+      "C": "≈ 28,1 %",
+      "D": "≈ 21,2 %"
+    },
+    "answer": "A",
+    "explanation": "ω = 36/(100 + 36) ≈ 0,265.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-30-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "NH₄Cl kristallida qanday kimyoviy bog'lar mavjud?",
+    "image": null,
+    "options": {
+      "A": "Ionli va qutbsiz kovalent bog'lar hamda metall bog'lar",
+      "B": "Metall va ionli bog'lar",
+      "C": "Vodorod va metall bog'lar",
+      "D": "Ionli, qutbli kovalent va donor-akseptor bog'lar"
+    },
+    "answer": "D",
+    "explanation": "NH₄⁺ da donor-akseptor, N–H qutbli, NH₄⁺ va Cl⁻ orasida ionli bog'.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-31-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "1 L propan (C₃H₈) to'liq yonishi uchun necha litr kislorod kerak (bir xil sharoitda)?",
+    "image": null,
+    "options": {
+      "A": "3 L",
+      "B": "4 L",
+      "C": "7 L",
+      "D": "5 L"
+    },
+    "answer": "D",
+    "explanation": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-32-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Propenga HBr birikishida Markovnikov qoidasiga ko'ra qaysi mahsulot asosiy hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "1-brompropan",
+      "B": "2-brompropan",
+      "C": "1,2-dibrompropan",
+      "D": "Propanol-2"
+    },
+    "answer": "B",
+    "explanation": "Vodorod ko'p vodorodli uglerodga birikadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-33-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Propanol-2 CuO bilan oksidlanganda qanday mahsulot hosil bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Propanal",
+      "B": "Aseton",
+      "C": "Propion kislota",
+      "D": "Propen"
+    },
+    "answer": "B",
+    "explanation": "Ikkilamchi spirt oksidlanganda keton hosil bo'ladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-34-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sirka kislotani NaOH bilan titrlashda qaysi indikator mos keladi?",
+    "image": null,
+    "options": {
+      "A": "Metiloranj",
+      "B": "Metilqizil",
+      "C": "Lakmus qog'ozi",
+      "D": "Fenolftalein"
+    },
+    "answer": "D",
+    "explanation": "Ekvivalentlik nuqtasi pH > 7; fenolftalein o'tish oralig'i 8,2–10.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-kim-d12-35-s12",
+    "subject": "Kimyo",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Na₂SO₄·10H₂O kristallogidratida natriyning massa ulushi taxminan qancha? (M = 322 g/mol)",
+    "image": null,
+    "options": {
+      "A": "≈ 32,4 %",
+      "B": "≈ 7,1 %",
+      "C": "≈ 28,6 %",
+      "D": "≈ 14,3 %"
+    },
+    "answer": "D",
+    "explanation": "46/322 ≈ 0,143.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-m12-1-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Vizual fikrlash va dinamik modellashtirish orqali o'quvchilarning matematik tushunchalarni anglash kompetensiyasini rivojlantirish",
+    "question": "Geometrik tadqiqotda «kuzatish – vizuallashtirish – dinamik konstruksiya – tajriba – qonuniyatni aniqlash – faraz – asoslash» ketma-ketligida oxirgi bosqichning vazifasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Tajribada topilgan qonuniyatni mantiqiy asoslab, isbotlash",
+      "B": "Dinamik chizmani bir necha marta qayta tuzib ko'rish",
+      "C": "Hosil bo'lgan chizmaning o'lchamlarini aniq yozib borish",
+      "D": "Topilgan natijani sinfdagi barcha o'quvchilarga yodlatish"
+    },
+    "answer": "A",
+    "explanation": "Dinamik tajriba qonuniyatni ko'rsatadi, mantiqiy asos esa uning umumiy ekanini tasdiqlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-m12-2-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Vizual fikrlash va dinamik modellashtirish orqali o'quvchilarning matematik tushunchalarni anglash kompetensiyasini rivojlantirish",
+    "question": "GeoGebra'da uchburchak uchi sudralganda ichki burchaklar yig'indisi doim 180° chiqmoqda. Pedagogik nuqtai nazardan bu natija nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Teorema qat'iy isbotlangan hisoblanadi",
+      "B": "Isbot uchun bitta shakl ustidagi o'lchash yetarli ekanini ko'rsatadi",
+      "C": "Faraz uchun kuchli asos beradi, lekin isbot o'rnini bosmaydi",
+      "D": "Chizmadagi o'lchash xatoligi tasodifan bir xil chiqqanini bildiradi"
+    },
+    "answer": "C",
+    "explanation": "Ko'plab holatda tasdiqlanish isbot emas; matematikada umumiy isbot talab etiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-m12-3-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Vizual fikrlash va dinamik modellashtirish orqali o'quvchilarning matematik tushunchalarni anglash kompetensiyasini rivojlantirish",
+    "question": "Murakkab shaklning yuzini topishda vizual fikrlashga tayanadigan qaysi strategiya eng samarali?",
+    "image": null,
+    "options": {
+      "A": "Shaklni sodda bo'laklarga ajratish yoki to'ldirib, ma'lum shaklga keltirish",
+      "B": "Barcha tomonlarini bir xil o'lchamga keltirib, shaklni qayta chizib chiqish",
+      "C": "Tayyor formulani yodlab olib, chizmaga umuman murojaat qilmaslik",
+      "D": "Shaklni kattalashtirib chizib, yuzni ko'zda chamalab baholash"
+    },
+    "answer": "A",
+    "explanation": "Bo'laklarga ajratish va to'ldirish yuzni ma'lum shakllar orqali topishga imkon beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-m12-4-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Vizual fikrlash va dinamik modellashtirish orqali o'quvchilarning matematik tushunchalarni anglash kompetensiyasini rivojlantirish",
+    "question": "Dinamik geometriya muhitida «sudrash sinovi» (drag test) nimani tekshiradi?",
+    "image": null,
+    "options": {
+      "A": "Chizmadagi barcha chiziqlar rangi sudrash vaqtida o'zgarmasligini",
+      "B": "Konstruksiya shartidagi munosabatlar sudralganda saqlanishini",
+      "C": "Dastur ishlashi uchun kompyuter xotirasi yetarli ekanini",
+      "D": "Chizmadagi nuqtalar soni belgilangan me'yordan oshmaganini"
+    },
+    "answer": "B",
+    "explanation": "Haqiqiy konstruksiya bog'lanishlari sudrashda buzilmaydi; oddiy chizmada esa buziladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-m12-5-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Vizual fikrlash va dinamik modellashtirish orqali o'quvchilarning matematik tushunchalarni anglash kompetensiyasini rivojlantirish",
+    "question": "Cabri 3D va GeoGebra 3D'ning stereometriyani o'qitishdagi asosiy didaktik afzalligi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Shaklni aylantirib, kesim va proyeksiyani turli rakursda kuzatish imkoni",
+      "B": "Chizma va isbotdan butunlay voz kechib, faqat tajribaga tayanish imkoni",
+      "C": "Barcha hisoblashlarni formulalarsiz, faqat dastur orqali bajarish imkoni",
+      "D": "O'quvchilar o'rtasidagi o'zaro muloqot zaruratini kamaytirish imkoni"
+    },
+    "answer": "A",
+    "explanation": "Fazoviy tasavvurni rivojlantirish uchun obyektni harakatlantirish va kuzatish muhim.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-1-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "log₂x + log₂(x − 2) = 3 tenglamaning ildizini toping.",
+    "image": null,
+    "options": {
+      "A": "−2",
+      "B": "4",
+      "C": "2",
+      "D": "4 va −2"
+    },
+    "answer": "B",
+    "explanation": "x(x − 2) = 8, ya'ni x² − 2x − 8 = 0; x = 4, x = −2 esa aniqlanish sohasiga kirmaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-2-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "f(x) = x³ − 3x² + 2 funksiya x = 2 nuqtada qanday ekstremumga ega?",
+    "image": null,
+    "options": {
+      "A": "Minimum, f(2) = −2",
+      "B": "Maksimum, f(2) = −2",
+      "C": "Minimum, f(2) = 2",
+      "D": "Ekstremumga ega emas"
+    },
+    "answer": "A",
+    "explanation": "f′(x) = 3x² − 6x; x = 2 da ishora minusdan plusga o'tadi, f(2) = 8 − 12 + 2 = −2.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-3-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "∫₀^π sin²x dx integralning qiymati nimaga teng?",
+    "image": null,
+    "options": {
+      "A": "π",
+      "B": "1",
+      "C": "π/2",
+      "D": "π/4"
+    },
+    "answer": "C",
+    "explanation": "sin²x = (1 − cos2x)/2; integral π/2 − 0 = π/2.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-4-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "b₁ = 3, q = 2 bo'lgan geometrik progressiyaning dastlabki oltita hadi yig'indisi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "192",
+      "B": "126",
+      "C": "189",
+      "D": "93"
+    },
+    "answer": "C",
+    "explanation": "S₆ = 3·(2⁶ − 1)/(2 − 1) = 3·63 = 189.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-5-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kubga ichki chizilgan shar hajmining kub hajmiga nisbati nimaga teng?",
+    "image": null,
+    "options": {
+      "A": "π/3",
+      "B": "π/4",
+      "C": "π/6",
+      "D": "√3π/2"
+    },
+    "answer": "C",
+    "explanation": "Shar radiusi a/2, V = πa³/6; kub hajmi a³.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-6-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«MATEMATIKA» so'zidagi harflarning o'rnini almashtirib, nechta turli kombinatsiya hosil qilish mumkin?",
+    "image": null,
+    "options": {
+      "A": "302 400",
+      "B": "604 800",
+      "C": "1 814 400",
+      "D": "151 200"
+    },
+    "answer": "D",
+    "explanation": "10!/(2!·3!·2!) = 3 628 800/24 = 151 200 (M, T ikkitadan, A uchta).",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-7-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "sin x + cos x = 1/2 bo'lsa, sin x · cos x ifodaning qiymati qancha?",
+    "image": null,
+    "options": {
+      "A": "3/8",
+      "B": "−3/4",
+      "C": "3/4",
+      "D": "−3/8"
+    },
+    "answer": "D",
+    "explanation": "(sin x + cos x)² = 1 + 2sin x cos x = 1/4, bundan sin x cos x = −3/8.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-8-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ikkita o'yin kubigi tashlanganda ochkolar yig'indisi 9 bo'lish ehtimoli qancha?",
+    "image": null,
+    "options": {
+      "A": "1/6",
+      "B": "5/36",
+      "C": "1/12",
+      "D": "1/9"
+    },
+    "answer": "D",
+    "explanation": "Qulay holatlar: (3,6), (4,5), (5,4), (6,3) — jami 4 ta; 4/36 = 1/9.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-9-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "a(1; 2; −2) va b(2; −1; 2) vektorlar orasidagi burchak kosinusi nimaga teng?",
+    "image": null,
+    "options": {
+      "A": "−4/9",
+      "B": "4/9",
+      "C": "−2/9",
+      "D": "0"
+    },
+    "answer": "A",
+    "explanation": "a·b = 2 − 2 − 4 = −4; |a| = |b| = 3; cos φ = −4/9.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-10-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Konus yasovchisi 13, balandligi 12 bo'lsa, uning to'la sirti yuzi qancha?",
+    "image": null,
+    "options": {
+      "A": "90π",
+      "B": "65π",
+      "C": "100π",
+      "D": "156π"
+    },
+    "answer": "A",
+    "explanation": "r = 5; S = πr(l + r) = 5π·18 = 90π. 65π — yon sirt, 100π — hajm.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-11-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "x² + mx + 9 = 0 tenglama aynan bitta haqiqiy ildizga ega bo'lishi uchun m qanday qiymat qabul qiladi?",
+    "image": null,
+    "options": {
+      "A": "m = 6",
+      "B": "m = ±3",
+      "C": "m = 36",
+      "D": "m = ±6"
+    },
+    "answer": "D",
+    "explanation": "D = m² − 36 = 0, bundan m = 6 yoki m = −6.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-12-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "|2x − 3| < 5 tengsizlikning butun yechimlari soni nechta?",
+    "image": null,
+    "options": {
+      "A": "5 ta",
+      "B": "3 ta",
+      "C": "6 ta",
+      "D": "4 ta"
+    },
+    "answer": "D",
+    "explanation": "−1 < x < 4; butun yechimlar: 0, 1, 2, 3.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-13-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Arifmetik progressiyada a₅ = 11, a₉ = 23 bo'lsa, dastlabki o'nta hadi yig'indisi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "115",
+      "B": "125",
+      "C": "130",
+      "D": "120"
+    },
+    "answer": "B",
+    "explanation": "d = 3, a₁ = −1, a₁₀ = 26; S₁₀ = 10(−1 + 26)/2 = 125.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-14-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "4ˣ − 5·2ˣ + 4 = 0 tenglamaning yechimini toping.",
+    "image": null,
+    "options": {
+      "A": "x = 0 va x = 2",
+      "B": "x = 1 va x = 4",
+      "C": "x = 0 va x = 4",
+      "D": "Yagona yechim x = 2"
+    },
+    "answer": "A",
+    "explanation": "t = 2ˣ almashtirishda t² − 5t + 4 = 0, t = 1 yoki t = 4.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-15-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "lim(x→0) sin3x/(2x) limit nimaga teng?",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "2/3",
+      "C": "3/2",
+      "D": "6"
+    },
+    "answer": "C",
+    "explanation": "sin3x/(2x) = (3/2)·(sin3x/3x) → 3/2.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-16-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tashqi nuqtadan aylanaga o'tkazilgan ikki urinma orasidagi burchak 60°, aylana radiusi 6 bo'lsa, urinma uzunligi qancha?",
+    "image": null,
+    "options": {
+      "A": "6",
+      "B": "12",
+      "C": "6√3",
+      "D": "3√3"
+    },
+    "answer": "C",
+    "explanation": "Markaz bilan nuqta orasidagi chiziq burchakni teng ikkiga bo'ladi: t = r/tg30° = 6√3.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-17-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tomonlari 13, 14 va 15 bo'lgan uchburchakka ichki chizilgan aylana radiusi qancha?",
+    "image": null,
+    "options": {
+      "A": "3,5",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "answer": "B",
+    "explanation": "Geron formulasi bo'yicha S = 84, p = 21; r = S/p = 4.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-18-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "(1 + i)⁸ ifodaning qiymati nimaga teng?",
+    "image": null,
+    "options": {
+      "A": "−16",
+      "B": "16i",
+      "C": "16",
+      "D": "8"
+    },
+    "answer": "C",
+    "explanation": "(1 + i)² = 2i; (2i)⁴ = 16.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-19-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "log₃5 · log₅81 ko'paytmaning qiymatini toping.",
+    "image": null,
+    "options": {
+      "A": "5",
+      "B": "16",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "C",
+    "explanation": "Asosni almashtirish formulasi: log₃5 · log₅81 = log₃81 = 4.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-20-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "f(x) = x·eˣ funksiyaning x = 1 nuqtadagi hosilasi nimaga teng?",
+    "image": null,
+    "options": {
+      "A": "e",
+      "B": "1 + e",
+      "C": "e²",
+      "D": "2e"
+    },
+    "answer": "D",
+    "explanation": "f′(x) = eˣ + xeˣ = eˣ(1 + x); f′(1) = 2e.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-21-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Romb diagonallari 6 sm va 8 sm bo'lsa, uning balandligi qancha?",
+    "image": null,
+    "options": {
+      "A": "2,4 sm",
+      "B": "5 sm",
+      "C": "6 sm",
+      "D": "4,8 sm"
+    },
+    "answer": "D",
+    "explanation": "Tomon 5 sm, yuzi 24 sm²; h = S/a = 24/5 = 4,8.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-22-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "x² + y² − 6x + 4y − 12 = 0 aylananing markazi va radiusi qaysi javobda to'g'ri berilgan?",
+    "image": null,
+    "options": {
+      "A": "(−3; 2), R = 5",
+      "B": "(3; −2), R = 5",
+      "C": "(3; −2), R = 25",
+      "D": "(3; 2), R = √12"
+    },
+    "answer": "B",
+    "explanation": "(x − 3)² + (y + 2)² = 25.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-23-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "log_{1/2}(x − 1) > −2 tengsizlikning yechimini toping.",
+    "image": null,
+    "options": {
+      "A": "1 < x < 5",
+      "B": "x > 5",
+      "C": "x > 1",
+      "D": "x < 5"
+    },
+    "answer": "A",
+    "explanation": "Asos 1 dan kichik: 0 < x − 1 < (1/2)^(−2) = 4, ya'ni 1 < x < 5.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-24-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "2cos²x − 3cos x + 1 = 0 tenglama [0; 2π] oraliqda nechta ildizga ega?",
+    "image": null,
+    "options": {
+      "A": "2 ta",
+      "B": "3 ta",
+      "C": "5 ta",
+      "D": "4 ta"
+    },
+    "answer": "D",
+    "explanation": "cos x = 1 (x = 0, 2π) yoki cos x = 1/2 (x = π/3, 5π/3).",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-25-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qirrasi 6 ga teng muntazam tetraedrning balandligi qancha?",
+    "image": null,
+    "options": {
+      "A": "3√3",
+      "B": "3√2",
+      "C": "2√6",
+      "D": "4√3"
+    },
+    "answer": "C",
+    "explanation": "h = a√6/3 = 6√6/3 = 2√6.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-26-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tanga 4 marta tashlanganda aynan ikki marta gerb tushish ehtimoli qancha?",
+    "image": null,
+    "options": {
+      "A": "1/4",
+      "B": "1/2",
+      "C": "3/16",
+      "D": "3/8"
+    },
+    "answer": "D",
+    "explanation": "C(4, 2)/2⁴ = 6/16 = 3/8.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-27-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Cheksiz kamayuvchi geometrik progressiyada b₁ = 6, q = 1/3 bo'lsa, uning yig'indisi nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "9",
+      "B": "18",
+      "C": "8",
+      "D": "3"
+    },
+    "answer": "A",
+    "explanation": "S = b₁/(1 − q) = 6/(2/3) = 9.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-28-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "f(x) = √(x² − 4x + 3) funksiyaning aniqlanish sohasini toping.",
+    "image": null,
+    "options": {
+      "A": "[1; 3]",
+      "B": "(−∞; 1] ∪ [3; +∞)",
+      "C": "(−∞; 1) ∪ (3; +∞)",
+      "D": "[3; +∞)"
+    },
+    "answer": "B",
+    "explanation": "(x − 1)(x − 3) ≥ 0 tengsizlik bajarilishi kerak; chegaralar kiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-29-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "x + y = 5 va xy = 6 bo'lsa, x² + y² ning qiymati nechaga teng?",
+    "image": null,
+    "options": {
+      "A": "37",
+      "B": "13",
+      "C": "31",
+      "D": "19"
+    },
+    "answer": "B",
+    "explanation": "x² + y² = (x + y)² − 2xy = 25 − 12 = 13.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-30-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "(x + 2)⁵ yoyilmasida x³ oldidagi koeffitsiyent nimaga teng?",
+    "image": null,
+    "options": {
+      "A": "40",
+      "B": "80",
+      "C": "20",
+      "D": "10"
+    },
+    "answer": "A",
+    "explanation": "C(5, 3)·2² = 10·4 = 40.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-31-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Radiusi 13 bo'lgan sharni markazdan 12 masofada o'tuvchi tekislik kessa, kesim yuzi qancha bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "144π",
+      "B": "169π",
+      "C": "5π",
+      "D": "25π"
+    },
+    "answer": "D",
+    "explanation": "Kesim radiusi √(169 − 144) = 5; yuzi 25π.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-32-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "30% li 200 g tuz eritmasiga necha gramm suv qo'shilsa, eritma 20% li bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "60 g",
+      "B": "100 g",
+      "C": "50 g",
+      "D": "150 g"
+    },
+    "answer": "B",
+    "explanation": "Tuz 60 g; 60/(200 + x) = 0,2, x = 100.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-33-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "y = x² egri chiziqning (2; 4) nuqtasidagi urinma tenglamasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "y = 2x",
+      "B": "y = 4x − 4",
+      "C": "y = 4x + 4",
+      "D": "y = 2x + 4"
+    },
+    "answer": "B",
+    "explanation": "y′ = 2x = 4, y − 4 = 4(x − 2), y = 4x − 4.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-34-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "y = 4 − x² parabola va Ox o'qi bilan chegaralangan shaklning yuzi qancha?",
+    "image": null,
+    "options": {
+      "A": "16/3",
+      "B": "16",
+      "C": "32/3",
+      "D": "64/3"
+    },
+    "answer": "C",
+    "explanation": "∫ from −2 to 2 (4 − x²)dx = 16 − 16/3 = 32/3.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mat-d12-35-s12",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "2¹⁰⁰ sonining oxirgi raqami qaysi?",
+    "image": null,
+    "options": {
+      "A": "2",
+      "B": "6",
+      "C": "4",
+      "D": "8"
+    },
+    "answer": "B",
+    "explanation": "2ⁿ ning oxirgi raqami 2, 4, 8, 6 davr bilan takrorlanadi; 100 4 ga bo'linadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-m12-1-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Musiqa darsida muammoli vaziyat qanday yaratiladi?",
+    "image": null,
+    "options": {
+      "A": "Ijro yechimini tanlash vazifasi beriladi",
+      "B": "O'quvchilarga qo'shiq matni yodlatiladi",
+      "C": "Tayyor ijro namunasi qayta-qayta eshittiriladi",
+      "D": "Nota yozuvi doskadan daftarga ko'chiriladi"
+    },
+    "answer": "A",
+    "explanation": "Muammoli vazifa fikrlash va izlanishni boshlab beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-m12-2-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Musiqa darsida muammoga asoslangan yondashuv qaysi ko'nikmani rivojlantiradi?",
+    "image": null,
+    "options": {
+      "A": "Nota nomlarini ketma-ket yodlash",
+      "B": "Tahlil va ijodiy qaror qabul qilish",
+      "C": "Ovoz balandligini oshirish",
+      "D": "Cholg'u asbobini tez almashtirish"
+    },
+    "answer": "B",
+    "explanation": "Bu yondashuv mustaqil fikrlash va ijodkorlikni rivojlantiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-m12-3-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Jamoaviy ansambl ijrosi qaysi hayotiy ko'nikmani shakllantiradi?",
+    "image": null,
+    "options": {
+      "A": "Hamkorlik va bir-birini tinglash",
+      "B": "Yakkaxon raqobatlashish qobiliyati",
+      "C": "Matnni tez o'qish mahorati",
+      "D": "Qat'iy yodlash va takrorlash"
+    },
+    "answer": "A",
+    "explanation": "Ansambl ijrosi o'zaro hamjihatlikni talab qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-m12-4-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Musiqiy loyiha (masalan, sinf konserti) natijasi qanday baholanadi?",
+    "image": null,
+    "options": {
+      "A": "Konsert davomiyligiga qarab",
+      "B": "Zalga kelgan tinglovchilar soniga qarab",
+      "C": "Sahna bezagining chiroyiga qarab",
+      "D": "Ishtirok, hamkorlik va yakuniy ijro asosida"
+    },
+    "answer": "D",
+    "explanation": "Loyiha jarayon va natijani birga baholashni talab qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-m12-5-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Musiqa o'qituvchisi PBL jarayonida qanday rol o'ynaydi?",
+    "image": null,
+    "options": {
+      "A": "Qarorlarni o'zi qabul qiluvchi",
+      "B": "Yo'naltiruvchi va maslahatchi",
+      "C": "Jarayonni chetdan tinglovchi",
+      "D": "Yakunda baho qo'yuvchi"
+    },
+    "answer": "B",
+    "explanation": "O'qituvchi o'quvchilar izlanishini qo'llab-quvvatlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-1-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi biri musiqa tinglash madaniyatiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Telefon bilan o'ynab, qo'shiq tinglash",
+      "B": "Ijrochi bilan baland ovozda gaplashish",
+      "C": "Ijroni tinch va diqqat bilan tinglash",
+      "D": "Ijro tugamasdan zalni tark etish"
+    },
+    "answer": "C",
+    "explanation": "Tinglash madaniyati ijrochiga hurmatni bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-2-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kuyning ifodaviy vositalariga qaysi biri kiradi?",
+    "image": null,
+    "options": {
+      "A": "Tembr, dinamika va temp",
+      "B": "Matn uzunligi",
+      "C": "Muallifning yoshi",
+      "D": "Asbob narxi"
+    },
+    "answer": "A",
+    "explanation": "Tembr, dinamika, temp, ritm musiqiy ifoda vositalaridir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-3-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Piano» dinamik belgisi nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Ohista, past ovozda ijro etish",
+      "B": "Baland ovozda ijro etish",
+      "C": "Tez ijro etish",
+      "D": "Sekin ijro etish"
+    },
+    "answer": "A",
+    "explanation": "Piano — tovush kuchining past bo'lishini bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-4-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Allegro» temp belgisi qanday ijroni ko'rsatadi?",
+    "image": null,
+    "options": {
+      "A": "Sekin va bosiq ijroni",
+      "B": "Tez va jonli ijroni",
+      "C": "Juda ohista ijroni",
+      "D": "O'rtacha tezlikdagi ijroni"
+    },
+    "answer": "B",
+    "explanation": "Allegro — tez, quvnoq tempni bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-5-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Nota yozuvida «skripka kaliti» qaysi nota o'rnini ko'rsatadi?",
+    "image": null,
+    "options": {
+      "A": "Do notasi o'rnini",
+      "B": "Fa notasi o'rnini",
+      "C": "Sol notasi o'rnini",
+      "D": "Re notasi o'rnini"
+    },
+    "answer": "C",
+    "explanation": "Skripka kaliti ikkinchi chiziqda «sol» notasini belgilaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-6-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "4/4 o'lchovda bir taktda nechta to'rtlik nota bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "To'rtta",
+      "B": "Uchta",
+      "C": "Ikkita",
+      "D": "Oltita"
+    },
+    "answer": "A",
+    "explanation": "4/4 da bir taktga to'rtta to'rtlik nota sig'adi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-7-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagilardan qaysi biri o'zbek xalq cholg'u asbobi?",
+    "image": null,
+    "options": {
+      "A": "Fortepiano",
+      "B": "Skripka",
+      "C": "Doira",
+      "D": "Saksofon"
+    },
+    "answer": "C",
+    "explanation": "Doira — o'zbek xalqining urma cholg'u asbobi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-8-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi cholg'u asbobi torli-chertma asboblar guruhiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Nay",
+      "B": "Karnay",
+      "C": "Doira",
+      "D": "Dutor"
+    },
+    "answer": "D",
+    "explanation": "Dutor — tori chertib ijro etiladigan asbob.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-9-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi cholg'u asbobi puflama asboblarga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Rubob",
+      "B": "Nay",
+      "C": "Tanbur",
+      "D": "Chang"
+    },
+    "answer": "B",
+    "explanation": "Nay — og'iz orqali puflab chalinadigan asbob.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-10-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Largo» temp belgisi qanday ijroni bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Tez va jo'shqin ijroni",
+      "B": "O'rtacha tezlikdagi ijroni",
+      "C": "Juda sekin va keng ijroni",
+      "D": "Birdan to'xtab-to'xtab ijroni"
+    },
+    "answer": "C",
+    "explanation": "Largo — sekin, keng temp.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-11-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Musiqada «ritm» nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Tovushlarning past-balandligini",
+      "B": "Kuyning cholg'u asbobi tarkibini",
+      "C": "Ijro etilayotgan asar muallifini",
+      "D": "Tovushlar davomiyligining almashinuvini"
+    },
+    "answer": "D",
+    "explanation": "Ritm — uzun va qisqa tovushlarning almashinishi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-12-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xor ijrosida «a cappella» nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Cholg'u jo'rligisiz kuylashni",
+      "B": "Yakka tartibda kuylashni",
+      "C": "Raqs bilan birga ijro etishni",
+      "D": "Yozib olingan ovozga qo'shilib kuylashni"
+    },
+    "answer": "A",
+    "explanation": "A cappella — jo'rliksiz xor ijrosi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-13-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi cholg'u asbobi simfonik orkestrning torli-kamonli guruhiga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Truba",
+      "B": "Skripka",
+      "C": "Fagot",
+      "D": "Timpani"
+    },
+    "answer": "B",
+    "explanation": "Skripka torli-kamonli asboblar guruhiga kiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-14-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Musiqiy asarni tahlil qilishda birinchi navbatda nimaga e'tibor beriladi?",
+    "image": null,
+    "options": {
+      "A": "Asar yozilgan qog'oz turiga",
+      "B": "Ijrochi kiyimiga",
+      "C": "Mazmuni va kayfiyatiga",
+      "D": "Zal hajmiga"
+    },
+    "answer": "C",
+    "explanation": "Tahlil asar mazmuni va ifodaviy vositalarni aniqlashdan boshlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-15-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Musiqa darsida refleksiya qanday o'tkaziladi?",
+    "image": null,
+    "options": {
+      "A": "Asarni so'zma-so'z yodlash orqali",
+      "B": "Nota daftarini tekshirish orqali",
+      "C": "Asarga o'z munosabatini bildirish orqali",
+      "D": "Ijrochilar sonini sanash orqali"
+    },
+    "answer": "C",
+    "explanation": "Refleksiya o'quvchi fikri va his-tuyg'usini anglashga yordam beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-16-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Kanon» shaklidagi ijro qanday amalga oshiriladi?",
+    "image": null,
+    "options": {
+      "A": "Kuy ovozlarda ketma-ket boshlanadi",
+      "B": "Hamma bir vaqtda faqat unison kuylaydi",
+      "C": "Har kim turli kuy ijro etadi",
+      "D": "Jo'rlik chalinadi xolos"
+    },
+    "answer": "A",
+    "explanation": "Kanonda bir kuy turli ovozlarda bosqichma-bosqich kirib keladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-17-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kuy balandligini belgilovchi tovush xususiyati qaysi?",
+    "image": null,
+    "options": {
+      "A": "Tovush davomiyligi",
+      "B": "Tovush balandligi",
+      "C": "Tovush kuchi",
+      "D": "Tovush tembri"
+    },
+    "answer": "B",
+    "explanation": "Balandlik tovushning past yoki baland bo'lishini bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-18-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Musiqiy loyihani rejalashtirishning birinchi bosqichi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Konsertni o'tkazish",
+      "B": "Natijani baholash",
+      "C": "Taqdimot qilish",
+      "D": "Maqsad va mavzuni aniqlash"
+    },
+    "answer": "D",
+    "explanation": "Reja maqsad va mavzuni belgilashdan boshlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-19-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Musiqada «ostinato» nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Tovush kuchining asta oshishi",
+      "B": "Ijroning birdan to'xtashi",
+      "C": "Tempning asta sekinlashishi",
+      "D": "Kuy yoki ritmning qayta takrorlanishi"
+    },
+    "answer": "D",
+    "explanation": "Ostinato — qat'iy takrorlanuvchi shakl.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-mus-d12-20-s12",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi holatda musiqa darsi o'quvchining hissiy rivojiga eng ko'p xizmat qiladi?",
+    "image": null,
+    "options": {
+      "A": "O'quvchi nota nomlarini yodlaganda",
+      "B": "O'quvchi kuzatuvchi bo'lganda",
+      "C": "O'quvchi darsni o'tkazib yuborganda",
+      "D": "O'quvchi his-tuyg'ularini ifodalaganda"
+    },
+    "answer": "D",
+    "explanation": "Ifodalash hissiy rivojlanishning asosiy yo'li.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-m12-1-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: B1 darajadagi yozma nutqni rivojlantirishning usul va vositalari",
+    "question": "B1 darajasida rasmiy xat (formeller Brief) qaysi qolip bilan boshlanadi?",
+    "image": null,
+    "options": {
+      "A": "Sehr geehrte Damen und Herren,",
+      "B": "Hallo zusammen, wie geht's?",
+      "C": "Liebe Grüße von mir,",
+      "D": "Tschüss und bis bald,"
+    },
+    "answer": "A",
+    "explanation": "Rasmiy xat Sehr geehrte Damen und Herren bilan boshlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-m12-2-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: B1 darajadagi yozma nutqni rivojlantirishning usul va vositalari",
+    "question": "Shaxsiy elektron xat (informelle E-Mail) yakunida qaysi ibora mos?",
+    "image": null,
+    "options": {
+      "A": "Hochachtungsvoll",
+      "B": "Viele Grüße",
+      "C": "Mit vorzüglicher Hochachtung",
+      "D": "Gezeichnet"
+    },
+    "answer": "B",
+    "explanation": "Viele Grüße — shaxsiy xatga mos yakun.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-m12-3-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: B1 darajadagi yozma nutqni rivojlantirishning usul va vositalari",
+    "question": "B1 yozma topshiriqda o'z fikrni bildirish uchun qaysi ibora mos?",
+    "image": null,
+    "options": {
+      "A": "Es regnet heute",
+      "B": "Ich heiße Anna",
+      "C": "Meiner Meinung nach",
+      "D": "Er hat gesagt"
+    },
+    "answer": "C",
+    "explanation": "Meiner Meinung nach — fikr bildirish iborasi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-m12-4-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: B1 darajadagi yozma nutqni rivojlantirishning usul va vositalari",
+    "question": "Yozma ishni baholashda rubrikaning qaysi mezoni mazmunni tekshiradi?",
+    "image": null,
+    "options": {
+      "A": "Vazifaga muvofiqlik",
+      "B": "Imlo chiroyi",
+      "C": "Qog'oz sifati",
+      "D": "Qo'l yozuvi"
+    },
+    "answer": "A",
+    "explanation": "Mazmun topshiriq talabiga mos kelishi bilan tekshiriladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-m12-5-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: B1 darajadagi yozma nutqni rivojlantirishning usul va vositalari",
+    "question": "AI vositasi bergan fikr-mulohazani yozma ishni takomillashtirishda qanday qo'llash to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Tanqidiy tekshirib, o'zi tuzatish uchun",
+      "B": "Barchasini nusxalash",
+      "C": "Fikr-mulohazani butunlay e'tiborsiz qoldirish",
+      "D": "Yozma ishni AIga to'liq topshirish"
+    },
+    "answer": "A",
+    "explanation": "AI fikri yordamchi vosita, mustaqil tuzatish zarur.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-1-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Ich warte ___ den Bus.",
+    "image": null,
+    "options": {
+      "A": "für",
+      "B": "an",
+      "C": "bei",
+      "D": "auf"
+    },
+    "answer": "D",
+    "explanation": "Warten auf + Akkusativ.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-2-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Er interessiert sich ___ Musik.",
+    "image": null,
+    "options": {
+      "A": "auf",
+      "B": "für",
+      "C": "an",
+      "D": "über"
+    },
+    "answer": "B",
+    "explanation": "Sich interessieren für.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-3-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Wenn ich Zeit ___, würde ich dich besuchen.",
+    "image": null,
+    "options": {
+      "A": "habe",
+      "B": "hatte",
+      "C": "haben",
+      "D": "hätte"
+    },
+    "answer": "D",
+    "explanation": "Konjunktiv II: hätte.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-4-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Das ist der Mann, ___ ich gestern geholfen habe.",
+    "image": null,
+    "options": {
+      "A": "den",
+      "B": "der",
+      "C": "dessen",
+      "D": "dem"
+    },
+    "answer": "D",
+    "explanation": "Helfen + Dativ, maskulin: dem.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-5-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Obwohl es regnet, ___ spazieren.",
+    "image": null,
+    "options": {
+      "A": "wir gehen",
+      "B": "gehen wir",
+      "C": "wir gingen",
+      "D": "gehen"
+    },
+    "answer": "B",
+    "explanation": "Yon gapdan keyin bosh gapda fe'l birinchi o'rinda turadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-6-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Welcher Satz ist richtig?",
+    "image": null,
+    "options": {
+      "A": "Ich weiß nicht, ob kommt er.",
+      "B": "Ich weiß nicht, ob er kommt er.",
+      "C": "Ich weiß nicht, ob er kommt.",
+      "D": "Ich nicht weiß, ob er kommt."
+    },
+    "answer": "C",
+    "explanation": "Ob bilan boshlangan yon gapda fe'l oxirda turadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-7-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Er sagte, dass er morgen ___.",
+    "image": null,
+    "options": {
+      "A": "kommt",
+      "B": "kommen",
+      "C": "kam",
+      "D": "gekommen"
+    },
+    "answer": "A",
+    "explanation": "Dass-Satz — fe'l oxirda.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-8-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Das Buch, ___ ich lese, ist spannend.",
+    "image": null,
+    "options": {
+      "A": "das",
+      "B": "der",
+      "C": "die",
+      "D": "dem"
+    },
+    "answer": "A",
+    "explanation": "Neytral, Akkusativ: das.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-9-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Nachdem er gegessen ___, ging er schlafen.",
+    "image": null,
+    "options": {
+      "A": "hatte",
+      "B": "hat",
+      "C": "wurde",
+      "D": "war"
+    },
+    "answer": "A",
+    "explanation": "Nachdem + Plusquamperfekt.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-10-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Ich freue mich ___ die Ferien.",
+    "image": null,
+    "options": {
+      "A": "über",
+      "B": "für",
+      "C": "an",
+      "D": "auf"
+    },
+    "answer": "D",
+    "explanation": "Sich freuen auf — kelajakdagi voqea.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-11-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Welches Wort passt: Der Brief wurde ___ geschrieben.",
+    "image": null,
+    "options": {
+      "A": "morgen",
+      "B": "gestern",
+      "C": "bald",
+      "D": "später"
+    },
+    "answer": "B",
+    "explanation": "Wurde — o'tgan zamon Passiv.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-12-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Sie ist ___ als ihre Schwester.",
+    "image": null,
+    "options": {
+      "A": "größer",
+      "B": "groß",
+      "C": "am größten",
+      "D": "größte"
+    },
+    "answer": "A",
+    "explanation": "Qiyosiy daraja + als.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-13-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Welcher Satz passt in einen formellen Brief?",
+    "image": null,
+    "options": {
+      "A": "Schreib mir bitte bald zurück, okay?",
+      "B": "Ich freue mich auf Ihre Antwort.",
+      "C": "Melde dich doch einfach mal bei mir!",
+      "D": "Ruf mich bitte am Abend an!"
+    },
+    "answer": "B",
+    "explanation": "Würde-shakl va muloyim ohang rasmiy xatga mos.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-14-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Ich bin müde, ___ ich bleibe zu Hause.",
+    "image": null,
+    "options": {
+      "A": "obwohl",
+      "B": "weil",
+      "C": "dass",
+      "D": "deshalb"
+    },
+    "answer": "D",
+    "explanation": "Deshalb — oqibat bog'lovchi ravish.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-15-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Welcher Satz ist im Passiv?",
+    "image": null,
+    "options": {
+      "A": "Das Haus baut er.",
+      "B": "Er hat das Haus gebaut.",
+      "C": "Das Haus wird gebaut.",
+      "D": "Er baute das Haus."
+    },
+    "answer": "C",
+    "explanation": "Werden + Partizip II — Passiv.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-16-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Wir haben ___ Wochenende viel Spaß gehabt.",
+    "image": null,
+    "options": {
+      "A": "im",
+      "B": "um",
+      "C": "am",
+      "D": "auf"
+    },
+    "answer": "C",
+    "explanation": "Am Wochenende.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-17-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Er ist ___ guter Arzt.",
+    "image": null,
+    "options": {
+      "A": "der",
+      "B": "ein",
+      "C": "einen",
+      "D": "eine"
+    },
+    "answer": "B",
+    "explanation": "Sifatli otdan oldin ein (Nominativ, maskulin)",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-18-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "B1 yozma ishda matn mantiqiy izchilligini ta'minlovchi vosita qaysi?",
+    "image": null,
+    "options": {
+      "A": "Bir xil jumlalarni takrorlash",
+      "B": "Qisqa gaplarni uzluksiz yozish",
+      "C": "Bog'lovchilar (zuerst, dann)",
+      "D": "Rasm chizish"
+    },
+    "answer": "C",
+    "explanation": "Bog'lovchi so'zlar fikrni izchil bog'laydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-19-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Sie fragt, ___ er kommt.",
+    "image": null,
+    "options": {
+      "A": "dass",
+      "B": "weil",
+      "C": "ob",
+      "D": "wenn"
+    },
+    "answer": "C",
+    "explanation": "Ob — savol mazmunidagi yon gap.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-nem-d12-20-s12",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Welche Form ist richtig? Wir ___ gestern im Kino.",
+    "image": null,
+    "options": {
+      "A": "sind",
+      "B": "bin",
+      "C": "wart",
+      "D": "waren"
+    },
+    "answer": "D",
+    "explanation": "Sein Präteritum: waren.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-m12-1-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Filologiya fanlarini o'qitishda o'quvchilarning kommunikativ kompetensiyasini rivojlantirish: nutqiy faoliyat turlarini integratsiyalash usullari",
+    "question": "Nutqiy faoliyat turlarini bir mavzu doirasida integratsiyalashning eng maqsadga muvofiq yo'li qaysi?",
+    "image": null,
+    "options": {
+      "A": "Har bir faoliyat turini alohida darsda, bir-biriga bog'lamay o'rgatish",
+      "B": "Grammatik mashqlarni ko'paytirib, nutqiy topshiriqlarni qoldirib ketish",
+      "C": "Yozma ishni baholab, og'zaki nutqni umuman baholamaslik",
+      "D": "Matnni tinglash, o'qish, muhokama qilish va unga asoslanib yozish"
+    },
+    "answer": "D",
+    "explanation": "Integratsiya tinglash, gapirish, o'qish va yozishni bir vazifada birlashtiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-m12-2-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Filologiya fanlarini o'qitishda o'quvchilarning kommunikativ kompetensiyasini rivojlantirish: nutqiy faoliyat turlarini integratsiyalash usullari",
+    "question": "CLIL yondashuvi nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Tilni faqat grammatik qoidalar orqali alohida o'rgatishni",
+      "B": "Fan mazmunini til o'rgatmasdan o'qitib borishni",
+      "C": "Fan mazmuni va tilni bir vaqtning o'zida o'rgatishni",
+      "D": "Chet tilidagi matnlarni so'zma-so'z tarjima qildirishni"
+    },
+    "answer": "C",
+    "explanation": "CLIL — Content and Language Integrated Learning.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-m12-3-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Filologiya fanlarini o'qitishda o'quvchilarning kommunikativ kompetensiyasini rivojlantirish: nutqiy faoliyat turlarini integratsiyalash usullari",
+    "question": "Topshiriqqa asoslangan o'qitish (TBL) da birinchi bosqichda nima amalga oshiriladi?",
+    "image": null,
+    "options": {
+      "A": "Grammatik qoidalarni yodlatish va diktant yozdirish",
+      "B": "Yakuniy test o'tkazib, xatolar uchun ball ayirish",
+      "C": "Mavzuga kirish va real vazifani tushuntirish",
+      "D": "Vazifani o'qituvchi tomonidan to'liq bajarib ko'rsatish"
+    },
+    "answer": "C",
+    "explanation": "Vazifa oldi bosqichi o'quvchini vazifaga tayyorlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-m12-4-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Filologiya fanlarini o'qitishda o'quvchilarning kommunikativ kompetensiyasini rivojlantirish: nutqiy faoliyat turlarini integratsiyalash usullari",
+    "question": "«Hikoya yaratish» topshirig'i qaysi nutqiy faoliyatlarni integratsiyalaydi?",
+    "image": null,
+    "options": {
+      "A": "Diktant yozish va yodlash bilan cheklanishni",
+      "B": "Matnni o'qish, og'zaki bayon qilish va yozishni",
+      "C": "She'r yodlash va ovoz chiqarib o'qish bilan cheklanishni",
+      "D": "Grammatik tahlil va qoidani takrorlash bilan cheklanishni"
+    },
+    "answer": "B",
+    "explanation": "Hikoya bir necha faoliyat turini birlashtiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-m12-5-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Filologiya fanlarini o'qitishda o'quvchilarning kommunikativ kompetensiyasini rivojlantirish: nutqiy faoliyat turlarini integratsiyalash usullari",
+    "question": "O'quvchining kommunikativ kompetensiyasini baholash uchun qaysi vosita mosroq?",
+    "image": null,
+    "options": {
+      "A": "Real muloqot vaziyatiga asoslangan rubrikali topshiriq",
+      "B": "Qoidalarni yodlashga asoslangan qisqa diktant",
+      "C": "Tanlov savollaridan iborat tezkor test",
+      "D": "O'qituvchining umumiy taassurotiga asoslangan baho"
+    },
+    "answer": "A",
+    "explanation": "Rubrika real muloqotdagi samaradorlikni mezonlar bo'yicha baholaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-1-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hozirgi o'zbek adabiy tilida nechta unli fonema mavjud?",
+    "image": null,
+    "options": {
+      "A": "5 ta",
+      "B": "6 ta",
+      "C": "8 ta",
+      "D": "9 ta"
+    },
+    "answer": "B",
+    "explanation": "A, o, o', u, e, i — oltita unli.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-2-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hozirgi o'zbek adabiy tilida undosh tovushlar soni nechta?",
+    "image": null,
+    "options": {
+      "A": "23 ta",
+      "B": "24 ta",
+      "C": "25 ta",
+      "D": "26 ta"
+    },
+    "answer": "B",
+    "explanation": "Undoshlar soni 24 ta deb qabul qilingan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-3-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi qatorda barcha qo'shimchalar so'z yasovchi?",
+    "image": null,
+    "options": {
+      "A": "-lar, -ning, -ni, -ga",
+      "B": "-roq, -ni, -ga, -lar",
+      "C": "-chi, -li, -lik, -siz",
+      "D": "-dan, -da, -ning, -ni"
+    },
+    "answer": "C",
+    "explanation": "Bular yangi ma'noli so'z hosil qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-4-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Rasmiy uslubning asosiy belgisi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Aniqlik, qolip shakllar va his-hayajonli bo'yoqning yo'qligi",
+      "B": "Obrazlilik va ko'chma ma'nolarning ko'pligi",
+      "C": "So'zlashuv so'zlari va iboralarning keng qo'llanishi",
+      "D": "Ritm, qofiya va badiiy tasvirga asoslanishi"
+    },
+    "answer": "A",
+    "explanation": "Rasmiy hujjatlar aniq va standart tilda yoziladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-5-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Agar yomg'ir yog'sa, sayrga chiqmaymiz» gapi qaysi turdagi ergash gapli qo'shma gap?",
+    "image": null,
+    "options": {
+      "A": "Payt ergash gapli qo'shma gap",
+      "B": "Shart ergash gapli qo'shma gap",
+      "C": "Sabab ergash gapli qo'shma gap",
+      "D": "Maqsad ergash gapli qo'shma gap"
+    },
+    "answer": "B",
+    "explanation": "«Agar» bog'lovchisi shart munosabatini bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-6-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi gapda vositasiz to'ldiruvchi ishtirok etgan?",
+    "image": null,
+    "options": {
+      "A": "Dilnoza sinfdoshiga qo'ng'iroq qildi.",
+      "B": "Dilnoza maktabda o'qiydi.",
+      "C": "Dilnoza uzoq yurdi.",
+      "D": "Dilnoza sinfdoshini tabrikladi."
+    },
+    "answer": "D",
+    "explanation": "Tushum kelishigidagi so'z vositasiz to'ldiruvchi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-7-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi so'zda harflar soni tovushlar sonidan ko'p?",
+    "image": null,
+    "options": {
+      "A": "Shahar",
+      "B": "Daryo",
+      "C": "Kitob",
+      "D": "Maktab"
+    },
+    "answer": "A",
+    "explanation": "«Sh» ikki harf, lekin bitta tovush.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-8-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi qatorda barcha so'zlar arab tilidan o'zlashgan?",
+    "image": null,
+    "options": {
+      "A": "non, suv, yer, qo'y",
+      "B": "bozor, dehqon, daryo, gul",
+      "C": "kitob, qalam, ilm, maktab",
+      "D": "stol, kassa, traktor, vokzal"
+    },
+    "answer": "C",
+    "explanation": "Birinchi qatordagi so'zlar arabcha.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-9-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Og'zi qulog'ida» iborasining ma'nosi qanday?",
+    "image": null,
+    "options": {
+      "A": "Juda xursand",
+      "B": "Juda g'azablangan",
+      "C": "Juda ochiq ko'ngil",
+      "D": "Qo'rqib ketgan"
+    },
+    "answer": "A",
+    "explanation": "Ibora ko'proq quvonch, xursandlikni bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-10-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi so'zlar juftligi omonim hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "tut (daraxt) – tut (ushla)",
+      "B": "katta uy – yirik bino",
+      "C": "yaxshi inson – yomon inson",
+      "D": "qalam bilan – ruchka bilan"
+    },
+    "answer": "A",
+    "explanation": "Omonimlar talaffuzi bir xil, ma'nosi har xil.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-11-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Bola yuvindi» gapidagi fe'l qaysi nisbatda?",
+    "image": null,
+    "options": {
+      "A": "Majhul nisbatda",
+      "B": "Orttirma nisbatda",
+      "C": "Birgalik nisbatda",
+      "D": "O'zlik nisbatda"
+    },
+    "answer": "D",
+    "explanation": "-in qo'shimchasi harakat bajaruvchining o'ziga qaytishini bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-12-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi qo'shimcha ravishdosh yasaydi?",
+    "image": null,
+    "options": {
+      "A": "-gach",
+      "B": "-gan",
+      "C": "-ish",
+      "D": "-uvchi"
+    },
+    "answer": "A",
+    "explanation": "-gach ravishdosh, -gan sifatdosh, -ish harakat nomi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-13-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi gap zidlov munosabatli bog'langan qo'shma gap?",
+    "image": null,
+    "options": {
+      "A": "Yomg'ir yog'di va qattiq shamol esdi.",
+      "B": "Yomg'ir yog'di, lekin biz sayrdan qaytmadik.",
+      "C": "Yoki bugun o'qiymiz, yoki ertaga yozamiz.",
+      "D": "Yomg'ir yog'ganda, biz uyda o'tirgan edik."
+    },
+    "answer": "B",
+    "explanation": "«Lekin» zidlov bog'lovchisi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-14-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi gapda kirish so'z ishtirok etgan?",
+    "image": null,
+    "options": {
+      "A": "Yomg'ir yog'adi.",
+      "B": "Aftidan, yomg'ir yog'adi.",
+      "C": "Kuz sovuq keldi.",
+      "D": "Bugun yomg'ir yog'di."
+    },
+    "answer": "B",
+    "explanation": "«Aftidan» so'zi fikrga munosabat bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-15-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Qutadg'u bilig» asarining muallifi kim?",
+    "image": null,
+    "options": {
+      "A": "Yusuf Xos Hojib",
+      "B": "Mahmud Koshg'ariy",
+      "C": "Ahmad Yassaviy",
+      "D": "Rabg'uziy"
+    },
+    "answer": "A",
+    "explanation": "Asar XI asrda yozilgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-16-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«O'quvchilarimizga» so'zida nechta qo'shimcha mavjud?",
+    "image": null,
+    "options": {
+      "A": "4 ta",
+      "B": "3 ta",
+      "C": "6 ta",
+      "D": "5 ta"
+    },
+    "answer": "D",
+    "explanation": "o'q + uv + chi + lar + imiz + ga.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-17-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Oqsoqol» so'zi qaysi usul bilan yasalgan?",
+    "image": null,
+    "options": {
+      "A": "Qo'shimcha qo'shish usuli",
+      "B": "Qisqartirish usuli",
+      "C": "Qo'shish (kompozitsiya) usuli",
+      "D": "So'z turkumi ko'chishi usuli"
+    },
+    "answer": "C",
+    "explanation": "Ikki mustaqil so'zning qo'shilishidan hosil bo'lgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-18-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ritorik so'roq nima?",
+    "image": null,
+    "options": {
+      "A": "Ma'lumot olish uchun beriladigan oddiy so'roq",
+      "B": "Javob talab qilmaydigan, fikrni kuchaytiruvchi so'roq",
+      "C": "Imtihonda beriladigan test savoli",
+      "D": "«Ha» yoki «yo'q» javobi talab qilinadigan so'roq"
+    },
+    "answer": "B",
+    "explanation": "Ritorik so'roq javob kutmaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-19-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kelishik qo'shimchalari qaysi tartibda to'g'ri keltirilgan?",
+    "image": null,
+    "options": {
+      "A": "Bosh, tushum, qaratqich, jo'nalish, chiqish, o'rin-payt",
+      "B": "Qaratqich, bosh, tushum, o'rin-payt, jo'nalish, chiqish",
+      "C": "Bosh, qaratqich, tushum, jo'nalish, o'rin-payt, chiqish",
+      "D": "Bosh, jo'nalish, qaratqich, tushum, o'rin-payt, chiqish"
+    },
+    "answer": "C",
+    "explanation": "Darslik tartibi: bosh – qaratqich – tushum – jo'nalish – o'rin-payt – chiqish.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-20-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Eng yaxshi» birikmasidagi sifat darajasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Oddiy daraja",
+      "B": "Qiyosiy daraja",
+      "C": "Orttirma daraja",
+      "D": "Kichraytirish darajasi"
+    },
+    "answer": "C",
+    "explanation": "«Eng» va «juda» orttirma daraja hosil qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-21-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Kimdir» olmoshi qaysi turga kiradi?",
+    "image": null,
+    "options": {
+      "A": "So'roq olmoshi",
+      "B": "Belgilash olmoshi",
+      "C": "Bo'lishsizlik olmoshi",
+      "D": "Gumon olmoshi"
+    },
+    "answer": "D",
+    "explanation": "-dir qo'shimchasi noaniqlik, gumon bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-22-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Uchun, kabi, sari» so'zlari qaysi turkumga mansub?",
+    "image": null,
+    "options": {
+      "A": "Bog'lovchi",
+      "B": "Yuklama",
+      "C": "Ravish",
+      "D": "Ko'makchi"
+    },
+    "answer": "D",
+    "explanation": "Ular ot va olmoshlarga bog'lanib, munosabat bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-23-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagi so'zlardan qaysi biri chiziqcha bilan yoziladigan juft so'z?",
+    "image": null,
+    "options": {
+      "A": "oqsoqol",
+      "B": "kitobxon",
+      "C": "ota-ona",
+      "D": "beshyog'och"
+    },
+    "answer": "C",
+    "explanation": "Juft so'zlar chiziqcha bilan yoziladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-24-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Kech kuz.» gapi qaysi turga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Atov gap",
+      "B": "Undov gap",
+      "C": "To'liq ikki tarkibli gap",
+      "D": "So'roq gap"
+    },
+    "answer": "A",
+    "explanation": "Ega va kesim ajralmagan, faqat ot bilan atovchi bir tarkibli gap.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-25-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Uyushiq bo'laklar orasida tinish belgisi qaysi gapda to'g'ri qo'yilgan?",
+    "image": null,
+    "options": {
+      "A": "Bog'da olma, nok, va uzum o'sadi.",
+      "B": "Bog'da, olma, nok va uzum o'sadi.",
+      "C": "Bog'da olma nok, uzum o'sadi.",
+      "D": "Bog'da olma, nok va uzum o'sadi."
+    },
+    "answer": "D",
+    "explanation": "«Va» bog'lovchisi oldidan vergul qo'yilmaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-26-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "So'zlarning ma'nosini o'rganuvchi tilshunoslik bo'limi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Fonetika",
+      "B": "Semasiologiya",
+      "C": "Morfologiya",
+      "D": "Orfografiya"
+    },
+    "answer": "B",
+    "explanation": "Semasiologiya so'z ma'nosini tadqiq etadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-27-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbek tili qaysi tillar guruhiga mansub?",
+    "image": null,
+    "options": {
+      "A": "Turkiy tillarning qipchoq guruhiga",
+      "B": "Eron tillari guruhiga",
+      "C": "Mo'g'ul tillari guruhiga",
+      "D": "Turkiy tillarning qarluq guruhiga"
+    },
+    "answer": "D",
+    "explanation": "O'zbek tili turkiy tillarning qarluq guruhiga kiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-28-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ko'chirma gapni o'zlashtirma gapga to'g'ri aylantirilgan javobni toping: U: «Men kelaman», dedi.",
+    "image": null,
+    "options": {
+      "A": "U dedi men kelaman.",
+      "B": "U kelishini aytdi.",
+      "C": "U: men kelaman, dedi.",
+      "D": "U kelaman dedi aytdi."
+    },
+    "answer": "B",
+    "explanation": "O'zlashtirma gapda egalik qo'shimchasi bilan ma'no saqlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-29-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Matnda «shunday qilib, demak, xullas» vositalari qaysi munosabatni bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Xulosa",
+      "B": "Zidlik",
+      "C": "Sabab",
+      "D": "Qiyoslash"
+    },
+    "answer": "A",
+    "explanation": "Bu vositalar fikrni yakunlash uchun qo'llanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-30-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "So'zga qo'shimchalar qo'shilishining to'g'ri tartibi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Kelishik – egalik – ko'plik",
+      "B": "Egalik – ko'plik – kelishik",
+      "C": "Egalik – kelishik – ko'plik",
+      "D": "Ko'plik – egalik – kelishik"
+    },
+    "answer": "D",
+    "explanation": "Masalan: kitob-lar-im-ga.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-31-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«O'qigan edim» shakli qaysi zamonni bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Hozirgi zamon davom fe'lini",
+      "B": "Kelasi zamon maqsad fe'lini",
+      "C": "Uzoq o'tgan zamonni",
+      "D": "Hozirgi-kelasi zamonni"
+    },
+    "answer": "C",
+    "explanation": "-gan edi shakli uzoq o'tgan zamon hosil qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-32-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi qatorda fe'l yasovchi qo'shimchalar berilgan?",
+    "image": null,
+    "options": {
+      "A": "-lik, -chi, -zor, -li",
+      "B": "-lar, -ning, -ni, -ga",
+      "C": "-la, -ay, -ar, -sira",
+      "D": "-roq, -gina, -dek, -day"
+    },
+    "answer": "C",
+    "explanation": "Masalan: ish → ishla, ko'p → ko'pay, oq → oqar.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-33-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi gapda ega ifodalanmagan (yashirin)?",
+    "image": null,
+    "options": {
+      "A": "Dilnoza maktabga keldi.",
+      "B": "Maktabga hamma keldi.",
+      "C": "Kimdir maktabga keldi.",
+      "D": "Maktabga keldim."
+    },
+    "answer": "D",
+    "explanation": "Egalik shaxs-son qo'shimchasi egani bildirib turibdi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-34-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaratqich aniqlovchi qaysi gapda ishtirok etgan?",
+    "image": null,
+    "options": {
+      "A": "Kitobning muqovasi yirtilgan.",
+      "B": "Yangi kitob juda tez keldi.",
+      "C": "Kitobni kecha kutubxonada o'qidim.",
+      "D": "Kitobda juda chiroyli rasm bor."
+    },
+    "answer": "A",
+    "explanation": "«Kitobning» so'zi qaratqich kelishigida.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-ona-d12-35-s12",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Qizil olma pishdi» gapida «qizil» so'zi qaysi gap bo'lagi?",
+    "image": null,
+    "options": {
+      "A": "Qaratqich aniqlovchi",
+      "B": "Sifatlovchi aniqlovchi",
+      "C": "Hol",
+      "D": "To'ldiruvchi"
+    },
+    "answer": "B",
+    "explanation": "Ot ma'nosidagi belgini bildirib, aniqlovchi vazifasida keladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-m12-1-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Эффективные стратегии объяснения сложных тем",
+    "question": "Что представляет собой скаффолдинг при объяснении сложной темы?",
+    "image": null,
+    "options": {
+      "A": "Пересказ параграфа учебника без каких-либо опор и подсказок для учеников",
+      "B": "Постоянное выполнение задания учителем вместо самого ученика на уроке",
+      "C": "Временную систему опор, которая постепенно снимается по мере усвоения материала",
+      "D": "Проверку домашнего задания в самом конце каждого учебного занятия"
+    },
+    "answer": "C",
+    "explanation": "Опоры даются в момент затруднения и убираются по мере освоения.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-m12-2-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Эффективные стратегии объяснения сложных тем",
+    "question": "Что предполагает стратегия объяснения «от ситуации к правилу»?",
+    "image": null,
+    "options": {
+      "A": "Наблюдение над материалом и самостоятельный вывод правила учениками",
+      "B": "Сообщение готового определения и последующее его заучивание учениками",
+      "C": "Немедленное выполнение контрольной работы без предварительных наблюдений",
+      "D": "Перечисление всех исключений до знакомства с самим правилом"
+    },
+    "answer": "A",
+    "explanation": "Ученики приходят к правилу через анализ примеров.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-m12-3-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Эффективные стратегии объяснения сложных тем",
+    "question": "Какая визуализация лучше всего помогает объяснить различие сложносочинённого и сложноподчинённого предложений?",
+    "image": null,
+    "options": {
+      "A": "Список новых слов для последующего заучивания наизусть",
+      "B": "Схема с типом связи и выделением главной и придаточной частей",
+      "C": "Яркий рисунок, не связанный с содержанием изучаемой темы",
+      "D": "Диктант из текста учебника без пояснений и схем"
+    },
+    "answer": "B",
+    "explanation": "Схема делает абстрактное отношение между частями наглядным.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-m12-4-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Эффективные стратегии объяснения сложных тем",
+    "question": "Когда объяснение через сравнение и сопоставление наиболее уместно?",
+    "image": null,
+    "options": {
+      "A": "Когда тема совершенно новая и не связана ни с одним известным явлением",
+      "B": "Когда требуется быстро продиктовать учащимся готовое определение",
+      "C": "Когда нужно разграничить смешиваемые явления, например -ТСЯ и -ТЬСЯ",
+      "D": "Когда необходимо провести итоговую проверку знаний всего класса"
+    },
+    "answer": "C",
+    "explanation": "Сопоставление помогает увидеть различие смежных понятий.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-m12-5-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Эффективные стратегии объяснения сложных тем",
+    "question": "Что должен содержать хороший опорный конспект по сложной теме?",
+    "image": null,
+    "options": {
+      "A": "Полный текст параграфа, переписанный слово в слово учениками",
+      "B": "Только список правил без примеров и без схем применения",
+      "C": "Рисунки на свободную тему без связи с изучаемым материалом",
+      "D": "Краткую наглядную схему с ключевыми словами и примерами"
+    },
+    "answer": "D",
+    "explanation": "Опорный конспект сворачивает содержание в запоминающуюся модель.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-1-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Определите вид подчинительной связи в словосочетании «читать книгу».",
+    "image": null,
+    "options": {
+      "A": "Управление",
+      "B": "Согласование",
+      "C": "Примыкание",
+      "D": "Координация"
+    },
+    "answer": "A",
+    "explanation": "Зависимое слово стоит в форме винительного падежа, требуемой глаголом.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-2-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите словосочетание со связью «примыкание».",
+    "image": null,
+    "options": {
+      "A": "новая книга",
+      "B": "читать книгу",
+      "C": "говорить тихо",
+      "D": "дом брата"
+    },
+    "answer": "C",
+    "explanation": "Наречие связано с глаголом только по смыслу, без изменения формы.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-3-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "К какому типу односоставных предложений относится «Светает»?",
+    "image": null,
+    "options": {
+      "A": "Определённо-личное",
+      "B": "Неопределённо-личное",
+      "C": "Безличное",
+      "D": "Назывное"
+    },
+    "answer": "C",
+    "explanation": "Главный член выражен безличным глаголом.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-4-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком предложении главный член является определённо-личным?",
+    "image": null,
+    "options": {
+      "A": "Говорят, что будет дождь.",
+      "B": "Темнеет.",
+      "C": "Тишина.",
+      "D": "Люблю грозу в начале мая."
+    },
+    "answer": "D",
+    "explanation": "Сказуемое в 1-м лице, подлежащее подразумевается.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-5-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Определите причастие «написавший».",
+    "image": null,
+    "options": {
+      "A": "Страдательное, прошедшего времени, совершенного вида",
+      "B": "Действительное, настоящего времени, несовершенного вида",
+      "C": "Действительное, прошедшего времени, совершенного вида",
+      "D": "Страдательное, настоящего времени, несовершенного вида"
+    },
+    "answer": "C",
+    "explanation": "Суффикс -вш- образует действительные причастия прошедшего времени.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-6-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите страдательное причастие.",
+    "image": null,
+    "options": {
+      "A": "читающий",
+      "B": "прочитанный",
+      "C": "читавший",
+      "D": "читая"
+    },
+    "answer": "B",
+    "explanation": "Суффикс -нн- образует страдательные причастия.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-7-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите деепричастие совершенного вида.",
+    "image": null,
+    "options": {
+      "A": "читая",
+      "B": "читающий",
+      "C": "прочитанный",
+      "D": "прочитав"
+    },
+    "answer": "D",
+    "explanation": "Деепричастие на -в отвечает на вопрос «что сделав?».",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-8-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Какое предложение содержит деепричастный оборот?",
+    "image": null,
+    "options": {
+      "A": "Увидевший друга мальчик улыбнулся.",
+      "B": "Он улыбался другу.",
+      "C": "Мальчик, радостный от встречи, улыбнулся.",
+      "D": "Увидев друга, он улыбнулся."
+    },
+    "answer": "D",
+    "explanation": "Деепричастие с зависимыми словами образует оборот.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-9-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите глагол II спряжения.",
+    "image": null,
+    "options": {
+      "A": "видеть",
+      "B": "ждать",
+      "C": "сеять",
+      "D": "читать"
+    },
+    "answer": "A",
+    "explanation": "Глаголы на -ить и исключения (смотреть, видеть, держать, слышать и др.).",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-10-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите предложение с обособленным приложением.",
+    "image": null,
+    "options": {
+      "A": "Казань, столица Татарстана, — город.",
+      "B": "Город Казань очень красивый и большой.",
+      "C": "Мы приехали в город Казань вчера.",
+      "D": "Река Волга очень длинная и широкая."
+    },
+    "answer": "A",
+    "explanation": "Приложение с пояснительными словами обособляется запятыми.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-11-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите существительное, которое употребляется только во множественном числе.",
+    "image": null,
+    "options": {
+      "A": "книги",
+      "B": "дома",
+      "C": "окна",
+      "D": "ножницы"
+    },
+    "answer": "D",
+    "explanation": "У слова «ножницы» нет формы единственного числа.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-12-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Какое из существительных является разносклоняемым?",
+    "image": null,
+    "options": {
+      "A": "мышь",
+      "B": "окно",
+      "C": "время",
+      "D": "семья"
+    },
+    "answer": "C",
+    "explanation": "Слова на -мя (время, имя) изменяются особым образом.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-13-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Определите способ образования слова «подснежник».",
+    "image": null,
+    "options": {
+      "A": "Сложение",
+      "B": "Приставочно-суффиксальный",
+      "C": "Приставочный",
+      "D": "Суффиксальный"
+    },
+    "answer": "B",
+    "explanation": "Под- + снег + -ник.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-14-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Выделите корень слова «переписывать».",
+    "image": null,
+    "options": {
+      "A": "пере-",
+      "B": "-писыв-",
+      "C": "-ыва-",
+      "D": "-пис-"
+    },
+    "answer": "D",
+    "explanation": "Однокоренные: писать, письмо, подпись.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-15-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "К какому стилю речи относится высказывание «Настоящим довожу до вашего сведения»?",
+    "image": null,
+    "options": {
+      "A": "Научному",
+      "B": "Публицистическому",
+      "C": "Официально-деловому",
+      "D": "Разговорному"
+    },
+    "answer": "C",
+    "explanation": "Канцелярские обороты характерны для делового стиля.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-16-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Какое средство выразительности использовано в предложении «Тысячу раз просил тебя помочь»?",
+    "image": null,
+    "options": {
+      "A": "Литота",
+      "B": "Олицетворение",
+      "C": "Метонимия",
+      "D": "Гипербола"
+    },
+    "answer": "D",
+    "explanation": "Намеренное преувеличение — гипербола.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-17-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Какое средство выразительности использовано в предложении «Осень шла по аллеям»?",
+    "image": null,
+    "options": {
+      "A": "Олицетворение",
+      "B": "Антитеза",
+      "C": "Градация",
+      "D": "Оксюморон"
+    },
+    "answer": "A",
+    "explanation": "Явлению природы приписаны свойства живого существа.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-18-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Какой приём использован в словосочетании «живой труп»?",
+    "image": null,
+    "options": {
+      "A": "Эпитет",
+      "B": "Метафора",
+      "C": "Оксюморон",
+      "D": "Сравнение"
+    },
+    "answer": "C",
+    "explanation": "Соединены противоположные по смыслу понятия.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-19-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Каким жанром определил роман «Евгений Онегин» его автор?",
+    "image": null,
+    "options": {
+      "A": "Поэма",
+      "B": "Повесть в стихах",
+      "C": "Баллада",
+      "D": "Роман в стихах"
+    },
+    "answer": "D",
+    "explanation": "Пушкин назвал его «романом в стихах».",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-20-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Как определил жанр «Мёртвых душ» сам автор?",
+    "image": null,
+    "options": {
+      "A": "Роман",
+      "B": "Повесть",
+      "C": "Комедия",
+      "D": "Поэма"
+    },
+    "answer": "D",
+    "explanation": "Гоголь назвал произведение поэмой.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-21-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "К какому литературному направлению относится роман «Герой нашего времени»?",
+    "image": null,
+    "options": {
+      "A": "Сентиментализм",
+      "B": "Реализм",
+      "C": "Классицизм",
+      "D": "Футуризм"
+    },
+    "answer": "B",
+    "explanation": "Это первый русский психологический роман, реалистическое произведение.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-22-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Какой раздел науки о языке изучает происхождение слов?",
+    "image": null,
+    "options": {
+      "A": "Этимология",
+      "B": "Фразеология",
+      "C": "Лексикография",
+      "D": "Морфемика"
+    },
+    "answer": "A",
+    "explanation": "Этимология исследует историю и происхождение слова.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-23-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Что значит фразеологизм «бить баклуши»?",
+    "image": null,
+    "options": {
+      "A": "Усердно трудиться",
+      "B": "Бездельничать",
+      "C": "Громко ругаться",
+      "D": "Торопиться"
+    },
+    "answer": "B",
+    "explanation": "Фразеологизм означает праздно проводить время.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-24-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Укажите предложение с придаточным причины.",
+    "image": null,
+    "options": {
+      "A": "Он сказал, что опоздает.",
+      "B": "Когда он пришёл, начался дождь.",
+      "C": "Он опоздал, потому что проспал.",
+      "D": "Он пришёл, чтобы помочь."
+    },
+    "answer": "C",
+    "explanation": "Союз «потому что» присоединяет придаточное причины.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-25-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком предложении есть придаточное определительное?",
+    "image": null,
+    "options": {
+      "A": "Я знаю, что он придёт.",
+      "B": "Если будет время, зайду.",
+      "C": "Книга, которую я читаю, интересная.",
+      "D": "Он говорил так, будто всё знал."
+    },
+    "answer": "C",
+    "explanation": "Придаточное отвечает на вопрос «какая книга?».",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-26-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Сколько грамматических основ в предложении «Когда пошёл дождь, мы вернулись домой, потому что промокли»?",
+    "image": null,
+    "options": {
+      "A": "Три",
+      "B": "Две",
+      "C": "Четыре",
+      "D": "Одна"
+    },
+    "answer": "A",
+    "explanation": "Пошёл дождь; мы вернулись; (мы) промокли.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-27-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком слове нет ни одного звонкого согласного звука?",
+    "image": null,
+    "options": {
+      "A": "шапка",
+      "B": "город",
+      "C": "дождь",
+      "D": "ветер"
+    },
+    "answer": "A",
+    "explanation": "Ш, п, к — глухие согласные.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-28-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком слове звуков больше, чем букв?",
+    "image": null,
+    "options": {
+      "A": "мама",
+      "B": "ёлка",
+      "C": "стол",
+      "D": "окно"
+    },
+    "answer": "B",
+    "explanation": "Буква «ё» в начале слова обозначает два звука: [й'о].",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-29-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком слове мягкий знак является разделительным?",
+    "image": null,
+    "options": {
+      "A": "конь",
+      "B": "мышь",
+      "C": "нить",
+      "D": "семья"
+    },
+    "answer": "D",
+    "explanation": "Ь пишется между согласной и гласной Я.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-30-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Орфоэпия: у какого слова первый слог ударный?",
+    "image": null,
+    "options": {
+      "A": "красивее",
+      "B": "средства",
+      "C": "звонишь",
+      "D": "щавель"
+    },
+    "answer": "B",
+    "explanation": "Правильно: сре́дства; краси́вее, звони́шь, щаве́ль.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-31-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Определите главное слово в словосочетании «белый снег».",
+    "image": null,
+    "options": {
+      "A": "снег",
+      "B": "белый",
+      "C": "оба слова равноправны",
+      "D": "главного слова нет"
+    },
+    "answer": "A",
+    "explanation": "Вопрос ставится от главного слова к зависимому.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-32-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "В каком предложении существительное стоит в творительном падеже?",
+    "image": null,
+    "options": {
+      "A": "Мальчик говорит об успехе.",
+      "B": "Мальчик гордится успехом.",
+      "C": "Мальчик рад успеху.",
+      "D": "Мальчик добился успеха."
+    },
+    "answer": "B",
+    "explanation": "Гордится (чем?) успехом — Т. п.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-33-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Какой знак препинания нужен в предложении «Я не пошёл гулять … на улице шёл дождь»?",
+    "image": null,
+    "options": {
+      "A": "Двоеточие",
+      "B": "Тире",
+      "C": "Запятая",
+      "D": "Точка с запятой"
+    },
+    "answer": "A",
+    "explanation": "Вторая часть указывает причину.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-34-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Какое предложение с прямой речью оформлено верно?",
+    "image": null,
+    "options": {
+      "A": "«Я приду». — сказал он.",
+      "B": "«Я приду», — сказал он.",
+      "C": "«Я приду», сказал он.",
+      "D": "«Я приду» сказал он."
+    },
+    "answer": "B",
+    "explanation": "После прямой речи ставится запятая и тире перед словами автора.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-rus-d12-35-s12",
+    "subject": "Rus tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Какой знак препинания нужен перед словами «потому что» в сложном предложении?",
+    "image": null,
+    "options": {
+      "A": "Двоеточие",
+      "B": "Запятая",
+      "C": "Тире",
+      "D": "Точка с запятой"
+    },
+    "answer": "B",
+    "explanation": "Придаточное причины отделяется запятой.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-m12-1-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Tadbirkorlik loyihasi ko'rgazmasida o'quvchi loyihasining asosiy baholash mezoni qaysi?",
+    "image": null,
+    "options": {
+      "A": "G'oya yangiligi va amalga oshuvchanligi",
+      "B": "Stend rangining jozibadorligi",
+      "C": "Taqdimot davomiyligining uzunligi",
+      "D": "Loyiha muallifining sinfdagi o'rni"
+    },
+    "answer": "A",
+    "explanation": "Loyiha g'oya va uning real amalga oshishi bilan baholanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-m12-2-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Biznes-rejaning dastlabki bo'limi odatda qaysi?",
+    "image": null,
+    "options": {
+      "A": "Loyiha mohiyati va bozor tahlili",
+      "B": "Moliyaviy hisobot yakunlari",
+      "C": "Mahsulot reklama roligi",
+      "D": "Xodimlar ro'yxati"
+    },
+    "answer": "A",
+    "explanation": "Reja g'oya va bozorni tahlil qilishdan boshlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-m12-3-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Ko'rgazmada loyihaning iqtisodiy samaradorligini ko'rsatuvchi eng muhim ko'rsatkich qaysi?",
+    "image": null,
+    "options": {
+      "A": "Stenddagi plakat soni",
+      "B": "Xarajat va daromad nisbati",
+      "C": "Mehmonlarning kelish vaqti",
+      "D": "Taqdimotchi kiyimi"
+    },
+    "answer": "B",
+    "explanation": "Samaradorlik xarajat va foyda solishtirilganda aniqlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-m12-4-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Loyiha ko'rgazmasida baholash mezonlari qachon e'lon qilinishi lozim?",
+    "image": null,
+    "options": {
+      "A": "Ko'rgazma tugagandan keyin",
+      "B": "Natijalar chiqarilganda",
+      "C": "Tayyorgarlik boshlanishidan oldin",
+      "D": "Baholash jarayonida"
+    },
+    "answer": "C",
+    "explanation": "Mezonlar oldindan ma'lum bo'lsa, baholash shaffof bo'ladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-m12-5-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "question": "Tadbirkorlik loyihasida xavflarni tahlil qilish nima uchun kerak?",
+    "image": null,
+    "options": {
+      "A": "Loyiha hajmini kattalashtirish uchun",
+      "B": "Taqdimotni uzaytirish uchun",
+      "C": "Reklama xarajatini oshirish uchun",
+      "D": "Kutilmagan muammolarga tayyorlanish uchun"
+    },
+    "answer": "D",
+    "explanation": "Xavflar oldindan aniqlansa, ularni kamaytirish mumkin.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-1-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Qo'shilgan qiymat» tushunchasi nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Mahsulot ishlab chiqarish hajmining oshishini",
+      "B": "Davlatga to'lanadigan soliqning umumiy miqdorini",
+      "C": "Sotuv narxi bilan xomashyo xarajati farqini",
+      "D": "Kreditga to'lanadigan foiz miqdorini"
+    },
+    "answer": "C",
+    "explanation": "Qo'shilgan qiymat ishlab chiqarish natijasida yaratilgan yangi qiymatdir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-2-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mahsulot tannarxi 6000 so'm, sotish narxi 8000 so'm. 100 dona sotilsa foyda necha so'm bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "20 000 so'm",
+      "B": "200 000 so'm",
+      "C": "800 000 so'm",
+      "D": "600 000 so'm"
+    },
+    "answer": "B",
+    "explanation": "Bir dona foyda 2000 so'm, 100 dona uchun 200 000 so'm.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-3-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Rentabellik (foydalilik) darajasi qanday topiladi?",
+    "image": null,
+    "options": {
+      "A": "Xarajatni foydaga bo'lib topiladi",
+      "B": "Narxdan xarajat ayirib, narxga bo'linadi",
+      "C": "Foyda va xarajat qo'shiladi",
+      "D": "Foyda xarajatga bo'linib, 100 ga ko'paytiriladi"
+    },
+    "answer": "D",
+    "explanation": "Rentabellik = foyda / xarajat × 100%.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-4-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xarajat 4000 so'm, foyda 1000 so'm. Rentabellik necha foiz?",
+    "image": null,
+    "options": {
+      "A": "20%",
+      "B": "25%",
+      "C": "40%",
+      "D": "10%"
+    },
+    "answer": "B",
+    "explanation": "1000 / 4000 × 100 = 25%.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-5-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Doimiy xarajatga qaysi misol kiradi?",
+    "image": null,
+    "options": {
+      "A": "Ijara haqi",
+      "B": "Xomashyo narxi",
+      "C": "Sotuvchiga sotuvga qarab to'lanadigan mukofot",
+      "D": "Qadoqlash materiali narxi"
+    },
+    "answer": "A",
+    "explanation": "Ijara haqi ishlab chiqarish hajmiga bog'liq emas.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-6-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zgaruvchan xarajatga qaysi misol kiradi?",
+    "image": null,
+    "options": {
+      "A": "Xomashyo xarajati",
+      "B": "Binoning ijara haqi",
+      "C": "Ma'muriy xodim oyligi",
+      "D": "Reklama shartnomasi"
+    },
+    "answer": "A",
+    "explanation": "Xomashyo ishlab chiqarish hajmiga qarab o'zgaradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-7-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Rentabellikdan farqli, «likvidlik» nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Korxona mol-mulkining umumiy hajmini",
+      "B": "Mahsulot sifatining yuqori darajasini",
+      "C": "Aktivni tez pulga aylantirish qobiliyatini",
+      "D": "Xodimlar sonining yetarliligini"
+    },
+    "answer": "C",
+    "explanation": "Likvidlik aktivlarning pulga tez aylanishini ko'rsatadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-8-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Doimiy xarajat 12 000 so'm, bir dona foyda marjasi 3000 so'm. Zararsizlik nuqtasi necha dona?",
+    "image": null,
+    "options": {
+      "A": "3 dona",
+      "B": "36 dona",
+      "C": "9 dona",
+      "D": "4 dona"
+    },
+    "answer": "D",
+    "explanation": "12 000 / 3000 = 4 dona.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-9-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Marketingning 4P modeliga qaysi biri kirmaydi?",
+    "image": null,
+    "options": {
+      "A": "Mahsulot",
+      "B": "Narx",
+      "C": "Joy",
+      "D": "Mijoz"
+    },
+    "answer": "D",
+    "explanation": "4P: mahsulot, narx, joy, ilgari surish.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-10-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Kichik biznes subyektini ro'yxatdan o'tkazish qaysi organda amalga oshiriladi?",
+    "image": null,
+    "options": {
+      "A": "Davlat xizmatlari markazida",
+      "B": "Maktab pedagogik kengashida",
+      "C": "Mahalla fuqarolar yig'inida",
+      "D": "Ota-onalar qo'mitasi yig'ilishida"
+    },
+    "answer": "A",
+    "explanation": "Tadbirkorlik subyektlari davlat xizmatlari orqali ro'yxatdan o'tadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-11-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tadbirkorlikda «innovatsiya» nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Eski mahsulotni arzonlashtirishni",
+      "B": "Mahsulotni o'zgartirmay sotishni",
+      "C": "Yangi mahsulot yoki usulni joriy etishni",
+      "D": "Raqobatchini taqlid qilishni"
+    },
+    "answer": "C",
+    "explanation": "Innovatsiya yangilikni joriy qilishdir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-12-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "SWOT tahlilida «W» harfi nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Imkoniyatlar",
+      "B": "Xavflar",
+      "C": "Zaif tomonlar",
+      "D": "Kuchli tomonlar"
+    },
+    "answer": "C",
+    "explanation": "W — weaknesses, ya'ni zaif tomonlar.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-13-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Talab va taklif tengligi qaysi narxni belgilaydi?",
+    "image": null,
+    "options": {
+      "A": "Eng yuqori narxni",
+      "B": "Eng past narxni",
+      "C": "Davlat narxini",
+      "D": "Muvozanat narxini"
+    },
+    "answer": "D",
+    "explanation": "Muvozanat narxida talab taklifga teng.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-14-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mahsulot narxi oshganda, boshqa sharoitlar o'zgarmasa, talab qanday o'zgaradi?",
+    "image": null,
+    "options": {
+      "A": "Kamayadi",
+      "B": "Oshadi",
+      "C": "O'zgarmaydi",
+      "D": "Ikki baravar oshadi"
+    },
+    "answer": "A",
+    "explanation": "Talab qonuniga ko'ra narx oshsa, talab kamayadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-15-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Loyihaga zarur boshlang'ich kapital 5 mln so'm. Shundan 2 mln o'z mablag'i bo'lsa, qarz kerak bo'lgan miqdor qancha?",
+    "image": null,
+    "options": {
+      "A": "2 mln so'm",
+      "B": "7 mln so'm",
+      "C": "5 mln so'm",
+      "D": "3 mln so'm"
+    },
+    "answer": "D",
+    "explanation": "5 − 2 = 3 mln so'm.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-16-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Biznes-rejada «moliyaviy reja» bo'limida nima ko'rsatiladi?",
+    "image": null,
+    "options": {
+      "A": "Xodimlarning oilaviy ahvoli ro'yxati",
+      "B": "Daromad, xarajat va foyda hisob-kitobi",
+      "C": "Mahsulot rangi va qadog'i tavsifi",
+      "D": "Ofis manzilining tarixiy tavsifi"
+    },
+    "answer": "B",
+    "explanation": "Moliyaviy reja pul oqimini hisoblaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-17-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mijozlar ehtiyojini o'rganishning eng ishonchli usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Taxminiy o'ylash",
+      "B": "Raqobatchini ko'chirish",
+      "C": "So'rovnoma va suhbat",
+      "D": "Tasodifiy tanlov"
+    },
+    "answer": "C",
+    "explanation": "So'rovnoma real talabni aniqlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-18-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ko'rgazma taqdimotida loyihani himoya qilishda o'quvchi nimani birinchi navbatda ko'rsatadi?",
+    "image": null,
+    "options": {
+      "A": "Dizayn chiroyini",
+      "B": "Muammo va uning yechimini",
+      "C": "Jamoa a'zolari ro'yxatini",
+      "D": "Reklama jingilini"
+    },
+    "answer": "B",
+    "explanation": "Loyiha muammoni hal qilgani bilan qimmatli.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-19-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Franchayzing nima?",
+    "image": null,
+    "options": {
+      "A": "Davlat mulkini auksionda sotish",
+      "B": "Brenddan shartnoma bilan foydalanish",
+      "C": "Soliq to'lash turi",
+      "D": "Bank krediti turi"
+    },
+    "answer": "B",
+    "explanation": "Franchayzingda brend huquqi shartnoma bilan beriladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tad-d12-20-s12",
+    "subject": "Tadbirkorlik asoslari",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi hujjat tadbirkorning daromad va xarajat hisobini yuritishga xizmat qiladi?",
+    "image": null,
+    "options": {
+      "A": "Hisob-kitob daftari",
+      "B": "Sinf ro'yxati jurnali",
+      "C": "Haftalik dars jadvali",
+      "D": "Xodimlar tabeli"
+    },
+    "answer": "A",
+    "explanation": "Hisob-kitob moliyaviy ko'rsatkichni yuritadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-m12-1-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Muammoga asoslangan ta'lim (PBL) asosidagi tarix darsida eng avval nima amalga oshiriladi?",
+    "image": null,
+    "options": {
+      "A": "Mavzuning tayyor ta'rifi o'quvchilarga yodlatiladi va darhol so'raladi",
+      "B": "Yangi mavzu yuzasidan yakuniy test o'tkazilib, baho qo'yib chiqiladi",
+      "C": "O'qituvchi muammoning tayyor yechimini birinchi bo'lib bayon etadi",
+      "D": "Muammoli vaziyat yaratilib, o'quvchilar uning mohiyatini aniqlaydi"
+    },
+    "answer": "D",
+    "explanation": "PBL o'quvchi duch keladigan muammodan boshlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-m12-2-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Tarixiy keys-stadi metodida o'qituvchining asosiy vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Keysning tayyor yechimini birinchi bo'lib o'zi aytib berib qo'yish",
+      "B": "Voqealar sanalarini diktant shaklida yozdirib, yodlatib chiqish",
+      "C": "O'quvchilarni dalillar tahliliga va xulosani asoslashga yo'naltirish",
+      "D": "Keys yuzasidan o'quvchilar fikrini baholamasdan o'tkazib yuborish"
+    },
+    "answer": "C",
+    "explanation": "Keysda o'qituvchi yo'naltiruvchi, tahlilni esa o'quvchi bajaradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-m12-3-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Sokratik usulning mohiyati nimadan iborat?",
+    "image": null,
+    "options": {
+      "A": "Tayyor xulosani uzluksiz ma'ruza shaklida tushuntirib berish",
+      "B": "Mavzu bo'yicha tezkor test savollarini ketma-ket berib borish",
+      "C": "Yo'naltiruvchi savollar orqali o'quvchini xulosaga o'zi yetaklash",
+      "D": "Mavzuni takrorlash maqsadida uzoq yozma ish topshirib borish"
+    },
+    "answer": "C",
+    "explanation": "Savollar o'quvchining mustaqil fikrlashini uyg'otadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-m12-4-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Narrativ hikoya usuli tarix darsida qanday ta'limiy imkoniyat beradi?",
+    "image": null,
+    "options": {
+      "A": "Sanalarni tez yodlatish orqali xotirani mashq qildirib boradi",
+      "B": "Voqeani shaxs nuqtai nazaridan bayon etib, empatiyani rivojlantiradi",
+      "C": "Darslik matnini so'zma-so'z qayta hikoya qildirishga yordam beradi",
+      "D": "Sinfdagi a'lochi o'quvchilargagina mustaqil ish topshiradi"
+    },
+    "answer": "B",
+    "explanation": "Hikoya orqali o'quvchi voqea ishtirokchisining holatini his qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-m12-5-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Muammoli vaziyatni loyihalashda o'quvchilarni izlanishga yo'naltiruvchi savol qanday bo'lishi kerak?",
+    "image": null,
+    "options": {
+      "A": "Dalil va fikr yuritishni talab qiladigan ochiq savol",
+      "B": "Yagona sanani so'raydigan oddiy yopiq savol",
+      "C": "Javobi darslikda aynan yozilgan, yodlanadigan savol",
+      "D": "«Ha» yoki «yo'q» deb javob beriladigan savol"
+    },
+    "answer": "A",
+    "explanation": "Ochiq savol bir nechta yechim va asoslash imkonini beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-1-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagi voqealar qaysi javobda xronologik tartibda berilgan?",
+    "image": null,
+    "options": {
+      "A": "Xiva xonligi protektorati – Toshkentning bosib olinishi – Qo'qon xonligining tugatilishi",
+      "B": "Qo'qon xonligining tugatilishi – Toshkentning bosib olinishi – Xiva xonligi protektorati",
+      "C": "Toshkentning bosib olinishi – Xiva xonligi protektorati – Qo'qon xonligining tugatilishi",
+      "D": "Toshkentning bosib olinishi – Qo'qon xonligining tugatilishi – Xiva xonligi protektorati"
+    },
+    "answer": "C",
+    "explanation": "1865, 1873 va 1876-yillar.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-2-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xiva xonligining Rossiyaga vassal qaramligini rasmiylashtirgan shartnoma qaysi?",
+    "image": null,
+    "options": {
+      "A": "Nerchinsk shartnomasi",
+      "B": "Brest sulhi",
+      "C": "Gandimiyon shartnomasi (1873)",
+      "D": "Turkmanchoy shartnomasi"
+    },
+    "answer": "C",
+    "explanation": "Gandimiyon shartnomasi 1873-yilda imzolangan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-3-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "1865-yilda Toshkentga hujum qilib, uni egallagan rus generali kim?",
+    "image": null,
+    "options": {
+      "A": "K.P. fon Kaufman",
+      "B": "M.G. Chernyayev",
+      "C": "M.D. Skobelev",
+      "D": "V.A. Perovskiy"
+    },
+    "answer": "B",
+    "explanation": "Toshkent 1865-yil iyunda Chernyayev tomonidan bosib olindi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-4-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston SSR qachon tashkil etilgan (milliy-hududiy chegaralanish natijasida)?",
+    "image": null,
+    "options": {
+      "A": "1920-yil 2-sentabr",
+      "B": "1924-yil 27-oktabr",
+      "C": "1925-yil 13-may",
+      "D": "1936-yil 5-dekabr"
+    },
+    "answer": "B",
+    "explanation": "Milliy-hududiy chegaralanish natijasida 1924-yil oktabrda tuzildi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-5-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mahmudxo'ja Behbudiy 1913-yilda Samarqandda qaysi nashrni chiqara boshlagan?",
+    "image": null,
+    "options": {
+      "A": "«Sadoi Turkiston» gazetasini",
+      "B": "«Oyna» jurnalini",
+      "C": "«Taraqqiy» gazetasini",
+      "D": "«Hurriyat» gazetasini"
+    },
+    "answer": "B",
+    "explanation": "«Oyna» jurnali 1913–1915-yillarda Samarqandda chiqqan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-6-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "751-yildagi Talas jangi qaysi oqibatlarga olib keldi?",
+    "image": null,
+    "options": {
+      "A": "Xitoy g'alaba qozonib, Movarounnahr Tan imperiyasi tarkibiga kirdi",
+      "B": "Arablar g'alaba qozondi, Xitoy ta'siri Movarounnahrdan chiqdi",
+      "C": "Arablar Xitoyga qarshi yurishlarni davom ettirib, Pekinni egalladi",
+      "D": "Ikki tomon sulh tuzib, savdo yo'llarini yopib qo'ydi"
+    },
+    "answer": "B",
+    "explanation": "Jang Markaziy Osiyoda arablar mavqeini mustahkamladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-7-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "1402-yildagi Ankara jangida Amir Temur qaysi sultonni mag'lub etdi?",
+    "image": null,
+    "options": {
+      "A": "Mehmed II ni",
+      "B": "Sulaymon Qonuniyni",
+      "C": "Boyazid I Yildirimni",
+      "D": "Murod II ni"
+    },
+    "answer": "C",
+    "explanation": "Usmonlilar sultoni Boyazid asirga olindi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-8-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "1526-yilgi Panipat jangi qanday tarixiy voqea bilan bog'liq?",
+    "image": null,
+    "options": {
+      "A": "Delhi sultonligining tashkil topishi bilan",
+      "B": "Qo'qon xonligining tugatilishi bilan",
+      "C": "Nodirshohning Hindistonga yurishi bilan",
+      "D": "Boburiylar saltanatining asos solinishi bilan"
+    },
+    "answer": "D",
+    "explanation": "Bobur Ibrohim Lodiyni mag'lub qilib, Hindistonda hokimiyatni egalladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-9-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Nodirshohning Hindistonga yurishi va Dehlini egallashi qaysi yilga to'g'ri keladi?",
+    "image": null,
+    "options": {
+      "A": "1722-yil",
+      "B": "1747-yil",
+      "C": "1739-yil",
+      "D": "1757-yil"
+    },
+    "answer": "C",
+    "explanation": "Nodirshoh 1739-yilda Dehlini egallagan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-10-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "1868-yilgi shartnomaga ko'ra Buxoro amirligi qanday maqomga ega bo'ldi?",
+    "image": null,
+    "options": {
+      "A": "Rossiyaga vassal qaram davlat",
+      "B": "To'liq mustaqil davlat",
+      "C": "Xiva xonligi bilan birlashgan davlat",
+      "D": "Qo'qon xonligi tarkibidagi viloyat"
+    },
+    "answer": "A",
+    "explanation": "Amirlik tashqi siyosatda mustaqilligini yo'qotdi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-11-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "1916-yilgi Turkiston qo'zg'olonining bevosita sababi nima bo'lgan?",
+    "image": null,
+    "options": {
+      "A": "Paxta xomashyosi narxining keskin va birdan tushib ketishi",
+      "B": "Diniy maktablarning yopib qo'yilishi to'g'risidagi qaror",
+      "C": "Yangi yer solig'ining mahalliy aholiga joriy etilishi",
+      "D": "Aholini mardikorlikka majburan safarbar etish haqidagi farmon"
+    },
+    "answer": "D",
+    "explanation": "Farmon 1916-yil iyunda e'lon qilindi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-12-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ikkinchi jahon urushi qaysi sanada boshlangan hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "1939-yil 1-sentabr",
+      "B": "1938-yil 29-sentabr",
+      "C": "1939-yil 23-avgust",
+      "D": "1941-yil 22-iyun"
+    },
+    "answer": "A",
+    "explanation": "Germaniyaning Polshaga hujumi urushning boshlanishi sanaladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-13-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Birlashgan Millatlar Tashkiloti Ustavi qaysi shaharda imzolangan?",
+    "image": null,
+    "options": {
+      "A": "San-Frantsiskoda",
+      "B": "Nyu-Yorkda",
+      "C": "Yaltada",
+      "D": "Potsdamda"
+    },
+    "answer": "A",
+    "explanation": "Ustav 1945-yil iyunda San-Frantsisko konferensiyasida imzolandi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-14-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "1945-yil fevralidagi Yalta konferensiyasida qaysi davlat rahbarlari ishtirok etgan?",
+    "image": null,
+    "options": {
+      "A": "Trumen, Attli va Stalin",
+      "B": "Ruzvelt, de Goll va Stalin",
+      "C": "Trumen, Cherchill va de Goll",
+      "D": "Ruzvelt, Cherchill va Stalin"
+    },
+    "answer": "D",
+    "explanation": "Truman va Attli esa Potsdam konferensiyasida ishtirok etgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-15-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Marshall rejasining maqsadi nima edi?",
+    "image": null,
+    "options": {
+      "A": "Yevropada AQSh boshchiligida yangi harbiy blok tuzishni tashkil etish",
+      "B": "Urushdan zarar ko'rgan Yevropa iqtisodiyotini AQSh yordamida tiklash",
+      "C": "Mustamlaka xalqlarga mustaqillik berishni tezlashtirib borish",
+      "D": "Germaniyani bir nechta mustaqil davlatga bo'lib tashlab qo'yish"
+    },
+    "answer": "B",
+    "explanation": "Reja 1947-yil e'lon qilingan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-16-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Berlin devori qaysi sanada ochilib, qulash jarayoni boshlangan?",
+    "image": null,
+    "options": {
+      "A": "1990-yil 3-oktabr",
+      "B": "1991-yil 26-dekabr",
+      "C": "1989-yil 9-noyabr",
+      "D": "1987-yil 12-iyun"
+    },
+    "answer": "C",
+    "explanation": "Devor 1961-yilda qurilgan, 1989-yil noyabrda chegara ochilgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-17-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Yevropa Ittifoqi nomini rasmiy ravishda joriy qilgan shartnoma qaysi?",
+    "image": null,
+    "options": {
+      "A": "Rim shartnomasi",
+      "B": "Parij shartnomasi",
+      "C": "Maastrixt shartnomasi",
+      "D": "Varshava shartnomasi"
+    },
+    "answer": "C",
+    "explanation": "Maastrixt shartnomasi 1992-yilda imzolanib, 1993-yilda kuchga kirgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-18-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston Respublikasi BMTga qaysi sanada a'zo bo'lgan?",
+    "image": null,
+    "options": {
+      "A": "1991-yil 1-sentabr",
+      "B": "1992-yil 2-mart",
+      "C": "1992-yil 8-dekabr",
+      "D": "1993-yil 2-iyul"
+    },
+    "answer": "B",
+    "explanation": "O'zbekiston 1992-yil 2-martda BMT a'zosi bo'lgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-19-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekistonning milliy valyutasi — so'm qaysi sanadan to'liq muomalaga kiritilgan?",
+    "image": null,
+    "options": {
+      "A": "1993-yil 1-sentabr",
+      "B": "1994-yil 1-iyul",
+      "C": "1992-yil 8-dekabr",
+      "D": "1991-yil 29-dekabr"
+    },
+    "answer": "B",
+    "explanation": "Milliy valyuta 1994-yil 1-iyuldan muomalaga kiritilgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-20-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston Respublikasi Davlat bayrog'i qaysi sanada qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "1992-yil 2-iyul",
+      "B": "1991-yil 31-avgust",
+      "C": "1992-yil 8-dekabr",
+      "D": "1991-yil 18-noyabr"
+    },
+    "answer": "D",
+    "explanation": "Bayroq Oliy Kengash sessiyasida 1991-yil 18-noyabrda tasdiqlangan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-21-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekiston Oliy Kengashi mustaqillik to'g'risidagi qarorni qaysi sanada qabul qilgan?",
+    "image": null,
+    "options": {
+      "A": "1991-yil 1-sentabr",
+      "B": "1991-yil 29-dekabr",
+      "C": "1991-yil 31-avgust",
+      "D": "1992-yil 8-dekabr"
+    },
+    "answer": "C",
+    "explanation": "Qaror 31-avgustda qabul qilingan, 1-sentabr bayram qilinadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-22-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekistonda birinchi Prezident saylovi qaysi sanada o'tkazilgan?",
+    "image": null,
+    "options": {
+      "A": "1991-yil 29-dekabr",
+      "B": "1991-yil 1-sentabr",
+      "C": "1992-yil 8-dekabr",
+      "D": "1990-yil 24-mart"
+    },
+    "answer": "A",
+    "explanation": "29-dekabrda saylov va mustaqillik referendumi o'tkazilgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-23-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Chingizxonning Markaziy Osiyoga bosqiniga qaysi voqea bahona bo'lgan?",
+    "image": null,
+    "options": {
+      "A": "Xorazmshohlarning Mo'g'ulistonga bostirib kirishi",
+      "B": "Buxoroda mo'g'ullarga qarshi qo'zg'olon ko'tarilishi",
+      "C": "Jaloliddinning Hindistonga yurishi",
+      "D": "Otrorda mo'g'ul savdogarlari karvonining qirib tashlanishi"
+    },
+    "answer": "D",
+    "explanation": "1218-yildagi Otror voqeasi urush sababi bo'ldi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-24-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jaloliddin Manguberdi Chingizxon qo'shini bilan 1221-yilda qaysi daryo bo'yida jang qildi?",
+    "image": null,
+    "options": {
+      "A": "Sind daryosi",
+      "B": "Amudaryo",
+      "C": "Sirdaryo",
+      "D": "Zarafshon daryosi"
+    },
+    "answer": "A",
+    "explanation": "Jaloliddin Sind bo'yida mo'g'ullarga qarshi so'nggi jangni olib bordi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-25-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Samarqanddagi Ulug'bek madrasasi qaysi yillarda qurilgan?",
+    "image": null,
+    "options": {
+      "A": "1370–1380-yillar",
+      "B": "1428–1429-yillar",
+      "C": "1444–1449-yillar",
+      "D": "1417–1420-yillar"
+    },
+    "answer": "D",
+    "explanation": "Madrasa Registon maydonida Ulug'bek davrida barpo etilgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-26-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Boburnoma» asari qaysi tilda yozilgan?",
+    "image": null,
+    "options": {
+      "A": "Chig'atoy turkiysida",
+      "B": "Qadimgi fors tilida",
+      "C": "Arab tilining sodda uslubida",
+      "D": "Hind (urdu) tilida"
+    },
+    "answer": "A",
+    "explanation": "Bobur asarni o'z ona tili — turkiyda yozgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-27-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Alisher Navoiyning «Muhokamat ul-lug'atayn» asarida qanday g'oya ilgari surilgan?",
+    "image": null,
+    "options": {
+      "A": "Turkiy til fors tilidan boyligi va ifoda imkoniyati bilan qolishmasligi",
+      "B": "Fors tili ifoda boyligi jihatidan turkiy tildan ustun ekani",
+      "C": "Arab tili barcha tillarning asosi va ustuni ekanligi",
+      "D": "Tillarni bir-biridan ajratmasdan aralashtirib qo'llash zarurligi"
+    },
+    "answer": "A",
+    "explanation": "Asar 1499-yilda yozilgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-28-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Usuli jadid» maktablarining asosiy yangiligi nima edi?",
+    "image": null,
+    "options": {
+      "A": "Tovush usulida savod chiqarish, dunyoviy fanlar va sinf-dars tizimi",
+      "B": "Arab alifbosini butunlay o'qitmaslik va diniy ta'limni bekor qilish",
+      "C": "Barcha fanlarni faqat rus tilida o'qitishga majbur qilish",
+      "D": "O'qitishda faqat ko'chirma va yodlash usulini qo'llash"
+    },
+    "answer": "A",
+    "explanation": "Jadid maktablari yangi ta'lim mazmuni va usulini joriy etdi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-29-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fayzulla Xo'jayev tarixda qaysi lavozimlar bilan tanilgan?",
+    "image": null,
+    "options": {
+      "A": "Qo'qon muxtoriyati hukumati boshlig'i va Turkiston Kengashi raisi",
+      "B": "Turkiston ASSRning birinchi Prezidenti va harbiy komissari",
+      "C": "Buxoro respublikasi hukumati rahbari, keyin O'zSSR hukumati raisi",
+      "D": "Xorazm Xalq Respublikasining rahbari va Prezidenti"
+    },
+    "answer": "C",
+    "explanation": "U 1938-yilda qatag'on qilingan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-30-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zbekistonda Qatag'on qurbonlari xotirasi kuni har yili qaysi sanada nishonlanadi?",
+    "image": null,
+    "options": {
+      "A": "9-may",
+      "B": "31-avgust",
+      "C": "18-noyabr",
+      "D": "8-dekabr"
+    },
+    "answer": "B",
+    "explanation": "Bu sana Qatag'on qurbonlari xotirasi kuni sifatida belgilangan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-31-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Birinchi jahon urushining boshlanishiga bevosita sabab bo'lgan voqea qaysi?",
+    "image": null,
+    "options": {
+      "A": "Germaniyaning Polshaga hujum qilishi va chegaralarni bosib o'tishi",
+      "B": "Rossiyada Fevral inqilobining g'alaba qozonishi va podshoning taxtdan voz kechishi",
+      "C": "Bolqonda mustaqillik referendumining o'tkazilishi va e'lon qilinishi",
+      "D": "Sarayevoda Avstriya-Vengriya taxt vorisining o'ldirilishi"
+    },
+    "answer": "D",
+    "explanation": "Suiqasd 1914-yil iyunda sodir bo'lgan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-32-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fransiyada «Inson va fuqaro huquqlari deklaratsiyasi» qaysi yilda qabul qilingan?",
+    "image": null,
+    "options": {
+      "A": "1776-yil",
+      "B": "1799-yil",
+      "C": "1804-yil",
+      "D": "1789-yil"
+    },
+    "answer": "D",
+    "explanation": "Deklaratsiya Fransuz inqilobi boshlanishida qabul qilingan.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-33-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Napoleon Bonapart yakuniy mag'lubiyatga uchragan jang qaysi?",
+    "image": null,
+    "options": {
+      "A": "Vaterloo jangi (1815)",
+      "B": "Austerlits jangi (1805)",
+      "C": "Borodino jangi (1812)",
+      "D": "Leyptsig jangi (1813)"
+    },
+    "answer": "A",
+    "explanation": "Vaterlooda Napoleon Angliya va Prussiya qo'shinlaridan mag'lub bo'ldi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-34-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "1863-yilda Avraam Linkoln e'lon qilgan Emansipatsiya e'lonnomasining mohiyati nima edi?",
+    "image": null,
+    "options": {
+      "A": "Janubiy shtatlarga mustaqillik huquqini berish",
+      "B": "Barcha shtatlarda umumiy saylov huquqini joriy etish",
+      "C": "Fuqarolar urushini to'xtatib, shartnoma imzolash",
+      "D": "Isyonkor shtatlardagi qullarni ozod deb e'lon qilish"
+    },
+    "answer": "D",
+    "explanation": "E'lonnoma qullikni bekor qilish yo'lidagi muhim qadam bo'ldi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tar-d12-35-s12",
+    "subject": "Tarix",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sanoat inqilobining Angliyada boshlanishiga qaysi omillar yordam bergan?",
+    "image": null,
+    "options": {
+      "A": "Aholining asosan qishloqda yashashi va mehnat resurslarining yetishmasligi",
+      "B": "Ko'mir va temir zaxiralari, mustamlakalar bozori va kapital to'planishi",
+      "C": "Sanoat tovarlariga yuqori ichki bojlar joriy etilishi",
+      "D": "Mamlakatda dengiz yo'llarining mavjud bo'lmasligi"
+    },
+    "answer": "B",
+    "explanation": "Resurslar, bozor va kapital sanoat sakrashini ta'minladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-m12-1-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Tarbiyaviy soatda muammoga asoslangan yondashuvning dastlabki bosqichi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Axloq qoidalarini daftarga ko'chirib yozdirish",
+      "B": "Tayyor xulosani o'quvchilarga yodlatish",
+      "C": "Hayotiy muammoli vaziyatni birgalikda aniqlash",
+      "D": "Sinfni intizomi bo'yicha guruhlarga ajratish"
+    },
+    "answer": "C",
+    "explanation": "Muammoning aniqlanishi izlanishni boshlab beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-m12-2-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "«Konfliktni hal qilish» ko'nikmasi qaysi usulda eng yaxshi rivojlanadi?",
+    "image": null,
+    "options": {
+      "A": "Yakka tartibdagi ma'ruzani tinglashda",
+      "B": "Rolli o'yin va vaziyatli tahlilda",
+      "C": "Qoidalarni jamoa bilan o'qib chiqishda",
+      "D": "Mavzu matnini daftarga ko'chirishda"
+    },
+    "answer": "B",
+    "explanation": "Rolli o'yin real vaziyatni sinab ko'rishga imkon beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-m12-3-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "O'quvchilar o'rtasida bosim holati yuz berganda tarbiyachi nimaga e'tibor qaratadi?",
+    "image": null,
+    "options": {
+      "A": "Aybdorni darhol topib, jazolashga",
+      "B": "Voqeani e'tiborsiz qoldirishga",
+      "C": "Sababni aniqlab, jamoa bilan yechim izlashga",
+      "D": "Voqeani ota-onaga bildirmay yopib qo'yishga"
+    },
+    "answer": "C",
+    "explanation": "Muammo ildizini topish to'g'ri yechimni belgilaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-m12-4-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Tarbiyaviy loyiha natijasi qanday baholanadi?",
+    "image": null,
+    "options": {
+      "A": "Yozma ish ballarining umumiy yig'indisi orqali",
+      "B": "Xulq o'zgarishini kuzatish va refleksiya orqali",
+      "C": "Tadbir davomiyligining qanchalik uzoqligi orqali",
+      "D": "Ishtirokchilar sonining ko'pligi orqali"
+    },
+    "answer": "B",
+    "explanation": "Tarbiya natijasi xulqdagi o'zgarishda ko'rinadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-m12-5-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "question": "Muammoga asoslangan ta'limda o'qituvchining roli qanday?",
+    "image": null,
+    "options": {
+      "A": "Tayyor javoblarni yetkazuvchi",
+      "B": "Qat'iy nazoratchi inspektor",
+      "C": "Jarayondan chetda turuvchi kuzatuvchi",
+      "D": "Maslahatchi va yo'naltiruvchi"
+    },
+    "answer": "D",
+    "explanation": "O'qituvchi izlanishni yo'naltiradi, javobni tayyor bermaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-1-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quyidagilardan qaysi biri hayotiy ko'nikmaga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Tanqidiy fikrlash va qaror qabul qilish",
+      "B": "Matnni tez yodlab olish qobiliyati",
+      "C": "Chiroyli xat yozish mahorati",
+      "D": "Chizmachilik texnikasini egallash"
+    },
+    "answer": "A",
+    "explanation": "Tanqidiy fikrlash va qaror qabul qilish asosiy hayotiy ko'nikmalardandir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-2-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tengdoshlar bosimiga qarshi tura olish ko'nikmasini rivojlantirishning eng mos usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Rad etish yo'llarini sinab ko'rish bo'yicha rolli mashq",
+      "B": "Ogohlantiruvchi hikoyani bir marta o'qib berish",
+      "C": "Barcha o'quvchilarga bir xil qoidani yodlatish",
+      "D": "Mavzuni o'quvchilarga mustaqil o'qib kelishni buyurish"
+    },
+    "answer": "A",
+    "explanation": "Rad etish ko'nikmasi amaliy mashq orqali shakllanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-3-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Empatiya» tushunchasi nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Boshqaning his-tuyg'ularini tushunib, hamdard bo'lish",
+      "B": "O'z manfaatini har doim birinchi o'ringa qo'yish",
+      "C": "Boshqalarning xatolarini ochiq tanqid qilish",
+      "D": "Qarshi tomonni o'z fikriga bo'ysundirish"
+    },
+    "answer": "A",
+    "explanation": "Empatiya — o'zini boshqaning o'rniga qo'ya olish qobiliyati.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-4-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tarbiyaviy soatda muhokamani qaysi savollar yaxshi rag'batlantiradi?",
+    "image": null,
+    "options": {
+      "A": "«Nima uchun?» kabi ochiq savollar",
+      "B": "«Ha» yoki «yo'q» deb javob beriladigan yopiq savollar",
+      "C": "Matndan so'zma-so'z yodlab aytiladigan savollar",
+      "D": "Mavzudan uzoq bo'lgan umumiy savollar"
+    },
+    "answer": "A",
+    "explanation": "Ochiq savollar fikrlashni va muhokamani kengaytiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-5-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Maktabdagi zo'ravonlikning oldini olishda qaysi yondashuv uzoq muddatli natija beradi?",
+    "image": null,
+    "options": {
+      "A": "Hurmat madaniyatini shakllantirish va erta aralashuv",
+      "B": "Jazo choralarini bosqichma-bosqich kuchaytirib borish",
+      "C": "Muammo haqida ochiq gapirishdan qochish",
+      "D": "Nazoratni faqat tashqi kuzatuvga ishonib topshirish"
+    },
+    "answer": "A",
+    "explanation": "Profilaktika va madaniyat barqaror samara beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-6-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi biri samarali muloqot ko'nikmasi hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Suhbatdoshning gapini bo'lib, o'z fikrini aytish",
+      "B": "Faol tinglash va fikrni aniq bayon etish",
+      "C": "Qarshi tomonni imkon qadar jim qoldirish",
+      "D": "Suhbatda ko'proq o'zi gapirib, tinglamaslik"
+    },
+    "answer": "B",
+    "explanation": "Faol tinglash o'zaro tushunishni ta'minlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-7-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mas'uliyat hissini tarbiyalash uchun qaysi usul eng mos?",
+    "image": null,
+    "options": {
+      "A": "Uy vazifalari hajmini muntazam oshirib borish",
+      "B": "Barcha qarorlarni faqat kattalar qabul qilishi",
+      "C": "Vazifani bajarmagan o'quvchini jamoadan ajratish",
+      "D": "Loyihada aniq vazifa va javobgarlik berish"
+    },
+    "answer": "D",
+    "explanation": "Real vazifa mas'uliyat hissini shakllantiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-8-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Refleksiya tarbiya jarayonida nima uchun kerak?",
+    "image": null,
+    "options": {
+      "A": "Dars soatini to'ldirib, vaqtni sarflash uchun",
+      "B": "O'z xatti-harakatini tahlil qilish uchun",
+      "C": "Har bir o'quvchiga baho qo'yish uchun",
+      "D": "O'qituvchi tayyorgarligini yengillatish uchun"
+    },
+    "answer": "B",
+    "explanation": "Refleksiya o'z-o'zini anglashni rivojlantiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-9-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Guruhda kelishmovchilik yuz berganda tarbiyachi qanday harakat qiladi?",
+    "image": null,
+    "options": {
+      "A": "Guruhni darhol tarqatib yuboradi",
+      "B": "Ikkala tomonni birdek jazolaydi",
+      "C": "Taraflarni tinglab, kelishtirishga yordam beradi",
+      "D": "Kelishmovchilikni e'tiborsiz qoldiradi"
+    },
+    "answer": "C",
+    "explanation": "Mediatsiya konstruktiv yechim yo'li hisoblanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-10-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mehnat tarbiyasida muammoga asoslangan yondashuv qanday namoyon bo'ladi?",
+    "image": null,
+    "options": {
+      "A": "Mehnat haqidagi she'rni yodlab aytish",
+      "B": "Mehnat haqidagi qonunlarni daftarga ko'chirish",
+      "C": "Maktab hovlisini obodonlashtirish loyihasi",
+      "D": "Mehnat haqidagi hikoyani tinglab chiqish"
+    },
+    "answer": "C",
+    "explanation": "Real loyiha mehnat ko'nikmalarini rivojlantiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-11-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ota-onalar bilan hamkorlik tarbiyada nimaga xizmat qiladi?",
+    "image": null,
+    "options": {
+      "A": "Shikoyatlarni oilaga yetkazib turishga",
+      "B": "O'quvchini doimiy nazoratda ushlashga",
+      "C": "Maktab va oila yondashuvi uyg'unligiga",
+      "D": "Tarbiya mas'uliyatini to'liq oilaga yuklashga"
+    },
+    "answer": "C",
+    "explanation": "Hamkorlik tarbiya izchilligini ta'minlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-12-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi holat o'quvchining emotsional intellektini ko'rsatadi?",
+    "image": null,
+    "options": {
+      "A": "Imtihonlarda doimo yuqori baho olish",
+      "B": "Sport musobaqalarida tez yugurish",
+      "C": "Sinfda qo'shiq aytish qobiliyati",
+      "D": "His-tuyg'ularini tanib, boshqara olish"
+    },
+    "answer": "D",
+    "explanation": "Emotsional intellekt — his-tuyg'ularni anglash va boshqarish.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-13-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tarbiyada ijobiy rag'batlantirish nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Har qanday xatti-harakat uchun mukofot berish",
+      "B": "Yaxshi xulqni e'tirof etib, uni mustahkamlash",
+      "C": "Moddiy sovg'a berish orqali o'quvchini bog'lab qo'yish",
+      "D": "Boshqa o'quvchilar oldida kamsitib, namuna qilish"
+    },
+    "answer": "B",
+    "explanation": "Ijobiy rag'bat xulqni mustahkamlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-14-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'quvchi xato qilganda uni tarbiyalashning eng to'g'ri yo'li qaysi?",
+    "image": null,
+    "options": {
+      "A": "Sababini birga tahlil qilib, tuzatish yo'lini topish",
+      "B": "Xatoni umumiy yig'ilishda ommaviy tanbeh qilish",
+      "C": "Xatoni muhokama qilmay, oddiygina o'tkazib yuborish",
+      "D": "Xatoni qayta-qayta eslatib, ayblab turish"
+    },
+    "answer": "A",
+    "explanation": "Tahlil o'quvchining o'rganishiga yo'l ochadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-15-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Loyihaning yakuniy bosqichida nima amalga oshiriladi?",
+    "image": null,
+    "options": {
+      "A": "Loyiha mavzusini tanlash",
+      "B": "Guruhlarni shakllantirish va rollarni taqsimlash",
+      "C": "Zarur resurslarni yig'ish",
+      "D": "Natijani taqdim etish va refleksiya"
+    },
+    "answer": "D",
+    "explanation": "Taqdimot va refleksiya yakunlovchi bosqich hisoblanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-16-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mediasavodxonlik tarbiyada nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Ijtimoiy tarmoqlarda ko'proq vaqt o'tkazish odati",
+      "B": "Internetdagi barcha yangiliklarga ishonish",
+      "C": "Kompyuterda tez va xatosiz yozish mahorati",
+      "D": "Axborotni tanqidiy baholab, xavfsiz foydalanish ko'nikmasi"
+    },
+    "answer": "D",
+    "explanation": "Mediasavodxonlik axborotni to'g'ri baholashni o'z ichiga oladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-17-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'zini-o'zi boshqarish ko'nikmasi qaysi holatda ko'rinadi?",
+    "image": null,
+    "options": {
+      "A": "G'azablanganda o'zini tutib, vaziyatni xotirjam hal qilishda",
+      "B": "Barcha vazifalarni boshqalarga topshirishda",
+      "C": "Har qanday holatda kattalarga so'zsiz bo'ysunishda",
+      "D": "Har qanday tanqiddan chetlab o'tishda"
+    },
+    "answer": "A",
+    "explanation": "O'zini boshqarish — impuls ustidan nazorat qilishdir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-18-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jamoaviy loyihada rollar taqsimlanishi nimaga xizmat qiladi?",
+    "image": null,
+    "options": {
+      "A": "Ishni bitta o'quvchi bajarishiga",
+      "B": "Guruhni ierarxiya bo'yicha ajratishga",
+      "C": "Baho qo'yishni osonlashtirishga",
+      "D": "Har kim o'z mas'uliyatini anglashiga"
+    },
+    "answer": "D",
+    "explanation": "Aniq rollar mas'uliyatni adolatli taqsimlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-19-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hayotiy muammoga asoslangan tarbiyaviy soat nimadan boshlanishi mumkin?",
+    "image": null,
+    "options": {
+      "A": "Qonun moddalarining batafsil ro'yxatidan",
+      "B": "Tarixiy sanalar jadvalini yodlashdan",
+      "C": "Real hayotiy vaziyat bayonidan",
+      "D": "Tayyor nasihat matnini o'qishdan"
+    },
+    "answer": "C",
+    "explanation": "Real vaziyat qiziqish va fikrlashni uyg'otadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tarb-d12-20-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tarbiyaviy ishda fasilitator qanday ishlaydi?",
+    "image": null,
+    "options": {
+      "A": "Mavzuni to'liq o'zi ma'ruza qilib tushuntiradi",
+      "B": "Savollar bilan muhokamani yo'naltiradi",
+      "C": "Natijani oldindan belgilab, uni bildirib qo'yadi",
+      "D": "O'quvchilar ishiga umuman aralashmaydi"
+    },
+    "answer": "B",
+    "explanation": "Fasilitator o'quvchilar fikrlashini rag'batlantiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-m12-1-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Pedagogning kasbiy va shaxsiy rivojlanishida axborot savodxonligi hamda ishonchli bilim manbalaridan foydalanish strategiyalari",
+    "question": "Axborot savodxonligining asosiy tarkibiy qismi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Axborotni ko'chirib saqlab qo'yish ko'nikmasi",
+      "B": "Axborotni imkon qadar tez tarqatish mahorati",
+      "C": "Axborotni topish, baholash va qo'llash",
+      "D": "Axborot hajmini qisqartirib yetkazish usuli"
+    },
+    "answer": "C",
+    "explanation": "Savodxonlik axborot bilan ongli ishlashni bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-m12-2-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Pedagogning kasbiy va shaxsiy rivojlanishida axborot savodxonligi hamda ishonchli bilim manbalaridan foydalanish strategiyalari",
+    "question": "Ishonchli manbani aniqlashda avvalo nimaga e'tibor beriladi?",
+    "image": null,
+    "options": {
+      "A": "Sahifaning rangi va dizayniga",
+      "B": "Muallif, nashriyot va dalillarga",
+      "C": "Sahifadagi reklamalar miqdoriga",
+      "D": "Sharhlar sonining ko'pligiga"
+    },
+    "answer": "B",
+    "explanation": "Ishonchlilik muallif va dalillar bilan belgilanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-m12-3-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Pedagogning kasbiy va shaxsiy rivojlanishida axborot savodxonligi hamda ishonchli bilim manbalaridan foydalanish strategiyalari",
+    "question": "Rassomning hayoti haqida ma'lumot izlayotganda qaysi manba eng ishonchli?",
+    "image": null,
+    "options": {
+      "A": "Noma'lum shaxsning ijtimoiy tarmoq posti",
+      "B": "Savdo e'lonlari joylashgan sahifa",
+      "C": "Anonim forumdagi yozuvlar",
+      "D": "Muzeyning rasmiy sayti"
+    },
+    "answer": "D",
+    "explanation": "Rasmiy muassasa ma'lumoti tekshirilgan bo'ladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-m12-4-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Pedagogning kasbiy va shaxsiy rivojlanishida axborot savodxonligi hamda ishonchli bilim manbalaridan foydalanish strategiyalari",
+    "question": "Pedagogga kasbiy rivojlanish uchun manba tanlashda qaysi yo'l to'g'ri?",
+    "image": null,
+    "options": {
+      "A": "Birinchi topilgan manbaga tayanish",
+      "B": "Eng ko'p ko'rilgan sahifani tanlash",
+      "C": "Bir nechta ishonchli manbani solishtirish",
+      "D": "Bitta tanish kanalga ishonish"
+    },
+    "answer": "C",
+    "explanation": "Solishtirish xato ehtimolini kamaytiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-m12-5-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Pedagogning kasbiy va shaxsiy rivojlanishida axborot savodxonligi hamda ishonchli bilim manbalaridan foydalanish strategiyalari",
+    "question": "Darsda internetdan olingan rasmni ishlatishda qaysi qoidaga amal qilinadi?",
+    "image": null,
+    "options": {
+      "A": "Rasmni muallifsiz joylashtirish",
+      "B": "Rasmni o'zinikidek taqdim etish",
+      "C": "Muallifni va manbani ko'rsatish",
+      "D": "Rasm manbasini yashirib qo'yish"
+    },
+    "answer": "C",
+    "explanation": "Mualliflik huquqi axborot etikasining bir qismidir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-1-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Dezinformatsiya» nima?",
+    "image": null,
+    "options": {
+      "A": "Tasodifan yuzaga kelgan noaniq axborot",
+      "B": "Atayin tarqatilgan yolg'on axborot",
+      "C": "Rasmiy tasdiqlangan yangilik",
+      "D": "Mutaxassislar tayyorlagan sharh"
+    },
+    "answer": "B",
+    "explanation": "Dezinformatsiya yolg'onni qasddan tarqatishdir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-2-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Axborotni tanqidiy baholashda qaysi savol eng muhim?",
+    "image": null,
+    "options": {
+      "A": "Sahifa ijtimoiy tarmoqda necha marta ulashilgan?",
+      "B": "Kim va nima maqsadda yetkazgan?",
+      "C": "Sarlavha qanchalik jozibali yozilgan?",
+      "D": "Matn necha sahifadan iborat bo'lgan?"
+    },
+    "answer": "B",
+    "explanation": "Maqsad va manba ishonchlilikni ko'rsatadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-3-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ilmiy maqolalarni qaysi manbalardan topish ishonchliroq?",
+    "image": null,
+    "options": {
+      "A": "Tasodifiy blog sahifalaridan",
+      "B": "Savdo reklamalari sahifalaridan",
+      "C": "Anonim kanallardagi postlardan",
+      "D": "Akademik bazalar va ilmiy jurnallardan"
+    },
+    "answer": "D",
+    "explanation": "Akademik bazalar ekspertlar tekshiruvidan o'tadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-4-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Faktni tekshirishning to'g'ri usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Ma'lumotni o'qib, shundayligicha qabul qilish",
+      "B": "Yaqin do'stlarning fikrini so'rash",
+      "C": "Sarlavhaga qarab tezda xulosa qilish",
+      "D": "Mustaqil manbalarda taqqoslash"
+    },
+    "answer": "D",
+    "explanation": "Mustaqil manbalar faktni tasdiqlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-5-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Pedagogga axborot savodxonligi nima uchun zarur?",
+    "image": null,
+    "options": {
+      "A": "Dars soatlarini ko'paytirish uchun",
+      "B": "Baholash jarayonini yengillashtirish uchun",
+      "C": "O'quvchilarga axborot bilan ishlashni o'rgatish",
+      "D": "Rasmiy hujjatlarni kamaytirish uchun"
+    },
+    "answer": "C",
+    "explanation": "O'qituvchi o'quvchilar uchun namuna bo'ladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-6-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi holat «clickbait» sarlavhaga xos?",
+    "image": null,
+    "options": {
+      "A": "Mazmundan ortiq hayajon uyg'otadi",
+      "B": "Aniq va ma'lumotli bo'ladi",
+      "C": "Muallifni ko'rsatib yoziladi",
+      "D": "Qisqa va rasmiy bo'ladi"
+    },
+    "answer": "A",
+    "explanation": "Clickbait ko'rishni oshirish uchun chalg'itadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-7-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Zamonaviy san'at haqida ishonchli bilimni qaysi yo'l bilan olish mumkin?",
+    "image": null,
+    "options": {
+      "A": "Tasodifiy videolardagi sharhlardan",
+      "B": "Reklama banerlaridagi qisqa izohlardan",
+      "C": "Tanishlarning o'z fikridan",
+      "D": "San'atshunoslik kitoblari va katalogidan"
+    },
+    "answer": "D",
+    "explanation": "Mutaxassislar yozgan manbalar ishonchliroq.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-8-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Plagiat nima?",
+    "image": null,
+    "options": {
+      "A": "Boshqa muallif g'oyasidan ilhomlanish",
+      "B": "Boshqa muallif ishini o'zinikidek ko'rsatish",
+      "C": "Manbani ko'rsatib iqtibos keltirish",
+      "D": "Asar ustida ijodiy tahlil o'tkazish"
+    },
+    "answer": "B",
+    "explanation": "Plagiat mualliflikni o'zlashtirishdir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-9-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Iqtibos keltirishda to'g'ri yondashuv qaysi?",
+    "image": null,
+    "options": {
+      "A": "Manbasiz ko'chirib qo'yish",
+      "B": "Matnni o'zgartirib, manbani yashirish",
+      "C": "Sarlavhani yozib qo'yish bilan kifoyalanish",
+      "D": "Manbani aniq ko'rsatib keltirish"
+    },
+    "answer": "D",
+    "explanation": "Iqtibosda manba aniq ko'rsatiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-10-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi usul rasmning asl manbasini topishga yordam beradi?",
+    "image": null,
+    "options": {
+      "A": "Rasmni teskari qidirish",
+      "B": "Rasm ranglarini sanab chiqish",
+      "C": "Rasm hajmini o'lchab ko'rish",
+      "D": "Rasmni tanishlarga ko'rsatish"
+    },
+    "answer": "A",
+    "explanation": "Teskari qidiruv rasmning dastlabki manbasini topadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-11-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Axborot pufagi (filter bubble) nimani anglatadi?",
+    "image": null,
+    "options": {
+      "A": "Foydalanuvchiga o'ziga mos axborot ko'rsatilishini",
+      "B": "Barcha fikrlarning teng ko'rsatilishini bildiradi",
+      "C": "Axborotning butunlay o'chib ketishini",
+      "D": "Internet tezligining sezilarli pasayishini"
+    },
+    "answer": "A",
+    "explanation": "Algoritmlar o'xshash kontentni ko'rsatib, qarashni toraytiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-12-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Pedagogning kasbiy rivojlanishida eng samarali axborot strategiyasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Rejali o'qish va amalda qo'llash",
+      "B": "Tasodifiy ma'lumotlarni to'plash",
+      "C": "Har bir yangilikni sinamay qabul qilish",
+      "D": "Rasmiy hujjatlarni o'qib qo'yish"
+    },
+    "answer": "A",
+    "explanation": "Rejali yondashuv bilimni amaliyotga bog'laydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-13-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Muallifi ko'rsatilmagan ma'lumotga qanday yondashiladi?",
+    "image": null,
+    "options": {
+      "A": "Boshqa manbada tasdiqlanadi",
+      "B": "Darhol ishonib, qo'llanadi va tarqatiladi",
+      "C": "Do'stlarga yuborib, fikr so'raladi",
+      "D": "Tekshirmay darhol e'lon qilinadi"
+    },
+    "answer": "A",
+    "explanation": "Muallifsiz ma'lumot tekshiruvni talab qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-14-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Raqamli xavfsizlikka qaysi amal kiradi?",
+    "image": null,
+    "options": {
+      "A": "Parolni hamkasblarga aytib qo'yish",
+      "B": "Barcha kelgan havolalarni ochib ko'rish",
+      "C": "Kuchli parol va shaxsiy ma'lumotni himoya qilish",
+      "D": "Shaxsiy ma'lumotni ochiq qoldirish"
+    },
+    "answer": "C",
+    "explanation": "Parol va ma'lumot himoyasi xavfsizlikning asosi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-15-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tasviriy san'at darsida raqamli resurslarning afzalligi nima?",
+    "image": null,
+    "options": {
+      "A": "Rasm chizish mashqlarini to'xtatish imkoni",
+      "B": "Daftar va albomsiz ishlash imkoni",
+      "C": "Rang va bo'yoqlardan voz kechish imkoni",
+      "D": "Muzey asarlarini virtual ko'rish imkoni"
+    },
+    "answer": "D",
+    "explanation": "Virtual muzeylar san'at bilan tanishishni kengaytiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-16-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Manbaning yangiligini tekshirish nima uchun muhim?",
+    "image": null,
+    "options": {
+      "A": "Sahifa chiroyli ko'rinishini ta'minlash uchun",
+      "B": "Eskirgan ma'lumot xulosani buzishi mumkin",
+      "C": "Sahifa tezroq yuklanishini ta'minlash uchun",
+      "D": "Rasm sifati yuqori bo'lishini ta'minlash uchun"
+    },
+    "answer": "B",
+    "explanation": "Ma'lumot vaqt o'tishi bilan o'zgaradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-17-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Birlamchi manba nima?",
+    "image": null,
+    "options": {
+      "A": "Boshqa muallif qayta aytgan material",
+      "B": "Qisqartirilgan tarjima matni",
+      "C": "Hodisa muallifi yoki guvohi yaratgan material",
+      "D": "Sharh yozilgan maqola"
+    },
+    "answer": "C",
+    "explanation": "Birlamchi manba hodisaning bevosita guvohligidir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-18-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "CRAAP testida «Authority» nimani tekshiradi?",
+    "image": null,
+    "options": {
+      "A": "Muallifning vakolati va malakasini",
+      "B": "Sahifaning rangi va shaklini",
+      "C": "Sahifa hajmi va tezligini",
+      "D": "Sahifadagi reklama miqdorini"
+    },
+    "answer": "A",
+    "explanation": "Authority muallif vakolatini bildiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-19-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "O'quvchilarga axborotni tekshirishni o'rgatishda qaysi usul samarali?",
+    "image": null,
+    "options": {
+      "A": "Qoidalarni yodlatib, so'rab chiqish",
+      "B": "Real misollarni birga tahlil qilish",
+      "C": "Internetdan foydalanishni taqiqlash",
+      "D": "Ogohlantirish bilan cheklanish"
+    },
+    "answer": "B",
+    "explanation": "Amaliy tahlil ko'nikmani shakllantiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tas-d12-20-s12",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tasviriy san'atga oid veb-sahifaning ishonchliligini baholashda qaysi belgi ijobiy hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Muallif va manbalar aniq ko'rsatilishi",
+      "B": "Sahifada reklama ko'p joylashtirilishi",
+      "C": "Muallif ismi ko'rsatilmagan bo'lishi",
+      "D": "Maqola sarlavhasining jarangdor bo'lishi"
+    },
+    "answer": "A",
+    "explanation": "Ochiq manba va muallif ishonchlilikni oshiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-m12-1-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Arduino asosida robototexnikaga oid amaliy mashg'ulotlarni tashkil etish",
+    "question": "Arduinoda LEDni pinga ulashda ketma-ket rezistor nima uchun qo'yiladi?",
+    "image": null,
+    "options": {
+      "A": "LED yorug'ligini maksimal darajada oshirish uchun",
+      "B": "Plata xotirasidagi dastur hajmini kamaytirish uchun",
+      "C": "Pin kuchlanishini 5 V dan 12 V gacha ko'tarish uchun",
+      "D": "Tokni cheklab, LEDni kuyishdan saqlash uchun"
+    },
+    "answer": "D",
+    "explanation": "Rezistor LEDdan o'tuvchi tokni cheklaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-m12-2-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Arduino asosida robototexnikaga oid amaliy mashg'ulotlarni tashkil etish",
+    "question": "Arduino dasturida pinni chiqish sifatida sozlash qaysi buyruq bilan bajariladi?",
+    "image": null,
+    "options": {
+      "A": "pinMode(pin, OUTPUT)",
+      "B": "digitalRead(pin, OUTPUT)",
+      "C": "analogRead(pin, OUTPUT)",
+      "D": "delay(pin, OUTPUT)"
+    },
+    "answer": "A",
+    "explanation": "pinMode pin rejimini belgilaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-m12-3-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Arduino asosida robototexnikaga oid amaliy mashg'ulotlarni tashkil etish",
+    "question": "Fotorezistor (LDR) asosidagi «Aqlli yoritgich» loyihasida Arduino qanday signalni o'qiydi?",
+    "image": null,
+    "options": {
+      "A": "Haroratga mos raqamli qiymat",
+      "B": "Tovush chastotasiga mos qiymat",
+      "C": "Masofaga mos impuls davomiyligi",
+      "D": "Yorug'likka mos analog qiymat"
+    },
+    "answer": "D",
+    "explanation": "LDR yorug'likka qarab qarshiligini o'zgartiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-m12-4-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Arduino asosida robototexnikaga oid amaliy mashg'ulotlarni tashkil etish",
+    "question": "Servo motorni Arduino orqali boshqarishda qaysi kutubxona qo'llaniladi?",
+    "image": null,
+    "options": {
+      "A": "Wire.h",
+      "B": "SPI.h",
+      "C": "Servo.h",
+      "D": "EEPROM.h"
+    },
+    "answer": "C",
+    "explanation": "Servo.h servo motorni boshqaruvchi kutubxonadir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-m12-5-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 12-mavzu: Arduino asosida robototexnikaga oid amaliy mashg'ulotlarni tashkil etish",
+    "question": "Tinkercad Circuits muhitining amaliy mashg'ulotdagi asosiy afzalligi nima?",
+    "image": null,
+    "options": {
+      "A": "Sxemani dasturlashsiz ishlatish imkoni",
+      "B": "Qurilmalarning real narxini kamaytirish",
+      "C": "Tayyor sxemalarni ko'rib chiqish xolos",
+      "D": "Real qurilmasiz xavfsiz virtual sinov"
+    },
+    "answer": "D",
+    "explanation": "Virtual muhit xavfsiz va arzon tajriba beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-1-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Arduino Uno platasining raqamli pinlari qanday mantiq kuchlanishi bilan ishlaydi?",
+    "image": null,
+    "options": {
+      "A": "12 V",
+      "B": "5 V",
+      "C": "220 V",
+      "D": "1,5 V"
+    },
+    "answer": "B",
+    "explanation": "Arduino Uno mantiq darajasi 5 V.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-2-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "void setup() funksiyasi qachon bajariladi?",
+    "image": null,
+    "options": {
+      "A": "Dastur ishlashi davomida doimiy takrorlanib",
+      "B": "Tugma bosilgan har safar",
+      "C": "Dastur oxirida bir marta",
+      "D": "Dastur ishga tushganda bir marta"
+    },
+    "answer": "D",
+    "explanation": "setup() boshlang'ich sozlash uchun bir marta ishlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-3-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "void loop() funksiyasining vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Ichidagi buyruqlarni doimiy takrorlash",
+      "B": "Ichidagi buyruqlarni faqat bir marta bajarish",
+      "C": "Dasturni sozlab, so'ng to'xtatish",
+      "D": "Kutubxonalarni yuklab olish"
+    },
+    "answer": "A",
+    "explanation": "loop() cheksiz takrorlanadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-4-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "digitalWrite(13, HIGH) buyrug'i nimani bajaradi?",
+    "image": null,
+    "options": {
+      "A": "13-pinga yuqori kuchlanish beradi",
+      "B": "13-pindan qiymatni o'qib oladi",
+      "C": "13-pinni kirish rejimiga o'tkazadi",
+      "D": "13-pinda 1 sekund kutadi"
+    },
+    "answer": "A",
+    "explanation": "HIGH — pinda 5 V.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-5-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tugmani Arduinoga ulashda pull-down rezistorning vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Tugma orqali o'tuvchi tokni oshirib berish",
+      "B": "Pin kuchlanishini 12 V ga ko'tarish",
+      "C": "Tugma bosilganda tovush chiqarish",
+      "D": "Pin holatini aniq belgilab, xalaqitni yo'qotish"
+    },
+    "answer": "D",
+    "explanation": "Rezistor pinni aniq mantiqiy holatda ushlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-6-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "analogRead() funksiyasi Arduino Unoda qanday diapazondagi qiymat qaytaradi?",
+    "image": null,
+    "options": {
+      "A": "0 dan 255 gacha",
+      "B": "0 dan 1023 gacha",
+      "C": "0 dan 100 gacha",
+      "D": "0 dan 4095 gacha"
+    },
+    "answer": "B",
+    "explanation": "10 bitli ADC 0–1023 qiymat beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-7-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "PWM (analogWrite) yordamida nimani boshqarish mumkin?",
+    "image": null,
+    "options": {
+      "A": "LED yorqinligi va motor tezligini",
+      "B": "Plata xotirasining hajmini",
+      "C": "Kompyuter porti tezligini",
+      "D": "Quvvat manbaining turini"
+    },
+    "answer": "A",
+    "explanation": "PWM o'rtacha kuchlanishni o'zgartiradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-8-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "L298N drayveri qanday vazifani bajaradi?",
+    "image": null,
+    "options": {
+      "A": "Motorga kuchli tok beradi",
+      "B": "Tovush signalini kuchaytiradi",
+      "C": "Plata dasturini xotirada saqlaydi",
+      "D": "Platani kompyuterga ulaydi"
+    },
+    "answer": "A",
+    "explanation": "L298N H-ko'prik asosidagi motor drayveridir.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-9-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ultratovush datchigi (HC-SR04) nimani o'lchaydi?",
+    "image": null,
+    "options": {
+      "A": "Havoning nisbiy namligini",
+      "B": "Atrofdagi yorug'lik darajasini",
+      "C": "Obyektgacha bo'lgan masofani",
+      "D": "Atrofdagi magnit maydonni"
+    },
+    "answer": "C",
+    "explanation": "U tovush to'lqinining qaytish vaqti bo'yicha masofani aniqlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-10-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Gaz datchigi asosidagi signalizatsiyada zummer qachon yoqiladi?",
+    "image": null,
+    "options": {
+      "A": "Dastur ishga tushgan zahoti",
+      "B": "Qiymat chegaradan oshganda",
+      "C": "Tugma bosilmagan holatda",
+      "D": "Har o'n sekundda muntazam"
+    },
+    "answer": "B",
+    "explanation": "Chegaraviy qiymatni dastur taqqoslaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-11-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "delay(1000) buyrug'i qancha vaqt kutishni bildiradi?",
+    "image": null,
+    "options": {
+      "A": "1 millisekund",
+      "B": "10 sekund",
+      "C": "1 sekund",
+      "D": "1 daqiqa"
+    },
+    "answer": "C",
+    "explanation": "Qiymat millisekundda beriladi, 1000 ms = 1 s.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-12-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Serial.begin(9600) nima uchun yoziladi?",
+    "image": null,
+    "options": {
+      "A": "Servo motorni 9600 ayl/min tezlikda yoqish uchun",
+      "B": "LEDni 9600 marta miltillatish uchun",
+      "C": "Kompyuter bilan aloqani 9600 bod tezlikda boshlash uchun",
+      "D": "Datchik chastotasini 9600 Hz ga o'rnatish uchun"
+    },
+    "answer": "C",
+    "explanation": "Serial Monitor orqali ma'lumot almashish uchun zarur.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-13-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi holat zanjirda qisqa tutashuv ehtimolini ko'rsatadi?",
+    "image": null,
+    "options": {
+      "A": "LED yorug'ligining ravon o'zgarishi",
+      "B": "Datchik qiymatining barqaror ko'rsatishi",
+      "C": "Simning qizishi va plata kuchlanishining pasayishi",
+      "D": "Serial Monitorda yozuvning chiqishi"
+    },
+    "answer": "C",
+    "explanation": "Qisqa tutashuv toki juda oshib ketadi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-14-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ikki servo motorli robot qo'lini quvvatlashning to'g'ri usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Tashqi manba, umumiy GND bilan",
+      "B": "Bitta raqamli pindan quvvat olish",
+      "C": "220 V tarmoqdan to'g'ridan-to'g'ri ulash",
+      "D": "USB orqali kuchlanish bermay ishlatish"
+    },
+    "answer": "A",
+    "explanation": "Motorlar ko'p tok oladi, umumiy GND zarur.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-15-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "if (qiymat > 500) { ... } konstruksiyasi nimani bajaradi?",
+    "image": null,
+    "options": {
+      "A": "Qiymat 500 dan katta bo'lsa, blokni bajaradi",
+      "B": "Qiymat 500 ga teng bo'lsa, blokni bajaradi",
+      "C": "Qiymatdan qat'i nazar, blokni bajaradi",
+      "D": "Qiymat 500 dan kichik bo'lsa, blokni bajaradi"
+    },
+    "answer": "A",
+    "explanation": "Shart to'g'ri bo'lsa blok ishlaydi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-16-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Breadboard (maket plata) ning vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Dasturni kompilyatsiya qilish",
+      "B": "Lehimlamasdan sxemani tez yig'ish",
+      "C": "Kuchlanishni oshirib berish",
+      "D": "Datchik signalini kuchaytirish"
+    },
+    "answer": "B",
+    "explanation": "Breadboard vaqtinchalik sxema yig'ishga imkon beradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-17-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "DC motorning aylanish yo'nalishini o'zgartirish uchun nima o'zgartiriladi?",
+    "image": null,
+    "options": {
+      "A": "Motorning korpus rangi",
+      "B": "Ulanish qutbi",
+      "C": "Datchik turi",
+      "D": "Dastur fayli nomi"
+    },
+    "answer": "B",
+    "explanation": "Qutb almashganda aylanish yo'nalishi o'zgaradi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-18-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xavfsizlik qoidasiga ko'ra sxemani yig'ishda qaysi harakat birinchi bajariladi?",
+    "image": null,
+    "options": {
+      "A": "Barcha simlarni darhol ulab chiqish",
+      "B": "Quvvat ulangan holda sim almashtirish",
+      "C": "Platani ho'l qo'l bilan ushlab tekshirish",
+      "D": "Quvvat manbasini o'chirib qo'yish"
+    },
+    "answer": "D",
+    "explanation": "Quvvat o'chirilgan holda ulanish xavfsiz.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-19-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Arduino loyihasida nosozlikni aniqlashning eng samarali usuli qaysi?",
+    "image": null,
+    "options": {
+      "A": "Sxemani butunlay qayta yig'ish",
+      "B": "Simlarni tasodifiy almashtirib ko'rish",
+      "C": "Qadamma-qadam tekshirib, qiymatlarni kuzatish",
+      "D": "Dasturni o'chirib, yangidan yozish"
+    },
+    "answer": "C",
+    "explanation": "Qadamma-qadam tekshirish xatoni lokalizatsiya qiladi.",
+    "session": 12,
+    "difficulty": "hard"
+  },
+  {
+    "id": "auth-tex-d12-20-s12",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Arduinoda 8 ta LEDni ketma-ket yoqib-o'chirish uchun qaysi konstruksiya qulay?",
+    "image": null,
+    "options": {
+      "A": "if shartli operatorining o'zi",
+      "B": "for sikli operatori",
+      "C": "setup() funksiyasining o'zi",
+      "D": "delay funksiyasining o'zi"
+    },
+    "answer": "B",
+    "explanation": "for sikli ketma-ket pinlarni qulay boshqaradi.",
+    "session": 12,
+    "difficulty": "hard"
   }
 ];
