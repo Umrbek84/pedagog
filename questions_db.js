@@ -97326,7 +97326,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tarkibida 900 nukleotid bo'lgan strukturali gen kodlaydigan polipeptiddagi aminokislotalar soni qancha? (stop-kodon hisobga olinmaydi)",
+    "question": "Tarkibida 900 juft nukleotid bo'lgan strukturali gen kodlaydigan polipeptiddagi aminokislotalar soni qancha? (stop-kodon hisobga olinmaydi)",
     "image": null,
     "options": {
       "A": "300",
@@ -98640,16 +98640,16 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "She plays ___ guitar and he is ___ university student.",
+    "question": "She plays ___ guitar and he is ___ honest man.",
     "image": null,
     "options": {
       "A": "a / a",
       "B": "the / a",
       "C": "the / an",
-      "D": "– / a"
+      "D": "– / an"
     },
-    "answer": "B",
-    "explanation": "Cholg'u asbobi oldida «the», «university» undosh tovush bilan boshlanadi.",
+    "answer": "C",
+    "explanation": "Cholg'u asbobi oldida «the», «honest» unli tovush bilan boshlanadi — «an».",
     "session": 12,
     "difficulty": "hard"
   },
@@ -98715,7 +98715,7 @@ window.QUESTIONS_DB = [
     "question": "It is essential that every student ___ the form by Friday.",
     "image": null,
     "options": {
-      "A": "completes",
+      "A": "completing",
       "B": "completed",
       "C": "complete",
       "D": "will complete"
@@ -98771,7 +98771,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "implementing",
       "B": "implemental",
-      "C": "implementer",
+      "C": "implementable",
       "D": "implementation"
     },
     "answer": "D",
@@ -99868,12 +99868,12 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "habite",
-      "B": "habitait",
+      "B": "avait habité",
       "C": "a habité",
       "D": "habitera"
     },
     "answer": "A",
-    "explanation": "Depuis bilan davom etayotgan harakat présent'da keladi.",
+    "explanation": "Depuis bilan davom etayotgan harakat présent'da keladi; boshqa shakllar mos emas.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -99958,7 +99958,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "où",
-      "B": "que",
+      "B": "quoi",
       "C": "dont",
       "D": "qui"
     },
@@ -100008,13 +100008,13 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Complétez : Elle parle ___ vite que moi.",
+    "question": "Complétez : Elle parle aussi vite ___ moi.",
     "image": null,
     "options": {
-      "A": "plus",
-      "B": "aussi",
-      "C": "moins",
-      "D": "si"
+      "A": "de",
+      "B": "que",
+      "C": "comme",
+      "D": "qui"
     },
     "answer": "B",
     "explanation": "Aussi ... que — tenglik qiyosi.",
@@ -100089,7 +100089,7 @@ window.QUESTIONS_DB = [
       "D": "Buyruq mayli (impératif)"
     },
     "answer": "B",
-    "explanation": "Gap ko'chirma nutqda berilgan.",
+    "explanation": "Gap o'zlashtirma nutqda berilgan (qu' bog'lovchisi, conditionnel).",
     "session": 12,
     "difficulty": "hard"
   },
@@ -100098,12 +100098,12 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Complétez : Nous ___ français depuis trois ans.",
+    "question": "Complétez : Nous ___ le français depuis trois ans.",
     "image": null,
     "options": {
       "A": "avons étudié",
       "B": "étudions",
-      "C": "étudiions",
+      "C": "étudierions",
       "D": "étudierons"
     },
     "answer": "B",
@@ -101181,13 +101181,13 @@ window.QUESTIONS_DB = [
     "question": "Senat a'zolari tarkibi qanday shakllanadi?",
     "image": null,
     "options": {
-      "A": "84 nafari hududlardan saylanadi, 16 nafari Prezident tomonidan tayinlanadi",
-      "B": "70 nafari hududlardan, 30 nafari Prezident tomonidan tayinlanadi",
-      "C": "Barcha 100 nafari hududlardan saylanadi",
-      "D": "50 nafari hududlardan, 50 nafari Prezident tomonidan tayinlanadi"
+      "A": "56 nafari hududlardan saylanadi, 9 nafari Prezident tomonidan tayinlanadi",
+      "B": "45 nafari hududlardan, 20 nafari Prezident tomonidan tayinlanadi",
+      "C": "Barcha 65 nafari hududlardan saylanadi",
+      "D": "84 nafari hududlardan saylanadi, 16 nafari Prezident tomonidan tayinlanadi"
     },
     "answer": "A",
-    "explanation": "Senat 100 a'zodan iborat: 84 + 16.",
+    "explanation": "Konstitutsiyaga ko'ra Senat 65 a'zodan iborat: 56 + 9.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102006,7 +102006,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Python: s = 0; for i in range(1, 10, 3): s += i; print(s) natijasi qanday?",
+    "question": "Python kodi:\ns = 0\nfor i in range(1, 10, 3):\n    s += i\nprint(s)\nNatijasi qanday?",
     "image": null,
     "options": {
       "A": "22",
@@ -104958,10 +104958,10 @@ window.QUESTIONS_DB = [
     "subject": "Nemis tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ergänzen Sie: Ich freue mich ___ die Ferien.",
+    "question": "Ich freue mich schon ___ die Ferien, die nächste Woche beginnen.",
     "image": null,
     "options": {
-      "A": "über",
+      "A": "um",
       "B": "für",
       "C": "an",
       "D": "auf"
@@ -104982,7 +104982,7 @@ window.QUESTIONS_DB = [
       "A": "morgen",
       "B": "gestern",
       "C": "bald",
-      "D": "später"
+      "D": "nächstes Jahr"
     },
     "answer": "B",
     "explanation": "Wurde — o'tgan zamon Passiv.",
@@ -105021,7 +105021,7 @@ window.QUESTIONS_DB = [
       "D": "Ruf mich bitte am Abend an!"
     },
     "answer": "B",
-    "explanation": "Würde-shakl va muloyim ohang rasmiy xatga mos.",
+    "explanation": "Ich freue mich auf Ihre Antwort — rasmiy (Sie) shakl, xatga mos.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105030,7 +105030,7 @@ window.QUESTIONS_DB = [
     "subject": "Nemis tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ergänzen Sie: Ich bin müde, ___ ich bleibe zu Hause.",
+    "question": "Ergänzen Sie: Ich bin müde, ___ bleibe ich zu Hause.",
     "image": null,
     "options": {
       "A": "obwohl",
@@ -105039,7 +105039,7 @@ window.QUESTIONS_DB = [
       "D": "deshalb"
     },
     "answer": "D",
-    "explanation": "Deshalb — oqibat bog'lovchi ravish.",
+    "explanation": "Deshalb dan keyin inversiya: deshalb bleibe ich.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105381,7 +105381,7 @@ window.QUESTIONS_DB = [
       "D": "stol, kassa, traktor, vokzal"
     },
     "answer": "C",
-    "explanation": "Birinchi qatordagi so'zlar arabcha.",
+    "explanation": "Kitob, qalam, ilm, maktab — arabcha so'zlar.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105525,7 +105525,7 @@ window.QUESTIONS_DB = [
       "D": "5 ta"
     },
     "answer": "D",
-    "explanation": "o'q + uv + chi + lar + imiz + ga.",
+    "explanation": "o'qi + uv + chi + lar + imiz + ga: 5 ta qo'shimcha.",
     "session": 12,
     "difficulty": "hard"
   },
