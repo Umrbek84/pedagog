@@ -108306,16 +108306,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "«Dezinformatsiya» nima?",
+    "question": "Qaysi juftlik qo'shimcha (komplementar) ranglardan iborat?",
     "image": null,
     "options": {
-      "A": "Tasodifan yuzaga kelgan noaniq axborot",
-      "B": "Atayin tarqatilgan yolg'on axborot",
-      "C": "Rasmiy tasdiqlangan yangilik",
-      "D": "Mutaxassislar tayyorlagan sharh"
+      "A": "Qizil va to'q sariq",
+      "B": "Qizil va yashil",
+      "C": "Ko'k va yashil",
+      "D": "Sariq va qizil"
     },
     "answer": "B",
-    "explanation": "Dezinformatsiya yolg'onni qasddan tarqatishdir.",
+    "explanation": "Rang doirasida bir-biriga qarama-qarshi turgan ranglar qo'shimcha bo'ladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108324,16 +108324,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Axborotni tanqidiy baholashda qaysi savol eng muhim?",
+    "question": "Qaysi qatorda faqat sovuq ranglar keltirilgan?",
     "image": null,
     "options": {
-      "A": "Sahifa ijtimoiy tarmoqda necha marta ulashilgan?",
-      "B": "Kim va nima maqsadda yetkazgan?",
-      "C": "Sarlavha qanchalik jozibali yozilgan?",
-      "D": "Matn necha sahifadan iborat bo'lgan?"
+      "A": "Qizil, to'q sariq, sariq",
+      "B": "Ko'k, havorang, binafsha",
+      "C": "Qizil, pushti, jigarrang",
+      "D": "Sariq, to'q sariq, olovrang"
     },
     "answer": "B",
-    "explanation": "Maqsad va manba ishonchlilikni ko'rsatadi.",
+    "explanation": "Ko'k tomon ranglar sovuq hisoblanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108342,16 +108342,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ilmiy maqolalarni qaysi manbalardan topish ishonchliroq?",
+    "question": "Axromatik ranglar qatoriga qaysi biri kiradi?",
     "image": null,
     "options": {
-      "A": "Tasodifiy blog sahifalaridan",
-      "B": "Savdo reklamalari sahifalaridan",
-      "C": "Anonim kanallardagi postlardan",
-      "D": "Akademik bazalar va ilmiy jurnallardan"
+      "A": "Oq, jigarrang, kulrang",
+      "B": "Qora, to'q ko'k, oq",
+      "C": "Kulrang, binafsha, qora",
+      "D": "Oq, qora, kulrang"
     },
     "answer": "D",
-    "explanation": "Akademik bazalar ekspertlar tekshiruvidan o'tadi.",
+    "explanation": "Axromatik ranglarda rang tusi bo'lmaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108360,16 +108360,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Faktni tekshirishning to'g'ri usuli qaysi?",
+    "question": "Chiziqli perspektivada parallel chiziqlar qayerda tutashadi?",
     "image": null,
     "options": {
-      "A": "Ma'lumotni o'qib, shundayligicha qabul qilish",
-      "B": "Yaqin do'stlarning fikrini so'rash",
-      "C": "Sarlavhaga qarab tezda xulosa qilish",
-      "D": "Mustaqil manbalarda taqqoslash"
+      "A": "Rasm markazida doimo",
+      "B": "Rasmning pastki chetida",
+      "C": "Old planning o'rtasida",
+      "D": "Ufqdagi qochish nuqtasida"
     },
     "answer": "D",
-    "explanation": "Mustaqil manbalar faktni tasdiqlaydi.",
+    "explanation": "Qochish nuqtasi ufq chizig'ida joylashadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108378,16 +108378,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Pedagogga axborot savodxonligi nima uchun zarur?",
+    "question": "Oltin kesim nisbati taxminan qanday?",
     "image": null,
     "options": {
-      "A": "Dars soatlarini ko'paytirish uchun",
-      "B": "Baholash jarayonini yengillashtirish uchun",
-      "C": "O'quvchilarga axborot bilan ishlashni o'rgatish",
-      "D": "Rasmiy hujjatlarni kamaytirish uchun"
+      "A": "1 : 2",
+      "B": "1 : 2,5",
+      "C": "1 : 1,618",
+      "D": "1 : 3"
     },
     "answer": "C",
-    "explanation": "O'qituvchi o'quvchilar uchun namuna bo'ladi.",
+    "explanation": "Oltin kesim koeffitsienti taxminan 1,618 ga teng.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108396,16 +108396,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi holat «clickbait» sarlavhaga xos?",
+    "question": "Jonsiz buyumlar (meva, idish, gul) tasviri qaysi janrga kiradi?",
     "image": null,
     "options": {
-      "A": "Mazmundan ortiq hayajon uyg'otadi",
-      "B": "Aniq va ma'lumotli bo'ladi",
-      "C": "Muallifni ko'rsatib yoziladi",
-      "D": "Qisqa va rasmiy bo'ladi"
+      "A": "Natyurmort",
+      "B": "Peyzaj",
+      "C": "Portret",
+      "D": "Batal janri"
     },
     "answer": "A",
-    "explanation": "Clickbait ko'rishni oshirish uchun chalg'itadi.",
+    "explanation": "Natyurmort — jonsiz narsalar tasviri.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108414,16 +108414,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Zamonaviy san'at haqida ishonchli bilimni qaysi yo'l bilan olish mumkin?",
+    "question": "Akvarel bo'yoqlarining asosiy xususiyati qaysi?",
     "image": null,
     "options": {
-      "A": "Tasodifiy videolardagi sharhlardan",
-      "B": "Reklama banerlaridagi qisqa izohlardan",
-      "C": "Tanishlarning o'z fikridan",
-      "D": "San'atshunoslik kitoblari va katalogidan"
+      "A": "Qalin qoplovchi qatlam hosil qilishi",
+      "B": "Ho'l gipsga surtilishi",
+      "C": "Yog' asosida tayyorlanishi",
+      "D": "Shaffofligi va suv bilan suyultirilishi"
     },
     "answer": "D",
-    "explanation": "Mutaxassislar yozgan manbalar ishonchliroq.",
+    "explanation": "Akvarel shaffof qatlamlar bilan ishlanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108432,16 +108432,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Plagiat nima?",
+    "question": "Shtrixlash chizmada nimaga xizmat qiladi?",
     "image": null,
     "options": {
-      "A": "Boshqa muallif g'oyasidan ilhomlanish",
-      "B": "Boshqa muallif ishini o'zinikidek ko'rsatish",
-      "C": "Manbani ko'rsatib iqtibos keltirish",
-      "D": "Asar ustida ijodiy tahlil o'tkazish"
+      "A": "Qog'ozni bo'yashga",
+      "B": "Soya va hajmni berishga",
+      "C": "Ranglarni aralashtirishga",
+      "D": "Chizmani o'chirishga"
     },
     "answer": "B",
-    "explanation": "Plagiat mualliflikni o'zlashtirishdir.",
+    "explanation": "Shtrix chiziqlari tonni va hajmni hosil qiladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108450,16 +108450,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Iqtibos keltirishda to'g'ri yondashuv qaysi?",
+    "question": "O'zbek naqshida «islimi» qanday naqsh turi?",
     "image": null,
     "options": {
-      "A": "Manbasiz ko'chirib qo'yish",
-      "B": "Matnni o'zgartirib, manbani yashirish",
-      "C": "Sarlavhani yozib qo'yish bilan kifoyalanish",
-      "D": "Manbani aniq ko'rsatib keltirish"
+      "A": "Geometrik naqsh",
+      "B": "Yozuvli naqsh",
+      "C": "Hayvon tasvirli naqsh",
+      "D": "O'simliksimon o'raluvchi naqsh"
     },
     "answer": "D",
-    "explanation": "Iqtibosda manba aniq ko'rsatiladi.",
+    "explanation": "Islimi — o'simlik shoxlarining o'ralib borishiga asoslangan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108468,16 +108468,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi usul rasmning asl manbasini topishga yordam beradi?",
+    "question": "Me'moriy yodgorliklarni bezovchi sirlangan sopol plitalar san'ati qanday ataladi?",
     "image": null,
     "options": {
-      "A": "Rasmni teskari qidirish",
-      "B": "Rasm ranglarini sanab chiqish",
-      "C": "Rasm hajmini o'lchab ko'rish",
-      "D": "Rasmni tanishlarga ko'rsatish"
+      "A": "Koshinkorlik",
+      "B": "Kandakorlik",
+      "C": "Zardo'zlik",
+      "D": "Chilangarlik"
     },
     "answer": "A",
-    "explanation": "Teskari qidiruv rasmning dastlabki manbasini topadi.",
+    "explanation": "Koshinkorlik — sirlangan sopol bezak.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108486,16 +108486,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Axborot pufagi (filter bubble) nimani anglatadi?",
+    "question": "Hirot miniatyura maktabining mashhur vakili kim?",
     "image": null,
     "options": {
-      "A": "Foydalanuvchiga o'ziga mos axborot ko'rsatilishini",
-      "B": "Barcha fikrlarning teng ko'rsatilishini bildiradi",
-      "C": "Axborotning butunlay o'chib ketishini",
-      "D": "Internet tezligining sezilarli pasayishini"
+      "A": "Kamoliddin Behzod",
+      "B": "Chingiz Ahmarov",
+      "C": "Ural Tansiqboyev",
+      "D": "Rahim Ahmedov"
     },
     "answer": "A",
-    "explanation": "Algoritmlar o'xshash kontentni ko'rsatib, qarashni toraytiradi.",
+    "explanation": "Behzod Hirot miniatyurasining buyuk ustasi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108504,16 +108504,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Pedagogning kasbiy rivojlanishida eng samarali axborot strategiyasi qaysi?",
+    "question": "Leonardo da Vinchi qo'llagan «sfumato» usuli nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Rejali o'qish va amalda qo'llash",
-      "B": "Tasodifiy ma'lumotlarni to'plash",
-      "C": "Har bir yangilikni sinamay qabul qilish",
-      "D": "Rasmiy hujjatlarni o'qib qo'yish"
+      "A": "Tutunsimon o'tishlar bilan yumshatish",
+      "B": "Qalin kontur bilan ajratish",
+      "C": "Sof ranglarni yonma-yon qo'yish",
+      "D": "Qora-oq tasvir yaratish"
     },
     "answer": "A",
-    "explanation": "Rejali yondashuv bilimni amaliyotga bog'laydi.",
+    "explanation": "Sfumato konturlarni yumshatadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108522,16 +108522,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Muallifi ko'rsatilmagan ma'lumotga qanday yondashiladi?",
+    "question": "Impressionizm uchun qaysi belgi xos?",
     "image": null,
     "options": {
-      "A": "Boshqa manbada tasdiqlanadi",
-      "B": "Darhol ishonib, qo'llanadi va tarqatiladi",
-      "C": "Do'stlarga yuborib, fikr so'raladi",
-      "D": "Tekshirmay darhol e'lon qilinadi"
+      "A": "Yorug'likni tez surtmalar bilan berish",
+      "B": "Qat'iy silliq akademik konturlar chizish",
+      "C": "Ichki tuyg'ularni mavhum shaklda berish",
+      "D": "Qora-oq grafikadan foydalanish"
     },
     "answer": "A",
-    "explanation": "Muallifsiz ma'lumot tekshiruvni talab qiladi.",
+    "explanation": "Impressionistlar o'tkinchi yorug'lik taassurotini ushlaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108540,16 +108540,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Raqamli xavfsizlikka qaysi amal kiradi?",
+    "question": "Kubizmning asoschilari qaysi rassomlar?",
     "image": null,
     "options": {
-      "A": "Parolni hamkasblarga aytib qo'yish",
-      "B": "Barcha kelgan havolalarni ochib ko'rish",
-      "C": "Kuchli parol va shaxsiy ma'lumotni himoya qilish",
-      "D": "Shaxsiy ma'lumotni ochiq qoldirish"
+      "A": "Klod Mone va Pyer Renuar",
+      "B": "Vinsent van Gog va Pol Gogen",
+      "C": "Pablo Pikasso va Jorj Brak",
+      "D": "Salvador Dali va Rene Magritt"
     },
     "answer": "C",
-    "explanation": "Parol va ma'lumot himoyasi xavfsizlikning asosi.",
+    "explanation": "Pikasso va Brak kubizm asoschilari.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108558,16 +108558,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tasviriy san'at darsida raqamli resurslarning afzalligi nima?",
+    "question": "Rangga oq bo'yoq qo'shilganda uning tonida qanday o'zgarish bo'ladi?",
     "image": null,
     "options": {
-      "A": "Rasm chizish mashqlarini to'xtatish imkoni",
-      "B": "Daftar va albomsiz ishlash imkoni",
-      "C": "Rang va bo'yoqlardan voz kechish imkoni",
-      "D": "Muzey asarlarini virtual ko'rish imkoni"
+      "A": "Qoraroq bo'ladi",
+      "B": "Rang tusi butunlay o'zgaradi",
+      "C": "Issiq rangga aylanadi",
+      "D": "Ochroq bo'ladi"
     },
     "answer": "D",
-    "explanation": "Virtual muzeylar san'at bilan tanishishni kengaytiradi.",
+    "explanation": "Oq qo'shilganda ochlik oshadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108576,16 +108576,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Manbaning yangiligini tekshirish nima uchun muhim?",
+    "question": "Predmetning soyali tomonida atrofdan qaytgan nur hosil qiladigan nisbatan ochroq joy qanday ataladi?",
     "image": null,
     "options": {
-      "A": "Sahifa chiroyli ko'rinishini ta'minlash uchun",
-      "B": "Eskirgan ma'lumot xulosani buzishi mumkin",
-      "C": "Sahifa tezroq yuklanishini ta'minlash uchun",
-      "D": "Rasm sifati yuqori bo'lishini ta'minlash uchun"
+      "A": "Blik",
+      "B": "Refleks",
+      "C": "Tushuvchi soya",
+      "D": "Yarim soya"
     },
     "answer": "B",
-    "explanation": "Ma'lumot vaqt o'tishi bilan o'zgaradi.",
+    "explanation": "Refleks — qaytgan nur ta'siri.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108594,16 +108594,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Birlamchi manba nima?",
+    "question": "Haykaltaroshlikda relyef nima?",
     "image": null,
     "options": {
-      "A": "Boshqa muallif qayta aytgan material",
-      "B": "Qisqartirilgan tarjima matni",
-      "C": "Hodisa muallifi yoki guvohi yaratgan material",
-      "D": "Sharh yozilgan maqola"
+      "A": "Har tomondan ko'riladigan haykal",
+      "B": "Chizma shaklidagi eskiz",
+      "C": "Tekislikdan bo'rtib chiqqan tasvir",
+      "D": "Yog'ochdan yasalgan idish"
     },
     "answer": "C",
-    "explanation": "Birlamchi manba hodisaning bevosita guvohligidir.",
+    "explanation": "Relyef tekislikka bog'langan hajmli tasvirdir.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108612,16 +108612,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "CRAAP testida «Authority» nimani tekshiradi?",
+    "question": "Plener nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Muallifning vakolati va malakasini",
-      "B": "Sahifaning rangi va shaklini",
-      "C": "Sahifa hajmi va tezligini",
-      "D": "Sahifadagi reklama miqdorini"
+      "A": "Ochiq havoda tabiatdan ishlash",
+      "B": "Studiyada xotiradan ishlash",
+      "C": "Kompyuterda chizish",
+      "D": "Haykalni quyish"
     },
     "answer": "A",
-    "explanation": "Authority muallif vakolatini bildiradi.",
+    "explanation": "Plener — ochiq havo rangtasviri.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108630,16 +108630,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'quvchilarga axborotni tekshirishni o'rgatishda qaysi usul samarali?",
+    "question": "Katta yoshli kishi gavdasi o'rtacha necha bosh uzunligiga teng?",
     "image": null,
     "options": {
-      "A": "Qoidalarni yodlatib, so'rab chiqish",
-      "B": "Real misollarni birga tahlil qilish",
-      "C": "Internetdan foydalanishni taqiqlash",
-      "D": "Ogohlantirish bilan cheklanish"
+      "A": "3–4 bosh",
+      "B": "7–8 bosh",
+      "C": "10–11 bosh",
+      "D": "5 bosh"
     },
     "answer": "B",
-    "explanation": "Amaliy tahlil ko'nikmani shakllantiradi.",
+    "explanation": "Klassik proporsiyada gavda taxminan 7,5–8 bosh.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108648,16 +108648,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tasviriy san'atga oid veb-sahifaning ishonchliligini baholashda qaysi belgi ijobiy hisoblanadi?",
+    "question": "Uchdan bir qoidasiga ko'ra asosiy obyekt qayerga joylashtiriladi?",
     "image": null,
     "options": {
-      "A": "Muallif va manbalar aniq ko'rsatilishi",
-      "B": "Sahifada reklama ko'p joylashtirilishi",
-      "C": "Muallif ismi ko'rsatilmagan bo'lishi",
-      "D": "Maqola sarlavhasining jarangdor bo'lishi"
+      "A": "Kesishgan chiziqlar yaqiniga",
+      "B": "Qat'iy ravishda markazga",
+      "C": "Rasm burchagining chetiga yaqin",
+      "D": "Pastki chetga yopishtirilgan holda"
     },
     "answer": "A",
-    "explanation": "Ochiq manba va muallif ishonchlilikni oshiradi.",
+    "explanation": "Kesishuv nuqtalari kompozitsiyani jonli qiladi.",
     "session": 12,
     "difficulty": "hard"
   },
