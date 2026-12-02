@@ -32,6 +32,7 @@ window.generateTelegramBotLink = generateTelegramBotLink;
  */
 
 const GOOGLE_SHEET_CONTROL_URL = "https://docs.google.com/spreadsheets/d/13ig6ubfR4ogSCtBrDVOtXRUIG2gWj2sAT__uMIFIJZM/gviz/tq?tqx=out:csv&sheet=BOSHQARUV";
+const PIN_SCHEDULE_SHEET_URL = "https://docs.google.com/spreadsheets/d/13ig6ubfR4ogSCtBrDVOtXRUIG2gWj2sAT__uMIFIJZM/gviz/tq?tqx=out:csv&sheet=PIN_KODLAR_JADVALI";
 const RESULTS_SHEET_URL = "https://docs.google.com/spreadsheets/d/1xYF0P9ZqumezUrH20qoyANjS0Hw6G-yr6hOwwwYOzAU/export?format=csv&gid=0";
 const BLOCKED_SHEET_URL = "https://docs.google.com/spreadsheets/d/1xYF0P9ZqumezUrH20qoyANjS0Hw6G-yr6hOwwwYOzAU/export?format=csv&gid=176295550";
 const GOOGLE_SHEET_SUBMIT_URL = window.GOOGLE_SHEET_SUBMIT_URL || "https://script.google.com/macros/s/AKfycbzzuJhhvcM3JdOLBshP4lSmZavHzRXax9jnX72Hm6jOH1cwCYaHSTKsCjGFtneYyDZg/exec";
@@ -46,7 +47,8 @@ let remoteControl = {
   pin: "9981",
   status: "Ochiq",
   notice: "Test tizimi ochiq va faol. Muvaffaqiyat tilaymiz!",
-  masterPin: "1984"
+  masterPin: "1984",
+  schedulePins: {}
 };
 
 const SESSION_STORAGE_KEY = 'pedagog_active_session_v3';
@@ -79,6 +81,7 @@ const state = {
   
   // Anti-Cheat Proctoring & Phone Call Protection
   isExamActive: false,
+  isMasterMode: false,
   tabSwitchCount: 0,
   isBlocked: false,
   awayStartTime: 0,
@@ -267,6 +270,29 @@ async function fetchLiveControlConfig() {
     console.warn("Live Google Sheet sozlamalari yuklanmadi, zaxira parametrlardan foydalaniladi:", err);
   } finally {
     updateSystemStatusBanner();
+  }
+
+  // Kunlik KRS PIN-kodlar jadvalini ham yuklab olamiz (o'tgan mashg'ulot PIN-kodlari ham ishlashi uchun)
+  try {
+    const resPins = await fetch(PIN_SCHEDULE_SHEET_URL);
+    if (resPins.ok) {
+      const pinCsv = await resPins.text();
+      const pinRows = parseCsv(pinCsv);
+      const map = {};
+      for (let i = 1; i < pinRows.length; i++) {
+        const r = pinRows[i];
+        if (r && r.length >= 3) {
+          const dt = (r[0] || '').trim().slice(0, 10);
+          const pin = (r[2] || '').trim();
+          if (/^\d{4}-\d{2}-\d{2}$/.test(dt) && /^\d{4}$/.test(pin)) {
+            map[dt] = pin;
+          }
+        }
+      }
+      remoteControl.schedulePins = map;
+    }
+  } catch (e) {
+    console.warn("PIN_KODLAR_JADVALI yuklanmadi:", e);
   }
 }
 
@@ -621,9 +647,9 @@ function updateQuestionCountForSubject(subjectVal, sessionVal) {
   const sNum = parseInt(sessionVal || document.getElementById('sessionSelect')?.value || "4");
   const is12 = isCore12Subject(subjectVal);
   
-  // 12 ta asosiy fanlar 40 talik (50 daqiqa), qolgan fanlar (boshlang'ich, amaliy, tarbiya...) 25 talik (30 daqiqa)
+  // 11 ta asosiy fan 5-12-mashg'ulotlarda 40 talik (50 daqiqa), Nemis/Fransuz va boshqa fanlar 25 talik (30 daqiqa)
   const isSpecialSession4 = (subjectVal === 'English' || subjectVal === 'Rus tili') && sNum === 4;
-  const is40Q = is12 && (sNum >= 5 || isSpecialSession4);
+  const is40Q = is12 && !/nemis|fransuz/i.test(subjectVal || '') && (sNum >= 5 || isSpecialSession4);
   
   if (is40Q) {
     qSelect.value = "40";
@@ -643,6 +669,7 @@ function refreshSessionDropdown(subjectVal) {
 
   const is12 = isCore12Subject(subjectVal);
   const isSpecialSession4 = (subjectVal === 'English' || subjectVal === 'Rus tili');
+  const todayStr = getTodayTashkentDate();
 
   let matchedDates = [];
   if (typeof KRS_SCHEDULE !== 'undefined') {
@@ -655,7 +682,18 @@ function refreshSessionDropdown(subjectVal) {
     }
   }
 
-  const prevVal = sessionSelect.value || "4";
+  // Sana bo'yicha eng oxirgi ochilgan (faol) mashg'ulotni aniqlaymiz
+  let latestOpenSession = 4;
+  for (let num = 5; num <= 12; num++) {
+    const dInfo = matchedDates.find(d => d.num === num);
+    const needQ = (is12 && !/nemis|fransuz/i.test(subjectVal || '')) ? 40 : 25;
+    const haveQ = (window.QUESTIONS_DB || []).filter(q => q.subject === subjectVal && Number(q.session) === num).length;
+    if (haveQ >= needQ && dInfo && dInfo.date <= todayStr) {
+      latestOpenSession = num;
+    }
+  }
+
+  const prevVal = parseInt(sessionSelect.value || "0", 10);
   sessionSelect.innerHTML = '';
 
   for (let num = 1; num <= 12; num++) {
@@ -663,38 +701,39 @@ function refreshSessionDropdown(subjectVal) {
     opt.value = num;
     const dInfo = matchedDates.find(d => d.num === num);
     const dateLabel = dInfo ? ` (${dInfo.label})` : '';
+    const is40ForNum = is12 && !/nemis|fransuz/i.test(subjectVal || '') && (num >= 5 || (isSpecialSession4 && num === 4));
+    const qCountStr = is40ForNum ? "40 ta savol" : "25 ta savol";
 
     if (num <= 3) {
       opt.disabled = true;
       opt.style.color = '#94a3b8';
       opt.style.background = '#f1f5f9';
       opt.textContent = `🔒 ${num}-mashg'ulot${dateLabel} — O'tib ketgan (Test mavjud emas)`;
-    } else if (num === 4) {
-      opt.disabled = false;
-      opt.style.fontWeight = '800';
-      opt.style.color = '#047857';
-      opt.style.background = '#ecfdf5';
-      const qCountStr4 = (is12 && isSpecialSession4) ? "40 ta savol" : "25 ta savol";
-      opt.textContent = `🔥 4-mashg'ulot${dateLabel} — ✅ FAOL / ISHLASHGA OCHIQ (${qCountStr4})`;
-      if (String(prevVal) === "4" || !prevVal || parseInt(prevVal) < 4) {
-        opt.selected = true;
-      }
-    } else if (num === 5 || num === 6) {
-      opt.disabled = false;
-      opt.style.color = '#1e293b';
-      const qCountStr56 = is12 ? "40 ta savol" : "25 ta savol";
-      opt.textContent = `📅 ${num}-mashg'ulot${dateLabel} — ⏳ Tayyor / Navbatdagi (${qCountStr56})`;
-      if (String(prevVal) === String(num)) {
-        opt.selected = true;
-      }
     } else {
-      const needQ = (is12 && !/nemis|fransuz/i.test(subjectVal)) ? 40 : 25;
+      const needQ = is40ForNum ? 40 : 25;
       const haveQ = (window.QUESTIONS_DB || []).filter(q => q.subject === subjectVal && Number(q.session) === num).length;
-      if (haveQ >= needQ) {
+      const dateReached = (num === 4) || (dInfo && dInfo.date <= todayStr);
+
+      if (haveQ >= needQ && dateReached) {
+        opt.disabled = false;
+        if (num === latestOpenSession) {
+          opt.style.fontWeight = '800';
+          opt.style.color = '#047857';
+          opt.style.background = '#ecfdf5';
+          opt.textContent = `🔥 ${num}-mashg'ulot${dateLabel} — ✅ FAOL / ISHLASHGA OCHIQ (${qCountStr})`;
+          if (!prevVal || prevVal < 4 || prevVal === num) {
+            opt.selected = true;
+          }
+        } else {
+          opt.style.color = '#065f46';
+          opt.textContent = `✅ ${num}-mashg'ulot${dateLabel} — OCHIQ (${qCountStr})`;
+          if (prevVal === num) opt.selected = true;
+        }
+      } else if (haveQ >= needQ) {
         opt.disabled = false;
         opt.style.color = '#1e293b';
-        opt.textContent = `🔒 ${num}-mashg'ulot${dateLabel} — Savollar tayyor (kuni kelgach / Universal PIN)`;
-        if (String(prevVal) === String(num)) opt.selected = true;
+        opt.textContent = `🔒 ${num}-mashg'ulot${dateLabel} — Kuni kelgach ochiladi / Universal PIN (${qCountStr})`;
+        if (prevVal === num) opt.selected = true;
       } else {
         opt.disabled = true;
         opt.style.color = '#cbd5e1';
@@ -704,8 +743,8 @@ function refreshSessionDropdown(subjectVal) {
     sessionSelect.appendChild(opt);
   }
 
-  if (!sessionSelect.value || parseInt(sessionSelect.value) < 4) {
-    sessionSelect.value = "4";
+  if (!sessionSelect.value || parseInt(sessionSelect.value, 10) < 4) {
+    sessionSelect.value = String(latestOpenSession);
   }
 }
 
@@ -917,7 +956,7 @@ window.applyExamBlurMask = applyExamBlurMask;
 
 function setupAntiCheatListeners() {
   const triggerViolation = (awayMs) => {
-    if (!state.isExamActive || state.isBlocked) return;
+    if (!state.isExamActive || state.isBlocked || state.isMasterMode) return;
     if (document.getElementById('antiCheatModal')?.classList.contains('open')) return;
 
     state.tabSwitchCount++;
@@ -1754,42 +1793,51 @@ async function handlePinSubmit() {
     const isMasterPin = (pinVal === activeMasterPin || pinVal === "1984");
 
     if (isMasterPin) {
+      state.isMasterMode = true;
       closePinModal();
       console.log("👑 Universal Master PIN qabul qilindi. Barcha cheklovlar bekor qilindi (Bosh mutaxassis nazorat rejimi).");
       startExamSession();
       return;
     }
 
+    state.isMasterMode = false;
+
     // 2. KUNLIK GRAFIK PIN KOD (O'qituvchilar uchun tekshiruv - faqat jadvaldagi grafik kodlari!)
     const todayStr = getTodayTashkentDate();
+    const sched = getSubjectKrsSessionSchedule(selectedSubject, selectedSession);
     let calculatedTodayPin = "";
     try {
       calculatedTodayPin = await calculateDailyPin(todayStr);
     } catch (e) {}
 
     const remotePin = remoteControl && remoteControl.pin ? String(remoteControl.pin).trim() : "";
+    const schedPin = (sched && remoteControl && remoteControl.schedulePins) ? (remoteControl.schedulePins[sched.date] || "") : "";
     const isDailyPin = (
       (remotePin && pinVal === remotePin) ||
-      (calculatedTodayPin && pinVal === calculatedTodayPin)
+      (calculatedTodayPin && pinVal === calculatedTodayPin) ||
+      (schedPin && pinVal === schedPin && sched && sched.date <= todayStr)
     );
 
     if (isDailyPin) {
-      const todayStr = getTodayTashkentDate();
-      const sched = getSubjectKrsSessionSchedule(selectedSubject, selectedSession);
+      // A) Agar tizim bosh mutaxassis tomonidan vaqtincha to'xtatilgan bo'lsa:
+      if (remoteControl && remoteControl.status && remoteControl.status.toLowerCase() === 'yopiq') {
+        alert("Bosh mutaxassis tomonidan test tizimi vaqtincha to'xtatilgan:\n" + (remoteControl.notice || "Hozirda test topshirish yopiq."));
+        return;
+      }
 
-      // A) O'tib ketgan mashg'ulotlar (1-, 2-, 3-mashg'ulot) — o'tib ketgan bo'lsa HAMMAGA OCHIQ:
+      // B) O'tib ketgan mashg'ulotlar (1-, 2-, 3-mashg'ulot):
       if (selectedSession <= 3) {
         closePinModal();
         startExamSession();
         return;
       }
 
-      // B) Hali kuni kelmagan fan yoki mashg'ulot bo'lsa (KRS sanasi hali yetib kelmagan):
+      // C) Hali kuni kelmagan fan yoki mashg'ulot bo'lsa (KRS sanasi hali yetib kelmagan):
       if (sched && sched.date > todayStr) {
         alert(
           `🔒 DIQQAT: ${selectedSubject} fani bo'yicha ${selectedSession}-mashg'ulot KRS kuni hali kelmagan!\n\n` +
           `Ushbu fan bo'yicha test tasdiqlangan 15-ilova reja-grafigi bo'yicha ${sched.label} (${sched.weekday}) kuni o'tkaziladi.\n\n` +
-          `O'qituvchilar faqat o'z fanining KRS kuni yoki muddati o'tib ketgan mashg'ulotlar (1-, 2-, 3-mashg'ulot) testlarini topshirishlari mumkin.\n\n` +
+          `O'qituvchilar faqat o'z fanining KRS kuni yetib kelgan yoki oldingi ochiq mashg'ulotlar testlarini topshirishlari mumkin.\n\n` +
           `(Kelgusi fan va mashg'ulotlarni oldindan tekshirish faqat Bosh mutaxassis Universal PIN-kodi orqali amalga oshiriladi).`
         );
         if (pinInput) {
@@ -1799,28 +1847,7 @@ async function handlePinSubmit() {
         return;
       }
 
-      // C) Agar mashg'ulot raqami 4 dan katta bo'lsa (5..12) va sanasi kelmagan bo'lsa:
-      if (selectedSession > 4) {
-        alert(
-          `🔒 DIQQAT: ${selectedSession}-mashg'ulot kuni hali kelmagan!\n\n` +
-          `Ushbu mashg'ulot tasdiqlangan reja-grafik bo'yicha belgilangan sanada ochiladi.\n\n` +
-          `O'qituvchilar uchun o'tib ketgan (1-, 2-, 3-mashg'ulotlar) hamda joriy (4-mashg'ulot) ochiq.\n` +
-          `(Kelgusi mashg'ulotlarni muddatidan oldin tekshirish faqat Bosh mutaxassis Universal PIN-kodi orqali amalga oshiriladi).`
-        );
-        if (pinInput) {
-          pinInput.value = '';
-          pinInput.focus();
-        }
-        return;
-      }
-
-      // D) Agar tizim bosh mutaxassis tomonidan vaqtincha to'xtatilgan bo'lsa:
-      if (remoteControl && remoteControl.status && remoteControl.status.toLowerCase() === 'yopiq') {
-        alert("Bosh mutaxassis tomonidan test tizimi vaqtincha to'xtatilgan:\n" + (remoteControl.notice || "Hozirda test topshirish yopiq."));
-        return;
-      }
-
-      // Hammasi to'g'ri (bugungi fan yoki ochiq mashg'ulot)
+      // Hammasi to'g'ri (bugungi yoki sanasi kelgan ochiq mashg'ulot)
       closePinModal();
       startExamSession();
       return;
@@ -1855,7 +1882,7 @@ async function startExamSession() {
   const currentSession = parseInt(state.teacherInfo.session) || 4;
   const is12 = isCore12Subject(state.teacherInfo?.subject);
   const isSpecialSession4 = (state.teacherInfo?.subject === 'English' || state.teacherInfo?.subject === 'Rus tili') && currentSession === 4;
-  const is40Q = is12 && (currentSession >= 5 || isSpecialSession4);
+  const is40Q = is12 && !/nemis|fransuz/i.test(state.teacherInfo?.subject || '') && (currentSession >= 5 || isSpecialSession4);
   // Qat'iy mezon: 12 ta asosiy fanga 40 ta savol / 50 daqiqa, qolgan fanlarga 25 ta savol / 30 daqiqa (Foydalanuvchi tanlay olmaydi!)
   const countRequested = is40Q ? 40 : 25;
   state.timeLimitMinutes = is40Q ? 50 : 30;
@@ -2137,6 +2164,13 @@ function finishExam(forceSave = false) {
   const percent = Math.round((correctCount / total) * 100);
   const timeFormatted = formatTimeHms((state.timeLimitMinutes * 60) - state.secondsRemaining);
   const sessionNum = state.teacherInfo.session || 4;
+
+  if (state.isMasterMode) {
+    state.isMasterMode = false;
+    showResultViewUI(correctCount, total, wrongCount, percent, timeFormatted, sessionNum);
+    showToast("👑 Nazorat rejimi: natija rasmiy bazaga yozilmadi.", "info");
+    return;
+  }
 
   // CHECK IF RETAKE: does this teacher already have a record for this session?
   if (!forceSave) {
