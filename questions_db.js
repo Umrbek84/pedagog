@@ -2080,16 +2080,17 @@ window.QUESTIONS_DB = [
     "session": 5,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "'Boshlang'ich ta'lim' doirasida global fuqarolik va barqaror rivojlanish kompetensiyalarini shakllantirishda qaysi tushuncha markaziy o'rin tutadi?",
+    "question": "Rasmda 10 talik lentalar va birlik kubiklar berilgan. Rasm qaysi sonni ko'rsatadi?",
     "options": {
-      "D": "Inson huquqlari, ijtimoiy adolat, ekologik mas'uliyat va madaniyatlararo bag'rikenglik",
-      "A": "Tabiat resurslaridan cheklovlarsiz foydalanish va faqat moddiy foydani ko'zlash",
-      "B": "Faqat bir mamlakatning iqtisodiy yutuqlarini boshqalardan ustun qo'yish",
-      "C": "Boshqa madaniyatlar bilan muloqotni cheklab, faqat o'z shaxsiy ehtiyojlarini o'ylash"
+      "A": "11",
+      "B": "65",
+      "C": "506",
+      "D": "56"
     },
     "answer": "D",
-    "explanation": "Global fuqarolik ekologik mas'uliyat, inson huquqlari va madaniyatlararo bag'rikenglik tamoyillariga tayanadi.",
-    "difficulty": "medium"
+    "explanation": "5 ta o'nlik va 6 ta birlik: 50 + 6 = 56.",
+    "difficulty": "medium",
+    "image": "assets/questions/s5_bosh_razryad.svg"
   },
   {
     "id": "bt-krs-9-s5",
@@ -2097,16 +2098,17 @@ window.QUESTIONS_DB = [
     "session": 5,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "O'quvchida muayyan kasbga nisbatan ichki motivatsiya va qat'iy qiziqish uyg'otishda eng samarali pedagogik mexanizm qaysi?",
+    "question": "Hafta kunlari ketma-ketligida Chorshanbadan keyin qaysi kun keladi?",
     "options": {
-      "A": "Amaliy loyihaviy faoliyat, soha mutaxassislari bilan jonli muloqot va real hayotiy keyslarni tahlil qilish",
-      "B": "O'quvchining shaxsiy layoqati va qiziqishlarini inobatga olmasdan qat'iy kasb tanlatish",
-      "C": "Eng yuqori maoshli kasblar reytingini ko'rsatib, barchani faqat shu sohaga majburlash",
-      "D": "Faqat kasblar to'g'risidagi matnli bukletlarni o'qib berish va konspekt qildirish"
+      "A": "Dushanba",
+      "B": "Juma",
+      "C": "Payshanba",
+      "D": "Shanba"
     },
-    "answer": "A",
-    "explanation": "Ichki motivatsiya real keyslar, mutaxassislar bilan jonli uchrashuv va loyihaviy faoliyat orqali mustahkamlanadi.",
-    "difficulty": "hard"
+    "answer": "C",
+    "explanation": "Seshanba → chorshanba → payshanba.",
+    "difficulty": "hard",
+    "image": "assets/questions/s5_bosh_hafta.svg"
   },
   {
     "id": "bt-krs-10-s5",
@@ -2114,16 +2116,17 @@ window.QUESTIONS_DB = [
     "session": 5,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "Fanlararo integratsiya asosida 'Kelajak soatlari' ssenariysini loyihalashda o'qituvchining eng asosiy vazifasi nima?",
+    "question": "47 va 74 sonlari orasiga qaysi belgini qo'yish kerak (◯ o'rniga)?",
     "options": {
-      "C": "O'quvchiga turli fanlarda o'rganilgan bilimlarni yagona real hayotiy muammoni hal qilishga yaxlit bog'lab berish",
-      "A": "Asosiy e'tiborni faqat bitta fanga qaratib, boshqa fanlarning ahamiyatini inkor etish",
-      "B": "Har bir fanning mavzularini alohida-alohida mustaqil ravishda bir soat ichiga zo'rma-zo'ra tiqishtirish",
-      "D": "Darslikdagi formulalarni amaliyotga bog'lamasdan yodlatish"
+      "A": "<",
+      "B": ">",
+      "C": "=",
+      "D": "+"
     },
-    "answer": "C",
-    "explanation": "Fanlararo integratsiyaning mohiyati — turli fan bilimlarini real hayotiy muammoni hal etishda yaxlit vosita sifatida qo'llashdir.",
-    "difficulty": "hard"
+    "answer": "A",
+    "explanation": "47 < 74 (47 kichik, 74 katta).",
+    "difficulty": "hard",
+    "image": "assets/questions/s5_bosh_taqqos.svg"
   },
   {
     "id": "bt-41-s6",
@@ -16074,16 +16077,17 @@ window.QUESTIONS_DB = [
     "session": 5,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "O'quvchida muayyan kasbga nisbatan ichki motivatsiya va qat'iy qiziqish uyg'otishda eng samarali pedagogik mexanizm qaysi?",
+    "question": "Portret chizishda inson boshi tuxumsimon shaklda chiziladi. Ko'zlar odatda bosh balandligining o'rtasida joylashadi. Rasmda qaysi chiziq (A, B yoki C) shu o'rtadagi chiziq?",
     "options": {
-      "A": "Amaliy loyihaviy faoliyat, soha mutaxassislari bilan jonli muloqot va real hayotiy keyslarni tahlil qilish",
-      "B": "Eng yuqori maoshli kasblar reytingini ko'rsatib, barchani faqat shu sohaga majburlash",
-      "C": "Faqat kasblar to'g'risidagi matnli bukletlarni o'qib berish va konspekt qildirish",
-      "D": "O'quvchining shaxsiy layoqati va qiziqishlarini inobatga olmasdan qat'iy kasb tanlatish"
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "Hammasi"
     },
     "answer": "A",
-    "explanation": "Ichki motivatsiya real keyslar, mutaxassislar bilan jonli uchrashuv va loyihaviy faoliyat orqali mustahkamlanadi.",
-    "difficulty": "hard"
+    "explanation": "Ko'zlar chizig'i bosh balandligining o'rtasidan o'tadi — B.",
+    "difficulty": "hard",
+    "image": "assets/questions/s5_tas_portret.svg"
   },
   {
     "id": "tas-krs-10-s5",
@@ -16091,16 +16095,17 @@ window.QUESTIONS_DB = [
     "session": 5,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "Fanlararo integratsiya asosida 'Kelajak soatlari' ssenariysini loyihalashda o'qituvchining eng asosiy vazifasi nima?",
+    "question": "Rasmda katta kvadrat to'rtta kichik kvadratga bo'lingan. Rasmda jami nechta kvadrat bor (katta kvadratni ham hisoblang)?",
     "options": {
-      "C": "O'quvchiga turli fanlarda o'rganilgan bilimlarni yagona real hayotiy muammoni hal qilishga yaxlit bog'lab berish",
-      "A": "Asosiy e'tiborni faqat bitta fanga qaratib, boshqa fanlarning ahamiyatini inkor etish",
-      "B": "Har bir fanning mavzularini alohida-alohida mustaqil ravishda bir soat ichiga zo'rma-zo'ra tiqishtirish",
-      "D": "Darslikdagi formulalarni amaliyotga bog'lamasdan yodlatish"
+      "A": "4",
+      "B": "8",
+      "C": "9",
+      "D": "5"
     },
-    "answer": "C",
-    "explanation": "Fanlararo integratsiyaning mohiyati — turli fan bilimlarini real hayotiy muammoni hal etishda yaxlit vosita sifatida qo'llashdir.",
-    "difficulty": "hard"
+    "answer": "D",
+    "explanation": "4 ta kichik kvadrat + 1 ta katta kvadrat = 5 ta.",
+    "difficulty": "hard",
+    "image": "assets/questions/s5_tas_kvadrat.svg"
   },
   {
     "id": "san-41-s6",
@@ -17317,16 +17322,17 @@ window.QUESTIONS_DB = [
     "session": 5,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "'Texnologiya' doirasida global fuqarolik va barqaror rivojlanish kompetensiyalarini shakllantirishda qaysi tushuncha markaziy o'rin tutadi?",
+    "question": "Rasmdagi oshxona stolining usti to'g'ri to'rtburchak: uzunligi 120 sm, eni 60 sm. Stol ustining yuzi necha sm²?",
     "options": {
-      "D": "Inson huquqlari, ijtimoiy adolat, ekologik mas'uliyat va madaniyatlararo bag'rikenglik",
-      "A": "Boshqa madaniyatlar bilan muloqotni cheklab, faqat o'z shaxsiy ehtiyojlarini o'ylash",
-      "B": "Tabiat resurslaridan cheklovlarsiz foydalanish va faqat moddiy foydani ko'zlash",
-      "C": "Faqat bir mamlakatning iqtisodiy yutuqlarini boshqalardan ustun qo'yish"
+      "A": "180",
+      "B": "360",
+      "C": "7200",
+      "D": "3600"
     },
-    "answer": "D",
-    "explanation": "Global fuqarolik ekologik mas'uliyat, inson huquqlari va madaniyatlararo bag'rikenglik tamoyillariga tayanadi.",
-    "difficulty": "medium"
+    "answer": "C",
+    "explanation": "S = 120 · 60 = 7200 sm².",
+    "difficulty": "medium",
+    "image": "assets/questions/s5_tex_stol.svg"
   },
   {
     "id": "tex-krs-9-s5",
@@ -17334,16 +17340,17 @@ window.QUESTIONS_DB = [
     "session": 5,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "O'quvchida muayyan kasbga nisbatan ichki motivatsiya va qat'iy qiziqish uyg'otishda eng samarali pedagogik mexanizm qaysi?",
+    "question": "Rasmda 4 ta bir xil stakan bor, har birida 250 ml suv. Hammasi birga necha ml suv?",
     "options": {
-      "A": "Amaliy loyihaviy faoliyat, soha mutaxassislari bilan jonli muloqot va real hayotiy keyslarni tahlil qilish",
-      "B": "Eng yuqori maoshli kasblar reytingini ko'rsatib, barchani faqat shu sohaga majburlash",
-      "C": "Faqat kasblar to'g'risidagi matnli bukletlarni o'qib berish va konspekt qildirish",
-      "D": "O'quvchining shaxsiy layoqati va qiziqishlarini inobatga olmasdan qat'iy kasb tanlatish"
+      "A": "500 ml",
+      "B": "1000 ml",
+      "C": "254 ml",
+      "D": "100 ml"
     },
-    "answer": "A",
-    "explanation": "Ichki motivatsiya real keyslar, mutaxassislar bilan jonli uchrashuv va loyihaviy faoliyat orqali mustahkamlanadi.",
-    "difficulty": "hard"
+    "answer": "B",
+    "explanation": "4 · 250 = 1000 ml = 1 litr.",
+    "difficulty": "hard",
+    "image": "assets/questions/s5_tex_stakan.svg"
   },
   {
     "id": "tex-krs-10-s5",
@@ -17351,16 +17358,17 @@ window.QUESTIONS_DB = [
     "session": 5,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "Fanlararo integratsiya asosida 'Kelajak soatlari' ssenariysini loyihalashda o'qituvchining eng asosiy vazifasi nima?",
+    "question": "Non tayyorlash bosqichlarida xamirdan keyin «?» o'rniga qaysi jarayon keladi?",
     "options": {
-      "C": "O'quvchiga turli fanlarda o'rganilgan bilimlarni yagona real hayotiy muammoni hal qilishga yaxlit bog'lab berish",
-      "A": "Har bir fanning mavzularini alohida-alohida mustaqil ravishda bir soat ichiga zo'rma-zo'ra tiqishtirish",
-      "B": "Asosiy e'tiborni faqat bitta fanga qaratib, boshqa fanlarning ahamiyatini inkor etish",
-      "D": "Darslikdagi formulalarni amaliyotga bog'lamasdan yodlatish"
+      "A": "Un elash",
+      "B": "Suv quyish",
+      "C": "Tandirda pishirish",
+      "D": "Tuz sepish"
     },
     "answer": "C",
-    "explanation": "Fanlararo integratsiyaning mohiyati — turli fan bilimlarini real hayotiy muammoni hal etishda yaxlit vosita sifatida qo'llashdir.",
-    "difficulty": "hard"
+    "explanation": "Xamir yoyilib, tandirda (yoki pechda) pishiriladi va non tayyor bo'ladi.",
+    "difficulty": "hard",
+    "image": "assets/questions/s5_tex_non.svg"
   },
   {
     "id": "tex-41-s6",
@@ -18548,15 +18556,16 @@ window.QUESTIONS_DB = [
     "subject": "Nemis tili",
     "topic": "UDL va multimedia",
     "grades": "1-11",
-    "question": "Nemis tili darsida yangi mavzuni tushuntirishda infografika va qisqa videoanimatsiyadan foydalanish UDL ning qaysi jihatiga xizmat qiladi?",
+    "question": "Wie ist das Wetter im Bild?",
     "options": {
-      "D": "Murakkab grammatik tushunchalarni vizuallashtirish orqali oson o'zlashtirishga",
-      "A": "Dars davomiyligini qisqartirishga",
-      "B": "Faqat kompyuter savodxonligini tekshirishga",
-      "C": "O'quvchilarni kitob o'qishdan to'xtatishga"
+      "A": "Es regnet.",
+      "B": "Es ist sonnig.",
+      "C": "Es schneit.",
+      "D": "Es ist neblig."
     },
-    "explanation": "Vizuallashtirish abstrakt qoidalarni tushunishni osonlashtiradi va barcha o'quvchilar uchun ochiq qiladi.",
-    "answer": "D"
+    "explanation": "Die Sonne scheint — es ist sonnig.",
+    "answer": "B",
+    "image": "assets/questions/s5_nem_sonne.svg"
   },
   {
     "id": "de-24-s5",
@@ -18564,15 +18573,16 @@ window.QUESTIONS_DB = [
     "subject": "Nemis tili",
     "topic": "Nemis tili: Savol so'zlari (W-Fragen)",
     "grades": "1-11",
-    "question": "O'rin-joyga yo'nalishni so'rash uchun nemis tilida qaysi so'roq so'zi qo'llaniladi?",
+    "question": "Wie viel ist 12 − 5?",
     "options": {
-      "A": "Wohin? (Qayerga?)",
-      "B": "Wo? (Qayerda?)",
-      "C": "Woher? (Qayerdan?)",
-      "D": "Warum? (Nega?)"
+      "A": "sechs",
+      "B": "sieben",
+      "C": "acht",
+      "D": "siebzehn"
     },
-    "explanation": "Yo'nalish uchun 'Wohin?' (qayerga?), manba uchun 'Woher?' (qayerdan?), joylashuv uchun 'Wo?' (qayerda?) ishlatiladi.",
-    "answer": "A"
+    "explanation": "12 − 5 = 7 — sieben.",
+    "answer": "B",
+    "image": "assets/questions/s5_nem_minus.svg"
   },
   {
     "id": "de-25-s5",
@@ -18580,15 +18590,16 @@ window.QUESTIONS_DB = [
     "subject": "Nemis tili",
     "topic": "Inklyuziv ta'limda ijobiy rag'bat",
     "grades": "1-11",
-    "question": "Til o'rganishda xatolarga yo'l qo'ygan o'quvchini qo'llab-quvvatlash uchun o'qituvchi qanday munosabatda bo'lishi lozim?",
+    "question": "Welcher Tag fehlt in der Reihe? (Montag, Dienstag, ?, Donnerstag)",
     "options": {
-      "C": "Xatolarni tabiiy o'rganish bosqichi deb qabul qilib, konstruktiv va muloyim tarzda to'g'ri variantni ko'rsatish",
-      "A": "Butun sinf oldida o'quvchini qattiq tanqid qilish",
-      "B": "O'quvchiga boshqa so'z bermaslik",
-      "D": "O'quvchiga darhol ikki baho qo'yish"
+      "A": "Freitag",
+      "B": "Mittwoch",
+      "C": "Samstag",
+      "D": "Sonntag"
     },
-    "explanation": "Ijobiy tuzatish va xatolarga nisbatan rag'batlantiruvchi muhit o'quvchida til to'sig'ini yengishga imkon beradi.",
-    "answer": "C"
+    "explanation": "Nach Dienstag kommt Mittwoch.",
+    "answer": "B",
+    "image": "assets/questions/s5_nem_woche.svg"
   },
   {
     "id": "de-1-s6",
@@ -19751,15 +19762,16 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "topic": "Reflektiv tahlilda hamkorlik",
     "grades": "1-11",
-    "question": "Fransuz tili o'qituvchisining ingliz yoki nemis tili o'qituvchilari bilan qo'shma integratsion dars o'tishi va tahlil qilishi qanday nomlanadi?",
+    "question": "Regardez le dessin. Quel temps fait-il ?",
     "options": {
-      "D": "Fanlararo integratsiya va jamoaviy refleksiya (Interdisciplinary Collaboration)",
-      "A": "Faqat tajriba xatosi",
-      "B": "Dars soatlarini almashtirish",
-      "C": "O'zboshimchalik bilan dars o'tish"
+      "A": "Il pleut.",
+      "B": "Il neige.",
+      "C": "Il fait chaud.",
+      "D": "Il y a du soleil."
     },
-    "explanation": "Chet tili o'qituvchilarining fanlararo integratsiyasi ilg'or metodik yondashuvlarni birlashtirish imkonini beradi.",
-    "answer": "D"
+    "explanation": "Les flocons de neige tombent du nuage : il neige.",
+    "answer": "B",
+    "image": "assets/questions/s5_fra_neige.svg"
   },
   {
     "id": "fr-24-s5",
@@ -19767,15 +19779,16 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "topic": "Fransuz tili: Ko'plik shaklining istisnolari",
     "grades": "1-11",
-    "question": "'-al' bilan tugaydigan erkak jinsidagi otlarning (masalan: journal, cheval) ko'pligi qanday yasaladi?",
+    "question": "Combien font 20 − 8 ?",
     "options": {
-      "A": "-aux (journaux, chevaux)",
-      "B": "-als",
-      "C": "o'zgarmaydi",
-      "D": "-ales"
+      "A": "Treize",
+      "B": "Onze",
+      "C": "Douze",
+      "D": "Vingt-huit"
     },
-    "explanation": "'-al' bilan tugaydigan aksariyat otlar ko'plikda '-aux' qo'shimchasini oladi.",
-    "answer": "A"
+    "explanation": "20 − 8 = 12 — douze.",
+    "answer": "C",
+    "image": "assets/questions/s5_fra_moins.svg"
   },
   {
     "id": "fr-25-s5",
@@ -19783,15 +19796,16 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "topic": "Kasbiy mahorat va zamonaviy o'qituvchi",
     "grades": "1-11",
-    "question": "Reflektiv o'qituvchining an'anaviy o'qituvchidan eng asosiy farqi nimada?",
+    "question": "Quel mois manque dans la suite ? (janvier, février, ?, avril)",
     "options": {
-      "C": "Har bir darsni o'z ustida ishlash va yangi tajriba deb bilib, o'quvchilar ehtiyojiga qarab o'zgarishga doimo tayyorligida",
-      "A": "Hech qachon yangi metodlarni sinab ko'rmasligida",
-      "B": "Darsda faqat o'zi gapirishida",
-      "D": "Faqat eski konspektlar bo'yicha yillab dars o'tishida"
+      "A": "mai",
+      "B": "juin",
+      "C": "décembre",
+      "D": "mars"
     },
-    "explanation": "Reflektiv o'qituvchi doimiy izlanishda bo'lib, o'quvchilarning real natijalariga qarab o'z metodikasini yangilab boradi.",
-    "answer": "C"
+    "explanation": "Après février vient mars.",
+    "answer": "D",
+    "image": "assets/questions/s5_fra_mois.svg"
   },
   {
     "id": "fr-1-s6",
@@ -21000,51 +21014,54 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "5-mavzu: UDL (Universal Design for Learning) tamoyillari asosida inklyuziv ta'lim",
-    "question": "Tarbiya darslarida UDL tamoyili bo'yicha 3-bosqich vazifasi qanday amalga oshiriladi?",
+    "question": "Rasmdagi diagrammaga ko'ra, tarbiyaviy soatlarning necha foizi ekologiya mavzusiga ajratilgan?",
     "options": {
-      "A": "Darslikdagi matnni daftarga ko'chirib yozish",
-      "B": "Mavzuni faqat o'qituvchi tomonidan ma'ruza qilib berilishi",
-      "C": "Haqiqiy hayotiy vaziyatlarga asoslangan axloqiy keyslar (Case study) va rolli o'yinlar",
-      "D": "O'quvchilarni faqat jim o'tirishini talab qilish"
+      "A": "40%",
+      "B": "30%",
+      "C": "3%",
+      "D": "10%"
     },
-    "answer": "C",
-    "explanation": "5-mashg'ulot KRS dasturi: Universal Design for Learning barcha o'quvchilar uchun teng ta'lim imkoniyatini yaratadi.",
+    "answer": "B",
+    "explanation": "Ekologiya — 3 soat 10 soatdan: 30%.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_tarb_mavzu.svg"
   },
   {
     "id": "tarb-24-s5",
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "5-mavzu: UDL (Universal Design for Learning) tamoyillari asosida inklyuziv ta'lim",
-    "question": "Tarbiya darslarida UDL tamoyili bo'yicha 4-bosqich vazifasi qanday amalga oshiriladi?",
+    "question": "Rasmdagi diagrammaga ko'ra, qaysi kuni sinfdan eng ko'p o'quvchi kelmagan?",
     "options": {
-      "A": "O'quvchilarni jurnalga baho qo'yish bilan qo'rqitishga",
-      "B": "O'quvchi bugungi darsdan o'ziga qanday ma'naviy xulosa chiqarganini anglashiga",
-      "C": "Vaqtni cho'zishga",
-      "D": "Faqat keyingi darsga uy vazifasi berishga"
+      "A": "Dushanba",
+      "B": "Payshanba",
+      "C": "Juma",
+      "D": "Chorshanba"
     },
-    "answer": "B",
-    "explanation": "5-mashg'ulot KRS dasturi: Universal Design for Learning barcha o'quvchilar uchun teng ta'lim imkoniyatini yaratadi.",
+    "answer": "D",
+    "explanation": "Eng kam qatnashish — chorshanba (27 kishi), ya'ni 3 kishi kelmagan.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_tarb_davomat.svg"
   },
   {
     "id": "tarb-25-s5",
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "5-mavzu: UDL (Universal Design for Learning) tamoyillari asosida inklyuziv ta'lim",
-    "question": "Tarbiya darslarida UDL tamoyili bo'yicha 5-bosqich vazifasi qanday amalga oshiriladi?",
+    "question": "Svetoforning sariq chirog'i yonmoqda (rasmga qarang). Piyoda yo'lga chiqmasdan nima qilishi kerak?",
     "options": {
-      "A": "Kamchiliklarni omma oldida muhokama qilib izza qilish",
-      "B": "Yakka holda jim ishlab o'tirish",
-      "C": "Faqat shaxsiy raqobat va o'z manfaatini ko'zlash",
-      "D": "Birovga yordam berish, mehr-muruvvat loyihalarida qatnashish va rolli vaziyatlarni muhokama qilish"
+      "A": "Tez yugurib o'tishi",
+      "B": "Mashinalar oldidan chiqishi",
+      "C": "Yo'l o'rtasida to'xtashi",
+      "D": "Kutib turib, yashil chiroqni kutishi"
     },
     "answer": "D",
-    "explanation": "5-mashg'ulot KRS dasturi: Universal Design for Learning barcha o'quvchilar uchun teng ta'lim imkoniyatini yaratadi.",
+    "explanation": "Sariq chiroq — ogohlantirish: hozir o'tish xavfli, yashil chiroqni kutish kerak.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_tarb_sariq.svg"
   },
   {
     "id": "tarb-1-s6",
@@ -23808,51 +23825,54 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
-    "question": "Teskari proporsiya: xy = k. Agar x = 8 da y = 15 bo'lsa, x = 12 da y ni toping.",
+    "question": "Rasmda ikki doira kesishgan: futbol bilan jami 18 o'quvchi, shaxmat bilan jami 15 o'quvchi shug'ullanadi, ikkalasi bilan 5 o'quvchi shug'ullanadi (kesishgan qism). Faqat futbol bilan shug'ullanuvchilar nechta?",
     "options": {
-      "A": "15",
-      "B": "10",
-      "C": "8",
-      "D": "12"
+      "A": "18",
+      "B": "13",
+      "C": "23",
+      "D": "10"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar). To'g'ri javob: 10",
+    "explanation": "Faqat futbol: 18 − 5 = 13 ta.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_mat_venn.svg"
   },
   {
     "id": "tm-mat-5-14",
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
-    "question": "a : b = 3 : 4, c : d = 5 : 6 va b : c = 2 : 3 bo'lsa, a : d ni toping.",
+    "question": "Rasmda o'sish tartibida joylashtirilgan 5 ta son berilgan. Bu sonlar to'plamining medianasi (o'rtadagi son) nechaga teng?",
     "options": {
-      "A": "1 : 2",
-      "B": "3 : 8",
-      "C": "1 : 4",
-      "D": "5 : 12"
+      "A": "6",
+      "B": "5",
+      "C": "8",
+      "D": "7"
     },
-    "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar). To'g'ri javob: 5 : 12",
+    "answer": "A",
+    "explanation": "5 ta son ichida o'rtadagi (3-chi) son — 6.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_mat_mediana.svg"
   },
   {
     "id": "tm-mat-5-15",
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
-    "question": "Raqamlari yig‘indisi 3 ga teng bo‘lgan to‘rt xonali sonlar nechta?",
+    "question": "Rasmdagi rombning diagonallari 8 sm va 6 sm. Rombning yuzi necha sm²?",
     "options": {
-      "A": "9",
-      "B": "6",
-      "C": "10",
-      "D": "3"
+      "A": "48",
+      "B": "24",
+      "C": "14",
+      "D": "28"
     },
-    "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar). To'g'ri javob: 10",
+    "answer": "B",
+    "explanation": "S = (d₁ · d₂) / 2 = (8 · 6) / 2 = 24 sm².",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_mat_romb.svg"
   },
   {
     "id": "tm-mat-6-1",
@@ -24321,51 +24341,54 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Ma'lumotlar tuzilmasi",
-    "question": "Stekdan element olish operatsiyasi qanday nomlanadi?",
+    "question": "Elektron pochta oynasida «Kimga» maydoni qizil ramka bilan ajratilgan. Bu maydonga nima yoziladi?",
     "options": {
-      "A": "Delete",
-      "B": "Enqueue",
-      "C": "Push",
-      "D": "Pop"
+      "A": "Xatning mavzusi",
+      "B": "Xat matni",
+      "C": "Yuboruvchining paroli",
+      "D": "Xat qabul qiluvchining manzili"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Ma'lumotlar tuzilmasi. To'g'ri javob: Pop",
+    "explanation": "«Kimga» maydoniga xat yuboriladigan kishining elektron pochta manzili yoziladi.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_inf_pochta.svg"
   },
   {
     "id": "tm-inf-5-14",
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Ma'lumotlar tuzilmasi",
-    "question": "Deque (ikki tomonlama navbat) nima?",
+    "question": "Rasmda har biri 5 MB bo'lgan uchta rasm fayli ko'rsatilgan. Ularning umumiy hajmi necha MB?",
     "options": {
-      "A": "Ikki stekdan iborat tuzilma",
-      "B": "Faqat bitta tomondan element qo'shish va olish mumkin bo'lgan navbat",
-      "C": "Har ikki tomondan ham element qo'shish va olish mumkin bo'lgan tuzilma",
-      "D": "Ikki navbatdan iborat tuzilma"
+      "A": "8 MB",
+      "B": "15 MB",
+      "C": "5 MB",
+      "D": "53 MB"
     },
-    "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Ma'lumotlar tuzilmasi. To'g'ri javob: Har ikki tomondan ham element qo'shish va olish mumkin bo'lgan tuzilma",
+    "answer": "B",
+    "explanation": "3 · 5 = 15 MB.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_inf_hajm.svg"
   },
   {
     "id": "tm-inf-5-15",
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Ma'lumotlar tuzilmasi",
-    "question": "Amortizatsiyalangan tahlilda Dynamic array (masalan Python list) ning append() operatsiyasi nima uchun O(1) hisoblanadi?",
+    "question": "Jadvalda operatsion tizimga misol o'rniga «?» qo'yilgan. Qaysi dastur operatsion tizim hisoblanadi?",
     "options": {
-      "A": "append() har doim O(n) — faqat o'rtacha O(1) deyiladi",
-      "B": "Python interpreteri har doim O(1) da massivni kengaytiradi — maxsus optimallashtirish bor",
-      "C": "Dynamic array hech qachon kengaytirilmaydi — yangi massiv yaratiladi",
-      "D": "Massiv to'lganda ikki baravar kengaytiriladi — ko'chirish O(n) bo'lsa ham, n ta append uchun umumiy narx O(n), ya'ni amortizatsiyalangan narx O(1); geometric growing bu samaradorlikni ta'minlaydi"
+      "A": "Chrome",
+      "B": "Paint",
+      "C": "Windows",
+      "D": "Excel"
     },
-    "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Ma'lumotlar tuzilmasi. To'g'ri javob: Massiv to'lganda ikki baravar kengaytiriladi — ko'chirish O(n) bo'lsa ham, n ta append uchun umumiy narx O(n), ya'ni amortizatsiyalangan narx O(1); geometric growing bu samaradorlikni ta'minlaydi",
+    "answer": "C",
+    "explanation": "Windows — operatsion tizim; Chrome — brauzer, Paint — grafik muharrir, Excel — jadval dasturi.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_inf_dastur.svg"
   },
   {
     "id": "tm-inf-6-1",
@@ -24834,34 +24857,36 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Hujayra biologiyasi va sitologiya",
-    "question": "Oqsil sintezi qaysi organoidda amalga oshadi?",
+    "question": "Jadvalda oziq zanjiri bosqichlaridagi biomassa berilgan. Baqa biomassasi chigirtka biomassasidan necha marta kam?",
     "options": {
-      "A": "Mitoxondriya",
-      "B": "Ribosoma",
-      "C": "Lizosoma",
-      "D": "Vakuol"
+      "A": "100 marta",
+      "B": "2 marta",
+      "C": "10 marta",
+      "D": "90 marta"
     },
-    "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. To'g'ri javob: Ribosoma",
+    "answer": "C",
+    "explanation": "Chigirtka 100, baqa 10: 100 / 10 = 10 marta.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_bio_piramida.svg"
   },
   {
     "id": "tm-bio-5-15",
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Hujayra biologiyasi va sitologiya",
-    "question": "MASALA: Agar bitta hujayra har 24 soatda bir marta bo'linsa, 30 kundan so'ng nechta hujayra hosil bo'ladi (logarifm ko'rinishida)?",
+    "question": "Jadvalda o'simlik poyasining vazifasi o'rniga «?» qo'yilgan. Poya nima vazifani bajaradi?",
     "options": {
-      "A": "2³⁰ ≈ 1,07 × 10⁹ ta",
-      "B": "2²⁴ ≈ 1,6 × 10⁷ ta",
-      "C": "30² = 900 ta",
-      "D": "2³⁰ ≈ 10⁶ ta"
+      "A": "Fotosintez qilish",
+      "B": "Moddalarni tashish va tayanch bo'lish",
+      "C": "Urug' tarqatish",
+      "D": "Faqat gul ochish"
     },
-    "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. To'g'ri javob: 2³⁰ ≈ 1,07 × 10⁹ ta",
+    "answer": "B",
+    "explanation": "Poya moddalarni ildizdan bargga va aksincha o'tkazadi hamda o'simlikka tayanch bo'ladi.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_bio_poya.svg"
   },
   {
     "id": "tm-bio-6-1",
@@ -25330,17 +25355,18 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Kinematika (harakat, tezlik, tezlanish)",
-    "question": "Harakat qilayotgan jismning ixtiyoriy ikki nuqtasidan o‘tkazilgan har qanday chiziq o‘ziga parallel ravishda ko‘chmoqda. Ushbu jismning harakati qaysi harakat turiga mansub?",
+    "question": "Termometr xona haroratini 27 °C ko'rsatmoqda. Mutlaq shkalada (kelvinda) bu harorat necha K?",
     "options": {
-      "A": "Tebranma",
-      "B": "Ilgarilanma",
-      "C": "Titrash",
-      "D": "Aylanma"
+      "A": "246 K",
+      "B": "300 K",
+      "C": "27 K",
+      "D": "273 K"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Kinematika (harakat, tezlik, tezlanish). To'g'ri javob: Ilgarilanma",
+    "explanation": "T = 27 + 273 = 300 K.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_fiz_kelvin.svg"
   },
   {
     "id": "tm-fiz-6-1",
@@ -26982,34 +27008,36 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Huquqiy atamalar",
-    "question": "Jadvalni to'g'ri moslashtiring! 1. Konferensiya; 2. Korrupsiya; 3. Xususiy mulk; 4. Suverenitet. a) bu mulkni o'zlashtirishning xususiy usuliga asoslangan shakli; b) davlatning boshqa davlatlardan ichki va tashqi siyosatda mustaqilligi; c) shaxsning o'z mansab yoki xizmat mavqeyidan shaxsiy manfaatlarini yoxud o'zga shaxslarning manfaatlarini ko'zlab moddiy yoki nomoddiy naf olish maqsadida qonunga xilof ravishda foydalanishi, bunday nafni qonunga xilof ravishda taqdim etishi; d) biron-bir masalani hal etish uchun tashkil etiladigan majlis, yig'ilish.",
+    "question": "Saylov jarayonida targ'ibotdan keyin «?» o'rniga qaysi bosqich keladi?",
     "options": {
-      "A": "1-d; 2- c; 3-a; 4-b",
-      "B": "1-b; 2- c; 3-a; 4-d",
-      "C": "1-c; 2- a; 3-d; 4-b",
-      "D": "1-a; 2- d; 3-c; 4-b"
+      "A": "Konstitutsiya qabul qilish",
+      "B": "Nomzod ko'rsatish",
+      "C": "Hukm chiqarish",
+      "D": "Ovoz berish"
     },
-    "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Huquqiy atamalar. To'g'ri javob: 1-d; 2- c; 3-a; 4-b",
+    "answer": "D",
+    "explanation": "Targ'ibotdan so'ng saylovchilar ovoz beradi, keyin natijalar e'lon qilinadi.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_huq_saylov.svg"
   },
   {
     "id": "tm-huq-5-15",
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Huquqiy atamalar",
-    "question": "Quyidagilarning qaysi biri fransuz tilida \"ko'pchilik\" degan ma'noni anglatadi?",
+    "question": "Rasmdagi diagrammaga ko'ra, 1000 saylovchidan nechtasi «Ha» deb ovoz bergan?",
     "options": {
-      "A": "majoritar",
-      "B": "fraksiya",
-      "C": "burch",
-      "D": "kvorum"
+      "A": "700",
+      "B": "300",
+      "C": "70",
+      "D": "7000"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Huquqiy atamalar. To'g'ri javob: majoritar",
+    "explanation": "1000 ning 70% i: 1000 · 0,7 = 700.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_huq_referendum.svg"
   },
   {
     "id": "tm-huq-6-1",
@@ -28090,34 +28118,36 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "grade_span": "1-11",
     "topic": "DTM va Milliy standart: Modal verbs",
-    "question": "Ahmadjan would rather his sister ... his clothes which he is going to wear it tonight.",
+    "question": "Look at the picture. What should you take with you?",
     "options": {
-      "A": "washes",
-      "B": "will wash",
-      "C": "has washed",
-      "D": "washed"
+      "A": "Sunglasses",
+      "B": "A kite",
+      "C": "An umbrella",
+      "D": "Sandals"
     },
-    "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Modal verbs. To'g'ri javob: washed",
+    "answer": "C",
+    "explanation": "It is raining, so you should take an umbrella.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_eng_rain.svg"
   },
   {
     "id": "tm-eng-5-15",
     "subject": "English",
     "grade_span": "1-11",
     "topic": "DTM va Milliy standart: Modal verbs",
-    "question": "Ann _____ speak English very well.",
+    "question": "Look at the picture (C = cats, B = birds). How many animals are there altogether?",
     "options": {
-      "A": "can to",
-      "B": "cans",
-      "C": "can",
-      "D": "can do"
+      "A": "Three",
+      "B": "Two",
+      "C": "Six",
+      "D": "Five"
     },
-    "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Modal verbs. To'g'ri javob: can",
+    "answer": "D",
+    "explanation": "3 cats + 2 birds = 5 animals.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_eng_animals.svg"
   },
   {
     "id": "tm-eng-6-1",
@@ -29096,68 +29126,72 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Mexanik energiya. Potensial energiya",
-    "question": "Massasi 2 kg bo'lgan jism 5 m balandlikka ko'tarilganda uning potensial energiyasi qancha o'zgaradi? (g = 10 m/s²)",
+    "question": "Rasmda 3 ta to'liq to'lqin 12 m masofaga sig'gan. Bitta to'lqinning uzunligi (to'lqin uzunligi) necha m?",
     "options": {
-      "A": "50 J",
-      "B": "10 J",
-      "C": "200 J",
-      "D": "100 J"
+      "A": "36",
+      "B": "12",
+      "C": "4",
+      "D": "3"
     },
-    "answer": "D",
-    "explanation": "E = m·g·h = 2 · 10 · 5 = 100 J.",
+    "answer": "C",
+    "explanation": "λ = 12 / 3 = 4 m.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_fiz_tolqin.svg"
   },
   {
     "id": "add-fiz-5-2",
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Kinematika. Tezlik birliklari",
-    "question": "Tezligi 36 km/soat bo'lgan avtomobilning tezligini m/s da ifodalang:",
+    "question": "Jadvalda motor 30 s ichida 600 J ish bajargani ko'rsatilgan. Motorning quvvati necha W?",
     "options": {
-      "A": "10 m/s",
-      "B": "36 m/s",
-      "C": "3.6 m/s",
-      "D": "60 m/s"
+      "A": "18 000",
+      "B": "570",
+      "C": "630",
+      "D": "20"
     },
-    "answer": "A",
-    "explanation": "36 km/soat = 36 · 1000 / 3600 = 10 m/s.",
+    "answer": "D",
+    "explanation": "N = A / t = 600 / 30 = 20 W.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_fiz_quvvat.svg"
   },
   {
     "id": "add-kim-5-1",
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Nisbiy molekulyar massa",
-    "question": "Natriy gidroksidning (NaOH) nisbiy molekulyar massasini hisoblang (Ar: Na=23, O=16, H=1):",
+    "question": "Rasmda tuzning suvda eruvchanlik grafigi berilgan. 50 °C da 100 g suvda necha g tuz eriydi (qora nuqta)?",
     "options": {
-      "A": "39",
-      "B": "41",
-      "C": "24",
-      "D": "40"
+      "A": "50 g",
+      "B": "40 g",
+      "C": "60 g",
+      "D": "90 g"
     },
-    "answer": "D",
-    "explanation": "Mr(NaOH) = 23 + 16 + 1 = 40.",
+    "answer": "C",
+    "explanation": "Nuqta 50 °C ga mos va tik o'qda 60 ga to'g'ri keladi.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_kim_eruvchanlik.svg"
   },
   {
     "id": "add-kim-5-2",
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Gazlarning molyar hajmi",
-    "question": "0,5 mol karbonat angidrid (CO₂) gazi normal sharoitda qancha hajm egallaydi?",
+    "question": "Rasmda atomning elektron qavatlaridagi elektronlar soni (2, 8, 3) berilgan. Atomdagi jami elektronlar soni va element qaysi?",
     "options": {
-      "A": "11.2 litr",
-      "B": "22.4 litr",
-      "C": "5.6 litr",
-      "D": "44.8 litr"
+      "A": "11 ta, natriy (Na)",
+      "B": "12 ta, magniy (Mg)",
+      "C": "13 ta, alyuminiy (Al)",
+      "D": "14 ta, kremniy (Si)"
     },
-    "answer": "A",
-    "explanation": "V = n · 22,4 = 0,5 · 22,4 = 11,2 litr.",
+    "answer": "C",
+    "explanation": "2 + 8 + 3 = 13 elektron; tartib raqami 13 — alyuminiy.",
     "session": 5,
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "image": "assets/questions/s5_kim_elektron.svg"
   },
   {
     "id": "add-kim-6-1",
@@ -29501,16 +29535,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Hozirgi kunda qishloq xo‘jaligida mehnat unumdorligining yuqoriligi sabab mamlakat asosiy oziq-ovqat mahsulotlariga bo‘lgan ehtiyojini o‘z resurslari hisobiga qondirmoqda. Jami ekin maydonlarining asosiy qismi donli ekinlar bilan band. Shuningdek, kartoshka, sabzavot, meva, poliz ekinlari, uzum, tamakining yalpi hosili bilan jahon miqyosida ajralib turadi. Matndagi iqtisodiyot tavsifi qaysi mamlakatga oid ekanligini aniqlang.",
-    "image": null,
+    "question": "Rasmda ikki litosfera plitasi bir-biriga yaqinlashmoqda (strelkalar). Natijada nima hosil bo'lishi mumkin?",
+    "image": "assets/questions/s5_geo_plita.svg",
     "options": {
-      "A": "Braziliya",
-      "B": "Hindiston",
-      "C": "Xitoy",
-      "D": "AQSh"
+      "A": "Tog' tizmalari",
+      "B": "Yangi okean tubi (yoriq vodiy)",
+      "C": "Cho'l",
+      "D": "Daryo deltasi"
     },
-    "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Xitoy",
+    "answer": "A",
+    "explanation": "Plitalar to'qnashganda yer qobig'i burishadi va tog' tizmalari hosil bo'ladi.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -29537,16 +29571,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Subregion seysmik faol mintaqada joylashganligi sabab hududida harakatdagi vulqonlar bor va zilzilalar bo‘lib turadi. Yozi issiq, birmuncha quruq, qishi esa iliq va yog‘inli. Ayrim hududlarda suv tanqisligi mavjud. Matndagi ma’lumotlar qaysi subregionga oid ekanligini aniqlang.",
-    "image": null,
+    "question": "Rasmdagi diagrammaga ko'ra, dunyo aholisi 2000-yildan 2020-yilgacha necha mlrd kishiga ko'paygan?",
+    "image": "assets/questions/s5_geo_aholi.svg",
     "options": {
-      "A": "Janubiy Yevropa",
-      "B": "O‘rta Yevropa",
-      "C": "Janubiy Osiyo",
-      "D": "Sharqiy Osiyo"
+      "A": "5,3",
+      "B": "1,7",
+      "C": "3,6",
+      "D": "7,8"
     },
-    "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Janubiy Yevropa",
+    "answer": "B",
+    "explanation": "7,8 − 6,1 = 1,7 mlrd kishi.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -29573,16 +29607,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Tabiiy ko‘payish ko‘rsatkichi bo‘yicha Markaziy Osiyoda oxirgi o‘rinda turadigan davlatni aniqlang.",
-    "image": null,
+    "question": "Yer kesimi rasmida uchta qatlam belgilangan: markazdagi A, o'rtadagi B va tashqi C. Qaysi harf Yerning eng ichki qatlami — yadroni ko'rsatadi?",
+    "image": "assets/questions/s5_geo_qatlam.svg",
     "options": {
-      "A": "Turkmaniston",
-      "B": "O‘zbekiston",
-      "C": "Tojikiston",
-      "D": "Qirg‘iziston"
+      "A": "B",
+      "B": "C",
+      "C": "Uchalasi ham",
+      "D": "A"
     },
-    "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Turkmaniston",
+    "answer": "D",
+    "explanation": "Yadro Yerning markazida joylashgan (A).",
     "session": 5,
     "difficulty": "hard"
   },
@@ -29591,16 +29625,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Nomuvofiq berilgan javobni aniqlang.",
-    "image": null,
+    "question": "Jadvalga ko'ra, 1650-yil qaysi asrga tegishli?",
+    "image": "assets/questions/s5_tar_asr.svg",
     "options": {
-      "A": "hukmdor Salavk − Suriya davlati",
-      "B": "hukmdor Sargon I − Shumer-Akkad davlati",
-      "C": "hukmdor Diodot − Xett podsholigi",
-      "D": "hukmdor Ashoka − Maurya davlati"
+      "A": "XV asr",
+      "B": "XVI asr",
+      "C": "XVII asr",
+      "D": "XVIII asr"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: hukmdor Diodot − Xett podsholigi",
+    "explanation": "1650 yil 1601–1700 oralig'ida, ya'ni XVII asrda.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -29627,16 +29661,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Bugungi kunda O‘zbekistonda nechta diniy konfessiya o‘zaro totuvlikda faoliyat ko‘rsatmoqda?",
-    "image": null,
+    "question": "Jamiyat taraqqiyot bosqichlarida quldorlikdan keyin «?» o'rniga qaysi bosqich keladi?",
+    "image": "assets/questions/s5_tar_formatsiya.svg",
     "options": {
-      "A": "18 ta",
-      "B": "16 ta",
-      "C": "20 ta",
-      "D": "17 ta"
+      "A": "Feodalizm",
+      "B": "Ibtidoiy jamoa",
+      "C": "Mustaqillik",
+      "D": "Paleolit"
     },
-    "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: 16 ta",
+    "answer": "A",
+    "explanation": "Tartib: ibtidoiy jamoa → quldorlik → feodalizm → kapitalizm.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -29663,16 +29697,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Movarounnahrdagi ichki ziddiyatlardan foydalanib, Xitoy imperatorining qo‘shinlari 751-yilda Turkistonga bostirib kiradi. Talas yaqinidagi jangda asir tushgan xitoylik jangchilar hunarmandchilikdan xabardor bo‘lib, o‘z hayotlarini saqlab qolish niyatida ular mahalliy hunarmandlarga qaysi mahsulotni tayyorlash sir-sinoatlarini o‘rgatishgan?",
-    "image": null,
+    "question": "Vaqt chizig'iga ko'ra, mo'g'ullar yurishi boshlanganidan Amir Temur tug'ilgunga qadar necha yil o'tgan?",
+    "image": "assets/questions/s5_tar_farq.svg",
     "options": {
-      "A": "rangli shisha tayyorlashni",
-      "B": "kimxob va gilamlar to‘qishni",
-      "C": "sopol idishlar tayyorlashni",
-      "D": "qog‘oz ishlab chiqarishni"
+      "A": "107 yil",
+      "B": "117 yil",
+      "C": "127 yil",
+      "D": "217 yil"
     },
-    "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: qog‘oz ishlab chiqarishni",
+    "answer": "B",
+    "explanation": "1336 − 1219 = 117 yil.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -30311,16 +30345,16 @@ window.QUESTIONS_DB = [
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "O‘zbekistonda nechta maqom turi bor?",
-    "image": null,
+    "question": "Shashmaqom oltita maqomdan iborat: Buzruk, Rost, Navo, Dugoh, Segoh va yana biri. «?» o'rniga qaysi maqom qo'yiladi?",
+    "image": "assets/questions/s5_mus_shashmaqom.svg",
     "options": {
-      "A": "2 ta",
-      "B": "5 ta",
-      "C": "4 ta",
-      "D": "3 ta"
+      "A": "Iroq",
+      "B": "Chorgoh",
+      "C": "Nasrullo",
+      "D": "Ushshoq"
     },
-    "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: 3 ta",
+    "answer": "A",
+    "explanation": "Shashmaqom: Buzruk, Rost, Navo, Dugoh, Segoh, Iroq.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -30347,16 +30381,16 @@ window.QUESTIONS_DB = [
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "Shashmaqom qaysi hududda shakllangan?",
-    "image": null,
+    "question": "Rasmdagi 3/4 o'lchamli taktda yarim nota (2 zarb) va chorak nota (1 zarb) yozilgan. Taktda jami necha zarb bor?",
+    "image": "assets/questions/s5_mus_3_4.svg",
     "options": {
-      "A": "Surxondaryo",
-      "B": "Xorazm",
-      "C": "Buxoro",
-      "D": "Toshkent"
+      "A": "3",
+      "B": "2",
+      "C": "4",
+      "D": "6"
     },
-    "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Buxoro",
+    "answer": "A",
+    "explanation": "2 + 1 = 3 zarb — 3/4 o'lchamga mos.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -30383,16 +30417,16 @@ window.QUESTIONS_DB = [
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "Shashmaqom ijro an’anasini ko‘rsating.",
-    "image": null,
+    "question": "Rasmdagi nota davomiyligi bo'yicha qaysi nota?",
+    "image": "assets/questions/s5_mus_chorak.svg",
     "options": {
-      "A": "Zamonaviy",
-      "B": "Elektron",
-      "C": "Og‘zaki-kasbiy",
-      "D": "Yozma"
+      "A": "Yarim nota",
+      "B": "Butun nota",
+      "C": "Sakkizlik nota",
+      "D": "Chorak nota"
     },
-    "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Og‘zaki-kasbiy",
+    "answer": "D",
+    "explanation": "To'ldirilgan nota boshchasi va bitta tayoqchasi bor, bayroqchasi yo'q — chorak nota (1 zarb).",
     "session": 5,
     "difficulty": "hard"
   },
@@ -30635,16 +30669,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Fotosintez",
-    "question": "Fotosintez jarayonida o'simlik atmosferadan qaysi gazni yutadi?",
-    "image": null,
+    "question": "Irsiy ma'lumot DNK dan RNK ga, so'ng nimaga o'tadi? («?» o'rniga qo'yiladi)",
+    "image": "assets/questions/s5_bio_oqsil.svg",
     "options": {
-      "A": "Kislorod (O₂)",
-      "B": "Vodorod (H₂)",
-      "C": "Karbonat angidrid (CO₂)",
-      "D": "Azot (N₂)"
+      "A": "Oqsil",
+      "B": "Yog'",
+      "C": "Vitamin",
+      "D": "Suv"
     },
-    "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — Karbonat angidrid (CO₂)",
+    "answer": "A",
+    "explanation": "DNK → RNK → oqsil (transkripsiya va translyatsiya).",
     "session": 5,
     "difficulty": "easy"
   },
@@ -30653,16 +30687,16 @@ window.QUESTIONS_DB = [
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Atom tuzilishi",
-    "question": "Natriy atomi (Z = 11) yadrosidagi protonlar soni nechta?",
-    "image": null,
+    "question": "Jadvalda NaOH moddasining sinfi o'rniga «?» qo'yilgan. U qaysi sinfga kiradi?",
+    "image": "assets/questions/s5_kim_sinf.svg",
     "options": {
-      "A": "11",
-      "B": "10",
-      "C": "23",
-      "D": "12"
+      "A": "Kislota",
+      "B": "Tuz",
+      "C": "Asos (ishqor)",
+      "D": "Oksid"
     },
-    "answer": "A",
-    "explanation": "Asosiy bilim: to'g'ri javob — 11",
+    "answer": "C",
+    "explanation": "NaOH — natriy gidroksid, kuchli asos (ishqor).",
     "session": 5,
     "difficulty": "easy"
   },
@@ -30761,16 +30795,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Fonetika",
-    "question": "O'zbek tilida nechta unli tovush bor?",
-    "image": null,
+    "question": "Rasmdagi gap oxiriga qaysi tinish belgisi qo'yiladi?",
+    "image": "assets/questions/s5_ona_tinish.svg",
     "options": {
-      "A": "10 ta",
-      "B": "6 ta",
-      "C": "8 ta",
-      "D": "5 ta"
+      "A": "So'roq belgisi (?)",
+      "B": "Nuqta (.)",
+      "C": "Undov belgisi (!)",
+      "D": "Vergul (,)"
     },
-    "answer": "B",
-    "explanation": "Asosiy bilim: to'g'ri javob — 6 ta",
+    "answer": "A",
+    "explanation": "Gap so'roq mazmunda — oxiriga so'roq belgisi qo'yiladi.",
     "session": 5,
     "difficulty": "easy"
   },
@@ -30779,16 +30813,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "So'z turkumlari",
-    "question": "Quyidagi so'z turkumlaridan qaysi biri yordamchi so'z turkumi hisoblanadi?",
-    "image": null,
+    "question": "Jadvalda «Ertaga men kelaman» gapidagi fe'l zamoni o'rniga «?» qo'yilgan. U qaysi zamon?",
+    "image": "assets/questions/s5_ona_zamon.svg",
     "options": {
-      "A": "Ot",
-      "B": "Sifat",
-      "C": "Yuklama",
-      "D": "Fe'l"
+      "A": "O'tgan zamon",
+      "B": "Hozirgi zamon",
+      "C": "Buyruq mayli",
+      "D": "Kelasi zamon"
     },
-    "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — Yuklama",
+    "answer": "D",
+    "explanation": "«Ertaga» — kelajakni bildiradi: kelasi zamon.",
     "session": 5,
     "difficulty": "easy"
   },
@@ -30797,16 +30831,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Adabiyot",
-    "question": "'Mehrobdan chayon' romani muallifi kim?",
-    "image": null,
+    "question": "Sifat darajalari jadvalida orttirma daraja uchun misol o'rniga «?» qo'yilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/s5_ona_daraja.svg",
     "options": {
-      "A": "Abdulla Qahhor",
-      "B": "Oybek",
-      "C": "Abdulla Qodiriy",
-      "D": "Cho'lpon"
+      "A": "juda yaxshi emas",
+      "B": "eng chiroyli",
+      "C": "chiroyligina",
+      "D": "chiroyli-chiroyli"
     },
-    "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — Abdulla Qodiriy",
+    "answer": "B",
+    "explanation": "Orttirma daraja «eng» so'zi bilan yasaladi: eng chiroyli.",
     "session": 5,
     "difficulty": "easy"
   },
@@ -30923,16 +30957,16 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Present Simple",
-    "question": "Choose the correct form: 'She ___ to school every day.'",
-    "image": null,
+    "question": "Complete the table. What is the past form of «eat»?",
+    "image": "assets/questions/s5_eng_past.svg",
     "options": {
-      "A": "gone",
-      "B": "going",
-      "C": "goes",
-      "D": "go"
+      "A": "eated",
+      "B": "eaten",
+      "C": "eats",
+      "D": "ate"
     },
-    "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — goes",
+    "answer": "D",
+    "explanation": "«Eat» is irregular: eat – ate – eaten.",
     "session": 5,
     "difficulty": "easy"
   },
@@ -30977,16 +31011,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Konstitutsiya",
-    "question": "O'zbekiston Respublikasining birinchi Konstitutsiyasi qaysi sanada qabul qilingan?",
-    "image": null,
+    "question": "Haydovchining yo'l harakati qoidasini buzishi qanday huquqbuzarlik turiga kiradi? («?» o'rniga qo'yiladi)",
+    "image": "assets/questions/s5_huq_turi.svg",
     "options": {
-      "A": "1992-yil 8-dekabr",
-      "B": "1993-yil 8-dekabr",
-      "C": "1991-yil 31-avgust",
-      "D": "1990-yil 20-iyun"
+      "A": "Ma'muriy huquqbuzarlik",
+      "B": "Jinoyat",
+      "C": "Fuqarolik-huquqiy nizo",
+      "D": "Mehnat shartnomasi"
     },
     "answer": "A",
-    "explanation": "Asosiy bilim: to'g'ri javob — 1992-yil 8-dekabr",
+    "explanation": "Yo'l harakati qoidasini buzish ma'muriy huquqbuzarlik hisoblanadi (jarima bilan jazolanadi).",
     "session": 5,
     "difficulty": "easy"
   },
@@ -35423,16 +35457,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Ish haqi nima?",
-    "image": null,
+    "question": "Mahsulot narxi 100 000 so'm, unga 12% QQS qo'shiladi. QQS miqdori necha so'm?",
+    "image": "assets/questions/s5_iqt_qqs.svg",
     "options": {
-      "A": "Korxonaning sof foydasi",
-      "B": "Bajarilgan mehnat uchun xodimga to'lanadigan haq",
-      "C": "Davlatga to'lanadigan soliq",
-      "D": "Bankdan olingan kredit"
+      "A": "1200",
+      "B": "112 000",
+      "C": "12 000",
+      "D": "88 000"
     },
-    "answer": "B",
-    "explanation": "Asosiy bilim: to'g'ri javob — Bajarilgan mehnat uchun xodimga to'lanadigan haq",
+    "answer": "C",
+    "explanation": "100 000 · 0,12 = 12 000 so'm.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -35441,16 +35475,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Ishsizlik nima?",
-    "image": null,
+    "question": "Rasmdagi diagrammaga ko'ra, eksport 2022-yildan 2024-yilgacha necha mlrd dollarga oshgan?",
+    "image": "assets/questions/s5_iqt_eksport.svg",
     "options": {
-      "A": "Mehnat ta'tilida bo'lish",
-      "B": "Kasallik sababli ishga chiqmaslik",
-      "C": "Pensiya yoshidagi odamlarning dam olishi",
-      "D": "Mehnatga layoqatli va ish qidirayotgan, lekin ish topa olmayotgan holat"
+      "A": "3",
+      "B": "8",
+      "C": "2",
+      "D": "5"
     },
-    "answer": "D",
-    "explanation": "Asosiy bilim: to'g'ri javob — Mehnatga layoqatli va ish qidirayotgan, lekin ish topa olmayotgan holat",
+    "answer": "A",
+    "explanation": "8 − 5 = 3 mlrd dollar.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -35459,16 +35493,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Byudjet taqchilligi (defitsiti) nima?",
-    "image": null,
+    "question": "Rasmda mehnatga layoqatli aholi 200 ming, ishsizlar 10 ming kishi. Ishsizlik darajasi necha foiz?",
+    "image": "assets/questions/s5_iqt_ishsizlik.svg",
     "options": {
-      "A": "Daromad va xarajatning teng bo'lishi",
-      "B": "Soliqlarning to'liq bekor qilinishi",
-      "C": "Davlat xarajatlarining daromadlaridan ortiq bo'lishi",
-      "D": "Daromadlarning xarajatlardan ortiq bo'lishi"
+      "A": "10%",
+      "B": "20%",
+      "C": "2%",
+      "D": "5%"
     },
-    "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — Davlat xarajatlarining daromadlaridan ortiq bo'lishi",
+    "answer": "D",
+    "explanation": "10 / 200 · 100% = 5%.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -36323,16 +36357,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Raqobatbardoshlik nima?",
-    "image": null,
+    "question": "Mahsulot narxi 50 000 so'm, chegirma 20%. Chegirmadan keyingi narx necha so'm?",
+    "image": "assets/questions/s5_tad_chegirma.svg",
     "options": {
-      "A": "Faqat mahsulotning arzonligi",
-      "B": "Faqat mahsulotning qimmatligi",
-      "C": "Soliqning kamligi",
-      "D": "Mahsulot yoki korxonaning bozorda raqobatchilardan ustunligi"
+      "A": "30 000",
+      "B": "45 000",
+      "C": "10 000",
+      "D": "40 000"
     },
     "answer": "D",
-    "explanation": "Asosiy bilim: to'g'ri javob — Mahsulot yoki korxonaning bozorda raqobatchilardan ustunligi",
+    "explanation": "Chegirma: 50 000 · 0,2 = 10 000; narx 50 000 − 10 000 = 40 000 so'm.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -36341,16 +36375,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Brend nima?",
-    "image": null,
+    "question": "Korxonaning aktivi 500 ming so'm, majburiyati 200 ming so'm. Sof mablag' (aktiv − majburiyat) necha ming so'm?",
+    "image": "assets/questions/s5_tad_balans.svg",
     "options": {
-      "A": "Soliq turi",
-      "B": "Mahsulotning nomi, belgisi va obro'sini ifodalovchi tanilgan belgi",
-      "C": "Mahsulot tannarxi",
-      "D": "Kredit shartnomasi"
+      "A": "700",
+      "B": "200",
+      "C": "300",
+      "D": "500"
     },
-    "answer": "B",
-    "explanation": "Asosiy bilim: to'g'ri javob — Mahsulotning nomi, belgisi va obro'sini ifodalovchi tanilgan belgi",
+    "answer": "C",
+    "explanation": "500 − 200 = 300 ming so'm.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -36359,16 +36393,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Franshiza nima?",
-    "image": null,
+    "question": "Jadvalda do'konning 3 kunlik kirimi berilgan. Jami kirim necha ming so'm?",
+    "image": "assets/questions/s5_tad_kassa.svg",
     "options": {
-      "A": "Mashhur brend nomi va biznes modelidan foydalanish huquqini berish",
-      "B": "Soliq imtiyozi",
-      "C": "Bank krediti turi",
-      "D": "Sug'urta polisi"
+      "A": "150",
+      "B": "600",
+      "C": "250",
+      "D": "550"
     },
-    "answer": "A",
-    "explanation": "Asosiy bilim: to'g'ri javob — Mashhur brend nomi va biznes modelidan foydalanish huquqini berish",
+    "answer": "B",
+    "explanation": "200 + 150 + 250 = 600 ming so'm.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -36791,16 +36825,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Rang haqida asoslar",
-    "question": "Qaysi ranglar asosiy (birlamchi) ranglar hisoblanadi?",
-    "image": null,
+    "question": "Rasmdagi sharda eng yorqin joy (blik) yuqori chap tomonda, soya esa o'ng pastda. Yorug'lik manbai qaysi tomonda?",
+    "image": "assets/questions/s5_tas_shar.svg",
     "options": {
-      "A": "Yashil, qizil va binafsha",
-      "B": "Sariq, yashil va to'q sariq",
-      "C": "Oq, qora va kulrang",
-      "D": "Qizil, sariq va ko'k"
+      "A": "Yuqori chapda",
+      "B": "Pastki o'ngda",
+      "C": "Pastki chapda",
+      "D": "Aniq emas"
     },
-    "answer": "D",
-    "explanation": "Asosiy bilim: to'g'ri javob — Qizil, sariq va ko'k",
+    "answer": "A",
+    "explanation": "Soya yorug'lik manbaiga qarama-qarshi tomonga tushadi: soya o'ngda-pastda bo'lsa, yorug'lik yuqori chapda.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -37043,16 +37077,16 @@ window.QUESTIONS_DB = [
     "subject": "Rus tili",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
-    "question": "В год − у него тверда была нога, В три − не слова низал, а жемчуга, И речь его не речью ты зови, − Зови её поэмою любви. Героя какого произведения так описывает А. Навои?",
-    "image": null,
+    "question": "Сколько учеников класса выбрали красный цвет по диаграмме?",
+    "image": "assets/questions/s5_rus_cvet.svg",
     "options": {
-      "A": "«Лейли и Меджнун»",
-      "B": "«Семь планет»",
-      "C": "«Стена Искандера»",
-      "D": "«Фархад и Ширин»"
+      "A": "12",
+      "B": "9",
+      "C": "10",
+      "D": "15"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: «Лейли и Меджнун»",
+    "explanation": "30 · 0,4 = 12 учеников.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -37061,16 +37095,16 @@ window.QUESTIONS_DB = [
     "subject": "Rus tili",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
-    "question": "Укажите слово, образованное способом сложения.",
-    "image": null,
+    "question": "Посчитайте цветы на рисунке. Сколько их?",
+    "image": "assets/questions/s5_rus_cvety.svg",
     "options": {
-      "A": "пищеварение",
-      "B": "препарат",
-      "C": "пациент",
-      "D": "пенициллин"
+      "A": "Шесть",
+      "B": "Пять",
+      "C": "Семь",
+      "D": "Четыре"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: пищеварение",
+    "explanation": "На рисунке 6 цветов.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -37079,16 +37113,16 @@ window.QUESTIONS_DB = [
     "subject": "Rus tili",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Rus tili va adabiyoti bo'yicha namunaviy test",
-    "question": "Какое слово НЕ ЯВЛЯЕТСЯ научным термином?",
-    "image": null,
+    "question": "Какой падеж отвечает на вопросы «кому? чему?»?",
+    "image": "assets/questions/s5_rus_padezh.svg",
     "options": {
-      "A": "антибиотик",
-      "B": "биоматериал",
-      "C": "пневмония",
-      "D": "применение"
+      "A": "винительный",
+      "B": "творительный",
+      "C": "дательный",
+      "D": "предложный"
     },
-    "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: применение",
+    "answer": "C",
+    "explanation": "Вопросы «кому? чему?» — дательный падеж.",
     "session": 5,
     "difficulty": "hard"
   },
