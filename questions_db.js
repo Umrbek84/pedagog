@@ -49932,16 +49932,16 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
-    "question": "2021 sonidagi raqamlar yig‘indisi 5 ga teng. Shu xossaga ega 2021 dan katta bo‘lgan eng kichik sonni toping.",
-    "image": null,
+    "question": "Rasmdagi diagrammaga ko'ra, sinfdagi 40 o'quvchidan nechtasi futbol bilan shug'ullanadi?",
+    "image": "assets/questions/s8_mat_sport.svg",
     "options": {
-      "A": "2030",
-      "B": "2300",
-      "C": "2210",
-      "D": "2023"
+      "A": "25",
+      "B": "10",
+      "C": "20",
+      "D": "15"
     },
-    "answer": "A",
-    "explanation": "To'g'ri javob: 2030",
+    "answer": "B",
+    "explanation": "40 ning 25% i: 40 · 0,25 = 10.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -49950,16 +49950,16 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Planimetriya (tekislikdagi geometriya)",
-    "question": "Rombning uchidan tushirilgan balandligi uning tomonini, o‘tkir burchagi uchidan boshlab hisoblaganda, 3 va 2 ga teng kesmalarga bo‘ladi. Rombning yuzini toping.",
-    "image": null,
+    "question": "Rasmdagi to'g'ri chiziq grafigida (0; 1), (1; 3), (2; 5) nuqtalar belgilangan. x = 4 bo'lganda y nechaga teng?",
+    "image": "assets/questions/s8_mat_chiziqli.svg",
     "options": {
-      "A": "10",
-      "B": "20",
-      "C": "30",
-      "D": "40"
+      "A": "9",
+      "B": "8",
+      "C": "7",
+      "D": "11"
     },
-    "answer": "B",
-    "explanation": "To'g'ri javob: 20",
+    "answer": "A",
+    "explanation": "Har 1 qadamda y 2 ga ortadi: y = 2x + 1; x = 4 da y = 9.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -49968,16 +49968,16 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Matnli masalalar (foiz, harakat, ish, aralashma)",
-    "question": "Sharbat belgilangan narxdan 40% chegirma bilan sotilsa, 20% zarar qilinadi. Bu zarar 600 soʻm ekanligi maʻlum. Sharbatni chegirma qilinmasdan sotilganda necha soʻm foyda qilinadi?",
-    "image": null,
+    "question": "Rasmdagi uchburchakning asosi 12 sm, shu asosga tushirilgan balandligi 5 sm. Uchburchakning yuzi necha sm²?",
+    "image": "assets/questions/s8_mat_uchburchak.svg",
     "options": {
-      "A": "800",
-      "B": "1200",
-      "C": "1000",
-      "D": "600"
+      "A": "60",
+      "B": "17",
+      "C": "30",
+      "D": "45"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: 1000",
+    "explanation": "S = (1/2) · 12 · 5 = 30 sm².",
     "session": 8,
     "difficulty": "medium"
   },
@@ -50652,16 +50652,16 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Molekulyar fizika va termodinamika (gaz qonunlari, issiqlik)",
-    "question": "Ideal gaz molekulalari orasidagi o‘zaro ta'sir potensial energiya nimaga teng?",
-    "image": null,
+    "question": "Rasmda nur yassi ko'zguga normalga nisbatan 40° burchak ostida tushmoqda. Qaytish burchagi necha gradus?",
+    "image": "assets/questions/s8_fiz_qaytish.svg",
     "options": {
-      "A": "1000 J",
-      "B": "3kT/2",
-      "C": "∞",
-      "D": "0"
+      "A": "50°",
+      "B": "80°",
+      "C": "40°",
+      "D": "20°"
     },
-    "answer": "D",
-    "explanation": "To'g'ri javob: 0",
+    "answer": "C",
+    "explanation": "Qaytish burchagi tushish burchagiga teng: 40°.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -50670,16 +50670,16 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Optika (yorug'lik, linza, nur, interferensiya)",
-    "question": "Bo‘yining uzunligi L bo‘lgan odam boshining vaziyatini o‘zgartirmasdan o‘z tasvirini to‘la ko‘rishi uchun vertikal turgan ko‘zguning uzunligi eng kamida qanday bo‘lishi kerak?",
-    "image": null,
+    "question": "Suv bir tekis qizdirilmoqda (jadvalga qarang). 6-daqiqada harorat necha °C bo'ladi?",
+    "image": "assets/questions/s8_fiz_qizish.svg",
     "options": {
-      "A": "L",
-      "B": "L/3",
-      "C": "L/2",
-      "D": "2L"
+      "A": "70",
+      "B": "100",
+      "C": "80",
+      "D": "120"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: L/2",
+    "explanation": "Har 2 daqiqada harorat 20 °C ga ortadi: 4-daqiqada 60, 6-daqiqada 80 °C.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -50688,16 +50688,16 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Molekulyar fizika va termodinamika (gaz qonunlari, issiqlik)",
-    "question": "Harorat pasaysa absolut va nisbiy namlik qanday o‘zgaradi?",
-    "image": null,
+    "question": "Rasmdagi jismning massasi 540 g, hajmi 200 sm³. Moddaning zichligi necha g/sm³?",
+    "image": "assets/questions/s8_fiz_zichlik.svg",
     "options": {
-      "A": "kamayadi, kamayadi",
-      "B": "o‘zgarmaydi, ortadi",
-      "C": "o‘zgarmaydi, kamayadi",
-      "D": "ortadi, ortadi"
+      "A": "0,37",
+      "B": "340",
+      "C": "2,7",
+      "D": "7,4"
     },
-    "answer": "B",
-    "explanation": "To'g'ri javob: o‘zgarmaydi, ortadi",
+    "answer": "C",
+    "explanation": "ρ = m / V = 540 / 200 = 2,7 g/sm³.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -51372,16 +51372,16 @@ window.QUESTIONS_DB = [
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Organik kimyo: kislorodli va azotli birikmalar",
-    "question": "Trotilning nomlanishi qanday?",
-    "image": null,
+    "question": "Rux xlorid kislota bilan reaksiyaga kirishmoqda: Zn + 2HCl → ZnCl₂ + ?. «?» o'rniga qaysi modda hosil bo'ladi?",
+    "image": "assets/questions/s8_kim_reaksiya.svg",
     "options": {
-      "A": "2,4,6-trinitrofenol",
-      "B": "2-metil-1,3,5-trinitrobenzol",
-      "C": "2,4-dinitrotoluol",
-      "D": "m-nitrotoluol"
+      "A": "H₂ (vodorod)",
+      "B": "O₂ (kislorod)",
+      "C": "Cl₂ (xlor)",
+      "D": "H₂O (suv)"
     },
-    "answer": "B",
-    "explanation": "To'g'ri javob: 2-metil-1,3,5-trinitrobenzol (2,4,6-trinitrotoluol)",
+    "answer": "A",
+    "explanation": "Metall kislotadan vodorodni siqib chiqaradi: Zn + 2HCl → ZnCl₂ + H₂↑.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -51390,16 +51390,16 @@ window.QUESTIONS_DB = [
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Elektrolitik dissotsiatsiya va ionlar",
-    "question": "Quyidagi reaksiyaning ionli tenglamasini molekular shaklda yozish uchun keltirilgan ion juftlarning qaysilaridan foydalanish mumkin? Pb²⁺ + SO₄²⁻ → PbSO₄",
-    "image": null,
+    "question": "Rasmda NaOH tarkibidagi atomlarning nisbiy atom massalari berilgan. Moddaning nisbiy molekulyar massasi (Mr) nechaga teng?",
+    "image": "assets/questions/s8_kim_mr.svg",
     "options": {
-      "A": "NO₃⁻ va Sr²⁺",
-      "B": "CO₃²⁻ va Cu²⁺",
-      "C": "CH₃COO⁻ va Li⁺",
-      "D": "SO₃²⁻ va Na⁺"
+      "A": "39",
+      "B": "24",
+      "C": "40",
+      "D": "38"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: CH3COO- va Li+",
+    "explanation": "Mr = 23 + 16 + 1 = 40.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -51408,16 +51408,16 @@ window.QUESTIONS_DB = [
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Atom tuzilishi va davriy qonun",
-    "question": "Qaysi javobda berilgan elementlar juftligida birinchisining oksidlovchilik xossasi ikkinchisinikidan yuqori?",
-    "image": null,
+    "question": "Jadvalda osh tuzining kimyoviy formulasi o'rniga «?» qo'yilgan. To'g'ri formulani tanlang.",
+    "image": "assets/questions/s8_kim_formula.svg",
     "options": {
-      "A": "P va As",
-      "B": "Te va Se",
-      "C": "Si va C",
-      "D": "I va Br"
+      "A": "KCl",
+      "B": "NaCl",
+      "C": "NaOH",
+      "D": "CaCO₃"
     },
-    "answer": "A",
-    "explanation": "To'g'ri javob: P va As",
+    "answer": "B",
+    "explanation": "Osh tuzi — natriy xlorid, formulasi NaCl.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -52092,16 +52092,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
-    "question": "Yer orbitasining Quyoshdan eng uzoq nuqtasi (afeliy) qaysi oyda o'tadi?",
-    "image": null,
+    "question": "Globus rasmida uchta parallel belgilangan. Qaysi biri Yerning o'rtasidan o'tuvchi 0° parallel — ekvator?",
+    "image": "assets/questions/s8_geo_ekvator.svg",
     "options": {
-      "A": "Oktyabr",
-      "B": "Iyul",
-      "C": "Yanvar",
-      "D": "Aprel"
+      "A": "B",
+      "B": "C",
+      "C": "Uchalasi ham",
+      "D": "A"
     },
-    "answer": "B",
-    "explanation": "To'g'ri javob: Iyul",
+    "answer": "D",
+    "explanation": "Ekvator globusning aynan o'rtasidan o'tadi (A chiziq).",
     "session": 8,
     "difficulty": "medium"
   },
@@ -52110,16 +52110,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Geografik qobiq va Yer haqida umumiy ma'lumot",
-    "question": "Gutenberg chegarasi Yer ichida qayerda joylashgan?",
-    "image": null,
+    "question": "Jadvalda hududning aholisi va maydoni berilgan. Aholi zichligi qancha (kishi/km²)?",
+    "image": "assets/questions/s8_geo_zichlik.svg",
     "options": {
-      "A": "Yer po'sti va mantiya orasida",
-      "B": "Yuqori va quyi mantiya orasida",
-      "C": "Tashqi va ichki yadro orasida",
-      "D": "Mantiya va tashqi yadro orasida"
+      "A": "10",
+      "B": "100",
+      "C": "1000",
+      "D": "16 000"
     },
-    "answer": "D",
-    "explanation": "To'g'ri javob: Mantiya va tashqi yadro orasida",
+    "answer": "B",
+    "explanation": "40 000 000 / 400 000 = 100 kishi/km².",
     "session": 8,
     "difficulty": "medium"
   },
@@ -52128,16 +52128,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Atmosfera va iqlim",
-    "question": "Yerning o'z o'qi atrofida aylanishi natijasida Koriolis kuchi paydo bo'ladi. U nimaga ta'sir qiladi?",
-    "image": null,
+    "question": "Rasmdagi diagrammaga ko'ra, eng issiq va eng sovuq oylar o'rtacha haroratlarining farqi necha °C?",
+    "image": "assets/questions/s8_geo_harorat.svg",
     "options": {
-      "A": "Yer po'stining harakatiga",
-      "B": "Dengiz to'lqinlariga",
-      "C": "Havoning sovishiga",
-      "D": "Shamol va okean oqimlari yo'nalishiga"
+      "A": "32",
+      "B": "24",
+      "C": "14",
+      "D": "12"
     },
-    "answer": "D",
-    "explanation": "To'g'ri javob: Shamol va okean oqimlari yo'nalishiga",
+    "answer": "B",
+    "explanation": "28 − 4 = 24 °C.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -52812,16 +52812,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Konstitutsiya asoslari",
-    "question": "Davlatning huquqqa bo‘lgan munosabatiga qarab quyidagi qaysi turlarga ajratish mumkin?",
-    "image": null,
+    "question": "Qonun qabul qilish tartibida Senat tasdiqlagandan keyin «?» o'rniga qaysi bosqich keladi?",
+    "image": "assets/questions/s8_huq_qonun.svg",
     "options": {
-      "A": "etatik / unitar",
-      "B": "huquqiy / monarxiya",
-      "C": "etatik / huquqiy",
-      "D": "unitar va huquqiy"
+      "A": "Referendum",
+      "B": "Prezident imzosi",
+      "C": "Sud qarori",
+      "D": "Hokim farmoni"
     },
-    "answer": "C",
-    "explanation": "To'g'ri javob: etatik / huquqiy",
+    "answer": "B",
+    "explanation": "Senat ma'qullagan qonun Prezident tomonidan imzolanadi va e'lon qilinadi.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -52830,16 +52830,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Davlat ramzlari va tuzilishi",
-    "question": "Xalq davlat idoralariga emas, davlat idoralari xalqimizga xizmat qilishi kerak – ushbu fikrlar kimga tegishli?",
-    "image": null,
+    "question": "Sudlar tizimi piramidasida «?» o'rniga qaysi sudlar qo'yiladi?",
+    "image": "assets/questions/s8_huq_sud.svg",
     "options": {
-      "A": "A. Smit",
-      "B": "Sh.Mirziyoyev",
-      "C": "I.Karimov",
-      "D": "Sitseron"
+      "A": "Tuman (shahar) sudlari",
+      "B": "Konstitutsiyaviy sud",
+      "C": "Xalqaro sud",
+      "D": "Hakamlik majlisi"
     },
-    "answer": "B",
-    "explanation": "To'g'ri javob: Sh.Mirziyoyev",
+    "answer": "A",
+    "explanation": "Eng quyi bo'g'in — tuman (shahar) sudlari.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -52848,16 +52848,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Davlat ramzlari va tuzilishi",
-    "question": "Qonunga muvofiq ravishda o‘z tizimiga, ijtimoiy hayotning muayyan sohasini boshqarish bo‘yicha aniq belgilangan vakolatiga ega bo‘lgan davlat idorasi yoki muassasasi nima deb yuritiladi?",
-    "image": null,
+    "question": "Jadvalda fuqaroning majburiyatiga misol o'rniga «?» qo'yilgan. Qaysi javob to'g'ri?",
+    "image": "assets/questions/s8_huq_majburiyat.svg",
     "options": {
-      "A": "Davlat uyushmasi",
-      "B": "Davlat tashkiloti",
-      "C": "Davlat organi",
-      "D": "Davlat mexanizmi"
+      "A": "Soliq to'lash",
+      "B": "Dam olish",
+      "C": "Mulkka egalik qilish",
+      "D": "Fikr bildirish"
     },
-    "answer": "C",
-    "explanation": "To'g'ri javob: Davlat organi",
+    "answer": "A",
+    "explanation": "Soliq to'lash — Konstitutsiyada belgilangan majburiyat; qolganlari huquqlar.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -53532,16 +53532,16 @@ window.QUESTIONS_DB = [
     "subject": "Rus tili",
     "grade_span": "5-11",
     "topic": "Морфология (части речи)",
-    "question": "В каком из вариантов употреблён производный предлог?",
-    "image": null,
+    "question": "Сколько рублей нужно заплатить за хлеб и молоко вместе?",
+    "image": "assets/questions/s8_rus_ceny.svg",
     "options": {
-      "A": "Мы сидели за летним столиком, пили чай, делились новостями.",
-      "B": "Языку мы учимся и должны учиться до последних дней жизни.",
-      "C": "Наши сотрудники в течение месяца работали над созданием данного проекта.",
-      "D": "Родина подобна огромному дереву, на котором не сосчитать листьев."
+      "A": "150",
+      "B": "170",
+      "C": "20",
+      "D": "80"
     },
-    "answer": "C",
-    "explanation": "To'g'ri javob: Наши сотрудники в течение месяца работали над созданием данного проекта.",
+    "answer": "D",
+    "explanation": "30 + 50 = 80 рублей.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -53550,16 +53550,16 @@ window.QUESTIONS_DB = [
     "subject": "Rus tili",
     "grade_span": "5-11",
     "topic": "Морфология (части речи)",
-    "question": "Укажите уступительные союзы.",
-    "image": null,
+    "question": "Заполните таблицу: слово «окно» во множественном числе.",
+    "image": "assets/questions/s8_rus_chislo.svg",
     "options": {
-      "A": "пока, если",
-      "B": "хотя, несмотря на то что",
-      "C": "для того чтобы, едва",
-      "D": "точно, с тем чтобы"
+      "A": "окны",
+      "B": "окнов",
+      "C": "окно",
+      "D": "окна"
     },
-    "answer": "B",
-    "explanation": "To'g'ri javob: как ни, несмотря на то что",
+    "answer": "D",
+    "explanation": "Окно → окна (существительное среднего рода на -о меняет окончание на -а).",
     "session": 8,
     "difficulty": "medium"
   },
@@ -53568,16 +53568,16 @@ window.QUESTIONS_DB = [
     "subject": "Rus tili",
     "grade_span": "5-11",
     "topic": "Морфология (части речи)",
-    "question": "Укажите наречие меры и степени, которое может обозначать признак другого признака (прилагательного или наречия).",
-    "image": null,
+    "question": "Посмотрите на диаграмму. Кто прочитал больше всех книг?",
+    "image": "assets/questions/s8_rus_knigi.svg",
     "options": {
-      "A": "довольно",
-      "B": "увлекательно",
-      "C": "дружно",
-      "D": "интересно"
+      "A": "Аня",
+      "B": "Витя",
+      "C": "Боря",
+      "D": "Все поровну"
     },
-    "answer": "A",
-    "explanation": "To'g'ri javob: довольно",
+    "answer": "C",
+    "explanation": "Самый высокий столбец — у Бори (8 книг).",
     "session": 8,
     "difficulty": "medium"
   },
@@ -53982,16 +53982,16 @@ window.QUESTIONS_DB = [
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "3/8 + 5/8 yig'indisi nechaga teng?",
-    "image": null,
+    "question": "Rasmdagi to'g'ri to'rtburchak katakchalarga bo'lingan. Jami nechta katakcha bor?",
+    "image": "assets/questions/s8_bosh_katak.svg",
     "options": {
-      "A": "8/16",
-      "B": "15/8",
-      "C": "2/8",
-      "D": "1"
+      "A": "7",
+      "B": "10",
+      "C": "12",
+      "D": "16"
     },
-    "answer": "D",
-    "explanation": "Maxrajlar bir xil: (3 + 5)/8 = 8/8 = 1.",
+    "answer": "C",
+    "explanation": "3 qator · 4 ustun = 12 ta.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -54000,16 +54000,16 @@ window.QUESTIONS_DB = [
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Jadvalda uch kun davomida mos ravishda 12, 15 va 18 ta kitob o'qilgan. O'rtacha kunlik o'qilgan kitoblar soni nechta?",
-    "image": null,
+    "question": "Rasmda uchta tanga ko'rsatilgan: 500, 500 va 200 so'm. Jami necha so'm bor?",
+    "image": "assets/questions/s8_bosh_tanga.svg",
     "options": {
-      "A": "15",
-      "B": "45",
-      "C": "18",
-      "D": "12"
+      "A": "1200",
+      "B": "700",
+      "C": "1000",
+      "D": "1700"
     },
     "answer": "A",
-    "explanation": "(12 + 15 + 18) : 3 = 45 : 3 = 15.",
+    "explanation": "500 + 500 + 200 = 1200 so'm.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -54018,16 +54018,16 @@ window.QUESTIONS_DB = [
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rim raqami XIV qaysi songa teng?",
-    "image": null,
+    "question": "Son o'qida 3 sonidan boshlab oldinga 4 ta qadam tashlandi (rasmga qarang). Qaysi songa tushildi?",
+    "image": "assets/questions/s8_bosh_sonlar.svg",
     "options": {
-      "A": "14",
-      "B": "11",
-      "C": "19",
-      "D": "16"
+      "A": "4",
+      "B": "7",
+      "C": "6",
+      "D": "12"
     },
-    "answer": "A",
-    "explanation": "X = 10, IV = 4, demak 14.",
+    "answer": "B",
+    "explanation": "3 + 4 = 7.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -54432,16 +54432,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Faol tinglash nima?",
-    "image": null,
+    "question": "Rasmdagi diagrammaga ko'ra, bola 4 kunda jami necha daqiqa sport bilan shug'ullangan?",
+    "image": "assets/questions/s8_tarb_sport.svg",
     "options": {
-      "A": "suhbatdoshni diqqat bilan eshitib, tushunganini aniqlashtirish",
-      "B": "O'z fikrini aytish",
-      "C": "gapni bo'lish",
-      "D": "telefon bilan band bo'lish"
+      "A": "35",
+      "B": "90",
+      "C": "80",
+      "D": "100"
     },
-    "answer": "A",
-    "explanation": "Faol tinglash o'zaro hurmatni mustahkamlaydi.",
+    "answer": "D",
+    "explanation": "20 + 35 + 15 + 30 = 100 daqiqa.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -54450,16 +54450,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Maqsad qo'yishda SMART tamoyili nimani anglatadi?",
-    "image": null,
+    "question": "Rasmdagi diagrammaga ko'ra, 40 o'quvchidan nechtasi muzeyga borishni tanlagan?",
+    "image": "assets/questions/s8_tarb_sayohat.svg",
     "options": {
-      "A": "tez o'zgaruvchi reja",
-      "B": "uzoq va noaniq orzu",
-      "C": "aniq, o'lchanadigan, erishiladigan, real va muddatli maqsad",
-      "D": "Boshqalar qo'ygan maqsad"
+      "A": "12",
+      "B": "30",
+      "C": "8",
+      "D": "20"
     },
-    "answer": "C",
-    "explanation": "SMART – samarali maqsad qo'yish usuli.",
+    "answer": "A",
+    "explanation": "40 ning 30% i: 40 · 0,3 = 12.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -54468,16 +54468,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Jamoada yetakchining eng muhim fazilati qaysi?",
-    "image": null,
+    "question": "Favqulodda xizmat raqamlari jadvalida 103 raqami o'rniga «?» qo'yilgan. 103 qaysi xizmatning raqami?",
+    "image": "assets/questions/s8_tarb_raqam.svg",
     "options": {
-      "A": "Buyruq berish",
-      "B": "a'zolarni tinglash va adolatli qaror qabul qilish",
-      "C": "mas'uliyatdan qochish",
-      "D": "O'z manfaatini o'ylash"
+      "A": "O't o'chirish xizmati",
+      "B": "Politsiya",
+      "C": "Tez tibbiy yordam",
+      "D": "Gaz xizmati"
     },
-    "answer": "B",
-    "explanation": "Yetakchi jamoa ishonchini adolat va tinglash orqali qozonadi.",
+    "answer": "C",
+    "explanation": "101 — o't o'chirish, 102 — politsiya, 103 — tez tibbiy yordam.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -54882,16 +54882,16 @@ window.QUESTIONS_DB = [
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ishlab chiqarishda sifat nazorati nima uchun kerak?",
-    "image": null,
+    "question": "Rasmda ustaxonada mixlarni qoqish uchun ishlatiladigan asbob tasvirlangan. U nima deb ataladi?",
+    "image": "assets/questions/s8_tex_asbob.svg",
     "options": {
-      "A": "mahsulot talabga mos bo'lishini ta'minlash uchun",
-      "B": "ishchilarni ko'paytirish uchun",
-      "C": "narxni oshirish uchun",
-      "D": "mahsulotni yashirish uchun"
+      "A": "Arra",
+      "B": "Randa",
+      "C": "Bolg'a",
+      "D": "Qaychi"
     },
-    "answer": "A",
-    "explanation": "Sifat nazorati nuqsonli mahsulotni aniqlaydi.",
+    "answer": "C",
+    "explanation": "Dastasi va og'ir metall boshi bor asbob — bolg'a; mixni qoqish uchun ishlatiladi.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -54900,16 +54900,16 @@ window.QUESTIONS_DB = [
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Chizma asbobi sifatida sirkul nima uchun ishlatiladi?",
-    "image": null,
+    "question": "Jadvalda mahsulotlarning pishirish vaqti berilgan. Kartoshka va tuxumni ketma-ket pishirish uchun jami necha daqiqa kerak?",
+    "image": "assets/questions/s8_tex_pishirish.svg",
     "options": {
-      "A": "to'g'ri chiziq o'lchash uchun",
-      "B": "burchak yasash uchun",
-      "C": "matoni kesish uchun",
-      "D": "aylana va yoy chizish uchun"
+      "A": "45",
+      "B": "35",
+      "C": "30",
+      "D": "55"
     },
-    "answer": "D",
-    "explanation": "Sirkul – aylana va yoylar chizish asbobi.",
+    "answer": "B",
+    "explanation": "25 + 10 = 35 daqiqa.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -54918,16 +54918,16 @@ window.QUESTIONS_DB = [
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Texnologik jarayon nima?",
-    "image": null,
+    "question": "Uzunligi 150 sm bo'lgan taxtani 30 sm lik teng bo'laklarga arralanmoqda (rasmga qarang). Nechta bo'lak hosil bo'ladi?",
+    "image": "assets/questions/s8_tex_taxta.svg",
     "options": {
-      "A": "xomashyodan mahsulot olish uchun ketma-ket bajariladigan amallar",
-      "B": "Sotish jarayoni",
-      "C": "buyumni tasodifan yasash",
-      "D": "mahsulotni reklama qilish"
+      "A": "5",
+      "B": "4",
+      "C": "6",
+      "D": "30"
     },
     "answer": "A",
-    "explanation": "Texnologik jarayon amallarning aniq tartibini belgilaydi.",
+    "explanation": "150 / 30 = 5 ta bo'lak (4 ta arralash).",
     "session": 8,
     "difficulty": "hard"
   },
@@ -55332,16 +55332,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Simmetriya nima?",
-    "image": null,
+    "question": "Rasmda kompozitsiya maydoni gorizontal va vertikal chiziqlar bilan 9 teng qismga bo'lingan, asosiy obyekt chiziqlar kesishgan nuqtaga qo'yilgan. Bu qaysi kompozitsion qoida?",
+    "image": "assets/questions/s8_tas_kompoziz.svg",
     "options": {
-      "A": "chiziq qalinligi",
-      "B": "rang aralashuvi",
-      "C": "o'q atrofida qismlarning o'zaro tengligi va mosligi",
-      "D": "tasodifiy joylashuv"
+      "A": "Oltin burchak qoidasi",
+      "B": "Simmetriya qoidasi",
+      "C": "Uchdan bir qoidasi",
+      "D": "Rang doirasi qoidasi"
     },
     "answer": "C",
-    "explanation": "Simmetrik tasvirda ikki yarim bir-biriga mos bo'ladi.",
+    "explanation": "Maydonni 3 × 3 qismga bo'lib, asosiy obyektni chiziqlar kesishgan nuqtaga joylashtirish — uchdan bir qoidasi.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -55350,16 +55350,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Mozaika nima?",
-    "image": null,
+    "question": "Perspektivada yo'lning chetlari uzoqda bitta qizil nuqtada tutashadi (rasmga qarang). Bu nuqta qanday ataladi?",
+    "image": "assets/questions/s8_tas_perspektiva.svg",
     "options": {
-      "A": "bir rangli bo'yash",
-      "B": "mayda bo'laklardan tuzilgan tasvir",
-      "C": "qalamdagi eskiz",
-      "D": "qog'oz qirqish"
+      "A": "Markaz chizig'i",
+      "B": "Yo'qolish nuqtasi",
+      "C": "Old reja",
+      "D": "Soya chegarasi"
     },
     "answer": "B",
-    "explanation": "Mozaika tosh, shisha yoki sopol bo'laklaridan yasaladi.",
+    "explanation": "Perspektivada parallel chiziqlar ufq chizig'idagi yo'qolish nuqtasida tutashadi.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -55368,16 +55368,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Eskiz nima?",
-    "image": null,
+    "question": "Rasmda qizil va sariq bo'yoqlar aralashtirilmoqda. Ularning kesishgan qismida qaysi rang hosil bo'ladi?",
+    "image": "assets/questions/s8_tas_aralash.svg",
     "options": {
-      "A": "tayyor asar",
-      "B": "haykal",
-      "C": "rangli kitob",
-      "D": "asar uchun tayyorlanadigan dastlabki tezkor chizma"
+      "A": "Yashil",
+      "B": "Binafsha",
+      "C": "Ko'k",
+      "D": "To'q sariq"
     },
     "answer": "D",
-    "explanation": "Eskiz g'oyani dastlabki shaklda ifodalaydi.",
+    "explanation": "Qizil va sariq aralashmasi — to'q sariq.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -55782,16 +55782,16 @@ window.QUESTIONS_DB = [
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Unison nima?",
-    "image": null,
+    "question": "Temp belgilari sekindan tezga tartiblangan. «?» o'rniga qaysi eng tez temp belgisi qo'yiladi?",
+    "image": "assets/questions/s8_mus_temp.svg",
     "options": {
-      "A": "jim turish",
-      "B": "ikki oktava farq",
-      "C": "ovozni pasaytirish",
-      "D": "bir xil balandlikda birgalikda ijro"
+      "A": "Presto",
+      "B": "Adagio",
+      "C": "Andante",
+      "D": "Lento"
     },
-    "answer": "D",
-    "explanation": "Unisonda barcha ijrochilar bir tovushni ijro etadi.",
+    "answer": "A",
+    "explanation": "Presto — eng tez temp (Allegro'dan ham tezroq).",
     "session": 8,
     "difficulty": "hard"
   },
@@ -55800,16 +55800,16 @@ window.QUESTIONS_DB = [
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "«Crescendo» atamasi nimani bildiradi?",
-    "image": null,
+    "question": "Rasmda butun nota tasvirlangan. U 4/4 o'lchamda necha zarb davom etadi?",
+    "image": "assets/questions/s8_mus_butun.svg",
     "options": {
-      "A": "tovushni pasaytirish",
-      "B": "tempni sekinlashtirish",
-      "C": "pauza",
-      "D": "tovushni asta-sekin kuchaytirish"
+      "A": "4 zarb",
+      "B": "1 zarb",
+      "C": "2 zarb",
+      "D": "8 zarb"
     },
-    "answer": "D",
-    "explanation": "Crescendo – kuchayib borish.",
+    "answer": "A",
+    "explanation": "Butun nota = 4 chorak nota = 4 zarb.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -55818,16 +55818,16 @@ window.QUESTIONS_DB = [
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Musiqada sinkopa nima?",
-    "image": null,
+    "question": "Sol kalitida birinchi (pastki) chiziqdagi nota qaysi nomga ega?",
+    "image": "assets/questions/s8_mus_mi.svg",
     "options": {
-      "A": "tovush o'chishi",
-      "B": "tempning o'zgarishi",
-      "C": "yangi kalit",
-      "D": "kuchsiz urg'uli qismga urg'u ko'chishi"
+      "A": "mi",
+      "B": "do",
+      "C": "sol",
+      "D": "re"
     },
-    "answer": "D",
-    "explanation": "Sinkopada urg'u kutilmagan joyga siljiydi.",
+    "answer": "A",
+    "explanation": "Sol kalitida birinchi chiziqdagi nota — «mi».",
     "session": 8,
     "difficulty": "hard"
   },
@@ -56232,16 +56232,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Iqtisodiyotda kapital nima?",
-    "image": null,
+    "question": "Rasmda talab chizig'i berilgan. Narx 4 birlikka tushganda talab miqdori necha birlikka teng bo'ladi?",
+    "image": "assets/questions/s8_iqt_talab.svg",
     "options": {
-      "A": "ishlab chiqarishda ishlatiladigan mablag' va uskunalar",
-      "B": "tabiiy resurs",
-      "C": "Naqd pul",
-      "D": "ishchi kuchi"
+      "A": "40",
+      "B": "4",
+      "C": "100",
+      "D": "60"
     },
-    "answer": "A",
-    "explanation": "Kapital mahsulot yaratish uchun ishlatiladi.",
+    "answer": "D",
+    "explanation": "Narx 4 bo'lgan nuqta chiziqda miqdor o'qining 60 qiymatiga to'g'ri keladi.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -56250,16 +56250,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Chekli naflilik kamayishi qonuni nimani anglatadi?",
-    "image": null,
+    "question": "Rasmdagi valyuta kursiga ko'ra, 4 AQSh dollari necha so'mga teng?",
+    "image": "assets/questions/s8_iqt_kurs.svg",
     "options": {
-      "A": "naflilik hamisha ortadi",
-      "B": "naf narxga bog'liq emas",
-      "C": "iste'mol to'xtaydi",
-      "D": "har bir qo'shimcha birlikdan olinadigan naf kamayib boradi"
+      "A": "12 500",
+      "B": "3125",
+      "C": "50 000",
+      "D": "37 500"
     },
-    "answer": "D",
-    "explanation": "Masalan, har keyingi bir stakan suv kamroq naf beradi.",
+    "answer": "C",
+    "explanation": "4 · 12 500 = 50 000 so'm.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -56268,16 +56268,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ekologik jihatdan barqaror iqtisodiyotning asosiy g'oyasi nima?",
-    "image": null,
+    "question": "Rasmdagi diagrammaga ko'ra, oila oyiga necha so'm jamg'aradi?",
+    "image": "assets/questions/s8_iqt_byudjet.svg",
     "options": {
-      "A": "resurslarni tezroq sarflash",
-      "B": "chiqindilarni ko'paytirish",
-      "C": "tabiiy resurslarni kelgusi avlodlar uchun saqlagan holda rivojlanish",
-      "D": "Foyda ko'rish"
+      "A": "1 600 000",
+      "B": "1 000 000",
+      "C": "800 000",
+      "D": "600 000"
     },
-    "answer": "C",
-    "explanation": "Barqaror rivojlanish ekologik va iqtisodiy manfaatlarni uyg'unlashtiradi.",
+    "answer": "B",
+    "explanation": "4 000 000 · 0,25 = 1 000 000 so'm.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -56682,16 +56682,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Mahsulot hayot siklining bosqichlari qaysi qatorda to'g'ri ko'rsatilgan?",
-    "image": null,
+    "question": "Rasmdagi diagrammaga ko'ra, martda foyda (daromad − xarajat) necha mln so'm?",
+    "image": "assets/questions/s8_tad_foyda.svg",
     "options": {
-      "A": "kirish, o'sish, yetuklik, pasayish",
-      "B": "o'sish, pasayish, kirish, yetuklik",
-      "C": "yetuklik, kirish, pasayish, o'sish",
-      "D": "pasayish, kirish, o'sish, yetuklik"
+      "A": "70",
+      "B": "50",
+      "C": "10",
+      "D": "20"
     },
-    "answer": "A",
-    "explanation": "Mahsulot bozorda shu ketma-ketlikda rivojlanadi.",
+    "answer": "D",
+    "explanation": "Mart: daromad 70, xarajat 50; foyda 70 − 50 = 20 mln so'm.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -56700,16 +56700,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tadbirkor uchun eng muhim fazilat qaysi?",
-    "image": null,
+    "question": "SWOT-tahlil jadvalida «Yangi raqobatchilar paydo bo'lishi» qaysi katakka tegishli? («?» o'rniga qo'yiladi)",
+    "image": "assets/questions/s8_tad_swot.svg",
     "options": {
-      "A": "tartibsizlik",
-      "B": "qo'rqoqlik",
-      "C": "tashabbuskorlik va xavfni hisoblay olish",
-      "D": "loqaydlik"
+      "A": "Xavf (tahdid)",
+      "B": "Kuchli tomon",
+      "C": "Imkoniyat",
+      "D": "Zaif tomon"
     },
-    "answer": "C",
-    "explanation": "Tadbirkor imkoniyatni ko'ra oladi va xavfni baholaydi.",
+    "answer": "A",
+    "explanation": "Biznesga tashqaridan salbiy ta'sir qiluvchi omillar — xavf (tahdid).",
     "session": 8,
     "difficulty": "hard"
   },
@@ -56718,16 +56718,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "ROI (investitsiya qaytimi) nimani ko'rsatadi?",
-    "image": null,
+    "question": "Doimiy oylik xarajat 1 000 000 so'm; bitta mahsulot narxi 50 000, tannarxi 30 000 so'm. Zararsizlik nuqtasiga erishish uchun oyiga nechta mahsulot sotish kerak?",
+    "image": "assets/questions/s8_tad_zararsiz.svg",
     "options": {
-      "A": "sarflangan mablag'ga nisbatan olingan foydani",
-      "B": "ofis maydonini",
-      "C": "soliq stavkasini",
-      "D": "xodimlar sonini"
+      "A": "20",
+      "B": "33",
+      "C": "50",
+      "D": "100"
     },
-    "answer": "A",
-    "explanation": "ROI = foyda / investitsiya.",
+    "answer": "C",
+    "explanation": "Bitta mahsulotdan foyda 50 000 − 30 000 = 20 000; 1 000 000 / 20 000 = 50 ta.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -57132,16 +57132,16 @@ window.QUESTIONS_DB = [
     "subject": "Nemis tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Wie fragt man nach dem Weg?",
-    "image": null,
+    "question": "Welches Fach ist in der zweiten Stunde?",
+    "image": "assets/questions/s8_nem_plan.svg",
     "options": {
-      "A": "Wer ist dein Lehrer?",
-      "B": "Wie komme ich zum Bahnhof?",
-      "C": "Was kostet das Brot?",
-      "D": "Wann kommst du heute?"
+      "A": "Mathe",
+      "B": "Kunst",
+      "C": "Sport",
+      "D": "Deutsch"
     },
-    "answer": "B",
-    "explanation": "Die Frage «Wie komme ich zu...?» fragt nach dem Weg.",
+    "answer": "D",
+    "explanation": "In der Tabelle steht bei Stunde 2: Deutsch.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -57150,16 +57150,16 @@ window.QUESTIONS_DB = [
     "subject": "Nemis tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Wie lautet das Präteritum von «sein» (ich)?",
-    "image": null,
+    "question": "Wie spät ist es?",
+    "image": "assets/questions/s8_nem_uhr.svg",
     "options": {
-      "A": "ich wurde",
-      "B": "ich bin",
-      "C": "ich habe",
-      "D": "ich war"
+      "A": "Es ist Viertel vor zehn",
+      "B": "Es ist halb elf",
+      "C": "Es ist zehn Uhr",
+      "D": "Es ist Viertel nach zehn"
     },
     "answer": "D",
-    "explanation": "sein – war.",
+    "explanation": "Der kleine Zeiger zeigt auf 10, der große auf 3 (15 Minuten): Viertel nach zehn.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -57168,16 +57168,16 @@ window.QUESTIONS_DB = [
     "subject": "Nemis tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Wie lautet der Imperativ von «lesen» (ihr)?",
-    "image": null,
+    "question": "Wie viele Punkte sind es zusammen? (3 + 4)",
+    "image": "assets/questions/s8_nem_wuerfel.svg",
     "options": {
-      "A": "Liest!",
-      "B": "Lest!",
-      "C": "Lese!",
-      "D": "Lesen!"
+      "A": "sechs",
+      "B": "acht",
+      "C": "fünf",
+      "D": "sieben"
     },
-    "answer": "B",
-    "explanation": "Imperativ Plural (ihr): Lest!",
+    "answer": "D",
+    "explanation": "3 + 4 = 7 — sieben.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -57582,16 +57582,16 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Que signifie «Je suis en retard»?",
-    "image": null,
+    "question": "Regardez le diagramme. Quel est le fruit préféré des élèves ?",
+    "image": "assets/questions/s8_fra_fruits.svg",
     "options": {
-      "A": "Men ketdim.",
-      "B": "Men kechikdim.",
-      "C": "Men charchadim.",
-      "D": "Men keldim."
+      "A": "La banane",
+      "B": "La pomme",
+      "C": "L'orange",
+      "D": "Tous pareil"
     },
-    "answer": "B",
-    "explanation": "«En retard» signifie kech.",
+    "answer": "A",
+    "explanation": "La colonne la plus haute est celle de la banane (12 élèves).",
     "session": 8,
     "difficulty": "hard"
   },
@@ -57600,16 +57600,16 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quel mot est un adverbe?",
-    "image": null,
+    "question": "Quelle heure est-il ?",
+    "image": "assets/questions/s8_fra_heure.svg",
     "options": {
-      "A": "rapide",
-      "B": "rapidité",
-      "C": "rapides",
-      "D": "rapidement"
+      "A": "Six heures et demie",
+      "B": "Six heures et quart",
+      "C": "Six heures moins le quart",
+      "D": "Sept heures"
     },
-    "answer": "D",
-    "explanation": "Les adverbes en -ment sont invariables.",
+    "answer": "B",
+    "explanation": "Petite aiguille sur 6, grande sur 3 : six heures et quart.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -57618,16 +57618,16 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Complétez: Le livre ___ je lis est intéressant.",
-    "image": null,
+    "question": "Combien de points y a-t-il en tout ? (5 + 3)",
+    "image": "assets/questions/s8_fra_des.svg",
     "options": {
-      "A": "qui",
-      "B": "où",
-      "C": "dont",
-      "D": "que"
+      "A": "Sept",
+      "B": "Huit",
+      "C": "Neuf",
+      "D": "Six"
     },
-    "answer": "D",
-    "explanation": "«Que» remplace le COD.",
+    "answer": "B",
+    "explanation": "5 + 3 = 8 — huit.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -58302,16 +58302,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Qadimgi Yunoniston va Rim",
-    "question": "Spartak qo‘zg‘oloni qaysi davlatda bo‘lgan?",
-    "image": null,
+    "question": "Buyuk ipak yo'li Xitoydan Samarqand va Eron orqali qaysi tomonga davom etgan? «?» o'rniga qo'yiladi:",
+    "image": "assets/questions/s8_tar_ipakyoli.svg",
     "options": {
-      "A": "Misr",
-      "B": "Rim",
-      "C": "Fors",
-      "D": "Yunoniston"
+      "A": "Rim (Yevropa)",
+      "B": "Yaponiya",
+      "C": "Avstraliya",
+      "D": "Braziliya"
     },
-    "answer": "B",
-    "explanation": "To'g'ri javob: Rim",
+    "answer": "A",
+    "explanation": "Ipak yo'li Xitoyni Markaziy Osiyo va Eron orqali O'rta yer dengizi hamda Rim (Yevropa) bilan bog'lagan.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -58320,16 +58320,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Mustaqillik davri (1991-hozir)",
-    "question": "O‘zbekiston Respublikasi qachon MDHga (Mustaqil Davlatlar Hamdo‘stligi) a'zo bo‘ldi?",
-    "image": null,
+    "question": "Jadvalda «Qo'qon xonligi» ning poytaxti o'rniga «?» qo'yilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/s8_tar_poytaxt.svg",
     "options": {
-      "A": "1991-yil 21-dekabr",
-      "B": "1991-yil 8-dekabr",
-      "C": "1992-yil 1-yanvar",
-      "D": "1993-yil"
+      "A": "Xiva",
+      "B": "Buxoro",
+      "C": "Toshkent",
+      "D": "Qo'qon"
     },
-    "answer": "A",
-    "explanation": "To'g'ri javob: 1991-yil 21-dekabr",
+    "answer": "D",
+    "explanation": "Qo'qon xonligining poytaxti Qo'qon shahri edi.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -58338,16 +58338,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Ibtidoiy jamiyat va qadimgi O'rta Osiyo",
-    "question": "Insoniyat tarixida temir davri qachon boshlangan?",
-    "image": null,
+    "question": "Rasmdagi vaqt chizig'iga ko'ra, 2026-yilda O'zbekiston mustaqilligiga necha yil to'ladi?",
+    "image": "assets/questions/s8_tar_mustaqil.svg",
     "options": {
-      "A": "Mil. avv. III ming yillik",
-      "B": "Mil. avv. V ming yillik",
-      "C": "Milodiy I asr",
-      "D": "Mil. avv. II ming yillik oxiri - I ming yillik boshlari"
+      "A": "25 yil",
+      "B": "35 yil",
+      "C": "45 yil",
+      "D": "34 yil"
     },
-    "answer": "D",
-    "explanation": "To'g'ri javob: Mil. avv. II ming yillik oxiri - I ming yillik boshlari",
+    "answer": "B",
+    "explanation": "2026 − 1991 = 35 yil.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -59022,16 +59022,16 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Tenses (verb tenses)",
-    "question": "Right now, at the press conference, the ambassador ___ allegations that her government conducts covert operations, insisting that diplomacy proceeds through proper channels.",
-    "image": null,
+    "question": "Look at the timetable. What time is the English lesson?",
+    "image": "assets/questions/s8_eng_lesson.svg",
     "options": {
-      "A": "denies",
-      "B": "denied",
-      "C": "has denied",
-      "D": "is denying"
+      "A": "At nine o'clock",
+      "B": "At eleven o'clock",
+      "C": "At twelve o'clock",
+      "D": "At ten o'clock"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: is denying",
+    "explanation": "The table shows English at 10:00 — ten o'clock.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -59040,16 +59040,16 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Tenses (verb tenses)",
-    "question": "The government ___ several reforms, but critics argue they ___ not ___ far enough.",
-    "image": null,
+    "question": "Look at the table. Which city is the hottest?",
+    "image": "assets/questions/s8_eng_weather.svg",
     "options": {
-      "A": "has introduced / has / gone",
-      "B": "have introduced / have / gone",
-      "C": "has introduced / have / gone",
-      "D": "introduced / did / go"
+      "A": "London",
+      "B": "Moscow",
+      "C": "Tashkent",
+      "D": "Cairo"
     },
-    "answer": "C",
-    "explanation": "To'g'ri javob: has introduced / have / gone",
+    "answer": "D",
+    "explanation": "Cairo has the highest temperature (35 °C).",
     "session": 8,
     "difficulty": "medium"
   },
@@ -59058,16 +59058,16 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Tenses (verb tenses)",
-    "question": "She ___ in three different countries, which is why she ___ so culturally aware.",
-    "image": null,
+    "question": "Look at the calendar. What day of the week is the 13th of December?",
+    "image": "assets/questions/s8_eng_calendar.svg",
     "options": {
-      "A": "has lived / is",
-      "B": "lives / is",
-      "C": "has lived / has been",
-      "D": "lived / is"
+      "A": "Thursday",
+      "B": "Wednesday",
+      "C": "Friday",
+      "D": "Tuesday"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: has lived / is",
+    "explanation": "Under the number 13 the calendar shows Thu — Thursday.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -59742,16 +59742,16 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Algoritmlar",
-    "question": "Rekursiv funksiya: f(n) = 1, agar n <= 1; aks holda f(n) = f(n-1) + f(n-2). f(6) nimaga teng?",
-    "image": null,
+    "question": "Rasmdagi dastur bajarilgach, «chiqarish s» buyrug'i qanday son chiqaradi?",
+    "image": "assets/questions/s8_inf_kod.svg",
     "options": {
-      "A": "21",
-      "B": "8",
-      "C": "10",
-      "D": "13"
+      "A": "5",
+      "B": "10",
+      "C": "2",
+      "D": "7"
     },
-    "answer": "D",
-    "explanation": "To'g'ri javob: 13",
+    "answer": "B",
+    "explanation": "Tsikl 5 marta bajariladi, har safar s ga 2 qo'shiladi: 5 · 2 = 10.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -59760,16 +59760,16 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Algoritmlar",
-    "question": "Quicksort algoritmi Bubble Sort ga nisbatan qanday afzallikka ega va bu nima sababdan kelib chiqadi? To'g'ri juftni toping.",
-    "image": null,
+    "question": "Axborot o'lchov birliklari qatorida megabaytdan keyin qaysi birlik keladi?",
+    "image": "assets/questions/s8_inf_birlik.svg",
     "options": {
-      "A": "Quicksort o'rtacha O(n log n), Bubble Sort O(n²); Quicksort \"pivot\" atrofida massivni bo'lib-bo'lib ishlaydi — solishtirish soni shu tufayli eksponent emas, balki logarifmik o'sadi",
-      "B": "Quicksort faqat saralangan massivlarda tez, Bubble Sort har qanday massivda bir xil tezlikda",
-      "C": "Ikkalasi ham O(n) — bir xil tezlikda ishlaydi, faqat kod uslubi farqli",
-      "D": "Quicksort O(n²), Bubble Sort O(n log n); Bubble Sort eng tez algoritm hisoblanadi"
+      "A": "Bit",
+      "B": "Kilobayt",
+      "C": "Gigabayt",
+      "D": "Millibayt"
     },
-    "answer": "A",
-    "explanation": "To'g'ri javob: Quicksort o'rtacha O(n log n), Bubble Sort O(n²); Quicksort \"pivot\" atrofida massivni bo'lib-bo'lib ishlaydi — solishtirish soni shu tufayli eksponent emas, balki logarifmik o'sadi",
+    "answer": "C",
+    "explanation": "Bayt → KB → MB → GB → TB.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -59778,16 +59778,16 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Algoritmlar",
-    "question": "Rekursiya asosiy holat (base case) va rekursiv holat (recursive case) dan iborat. Asosiy holat yo'q bo'lsa nima sodir bo'ladi va u tizimda qanday namoyon bo'ladi?",
-    "image": null,
+    "question": "Jadvalda Ctrl + X tugmalar birikmasining vazifasi o'rniga «?» qo'yilgan. U qanday amalni bajaradi?",
+    "image": "assets/questions/s8_inf_tugma.svg",
     "options": {
-      "A": "Rekursiya o'zi asosiy holatni topadi va to'g'ri natija beradi",
-      "B": "Dastur avtomatik to'xtaydi va natija 0 qaytariladi",
-      "C": "Dastur cheksiz ishlaydi, ammo natija baribir to'g'ri chiqadi",
-      "D": "Stek to'lib toshadi (stack overflow) — funksiya o'zini cheksiz chaqirib, chaqiruvlar steki xotiradan oshib ketadi va dastur crash bo'ladi"
+      "A": "Nusxalash",
+      "B": "Saqlash",
+      "C": "Chop etish",
+      "D": "Kesib olish"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: Stek to'lib toshadi (stack overflow) — funksiya o'zini cheksiz chaqirib, chaqiruvlar steki xotiradan oshib ketadi va dastur crash bo'ladi",
+    "explanation": "Ctrl + X — belgilangan qismni kesib olish (joyidan olib, buferga solish).",
     "session": 8,
     "difficulty": "hard"
   },
@@ -60462,16 +60462,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "\"Naqadar go'zal bahor!\" gapi ohangiga ko'ra qaysi turga kiradi?",
-    "image": null,
+    "question": "Rasmdagi «DARAXT» so'zida undoshlar ko'k rangda berilgan. Undosh tovushlar nechta?",
+    "image": "assets/questions/s8_ona_undosh.svg",
     "options": {
-      "A": "undov gap",
-      "B": "buyruq gap",
-      "C": "so'roq gap",
-      "D": "darak gap"
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "6"
     },
-    "answer": "A",
-    "explanation": "His-hayajon bildirgani uchun undov gap.",
+    "answer": "C",
+    "explanation": "Undoshlar: D, R, X, T — 4 ta (unlilar: A, A).",
     "session": 8,
     "difficulty": "hard"
   },
@@ -60480,16 +60480,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi qatorda barcha so'zlar sifat?",
-    "image": null,
+    "question": "«Bola rasm chizdi» gapida «rasm» so'zi qaysi gap bo'lagi? («?» o'rniga qo'yiladi)",
+    "image": "assets/questions/s8_ona_gap.svg",
     "options": {
-      "A": "tez, sekin, juda",
-      "B": "yozmoq, kelmoq, bormoq",
-      "C": "baland, past, keng",
-      "D": "bir, ikki, uch"
+      "A": "Ega",
+      "B": "Kesim",
+      "C": "Aniqlovchi",
+      "D": "To'ldiruvchi"
     },
-    "answer": "C",
-    "explanation": "Sifat predmetning belgisini bildiradi.",
+    "answer": "D",
+    "explanation": "«Rasm» — «nimani?» so'rog'iga javob beradi: vositasiz to'ldiruvchi.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -60498,16 +60498,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi so'z turkumi yordamchi so'z turkumi hisoblanadi?",
-    "image": null,
+    "question": "Jadvalda «kitob» so'zining tushum kelishigidagi shakli o'rniga «?» qo'yilgan. To'g'ri javobni tanlang.",
+    "image": "assets/questions/s8_ona_kelishik.svg",
     "options": {
-      "A": "ot",
-      "B": "fe'l",
-      "C": "bog'lovchi",
-      "D": "sifat"
+      "A": "kitobga",
+      "B": "kitobni",
+      "C": "kitobda",
+      "D": "kitobdan"
     },
-    "answer": "C",
-    "explanation": "Bog'lovchi mustaqil ma'no bildirmaydi, so'z va gaplarni bog'laydi.",
+    "answer": "B",
+    "explanation": "Tushum kelishigi qo'shimchasi -ni: kitobni.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -61182,16 +61182,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Odam anatomiyasi va fiziologiyasi",
-    "question": "Qon aylanish tizimini kim kashf etgan?",
-    "image": null,
+    "question": "Rasmdagi Pennet katakchasi (Aa × Aa) bo'yicha dominant belgili (A harfi bor) va retsessiv belgili (aa) avlodlar nisbati qanday?",
+    "image": "assets/questions/s8_bio_penet.svg",
     "options": {
-      "A": "Galen",
-      "B": "Uilyam Garvey",
-      "C": "Gippokrat",
-      "D": "Avitsenna"
+      "A": "1 : 1",
+      "B": "3 : 1",
+      "C": "1 : 3",
+      "D": "2 : 2 : 0"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: Uilyam Garvey",
+    "explanation": "AA, Aa, Aa — dominant (3 ta), aa — retsessiv (1 ta): 3 : 1.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -61200,16 +61200,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Bakteriyalar, viruslar va zamburug'lar",
-    "question": "Lishaynik nimalarning simbiozidan hosil bo‘ladi?",
-    "image": null,
+    "question": "O'simlikning rivojlanish bosqichlarida «?» o'rniga qaysi bosqich qo'yiladi?",
+    "image": "assets/questions/s8_bio_rivoj.svg",
     "options": {
-      "A": "Daraxt va mox",
-      "B": "Bakteriya va virus",
-      "C": "G‘o‘za va beda",
-      "D": "Zamburug‘ va suv o‘ti"
+      "A": "Urug'ning chirishi",
+      "B": "Ildiz otish",
+      "C": "Meva va urug' hosil qilish",
+      "D": "Uyquga ketish"
     },
-    "answer": "D",
-    "explanation": "To'g'ri javob: Zamburug‘ va suv o‘ti",
+    "answer": "C",
+    "explanation": "Gullashdan keyin changlanish va urug'lanish sodir bo'lib, meva va urug' hosil bo'ladi.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -61218,16 +61218,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Odam anatomiyasi va fiziologiyasi",
-    "question": "Gipofiz bezi qayerda joylashgan?",
-    "image": null,
+    "question": "Rasmdagi diagrammaga ko'ra, qonning taxminan necha foizini plazma tashkil etadi?",
+    "image": "assets/questions/s8_bio_qon.svg",
     "options": {
-      "A": "Bosh miyada",
-      "B": "Buyrak ustida",
-      "C": "Qorin bo‘shlig‘ida",
-      "D": "Bo‘yinda"
+      "A": "55%",
+      "B": "44%",
+      "C": "1%",
+      "D": "100%"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: Bosh miyada",
+    "explanation": "Diagrammada plazma sektori 55% ni ko'rsatadi.",
     "session": 8,
     "difficulty": "medium"
   },
