@@ -3205,6 +3205,8 @@ function monMakeRow(t, subKey, sessionNum = null) {
   const passed = status === 'passed';
   return {
     t, name: t.name, school: t.school, subject, status,
+    session: rec ? rec.session : (sessionNum || null),
+    date: rec ? (rec.date || '') : '',
     hasParticipated: passed, isBlocked: status === 'blocked',
     score: passed ? rec.score : 0,
     total: rec ? rec.total : 25,
@@ -3540,14 +3542,14 @@ function exportTeachersListCSV() {
     return;
   }
   const q = v => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
-  let csv = "№,Pedagog F.I.Sh.,Ta'lim muassasasi,KRS fani,To'plangan ball,Foiz,Qoidabuzarlik,Natija\n";
+  let csv = "sep=;\n№;Pedagog F.I.Sh.;Ta'lim muassasasi;KRS fani;To'plangan ball;Foiz;Qoidabuzarlik;Natija\n";
   monitoringFilteredList.slice().sort((a, b) =>
     compareSchoolsNatural(a.school, b.school) || a.name.localeCompare(b.name, 'uz')
   ).forEach((r, idx) => {
     const passed = r.status === 'passed';
     csv += [idx + 1, r.name, r.school, monSubjectLabel(r.subject),
-      passed ? `${r.score}/${r.total}` : '-', passed ? Math.round(r.percent) + '%' : '-',
-      r.status === 'blocked' ? r.switches + ' ta' : (passed ? r.switches + ' ta' : '-'), r.grade].map(q).join(',') + '\n';
+      passed ? `${r.score}/${r.total}` : '', passed ? Math.round(r.percent) + '%' : '',
+      r.status === 'blocked' ? r.switches : (passed && r.switches > 0 ? r.switches : ''), r.grade].map(q).join(';') + '\n';
   });
   const dateStr = new Date().toISOString().substring(0, 10);
   const sessVal = document.getElementById('monSessionFilter')?.value || 'ALL';
@@ -3555,6 +3557,393 @@ function exportTeachersListCSV() {
   downloadCSVFile(`KRS_Pedagoglar_Monitoring_Royxati${sessTag}_${dateStr}.csv`, csv);
   showToast("Pedagoglar ro'yxati CSV formatida yuklab olindi", "📥");
 }
+
+// ==========================================
+// PROFESSIONAL EXCEL (.XLSX) EXPORT (Times New Roman, 0=bo'sh, A4 Pechatga tayyor)
+// ==========================================
+async function exportMonitoringExcel(isFullOverall = false) {
+  if (!monTeachers || monTeachers.length === 0) {
+    showToast("Monitoring ma'lumotlari hali yuklanmadi", "⚠️");
+    return;
+  }
+  if (typeof ExcelJS === 'undefined') {
+    exportTeachersListCSV();
+    return;
+  }
+
+  try {
+    showToast("Excel hisobot tayyorlanmoqda...", "📊");
+    const now = new Date();
+    const pad = n => String(n).padStart(2, '0');
+    const dateTag = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+    const timeLabel = `${pad(now.getDate())}.${pad(now.getMonth() + 1)}.${now.getFullYear()} ${pad(now.getHours())}:${pad(now.getMinutes())}`;
+
+    const sessionVal = isFullOverall ? 'ALL' : (document.getElementById('monSessionFilter')?.value || 'ALL');
+    const sessionNum = sessionVal === 'ALL' ? null : (parseInt(sessionVal, 10) || null);
+    const schoolVal = isFullOverall ? 'ALL' : (document.getElementById('monSchoolFilter')?.value || 'ALL');
+    const subjectVal = isFullOverall ? 'ALL' : (document.getElementById('monSubjectFilter')?.value || 'ALL');
+    const statusVal = isFullOverall ? 'ALL' : (document.getElementById('monStatusFilter')?.value || 'ALL');
+
+    let personRows = [];
+    let pairRows = [];
+    if (isFullOverall) {
+      monTeachers.forEach(t => {
+        personRows.push(monMakeRow(t, null, null));
+        t.subjects.forEach(s => pairRows.push(monMakeRow(t, monKey(s), null)));
+      });
+    } else {
+      personRows = (monitoringFilteredList || []).slice();
+      pairRows = (monitoringPairRows || []).slice();
+    }
+
+    personRows.sort((a, b) => compareSchoolsNatural(a.school, b.school) || a.name.localeCompare(b.name, 'uz'));
+
+    const filterParts = [];
+    filterParts.push(sessionNum ? `${sessionNum}-mashg'ulot` : "Barcha mashg'ulotlar");
+    if (schoolVal !== 'ALL') filterParts.push(schoolVal);
+    if (subjectVal !== 'ALL') filterParts.push(monSubjectLabel(subjectVal));
+    if (statusVal !== 'ALL') {
+      const stLabels = { PASSED: 'Topshirganlar', MISSING: 'Topshirmaganlar', EXCELLENT: "A'lo (86%+)", LOW: 'Qoniqarsiz (0-55%)', BLOCKED: 'Bloklanganlar' };
+      filterParts.push(stLabels[statusVal] || statusVal);
+    }
+    const filterSummary = filterParts.join(' • ');
+
+    const wb = new ExcelJS.Workbook();
+    wb.creator = "pedagog.umamatov.uz — Umrbek Mamatov";
+    wb.created = now;
+
+    const FONT_NAME = 'Times New Roman';
+    const thinBorder = {
+      top: { style: 'thin', color: { argb: 'FFCBD5E1' } },
+      left: { style: 'thin', color: { argb: 'FFCBD5E1' } },
+      bottom: { style: 'thin', color: { argb: 'FFCBD5E1' } },
+      right: { style: 'thin', color: { argb: 'FFCBD5E1' } }
+    };
+    const headerFill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FF1E3A8A' } };
+    const zebraFill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFF8FAFC' } };
+    const totalFill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFE2E8F0' } };
+
+    function setupSheetChrome(ws, titleText, subtitleText, headers, colWidths, landscape = true) {
+      const colCount = headers.length;
+      const lastCol = String.fromCharCode(64 + colCount);
+
+      ws.mergeCells(`A1:${lastCol}1`);
+      const c1 = ws.getCell('A1');
+      c1.value = titleText;
+      c1.font = { name: FONT_NAME, size: 14, bold: true, color: { argb: 'FF0F172A' } };
+      c1.alignment = { horizontal: 'center', vertical: 'middle', wrapText: true };
+      ws.getRow(1).height = 26;
+
+      ws.mergeCells(`A2:${lastCol}2`);
+      const c2 = ws.getCell('A2');
+      c2.value = subtitleText;
+      c2.font = { name: FONT_NAME, size: 10, italic: true, color: { argb: 'FF475569' } };
+      c2.alignment = { horizontal: 'center', vertical: 'middle', wrapText: true };
+      ws.getRow(2).height = 18;
+
+      ws.getRow(3).height = 8;
+
+      const hdrRow = ws.getRow(4);
+      hdrRow.height = 36;
+      headers.forEach((h, i) => {
+        const cell = hdrRow.getCell(i + 1);
+        cell.value = h;
+        cell.font = { name: FONT_NAME, size: 11, bold: true, color: { argb: 'FFFFFFFF' } };
+        cell.fill = headerFill;
+        cell.alignment = { horizontal: 'center', vertical: 'middle', wrapText: true };
+        cell.border = thinBorder;
+      });
+
+      colWidths.forEach((w, i) => { ws.getColumn(i + 1).width = w; });
+      ws.autoFilter = `A4:${lastCol}4`;
+      ws.views = [{ state: 'frozen', ySplit: 4, showGridLines: true }];
+      ws.pageSetup = {
+        paperSize: 9,
+        orientation: landscape ? 'landscape' : 'portrait',
+        fitToPage: true,
+        fitToWidth: 1,
+        fitToHeight: 0,
+        horizontalCentered: true,
+        showGridLines: true,
+        printTitlesRow: '1:4',
+        margins: { left: 0.35, right: 0.35, top: 0.55, bottom: 0.55, header: 0.25, footer: 0.25 }
+      };
+    }
+
+    function fitRowHeight(ws, rowIdx, values, colWidths) {
+      let maxLines = 1;
+      values.forEach((v, i) => {
+        if (v === null || v === undefined || v === '') return;
+        const s = String(v);
+        const w = Math.max(8, (colWidths[i] || 12) - 2);
+        const lines = Math.ceil(s.length / w);
+        if (lines > maxLines) maxLines = lines;
+      });
+      ws.getRow(rowIdx).height = maxLines <= 1 ? 18 : (maxLines === 2 ? 30 : Math.min(60, maxLines * 15));
+    }
+
+    // 1. PEDAGOGLAR RO'YXATI
+    const ws1 = wb.addWorksheet("Pedagoglar_Royxati");
+    const h1 = ["№", "Pedagog F.I.Sh.", "Ta'lim muassasasi", "KRS fani", "Mashg'ulot", "Ball", "Jami", "Foiz (%)", "Qoidabuzarlik", "Holat / Natija"];
+    const w1 = [6, 36, 24, 24, 15, 9, 9, 11, 15, 22];
+    setupSheetChrome(
+      ws1,
+      `QO'SHKO'PIR TUMANI KRS MONITORINGI — PEDAGOGLAR RO'YXATI`,
+      `Holat: ${timeLabel} | Filtr: ${filterSummary} | Jami: ${personRows.length} nafar`,
+      h1, w1, true
+    );
+    personRows.forEach((r, idx) => {
+      const rowIdx = 5 + idx;
+      const passed = r.status === 'passed';
+      const vals = [
+        idx + 1,
+        r.name,
+        r.school,
+        monSubjectLabel(r.subject),
+        r.session ? `${r.session}-mashg'ulot` : (sessionNum ? `${sessionNum}-mashg'ulot` : ''),
+        passed && r.score > 0 ? r.score : null,
+        passed && r.total > 0 ? r.total : null,
+        passed && r.percent > 0 ? Math.round(r.percent) : null,
+        (r.status === 'blocked' ? r.switches : (passed && r.switches > 0 ? r.switches : null)),
+        r.grade
+      ];
+      const row = ws1.getRow(rowIdx);
+      vals.forEach((v, cIdx) => {
+        const cell = row.getCell(cIdx + 1);
+        cell.value = v;
+        cell.font = { name: FONT_NAME, size: 10.5, color: { argb: 'FF0F172A' } };
+        cell.border = thinBorder;
+        if (idx % 2 === 1) cell.fill = zebraFill;
+        if (cIdx === 0 || cIdx >= 4) {
+          cell.alignment = { horizontal: 'center', vertical: 'middle', wrapText: true };
+        } else {
+          cell.alignment = { horizontal: 'left', vertical: 'middle', wrapText: true };
+        }
+        if (cIdx === 5 || cIdx === 6 || cIdx === 7 || cIdx === 8) {
+          cell.numFmt = '#,##0;-#,##0;""';
+        }
+      });
+      const statusCell = row.getCell(10);
+      if (r.status === 'blocked') {
+        statusCell.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFFEE2E2' } };
+        statusCell.font = { name: FONT_NAME, size: 10.5, bold: true, color: { argb: 'FF991B1B' } };
+      } else if (passed && r.percent >= 86) {
+        statusCell.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFDCFCE7' } };
+        statusCell.font = { name: FONT_NAME, size: 10.5, bold: true, color: { argb: 'FF166534' } };
+      } else if (!passed) {
+        statusCell.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFFEF3C7' } };
+        statusCell.font = { name: FONT_NAME, size: 10.5, color: { argb: 'FF92400E' } };
+      }
+      fitRowHeight(ws1, rowIdx, vals, w1);
+    });
+
+    // 2. MAKTABLAR REYTINGI (maktab raqami bo'yicha tartiblangan)
+    const ws2 = wb.addWorksheet("Maktablar_Reytingi");
+    const h2 = ["№", "Ta'lim muassasasi", "Reja", "Topshirdi", "Qoldi", "Qamrov (%)", "O'rtacha ball", "O'rtacha foiz (%)", "A'lo (86%+)", "Bloklangan"];
+    const w2 = [6, 30, 10, 12, 10, 13, 14, 16, 13, 13];
+    setupSheetChrome(
+      ws2,
+      `MAKTABLAR KESIMIDA KRS MONITORINGI`,
+      `Holat: ${timeLabel} | Filtr: ${filterSummary}`,
+      h2, w2, true
+    );
+    const schoolMap = new Map();
+    personRows.forEach(r => {
+      if (!schoolMap.has(r.school)) {
+        schoolMap.set(r.school, { school: r.school, reja: 0, passed: 0, blocked: 0, sumScore: 0, sumPct: 0, alo: 0 });
+      }
+      const g = schoolMap.get(r.school);
+      g.reja++;
+      if (r.status === 'passed') {
+        g.passed++;
+        g.sumScore += r.score;
+        g.sumPct += r.percent;
+        if (r.percent >= 86) g.alo++;
+      } else if (r.status === 'blocked') {
+        g.blocked++;
+      }
+    });
+    const schoolList = Array.from(schoolMap.values()).sort((a, b) => compareSchoolsNatural(a.school, b.school));
+    let totReja = 0, totPassed = 0, totAlo = 0, totBlk = 0, totScore = 0, totPct = 0;
+    schoolList.forEach((g, idx) => {
+      const rowIdx = 5 + idx;
+      const qoldi = g.reja - g.passed;
+      const qamrov = g.reja ? Number(((g.passed / g.reja) * 100).toFixed(1)) : null;
+      const avgBall = g.passed ? Number((g.sumScore / g.passed).toFixed(1)) : null;
+      const avgPct = g.passed ? Number((g.sumPct / g.passed).toFixed(1)) : null;
+      totReja += g.reja; totPassed += g.passed; totAlo += g.alo; totBlk += g.blocked; totScore += g.sumScore; totPct += g.sumPct;
+
+      const vals = [
+        idx + 1,
+        g.school,
+        g.reja || null,
+        g.passed || null,
+        qoldi || null,
+        qamrov || null,
+        avgBall,
+        avgPct,
+        g.alo || null,
+        g.blocked || null
+      ];
+      const row = ws2.getRow(rowIdx);
+      vals.forEach((v, cIdx) => {
+        const cell = row.getCell(cIdx + 1);
+        cell.value = v;
+        cell.font = { name: FONT_NAME, size: 10.5, color: { argb: 'FF0F172A' } };
+        cell.border = thinBorder;
+        if (idx % 2 === 1) cell.fill = zebraFill;
+        cell.alignment = { horizontal: cIdx === 1 ? 'left' : 'center', vertical: 'middle', wrapText: true };
+        if ([2, 3, 4, 8, 9].includes(cIdx)) cell.numFmt = '#,##0;-#,##0;""';
+        if ([5, 6, 7].includes(cIdx)) cell.numFmt = '0.0;-0.0;""';
+      });
+      fitRowHeight(ws2, rowIdx, vals, w2);
+    });
+    // Jami qatori
+    const totRow2Idx = 5 + schoolList.length;
+    const totVals2 = [
+      '',
+      'JAMI (TUMAN BO\'YICHA)',
+      totReja || null,
+      totPassed || null,
+      (totReja - totPassed) || null,
+      totReja ? Number(((totPassed / totReja) * 100).toFixed(1)) : null,
+      totPassed ? Number((totScore / totPassed).toFixed(1)) : null,
+      totPassed ? Number((totPct / totPassed).toFixed(1)) : null,
+      totAlo || null,
+      totBlk || null
+    ];
+    const totRow2 = ws2.getRow(totRow2Idx);
+    totRow2.height = 22;
+    totVals2.forEach((v, cIdx) => {
+      const cell = totRow2.getCell(cIdx + 1);
+      cell.value = v;
+      cell.font = { name: FONT_NAME, size: 11, bold: true, color: { argb: 'FF0F172A' } };
+      cell.fill = totalFill;
+      cell.border = thinBorder;
+      cell.alignment = { horizontal: cIdx === 1 ? 'left' : 'center', vertical: 'middle' };
+    });
+
+    // 3. FANLAR KESIMIDA
+    const ws3 = wb.addWorksheet("Fanlar_Kesimida");
+    const h3 = ["№", "KRS fani", "Reja", "Topshirdi", "Qoldi", "Qamrov (%)", "O'rtacha ball", "O'rtacha foiz (%)", "A'lo (86%+)"];
+    const w3 = [6, 30, 10, 12, 10, 13, 14, 16, 13];
+    setupSheetChrome(
+      ws3,
+      `FANLAR KESIMIDA KRS MONITORINGI`,
+      `Holat: ${timeLabel} | Filtr: ${filterSummary}`,
+      h3, w3, true
+    );
+    const subMap = new Map();
+    pairRows.forEach(r => {
+      const lbl = monSubjectLabel(r.subject);
+      if (!subMap.has(lbl)) subMap.set(lbl, { sub: lbl, reja: 0, passed: 0, sumScore: 0, sumPct: 0, alo: 0 });
+      const g = subMap.get(lbl);
+      g.reja++;
+      if (r.status === 'passed') {
+        g.passed++;
+        g.sumScore += r.score;
+        g.sumPct += r.percent;
+        if (r.percent >= 86) g.alo++;
+      }
+    });
+    const subList = Array.from(subMap.values()).sort((a, b) => b.passed - a.passed || a.sub.localeCompare(b.sub, 'uz'));
+    subList.forEach((g, idx) => {
+      const rowIdx = 5 + idx;
+      const qoldi = g.reja - g.passed;
+      const vals = [
+        idx + 1,
+        g.sub,
+        g.reja || null,
+        g.passed || null,
+        qoldi || null,
+        g.reja ? Number(((g.passed / g.reja) * 100).toFixed(1)) : null,
+        g.passed ? Number((g.sumScore / g.passed).toFixed(1)) : null,
+        g.passed ? Number((g.sumPct / g.passed).toFixed(1)) : null,
+        g.alo || null
+      ];
+      const row = ws3.getRow(rowIdx);
+      vals.forEach((v, cIdx) => {
+        const cell = row.getCell(cIdx + 1);
+        cell.value = v;
+        cell.font = { name: FONT_NAME, size: 10.5, color: { argb: 'FF0F172A' } };
+        cell.border = thinBorder;
+        if (idx % 2 === 1) cell.fill = zebraFill;
+        cell.alignment = { horizontal: cIdx === 1 ? 'left' : 'center', vertical: 'middle', wrapText: true };
+        if ([2, 3, 4, 8].includes(cIdx)) cell.numFmt = '#,##0;-#,##0;""';
+        if ([5, 6, 7].includes(cIdx)) cell.numFmt = '0.0;-0.0;""';
+      });
+      fitRowHeight(ws3, rowIdx, vals, w3);
+    });
+
+    // 4. MASHG'ULOTLAR KESIMIDA UMUMIY TAHLIL (4-12-mashg'ulotlar dinamikasi)
+    const ws4 = wb.addWorksheet("Mashgulotlar_Tahlili");
+    const h4 = ["Mashg'ulot", "Jami reja", "Topshirdi", "Qoldi", "Qamrov (%)", "O'rtacha ball", "O'rtacha foiz (%)", "A'lo (86%+)"];
+    const w4 = [22, 13, 13, 12, 14, 15, 17, 14];
+    setupSheetChrome(
+      ws4,
+      `KRS MASHG'ULOTLARI KESIMIDA UMUMIY TAHLIL (4–12-MASHG'ULOTLAR)`,
+      `Holat: ${timeLabel} | Barcha tuman maktablari bo'yicha dinamika`,
+      h4, w4, true
+    );
+    const totalDistrictTeachers = monTeachers.length;
+    for (let sNum = 4; sNum <= 12; sNum++) {
+      const rowIdx = 5 + (sNum - 4);
+      let sPassed = 0, sSumScore = 0, sSumPct = 0, sAlo = 0;
+      monTeachers.forEach(t => {
+        const sr = monMakeRow(t, null, sNum);
+        if (sr.status === 'passed') {
+          sPassed++;
+          sSumScore += sr.score;
+          sSumPct += sr.percent;
+          if (sr.percent >= 86) sAlo++;
+        }
+      });
+      const qoldi = totalDistrictTeachers - sPassed;
+      const vals = [
+        `${sNum}-mashg'ulot`,
+        totalDistrictTeachers || null,
+        sPassed || null,
+        qoldi || null,
+        totalDistrictTeachers && sPassed ? Number(((sPassed / totalDistrictTeachers) * 100).toFixed(1)) : null,
+        sPassed ? Number((sSumScore / sPassed).toFixed(1)) : null,
+        sPassed ? Number((sSumPct / sPassed).toFixed(1)) : null,
+        sAlo || null
+      ];
+      const row = ws4.getRow(rowIdx);
+      vals.forEach((v, cIdx) => {
+        const cell = row.getCell(cIdx + 1);
+        cell.value = v;
+        cell.font = { name: FONT_NAME, size: 10.5, bold: cIdx === 0, color: { argb: 'FF0F172A' } };
+        cell.border = thinBorder;
+        if ((sNum - 4) % 2 === 1) cell.fill = zebraFill;
+        cell.alignment = { horizontal: cIdx === 0 ? 'left' : 'center', vertical: 'middle' };
+        if ([1, 2, 3, 7].includes(cIdx)) cell.numFmt = '#,##0;-#,##0;""';
+        if ([4, 5, 6].includes(cIdx)) cell.numFmt = '0.0;-0.0;""';
+      });
+      row.height = 20;
+    }
+
+    const buf = await wb.xlsx.writeBuffer();
+    const blob = new Blob([buf], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    const sessTag = isFullOverall ? '_Umumiy_Tahlil' : (sessionNum ? `_${sessionNum}-mashgulot` : '');
+    const stTag = (!isFullOverall && statusVal !== 'ALL') ? `_${statusVal}` : '';
+    a.href = url;
+    a.download = `KRS_Monitoring${sessTag}${stTag}_${dateTag}.xlsx`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 5000);
+
+    showToast("Sifatli Excel (.xlsx) hisoboti yuklab olindi!", "✅");
+  } catch (err) {
+    console.error("Excel eksport xatosi:", err);
+    showToast("Excel yaratishda xatolik, CSV ga o'tildi", "⚠️");
+    exportTeachersListCSV();
+  }
+}
+window.exportMonitoringExcel = exportMonitoringExcel;
 
 // ==========================================
 // KRS DAVOMAT & A4 REPORT GENERATION

@@ -619,6 +619,9 @@
             <button type="button" class="btn btn-sm btn-outline-mon" id="monRefreshBtn" onclick="refreshMonitoringData()">
               🔄 Yangilash
             </button>
+            <button type="button" class="btn btn-sm btn-secondary" id="monExportXlsxAllBtn" onclick="exportMonitoringExcel(true)">
+              📊 Umumiy Excel (XLSX)
+            </button>
             <button type="button" class="btn btn-sm btn-primary-mon" id="monExportJpgBtn" onclick="downloadMonitoringA4Jpg()">
               🖼️ A4 formatda rasm (JPG)
             </button>
@@ -820,8 +823,8 @@
             <div style="font-size: 0.9rem; color: var(--text-main);">
               Tanlangan: <b id="teachersFilteredCount">0</b> nafar pedagog
             </div>
-            <button type="button" class="btn btn-sm btn-secondary" onclick="exportTeachersListCSV()">
-              📥 Ro'yxatni yuklash (CSV)
+            <button type="button" class="btn btn-sm btn-secondary" onclick="exportMonitoringExcel(false)">
+              📥 Excelga yuklash (XLSX)
             </button>
           </div>
           <div class="table-responsive">
@@ -1397,11 +1400,12 @@
   </footer>
 
   <script src="assets/html2canvas.min.js"></script>
+  <script src="assets/exceljs.min.js"></script>
   <script src="krs_data.js?v=20261124_1530"></script>
   <script src="school_coords.js?v=20261124_1530"></script>
   <script src="teachers_db.js?v=1795527509"></script>
   <script src="questions_db.js?v=20261202_final23"></script>
-  <script src="app.js?v=20261202_final23"></script>
+  <script src="app.js?v=20261207_xlsx"></script>
   <script src="qulaylik.js?v=20261128_1335"></script>
 <script data-goatcounter="https://umamatov.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 
