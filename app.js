@@ -3170,9 +3170,24 @@ function refreshMonitoringData() {
 }
 
 // Pedagog (subKey = null) yoki pedagog × fan (subKey = fan kaliti) uchun bitta qator
-function monMakeRow(t, subKey) {
+function monMakeRow(t, subKey, sessionNum = null) {
   let rec = null, blk = null, subject = t.primary;
-  if (subKey) {
+  if (sessionNum) {
+    const sessRecs = (t.allRecs || []).filter(r =>
+      r.session === sessionNum && (!subKey || monKey(r.sub) === subKey)
+    );
+    sessRecs.forEach(r => { if (!rec || r.seq > rec.seq) rec = r; });
+    if (subKey) {
+      blk = t.blocked.get(subKey) || t.blocked.get('*') || null;
+      subject = t.subjects.find(s => monKey(s) === subKey) || t.primary;
+    } else if (rec) {
+      blk = t.blocked.get(monKey(rec.sub)) || t.blocked.get('*') || null;
+      subject = rec.sub;
+    } else if (t.blocked.size) {
+      blk = t.blocked.values().next().value;
+      subject = (blk && monCanonSubject(blk.subject)) || t.primary;
+    }
+  } else if (subKey) {
     rec = t.records.get(subKey) || null;
     blk = t.blocked.get(subKey) || t.blocked.get('*') || null;
     subject = t.subjects.find(s => monKey(s) === subKey) || t.primary;
@@ -3212,6 +3227,8 @@ function monStatusOk(row, st) {
 }
 
 function applyMonitoringFilters() {
+  const sessionVal = document.getElementById('monSessionFilter')?.value || 'ALL';
+  const sessionNum = sessionVal === 'ALL' ? null : (parseInt(sessionVal, 10) || null);
   const school = document.getElementById('monSchoolFilter')?.value || 'ALL';
   const subject = document.getElementById('monSubjectFilter')?.value || 'ALL';
   const status = document.getElementById('monStatusFilter')?.value || 'ALL';
@@ -3225,13 +3242,13 @@ function applyMonitoringFilters() {
     if (search && !monKey(t.name).includes(search) && !monKey(t.school).includes(search)) return;
     if (subKey) {
       if (!t.subjectKeys.has(subKey)) return;
-      const r = monMakeRow(t, subKey);
+      const r = monMakeRow(t, subKey, sessionNum);
       if (monStatusOk(r, status)) { personRows.push(r); pairRows.push(r); }
     } else {
-      const r = monMakeRow(t, null);
+      const r = monMakeRow(t, null, sessionNum);
       if (monStatusOk(r, status)) personRows.push(r);
       t.subjects.forEach(s => {
-        const pr = monMakeRow(t, monKey(s));
+        const pr = monMakeRow(t, monKey(s), sessionNum);
         if (monStatusOk(pr, status)) pairRows.push(pr);
       });
     }
@@ -3497,7 +3514,7 @@ function monSearchDebounced() {
 }
 
 function resetMonitoringFilters() {
-  const ids = ['monSchoolFilter', 'monSubjectFilter', 'monStatusFilter'];
+  const ids = ['monSessionFilter', 'monSchoolFilter', 'monSubjectFilter', 'monStatusFilter'];
   ids.forEach(id => { const el = document.getElementById(id); if (el) el.value = 'ALL'; });
   const s = document.getElementById('monSearchInput');
   if (s) s.value = '';
@@ -3533,7 +3550,9 @@ function exportTeachersListCSV() {
       r.status === 'blocked' ? r.switches + ' ta' : (passed ? r.switches + ' ta' : '-'), r.grade].map(q).join(',') + '\n';
   });
   const dateStr = new Date().toISOString().substring(0, 10);
-  downloadCSVFile(`KRS_Pedagoglar_Monitoring_Royxati_${dateStr}.csv`, csv);
+  const sessVal = document.getElementById('monSessionFilter')?.value || 'ALL';
+  const sessTag = sessVal !== 'ALL' ? `_${sessVal}-mashgulot` : '';
+  downloadCSVFile(`KRS_Pedagoglar_Monitoring_Royxati${sessTag}_${dateStr}.csv`, csv);
   showToast("Pedagoglar ro'yxati CSV formatida yuklab olindi", "📥");
 }
 

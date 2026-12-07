@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261130_1120">
+  <link rel="stylesheet" href="style.css?v=20261207_mon_s">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
   
 
@@ -698,6 +698,21 @@
           </div>
         </div>
         <div class="mon-filter-grid">
+          <div class="filter-col">
+            <label class="filter-label" for="monSessionFilter">📅 Mashg'ulot:</label>
+            <select id="monSessionFilter" class="form-select" onchange="applyMonitoringFilters()">
+              <option value="ALL" selected>🌐 Barcha mashg'ulotlar</option>
+              <option value="4">✅ 4-mashg'ulot (23–28-noyabr)</option>
+              <option value="5">🔥 5-mashg'ulot (07–15-dekabr)</option>
+              <option value="6">📅 6-mashg'ulot (21–29-dekabr)</option>
+              <option value="7">📅 7-mashg'ulot (04–16-yanvar)</option>
+              <option value="8">📅 8-mashg'ulot (18–30-yanvar)</option>
+              <option value="9">📅 9-mashg'ulot (01–13-fevral)</option>
+              <option value="10">📅 10-mashg'ulot (15–27-fevral)</option>
+              <option value="11">📅 11-mashg'ulot (01–20-mart)</option>
+              <option value="12">📅 12-mashg'ulot (17-mart–06-aprel)</option>
+            </select>
+          </div>
           <div class="filter-col">
             <label class="filter-label" for="monSchoolFilter">🏫 Maktab:</label>
             <select id="monSchoolFilter" class="form-select" onchange="applyMonitoringFilters()">
