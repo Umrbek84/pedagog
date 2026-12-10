@@ -361,14 +361,8 @@ document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('resumeCancelBtn')?.addEventListener('click', discardSavedSession);
   document.getElementById('resumeConfirmBtn')?.addEventListener('click', resumeSavedSession);
 
-  document.getElementById('prevQBtn')?.addEventListener('click', () => navigateQuestion(-1));
-  document.getElementById('nextQBtn')?.addEventListener('click', () => navigateQuestion(1));
-  document.getElementById('finishEarlyBtn')?.addEventListener('click', openFinishModal);
-  document.getElementById('modalCancelBtn')?.addEventListener('click', closeFinishModal);
-  document.getElementById('modalConfirmBtn')?.addEventListener('click', () => {
-    closeFinishModal();
-    finishExam();
-  });
+  // Oldingi/Keyingi tugmalari index.html dagi onclick orqali ishlaydi (ikkinchi marta bog'lanmaydi — aks holda savol sakrab o'tib ketadi)
+  // finishEarlyBtn, modalCancelBtn, modalConfirmBtn ham index.html dagi onclick orqali ishlaydi (ikki marta bog'lanmaydi)
   document.getElementById('restartBtn')?.addEventListener('click', handleRestart);
 
   // Orqa fonda ma'lumotlarni yuklash:
