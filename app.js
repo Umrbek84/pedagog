@@ -2990,6 +2990,30 @@ function monMakeResult(raw) {
   };
 }
 
+// Blok sanasiga ko'ra mashg'ulot raqami: shu fan guruhi jadvalidagi sanasi blok sanasidan oshmagan eng oxirgi mashg'ulot
+function monSessionByDate(subject, rawDate) {
+  if (!rawDate || typeof KRS_SCHEDULE === 'undefined') return 0;
+  const d = extractDateTime(rawDate).date;               // YYYY-MM-DD (Toshkent vaqti)
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) return 0;
+  const sk = monKey(monCanonSubject(subject));
+  const item = KRS_SCHEDULE.find(x => (x.targetSubjects || []).some(s => monKey(s) === sk));
+  if (!item || !Array.isArray(item.dates)) return 0;
+  let num = 0;
+  item.dates.forEach(x => { if (x.date <= d && x.num > num) num = x.num; });
+  return num;
+}
+
+// Pedagogning shu fan (subKey) va mashg'ulot (sessionNum) bo'yicha blokini qaytaradi
+function monGetBlocked(t, subKey, sessionNum) {
+  let best = null;
+  t.blocked.forEach(b => {
+    if (subKey && b.subKey !== subKey && b.subKey !== '*') return;
+    if (sessionNum && b.session !== sessionNum) return;
+    if (!best || (b.date || '') > (best.date || '')) best = b;
+  });
+  return best;
+}
+
 async function monLoadSources() {
   const get = async (u) => {
     try {
@@ -3027,7 +3051,9 @@ async function monLoadSources() {
 
   const blockedMap = new Map();
   let blockedLoaded = false;
-  const bKey = (name, subject) => monKey(name) + '|' + monKey(monCanonSubject(subject));
+  // Blok qaysi mashg'ulotga tegishli ekani blok sanasi bo'yicha aniqlanadi (o'sha fan guruhining jadvali bo'yicha)
+  const bSession = (subject, rawDate) => monSessionByDate(subject, rawDate);
+  const bKey = (name, subject, session) => monKey(name) + '|' + monKey(monCanonSubject(subject)) + '|' + (session || 0);
   if (jb) {
     try {
       const arr = await jb.json();
@@ -3035,7 +3061,8 @@ async function monLoadSources() {
       arr.forEach(b => {
         if (!b || !b.name) return;
         const subject = b.subject || b.reason || '';
-        blockedMap.set(bKey(b.name, subject), { name: b.name, school: b.school || '', subject, switches: 4 });
+        const session = b.session ? (parseInt(b.session, 10) || 0) : bSession(subject, b.date || b.blockedAt);
+        blockedMap.set(bKey(b.name, subject, session), { name: b.name, school: b.school || '', subject, switches: 4, session, date: b.date || '' });
       });
     } catch (e) { console.warn('blocked_db.json:', e); }
   }
@@ -3047,13 +3074,14 @@ async function monLoadSources() {
         const r = rows[i];
         if (!r[1]) continue;
         const subject = r[3] || '';
+        const session = bSession(subject, r[0]);
         if ((r[6] || '').trim().toLowerCase() === 'ochiq') {
-          // Administrator ruxsat bergan — blokdan chiqariladi
-          if (subject) blockedMap.delete(bKey(r[1], subject));
-          else Array.from(blockedMap.keys()).forEach(k => { if (k.startsWith(monKey(r[1]) + '|')) blockedMap.delete(k); });
+          // Administrator ruxsat bergan — faqat shu mashg'ulotdagi blok olib tashlanadi
+          if (subject) blockedMap.delete(bKey(r[1], subject, session));
+          else Array.from(blockedMap.keys()).forEach(k => { if (k.startsWith(monKey(r[1]) + '|') && k.endsWith('|' + session)) blockedMap.delete(k); });
           continue;
         }
-        blockedMap.set(bKey(r[1], subject), { name: r[1], school: r[2] || '', subject, switches: parseInt(r[4], 10) || 4 });
+        blockedMap.set(bKey(r[1], subject, session), { name: r[1], school: r[2] || '', subject, switches: parseInt(r[4], 10) || 4, session, date: r[0] || '' });
       }
     } catch (e) { console.warn('Bloklanganlar jadvali:', e); }
   }
@@ -3123,9 +3151,9 @@ async function monDoLoad() {
       if (sub) {
         const k = monKey(sub);
         if (!t.subjectKeys.has(k)) { t.subjectKeys.add(k); t.subjects.push(sub); }
-        t.blocked.set(k, b);
+        t.blocked.set(k + '|' + (b.session || 0), { ...b, subKey: k });
       } else {
-        t.blocked.set('*', b);
+        t.blocked.set('*|' + (b.session || 0), { ...b, subKey: '*' });
       }
     });
 
@@ -3178,27 +3206,27 @@ function monMakeRow(t, subKey, sessionNum = null) {
     );
     sessRecs.forEach(r => { if (!rec || r.seq > rec.seq) rec = r; });
     if (subKey) {
-      blk = t.blocked.get(subKey) || t.blocked.get('*') || null;
+      blk = monGetBlocked(t, subKey, sessionNum);
       subject = t.subjects.find(s => monKey(s) === subKey) || t.primary;
     } else if (rec) {
-      blk = t.blocked.get(monKey(rec.sub)) || t.blocked.get('*') || null;
+      blk = monGetBlocked(t, monKey(rec.sub), sessionNum);
       subject = rec.sub;
-    } else if (t.blocked.size) {
-      blk = t.blocked.values().next().value;
-      subject = (blk && monCanonSubject(blk.subject)) || t.primary;
+    } else {
+      blk = monGetBlocked(t, null, sessionNum);
+      if (blk) subject = (blk && monCanonSubject(blk.subject)) || t.primary;
     }
   } else if (subKey) {
     rec = t.records.get(subKey) || null;
-    blk = t.blocked.get(subKey) || t.blocked.get('*') || null;
+    blk = monGetBlocked(t, subKey, null);
     subject = t.subjects.find(s => monKey(s) === subKey) || t.primary;
   } else {
     t.records.forEach(r => { if (!rec || r.seq > rec.seq) rec = r; });
     if (rec) {
-      blk = t.blocked.get(monKey(rec.sub)) || t.blocked.get('*') || null;
+      blk = monGetBlocked(t, monKey(rec.sub), null);
       subject = rec.sub;
-    } else if (t.blocked.size) {
-      blk = t.blocked.values().next().value;
-      subject = (blk && monCanonSubject(blk.subject)) || t.primary;
+    } else {
+      blk = monGetBlocked(t, null, null);
+      if (blk) subject = (blk && monCanonSubject(blk.subject)) || t.primary;
     }
   }
   const status = blk ? 'blocked' : (rec ? 'passed' : 'missing');
@@ -4073,7 +4101,7 @@ function renderDavomatReport() {
     const k = monKey(r.sub);
     if (allowedKeys && !allowedKeys.includes(k)) return false;
     if (r.session !== sessionVal) return false;
-    return !(t.blocked.get(k) || t.blocked.get('*'));
+    return !monGetBlocked(t, k, sessionVal);
   });
   const bySchool = new Map();
   (monTeachers || []).forEach(t => {
