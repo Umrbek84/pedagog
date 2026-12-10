@@ -2242,7 +2242,8 @@ function finishExam(forceSave = false) {
     coords: state.teacherInfo.coords || "Desktop PC",
     switches: state.tabSwitchCount,
     status: 'Muvaffaqiyatli topshirdi',
-    timestamp: getTashkentDateTimeString()
+    timestamp: getTashkentDateTimeString(),
+    answers: buildAnswersString()
   });
 
   showResultViewUI(correctCount, total, wrongCount, percent, timeFormatted, sessionNum);
@@ -2289,6 +2290,16 @@ function showResultViewUI(correctCount, total, wrongCount, percent, timeFormatte
   switchView('result');
 }
 
+// Har bir savolga berilgan javob: "savol_id:harf,savol_id:harf,..." ("-" = belgilanmagan). Monitoringdagi batafsil tahlil uchun.
+function buildAnswersString() {
+  try {
+    return (state.activeQuestions || []).map((q, i) => {
+      const a = state.userAnswers && state.userAnswers[i];
+      return (q && q.id ? q.id : '') + ':' + (a ? String(a).toUpperCase() : '-');
+    }).join(',');
+  } catch (e) { return ''; }
+}
+
 function saveResultRecord(record) {
   try {
     const raw = localStorage.getItem(RESULTS_STORAGE_KEY);
@@ -2325,7 +2336,8 @@ function saveResultRecord(record) {
       distanceMeters: record.distanceMeters !== undefined ? record.distanceMeters : 0,
       coords: record.coords || '',
       switches: record.switches || 0,
-      status: record.status || 'Muvaffaqiyatli topshirdi'
+      status: record.status || 'Muvaffaqiyatli topshirdi',
+      answers: record.answers || ''
     });
   } catch (err) {
     console.warn("Natijani saqlashda xato:", err);
@@ -2986,6 +2998,7 @@ function monMakeResult(raw) {
     score, total, percent,
     switches: parseInt(raw.switches, 10) || 0,
     status: raw.status || 'Muvaffaqiyatli topshirdi',
+    answers: (raw.answers || '').toString().trim(),
     isBlocked: false
   };
 }
@@ -3043,7 +3056,8 @@ async function monLoadSources() {
         if (!r[1]) continue;
         results.push(monMakeResult({
           date: r[0], name: r[1], school: r[2], subject: r[3], session: r[4],
-          score: r[5], total: r[6], percent: r[7], switches: r[8], status: r[9]
+          score: r[5], total: r[6], percent: r[7], switches: r[8], status: r[9],
+          answers: r[14]           // O ustun: savollar bo'yicha javoblar (bo'lmasa bo'sh)
         }));
       }
     } catch (e) { console.warn('Natijalar jadvali:', e); }
@@ -3494,6 +3508,7 @@ function monGradeBadge(r) {
   return `<span class="status-badge status-blocked">⚠️ Qoniqarsiz</span>`;
 }
 
+let monShownRows = [];
 function renderTeachersMonitoringTable(rows) {
   const tbody = document.getElementById('teachersMonitoringTableBody');
   if (!tbody) return;
@@ -3506,15 +3521,16 @@ function renderTeachersMonitoringTable(rows) {
   const sorted = rows.slice().sort((a, b) =>
     compareSchoolsNatural(a.school, b.school) || a.name.localeCompare(b.name, 'uz'));
   const shown = sorted.slice(0, monTeachersLimit);
+  monShownRows = shown;
 
   let html = shown.map((r, idx) => {
     const passed = r.status === 'passed';
     const sw = r.status === 'blocked'
       ? `<b style="color:#ef4444;">${r.switches} ta</b>`
       : (passed ? (r.switches === 0 ? `<span style="color:#059669; font-weight:700;">0</span>` : `<span style="color:#d97706; font-weight:700;">${r.switches} ta</span>`) : '-');
-    return `<tr${r.status === 'blocked' ? ' style="background:#fef2f2;"' : ''}>
+    return `<tr class="mon-row-click" onclick="monOpenTeacherDetail(${idx})" title="Batafsil natijalarni ko'rish" style="cursor:pointer;${r.status === 'blocked' ? ' background:#fef2f2;' : ''}">
       <td style="text-align:center; color:#64748b; font-size:0.82rem;">${idx + 1}</td>
-      <td><b>${monEsc(r.name)}</b></td>
+      <td><b style="color:#1d4ed8;">${monEsc(r.name)}</b></td>
       <td>${monEsc(r.school)}</td>
       <td>${monEsc(monSubjectLabel(r.subject))}</td>
       <td style="text-align:center;">${passed ? `<b style="color:#059669;">${r.score} / ${r.total}</b>` : '-'}</td>
@@ -3532,6 +3548,189 @@ function renderTeachersMonitoringTable(rows) {
   }
   tbody.innerHTML = html;
 }
+
+// ==========================================================
+// PEDAGOG BATAFSIL NATIJASI (monitoring jadvalida F.I.Sh. ustiga bosilganda)
+//  * Tanlangan yo'nalish (fan) bo'yicha barcha mashg'ulotlardagi urinishlar
+//  * Har bir savolga berilgan javob: to'g'ri / noto'g'ri, mavzular bo'yicha svod-tahlil
+//  * Javoblar yozilishi boshlanishidan oldingi natijalarda faqat ball ko'rsatiladi
+// ==========================================================
+let monQMap = null;
+function monQuestionById(id) {
+  if (!monQMap) {
+    monQMap = new Map();
+    (window.QUESTIONS_DB || []).forEach(q => { if (q && q.id) monQMap.set(q.id, q); });
+  }
+  return monQMap.get(id) || null;
+}
+
+function monParseAnswers(str) {
+  const out = [];
+  (str || '').split(',').forEach(part => {
+    const i = part.lastIndexOf(':');
+    if (i <= 0) return;
+    const id = part.slice(0, i).trim(), letter = part.slice(i + 1).trim().toUpperCase();
+    const q = monQuestionById(id);
+    if (!q) return;
+    const user = /^[A-D]$/.test(letter) ? letter : '';
+    out.push({ q, user, ok: user && user === String(q.answer).toUpperCase() });
+  });
+  return out;
+}
+
+let monDetailState = null;
+
+function monOpenTeacherDetail(idx) {
+  const row = (monShownRows || [])[idx];
+  if (!row || !row.t) return;
+  const t = row.t;
+  const subKey = monKey(row.subject);
+  const recs = (t.allRecs || []).filter(r => monKey(r.sub) === subKey);
+  // Har bir mashg'ulot uchun eng oxirgi urinish (javoblari bor yozuv afzal)
+  const bySession = new Map();
+  recs.forEach(r => {
+    const cur = bySession.get(r.session);
+    if (!cur || (r.answers && !cur.answers) || ((!!r.answers === !!cur.answers) && r.seq > cur.seq)) bySession.set(r.session, r);
+  });
+  const attempts = Array.from(bySession.values()).sort((a, b) => a.session - b.session);
+  const sessVal = parseInt(document.getElementById('monSessionFilter')?.value || '', 10) || null;
+  const blockedList = [];
+  t.blocked.forEach(b => { if (b.subKey === subKey || b.subKey === '*') blockedList.push(b); });
+  monDetailState = { row, attempts, blockedList, selected: (sessVal && bySession.has(sessVal)) ? sessVal : (attempts.length ? attempts[attempts.length - 1].session : null), onlyWrong: false };
+  monRenderTeacherDetail();
+}
+
+function monCloseTeacherDetail() {
+  const el = document.getElementById('monDetailOverlay');
+  if (el) el.remove();
+  document.removeEventListener('keydown', monDetailKey);
+  monDetailState = null;
+}
+function monDetailKey(e) { if (e.key === 'Escape') monCloseTeacherDetail(); }
+
+function monDetailPick(sess) { if (monDetailState) { monDetailState.selected = sess; monRenderTeacherDetail(true); } }
+function monDetailToggleWrong(v) { if (monDetailState) { monDetailState.onlyWrong = !!v; monRenderTeacherDetail(true); } }
+
+function monRenderTeacherDetail(keepScroll) {
+  const S = monDetailState;
+  if (!S) return;
+  const { row, attempts, blockedList } = S;
+  let ov = document.getElementById('monDetailOverlay');
+  const prevScroll = ov ? (ov.querySelector('.mon-detail-box')?.scrollTop || 0) : 0;
+  if (!ov) {
+    ov = document.createElement('div');
+    ov.id = 'monDetailOverlay';
+    ov.style.cssText = 'position:fixed; inset:0; background:rgba(15,23,42,0.55); z-index:100000; display:flex; align-items:flex-start; justify-content:center; padding:2vh 1rem; overflow:hidden;';
+    ov.addEventListener('click', e => { if (e.target === ov) monCloseTeacherDetail(); });
+    document.body.appendChild(ov);
+    document.addEventListener('keydown', monDetailKey);
+  }
+
+  const gradeColor = p => p >= 86 ? '#059669' : p >= 71 ? '#2563eb' : p >= 56 ? '#d97706' : '#dc2626';
+  const th = 'padding:6px 8px; border:1px solid #cbd5e1; background:#eff6ff; text-align:center; font-size:0.82rem;';
+  const td = 'padding:6px 8px; border:1px solid #e2e8f0; font-size:0.85rem;';
+
+  // --- urinishlar jadvali ---
+  let attemptsHtml;
+  if (!attempts.length) {
+    attemptsHtml = `<div style="padding:0.8rem; background:#f8fafc; border-radius:8px; color:#64748b;">Bu yo'nalish bo'yicha hali test topshirilmagan.</div>`;
+  } else {
+    attemptsHtml = `<table style="width:100%; border-collapse:collapse; margin-top:0.4rem;">
+      <tr><th style="${th}">Mashg'ulot</th><th style="${th}">Sana</th><th style="${th}">Ball</th><th style="${th}">Foiz</th><th style="${th}">Qoidabuzarlik</th><th style="${th}">Savollar tahlili</th></tr>` +
+      attempts.map(a => {
+        const sel = a.session === S.selected;
+        const has = !!a.answers;
+        return `<tr style="${sel ? 'background:#fefce8;' : ''}">
+          <td style="${td} text-align:center;"><b>${a.session}</b></td>
+          <td style="${td} text-align:center;">${monEsc((a.date || '').substring(0, 16))}</td>
+          <td style="${td} text-align:center;"><b>${a.score} / ${a.total}</b></td>
+          <td style="${td} text-align:center; color:${gradeColor(a.percent)}; font-weight:700;">${Math.round(a.percent)}%</td>
+          <td style="${td} text-align:center;">${a.switches || 0}</td>
+          <td style="${td} text-align:center;">${has ? `<button type="button" class="btn btn-sm btn-outline-mon" onclick="monDetailPick(${a.session})">${sel ? '✔ Ko\'rsatilmoqda' : 'Ko\'rish'}</button>` : '<span style="color:#94a3b8; font-size:0.78rem;">yozilmagan</span>'}</td>
+        </tr>`;
+      }).join('') + `</table>`;
+  }
+  const blockedHtml = blockedList.length
+    ? `<div style="margin-top:0.6rem; padding:0.6rem 0.8rem; background:#fef2f2; border-left:4px solid #ef4444; border-radius:6px; font-size:0.85rem; color:#991b1b;">
+        🚫 Qoidabuzarlik tufayli bloklangan: ${blockedList.map(b => `${b.session ? b.session + '-mashg\'ulot' : 'mashg\'ulot noma\'lum'}${b.date ? ' (' + monEsc(String(b.date).substring(0, 16)) + ')' : ''}`).join('; ')}</div>` : '';
+
+  // --- tanlangan urinish bo'yicha savollar tahlili ---
+  let analysisHtml = '';
+  const att = attempts.find(a => a.session === S.selected);
+  if (att && att.answers) {
+    const items = monParseAnswers(att.answers);
+    if (!items.length) {
+      analysisHtml = `<div style="margin-top:1rem; color:#64748b;">Savollar bazasida bu urinishning savollari topilmadi.</div>`;
+    } else {
+      const ok = items.filter(i => i.ok).length;
+      const blank = items.filter(i => !i.user).length;
+      const bad = items.length - ok - blank;
+      const topics = new Map();
+      items.forEach(i => {
+        const k = (i.q.topic || 'Mavzu ko\'rsatilmagan').toString();
+        if (!topics.has(k)) topics.set(k, { ok: 0, all: 0 });
+        const o = topics.get(k); o.all++; if (i.ok) o.ok++;
+      });
+      const topicRows = Array.from(topics.entries()).sort((a, b) => (a[1].ok / a[1].all) - (b[1].ok / b[1].all) || b[1].all - a[1].all);
+      const weak = topicRows.filter(([, v]) => v.ok < v.all);
+      const shownItems = S.onlyWrong ? items.filter(i => !i.ok) : items;
+      analysisHtml = `
+        <h3 style="margin:1.2rem 0 0.4rem; font-size:1.02rem;">📊 ${att.session}-mashg'ulot: savollar bo'yicha svod-tahlil</h3>
+        <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+          <div style="flex:1; min-width:110px; padding:0.6rem; background:#ecfdf5; border-radius:8px; text-align:center;"><div style="font-size:1.4rem; font-weight:800; color:#059669;">${ok}</div><div style="font-size:0.78rem;">To'g'ri</div></div>
+          <div style="flex:1; min-width:110px; padding:0.6rem; background:#fef2f2; border-radius:8px; text-align:center;"><div style="font-size:1.4rem; font-weight:800; color:#dc2626;">${bad}</div><div style="font-size:0.78rem;">Noto'g'ri</div></div>
+          <div style="flex:1; min-width:110px; padding:0.6rem; background:#f1f5f9; border-radius:8px; text-align:center;"><div style="font-size:1.4rem; font-weight:800; color:#475569;">${blank}</div><div style="font-size:0.78rem;">Javobsiz</div></div>
+          <div style="flex:1; min-width:110px; padding:0.6rem; background:#eff6ff; border-radius:8px; text-align:center;"><div style="font-size:1.4rem; font-weight:800; color:#2563eb;">${items.length}</div><div style="font-size:0.78rem;">Jami savol</div></div>
+        </div>
+        <div style="margin-top:0.8rem; font-size:0.9rem;"><b>Mavzular kesimida:</b></div>
+        <table style="width:100%; border-collapse:collapse; margin-top:0.3rem;">
+          <tr><th style="${th} text-align:left;">Mavzu</th><th style="${th}">To'g'ri</th><th style="${th}">Jami</th><th style="${th}">O'zlashtirish</th></tr>
+          ${topicRows.map(([k, v]) => { const p = Math.round(v.ok / v.all * 100); return `<tr><td style="${td}">${monEsc(k)}</td><td style="${td} text-align:center;">${v.ok}</td><td style="${td} text-align:center;">${v.all}</td><td style="${td} text-align:center; font-weight:700; color:${gradeColor(p)};">${p}%</td></tr>`; }).join('')}
+        </table>
+        <div style="margin-top:0.6rem; font-size:0.88rem; color:#334155;">${weak.length ? `Xato qilingan mavzular: <b>${weak.map(([k]) => monEsc(k)).join('; ')}</b>.` : `Barcha savollarga to'g'ri javob berilgan.`}</div>
+        <div style="margin:1rem 0 0.4rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem;">
+          <h3 style="margin:0; font-size:1.02rem;">📝 Savollar ro'yxati</h3>
+          <label style="font-size:0.88rem; cursor:pointer;"><input type="checkbox" ${S.onlyWrong ? 'checked' : ''} onchange="monDetailToggleWrong(this.checked)"> Faqat noto'g'ri / javobsiz savollar</label>
+        </div>
+        ${shownItems.map(i => {
+          const q = i.q;
+          const idx = items.indexOf(i) + 1;
+          const userTxt = i.user ? `${i.user}) ${formatCleanMath(q.options[i.user] || '')}` : 'Javob belgilanmagan';
+          const corrTxt = `${q.answer}) ${formatCleanMath(q.options[q.answer] || '')}`;
+          return `<div style="border:1px solid ${i.ok ? '#bbf7d0' : '#fecaca'}; background:${i.ok ? '#f0fdf4' : '#fef2f2'}; border-radius:8px; padding:0.6rem 0.8rem; margin-bottom:0.5rem;">
+            <div style="display:flex; justify-content:space-between; gap:0.5rem; font-size:0.8rem; color:#64748b;"><span><b>${idx}-savol</b> • ${monEsc(q.topic || '')}</span><b style="color:${i.ok ? '#059669' : '#dc2626'};">${i.ok ? "✓ To'g'ri" : (i.user ? "✗ Noto'g'ri" : '✗ Javobsiz')}</b></div>
+            <div style="margin-top:0.25rem; font-size:0.9rem;">${monEsc(formatCleanMath(q.question))}</div>
+            ${q.image ? `<img src="${monEsc(q.image)}" style="max-width:100%; max-height:170px; margin-top:0.35rem; border-radius:6px;" loading="lazy">` : ''}
+            <div style="margin-top:0.35rem; font-size:0.85rem;">Berilgan javob: <b style="color:${i.ok ? '#059669' : '#dc2626'};">${monEsc(userTxt)}</b></div>
+            ${i.ok ? '' : `<div style="font-size:0.85rem;">To'g'ri javob: <b style="color:#059669;">${monEsc(corrTxt)}</b></div>`}
+          </div>`;
+        }).join('') || `<div style="color:#059669; padding:0.6rem;">Xato javoblar yo'q.</div>`}`;
+    }
+  } else if (att) {
+    analysisHtml = `<div style="margin-top:1rem; padding:0.8rem; background:#f8fafc; border-radius:8px; color:#64748b; font-size:0.88rem;">
+      ${att.session}-mashg'ulot natijasi savollar bo'yicha yozilmagan: bu test javoblarni saqlash joriy etilishidan oldin topshirilgan, shuning uchun faqat umumiy ball (${att.score} / ${att.total}) mavjud.</div>`;
+  }
+
+  ov.innerHTML = `<div class="mon-detail-box" style="background:#fff; width:min(900px,100%); max-height:96vh; overflow-y:auto; border-radius:14px; padding:1.1rem 1.3rem 1.4rem; box-shadow:0 20px 50px rgba(0,0,0,0.3);">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:1rem;">
+      <div>
+        <div style="font-size:1.15rem; font-weight:800;">${monEsc(row.name)}</div>
+        <div style="color:#475569; font-size:0.9rem;">${monEsc(row.school)} • ${monEsc(monSubjectLabel(row.subject))}</div>
+      </div>
+      <button type="button" class="btn btn-sm btn-outline-mon" onclick="monCloseTeacherDetail()">✕ Yopish</button>
+    </div>
+    <h3 style="margin:1rem 0 0; font-size:1.02rem;">🗓 Mashg'ulotlar bo'yicha natijalar</h3>
+    ${attemptsHtml}
+    ${blockedHtml}
+    ${analysisHtml}
+  </div>`;
+  const box = ov.querySelector('.mon-detail-box');
+  if (box && keepScroll) box.scrollTop = prevScroll;
+}
+window.monOpenTeacherDetail = monOpenTeacherDetail;
+window.monCloseTeacherDetail = monCloseTeacherDetail;
+window.monDetailPick = monDetailPick;
+window.monDetailToggleWrong = monDetailToggleWrong;
 
 function monShowMoreTeachers() {
   monTeachersLimit += MON_TEACHERS_PAGE;
