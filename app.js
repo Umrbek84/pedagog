@@ -1295,6 +1295,7 @@ function saveActiveSession() {
     activeQuestions: state.activeQuestions,
     currentIndex: state.currentIndex,
     userAnswers: state.userAnswers,
+    qTimes: state.qTimes || {},
     timeLimitMinutes: state.timeLimitMinutes,
     startTimestamp: state.startTimestamp,
     endTimestamp: state.endTimestamp,
@@ -1360,6 +1361,8 @@ function resumeSavedSession() {
     state.activeQuestions = session.activeQuestions;
     state.currentIndex = session.currentIndex || 0;
     state.userAnswers = session.userAnswers || {};
+    state.qTimes = session.qTimes || {};
+    state.qMark = { idx: state.currentIndex, ts: Date.now() };
     state.timeLimitMinutes = session.timeLimitMinutes;
     state.startTimestamp = session.startTimestamp;
     state.endTimestamp = session.endTimestamp;
@@ -1907,6 +1910,8 @@ async function startExamSession() {
   state.activeQuestions = matched;
   state.currentIndex = 0;
   state.userAnswers = {};
+  state.qTimes = {};
+  state.qMark = { idx: 0, ts: Date.now() };
   state.secondsRemaining = state.timeLimitMinutes * 60;
   state.startTimestamp = Date.now();
   state.endTimestamp = state.startTimestamp + (state.secondsRemaining * 1000);
@@ -1989,7 +1994,21 @@ function formatCleanMath(val) {
   return s.trim();
 }
 
+// Har bir savolga sarflangan vaqt (soniya): oxirgi belgidan buyon o'tgan vaqt shu belgidagi savolga yoziladi
+function qTimeFlush() {
+  try {
+    const now = Date.now();
+    if (!state.qTimes) state.qTimes = {};
+    const m = state.qMark;
+    if (m && m.idx != null && now >= m.ts) {
+      state.qTimes[m.idx] = (state.qTimes[m.idx] || 0) + (now - m.ts) / 1000;
+    }
+    state.qMark = { idx: state.currentIndex, ts: now };
+  } catch (e) {}
+}
+
 function renderQuestion() {
+  qTimeFlush();
   const q = state.activeQuestions[state.currentIndex];
   if (!q) return;
 
@@ -2284,12 +2303,14 @@ function showResultViewUI(correctCount, total, wrongCount, percent, timeFormatte
   switchView('result');
 }
 
-// Har bir savolga berilgan javob: "savol_id:harf,savol_id:harf,..." ("-" = belgilanmagan). Monitoringdagi batafsil tahlil uchun.
+// Har bir savolga berilgan javob: "savol_id:harf:soniya,..." ("-" = belgilanmagan; soniya = shu savolga sarflangan vaqt). Monitoringdagi batafsil tahlil uchun.
 function buildAnswersString() {
   try {
+    qTimeFlush();
     return (state.activeQuestions || []).map((q, i) => {
       const a = state.userAnswers && state.userAnswers[i];
-      return (q && q.id ? q.id : '') + ':' + (a ? String(a).toUpperCase() : '-');
+      const sec = state.qTimes && state.qTimes[i] != null ? Math.round(state.qTimes[i]) : null;
+      return (q && q.id ? q.id : '') + ':' + (a ? String(a).toUpperCase() : '-') + (sec != null ? ':' + sec : '');
     }).join(',');
   } catch (e) { return ''; }
 }
@@ -2976,6 +2997,17 @@ function monFindTeacher(idx, rawName, school) {
   return c[0];
 }
 
+function monParseHms(v) {
+  const m = /^(\d+):(\d{1,2}):(\d{1,2})$/.exec(String(v || '').trim());
+  return m ? (+m[1]) * 3600 + (+m[2]) * 60 + (+m[3]) : null;
+}
+function monFmtSec(sec) {
+  sec = Math.round(sec);
+  if (sec < 60) return sec + ' s';
+  const m = Math.floor(sec / 60), r = sec % 60;
+  return m + ' daq ' + String(r).padStart(2, '0') + ' s';
+}
+
 function monMakeResult(raw) {
   const score = parseFloat(raw.score) || 0;
   const total = parseInt(raw.total, 10) || (score > 25 ? 40 : 25);
@@ -2993,6 +3025,7 @@ function monMakeResult(raw) {
     switches: parseInt(raw.switches, 10) || 0,
     status: raw.status || 'Muvaffaqiyatli topshirdi',
     answers: (raw.answers || '').toString().trim(),
+    timeSec: monParseHms(raw.timeSpent),
     isBlocked: false
   };
 }
@@ -3051,6 +3084,7 @@ async function monLoadSources() {
         results.push(monMakeResult({
           date: r[0], name: r[1], school: r[2], subject: r[3], session: r[4],
           score: r[5], total: r[6], percent: r[7], switches: r[8], status: r[9],
+          timeSpent: r[10],         // K ustun: test uchun sarflangan vaqt (SS:DD:SS)
           answers: r[14]           // O ustun: savollar bo'yicha javoblar (bo'lmasa bo'sh)
         }));
       }
@@ -3561,13 +3595,14 @@ function monQuestionById(id) {
 function monParseAnswers(str) {
   const out = [];
   (str || '').split(',').forEach(part => {
-    const i = part.lastIndexOf(':');
-    if (i <= 0) return;
-    const id = part.slice(0, i).trim(), letter = part.slice(i + 1).trim().toUpperCase();
+    const f = part.split(':');
+    if (f.length < 2 || !f[0].trim()) return;
+    const id = f[0].trim(), letter = f[1].trim().toUpperCase();
+    const secN = f.length > 2 && f[2].trim() !== '' ? parseInt(f[2], 10) : NaN;
     const q = monQuestionById(id);
     if (!q) return;
     const user = /^[A-D]$/.test(letter) ? letter : '';
-    out.push({ q, user, ok: user && user === String(q.answer).toUpperCase() });
+    out.push({ q, user, ok: user && user === String(q.answer).toUpperCase(), sec: isNaN(secN) ? null : secN });
   });
   return out;
 }
@@ -3630,15 +3665,22 @@ function monRenderTeacherDetail(keepScroll) {
     attemptsHtml = `<div style="padding:0.8rem; background:#f8fafc; border-radius:8px; color:#64748b;">Bu yo'nalish bo'yicha hali test topshirilmagan.</div>`;
   } else {
     attemptsHtml = `<table style="width:100%; border-collapse:collapse; margin-top:0.4rem;">
-      <tr><th style="${th}">Mashg'ulot</th><th style="${th}">Sana</th><th style="${th}">Ball</th><th style="${th}">Foiz</th><th style="${th}">Qoidabuzarlik</th><th style="${th}">Savollar tahlili</th></tr>` +
+      <tr><th style="${th}">Mashg'ulot</th><th style="${th}">Sana</th><th style="${th}">Ball</th><th style="${th}">Foiz</th><th style="${th}">Vaqt</th><th style="${th}">Qoidabuzarlik</th><th style="${th}">Savollar tahlili</th></tr>` +
       attempts.map(a => {
         const sel = a.session === S.selected;
         const has = !!a.answers;
+        let timeCell = '<span style="color:#94a3b8;">—</span>';
+        if (a.timeSec != null) {
+          const avg = a.total ? a.timeSec / a.total : 0;
+          const hot = avg < 10 ? '#dc2626' : avg < 20 ? '#d97706' : '#475569';
+          timeCell = `<b style="color:${hot};">${monFmtSec(a.timeSec)}</b><div style="font-size:0.72rem; color:${hot};">savolga o'rtacha ${avg.toFixed(1)} s${avg < 10 ? ' ⚠ juda tez' : ''}</div>`;
+        }
         return `<tr style="${sel ? 'background:#fefce8;' : ''}">
           <td style="${td} text-align:center;"><b>${a.session}</b></td>
           <td style="${td} text-align:center;">${monEsc((a.date || '').substring(0, 16))}</td>
           <td style="${td} text-align:center;"><b>${a.score} / ${a.total}</b></td>
           <td style="${td} text-align:center; color:${gradeColor(a.percent)}; font-weight:700;">${Math.round(a.percent)}%</td>
+          <td style="${td} text-align:center;">${timeCell}</td>
           <td style="${td} text-align:center;">${a.switches || 0}</td>
           <td style="${td} text-align:center;">${has ? `<button type="button" class="btn btn-sm btn-outline-mon" onclick="monDetailPick(${a.session})">${sel ? '✔ Ko\'rsatilmoqda' : 'Ko\'rish'}</button>` : '<span style="color:#94a3b8; font-size:0.78rem;">yozilmagan</span>'}</td>
         </tr>`;
@@ -3668,6 +3710,16 @@ function monRenderTeacherDetail(keepScroll) {
       const topicRows = Array.from(topics.entries()).sort((a, b) => (a[1].ok / a[1].all) - (b[1].ok / b[1].all) || b[1].all - a[1].all);
       const weak = topicRows.filter(([, v]) => v.ok < v.all);
       const shownItems = S.onlyWrong ? items.filter(i => !i.ok) : items;
+      const timed = items.filter(i => i.sec != null);
+      let timeSummary = '';
+      if (timed.length) {
+        const sum = timed.reduce((x, i) => x + i.sec, 0);
+        const fast = timed.filter(i => i.sec < 5).length;
+        const avgQ = sum / timed.length;
+        const warn = fast >= Math.ceil(timed.length * 0.5) || avgQ < 8;
+        timeSummary = `<div style="margin-top:0.7rem; padding:0.55rem 0.8rem; border-radius:8px; font-size:0.88rem; ${warn ? 'background:#fef2f2; border-left:4px solid #ef4444; color:#991b1b;' : 'background:#f8fafc; color:#334155;'}">
+          ⏱ Savollarga sarflangan vaqt: <b>${monFmtSec(sum)}</b>, o'rtacha <b>${avgQ.toFixed(1)} s</b>; 5 soniyadan tez javob berilgan: <b>${fast} / ${timed.length}</b> ta savol.${warn ? ' <b>Savollar o\'qilmasdan, tayyor javoblar bo\'yicha belgilangan bo\'lishi mumkin.</b>' : ''}</div>`;
+      }
       analysisHtml = `
         <h3 style="margin:1.2rem 0 0.4rem; font-size:1.02rem;">📊 ${att.session}-mashg'ulot: savollar bo'yicha svod-tahlil</h3>
         <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
@@ -3676,6 +3728,7 @@ function monRenderTeacherDetail(keepScroll) {
           <div style="flex:1; min-width:110px; padding:0.6rem; background:#f1f5f9; border-radius:8px; text-align:center;"><div style="font-size:1.4rem; font-weight:800; color:#475569;">${blank}</div><div style="font-size:0.78rem;">Javobsiz</div></div>
           <div style="flex:1; min-width:110px; padding:0.6rem; background:#eff6ff; border-radius:8px; text-align:center;"><div style="font-size:1.4rem; font-weight:800; color:#2563eb;">${items.length}</div><div style="font-size:0.78rem;">Jami savol</div></div>
         </div>
+        ${timeSummary}
         <div style="margin-top:0.8rem; font-size:0.9rem;"><b>Mavzular kesimida:</b></div>
         <table style="width:100%; border-collapse:collapse; margin-top:0.3rem;">
           <tr><th style="${th} text-align:left;">Mavzu</th><th style="${th}">To'g'ri</th><th style="${th}">Jami</th><th style="${th}">O'zlashtirish</th></tr>
@@ -3692,7 +3745,7 @@ function monRenderTeacherDetail(keepScroll) {
           const userTxt = i.user ? `${i.user}) ${formatCleanMath(q.options[i.user] || '')}` : 'Javob belgilanmagan';
           const corrTxt = `${q.answer}) ${formatCleanMath(q.options[q.answer] || '')}`;
           return `<div style="border:1px solid ${i.ok ? '#bbf7d0' : '#fecaca'}; background:${i.ok ? '#f0fdf4' : '#fef2f2'}; border-radius:8px; padding:0.6rem 0.8rem; margin-bottom:0.5rem;">
-            <div style="display:flex; justify-content:space-between; gap:0.5rem; font-size:0.8rem; color:#64748b;"><span><b>${idx}-savol</b> • ${monEsc(q.topic || '')}</span><b style="color:${i.ok ? '#059669' : '#dc2626'};">${i.ok ? "✓ To'g'ri" : (i.user ? "✗ Noto'g'ri" : '✗ Javobsiz')}</b></div>
+            <div style="display:flex; justify-content:space-between; gap:0.5rem; font-size:0.8rem; color:#64748b;"><span><b>${idx}-savol</b> • ${monEsc(q.topic || '')}</span><span style="display:flex; gap:0.7rem; align-items:center;">${i.sec != null ? `<span title="Shu savolga sarflangan vaqt" style="padding:1px 7px; border-radius:10px; font-weight:700; background:${i.sec < 4 ? '#fee2e2' : i.sec < 8 ? '#fef3c7' : '#e2e8f0'}; color:${i.sec < 4 ? '#b91c1c' : i.sec < 8 ? '#b45309' : '#334155'};">⏱ ${monFmtSec(i.sec)}</span>` : ''}<b style="color:${i.ok ? '#059669' : '#dc2626'};">${i.ok ? "✓ To'g'ri" : (i.user ? "✗ Noto'g'ri" : '✗ Javobsiz')}</b></span></div>
             <div style="margin-top:0.25rem; font-size:0.9rem;">${monEsc(formatCleanMath(q.question))}</div>
             ${q.image ? `<img src="${monEsc(q.image)}" style="max-width:100%; max-height:170px; margin-top:0.35rem; border-radius:6px;" loading="lazy">` : ''}
             <div style="margin-top:0.35rem; font-size:0.85rem;">Berilgan javob: <b style="color:${i.ok ? '#059669' : '#dc2626'};">${monEsc(userTxt)}</b></div>
