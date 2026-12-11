@@ -1884,7 +1884,11 @@ async function startExamSession() {
   const countRequested = is40Q ? 40 : 25;
   state.timeLimitMinutes = is40Q ? 50 : 30;
 
-  let matched = state.allQuestions.filter(q => {
+  // 5-mashg'ulot, amaliy fanlar: case-asosidagi baholash (tajriba)
+  const caseItems = (window.CaseEngine && CaseEngine.applies(state.teacherInfo.subject, currentSession)) ? CaseEngine.build(state.teacherInfo) : null;
+  if (caseItems) state.timeLimitMinutes = CaseEngine.TIME_LIMIT_MIN;
+
+  let matched = caseItems || state.allQuestions.filter(q => {
     return q.subject && 
            q.subject.toLowerCase() === state.teacherInfo.subject.toLowerCase() &&
            q.session === currentSession;
@@ -1902,9 +1906,11 @@ async function startExamSession() {
     return;
   }
 
-  matched = shuffleArray([...matched]);
-  if (matched.length > countRequested) {
-    matched = matched.slice(0, countRequested);
+  if (!caseItems) {
+    matched = shuffleArray([...matched]);
+    if (matched.length > countRequested) {
+      matched = matched.slice(0, countRequested);
+    }
   }
 
   state.activeQuestions = matched;
@@ -2012,6 +2018,18 @@ function renderQuestion() {
   const q = state.activeQuestions[state.currentIndex];
   if (!q) return;
 
+  if (q.isCase && window.CaseEngine) {
+    CaseEngine.renderQuestion(q, state, {
+      save: (soft) => saveActiveSession(),
+      rerender: () => { renderQuestion(); updateNavigatorButtons(); },
+      nav: () => updateNavigatorButtons(),
+      toast: (m, i) => showToast(m, i)
+    });
+    renderQNavButtons();
+    return;
+  }
+  if (window.CaseEngine) CaseEngine.clear();
+
   document.getElementById('currentQGrade').textContent = `${q.grade || q.grade_span || '1-4'}-sinf`;
   document.getElementById('currentQTopic').textContent = `Mavzu: ${q.topic || 'Darslik bo\'yicha'}`;
   document.getElementById('qProgressText').textContent = `${state.currentIndex + 1} / ${state.activeQuestions.length}`;
@@ -2072,6 +2090,10 @@ function renderQuestion() {
     container.appendChild(card);
   });
 
+  renderQNavButtons();
+}
+
+function renderQNavButtons() {
   document.getElementById('prevQBtn').disabled = (state.currentIndex === 0);
   const isLast = (state.currentIndex === state.activeQuestions.length - 1);
   const nextBtn = document.getElementById('nextQBtn');
@@ -2165,15 +2187,22 @@ function finishExam(forceSave = false) {
   applyExamBlurMask(false);
 
   let correctCount = 0;
-  state.activeQuestions.forEach((q, idx) => {
-    const userChoice = state.userAnswers[idx];
-    if (userChoice && userChoice.toUpperCase() === q.answer.toUpperCase()) {
-      correctCount++;
-    }
-  });
+  const isCaseExam = !!(state.activeQuestions[0] && state.activeQuestions[0].isCase && window.CaseEngine);
+  state.caseSummary = null;
+  if (isCaseExam) {
+    state.caseSummary = CaseEngine.summary(state.activeQuestions, state.userAnswers);
+    correctCount = state.caseSummary.score;
+  } else {
+    state.activeQuestions.forEach((q, idx) => {
+      const userChoice = state.userAnswers[idx];
+      if (userChoice && userChoice.toUpperCase() === q.answer.toUpperCase()) {
+        correctCount++;
+      }
+    });
+  }
 
   const total = state.activeQuestions.length || 25;
-  const wrongCount = total - correctCount;
+  const wrongCount = Math.round((total - correctCount) * 10) / 10;
   const percent = Math.round((correctCount / total) * 100);
   const timeFormatted = formatTimeHms((state.timeLimitMinutes * 60) - state.secondsRemaining);
   const sessionNum = state.teacherInfo.session || 4;
@@ -2269,8 +2298,8 @@ function showResultViewUI(correctCount, total, wrongCount, percent, timeFormatte
   document.getElementById('resGrades').textContent = `${state.teacherInfo.school} • ${sessionNum}-mashg'ulot (KRS)`;
   document.getElementById('resScoreText').textContent = `${correctCount}/${total}`;
   document.getElementById('resPercentText').textContent = `${percent}%`;
-  document.getElementById('resCorrectCount').textContent = correctCount;
-  document.getElementById('resWrongCount').textContent = wrongCount;
+  document.getElementById('resCorrectCount').textContent = state.caseSummary ? state.caseSummary.full : correctCount;
+  document.getElementById('resWrongCount').textContent = state.caseSummary ? (state.caseSummary.part + state.caseSummary.none) : wrongCount;
   document.getElementById('resTimeSpent').textContent = timeFormatted;
   
   const switchEl = document.getElementById('resSwitchCount');
@@ -2285,7 +2314,26 @@ function showResultViewUI(correctCount, total, wrongCount, percent, timeFormatte
   const emojiEl = document.getElementById('resultEmoji');
   const titleEl = document.getElementById('resultTitle');
 
-  if (percent >= 86) {
+  if (state.caseSummary) {
+    const cs = state.caseSummary;
+    emojiEl.textContent = percent >= 86 ? '🏆' : percent >= 71 ? '🌟' : percent >= 55 ? '👍' : '📚';
+    titleEl.textContent = percent >= 86 ? "Yuqori natija! Pedagogik qarorlaringiz puxta va asosli."
+      : percent >= 71 ? "Yaxshi natija! Quyidagi tahlil kuchli tomonlaringiz va rivojlanish yo'nalishlarini ko'rsatadi."
+      : percent >= 55 ? "Qoniqarli natija. Tahlil bilan tanishib, qarorlaringizni mezonlar asosida chuqurlashtirish mumkin."
+      : "Quyidagi tahlil va mezonlar bilan tanishib chiqish tavsiya etiladi: ular keyingi mashg'ulotlarda foydali bo'ladi.";
+    const sub = document.getElementById('resCaseNote');
+    if (sub) sub.remove();
+    const note = document.createElement('div');
+    note.id = 'resCaseNote';
+    note.style.cssText = 'margin:0.6rem 0; padding:0.6rem 0.8rem; background:#eff6ff; border-radius:8px; font-size:0.88rem; color:#1e3a8a;';
+    note.innerHTML = `Case-asosidagi baholash: to'liq to'g'ri <b>${cs.full}</b> ta, qisman <b>${cs.part}</b> ta, ball olmagan <b>${cs.none}</b> ta topshiriq. Ochiq javoblar dastlab avtomatik baholanadi, so'ng mutaxassis ko'rigi bilan aniqlashtiriladi.`;
+    titleEl.parentNode.insertBefore(note, titleEl.nextSibling);
+  } else if (document.getElementById('resCaseNote')) {
+    document.getElementById('resCaseNote').remove();
+  }
+  if (state.caseSummary) {
+    /* matnlar yuqorida o'rnatildi */
+  } else if (percent >= 86) {
     emojiEl.textContent = '🏆';
     titleEl.textContent = "A'lo natija! Mukammal bilim!";
   } else if (percent >= 71) {
@@ -2310,6 +2358,7 @@ function buildAnswersString() {
     return (state.activeQuestions || []).map((q, i) => {
       const a = state.userAnswers && state.userAnswers[i];
       const sec = state.qTimes && state.qTimes[i] != null ? Math.round(state.qTimes[i]) : null;
+      if (q && q.isCase && window.CaseEngine) return q.id + ':' + CaseEngine.encode(q, a) + (sec != null ? ':' + sec : '');
       return (q && q.id ? q.id : '') + ':' + (a ? String(a).toUpperCase() : '-') + (sec != null ? ':' + sec : '');
     }).join(',');
   } catch (e) { return ''; }
@@ -2367,6 +2416,7 @@ function renderReviewList() {
   container.innerHTML = '';
 
   state.activeQuestions.forEach((q, idx) => {
+    if (q.isCase && window.CaseEngine) { container.appendChild(CaseEngine.reviewItem(q, state.userAnswers[idx], idx)); return; }
     const userChoice = state.userAnswers[idx] || null;
     const isCorrect = userChoice && (userChoice.toUpperCase() === q.answer.toUpperCase());
 
@@ -3585,6 +3635,7 @@ function renderTeachersMonitoringTable(rows) {
 // ==========================================================
 let monQMap = null;
 function monQuestionById(id) {
+  if (/^(tex|san|mus)-\d-\d-\d$/.test(id || '') && window.CaseEngine) return CaseEngine.byId(id);
   if (!monQMap) {
     monQMap = new Map();
     (window.QUESTIONS_DB || []).forEach(q => { if (q && q.id) monQMap.set(q.id, q); });
@@ -3601,8 +3652,13 @@ function monParseAnswers(str) {
     const secN = f.length > 2 && f[2].trim() !== '' ? parseInt(f[2], 10) : NaN;
     const q = monQuestionById(id);
     if (!q) return;
+    if (q.isCase) {
+      const ev = CaseEngine.evalStored(q, f[1].trim());
+      out.push({ q, user: ev.user, ok: ev.sc >= 0.999, partial: ev.sc > 0 && ev.sc < 0.999, sc: ev.sc, res: ev.res, text: ev.text, sec: isNaN(secN) ? null : secN });
+      return;
+    }
     const user = /^[A-D]$/.test(letter) ? letter : '';
-    out.push({ q, user, ok: user && user === String(q.answer).toUpperCase(), sec: isNaN(secN) ? null : secN });
+    out.push({ q, user, ok: user && user === String(q.answer).toUpperCase(), sc: (user && user === String(q.answer).toUpperCase()) ? 1 : 0, sec: isNaN(secN) ? null : secN });
   });
   return out;
 }
@@ -3700,12 +3756,13 @@ function monRenderTeacherDetail(keepScroll) {
     } else {
       const ok = items.filter(i => i.ok).length;
       const blank = items.filter(i => !i.user).length;
-      const bad = items.length - ok - blank;
+      const part = items.filter(i => i.partial).length;
+      const bad = items.length - ok - blank - part;
       const topics = new Map();
       items.forEach(i => {
         const k = (i.q.topic || 'Mavzu ko\'rsatilmagan').toString();
         if (!topics.has(k)) topics.set(k, { ok: 0, all: 0 });
-        const o = topics.get(k); o.all++; if (i.ok) o.ok++;
+        const o = topics.get(k); o.all++; o.ok += (i.sc != null ? i.sc : (i.ok ? 1 : 0));
       });
       const topicRows = Array.from(topics.entries()).sort((a, b) => (a[1].ok / a[1].all) - (b[1].ok / b[1].all) || b[1].all - a[1].all);
       const weak = topicRows.filter(([, v]) => v.ok < v.all);
@@ -3724,6 +3781,7 @@ function monRenderTeacherDetail(keepScroll) {
         <h3 style="margin:1.2rem 0 0.4rem; font-size:1.02rem;">📊 ${att.session}-mashg'ulot: savollar bo'yicha svod-tahlil</h3>
         <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
           <div style="flex:1; min-width:110px; padding:0.6rem; background:#ecfdf5; border-radius:8px; text-align:center;"><div style="font-size:1.4rem; font-weight:800; color:#059669;">${ok}</div><div style="font-size:0.78rem;">To'g'ri</div></div>
+          ${part ? `<div style="flex:1; min-width:110px; padding:0.6rem; background:#fffbeb; border-radius:8px; text-align:center;"><div style="font-size:1.4rem; font-weight:800; color:#d97706;">${part}</div><div style="font-size:0.78rem;">Qisman</div></div>` : ''}
           <div style="flex:1; min-width:110px; padding:0.6rem; background:#fef2f2; border-radius:8px; text-align:center;"><div style="font-size:1.4rem; font-weight:800; color:#dc2626;">${bad}</div><div style="font-size:0.78rem;">Noto'g'ri</div></div>
           <div style="flex:1; min-width:110px; padding:0.6rem; background:#f1f5f9; border-radius:8px; text-align:center;"><div style="font-size:1.4rem; font-weight:800; color:#475569;">${blank}</div><div style="font-size:0.78rem;">Javobsiz</div></div>
           <div style="flex:1; min-width:110px; padding:0.6rem; background:#eff6ff; border-radius:8px; text-align:center;"><div style="font-size:1.4rem; font-weight:800; color:#2563eb;">${items.length}</div><div style="font-size:0.78rem;">Jami savol</div></div>
@@ -3732,7 +3790,7 @@ function monRenderTeacherDetail(keepScroll) {
         <div style="margin-top:0.8rem; font-size:0.9rem;"><b>Mavzular kesimida:</b></div>
         <table style="width:100%; border-collapse:collapse; margin-top:0.3rem;">
           <tr><th style="${th} text-align:left;">Mavzu</th><th style="${th}">To'g'ri</th><th style="${th}">Jami</th><th style="${th}">O'zlashtirish</th></tr>
-          ${topicRows.map(([k, v]) => { const p = Math.round(v.ok / v.all * 100); return `<tr><td style="${td}">${monEsc(k)}</td><td style="${td} text-align:center;">${v.ok}</td><td style="${td} text-align:center;">${v.all}</td><td style="${td} text-align:center; font-weight:700; color:${gradeColor(p)};">${p}%</td></tr>`; }).join('')}
+          ${topicRows.map(([k, v]) => { const p = Math.round(v.ok / v.all * 100); return `<tr><td style="${td}">${monEsc(k)}</td><td style="${td} text-align:center;">${Math.round(v.ok * 10) / 10}</td><td style="${td} text-align:center;">${v.all}</td><td style="${td} text-align:center; font-weight:700; color:${gradeColor(p)};">${p}%</td></tr>`; }).join('')}
         </table>
         <div style="margin-top:0.6rem; font-size:0.88rem; color:#334155;">${weak.length ? `Xato qilingan mavzular: <b>${weak.map(([k]) => monEsc(k)).join('; ')}</b>.` : `Barcha savollarga to'g'ri javob berilgan.`}</div>
         <div style="margin:1rem 0 0.4rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem;">
@@ -3742,6 +3800,26 @@ function monRenderTeacherDetail(keepScroll) {
         ${shownItems.map(i => {
           const q = i.q;
           const idx = items.indexOf(i) + 1;
+          if (q.isCase) {
+            const pc = i.ok ? '#059669' : i.partial ? '#d97706' : '#dc2626';
+            const bg = i.ok ? '#f0fdf4' : i.partial ? '#fffbeb' : '#fef2f2';
+            const bd = i.ok ? '#bbf7d0' : i.partial ? '#fde68a' : '#fecaca';
+            const lbl = i.ok ? "✓ To'liq to'g'ri" : i.partial ? `◐ Qisman (${Math.round(i.sc * 100) / 100})` : (i.user ? "✗ Noto'g'ri" : '✗ Javobsiz');
+            const stim = q.itemIdx === 0 ? `<div style="margin:0.6rem 0 0.35rem; padding:0.55rem 0.8rem; background:#eff6ff; border-left:4px solid #2563eb; border-radius:6px; font-size:0.86rem;"><b style="color:#2563eb;">📌 ${monEsc(q.topic)} • ${monEsc(q.caseId)} (${monEsc(q.caseDomain || '')})</b><br>${monEsc(q.caseText)}</div>` : '';
+            let det;
+            if (q.ctype === 'mcq') {
+              det = `<div style="margin-top:0.35rem; font-size:0.85rem;">Berilgan javob: <b style="color:${pc};">${monEsc(i.user ? (i.user + ') ' + (q.options[i.user] || '')) : 'Javob belgilanmagan')}</b></div>` +
+                (i.ok ? '' : `<div style="font-size:0.85rem;">Eng maqbul javob: <b style="color:#059669;">${monEsc(q.answer + ') ' + (q.options[q.answer] || ''))}</b></div>`);
+            } else {
+              const res = i.res;
+              det = `<div style="margin-top:0.35rem; font-size:0.78rem; color:#64748b;">Yozilgan javob${res ? ` (${res.words} ta so'z)` : ''}:</div>
+                <div style="white-space:pre-wrap; padding:0.5rem 0.7rem; background:#fff; border:1px solid #e2e8f0; border-radius:6px; font-size:0.88rem;">${i.text ? monEsc(i.text) : '<i>Javob yozilmagan</i>'}</div>` +
+                (res ? `<div style="margin-top:0.35rem; font-size:0.82rem;">${res.rubric.map((c, ci) => `<span style="display:inline-block; margin:2px 8px 2px 0; color:${res.met[ci] ? '#059669' : '#dc2626'};">${res.met[ci] ? '✓' : '✗'} ${monEsc(c.k)}</span>`).join('')}</div>` + (res.note ? `<div style="font-size:0.8rem; color:#b45309;">⚠ ${res.note === 'short' ? 'Javob 15 so\'zdan kam: ball berilmadi.' : res.note === 'mid' ? 'Javob 40 so\'zdan kam: ball 0,5 bilan cheklangan.' : 'So\'zlar takrorlangan (kalit so\'z to\'ldirish ehtimoli): qo\'lda tekshirish kerak.'}</div>` : '') : '');
+            }
+            return `${stim}<div style="border:1px solid ${bd}; background:${bg}; border-radius:8px; padding:0.6rem 0.8rem; margin-bottom:0.5rem;">
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; font-size:0.8rem; color:#64748b;"><span><b>${idx}-topshiriq</b> • ${q.ctype === 'open' ? 'OCHIQ' : 'yopiq'}</span><span style="display:flex; gap:0.7rem; align-items:center;">${i.sec != null ? `<span title="Shu topshiriqqa sarflangan vaqt" style="padding:1px 7px; border-radius:10px; font-weight:700; background:#e2e8f0; color:#334155;">⏱ ${monFmtSec(i.sec)}</span>` : ''}<b style="color:${pc};">${lbl}</b></span></div>
+              <div style="margin-top:0.25rem; font-size:0.9rem;">${monEsc(q.question)}</div>${det}</div>`;
+          }
           const userTxt = i.user ? `${i.user}) ${formatCleanMath(q.options[i.user] || '')}` : 'Javob belgilanmagan';
           const corrTxt = `${q.answer}) ${formatCleanMath(q.options[q.answer] || '')}`;
           return `<div style="border:1px solid ${i.ok ? '#bbf7d0' : '#fecaca'}; background:${i.ok ? '#f0fdf4' : '#fef2f2'}; border-radius:8px; padding:0.6rem 0.8rem; margin-bottom:0.5rem;">

@@ -1,0 +1,318 @@
+/* Case-asosidagi baholash (5-mashg'ulot, amaliy fanlar, tajriba). Ma'lumot: cases_amaliy_s5.js (window.CASE_BANK) */
+(function () {
+  'use strict';
+  var SESSION = 5;
+  var TIME_LIMIT_MIN = 45;
+  var RUBRIC_KEYS = { loyiha: 1, xavfsizlik: 1, fikr: 1, farq: 1, kelajak: 1 };
+
+  function canonSubject(s) {
+    var k = String(s || '').toLowerCase().replace(/[ʻʼ‘’`´']/g, '');
+    if (k.indexOf('texnolog') >= 0) return 'Texnologiya';
+    if (k.indexOf('tasviriy') >= 0 || k.indexOf('chizmachil') >= 0) return "Tasviriy san'at";
+    if (k.indexOf('musiqa') >= 0) return 'Musiqa';
+    return null;
+  }
+  function bank() { return window.CASE_BANK || null; }
+  function applies(subject, session) {
+    return parseInt(session, 10) === SESSION && !!bank() && !!canonSubject(subject);
+  }
+
+  // ---- deterministik tasodifiylik: F.I.Sh. + fan + mashg'ulot ----
+  function hash(str) {
+    var h = 2166136261;
+    for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return h >>> 0;
+  }
+  function rng(seed) {
+    var a = seed >>> 0;
+    return function () {
+      a = (a + 0x6D2B79F5) >>> 0;
+      var t = a;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function normName(n) {
+    return String(n || '').toLowerCase().replace(/[ʻʼ‘’`´']/g, '').replace(/\s+/g, ' ').trim();
+  }
+
+  function build(info) {
+    var subj = canonSubject(info.subject);
+    var blocks = bank()[subj];
+    var base = normName(info.name) + '|' + subj + '|s' + SESSION;
+    var out = [];
+    blocks.forEach(function (b, bi) {
+      var vi = hash(base + '|' + b.key) % b.variants.length;
+      var v = b.variants[vi];
+      v.items.forEach(function (it, ii) {
+        var q = {
+          id: it.id, isCase: true, ctype: it.t, caseId: v.id, caseText: v.case, caseDomain: v.domain,
+          blockKey: b.key, blockIdx: bi, itemIdx: ii, topic: b.title, grade: 'Case', question: it.q, answer: ''
+        };
+        if (it.t === 'mcq') {
+          var keys = ['A', 'B', 'C', 'D'];
+          var r = rng(hash(base + '|' + it.id));
+          var order = keys.slice();
+          for (var i = order.length - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); var t = order[i]; order[i] = order[j]; order[j] = t; }
+          q.options = {}; q.map = {}; q.w = {};
+          order.forEach(function (orig, pos) {
+            var L = keys[pos];
+            q.options[L] = it.o[orig]; q.map[L] = orig; q.w[L] = it.w[orig];
+          });
+          // eng yaxshi javob (ko'rsatilgan harfda)
+          keys.forEach(function (L) { if (q.w[L] === 1 && !q.answer) q.answer = L; });
+        }
+        out.push(q);
+      });
+    });
+    return out;
+  }
+
+  // ---- matnni normallashtirish (kirill -> lotin) va rubrika bo'yicha baholash ----
+  var CYR = { 'а':'a','б':'b','в':'v','г':'g','д':'d','е':'e','ё':'yo','ж':'j','з':'z','и':'i','й':'y','к':'k','л':'l','м':'m','н':'n','о':'o','п':'p','р':'r','с':'s','т':'t','у':'u','ф':'f','х':'x','ц':'ts','ч':'ch','ш':'sh','щ':'sh','ъ':'','ы':'i','ь':'','э':'e','ю':'yu','я':'ya','ў':'o','қ':'q','ғ':'g','ҳ':'h','ӧ':'o','ö':'o','ş':'sh','ç':'ch','ğ':'g' };
+  function norm(t) {
+    var s = String(t || '').toLowerCase();
+    var o = '';
+    for (var i = 0; i < s.length; i++) { var c = s[i]; o += (CYR[c] !== undefined ? CYR[c] : c); }
+    return o.replace(/[ʻʼ‘’`´']/g, '').replace(/ʻ|ʼ/g, '');
+  }
+  function words(t) { return norm(t).split(/[^a-z0-9%]+/).filter(Boolean); }
+
+  function rubricFor(blockKey) {
+    var bk = bank();
+    var any = null;
+    Object.keys(bk).some(function (s) { return bk[s].some(function (b) { if (b.key === blockKey) { any = b.rubric; return true; } }); });
+    return any || [];
+  }
+
+  var NEG = { emas: 1, yoq: 1, yoqdir: 1, qilmayman: 1, bermayman: 1, olmayman: 1, kerakmas: 1, shartemas: 1, otkazmayman: 1, qoymayman: 1 };
+  function scoreOpen(text, blockKey) {
+    var rub = rubricFor(blockKey);
+    var W = words(text);
+    var joined = ' ' + W.join(' ') + ' ';
+    function negated(idx, len) {
+      for (var k = idx + len; k < Math.min(W.length, idx + len + 3); k++) if (NEG[W[k]]) return true;
+      return false;
+    }
+    var met = rub.map(function (c) {
+      return c.s.some(function (st) {
+        if (st === '#num') return W.some(function (w) { return /[0-9]/.test(w); });
+        var parts = words(st);
+        if (!parts.length) return false;
+        for (var i = 0; i + parts.length <= W.length; i++) {
+          var ok = true;
+          for (var j = 0; j < parts.length; j++) {
+            var p = parts[j], w = W[i + j];
+            if ((parts.length === 1 && p.length <= 3) ? w !== p : w.indexOf(p) !== 0) { ok = false; break; }
+          }
+          if (ok && !negated(i, parts.length)) return true;
+        }
+        return false;
+      });
+    });
+    var n = met.filter(Boolean).length;
+    var score = rub.length ? n / rub.length : 0;
+    var uniq = {}; W.forEach(function (x) { uniq[x] = 1; });
+    var uniqRatio = W.length ? Object.keys(uniq).length / W.length : 1;
+    var note = '';
+    if (W.length < 15) { score = 0; note = 'short'; }
+    else if (W.length < 40) { score = Math.min(score, 0.5); note = 'mid'; }
+    if (W.length >= 15 && (uniqRatio < 0.55)) { score = Math.min(score, 0.25); note = 'stuff'; }
+    return { met: met, score: score, words: W.length, short: W.length < 40, note: note, manual: note === 'stuff', rubric: rub };
+  }
+
+  // ball: 0..1
+  function score(q, ans) {
+    if (!q || !q.isCase) return 0;
+    if (q.ctype === 'mcq') return ans && q.w[ans] != null ? q.w[ans] : 0;
+    var t = (ans || '').trim();
+    return t ? scoreOpen(t, q.blockKey).score : 0;
+  }
+  function isFull(q, ans) { return score(q, ans) >= 0.999; }
+
+  // ---- javoblar satri uchun: asl variant kaliti yoki ~matn ----
+  function encode(q, ans) {
+    if (!ans) return '-';
+    if (q.ctype === 'mcq') return q.map[ans] || '-';
+    return '~' + encodeURIComponent(String(ans).trim().replace(/\s+/g, ' '));
+  }
+
+  // ---- monitoring uchun: id bo'yicha bank elementi ----
+  var byIdMap = null;
+  function byId(id) {
+    if (!bank()) return null;
+    if (!byIdMap) {
+      byIdMap = new Map();
+      var bk = bank();
+      Object.keys(bk).forEach(function (s) {
+        bk[s].forEach(function (b, bi) {
+          b.variants.forEach(function (v) {
+            v.items.forEach(function (it, ii) {
+              var q = { id: it.id, isCase: true, ctype: it.t, caseId: v.id, caseText: v.case, caseDomain: v.domain, blockKey: b.key, blockIdx: bi, itemIdx: ii, topic: b.title, grade: 'Case', question: it.q, answer: '', subject: s };
+              if (it.t === 'mcq') {
+                q.options = it.o; q.w = it.w;
+                ['A', 'B', 'C', 'D'].forEach(function (L) { if (it.w[L] === 1 && !q.answer) q.answer = L; });
+              }
+              byIdMap.set(it.id, q);
+            });
+          });
+        });
+      });
+    }
+    return byIdMap.get(id) || null;
+  }
+  // monitoring: saqlangan qiymat (asl kalit yoki ~matn) -> {user, sc, text, res}
+  function evalStored(q, val) {
+    var v = String(val || '');
+    if (q.ctype === 'open') {
+      if (v.charAt(0) !== '~') return { user: '', sc: 0, text: '' };
+      var text = '';
+      try { text = decodeURIComponent(v.slice(1)); } catch (e) { text = v.slice(1); }
+      var res = scoreOpen(text, q.blockKey);
+      return { user: text, sc: res.score, text: text, res: res };
+    }
+    var L = v.toUpperCase();
+    if (!/^[A-D]$/.test(L)) return { user: '', sc: 0 };
+    return { user: L, sc: q.w[L] != null ? q.w[L] : 0 };
+  }
+
+  // ================= UI =================
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
+
+  function ensureStimulus() {
+    var qt = document.getElementById('questionText');
+    var box = document.getElementById('caseStimulusBox');
+    if (!box && qt && qt.parentNode) {
+      box = document.createElement('div');
+      box.id = 'caseStimulusBox';
+      box.style.cssText = 'margin:0 0 0.9rem; padding:0.85rem 1rem; background:#eff6ff; border-left:5px solid #2563eb; border-radius:8px; font-size:0.97rem; line-height:1.55; color:#1e293b;';
+      qt.parentNode.insertBefore(box, qt);
+    }
+    return box;
+  }
+  function clear() {
+    var box = document.getElementById('caseStimulusBox'); if (box) box.style.display = 'none';
+    var ta = document.getElementById('caseOpenWrap'); if (ta) ta.remove();
+    var oc = document.getElementById('optionsContainer'); if (oc) oc.style.display = '';
+  }
+
+  // state: app.js state obyekti; hooks: {save, update}
+  function renderQuestion(q, st, hooks) {
+    var idx = st.currentIndex;
+    var box = ensureStimulus();
+    var perBlock = 5;
+    var pos = (q.itemIdx || 0) + 1;
+    document.getElementById('currentQGrade').textContent = 'Case ' + (q.blockIdx + 1) + '/5';
+    document.getElementById('currentQTopic').textContent = q.topic;
+    document.getElementById('qProgressText').textContent = (idx + 1) + ' / ' + st.activeQuestions.length;
+    var imgBox = document.getElementById('questionImageBox'); if (imgBox) imgBox.style.display = 'none';
+    if (box) {
+      box.style.display = 'block';
+      box.innerHTML = '<div style="font-size:0.78rem; font-weight:800; letter-spacing:.04em; color:#2563eb; margin-bottom:0.3rem;">📌 SITUATSIYA (' + esc(q.topic) + ') — topshiriq ' + pos + '/' + perBlock + '</div>' + esc(q.caseText);
+      if (idx === 0) {
+        box.innerHTML += '<details open style="margin-top:0.7rem; padding:0.6rem 0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:8px; font-size:0.9rem; line-height:1.5;"><summary style="cursor:pointer; font-weight:800; color:#1d4ed8;">ℹ️ Bu mashğulot qanday işlanadi</summary><ul style="margin:0.4rem 0 0 1.1rem; padding:0;"><li>Jami 25 topşiriq: 5 ta situatsiya, har birida 4 ta test va 1 ta yozma topşiriq.</li><li>Test: töğri javob — 1 ball, qisman töğri — 0,5 ball, noto\u02bbğri — 0 ball.</li><li>Yozma topşiriq: javobni özingiz yozing (kamida 40 söz). Nusxa köçirib qöyish mümkin emas. 15 sözdan kam javobga ball berilmaydi.</li><li>Yozma javob 4 ta mezon bö\u02bbyicha baholanadi: har bir mezon 0,25 ball. Mezonlar topşiriq matnidagi 1–4 bandlarga mos.</li><li>Vaqt — 45 daqiqa. Savollar orasida erkin ötish mümkin, yakunda «Tugatish» tugmasi bosiladi.</li><li>Natija darhol köstariladi. Yozma javob ballari dastlabki hisoblanadi va keyinchalik aniqlaştirilishi mümkin.</li></ul></details>';
+      }
+    }
+    var qEl = document.getElementById('questionText');
+    qEl.textContent = (idx + 1) + '. ' + q.question;
+    qEl.style.whiteSpace = 'pre-wrap';
+
+    var container = document.getElementById('optionsContainer');
+    var old = document.getElementById('caseOpenWrap'); if (old) old.remove();
+    container.innerHTML = '';
+    if (q.ctype === 'mcq') {
+      container.style.display = '';
+      ['A', 'B', 'C', 'D'].forEach(function (L) {
+        var text = q.options[L];
+        if (!text) return;
+        var card = document.createElement('div');
+        card.className = 'option-card';
+        if (st.userAnswers[idx] === L) card.classList.add('selected');
+        var le = document.createElement('div'); le.className = 'option-letter'; le.textContent = L;
+        var te = document.createElement('div'); te.className = 'option-text'; te.textContent = text;
+        card.appendChild(le); card.appendChild(te);
+        card.addEventListener('click', function () { st.userAnswers[idx] = L; hooks.save(); hooks.rerender(); });
+        container.appendChild(card);
+      });
+    } else {
+      container.style.display = 'none';
+      var wrap = document.createElement('div');
+      wrap.id = 'caseOpenWrap';
+      wrap.style.cssText = 'margin-top:0.4rem;';
+      var ta = document.createElement('textarea');
+      ta.id = 'caseOpenText';
+      ta.rows = 9;
+      ta.placeholder = "Javobingizni shu yerga o'zingiz yozing (kamida 40 so'z, 4–6 gap). Savoldagi har bir bandga alohida to'xtaling.";
+      ta.style.cssText = 'width:100%; box-sizing:border-box; padding:0.75rem; border:2px solid #cbd5e1; border-radius:8px; font:inherit; font-size:0.97rem; line-height:1.5; resize:vertical;';
+      ta.value = st.userAnswers[idx] || '';
+      var info = document.createElement('div');
+      info.id = 'caseOpenInfo';
+      info.style.cssText = 'margin-top:0.35rem; font-size:0.82rem; color:#64748b;';
+      function upd() {
+        var t = ta.value;
+        var n = (t.trim().match(/\S+/g) || []).length;
+        info.textContent = 'So\'zlar soni: ' + n + (n < 40 ? ' (kamida 40 so\'z yozing)' : '') + '. Javobni o\'zingiz yozing: nusxa qo\'yish o\'chirilgan.';
+        if (t.trim()) st.userAnswers[idx] = t; else delete st.userAnswers[idx];
+        hooks.save(true); hooks.nav();
+      }
+      ta.addEventListener('input', upd);
+      ['paste', 'drop'].forEach(function (ev) {
+        ta.addEventListener(ev, function (e) { e.preventDefault(); if (hooks.toast) hooks.toast("Javobni o'zingiz yozing: nusxa qo'yish o'chirilgan.", '✍️'); });
+      });
+      wrap.appendChild(ta); wrap.appendChild(info);
+      container.parentNode.insertBefore(wrap, container.nextSibling);
+      var n0 = (ta.value.trim().match(/\S+/g) || []).length;
+      info.textContent = 'So\'zlar soni: ' + n0 + (n0 < 25 ? ' (kamida 25–40 so\'z yozish tavsiya etiladi)' : '') + '. Javobni o\'zingiz yozing: nusxa qo\'yish o\'chirilgan.';
+    }
+  }
+
+  // ---- natija ekrani: har bir topshiriq tahlili ----
+  function reviewItem(q, ans, idx) {
+    var d = document.createElement('div');
+    var sc = score(q, ans);
+    var cls = sc >= 0.999 ? 'correct' : (sc > 0 ? 'partial' : 'wrong');
+    d.className = 'review-item ' + (cls === 'partial' ? 'wrong' : cls);
+    var col = cls === 'correct' ? 'var(--accent)' : (cls === 'partial' ? '#d97706' : 'var(--danger)');
+    var label = cls === 'correct' ? "✓ To'liq to'g'ri" : (cls === 'partial' ? '◐ Qisman (' + (Math.round(sc * 100) / 100) + ' ball)' : (ans ? "✗ Noto'g'ri" : '✗ Javobsiz'));
+    var head = '';
+    if (q.itemIdx === 0) {
+      head = '<div style="margin:0 0 0.6rem; padding:0.7rem 0.9rem; background:#eff6ff; border-left:5px solid #2563eb; border-radius:8px; font-size:0.92rem; line-height:1.5;"><b style="color:#2563eb;">📌 ' + esc(q.topic) + '</b><br>' + esc(q.caseText) + '</div>';
+    }
+    var body = '';
+    if (q.ctype === 'mcq') {
+      var best = q.answer ? q.answer + ') ' + q.options[q.answer] : '';
+      var mine = ans ? ans + ') ' + q.options[ans] : 'Belgilanmagan (javob berilmadi)';
+      body = '<div class="review-ans-row"><div><span style="font-size:0.8rem; color:var(--text-muted);">Sizning javobingiz:</span><br><span class="ans-badge ' + (cls === 'correct' ? 'user-correct' : 'user-wrong') + '">' + esc(mine) + '</span></div>' +
+        (cls !== 'correct' ? '<div><span style="font-size:0.8rem; color:var(--text-muted);">Eng maqbul javob:</span><br><span class="ans-badge correct-ans">' + esc(best) + '</span></div>' : '') + '</div>' +
+        (cls === 'partial' ? '<div style="margin-top:0.5rem; font-size:0.84rem; color:#92400e;">Tanlangan javob qisman maqbul: yo\'nalish to\'g\'ri, lekin to\'liq emas.</div>' : '');
+    } else {
+      var t = (ans || '').trim();
+      var res = t ? scoreOpen(t, q.blockKey) : { met: [], rubric: rubricFor(q.blockKey), short: false };
+      var rows = res.rubric.map(function (c, i) {
+        var ok = res.met[i];
+        return '<div style="display:flex; gap:0.5rem; font-size:0.88rem; padding:2px 0;"><b style="color:' + (ok ? '#059669' : '#dc2626') + ';">' + (ok ? '✓' : '✗') + '</b><span>' + esc(c.k) + '</span></div>';
+      }).join('');
+      body = '<div style="margin-top:0.5rem; font-size:0.8rem; color:var(--text-muted);">Sizning javobingiz:</div>' +
+        '<div style="white-space:pre-wrap; padding:0.6rem 0.8rem; background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; font-size:0.92rem;">' + (t ? esc(t) : '<i>Javob yozilmagan</i>') + '</div>' +
+        '<div style="margin-top:0.6rem; font-size:0.84rem; font-weight:700;">Javobda mezonlar bo\'yicha nimalar ko\'rinadi:</div>' + rows +
+        (t && res.note ? '<div style="margin-top:0.4rem; font-size:0.82rem; color:#92400e;">' + (res.note === 'short' ? 'Javob juda qisqa (15 so\'zdan kam): ball berilmadi.' : res.note === 'mid' ? 'Javob qisqa (40 so\'zdan kam): ball cheklandi.' : 'Javobda so\'zlar takrorlangan: ball mutaxassis ko\'rigidan keyin aniqlashtiriladi.') + '</div>' : '') +
+        '<div style="margin-top:0.5rem; padding:0.5rem 0.75rem; background:var(--bg); border-radius:var(--radius-sm); font-size:0.82rem; color:var(--text-muted);">📖 <b>Eslatma:</b> ochiq javoblar dastlab avtomatik, so\'ng mutaxassis ko\'rigi bilan aniqlashtiriladi.</div>';
+    }
+    d.innerHTML = head +
+      '<div class="review-q-header"><span><b>' + (idx + 1) + '-topshiriq</b> (' + esc(q.topic) + ')</span><span style="font-weight:700; color:' + col + ';">' + label + '</span></div>' +
+      '<div class="review-q-text">' + esc(q.question) + '</div>' + body;
+    return d;
+  }
+
+  function summary(questions, answers) {
+    var total = questions.length, sum = 0, full = 0, part = 0;
+    questions.forEach(function (q, i) {
+      var s = score(q, answers[i]);
+      sum += s; if (s >= 0.999) full++; else if (s > 0) part++;
+    });
+    return { total: total, score: Math.round(sum * 10) / 10, full: full, part: part, none: total - full - part };
+  }
+
+  window.CaseEngine = { applies: applies, build: build, score: score, isFull: isFull, encode: encode, byId: byId, evalStored: evalStored, scoreOpen: scoreOpen, renderQuestion: renderQuestion, clear: clear, reviewItem: reviewItem, summary: summary, TIME_LIMIT_MIN: TIME_LIMIT_MIN, _norm: norm };
+})();
