@@ -262,7 +262,17 @@
         hooks.save(true); hooks.nav();
       }
       ta.addEventListener('input', upd);
-      ['paste', 'drop'].forEach(function (ev) {
+      // telefon klaviaturasidagi "buferdan qo'yish" tugmasi paste hodisasini bermasligi mumkin: beforeinput orqali ham to'sib qo'yamiz
+      ta.addEventListener('beforeinput', function (e) {
+        var t = e.inputType || '';
+        var big = (t === 'insertText' || t === 'insertReplacementText') && e.data && e.data.length > 40;
+        if (/^(insertFromPaste|insertFromPasteAsQuotation|insertFromDrop|insertFromYank)$/.test(t) || big) {
+          e.preventDefault();
+          if (hooks.toast) hooks.toast("Javobni o'zingiz yozing: nusxa qo'yish o'chirilgan.", '✍️');
+        }
+      });
+      ta.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+      ['paste', 'drop', 'dragover'].forEach(function (ev) {
         ta.addEventListener(ev, function (e) { e.preventDefault(); if (hooks.toast) hooks.toast("Javobni o'zingiz yozing: nusxa qo'yish o'chirilgan.", '✍️'); });
       });
       wrap.appendChild(ta); wrap.appendChild(info);

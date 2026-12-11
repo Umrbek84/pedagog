@@ -978,7 +978,7 @@ function setupAntiCheatListeners() {
         "OGOHLANTIRISH (2/3)!",
         `Siz yana test maydonidan chiqdingiz (${awaySec} soniya)!<br>
         <b>Qoidabuzarlik soni: 2 ta.</b><br>
-        <span style="color: var(--warning); font-weight: 700;">Iltimos, diqqatingizni testda saqlang! Yana 2 ta chiqish qoldi.</span>`
+        <span style="color: var(--warning); font-weight: 700;">Diqqatingizni testda saqlang! Yana 2 ta chiqish qoldi.</span>`
       );
     } else if (state.tabSwitchCount === 3) {
       showAntiCheatModal(
