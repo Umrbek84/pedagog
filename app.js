@@ -1915,6 +1915,8 @@ async function startExamSession() {
     if (matched.length > countRequested) {
       matched = matched.slice(0, countRequested);
     }
+    // variantlar (A–D) tartibi ham har bir o'qituvchida alohida aralashadi
+    matched = matched.map(shuffleQuestionOptions);
   }
 
   state.activeQuestions = matched;
@@ -2363,7 +2365,8 @@ function buildAnswersString() {
       const a = state.userAnswers && state.userAnswers[i];
       const sec = state.qTimes && state.qTimes[i] != null ? Math.round(state.qTimes[i]) : null;
       if (q && q.isCase && window.CaseEngine) return q.id + ':' + CaseEngine.encode(q, a) + (sec != null ? ':' + sec : '');
-      return (q && q.id ? q.id : '') + ':' + (a ? String(a).toUpperCase() : '-') + (sec != null ? ':' + sec : '');
+      const up = a ? String(a).toUpperCase() : '';
+      return (q && q.id ? q.id : '') + ':' + (up ? ((q && q.map && q.map[up]) || up) : '-') + (sec != null ? ':' + sec : '');
     }).join(',');
   } catch (e) { return ''; }
 }
@@ -2478,6 +2481,35 @@ function handleRestart() {
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 window.handleRestart = handleRestart;
+
+
+// Variantlarni aralashtirish. Javob harfi ko'rsatilgan tartibga moslanadi; natija satriga ASL harf yoziladi (q.map).
+// Boshqa variantlarga tayanadigan javoblar («Barchasi to'g'ri», «A va B» kabi) aralashtirilmaydi.
+function shuffleQuestionOptions(q) {
+  try {
+    const keys = ['A', 'B', 'C', 'D'];
+    if (!q || !q.options || !q.answer) return q;
+    if (!keys.every(k => typeof q.options[k] === 'string' && q.options[k].trim())) return q;
+    const txt = keys.map(k => q.options[k]).join(' | ');
+    if (/barcha|hammasi|hamma javob|yuqoridagi|hech biri|birortasi|to'g'ri javob yo'q|\b[A-D]\s*(va|hamda|,|va\/yoki)\s*[A-D]\b|\b[A-D]\s*,\s*[A-D]\b/i.test(txt)) return q;
+    const orig = String(q.answer).toUpperCase();
+    if (!keys.includes(orig)) return q;
+    const order = keys.slice();
+    for (let i = order.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+    const options = {}, map = {};
+    let answer = orig;
+    order.forEach((o, pos) => {
+      const L = keys[pos];
+      options[L] = q.options[o];
+      map[L] = o;
+      if (o === orig) answer = L;
+    });
+    return Object.assign({}, q, { options, answer, map });
+  } catch (e) { return q; }
+}
 
 function shuffleArray(array) {
   for (let i = array.length - 1; i > 0; i--) {
