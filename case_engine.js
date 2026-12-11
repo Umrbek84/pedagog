@@ -42,7 +42,12 @@
     var blocks = bank()[subj];
     var base = normName(info.name) + '|' + subj + '|s' + SESSION;
     var out = [];
-    blocks.forEach(function (b, bi) {
+    // har bir o'qituvchi uchun bloklar tartibi har xil (qo'shni o'qituvchilarda birinchi topshiriq farq qiladi)
+    var bord = blocks.map(function (_, i) { return i; });
+    var rb = rng(hash(base + '|blocks'));
+    for (var z = bord.length - 1; z > 0; z--) { var y = Math.floor(rb() * (z + 1)); var tt = bord[z]; bord[z] = bord[y]; bord[y] = tt; }
+    bord.forEach(function (bidx, bi) {
+      var b = blocks[bidx];
       var vi = hash(base + '|' + b.key) % b.variants.length;
       var v = b.variants[vi];
       v.items.forEach(function (it, ii) {
@@ -209,9 +214,9 @@
     var imgBox = document.getElementById('questionImageBox'); if (imgBox) imgBox.style.display = 'none';
     if (box) {
       box.style.display = 'block';
-      box.innerHTML = '<div style="font-size:0.78rem; font-weight:800; letter-spacing:.04em; color:#2563eb; margin-bottom:0.3rem;">📌 SITUATSIYA (' + esc(q.topic) + ') — topshiriq ' + pos + '/' + perBlock + '</div>' + esc(q.caseText);
+      box.innerHTML = '<div style="font-size:0.78rem; font-weight:800; letter-spacing:.04em; color:#2563eb; margin-bottom:0.3rem;">📌 PEDAGOGIK VAZIYAT (' + esc(q.topic) + ') — topshiriq ' + pos + '/' + perBlock + '</div>' + esc(q.caseText);
       if (idx === 0) {
-        box.innerHTML += '<details open style="margin-top:0.7rem; padding:0.6rem 0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:8px; font-size:0.9rem; line-height:1.5;"><summary style="cursor:pointer; font-weight:800; color:#1d4ed8;">ℹ️ Bu mashğulot qanday işlanadi</summary><ul style="margin:0.4rem 0 0 1.1rem; padding:0;"><li>Jami 25 topşiriq: 5 ta situatsiya, har birida 4 ta test va 1 ta yozma topşiriq.</li><li>Test: töğri javob — 1 ball, qisman töğri — 0,5 ball, noto\u02bbğri — 0 ball.</li><li>Yozma topşiriq: javobni özingiz yozing (kamida 40 söz). Nusxa köçirib qöyish mümkin emas. 15 sözdan kam javobga ball berilmaydi.</li><li>Yozma javob 4 ta mezon bö\u02bbyicha baholanadi: har bir mezon 0,25 ball. Mezonlar topşiriq matnidagi 1–4 bandlarga mos.</li><li>Vaqt — 45 daqiqa. Savollar orasida erkin ötish mümkin, yakunda «Tugatish» tugmasi bosiladi.</li><li>Natija darhol köstariladi. Yozma javob ballari dastlabki hisoblanadi va keyinchalik aniqlaştirilishi mümkin.</li></ul></details>';
+        box.innerHTML += '<details open style="margin-top:0.7rem; padding:0.6rem 0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:8px; font-size:0.9rem; line-height:1.5;"><summary style="cursor:pointer; font-weight:800; color:#1d4ed8;">ℹ️ Bu mashğulot qanday işlanadi</summary><ul style="margin:0.4rem 0 0 1.1rem; padding:0;"><li>Jami 25 topşiriq: 5 ta pedagogik vaziyat, har birida 4 ta test va 1 ta yozma topşiriq.</li><li>Test: töğri javob — 1 ball, qisman töğri — 0,5 ball, noto\u02bbğri — 0 ball.</li><li>Yozma topşiriq: javobni özingiz yozing (kamida 40 söz). Nusxa köçirib qöyish mümkin emas. 15 sözdan kam javobga ball berilmaydi.</li><li>Yozma javob 4 ta mezon bö\u02bbyicha baholanadi: har bir mezon 0,25 ball. Mezonlar topşiriq matnidagi 1–4 bandlarga mos.</li><li>Vaqt — 45 daqiqa. Savollar orasida erkin ötish mümkin, yakunda «Tugatish» tugmasi bosiladi.</li><li>Natija darhol köstariladi. Yozma javob ballari dastlabki hisoblanadi va keyinchalik aniqlaştirilishi mümkin.</li></ul></details>';
       }
     }
     var qEl = document.getElementById('questionText');
