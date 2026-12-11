@@ -645,7 +645,11 @@ function updateQuestionCountForSubject(subjectVal, sessionVal) {
   const isSpecialSession4 = (subjectVal === 'English' || subjectVal === 'Rus tili') && sNum === 4;
   const is40Q = is12 && !/nemis|fransuz/i.test(subjectVal || '') && (sNum >= 5 || isSpecialSession4);
   
-  if (is40Q) {
+  const isCaseSession = !!(window.CaseEngine && subjectVal && CaseEngine.applies(subjectVal, sNum));
+  if (isCaseSession) {
+    qSelect.value = "25";
+    if (tSelect) tSelect.value = "60"; // case: 25 topshiriq / 60 daqiqa
+  } else if (is40Q) {
     qSelect.value = "40";
     if (tSelect) tSelect.value = "50"; // 40 ta savolga 50 daqiqa
   } else {

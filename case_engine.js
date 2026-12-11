@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var SESSION = 5;
-  var TIME_LIMIT_MIN = 45;
+  var TIME_LIMIT_MIN = 60;
   var RUBRIC_KEYS = { loyiha: 1, xavfsizlik: 1, fikr: 1, farq: 1, kelajak: 1 };
 
   function canonSubject(s) {
@@ -216,7 +216,7 @@
       box.style.display = 'block';
       box.innerHTML = '<div style="font-size:0.78rem; font-weight:800; letter-spacing:.04em; color:#2563eb; margin-bottom:0.3rem;">📌 PEDAGOGIK VAZIYAT (' + esc(q.topic) + ') — topshiriq ' + pos + '/' + perBlock + '</div>' + esc(q.caseText);
       if (idx === 0) {
-        box.innerHTML += '<details open style="margin-top:0.7rem; padding:0.6rem 0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:8px; font-size:0.9rem; line-height:1.5;"><summary style="cursor:pointer; font-weight:800; color:#1d4ed8;">ℹ️ Bu mashğulot qanday işlanadi</summary><ul style="margin:0.4rem 0 0 1.1rem; padding:0;"><li>Jami 25 topşiriq: 5 ta pedagogik vaziyat, har birida 4 ta test va 1 ta yozma topşiriq.</li><li>Test: töğri javob — 1 ball, qisman töğri — 0,5 ball, noto\u02bbğri — 0 ball.</li><li>Yozma topşiriq: javobni özingiz yozing (kamida 40 söz). Nusxa köçirib qöyish mümkin emas. 15 sözdan kam javobga ball berilmaydi.</li><li>Yozma javob 4 ta mezon bö\u02bbyicha baholanadi: har bir mezon 0,25 ball. Mezonlar topşiriq matnidagi 1–4 bandlarga mos.</li><li>Vaqt — 45 daqiqa. Savollar orasida erkin ötish mümkin, yakunda «Tugatish» tugmasi bosiladi.</li><li>Natija darhol köstariladi. Yozma javob ballari dastlabki hisoblanadi va keyinchalik aniqlaştirilishi mümkin.</li></ul></details>';
+        box.innerHTML += '<details open style="margin-top:0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:10px; font-size:0.92rem; line-height:1.55; overflow:hidden;"><summary style="cursor:pointer; padding:0.6rem 0.9rem; font-weight:800; color:#1d4ed8; background:#eff6ff;">ℹ️ Bu mashğulot qanday işlanadi</summary><div style="padding:0.6rem 0.9rem 0.8rem;"><div style="margin-bottom:0.5rem;"><b>📋 Tuzilişi.</b> 5 ta pedagogik vaziyat. Har birida 4 ta test va 1 ta yozma topşiriq. Jami 25 topşiriq, vaqt — <b>60 daqiqa</b>.</div><div style="margin-bottom:0.5rem;"><b>✅ Test.</b> Töğri javob — 1 ball, qisman töğri — 0,5 ball, noto\u02bbğri — 0 ball.</div><div style="margin-bottom:0.5rem;"><b>✍️ Yozma topşiriq.</b> Javobni özingiz yozing (kamida 40 söz). Nusxa köçirib qöyish mümkin emas. 15 sözdan kam javobga ball berilmaydi. Har bir mezon 0,25 ball, jami 1 ball. Mezonlar topşiriq matnidagi 1–4 bandlarga mos: har bir bandga alohida töxtaling va javobni vaziyatga bog\u02bblab yozing.</div><div style="margin-bottom:0.5rem;"><b>⌨️ Yozuv.</b> Lotin yoki kirill — istalgan klaviaturada yozish mümkin, ikkalasi ham bir xil baholanadi.</div><div><b>📊 Natija.</b> Tugatgandan sö\u02bbng darhol köstariladi: ball, foiz, har bir topşiriq bö\u02bbyicha töğri javob va tahlil. Yozma javob ballari dastlabki hisoblanadi va keyinchalik aniqlaştirilishi mümkin.</div></div></details>';
       }
     }
     var qEl = document.getElementById('questionText');
