@@ -661,6 +661,12 @@ function updateQuestionCountForSubject(subjectVal, sessionVal) {
   if (tSelect) tSelect.disabled = true;
 }
 
+function countSessionQuestions(subjectVal, num) {
+  // case-bank (pedagogik vaziyatlar) bilan o'tadigan mashg'ulot: savollar bazada emas, case-bankda
+  if (window.CaseEngine && subjectVal && CaseEngine.applies(subjectVal, num)) return 999;
+  return (window.QUESTIONS_DB || []).filter(q => q.subject === subjectVal && Number(q.session) === num).length;
+}
+
 function refreshSessionDropdown(subjectVal) {
   const sessionSelect = document.getElementById('sessionSelect');
   if (!sessionSelect) return;
@@ -685,7 +691,7 @@ function refreshSessionDropdown(subjectVal) {
   for (let num = 5; num <= 12; num++) {
     const dInfo = matchedDates.find(d => d.num === num);
     const needQ = (is12 && !/nemis|fransuz/i.test(subjectVal || '')) ? 40 : 25;
-    const haveQ = (window.QUESTIONS_DB || []).filter(q => q.subject === subjectVal && Number(q.session) === num).length;
+    const haveQ = countSessionQuestions(subjectVal, num);
     if (haveQ >= needQ && dInfo && dInfo.date <= todayStr) {
       latestOpenSession = num;
     }
@@ -700,7 +706,8 @@ function refreshSessionDropdown(subjectVal) {
     const dInfo = matchedDates.find(d => d.num === num);
     const dateLabel = dInfo ? ` (${dInfo.label})` : '';
     const is40ForNum = is12 && !/nemis|fransuz/i.test(subjectVal || '') && (num >= 5 || (isSpecialSession4 && num === 4));
-    const qCountStr = is40ForNum ? "40 ta savol" : "25 ta savol";
+    const isCaseNum = !!(window.CaseEngine && subjectVal && CaseEngine.applies(subjectVal, num));
+    const qCountStr = isCaseNum ? "25 topshiriq, 60 daqiqa" : (is40ForNum ? "40 ta savol" : "25 ta savol");
 
     if (num <= 3) {
       opt.disabled = true;
@@ -709,7 +716,7 @@ function refreshSessionDropdown(subjectVal) {
       opt.textContent = `🔒 ${num}-mashg'ulot${dateLabel} — O'tib ketgan (Test mavjud emas)`;
     } else {
       const needQ = is40ForNum ? 40 : 25;
-      const haveQ = (window.QUESTIONS_DB || []).filter(q => q.subject === subjectVal && Number(q.session) === num).length;
+      const haveQ = countSessionQuestions(subjectVal, num);
       const dateReached = (num === 4) || (dInfo && dInfo.date <= todayStr);
 
       if (haveQ >= needQ && dateReached) {
@@ -741,9 +748,8 @@ function refreshSessionDropdown(subjectVal) {
     sessionSelect.appendChild(opt);
   }
 
-  if (!sessionSelect.value || parseInt(sessionSelect.value, 10) < 4) {
-    sessionSelect.value = String(latestOpenSession);
-  }
+  // Fan tanlanganda mashg'ulot sanadan kelib chiqib avtomatik belgilanadi (bugungi faol mashg'ulot)
+  sessionSelect.value = String(latestOpenSession);
 }
 
 function mapSubjectToKrs(raw) {
