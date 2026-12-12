@@ -12077,7 +12077,7 @@ window.QUESTIONS_DB = [
       "D": "Kiritma bölaklar"
     },
     "answer": "C",
-    "explanation": "8-sinf Sintaksis: Özi tobe bölgan bölak maʼnosini töldirib, ohang bilan ajratilgan bölak ajratilgan ikkinçi darajali bölakdir."
+    "explanation": "8-sinf Sintaksis: Özi boğlangan (izohlanayotgan) bölak maʼnosini aniqlaştirib, ohang bilan ajratilgan bölak ajratilgan bölak deyiladi."
   },
   {
     "id": "ot-30-s5",
@@ -12162,7 +12162,7 @@ window.QUESTIONS_DB = [
       "D": "Kesim ergaş gapli qöşma gap"
     },
     "answer": "A",
-    "explanation": "Boş gapdagi körsatiş olmoşi (u) bilan ifodalangan egani aniqlaştirganligi sababli ega ergaş gap hisoblanadi."
+    "explanation": "Boş gapdagi olmoş (u) bilan ifodalangan egani aniqlaştirganligi sababli ega ergaş gap hisoblanadi."
   },
   {
     "id": "ot-35-s5",
@@ -12272,12 +12272,12 @@ window.QUESTIONS_DB = [
     "session": 5,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "2-mavzu: «Kelajak soatlari» samaradorligini oşirişda pedagogning roli",
-    "question": "«Kelajak soatlari» tadbirlarining boş strategik maqsadi nimalardan iborat?",
+    "question": "«Kelajak soatlari» tadbirlarining boş strategik maqsadi nimadan iborat?",
     "options": {
       "B": "Öquvçilarning özini anglaşi, kelajakdagi kasbiy va taʼlimiy yönalişini ongli rejalaştirişiga kömaklaşiş",
-      "A": "Öquvçilarni faqat akademik nazariy bilimlar bilan çeklab öqitiş",
-      "C": "Dars jadvalidagi böş soatlarni qöşimça nazorat işlari bilan töldiriş",
-      "D": "Öquvçilarga faqat anʼanaviy kasblar röyxatini yodlatiş va qatʼiy yönaltiriş"
+      "A": "Öquvçilarning fanlar böyiça akademik bilimlarini çuqurlaştirib, olimpiadalarga tayyorlaş",
+      "C": "Darsdan taşqari tögaraklar faoliyatini muvofiqlaştiriş va baholaş tizimini yuritiş",
+      "D": "Öquvçilarga maktab bitiruv imtihonlariga tayyorgarlik körişda amaliy yordam beriş"
     },
     "answer": "B",
     "explanation": "2-ILOVA: «Kelajak soatlari» öquvçilarning özini anglaşi, şaxsiy maqsad qöyişi va ongli kasb tanlaşini taʼminlaydi.",
@@ -12306,12 +12306,12 @@ window.QUESTIONS_DB = [
     "session": 5,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "2-mavzu: «Kelajak soatlari» samaradorligini oşirişda pedagogning roli",
-    "question": "«Ona tili» doirasida global fuqarolik va barqaror rivojlaniş kompetensiyalarini şakllantirişda qaysi tuşunça markaziy örin tutadi?",
+    "question": "«Ona tili» doirasida global fuqarolik va barqaror rivojlaniş kompetensiyalarini şakllantirişda qaysi qadriyat va tuşunçalar markaziy örin tutadi?",
     "options": {
       "D": "Inson huquqlari, ijtimoiy adolat, ekologik masʼuliyat va madaniyatlararo bağrikenglik",
-      "A": "Faqat bir mamlakatning iqtisodiy yutuqlarini boşqalardan ustun qöyiş",
-      "B": "Tabiat resurslaridan çeklovlarsiz foydalaniş va faqat moddiy foydani közlaş",
-      "C": "Boşqa madaniyatlar bilan muloqotni çeklab, faqat öz şaxsiy ehtiyojlarini öylaş"
+      "A": "Milliy adabiyot namunalarini yodlaş va grammatik qoidalarni özlaştiriş",
+      "B": "Iqtisodiy samaradorlik, raqobatbardoşlik va tadbirkorlik könikmalari",
+      "C": "Axborot texnologiyalaridan foydalaniş va tezkor maʼlumot qidiriş malakasi"
     },
     "answer": "D",
     "explanation": "Global fuqarolik ekologik masʼuliyat, inson huquqlari va madaniyatlararo bağrikenglik tamoyillariga tayanadi.",
@@ -12325,13 +12325,13 @@ window.QUESTIONS_DB = [
     "topic": "2-mavzu: «Kelajak soatlari» samaradorligini oşirişda pedagogning roli",
     "question": "Öquvçida muayyan kasbga nisbatan içki motivatsiya va qatʼiy qiziqiş uyğotişda eng samarali pedagogik mexanizm qaysi?",
     "options": {
-      "A": "Amaliy loyihaviy faoliyat, soha mutaxassislari bilan jonli muloqot va real hayotiy keyslarni tahlil qiliş",
-      "B": "Öquvçining şaxsiy layoqati va qiziqişlarini inobatga olmasdan qatʼiy kasb tanlatiş",
-      "C": "Eng yuqori maoşli kasblar reytingini körsatib, barçani faqat şu sohaga majburlaş",
-      "D": "Faqat kasblar töğrisidagi matnli bukletlarni öqib beriş va konspekt qildiriş"
+      "A": "Amaliy loyihaviy faoliyat, soha mutaxassislari bilan jonli muloqot va real hayotiy vaziyatlarni tahlil qiliş",
+      "B": "Kasblar haqida keng qamrovli maʼruza öqiş va darslik matnini muhokama qiliş",
+      "C": "Mehnat bozoridagi eng yuqori maoşli kasblar reytingini taqdim etiş",
+      "D": "Kasblar töğrisidagi risolalarni öqib beriş va qisqa konspekt yozdiriş"
     },
     "answer": "A",
-    "explanation": "Içki motivatsiya real keyslar, mutaxassislar bilan jonli uçraşuv va loyihaviy faoliyat orqali mustahkamlanadi.",
+    "explanation": "Içki motivatsiya real hayotiy vaziyatlar, mutaxassislar bilan jonli uçraşuv va loyihaviy faoliyat orqali mustahkamlanadi.",
     "difficulty": "hard"
   },
   {
@@ -12343,9 +12343,9 @@ window.QUESTIONS_DB = [
     "question": "Fanlararo integratsiya asosida «Kelajak soatlari» ssenariysini loyihalaşda öqituvçining eng asosiy vazifasi nima?",
     "options": {
       "C": "Öquvçiga turli fanlarda örganilgan bilimlarni yagona real hayotiy muammoni hal qilişga yaxlit boğlab beriş",
-      "A": "Har bir fanning mavzularini alohida-alohida mustaqil ravişda bir soat içiga zörma-zöra tiqiştiriş",
-      "B": "Darslikdagi formulalarni amaliyotga boğlamasdan yodlatiş",
-      "D": "Asosiy eʼtiborni faqat bitta fanga qaratib, boşqa fanlarning ahamiyatini inkor etiş"
+      "A": "Har bir fanning mavzularini özaro boğlamasdan, bir soat içida ketma-ket alohida-alohida bayon qiliş",
+      "B": "Turli fanlarga oid nazariy qoidalarni amaliyotga boğlamasdan takrorlatiş",
+      "D": "Asosiy eʼtiborni faqat ona tili mavzusiga qaratib, boşqa fanlar materiallaridan foydalanmaslik"
     },
     "answer": "C",
     "explanation": "Fanlararo integratsiyaning mohiyati — turli fan bilimlarini real hayotiy muammoni hal etişda yaxlit vosita sifatida qöllaşdir.",
@@ -27341,13 +27341,13 @@ window.QUESTIONS_DB = [
     "topic": "Leksikologiya. Qisqartma sözlar",
     "question": "Qaysi qatorda faqat harfiy (sözlarning boş harflaridan tuzilgan) qisqartmalar berilgan?",
     "options": {
-      "A": "BMT, TDTU, YaIM",
+      "A": "BMT, TDTU, MDH",
       "B": "sm, kg, km",
       "C": "Pedinstitut, Özbekfilm",
       "D": "ÖzMU, ÖzA"
     },
     "answer": "A",
-    "explanation": "BMT, TDTU, YaIM sözlarning boş harflaridan tuzilgan; sm, kg, km şartli qisqartmalar; Pedinstitut, Özbekfilm qism qisqartmalar; ÖzMU, ÖzA aralaş qisqartmalar.",
+    "explanation": "BMT, TDTU, MDH sözlarning boş harflaridan tuzilgan; sm, kg, km şartli qisqartmalar; Pedinstitut, Özbekfilm qism qisqartmalar; ÖzMU, ÖzA aralaş qisqartmalar.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -30816,7 +30816,7 @@ window.QUESTIONS_DB = [
     "grade_span": "5-11",
     "topic": "Punktuatsiya",
     "question": "Rasmdagi gap oxiriga qaysi tiniş belgisi qöyiladi?",
-    "image": "assets/questions/s5_ona_tinish.svg",
+    "image": "assets/questions/s5_ona_tinish.svg?v=2",
     "options": {
       "A": "Söroq belgisi (?)",
       "B": "Nuqta (.)",
@@ -30857,7 +30857,7 @@ window.QUESTIONS_DB = [
       "A": "çiroyliça",
       "B": "eng çiroyli",
       "C": "çiroyligina",
-      "D": "çiroyli-çiroyli"
+      "D": "sal çiroyli"
     },
     "answer": "B",
     "explanation": "Orttirma daraja «eng» sözi bilan yasaladi: eng çiroyli.",
@@ -34936,7 +34936,7 @@ window.QUESTIONS_DB = [
       "D": "Ziyo şohiçi"
     },
     "answer": "A",
-    "explanation": "Otabekning otasi Yusufbek hoji. Mirzakarim qutidor Kumuşbibining otasi, Homid salbiy obraz, Ziyo şohiçi Otabekning döstidir.",
+    "explanation": "Otabekning otasi Yusufbek hoji. Mirzakarim qutidor Kumuşbibining otasi, Homid salbiy obraz, Ziyo şohiçi esa marğilonlik şohiçi, Rahmatning otasi.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -34963,15 +34963,15 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Adabiyot. Xalq oğzaki ijodi",
-    "question": "«Alpomiş» dostoni özbek xalq dostonlarining qaysi turiga kiradi?",
+    "question": "«Kuntuğmiş» dostoni özbek xalq dostonlarining qaysi turiga kiradi?",
     "options": {
-      "A": "Qahramonlik dostoni",
-      "B": "Romanik doston",
+      "A": "Romanik doston",
+      "B": "Qahramonlik dostoni",
       "C": "Tarixiy doston",
       "D": "Kitobiy doston"
     },
     "answer": "A",
-    "explanation": "«Alpomiş» yurt va el himoyasini kuylagan qahramonlik dostonidir.",
+    "explanation": "«Kuntuğmiş» işqiy-sarguzaşt voqealar asosiga qurilgan romanik dostondir.",
     "session": 5,
     "difficulty": "hard"
   },
