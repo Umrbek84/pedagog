@@ -16947,6 +16947,14 @@ window.TEACHERS_DB = {
       "classes": []
     },
     {
+      "name": "HO‘SINOVA SALOMATJON BEKDURDI QIZI",
+      "subject": "Texnologiya",
+      "all_krs": [
+        "Texnologiya"
+      ],
+      "classes": []
+    },
+    {
       "name": "ISMAILOVA MAFTUNA ILXOMBEK QIZI",
       "subject": "English",
       "all_krs": [
