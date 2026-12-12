@@ -1579,14 +1579,14 @@ async function handleValidateAndOpenPinModal(e) {
   let school = schoolSelect ? schoolSelect.value : '';
   if (school === 'CUSTOM_SCHOOL') school = customSchoolInput ? customSchoolInput.value.trim() : '';
   if (!school) {
-    alert("Iltimos, ta'lim muassasasi (maktab)ni tanlang yoki nomini kiriting!");
+    alert("Ta'lim muassasasi (maktab)ni tanlang yoki nomini kiriting!");
     schoolSelect?.focus();
     return;
   }
 
   const subject = subjectSelect ? subjectSelect.value : '';
   if (!subject) {
-    alert("Iltimos, KRS dars beradigan faningizni tanlang!");
+    alert("KRS dars beradigan faningizni tanlang!");
     subjectSelect?.focus();
     return;
   }
@@ -1594,7 +1594,7 @@ async function handleValidateAndOpenPinModal(e) {
   let name = teacherSelect ? teacherSelect.value : '';
   if (name === 'CUSTOM_TEACHER') name = customTeacherInput ? customTeacherInput.value.trim() : '';
   if (!name) {
-    alert("Iltimos, o'qituvchi F.I.Sh. (Familiya Ism Sharif)ingizni tanlang yoki kiriting!");
+    alert("O'qituvchi F.I.Sh. (Familiya Ism Sharif)ingizni tanlang yoki kiriting!");
     teacherSelect?.focus();
     return;
   }
@@ -1830,7 +1830,7 @@ async function handlePinSubmit() {
     const pinInput = document.getElementById('pinInput');
     const pinVal = pinInput ? pinInput.value.trim() : '';
     if (!pinVal || pinVal.length !== 4) {
-      alert("Iltimos, 4 xonali PIN-kodni to'liq kiriting!");
+      alert("4 xonali PIN-kodni to'liq kiriting!");
       pinInput?.focus();
       return;
     }
@@ -1968,7 +1968,7 @@ async function startExamSession() {
   }
 
   if (matched.length === 0) {
-    alert("Kechirasiz, tanlangan fan bo'yicha test savollari topilmadi. Iltimos, boshqa fanni tanlang!");
+    alert("Kechirasiz, tanlangan fan bo'yicha test savollari topilmadi. Boshqa fanni tanlang!");
     return;
   }
 
@@ -2800,7 +2800,7 @@ function applyLeaderboardFilters() {
         <td colspan="10" style="text-align: center; padding: 2.5rem 1rem; color: var(--text-muted);">
           <div style="font-size: 2rem; margin-bottom: 0.5rem;">🔍</div>
           <b>Tanlangan parametrlar bo'yicha natijalar topilmadi.</b><br>
-          <span style="font-size: 0.85rem; color: #64748b;">Iltimos, boshqa sana, fan yoki maktabni tanlang.</span>
+          <span style="font-size: 0.85rem; color: #64748b;">Boshqa sana, fan yoki maktabni tanlang.</span>
         </td>
       </tr>
     `;
@@ -4784,7 +4784,7 @@ async function downloadDavomatA4Jpg() {
       document.body.removeChild(clone);
     }
     console.error("html2canvas xatosi:", err);
-    alert("Rasmni yaratishda xatolik yuz berdi. Iltimos qayta urinib ko'ring yoki brauzerda 'Chop etish' orqali saqlang.");
+    alert("Rasmni yaratishda xatolik yuz berdi. Qayta urinib ko'ring yoki brauzerda 'Chop etish' orqali saqlang.");
   });
 }
 
@@ -4999,7 +4999,7 @@ async function downloadMonitoringA4Jpg() {
       document.body.removeChild(container);
     }
     console.error("html2canvas xatosi:", err);
-    alert("Rasmni yaratishda xatolik yuz berdi. Iltimos qayta urinib ko'ring.");
+    alert("Rasmni yaratishda xatolik yuz berdi. Qayta urinib ko'ring.");
   });
 }
 window.downloadMonitoringA4Jpg = downloadMonitoringA4Jpg;
