@@ -12,10 +12,10 @@ function generateTelegramBotLink(type, data) {
       .replace(/\+/g, '-')
       .replace(/\//g, '_')
       .replace(/=+$/, '');
-    return `https://t.me/zavuch_krs_bot?start=${type}_${b64}`;
+    return `https://t.me/umamatov_uz_bot?start=${type}_${b64}`;
   } catch (e) {
     console.error("Bot link yaratishda xatolik:", e);
-    return "https://t.me/zavuch_krs_bot";
+    return "https://t.me/umamatov_uz_bot";
   }
 }
 window.generateTelegramBotLink = generateTelegramBotLink;
