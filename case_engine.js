@@ -1,4 +1,4 @@
-/* Case-asosidagi baholash (5-mashg'ulot, amaliy fanlar, tajriba). Ma'lumot: cases_amaliy_s5.js (window.CASE_BANK) */
+/* Case-asosidagi baholash (5-mashg'ulot: amaliy fanlar va Ona tili). Ma'lumot: cases_amaliy_s5.js, cases_ona_s5.js (window.CASE_BANK) */
 (function () {
   'use strict';
   var SESSION = 5;
@@ -10,6 +10,7 @@
     if (k.indexOf('texnolog') >= 0) return 'Texnologiya';
     if (k.indexOf('tasviriy') >= 0 || k.indexOf('chizmachil') >= 0) return "Tasviriy san'at";
     if (k.indexOf('musiqa') >= 0) return 'Musiqa';
+    if (k.indexOf('ona tili') >= 0 || (k.indexOf('adabiyot') >= 0 && k.indexOf('rus') < 0 && k.indexOf('ingliz') < 0 && k.indexOf('nemis') < 0 && k.indexOf('fransuz') < 0)) return 'Ona tili';
     return null;
   }
   function bank() { return window.CASE_BANK || null; }
@@ -158,7 +159,7 @@
     var rub = rubricFor(blockKey);
     var W = words(text);
     var parts = splitParts(text);
-    var numbered = blockKey !== 'farq';       // differensiatsiya topshirig'ida raqamli bandlar yo'q
+    var numbered = String(blockKey).replace(/^ona_/, '') !== 'farq';       // differensiatsiya topshirig'ida raqamli bandlar yo'q
     var cw = {};
     words(caseText || '').forEach(function (w) { if (w.length >= 6) cw[w.slice(0, 6)] = 1; });
     var vals = [], allUsed = {};
