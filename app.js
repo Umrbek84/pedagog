@@ -657,6 +657,23 @@ function updateQuestionCountForSubject(subjectVal, sessionVal) {
     qSelect.value = "25";
     if (tSelect) tSelect.value = "30"; // 25 ta savolga 30 daqiqa
   }
+  // Tanlangan fan formatiga mos yozuvlar (boshqa fanlar formati ko'rsatilmaydi)
+  const optQ25 = qSelect.querySelector('option[value="25"]'), optQ40 = qSelect.querySelector('option[value="40"]');
+  const note = document.getElementById('settingsNote');
+  if (isCaseSession) {
+    const hybN = CaseEngine.hybridCount(subjectVal);
+    if (hybN) {
+      if (optQ40) optQ40.textContent = `40 topshiriq (${hybN} ta fan savoli + 25 pedagogik topshiriq)`;
+      if (note) note.textContent = `Bu mashg'ulot: ${hybN} ta fan savoli + 25 pedagogik topshiriq, jami ${hybN + 25} topshiriq, ${CaseEngine.timeLimitFor(subjectVal)} daqiqa. Foydalanuvchi tomonidan o'zgartirilmaydi.`;
+    } else {
+      if (optQ25) optQ25.textContent = "25 topshiriq (pedagogik vaziyatlar)";
+      if (note) note.textContent = "Bu mashg'ulot: 25 topshiriq (5 ta pedagogik vaziyat), 75 daqiqa. Foydalanuvchi tomonidan o'zgartirilmaydi.";
+    }
+  } else {
+    if (optQ25) optQ25.textContent = "25 ta savol (Standart KRS)";
+    if (optQ40) optQ40.textContent = "40 ta savol (12 Asosiy fan: 25 darslik + 15 DTM)";
+    if (note) note.textContent = is40Q ? "Bu mashg'ulot: 40 ta savol, 50 daqiqa. Foydalanuvchi tomonidan o'zgartirilmaydi." : "Bu mashg'ulot: 25 ta savol, 30 daqiqa. Foydalanuvchi tomonidan o'zgartirilmaydi.";
+  }
   // Qat'iy qulf: o'qituvchi o'zgartira olmaydi
   qSelect.disabled = true;
   if (tSelect) tSelect.disabled = true;
