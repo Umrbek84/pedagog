@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var SESSION = 5;
-  var TIME_LIMIT_MIN = 60;
+  var TIME_LIMIT_MIN = 75;
   var RUBRIC_KEYS = { loyiha: 1, xavfsizlik: 1, fikr: 1, farq: 1, kelajak: 1 };
 
   function canonSubject(s) {
@@ -114,6 +114,21 @@
     }
     return false;
   }
+  // bitta harf xatosiga (telefonda yozishdagi xato) chidamli o'zak solishtirish: dawiqa ~ daqiqa
+  function lev1(a, b) {
+    if (a === b) return true;
+    var la = a.length, lb = b.length;
+    if (Math.abs(la - lb) > 1) return false;
+    var i = 0; while (i < la && i < lb && a[i] === b[i]) i++;
+    if (la === lb) return a.slice(i + 1) === b.slice(i + 1);
+    if (la > lb) return a.slice(i + 1) === b.slice(i);
+    return a.slice(i) === b.slice(i + 1);
+  }
+  function stemMatch(w, p) {
+    if (w.indexOf(p) === 0) return true;
+    if (p.length < 6) return false;
+    return lev1(w.slice(0, p.length), p) || lev1(w.slice(0, p.length - 1), p);
+  }
   function matchStems(c, W) {
     // c.s dagi nechta har xil o'zak W da uchraydi (inkor bo'lmagan holda)
     function negated(idx, len) {
@@ -128,7 +143,7 @@
         var ok = true;
         for (var j = 0; j < parts.length; j++) {
           var p = parts[j], w = W[i + j];
-          if ((parts.length === 1 && p.length <= 3) ? w !== p : w.indexOf(p) !== 0) { ok = false; break; }
+          if ((parts.length === 1 && p.length <= 3) ? w !== p : !stemMatch(w, p)) { ok = false; break; }
         }
         if (ok && !negated(i, parts.length)) {
           hit++;
@@ -259,7 +274,7 @@
       box.style.display = 'block';
       box.innerHTML = '<div style="font-size:0.78rem; font-weight:800; letter-spacing:.04em; color:#2563eb; margin-bottom:0.3rem;">📌 PEDAGOGIK VAZIYAT (' + esc(q.topic) + ') — topshiriq ' + pos + '/' + perBlock + '</div>' + esc(q.caseText);
       if (idx === 0) {
-        box.innerHTML += `<details open style="margin-top:0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:10px; font-size:0.92rem; line-height:1.55; overflow:hidden;"><summary style="cursor:pointer; padding:0.6rem 0.9rem; font-weight:800; color:#1d4ed8; background:#eff6ff;">ℹ️ Bu mashg'ulot qanday ishlanadi</summary><div style="padding:0.6rem 0.9rem 0.8rem;"><div style="margin-bottom:0.5rem;"><b>📋 Tuzilishi.</b> 5 ta pedagogik vaziyat. Har birida 4 ta test va 1 ta yozma topshiriq. Jami 25 topshiriq, vaqt — <b>60 daqiqa</b>.</div><div style="margin-bottom:0.5rem;"><b>✅ Test.</b> To'g'ri javob — 1 ball, qisman to'g'ri — 0,5 ball, noto'g'ri — 0 ball.</div><div style="margin-bottom:0.5rem;"><b>✍️ Yozma topshiriq.</b> Javobni o'zingiz yozing (kamida 40 so'z). Nusxa ko'chirib qo'yish mumkin emas. Javobni 1)–4) bandlar bo'yicha, raqam qo'yib yozing: har bir band alohida baholanadi (har biri 0,25 ball, jami 1 ball). Har bandda aniq misol keltiring (son, sinf, mavzu, asbob yoki o'quvchi holati). 15 so'zdan kam javobga ball berilmaydi, 25 so'zdan kam javob ko'pi bilan 0,25 ball oladi.</div><div style="margin-bottom:0.5rem;"><b>⌨️ Yozuv.</b> Lotin yoki kirill — istalgan klaviaturada yozish mumkin, ikkalasi ham bir xil baholanadi.</div><div><b>📊 Natija.</b> Tugatgandan so'ng darhol ko'rsatiladi: ball, foiz, har bir topshiriq bo'yicha to'g'ri javob va tahlil. Yozma javob ballari dastlabki hisoblanadi va keyinroq aniqlashtirilishi mumkin.</div></div></details>`;
+        box.innerHTML += `<details open style="margin-top:0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:10px; font-size:0.92rem; line-height:1.55; overflow:hidden;"><summary style="cursor:pointer; padding:0.6rem 0.9rem; font-weight:800; color:#1d4ed8; background:#eff6ff;">ℹ️ Bu mashg'ulot qanday ishlanadi</summary><div style="padding:0.6rem 0.9rem 0.8rem;"><div style="margin-bottom:0.5rem;"><b>📋 Tuzilishi.</b> 5 ta pedagogik vaziyat. Har birida 4 ta test va 1 ta yozma topshiriq. Jami 25 topshiriq, vaqt — <b>75 daqiqa</b>.</div><div style="margin-bottom:0.5rem;"><b>✅ Test.</b> To'g'ri javob — 1 ball, qisman to'g'ri — 0,5 ball, noto'g'ri — 0 ball.</div><div style="margin-bottom:0.5rem;"><b>✍️ Yozma topshiriq.</b> Javobni o'zingiz yozing (kamida 40 so'z). Nusxa ko'chirib qo'yish mumkin emas. Javobni 1)–4) bandlar bo'yicha, raqam qo'yib yozing: har bir band alohida baholanadi (har biri 0,25 ball, jami 1 ball). Har bandda aniq misol keltiring (son, sinf, mavzu, asbob yoki o'quvchi holati). 15 so'zdan kam javobga ball berilmaydi, 25 so'zdan kam javob ko'pi bilan 0,25 ball oladi.</div><div style="margin-bottom:0.5rem;"><b>⌨️ Yozuv.</b> Lotin yoki kirill — istalgan klaviaturada yozish mumkin, ikkalasi ham bir xil baholanadi.</div><div><b>📊 Natija.</b> Tugatgandan so'ng darhol ko'rsatiladi: ball, foiz, har bir topshiriq bo'yicha to'g'ri javob va tahlil. Yozma javob ballari dastlabki hisoblanadi va keyinroq aniqlashtirilishi mumkin.</div></div></details>`;
       }
     }
     var qEl = document.getElementById('questionText');

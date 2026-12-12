@@ -648,7 +648,7 @@ function updateQuestionCountForSubject(subjectVal, sessionVal) {
   const isCaseSession = !!(window.CaseEngine && subjectVal && CaseEngine.applies(subjectVal, sNum));
   if (isCaseSession) {
     qSelect.value = "25";
-    if (tSelect) tSelect.value = "60"; // case: 25 topshiriq / 60 daqiqa
+    if (tSelect) tSelect.value = "75"; // case: 25 topshiriq / 75 daqiqa
   } else if (is40Q) {
     qSelect.value = "40";
     if (tSelect) tSelect.value = "50"; // 40 ta savolga 50 daqiqa
@@ -707,7 +707,7 @@ function refreshSessionDropdown(subjectVal) {
     const dateLabel = dInfo ? ` (${dInfo.label})` : '';
     const is40ForNum = is12 && !/nemis|fransuz/i.test(subjectVal || '') && (num >= 5 || (isSpecialSession4 && num === 4));
     const isCaseNum = !!(window.CaseEngine && subjectVal && CaseEngine.applies(subjectVal, num));
-    const qCountStr = isCaseNum ? "25 topshiriq, 60 daqiqa" : (is40ForNum ? "40 ta savol" : "25 ta savol");
+    const qCountStr = isCaseNum ? "25 topshiriq, 75 daqiqa" : (is40ForNum ? "40 ta savol" : "25 ta savol");
 
     if (num <= 3) {
       opt.disabled = true;
@@ -2190,11 +2190,27 @@ function openFinishModal() {
   const answeredCount = Object.keys(state.userAnswers).length;
   const unansweredCount = total - answeredCount;
 
+  // Pedagogik vaziyat mashg'ulotida: bo'sh yoki juda qisqa yozma topshiriqlar haqida ogohlantirish
+  let caseNote = '';
+  if (state.activeQuestions[0] && state.activeQuestions[0].isCase) {
+    let blank = 0, short = 0;
+    state.activeQuestions.forEach((q, i) => {
+      if (q.ctype !== 'mcq') {
+        const t = String(state.userAnswers[i] || '').trim();
+        const w = t ? t.split(/\s+/).length : 0;
+        if (!w) blank++; else if (w < 25) short++;
+      }
+    });
+    if (blank + short > 0) {
+      caseNote = `<br><span style="color: var(--danger); font-weight: 700;">✍️ Yozma topshiriqlardan ${blank} tasi bo'sh, ${short} tasi 25 so'zdan kam.</span> Har bir yozma topshiriq 1 ballgacha beradi. To'liq yozilmasa ball yo'qoladi. Orqaga qaytib to'ldirishingiz mumkin.`;
+    }
+  }
+
   const warnEl = document.getElementById('modalWarningText');
   if (unansweredCount > 0) {
-    warnEl.innerHTML = `Siz jami <b>${total}</b> ta savoldan <b>${answeredCount}</b> tasiga javob berdingiz.<br><span style="color: var(--danger); font-weight: 700;">${unansweredCount} ta savol belgilanmagan!</span>`;
+    warnEl.innerHTML = `Siz jami <b>${total}</b> ta savoldan <b>${answeredCount}</b> tasiga javob berdingiz.<br><span style="color: var(--danger); font-weight: 700;">${unansweredCount} ta savol belgilanmagan!</span>` + caseNote;
   } else {
-    warnEl.innerHTML = `Siz barcha <b>${total}</b> ta savolga to'liq javob berdingiz. Natijani ko'rishga tayyormisiz?`;
+    warnEl.innerHTML = `Siz barcha <b>${total}</b> ta savolga to'liq javob berdingiz. Natijani ko'rishga tayyormisiz?` + caseNote;
   }
 
   document.getElementById('confirmModal').classList.add('open');
