@@ -14,10 +14,30 @@
     return null;
   }
   function bank() { return window.CASE_BANK || null; }
+  // Ona tili: interfeys yozuvlari yangi yozuvda (ö ş ç ğ); boşqa fanlarda özgarmaydi
+  function yy(s) {
+    return String(s == null ? '' : s)
+      .replace(/([oO])[ʻ‘’`']/g, function (m, a) { return a === 'o' ? 'ö' : 'Ö'; })
+      .replace(/g[ʻ‘’`']/g, 'ğ').replace(/G[ʻ‘’`']/g, 'Ğ')
+      .replace(/SH/g, 'Ş').replace(/Sh/g, 'Ş').replace(/sh/g, 'ş')
+      .replace(/CH/g, 'Ç').replace(/Ch/g, 'Ç').replace(/ch/g, 'ç')
+      .replace(/([A-Za-zÖöŞşÇçĞğ])['’](?=[A-Za-z])/g, '$1ʼ');
+  }
+  function isOna(q) { return !!q && /^ona-/.test(String(q.caseId || '')); }
+  function yyTree(root) {
+    if (!root || !document.createTreeWalker) return;
+    var tw = document.createTreeWalker(root, 4, null), n, list = [];
+    while ((n = tw.nextNode())) list.push(n);
+    list.forEach(function (t) {
+      var p = t.parentNode;
+      if (p && p.closest && p.closest('[data-raw],textarea')) return;
+      t.nodeValue = yy(t.nodeValue);
+    });
+  }
   // Aralash format: bazadagi fan savollari (milliy sertifikat uslubi) + pedagogik mahorat topshiriqlari
   var HYBRID = { 'Ona tili': 15 };
-  // Aralash formatdagi fan savollari uchun tekshirilgan (Gemini) savollar ro'yxati
-  var HYBRID_POOL = { 'Ona tili': ['ot-26-s5','ot-28-s5','ot-29-s5','ot-30-s5','ot-31-s5','ot-32-s5','ot-33-s5','ot-34-s5','ot-35-s5','ot-36-s5','ot-37-s5','ot-38-s5','ot-39-s5','ot-40-s5','bmba-ona-6-s5','bmba-ona-14-s5','vz-ona-1-s5','vz-ona-3-s5','vz-ona-5-s5','vz-ona-8-s5','vz-ona-11-s5','vz-ona-13-s5'] };
+  // Aralash formatdagi fan savollari havzasi: null = shu fan va maşğulotning barça savollari (Ona tili 5-maşğulot: 53 ta, har öqituvçiga 15 tasi tasodifiy)
+  var HYBRID_POOL = {};
   function hybridPool(subject) { var c = canonSubject(subject); return (c && HYBRID_POOL[c]) || null; }
   function hybridCount(subject) { var c = canonSubject(subject); return (c && HYBRID[c]) || 0; }
   function timeLimitFor(subject) { return TIME_LIMIT_MIN + hybridCount(subject); }
@@ -289,6 +309,7 @@
   // state: app.js state obyekti; hooks: {save, update}
   function renderQuestion(q, st, hooks) {
     var idx = st.currentIndex;
+    var T = isOna(q) ? yy : function (x) { return x; };
     var box = ensureStimulus();
     var perBlock = 5;
     var pos = (q.itemIdx || 0) + 1;
@@ -303,6 +324,7 @@
         box.innerHTML += `<details open style="margin-top:0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:10px; font-size:0.92rem; line-height:1.55; overflow:hidden;"><summary style="cursor:pointer; padding:0.6rem 0.9rem; font-weight:800; color:#1d4ed8; background:#eff6ff;">ℹ️ Bu mashg'ulot qanday ishlanadi</summary><div style="padding:0.6rem 0.9rem 0.8rem;"><div style="margin-bottom:0.5rem;"><b>📋 Tuzilishi.</b> 5 ta pedagogik vaziyat. Har birida 4 ta test va 1 ta yozma topshiriq. Jami 25 topshiriq${hybridCount(st.teacherInfo && st.teacherInfo.subject) ? ' (undan oldin ' + hybridCount(st.teacherInfo.subject) + ' ta fan savoli beriladi)' : ''}, vaqt — <b>${timeLimitFor(st.teacherInfo && st.teacherInfo.subject)} daqiqa</b>.</div><div style="margin-bottom:0.5rem;"><b>✅ Test.</b> To'g'ri javob — 1 ball, qisman to'g'ri — 0,5 ball, noto'g'ri — 0 ball.</div><div style="margin-bottom:0.5rem;"><b>✍️ Yozma topshiriq.</b> Javobni o'zingiz yozing (kamida 40 so'z). Nusxa ko'chirib qo'yish mumkin emas. Javobni 1)–4) bandlar bo'yicha, raqam qo'yib yozing: har bir band alohida baholanadi (har biri 0,25 ball, jami 1 ball). Har bandda aniq misol keltiring (son, sinf, mavzu, asbob yoki o'quvchi holati). 15 so'zdan kam javobga ball berilmaydi, 25 so'zdan kam javob ko'pi bilan 0,25 ball oladi.</div><div style="margin-bottom:0.5rem;"><b>⌨️ Yozuv.</b> Lotin yoki kirill — istalgan klaviaturada yozish mumkin, ikkalasi ham bir xil baholanadi.</div><div><b>📊 Natija.</b> Tugatgandan so'ng darhol ko'rsatiladi: ball, foiz, har bir topshiriq bo'yicha to'g'ri javob va tahlil. Yozma javob ballari dastlabki hisoblanadi va keyinroq aniqlashtirilishi mumkin.</div></div></details>`;
       }
     }
+    if (isOna(q)) { yyTree(box); yyTree(document.getElementById('currentQGrade')); }
     var qEl = document.getElementById('questionText');
     qEl.textContent = (idx + 1) + '. ' + q.question;
     qEl.style.whiteSpace = 'pre-wrap';
@@ -332,7 +354,7 @@
       var ta = document.createElement('textarea');
       ta.id = 'caseOpenText';
       ta.rows = 9;
-      ta.placeholder = "Javobingizni shu yerga o'zingiz yozing (kamida 40 so'z, 4–6 gap). Savoldagi har bir bandga alohida to'xtaling.";
+      ta.placeholder = T("Javobingizni shu yerga o'zingiz yozing (kamida 40 so'z, 4–6 gap). Savoldagi har bir bandga alohida to'xtaling.");
       ta.style.cssText = 'width:100%; box-sizing:border-box; padding:0.75rem; border:2px solid #cbd5e1; border-radius:8px; font:inherit; font-size:0.97rem; line-height:1.5; resize:vertical;';
       ta.value = st.userAnswers[idx] || '';
       var info = document.createElement('div');
@@ -341,7 +363,7 @@
       function upd() {
         var t = ta.value;
         var n = (t.trim().match(/\S+/g) || []).length;
-        info.textContent = 'So\'zlar soni: ' + n + (n < 40 ? ' (kamida 40 so\'z yozing)' : '') + '. Javobni o\'zingiz yozing: nusxa qo\'yish o\'chirilgan.';
+        info.textContent = T('So\'zlar soni: ' + n + (n < 40 ? ' (kamida 40 so\'z yozing)' : '') + '. Javobni o\'zingiz yozing: nusxa qo\'yish o\'chirilgan.');
         if (t.trim()) st.userAnswers[idx] = t; else delete st.userAnswers[idx];
         hooks.save(true); hooks.nav();
       }
@@ -352,17 +374,17 @@
         var big = (t === 'insertText' || t === 'insertReplacementText') && e.data && e.data.length > 40;
         if (/^(insertFromPaste|insertFromPasteAsQuotation|insertFromDrop|insertFromYank)$/.test(t) || big) {
           e.preventDefault();
-          if (hooks.toast) hooks.toast("Javobni o'zingiz yozing: nusxa qo'yish o'chirilgan.", '✍️');
+          if (hooks.toast) hooks.toast(T("Javobni o'zingiz yozing: nusxa qo'yish o'chirilgan."), '✍️');
         }
       });
       ta.addEventListener('contextmenu', function (e) { e.preventDefault(); });
       ['paste', 'drop', 'dragover'].forEach(function (ev) {
-        ta.addEventListener(ev, function (e) { e.preventDefault(); if (hooks.toast) hooks.toast("Javobni o'zingiz yozing: nusxa qo'yish o'chirilgan.", '✍️'); });
+        ta.addEventListener(ev, function (e) { e.preventDefault(); if (hooks.toast) hooks.toast(T("Javobni o'zingiz yozing: nusxa qo'yish o'chirilgan."), '✍️'); });
       });
       wrap.appendChild(ta); wrap.appendChild(info);
       container.parentNode.insertBefore(wrap, container.nextSibling);
       var n0 = (ta.value.trim().match(/\S+/g) || []).length;
-      info.textContent = 'So\'zlar soni: ' + n0 + (n0 < 25 ? ' (kamida 25–40 so\'z yozish tavsiya etiladi)' : '') + '. Javobni o\'zingiz yozing: nusxa qo\'yish o\'chirilgan.';
+      info.textContent = T('So\'zlar soni: ' + n0 + (n0 < 25 ? ' (kamida 25–40 so\'z yozish tavsiya etiladi)' : '') + '. Javobni o\'zingiz yozing: nusxa qo\'yish o\'chirilgan.');
     }
   }
 
@@ -393,7 +415,7 @@
         return '<div style="display:flex; gap:0.5rem; font-size:0.88rem; padding:2px 0;"><b style="color:' + (vv >= 1 ? '#059669' : (ok ? '#d97706' : '#dc2626')) + ';">' + (vv >= 1 ? '✓' : (ok ? '◐' : '✗')) + '</b><span>' + esc(c.k) + '</span></div>';
       }).join('');
       body = '<div style="margin-top:0.5rem; font-size:0.8rem; color:var(--text-muted);">Sizning javobingiz:</div>' +
-        '<div style="white-space:pre-wrap; padding:0.6rem 0.8rem; background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; font-size:0.92rem;">' + (t ? esc(t) : '<i>Javob yozilmagan</i>') + '</div>' +
+        '<div data-raw="1" style="white-space:pre-wrap; padding:0.6rem 0.8rem; background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; font-size:0.92rem;">' + (t ? esc(t) : '<i>Javob yozilmagan</i>') + '</div>' +
         '<div style="margin-top:0.6rem; font-size:0.84rem; font-weight:700;">Javobda mezonlar bo\'yicha nimalar ko\'rinadi:</div>' + rows +
         (t && res.note ? '<div style="margin-top:0.4rem; font-size:0.82rem; color:#92400e;">' + (res.note === 'short' ? 'Javob juda qisqa (15 so\'zdan kam): ball berilmadi.' : res.note === 'mid' ? 'Javob qisqa (40 so\'zdan kam): ball cheklandi.' : res.note === 'noparts' ? 'Javob 1)–4) bandlarga bo\'lib yozilmagan: ball cheklandi.' : 'Javobda so\'zlar takrorlangan: ball mutaxassis ko\'rigidan keyin aniqlashtiriladi.') + '</div>' : '') +
         '<div style="margin-top:0.5rem; padding:0.5rem 0.75rem; background:var(--bg); border-radius:var(--radius-sm); font-size:0.82rem; color:var(--text-muted);">📖 <b>Eslatma:</b> ochiq javoblar dastlab avtomatik, so\'ng mutaxassis ko\'rigi bilan aniqlashtiriladi.</div>';
@@ -401,6 +423,7 @@
     d.innerHTML = head +
       '<div class="review-q-header"><span><b>' + (idx + 1) + '-topshiriq</b> (' + esc(q.topic) + ')</span><span style="font-weight:700; color:' + col + ';">' + label + '</span></div>' +
       '<div class="review-q-text">' + esc(q.question) + '</div>' + body;
+    if (isOna(q)) yyTree(d);
     return d;
   }
 
