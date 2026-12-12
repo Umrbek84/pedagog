@@ -12068,7 +12068,7 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "8-sinf Sintaksis. Ajratilgan bo'laklar",
+    "topic": "8-sinf Sintaksis",
     "question": "Gapda alohida ohang bilan aytilib, o'zi bog'langan bo'lak ma'nosini aniqlashtiruvchi bo'laklar nima deyiladi?",
     "options": {
       "C": "Ajratilgan bo'laklar",
@@ -12088,7 +12088,7 @@ window.QUESTIONS_DB = [
     "topic": "8-sinf Adabiyot. Zahiriddin Muhammad Bobur",
     "question": "Zahiriddin Muhammad Boburning dunyo tarixshunosligida tengsiz deb e'tirof etilgan memuar asari qaysi?",
     "options": {
-      "D": "'Boburnoma' ('Vaqoe')",
+      "D": "'Boburnoma'",
       "A": "'Aruz risolasi'",
       "B": "'Xatti Boburiy'",
       "C": "'Mubayyin'"
@@ -12128,7 +12128,7 @@ window.QUESTIONS_DB = [
       "D": "Murakkab qo'shma gap"
     },
     "answer": "B",
-    "explanation": "9-sinf Ona tili: Sodda gaplari bog'lovchisiz, faqat intonatsiya orqali birikkan qo'shma gap — bog'lovchisiz qo'shma gap deyiladi."
+    "explanation": "Sodda gaplari bog'lovchisiz, faqat ohang va ma'no orqali birikkan qo'shma gap bog'lovchisiz qo'shma gap deyiladi."
   },
   {
     "id": "ot-33-s5",
@@ -12136,13 +12136,13 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "9-sinf Adabiyot. Abdulla Qodiriy ijodi",
+    "topic": "9-sinf Adabiyot",
     "question": "O'zbek adabiyotidagi birinchi tarixiy roman qaysi va u kimning qalamiga mansub?",
     "options": {
       "D": "'O'tkan kunlar' — Abdulla Qodiriy",
       "A": "'Yulduzli tunlar' — Pirimqul Qodirov",
       "B": "'Navoiy' — Oybek",
-      "C": "'Kecha va kunduz' — Cho'lpon"
+      "C": "'Qutlug' qon' — Oybek"
     },
     "answer": "D",
     "explanation": "Abdulla Qodiriyning 'O'tkan kunlar' romani o'zbek adabiyotidagi ilk tarixiy romandir."
@@ -12170,10 +12170,10 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "9-sinf Adabiyot. Cho'lpon ijodi",
+    "topic": "9-sinf Adabiyot",
     "question": "'Go'zal', 'Binafsha', 'Ko'ngil' kabi otashin she'rlar va 'Kecha va kunduz' romani muallifi bo'lgan ulug' jadid adibi kim?",
     "options": {
-      "B": "Abdulhamid Sulaymon o'g'li Cho'lpon",
+      "B": "Cho'lpon",
       "A": "Mahmudxo'ja Behbudiy",
       "C": "Fitrat",
       "D": "Hamza Hakimzoda Niyoziy"
@@ -12187,7 +12187,7 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "10-sinf Tilshunoslik. Nutq uslublari va publitsistik uslub",
+    "topic": "10-sinf Uslubshunoslik",
     "question": "Ommaviy axborot vositalarida (gazeta, jurnal, televideniye) jamiyatning dolzarb masalalarini yoritishda qaysi nutq uslubi yetakchi hisoblanadi?",
     "options": {
       "C": "Publitsistik uslub",
@@ -12204,7 +12204,7 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "10-sinf Adabiyot. She'r san'atlari (Tazod va Tajnis)",
+    "topic": "10-sinf Adabiyot. She'riy san'atlar",
     "question": "She'rda ma'no jihatdan bir-biriga qarama-qarshi bo'lgan so'zlarning keltirilishi qaysi badiiy san'at deb ataladi?",
     "options": {
       "A": "Tazod san'ati",
@@ -12221,7 +12221,7 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Sintaksis. Ko'p komponentli murakkab qo'shma gap",
+    "topic": "11-sinf Sintaksis",
     "question": "Uch yoki undan ortiq sodda gaplardan tashkil topgan, turli xil bog'lanish vositalarini o'zida birlashtirgan sintaktik butunlik nima deyiladi?",
     "options": {
       "B": "Murakkab qo'shma gap",
@@ -12255,7 +12255,7 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Adabiyot. Erkin Vohidov va Abdulla Oripov",
+    "topic": "11-sinf Adabiyot. Mustaqillik davri she'riyati",
     "question": "'O'zbegim' qasidasi hamda 'Nido' dostoni muallifi bo'lgan O'zbekiston Qahramoni kim?",
     "options": {
       "D": "Erkin Vohidov",

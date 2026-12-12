@@ -17,7 +17,7 @@
   // Aralash format: bazadagi fan savollari (milliy sertifikat uslubi) + pedagogik mahorat topshiriqlari
   var HYBRID = { 'Ona tili': 15 };
   // Aralash formatdagi fan savollari uchun tekshirilgan (Gemini) savollar ro'yxati
-  var HYBRID_POOL = { 'Ona tili': ['ot-26-s5','ot-28-s5','ot-29-s5','ot-30-s5','ot-31-s5','ot-32-s5','ot-33-s5','ot-34-s5','ot-35-s5','ot-36-s5','ot-37-s5','ot-38-s5','ot-39-s5','ot-40-s5','bmba-ona-6-s5','bmba-ona-14-s5','vz-ona-1-s5','vz-ona-3-s5','vz-ona-5-s5','vz-ona-8-s5','vz-ona-11-s5','vz-ona-13-s5','vz-ona-18-s5','vz-ona-20-s5','vz-ona-22-s5','vz-ona-24-s5','vz-ona-27-s5','vz-ona-29-s5','vz-ona-31-s5'] };
+  var HYBRID_POOL = { 'Ona tili': ['ot-26-s5','ot-28-s5','ot-29-s5','ot-30-s5','ot-31-s5','ot-32-s5','ot-33-s5','ot-34-s5','ot-35-s5','ot-36-s5','ot-37-s5','ot-38-s5','ot-39-s5','ot-40-s5','bmba-ona-6-s5','bmba-ona-14-s5','vz-ona-1-s5','vz-ona-3-s5','vz-ona-5-s5','vz-ona-8-s5','vz-ona-11-s5','vz-ona-13-s5'] };
   function hybridPool(subject) { var c = canonSubject(subject); return (c && HYBRID_POOL[c]) || null; }
   function hybridCount(subject) { var c = canonSubject(subject); return (c && HYBRID[c]) || 0; }
   function timeLimitFor(subject) { return TIME_LIMIT_MIN + hybridCount(subject); }

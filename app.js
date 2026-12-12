@@ -2551,6 +2551,8 @@ function shuffleQuestionOptions(q) {
     const keys = ['A', 'B', 'C', 'D'];
     if (!q || !q.options || !q.answer) return q;
     if (!keys.every(k => typeof q.options[k] === 'string' && q.options[k].trim())) return q;
+    // Rasmli savol: variantlar rasmning özida, tugmalarda «A variant» yozuvi — harf almaşmasin
+    if (q.image && keys.every(k => /^[A-D]\s*variant$/i.test(q.options[k].trim()))) return q;
     const txt = keys.map(k => q.options[k]).join(' | ');
     if (/barcha|hammasi|hamma javob|yuqoridagi|hech biri|birortasi|to'g'ri javob yo'q|\b[A-D]\s*(va|hamda|,|va\/yoki)\s*[A-D]\b|\b[A-D]\s*,\s*[A-D]\b/i.test(txt)) return q;
     const orig = String(q.answer).toUpperCase();
