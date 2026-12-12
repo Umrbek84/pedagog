@@ -155,16 +155,33 @@
     });
     return { hit: hit, used: used };
   }
-  function scoreOpen(text, blockKey, caseText) {
+  // topshiriq matnidan ko'chirilgan (3 so'zli ketma-ketlik mos keladigan) so'zlarni olib tashlaydi; raqamlar qoladi
+  function dropCopied(arr, tri) {
+    if (!tri) return arr;
+    var mark = {};
+    for (var i = 0; i + 3 <= arr.length; i++) {
+      if (tri[arr[i] + ' ' + arr[i + 1] + ' ' + arr[i + 2]]) { mark[i] = 1; mark[i + 1] = 1; mark[i + 2] = 1; }
+    }
+    return arr.filter(function (w, k) { return !mark[k] || /^[0-9]+$/.test(w); });
+  }
+  function scoreOpen(text, blockKey, caseText, taskText) {
     var rub = rubricFor(blockKey);
     var W = words(text);
+    var tri = null;
+    if (taskText) {
+      var T = words(taskText);
+      if (T.length >= 3) { tri = {}; for (var ti = 0; ti + 3 <= T.length; ti++) tri[T[ti] + ' ' + T[ti + 1] + ' ' + T[ti + 2]] = 1; }
+    }
+    var W0 = W.length;
+    W = dropCopied(W, tri);
+    var copyShare = W0 ? (W0 - W.length) / W0 : 0;
     var parts = splitParts(text);
     var numbered = String(blockKey).replace(/^ona_/, '') !== 'farq';       // differensiatsiya topshirig'ida raqamli bandlar yo'q
     var cw = {};
     words(caseText || '').forEach(function (w) { if (w.length >= 6) cw[w.slice(0, 6)] = 1; });
     var vals = [], allUsed = {};
     rub.forEach(function (c, i) {
-      var seg = (numbered && parts) ? words(parts[i]) : W;
+      var seg = (numbered && parts) ? dropCopied(words(parts[i]), tri) : W;
       var m = matchStems(c, seg);
       var v = 0;
       if (m.hit >= 2 && hasConcrete(seg, cw)) v = 1;
@@ -182,8 +199,9 @@
     if (W.length < 15) { score = 0; note = 'short'; }
     else if (W.length < 25) { score = Math.min(score, 0.25); note = 'mid'; }
     else if (W.length < 40) { score = Math.min(score, 0.5); note = 'mid'; }
-    if (W.length >= 15 && (uniqRatio < 0.55 || density > 0.4)) { score = Math.min(score, 0.25); note = 'stuff'; }
-    return { met: vals.map(function (v) { return v > 0; }), vals: vals, score: score, words: W.length, short: W.length < 40, note: note, manual: note === 'stuff' || note === 'noparts', rubric: rub };
+    if (W.length >= 15 && (uniqRatio < 0.55 || density > 0.6)) { score = Math.min(score, 0.25); note = 'stuff'; }
+    if (copyShare > 0.4) { score = Math.min(score, 0.25); note = 'copy'; }
+    return { met: vals.map(function (v) { return v > 0; }), vals: vals, score: score, words: W.length, short: W.length < 40, note: note, manual: note === 'stuff' || note === 'noparts' || note === 'copy', rubric: rub };
   }
 
   // ball: 0..1
@@ -191,7 +209,7 @@
     if (!q || !q.isCase) return 0;
     if (q.ctype === 'mcq') return ans && q.w[ans] != null ? q.w[ans] : 0;
     var t = (ans || '').trim();
-    return t ? scoreOpen(t, q.blockKey, q.caseText).score : 0;
+    return t ? scoreOpen(t, q.blockKey, q.caseText, q.question).score : 0;
   }
   function isFull(q, ans) { return score(q, ans) >= 0.999; }
 
@@ -233,7 +251,7 @@
       if (v.charAt(0) !== '~') return { user: '', sc: 0, text: '' };
       var text = '';
       try { text = decodeURIComponent(v.slice(1)); } catch (e) { text = v.slice(1); }
-      var res = scoreOpen(text, q.blockKey, q.caseText);
+      var res = scoreOpen(text, q.blockKey, q.caseText, q.question);
       return { user: text, sc: res.score, text: text, res: res };
     }
     var L = v.toUpperCase();
@@ -362,7 +380,7 @@
         (cls === 'partial' ? '<div style="margin-top:0.5rem; font-size:0.84rem; color:#92400e;">Tanlangan javob qisman maqbul: yo\'nalish to\'g\'ri, lekin to\'liq emas.</div>' : '');
     } else {
       var t = (ans || '').trim();
-      var res = t ? scoreOpen(t, q.blockKey, q.caseText) : { met: [], vals: [], rubric: rubricFor(q.blockKey), short: false };
+      var res = t ? scoreOpen(t, q.blockKey, q.caseText, q.question) : { met: [], vals: [], rubric: rubricFor(q.blockKey), short: false };
       var rows = res.rubric.map(function (c, i) {
         var vv = res.vals ? res.vals[i] : (res.met[i] ? 1 : 0), ok = vv > 0;
         return '<div style="display:flex; gap:0.5rem; font-size:0.88rem; padding:2px 0;"><b style="color:' + (vv >= 1 ? '#059669' : (ok ? '#d97706' : '#dc2626')) + ';">' + (vv >= 1 ? '✓' : (ok ? '◐' : '✗')) + '</b><span>' + esc(c.k) + '</span></div>';
