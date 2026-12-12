@@ -2497,52 +2497,34 @@ function saveResultRecord(record) {
 // REVIEW LIST (MOBILE RESPONSIVE & ORTHOGRAPHY)
 // ==========================================
 function renderReviewList() {
+  // Faqat savol raqamlari va natija belgisi ko'rsatiladi: to'g'ri javob va tanlangan variant ochilmaydi
   const container = document.getElementById('reviewContainer');
   container.innerHTML = '';
-
+  const grid = document.createElement('div');
+  grid.style.cssText = 'display:grid; grid-template-columns:repeat(auto-fill,minmax(64px,1fr)); gap:0.5rem;';
   state.activeQuestions.forEach((q, idx) => {
-    if (q.isCase && window.CaseEngine) { container.appendChild(CaseEngine.reviewItem(q, state.userAnswers[idx], idx)); return; }
     const userChoice = state.userAnswers[idx] || null;
-    const isCorrect = userChoice && (userChoice.toUpperCase() === q.answer.toUpperCase());
-
-    const item = document.createElement('div');
-    item.className = `review-item ${isCorrect ? 'correct' : 'wrong'}`;
-
-    const userAnsText = userChoice 
-      ? `${userChoice}) ${formatCleanMath(q.options[userChoice] || '')}`
-      : "Belgilanmagan (Javob berilmadi)";
-    const correctAnsText = `${q.answer}) ${formatCleanMath(q.options[q.answer] || '')}`;
-
-    item.innerHTML = `
-      <div class="review-q-header">
-        <span><b>${idx + 1}-savol</b> (${escapeHtml(q.grade || 'Maktab')}-sinf • ${escapeHtml(q.topic || 'Darslik')})</span>
-        <span style="font-weight: 700; color: ${isCorrect ? 'var(--accent)' : 'var(--danger)'};">
-          ${isCorrect ? '✓ To\'g\'ri' : '✗ Noto\'g\'ri'}
-        </span>
-      </div>
-      <div class="review-q-text">${escapeHtml(formatCleanMath(q.question))}</div>
-      ${q.image ? `<div style="margin: 0.5rem 0;"><img src="${q.image}" style="max-width: 100%; ${/vz_/.test(q.image) ? '' : 'max-height: 220px;'} border-radius: 6px;"></div>` : ''}
-      <div class="review-ans-row">
-        <div>
-          <span style="font-size: 0.8rem; color: var(--text-muted);">Sizning javobingiz:</span><br>
-          <span class="ans-badge ${isCorrect ? 'user-correct' : 'user-wrong'}">${escapeHtml(userAnsText)}</span>
-        </div>
-        ${!isCorrect ? `
-          <div>
-            <span style="font-size: 0.8rem; color: var(--text-muted);">Darslikdagi to'g'ri javob:</span><br>
-            <span class="ans-badge correct-ans">${escapeHtml(correctAnsText)}</span>
-          </div>
-        ` : ''}
-      </div>
-      ${q.explanation ? `
-        <div style="margin-top: 0.75rem; font-size: 0.82rem; color: var(--text-muted); background: var(--bg); padding: 0.5rem 0.75rem; border-radius: var(--radius-sm);">
-          📖 <b>Izoh:</b> ${escapeHtml(q.explanation)}
-        </div>
-      ` : ''}
-    `;
-
-    container.appendChild(item);
+    let st;
+    if (q.isCase && window.CaseEngine) {
+      const sc = CaseEngine.score(q, state.userAnswers[idx]);
+      st = sc >= 0.999 ? 'ok' : (sc > 0 ? 'part' : 'bad');
+    } else {
+      st = (userChoice && String(userChoice).toUpperCase() === String(q.answer).toUpperCase()) ? 'ok' : 'bad';
+    }
+    const col = st === 'ok' ? '#059669' : (st === 'part' ? '#d97706' : '#dc2626');
+    const bg = st === 'ok' ? '#ecfdf5' : (st === 'part' ? '#fffbeb' : '#fef2f2');
+    const mark = st === 'ok' ? '✓' : (st === 'part' ? '◐' : '✗');
+    const chip = document.createElement('div');
+    chip.className = 'review-item ' + (st === 'ok' ? 'correct' : 'wrong');
+    chip.style.cssText = 'margin:0; padding:0.5rem 0.25rem; text-align:center; border:2px solid ' + col + '; background:' + bg + '; color:' + col + '; border-radius:10px; font-weight:700;';
+    chip.innerHTML = '<div style="font-size:1.05rem;">' + (idx + 1) + '</div><div style="font-size:1.1rem;">' + mark + '</div>';
+    grid.appendChild(chip);
   });
+  container.appendChild(grid);
+  const lg = document.createElement('div');
+  lg.style.cssText = 'margin-top:0.75rem; font-size:0.85rem; color:#64748b;';
+  lg.textContent = "✓ — to'g'ri, ✗ — xato" + (state.activeQuestions.some(q => q.isCase) ? ', ◐ — qisman' : '') + '.';
+  container.appendChild(lg);
 }
 
 function handleRestart() {
