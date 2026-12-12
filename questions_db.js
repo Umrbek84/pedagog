@@ -11932,16 +11932,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "5-sinf Leksikologiya. Sinonimlar",
-    "question": "Yozilishi har xil, ammo ma'nosi bir-biriga yaqin yoki bir xil bo'lgan so'zlar nima deb ataladi?",
+    "topic": "5-sinf Leksikologiya",
+    "question": "Yozilişi har xil, ammo maʼnosi bir-biriga yaqin yoki bir xil bölgan sözlar nima deb ataladi?",
     "options": {
-      "A": "Sinonimlar (ma'nodoshar)",
-      "B": "Antonimlar (zid ma'nolilar)",
+      "A": "Sinonimlar (maʼnodoşlar)",
+      "B": "Antonimlar (zid maʼnolilar)",
       "C": "Paronimlar",
-      "D": "Omonimlar (shakldoshlar)"
+      "D": "Omonimlar (şakldoşlar)"
     },
     "answer": "A",
-    "explanation": "5-sinf Ona tili: Shakli har xil, ma'nosi bir xil yoki yaqin so'zlar sinonimlar deyiladi (masalan: chiroyli, go'zal, zebo)."
+    "explanation": "5-sinf Ona tili: Şakli har xil, maʼnosi bir xil yoki yaqin sözlar sinonimlar deyiladi (masalan: çiroyli, gözal, zebo)."
   },
   {
     "id": "ot-22-s5",
@@ -11949,16 +11949,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "5-sinf Morfologiya. Otning kelishiklari",
-    "question": "O'zbek tilida nechta kelishik mavjud va ularning qaysi biri qo'shimchaga ega emas?",
+    "topic": "5-sinf Morfologiya. Otning kelişiklari",
+    "question": "Özbek tilida neçta kelişik mavjud va ularning qaysi biri qöşimçaga ega emas?",
     "options": {
-      "B": "6 ta; Bosh kelishik qo'shimchaga ega emas",
-      "A": "5 ta; Qaratqich kelishigi",
-      "C": "7 ta; Tushum kelishigi",
-      "D": "4 ta; O'rin-payt kelishigi"
+      "A": "5 ta; qaratqiç kelişigi",
+      "B": "6 ta; boş kelişik",
+      "C": "7 ta; tuşum kelişigi",
+      "D": "4 ta; örin-payt kelişigi"
     },
     "answer": "B",
-    "explanation": "Kelishiklar 6 ta: bosh, qaratqich, tushum, jo'nalish, o'rin-payt, chiqish. Bosh kelishik maxsus qo'shimchaga ega emas."
+    "explanation": "Kelişiklar 6 ta: boş, qaratqiç, tuşum, jönaliş, örin-payt, çiqiş. Boş kelişik maxsus qöşimçaga ega emas."
   },
   {
     "id": "ot-23-s5",
@@ -11966,16 +11966,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "6-sinf Morfologiya. Olmoshlar",
-    "question": "'Men, sen, u, biz, siz, ular' olmoshlari ma'no jihatdan qaysi guruhga mansub?",
+    "topic": "6-sinf Morfologiya. Olmoşlar",
+    "question": "«Men, sen, u, biz, siz, ular» olmoşlari maʼno jihatdan qaysi guruhga mansub?",
     "options": {
-      "C": "Kishilik olmoshlari",
-      "A": "O'zlik olmoshlari",
-      "B": "Ko'rsatish olmoshlari",
-      "D": "So'roq olmoshlari"
+      "C": "Kişilik olmoşlari",
+      "A": "Özlik olmoşlari",
+      "B": "Körsatiş olmoşlari",
+      "D": "Söroq olmoşlari"
     },
     "answer": "C",
-    "explanation": "6-sinf Ona tili: Uchala shaxsni ifodalovchi olmoshlar kishilik olmoshlari hisoblanadi."
+    "explanation": "6-sinf Ona tili: Uçala şaxsni ifodalovçi olmoşlar kişilik olmoşlari hisoblanadi."
   },
   {
     "id": "ot-24-s5",
@@ -11983,16 +11983,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "6-sinf Adabiyot. Xalq og'zaki ijodi (Dostonlar)",
-    "question": "O'zbek xalq qahramonlik eposining gultoji bo'lgan eng mashhur xalq dostoni qaysi?",
+    "topic": "6-sinf Adabiyot. Xalq oğzaki ijodi (Dostonlar)",
+    "question": "Özbek xalq qahramonlik eposining gultoji bölgan eng maşhur xalq dostoni qaysi?",
     "options": {
-      "D": "'Alpomish' dostoni",
-      "A": "'Ravshan' dostoni",
-      "B": "'Kuntug'mish' dostoni",
-      "C": "'Rustamxon' dostoni"
+      "D": "«Alpomiş» dostoni",
+      "A": "«Ravşan» dostoni",
+      "B": "«Kuntuğmiş» dostoni",
+      "C": "«Rustamxon» dostoni"
     },
     "answer": "D",
-    "explanation": "6-sinf Adabiyot: 'Alpomish' dostoni o'zbek xalqining eng yirik qahramonlik eposidir."
+    "explanation": "6-sinf Adabiyot: «Alpomiş» dostoni özbek xalqining eng yirik qahramonlik eposidir."
   },
   {
     "id": "ot-25-s5",
@@ -12000,16 +12000,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "7-sinf Morfologiya. Fe'l zamonlari",
-    "question": "Hozirgi paytda davom etayotgan harakatni bildiruvchi fe'l shakli qaysi qatorda to'g'ri berilgan?",
+    "topic": "7-sinf Morfologiya. Feʼl zamonlari",
+    "question": "Hozirgi paytda davom etayotgan harakatni bildiruvçi feʼl şakli qaysi qatorda töğri berilgan?",
     "options": {
-      "B": "Yozmoqda, o'qiyapti",
-      "A": "Yozmoqchi, o'qimoqchi",
-      "C": "Yozadi, o'qiydi",
-      "D": "Yozdi, o'qidi"
+      "B": "Yozmoqda, öqiyapti",
+      "A": "Yozmoqçi, öqimoqçi",
+      "C": "Yozadi, öqiydi",
+      "D": "Yozdi, öqidi"
     },
     "answer": "B",
-    "explanation": "-moqda, -(a)yotir, -(a)yapti qo'shimchalari hozirgi zamon davom fe'lini yasaydi."
+    "explanation": "-moqda, -(a)yotir, -(a)yapti qöşimçalari hozirgi zamon davom feʼlini yasaydi."
   },
   {
     "id": "ot-26-s5",
@@ -12017,16 +12017,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "7-sinf Adabiyot. Alisher Navoiy hayoti va ijodi",
-    "question": "Alisher Navoiy qaysi asari orqali turkiy tilning boyligi va qudratini fors tili bilan qiyoslab isbotlab bergan?",
+    "topic": "7-sinf Adabiyot. Alişer Navoiy hayoti va ijodi",
+    "question": "Alişer Navoiy qaysi asari orqali turkiy tilning boyligi va qudratini fors tili bilan qiyoslab isbotlab bergan?",
     "options": {
-      "C": "'Muhokamat ul-lug'atayn'",
-      "A": "'Lison ut-tayr'",
-      "B": "'Xamsa'",
-      "D": "'Majolis un-nafois'"
+      "C": "«Muhokamat ul-luğatayn»",
+      "A": "«Lison ut-tayr»",
+      "B": "«Xamsa»",
+      "D": "«Majolis un-nafois»"
     },
     "answer": "C",
-    "explanation": "Alisher Navoiy 1499-yilda yozgan 'Muhokamat ul-lug'atayn' ('Ikki til muhokamasi') asarida turkiy tilning ustunligini ilmiy asoslab bergan."
+    "explanation": "Alişer Navoiy 1499-yilda yozgan «Muhokamat ul-luğatayn» («Ikki til muhokamasi») asarida turkiy tilning ustunligini ilmiy asoslab bergan."
   },
   {
     "id": "ot-27-s5",
@@ -12034,16 +12034,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "7-sinf Morfologiya. Ravish",
-    "question": "Qanday? Qay tarzda? so'roqlariga javob bo'lib, harakatning belgisini bildiruvchi mustaqil so'z turkumi nima?",
+    "topic": "7-sinf Morfologiya",
+    "question": "«Qay tarzda?», «Qaçon?», «Qayerda?» söroqlariga javob bölib, harakat yoki holatning belgisini bildiruvçi mustaqil söz turkumi qaysi?",
     "options": {
-      "D": "Ravish",
-      "A": "Olmosh",
+      "D": "Raviş",
+      "A": "Olmoş",
       "B": "Sifat",
       "C": "Son"
     },
     "answer": "D",
-    "explanation": "7-sinf Ona tili: Harakat va holatning belgisini, paytini, o'rnini bildiruvchi so'z turkumi ravish deyiladi (masalan: tez, sekin, do'stona)."
+    "explanation": "7-sinf Ona tili: Harakat va holatning belgisini, paytini, örnini bildiruvçi söz turkumi raviş deyiladi (masalan: tez, sekin, döstona)."
   },
   {
     "id": "ot-28-s5",
@@ -12051,16 +12051,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "8-sinf Sintaksis. So'z birikmasi",
-    "question": "So'z birikmasidagi so'zlar o'zaro qanday sintaktik aloqa yo'llari bilan birikadi?",
+    "topic": "8-sinf Sintaksis. Söz birikmasi",
+    "question": "Söz birikmasidagi sözlar özaro qanday sintaktik aloqa yöllari bilan birikadi?",
     "options": {
-      "A": "Boshqaruv, moslashuv, bitishuv",
-      "B": "Uyushish, ajralish, qo'shilish",
-      "C": "Ergashish, bog'lanish, ziddiyat",
+      "A": "Boşqaruv, moslaşuv, bitişuv",
+      "B": "Uyuşiş, ajraliş, qöşiliş",
+      "C": "Ergaşiş, boğlaniş, ziddiyat",
       "D": "Tobe, hokim, mustaqil"
     },
     "answer": "A",
-    "explanation": "8-sinf Sintaksis: So'z birikmasida tobe so'z hokim so'zga moslashuv, boshqaruv yoki bitishuv yo'li bilan bog'lanadi."
+    "explanation": "8-sinf Sintaksis: Söz birikmasida tobe söz hokim sözga moslaşuv, boşqaruv yoki bitişuv yöli bilan boğlanadi."
   },
   {
     "id": "ot-29-s5",
@@ -12069,15 +12069,15 @@ window.QUESTIONS_DB = [
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "8-sinf Sintaksis",
-    "question": "Gapda alohida ohang bilan aytilib, o'zi bog'langan bo'lak ma'nosini aniqlashtiruvchi bo'laklar nima deyiladi?",
+    "question": "Gapda alohida ohang bilan aytilib, özi boğlangan bölak maʼnosini aniqlaştiruvçi bölaklar nima deyiladi?",
     "options": {
-      "C": "Ajratilgan bo'laklar",
+      "C": "Ajratilgan bölaklar",
       "A": "Undalmalar",
-      "B": "Uyushiq bo'laklar",
-      "D": "Kiritma bo'laklar"
+      "B": "Uyuşiq bölaklar",
+      "D": "Kiritma bölaklar"
     },
     "answer": "C",
-    "explanation": "8-sinf Sintaksis: O'zi tobe bo'lgan bo'lak ma'nosini to'ldirib, ohang bilan ajratilgan bo'lak ajratilgan ikkinchi darajali bo'lakdir."
+    "explanation": "8-sinf Sintaksis: Özi tobe bölgan bölak maʼnosini töldirib, ohang bilan ajratilgan bölak ajratilgan ikkinçi darajali bölakdir."
   },
   {
     "id": "ot-30-s5",
@@ -12086,15 +12086,15 @@ window.QUESTIONS_DB = [
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "8-sinf Adabiyot. Zahiriddin Muhammad Bobur",
-    "question": "Zahiriddin Muhammad Boburning dunyo tarixshunosligida tengsiz deb e'tirof etilgan memuar asari qaysi?",
+    "question": "Zahiriddin Muhammad Boburning dunyo tarixşunosligida tengsiz deb eʼtirof etilgan memuar asari qaysi?",
     "options": {
-      "D": "'Boburnoma'",
-      "A": "'Aruz risolasi'",
-      "B": "'Xatti Boburiy'",
-      "C": "'Mubayyin'"
+      "D": "«Boburnoma»",
+      "A": "«Aruz risolasi»",
+      "B": "«Xatti Boburiy»",
+      "C": "«Mubayyin»"
     },
     "answer": "D",
-    "explanation": "'Boburnoma' — Boburning hayoti, yurishlari, geografik va tabiiy ma'lumotlarni o'z ichiga olgan bebaho tarixiy-memuar asardir."
+    "explanation": "«Boburnoma» — Boburning hayoti, yurişlari, geografik va tabiiy maʼlumotlarni öz içiga olgan bebaho tarixiy-memuar asardir."
   },
   {
     "id": "ot-31-s5",
@@ -12102,16 +12102,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "8-sinf Sintaksis. Undalma va tinish belgilari",
-    "question": "Gap o'rtasida kelgan undalma qanday tinish belgilari bilan ajratiladi?",
+    "topic": "8-sinf Sintaksis. Undalma va tiniş belgilari",
+    "question": "Gap örtasida kelgan undalma qanday tiniş belgilari bilan ajratiladi?",
     "options": {
       "A": "Har ikki tomonidan vergul bilan",
-      "B": "Faqat oldidan vergul qo'yiladi",
+      "B": "Faqat oldidan vergul qöyiladi",
       "C": "Faqat qavsga olinadi",
       "D": "Oldidan ikki nuqta, ketidan tire bilan"
     },
     "answer": "A",
-    "explanation": "Undalma gap o'rtasida kelsa, ikki tomonidan ham vergul qo'yiladi (masalan: Sen, o'g'lim, elga xizmat qil)."
+    "explanation": "Undalma gap örtasida kelsa, ikki tomonidan ham vergul qöyiladi (masalan: Sen, öğlim, elga xizmat qil)."
   },
   {
     "id": "ot-32-s5",
@@ -12119,16 +12119,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "9-sinf Sintaksis. Qo'shma gap turlari",
-    "question": "Tarkibidagi sodda gaplar faqat ohang va ma'no jihatdan bog'lanib, bog'lovchi vositalar qatnashmagan qo'shma gap nima deyiladi?",
+    "topic": "9-sinf Sintaksis. Qöşma gap turlari",
+    "question": "Tarkibidagi sodda gaplar faqat ohang va maʼno jihatdan boğlanib, boğlovçi vositalar qatnaşmagan qöşma gap nima deyiladi?",
     "options": {
-      "B": "Bog'lovchisiz qo'shma gap",
-      "A": "Bog'langan qo'shma gap",
-      "C": "Ergashgan qo'shma gap",
-      "D": "Murakkab qo'shma gap"
+      "B": "Boğlovçisiz qöşma gap",
+      "A": "Boğlangan qöşma gap",
+      "C": "Ergaşgan qöşma gap",
+      "D": "Murakkab qöşma gap"
     },
     "answer": "B",
-    "explanation": "Sodda gaplari bog'lovchisiz, faqat ohang va ma'no orqali birikkan qo'shma gap bog'lovchisiz qo'shma gap deyiladi."
+    "explanation": "Sodda gaplari boğlovçisiz, faqat ohang va maʼno orqali birikkan qöşma gap boğlovçisiz qöşma gap deyiladi."
   },
   {
     "id": "ot-33-s5",
@@ -12137,15 +12137,15 @@ window.QUESTIONS_DB = [
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "9-sinf Adabiyot",
-    "question": "O'zbek adabiyotidagi birinchi tarixiy roman qaysi va u kimning qalamiga mansub?",
+    "question": "Özbek adabiyotidagi birinçi tarixiy roman qaysi va u kimning qalamiga mansub?",
     "options": {
-      "D": "'O'tkan kunlar' — Abdulla Qodiriy",
-      "A": "'Yulduzli tunlar' — Pirimqul Qodirov",
-      "B": "'Navoiy' — Oybek",
-      "C": "'Qutlug' qon' — Oybek"
+      "D": "«Ötkan kunlar» — Abdulla Qodiriy",
+      "A": "«Yulduzli tunlar» — Pirimqul Qodirov",
+      "B": "«Navoiy» — Oybek",
+      "C": "«Qutluğ qon» — Oybek"
     },
     "answer": "D",
-    "explanation": "Abdulla Qodiriyning 'O'tkan kunlar' romani o'zbek adabiyotidagi ilk tarixiy romandir."
+    "explanation": "Abdulla Qodiriyning «Ötkan kunlar» romani özbek adabiyotidagi ilk tarixiy romandir."
   },
   {
     "id": "ot-34-s5",
@@ -12153,16 +12153,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "9-sinf Sintaksis. Ergashgan qo'shma gap",
-    "question": "'Kimki mehnat qilsa, u albatta rohatini ko'radi.' Ushbu gap ergashgan qo'shma gapning qaysi turiga kiradi?",
+    "topic": "9-sinf Sintaksis. Ergaşgan qöşma gap",
+    "question": "«Kimki mehnat qilsa, u albatta rohatini köradi.» Uşbu gap ergaşgan qöşma gapning qaysi turiga kiradi?",
     "options": {
-      "A": "Ega ergash gapli qo'shma gap",
-      "B": "Hol ergash gapli qo'shma gap",
-      "C": "To'ldiruvchi ergash gapli qo'shma gap",
-      "D": "Kesim ergash gapli qo'shma gap"
+      "A": "Ega ergaş gapli qöşma gap",
+      "B": "Hol ergaş gapli qöşma gap",
+      "C": "Töldiruvçi ergaş gapli qöşma gap",
+      "D": "Kesim ergaş gapli qöşma gap"
     },
     "answer": "A",
-    "explanation": "Bosh gapdagi ko'rsatish olmoshi (u) bilan ifodalangan egani aniqlashtirganligi sababli ega ergash gap hisoblanadi."
+    "explanation": "Boş gapdagi körsatiş olmoşi (u) bilan ifodalangan egani aniqlaştirganligi sababli ega ergaş gap hisoblanadi."
   },
   {
     "id": "ot-35-s5",
@@ -12171,15 +12171,15 @@ window.QUESTIONS_DB = [
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "9-sinf Adabiyot",
-    "question": "'Go'zal', 'Binafsha', 'Ko'ngil' kabi otashin she'rlar va 'Kecha va kunduz' romani muallifi bo'lgan ulug' jadid adibi kim?",
+    "question": "«Gözal», «Binafşa», «Köngil» kabi otaşin şeʼrlar va «Keça va kunduz» romani muallifi bölgan uluğ jadid adibi kim?",
     "options": {
-      "B": "Cho'lpon",
-      "A": "Mahmudxo'ja Behbudiy",
+      "B": "Çölpon",
+      "A": "Mahmudxöja Behbudiy",
       "C": "Fitrat",
       "D": "Hamza Hakimzoda Niyoziy"
     },
     "answer": "B",
-    "explanation": "Abdulhamid Cho'lpon milliy uyg'onish davrining zabardast shoiri va 'Kecha va kunduz' romani muallifidir."
+    "explanation": "Abdulhamid Çölpon milliy uyğoniş davrining zabardast şoiri va «Keça va kunduz» romani muallifidir."
   },
   {
     "id": "ot-36-s5",
@@ -12187,16 +12187,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "10-sinf Uslubshunoslik",
-    "question": "Ommaviy axborot vositalarida (gazeta, jurnal, televideniye) jamiyatning dolzarb masalalarini yoritishda qaysi nutq uslubi yetakchi hisoblanadi?",
+    "topic": "10-sinf Uslubşunoslik",
+    "question": "Ommaviy axborot vositalarida (gazeta, jurnal, televideniye) jamiyatning dolzarb masalalarini yoritişda qaysi nutq uslubi yetakçi hisoblanadi?",
     "options": {
       "C": "Publitsistik uslub",
       "A": "Ilmiy uslub",
       "B": "Rasmiy-idoraviy uslub",
-      "D": "So'zlashuv uslubi"
+      "D": "Sözlaşuv uslubi"
     },
     "answer": "C",
-    "explanation": "Publitsistik uslub ta'sirchanlik, ommaviylik, mantiqiylik xususiyatiga ega bo'lib, ijtimoiy-siyosiy hayotni aks ettiradi."
+    "explanation": "Publitsistik uslub taʼsirçanlik, ommaviylik, mantiqiylik xususiyatiga ega bölib, ijtimoiy-siyosiy hayotni aks ettiradi."
   },
   {
     "id": "ot-37-s5",
@@ -12204,16 +12204,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "10-sinf Adabiyot. She'riy san'atlar",
-    "question": "She'rda ma'no jihatdan bir-biriga qarama-qarshi bo'lgan so'zlarning keltirilishi qaysi badiiy san'at deb ataladi?",
+    "topic": "10-sinf Adabiyot. Şeʼriy sanʼatlar",
+    "question": "Şeʼrda maʼno jihatdan bir-biriga qarama-qarşi bölgan sözlarning keltirilişi qaysi badiiy sanʼat deb ataladi?",
     "options": {
-      "A": "Tazod san'ati",
-      "B": "Talmeh san'ati",
-      "C": "Tashbeh san'ati",
-      "D": "Tajnis san'ati"
+      "A": "Tazod sanʼati",
+      "B": "Talmeh sanʼati",
+      "C": "Taşbeh sanʼati",
+      "D": "Tajnis sanʼati"
     },
     "answer": "A",
-    "explanation": "Tazod (zidlik) — she'rda qarama-qarshi ma'noli so'zlarni (masalan: kecha va kunduz, shodlik va g'am) qo'llash san'ati."
+    "explanation": "Tazod (zidlik) — şeʼrda qarama-qarşi maʼnoli sözlarni (masalan: keça va kunduz, şodlik va ğam) qöllaş sanʼati."
   },
   {
     "id": "ot-38-s5",
@@ -12222,15 +12222,15 @@ window.QUESTIONS_DB = [
     "difficulty": "hard",
     "grade_span": "5-11",
     "topic": "11-sinf Sintaksis",
-    "question": "Uch yoki undan ortiq sodda gaplardan tashkil topgan, turli xil bog'lanish vositalarini o'zida birlashtirgan sintaktik butunlik nima deyiladi?",
+    "question": "Uç yoki undan ortiq sodda gaplardan taşkil topgan, turli xil boğlaniş vositalarini özida birlaştirgan sintaktik butunlik nima deyiladi?",
     "options": {
-      "B": "Murakkab qo'shma gap",
-      "A": "So'z-gap",
+      "B": "Murakkab qöşma gap",
+      "A": "Söz-gap",
       "C": "Yoyiq sodda gap",
-      "D": "Ajratilgan bo'lakli gap"
+      "D": "Ajratilgan bölakli gap"
     },
     "answer": "B",
-    "explanation": "11-sinf Sintaksis: Uch va undan ortiq komponentli, ham bog'langan, ham ergashgan yoki bog'lovchisiz aloqaga ega gap murakkab qo'shma gapdir."
+    "explanation": "11-sinf Sintaksis: Uç va undan ortiq komponentli, ham boğlangan, ham ergaşgan yoki boğlovçisiz aloqaga ega gap murakkab qöşma gapdir."
   },
   {
     "id": "ot-39-s5",
@@ -12239,15 +12239,15 @@ window.QUESTIONS_DB = [
     "difficulty": "hard",
     "grade_span": "5-11",
     "topic": "11-sinf Adabiyot. Aruz vazni asoslari",
-    "question": "Aruz vazni nimalarning tartibli takrorlanishiga asoslanadi?",
+    "question": "Aruz vazni nimalarning tartibli takrorlanişiga asoslanadi?",
     "options": {
-      "C": "Qisqa va cho'ziq hijolarning qonuniy almashinuviga",
-      "A": "Qofiyadosh so'zlarning bosh harflariga",
-      "B": "Faqat urg'uli va urg'usiz bo'g'inlarga",
-      "D": "Faqat hijolarning son-sanog'ining tengligiga"
+      "C": "Qisqa va çöziq hijolarning qonuniy almaşinuviga",
+      "A": "Qofiyadoş sözlarning boş harflariga",
+      "B": "Faqat urğuli va urğusiz böğinlarga",
+      "D": "Faqat hijolarning son-sanoğining tengligiga"
     },
     "answer": "C",
-    "explanation": "Aruz vazni qisqa (v) va cho'ziq (-) hijolarning qat'iy tizimli va musiqiy o'lchov (ruknlar) asosida almashinishiga tayanadi."
+    "explanation": "Aruz vazni qisqa (v) va çöziq (-) hijolarning qatʼiy tizimli va musiqiy ölçov (ruknlar) asosida almaşinişiga tayanadi."
   },
   {
     "id": "ot-40-s5",
@@ -12255,8 +12255,8 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Adabiyot. Mustaqillik davri she'riyati",
-    "question": "'O'zbegim' qasidasi hamda 'Nido' dostoni muallifi bo'lgan O'zbekiston Qahramoni kim?",
+    "topic": "11-sinf Adabiyot. Mustaqillik davri şeʼriyati",
+    "question": "«Özbegim» qasidasi hamda «Nido» dostoni muallifi bölgan Özbekiston Qahramoni kim?",
     "options": {
       "D": "Erkin Vohidov",
       "A": "Muhammad Yusuf",
@@ -12264,23 +12264,23 @@ window.QUESTIONS_DB = [
       "C": "Rauf Parfi"
     },
     "answer": "D",
-    "explanation": "'O'zbegim' qasidasi va 'Ruhlar isyoni', 'Nido' dostonlari shoir Erkin Vohidov qalamiga mansub bo'lib, unga O'zbekiston Qahramoni unvoni berilgan."
+    "explanation": "«Özbegim» qasidasi va «Ruhlar isyoni», «Nido» dostonlari şoir Erkin Vohidov qalamiga mansub bölib, unga Özbekiston Qahramoni unvoni berilgan."
   },
   {
     "id": "ot-krs-6-s5",
     "subject": "Ona tili",
     "session": 5,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "'Kelajak soatlari' tadbirlarining bosh strategik maqsadi nimalardan iborat?",
+    "topic": "2-mavzu: «Kelajak soatlari» samaradorligini oşirişda pedagogning roli",
+    "question": "«Kelajak soatlari» tadbirlarining boş strategik maqsadi nimalardan iborat?",
     "options": {
-      "B": "O'quvchilarning o'zini anglashi, kelajakdagi kasbiy va ta'limiy yo'nalishini ongli rejalashtirishiga ko'maklashish",
-      "A": "O'quvchilarni faqat akademik nazariy bilimlar bilan cheklab o'qitish",
-      "C": "Dars jadvalidagi bo'sh soatlarni qo'shimcha nazorat ishlari bilan to'ldirish",
-      "D": "O'quvchilarga faqat an'anaviy kasblar ro'yxatini yodlatish va qat'iy yo'naltirish"
+      "B": "Öquvçilarning özini anglaşi, kelajakdagi kasbiy va taʼlimiy yönalişini ongli rejalaştirişiga kömaklaşiş",
+      "A": "Öquvçilarni faqat akademik nazariy bilimlar bilan çeklab öqitiş",
+      "C": "Dars jadvalidagi böş soatlarni qöşimça nazorat işlari bilan töldiriş",
+      "D": "Öquvçilarga faqat anʼanaviy kasblar röyxatini yodlatiş va qatʼiy yönaltiriş"
     },
     "answer": "B",
-    "explanation": "2-ILOVA: 'Kelajak soatlari' o'quvchilarning o'zini anglashi, shaxsiy maqsad qo'yishi va ongli kasb tanlashini ta'minlaydi.",
+    "explanation": "2-ILOVA: «Kelajak soatlari» öquvçilarning özini anglaşi, şaxsiy maqsad qöyişi va ongli kasb tanlaşini taʼminlaydi.",
     "difficulty": "medium"
   },
   {
@@ -12288,16 +12288,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "session": 5,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "XXI asr kompetensiyalarining '4C' modeli tarkibiga qaysi ko'nikmalar to'plami kiradi?",
+    "topic": "2-mavzu: «Kelajak soatlari» samaradorligini oşirişda pedagogning roli",
+    "question": "XXI asr kompetensiyalarining «4C» modeli tarkibiga qaysi könikmalar töplami kiradi?",
     "options": {
-      "C": "Tanqidiy fikrlash, ijodkorlik, muloqot va hamkorlik (Critical thinking, Creativity, Communication, Collaboration)",
-      "A": "Boshqarish, jazolash, baholash va tekshirish (Control, Penalty, Grading, Checking)",
-      "B": "Texnika xavfsizligi, chizma chizish, yozma nutq va hisobot tayyorlash",
-      "D": "Yodlash, takrorlash, hisoblash va tez o'qish (Memorization, Repetition, Calculation, Speed)"
+      "A": "Boşqariş, jazolaş, baholaş va tekşiriş",
+      "B": "Texnika xavfsizligi, çizma çiziş, yozma nutq va hisobot tayyorlaş",
+      "C": "Tanqidiy fikrlaş, ijodkorlik, muloqot va hamkorlik",
+      "D": "Yodlaş, takrorlaş, hisoblaş va tez öqiş"
     },
     "answer": "C",
-    "explanation": "4C modeli — zamonaviy dunyoda talab etiladigan to'rtta asosiy kompetensiya: tanqidiy fikrlash, kreativlik, kommunikatsiya va kollaboratsiya.",
+    "explanation": "4C modeli — zamonaviy dunyoda talab etiladigan törtta asosiy kompetensiya: tanqidiy fikrlaş, ijodkorlik, muloqot va hamkorlik.",
     "difficulty": "medium"
   },
   {
@@ -12305,16 +12305,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "session": 5,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "'Ona tili' doirasida global fuqarolik va barqaror rivojlanish kompetensiyalarini shakllantirishda qaysi tushuncha markaziy o'rin tutadi?",
+    "topic": "2-mavzu: «Kelajak soatlari» samaradorligini oşirişda pedagogning roli",
+    "question": "«Ona tili» doirasida global fuqarolik va barqaror rivojlaniş kompetensiyalarini şakllantirişda qaysi tuşunça markaziy örin tutadi?",
     "options": {
-      "D": "Inson huquqlari, ijtimoiy adolat, ekologik mas'uliyat va madaniyatlararo bag'rikenglik",
-      "A": "Faqat bir mamlakatning iqtisodiy yutuqlarini boshqalardan ustun qo'yish",
-      "B": "Tabiat resurslaridan cheklovlarsiz foydalanish va faqat moddiy foydani ko'zlash",
-      "C": "Boshqa madaniyatlar bilan muloqotni cheklab, faqat o'z shaxsiy ehtiyojlarini o'ylash"
+      "D": "Inson huquqlari, ijtimoiy adolat, ekologik masʼuliyat va madaniyatlararo bağrikenglik",
+      "A": "Faqat bir mamlakatning iqtisodiy yutuqlarini boşqalardan ustun qöyiş",
+      "B": "Tabiat resurslaridan çeklovlarsiz foydalaniş va faqat moddiy foydani közlaş",
+      "C": "Boşqa madaniyatlar bilan muloqotni çeklab, faqat öz şaxsiy ehtiyojlarini öylaş"
     },
     "answer": "D",
-    "explanation": "Global fuqarolik ekologik mas'uliyat, inson huquqlari va madaniyatlararo bag'rikenglik tamoyillariga tayanadi.",
+    "explanation": "Global fuqarolik ekologik masʼuliyat, inson huquqlari va madaniyatlararo bağrikenglik tamoyillariga tayanadi.",
     "difficulty": "medium"
   },
   {
@@ -12322,16 +12322,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "session": 5,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "O'quvchida muayyan kasbga nisbatan ichki motivatsiya va qat'iy qiziqish uyg'otishda eng samarali pedagogik mexanizm qaysi?",
+    "topic": "2-mavzu: «Kelajak soatlari» samaradorligini oşirişda pedagogning roli",
+    "question": "Öquvçida muayyan kasbga nisbatan içki motivatsiya va qatʼiy qiziqiş uyğotişda eng samarali pedagogik mexanizm qaysi?",
     "options": {
-      "A": "Amaliy loyihaviy faoliyat, soha mutaxassislari bilan jonli muloqot va real hayotiy keyslarni tahlil qilish",
-      "B": "O'quvchining shaxsiy layoqati va qiziqishlarini inobatga olmasdan qat'iy kasb tanlatish",
-      "C": "Eng yuqori maoshli kasblar reytingini ko'rsatib, barchani faqat shu sohaga majburlash",
-      "D": "Faqat kasblar to'g'risidagi matnli bukletlarni o'qib berish va konspekt qildirish"
+      "A": "Amaliy loyihaviy faoliyat, soha mutaxassislari bilan jonli muloqot va real hayotiy keyslarni tahlil qiliş",
+      "B": "Öquvçining şaxsiy layoqati va qiziqişlarini inobatga olmasdan qatʼiy kasb tanlatiş",
+      "C": "Eng yuqori maoşli kasblar reytingini körsatib, barçani faqat şu sohaga majburlaş",
+      "D": "Faqat kasblar töğrisidagi matnli bukletlarni öqib beriş va konspekt qildiriş"
     },
     "answer": "A",
-    "explanation": "Ichki motivatsiya real keyslar, mutaxassislar bilan jonli uchrashuv va loyihaviy faoliyat orqali mustahkamlanadi.",
+    "explanation": "Içki motivatsiya real keyslar, mutaxassislar bilan jonli uçraşuv va loyihaviy faoliyat orqali mustahkamlanadi.",
     "difficulty": "hard"
   },
   {
@@ -12339,16 +12339,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "session": 5,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "Fanlararo integratsiya asosida 'Kelajak soatlari' ssenariysini loyihalashda o'qituvchining eng asosiy vazifasi nima?",
+    "topic": "2-mavzu: «Kelajak soatlari» samaradorligini oşirişda pedagogning roli",
+    "question": "Fanlararo integratsiya asosida «Kelajak soatlari» ssenariysini loyihalaşda öqituvçining eng asosiy vazifasi nima?",
     "options": {
-      "C": "O'quvchiga turli fanlarda o'rganilgan bilimlarni yagona real hayotiy muammoni hal qilishga yaxlit bog'lab berish",
-      "A": "Har bir fanning mavzularini alohida-alohida mustaqil ravishda bir soat ichiga zo'rma-zo'ra tiqishtirish",
-      "B": "Darslikdagi formulalarni amaliyotga bog'lamasdan yodlatish",
-      "D": "Asosiy e'tiborni faqat bitta fanga qaratib, boshqa fanlarning ahamiyatini inkor etish"
+      "C": "Öquvçiga turli fanlarda örganilgan bilimlarni yagona real hayotiy muammoni hal qilişga yaxlit boğlab beriş",
+      "A": "Har bir fanning mavzularini alohida-alohida mustaqil ravişda bir soat içiga zörma-zöra tiqiştiriş",
+      "B": "Darslikdagi formulalarni amaliyotga boğlamasdan yodlatiş",
+      "D": "Asosiy eʼtiborni faqat bitta fanga qaratib, boşqa fanlarning ahamiyatini inkor etiş"
     },
     "answer": "C",
-    "explanation": "Fanlararo integratsiyaning mohiyati — turli fan bilimlarini real hayotiy muammoni hal etishda yaxlit vosita sifatida qo'llashdir.",
+    "explanation": "Fanlararo integratsiyaning mohiyati — turli fan bilimlarini real hayotiy muammoni hal etişda yaxlit vosita sifatida qöllaşdir.",
     "difficulty": "hard"
   },
   {
@@ -27321,8 +27321,8 @@ window.QUESTIONS_DB = [
     "id": "tm-ona-5-1",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "Quyidagilardan qaysi biri jarangsiz undosh?",
+    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovuşlar, böğin, urğu)",
+    "question": "Quyidagilardan qaysi biri jarangsiz undoş?",
     "options": {
       "A": "z",
       "B": "d",
@@ -27330,7 +27330,7 @@ window.QUESTIONS_DB = [
       "D": "b"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: p",
+    "explanation": "Jarangsiz undoşlar ovoz iştirokisiz, faqat şovqindan hosil böladi: p, t, k, q, s, ş, ç, f, x, h. z, d, b jarangli undoşlar.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -27338,16 +27338,16 @@ window.QUESTIONS_DB = [
     "id": "tm-ona-5-4",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "Bo'g'inli qisqartmalarga (murakkab qisqartmalarning bir turi) to'g'ri misol keltirilgan qatorni toping.",
+    "topic": "Leksikologiya. Qisqartma sözlar",
+    "question": "Qaysi qatorda faqat harfiy (sözlarning boş harflaridan tuzilgan) qisqartmalar berilgan?",
     "options": {
-      "A": "Pedinstitut, UzAuto",
-      "B": "sm, kg",
-      "C": "BMT, TDTU",
-      "D": "O'zMU"
+      "A": "BMT, TDTU, YaIM",
+      "B": "sm, kg, km",
+      "C": "Pedinstitut, Özbekfilm",
+      "D": "ÖzMU, ÖzA"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: Pedinstitut, UzAuto",
+    "explanation": "BMT, TDTU, YaIM sözlarning boş harflaridan tuzilgan; sm, kg, km şartli qisqartmalar; Pedinstitut, Özbekfilm qism qisqartmalar; ÖzMU, ÖzA aralaş qisqartmalar.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -27355,16 +27355,16 @@ window.QUESTIONS_DB = [
     "id": "tm-ona-5-5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "O'zbek tilida bo'g'in ko'chirishda asosiy qoida qanday?",
+    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovuşlar, böğin, urğu)",
+    "question": "Özbek tilida böğin köçirişda asosiy qoida qanday?",
     "options": {
-      "A": "So'z o'rtasidan istalgan yerdan ajratsa bo'ladi",
-      "B": "Istalgan joydan ko'chirsa bo'ladi",
-      "C": "Faqat ikki harfdan iborat qismlarni ko'chirish mumkin",
-      "D": "Bo'g'inlar asosida ko'chiriladi: ikki unli orasidagi undosh keyingi bo'g'inga o'tadi; ikki undosh bo'lsa, biri oldingi, biri keyingi bo'g'inda qoladi; bitta harfli bo'g'in ko'chirilmaydi"
+      "A": "Sözning istalgan harfidan keyin ajratib köçiriladi",
+      "B": "Faqat özak bilan qöşimça çegarasidan köçiriladi",
+      "C": "Böğinga qarab köçiriladi, bitta harf satrda qoldirilmaydi",
+      "D": "Faqat ikki harfli qismlar keyingi satrga köçiriladi"
     },
-    "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: Bo'g'inlar asosida ko'chiriladi: ikki unli orasidagi undosh keyingi bo'g'inga o'tadi; ikki undosh bo'lsa, biri oldingi, biri keyingi bo'g'inda qoladi; bitta harfli bo'g'in ko'chirilmaydi",
+    "answer": "C",
+    "explanation": "Söz böğinga qarab köçiriladi; bitta harf satr oxirida qoldirilmaydi va keyingi satrga ötkazilmaydi.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -27372,16 +27372,16 @@ window.QUESTIONS_DB = [
     "id": "tm-ona-5-6",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "Yopiq bo'g'in qanday bo'g'in?",
+    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovuşlar, böğin, urğu)",
+    "question": "Yopiq böğin qanday böğin?",
     "options": {
-      "A": "Unli bilan boshlanadigan bo'g'in",
-      "B": "Ikkita unli bor bo'g'in",
-      "C": "Undosh bilan tugaydigan bo'g'in",
-      "D": "Unli bilan tugaydigan bo'g'in"
+      "A": "Unli bilan boşlanadigan böğin",
+      "B": "Ikkita unli bor böğin",
+      "C": "Undoş bilan tugaydigan böğin",
+      "D": "Unli bilan tugaydigan böğin"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: Undosh bilan tugaydigan bo'g'in",
+    "explanation": "Undoş bilan tugagan böğin yopiq böğin deyiladi (masalan: maktab sözidagi mak, tab).",
     "session": 5,
     "difficulty": "medium"
   },
@@ -27389,16 +27389,16 @@ window.QUESTIONS_DB = [
     "id": "tm-ona-5-7",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "Quyidagi so'zda nechta harf va nechta tovush bor: \"yang'i\"?",
+    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovuşlar, böğin, urğu)",
+    "question": "Quyidagi sözda neçta harf va neçta tovuş bor: «yangi»?",
     "options": {
-      "A": "6 harf, 5 tovush",
-      "B": "6 harf, 6 tovush",
-      "C": "5 harf, 5 tovush",
-      "D": "5 harf, 4 tovush"
+      "A": "6 harf, 5 tovuş",
+      "B": "6 harf, 6 tovuş",
+      "C": "5 harf, 5 tovuş",
+      "D": "5 harf, 4 tovuş"
     },
-    "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: 5 harf, 5 tovush",
+    "answer": "D",
+    "explanation": "yangi sözida y, a, n, g, i — 5 harf; ng bitta tovuşni bildiradi, şuning uçun tovuş 4 ta: y, a, ng, i.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -27406,16 +27406,16 @@ window.QUESTIONS_DB = [
     "id": "tm-ona-5-9",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "\"Resyllabification\" (qayta bo'g'inlanish) hodisasi qachon sodir bo'ladi?",
+    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovuşlar, böğin, urğu)",
+    "question": "Qöşimça qöşilganda undoş keyingi böğinga ötib, böğin çegarasi siljiydigan misolni toping.",
     "options": {
-      "A": "Hech qachon sodir bo'lmaydi",
-      "B": "Faqat qo'shma so'zlarda",
-      "C": "Faqat she'rda sodir bo'ladi",
-      "D": "So'zlarga qo'shimcha qo'shilganda yoki so'zlar nutq oqimida birlashganda bo'g'in chegaralari o'zgaradi; masalan: \"ket\" + \"-ib\" = ke-tib (so'z ichidagi \"t\" qayta bo'g'inlanib keyingiga o'tadi)"
+      "A": "ket + -ib → ke-tib",
+      "B": "kitob + -lar → ki-tob-lar",
+      "C": "bola + -lar → bo-la-lar",
+      "D": "maktab + -da → mak-tab-da"
     },
-    "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: So'zlarga qo'shimcha qo'shilganda yoki so'zlar nutq oqimida birlashganda bo'g'in chegaralari o'zgaradi; masalan: \"ket\" + \"-ib\" = ke-tib (so'z ichidagi \"t\" qayta bo'g'inlanib keyingiga o'tadi)",
+    "answer": "A",
+    "explanation": "ket sözidagi t unli bilan boşlanuvçi -ib qöşimçasi oldidan keyingi böğinga ötadi: ke-tib. Qolgan misollarda böğin çegarasi özgarmaydi.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -27423,16 +27423,16 @@ window.QUESTIONS_DB = [
     "id": "tm-ona-5-10",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "Lab undoshlari qaysilar?",
+    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovuşlar, böğin, urğu)",
+    "question": "Lab undoşlari qaysilar?",
     "options": {
       "A": "d, t, n",
       "B": "b, p, m",
       "C": "k, g, ng",
-      "D": "s, z, sh"
+      "D": "s, z, ş"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: b, p, m",
+    "explanation": "b, p, m ikki lab iştirokida hosil böladi (lab-lab undoşlari).",
     "session": 5,
     "difficulty": "medium"
   },
@@ -27440,16 +27440,16 @@ window.QUESTIONS_DB = [
     "id": "tm-ona-5-11",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "Urg'u nima?",
+    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovuşlar, böğin, urğu)",
+    "question": "Urğu nima?",
     "options": {
-      "A": "Gapning oxirida ovozni ko'tarish",
-      "B": "Undosh tovushni cho'zib aytish",
-      "C": "So'zdagi bir bo'g'inni boshqalariga nisbatan kuchliroq, cho'zib va balandroq aytish",
-      "D": "So'zdagi barcha bo'g'inlarni bir xil kuchda aytish"
+      "A": "Gap oxirida ovozning kötarilib aytilişi",
+      "B": "Undoş tovuşning çözib aytilişi",
+      "C": "Sözdagi bir böğinning boşqalariga nisbatan kuçliroq aytilişi",
+      "D": "Barça böğinlarning bir xil kuçda aytilişi"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: So'zdagi bir bo'g'inni boshqalariga nisbatan kuchliroq, cho'zib va balandroq aytish",
+    "explanation": "Urğu — sözdagi bir böğinning kuçliroq aytilişi; özbek tilida urğu köpinça sözning oxirgi böğiniga tuşadi.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -27457,16 +27457,16 @@ window.QUESTIONS_DB = [
     "id": "tm-ona-5-14",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "Qaysi gapda bosh harflarni qo'llash bilan bog'liq imloviy xatolik uchraydi?",
+    "topic": "Orfografiya. Boş harflar imlosi",
+    "question": "Qaysi qatorda boş harf bilan boğliq imloviy xato bor?",
     "options": {
-      "A": "Bulung'ur tuman hokimligi",
-      "B": "Xalqaro Olimpiya Qo'mitasi",
+      "A": "Bulunğur tuman hokimligi",
+      "B": "Qoraqalpoğiston Respublikasi",
       "C": "Temuriylar Tarixi Davlat muzeyi",
-      "D": "Sog'liqni saqlash vazirligi"
+      "D": "Soğliqni saqlaş vazirligi"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: Temuriylar Tarixi Davlat muzeyi",
+    "explanation": "Muassasa nomida birinçi söz boş harf bilan yoziladi, qolganlari kiçik harf bilan: Temuriylar tarixi davlat muzeyi.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -27474,16 +27474,16 @@ window.QUESTIONS_DB = [
     "id": "tm-ona-5-15",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u)",
-    "question": "Fonotaktika nima va o'zbek tilida so'z boshida undoshlar birikmasiga misol?",
+    "topic": "Fonetika",
+    "question": "Qaysi söz boşida ikki undoş tovuş yonma-yon kelgan (bu özbek tilining tub sözlariga xos emas)?",
     "options": {
-      "A": "Fonemalarning yozuv tizimidagi o'rni",
-      "B": "Tovushlarning chastotasini hisoblash",
-      "C": "Tovushlarning tarixini o'rganish",
-      "D": "Tilda qaysi tovushlar qanday tartibda birika olishini belgilovchi qoidalar; o'zbek tilida tub so'zlar odatda undosh birikmasi bilan boshlanmaydi (\"shart\", \"brat\" kabi so'zlar o'zlashma), bu fonotaktik cheklov sanaladi"
+      "A": "sport",
+      "B": "şamol",
+      "C": "çiroq",
+      "D": "ota"
     },
-    "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Fonetika va orfoepiya (tovushlar, bo'g'in, urg'u). To'g'ri javob: Tilda qaysi tovushlar qanday tartibda birika olishini belgilovchi qoidalar; o'zbek tilida tub so'zlar odatda undosh birikmasi bilan boshlanmaydi (\"shart\", \"brat\" kabi so'zlar o'zlashma), bu fonotaktik cheklov sanaladi",
+    "answer": "A",
+    "explanation": "sport sözi s va p undoşlari bilan boşlanadi, bu özlaşma sözlarga xos. şamol, çiroq, ota sözlari bitta tovuş bilan boşlanadi.",
     "session": 5,
     "difficulty": "medium"
   },
@@ -29302,17 +29302,17 @@ window.QUESTIONS_DB = [
     "id": "bmba-ona-6-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Qaysi javobda so‘z qo‘llash bilan bog‘liq xatolik mavjud?",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili böyiça namunaviy test",
+    "question": "Qaysi javobda söz qöllaş bilan boğliq xatolik mavjud?",
     "image": null,
     "options": {
-      "A": "O‘ziga tikilib turgan odamlardan ko‘zlarini olib qochdi.",
-      "B": "Mana, ne kuyga tushganimni ko‘ring, axir ne yozug‘im bor ediki, bu balolarga giriftor bo‘ldim.",
-      "C": "Salkam ikki yuz yoshga kirgan mana shu azim chinor niholining g‘adir-budur tanalarini siladi.",
-      "D": "Jimirlab oqayotgan daryoning yoqimli salqinidan ko‘ngillar yayraydi."
+      "A": "Öziga tikilib turgan odamlardan közlarini olib qoçdi.",
+      "B": "Mana, ne kuyga tuşganimni köring, axir ne yozuğim bor ediki, bu balolarga giriftor böldim.",
+      "C": "Salkam ikki yuz yoşga kirgan mana şu azim çinor niholining ğadir-budur tanalarini siladi.",
+      "D": "Jimirlab oqayotgan daryoning yoqimli salqinidan köngillar yayraydi."
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Salkam ikki yuz yoshga kirgan mana shu azim chinor niholining g‘adir-budur tanalarini siladi.",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: Salkam ikki yuz yoşga kirgan mana şu azim çinor niholining ğadir-budur tanalarini siladi.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -29338,17 +29338,17 @@ window.QUESTIONS_DB = [
     "id": "bmba-ona-14-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Aziz Nesinning \"Demokratiya shunqori\" hikoyasi mazmuniga mos to‘g‘ri javobni aniqlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili böyiça namunaviy test",
+    "question": "Aziz Nesinning «Demokratiya şunqori» hikoyasi mazmuniga mos töğri javobni aniqlang.",
     "image": null,
     "options": {
-      "A": "Har qanday davrda matbuot jamoatchilikni chalg‘itish vositasiga aylanishi hajv qilingan.",
-      "B": "Bo‘rttirilgan tasvirlar orqali matbuotning mantiqsiz faoliyati masxara qilingan.",
-      "C": "Demokratiya ba’zan qadriyatlar tahqirlanishiga sabab bo‘lishi ta’kidlangan.",
-      "D": "Qahramonning barcha xatti-harakatlari demokratik jamiyatga xos xususiyatlarni namoyon etadi."
+      "A": "Har qanday davrda matbuot jamoatçilikni çalğitiş vositasiga aylanişi hajv qilingan.",
+      "B": "Börttirilgan tasvirlar orqali matbuotning mantiqsiz faoliyati masxara qilingan.",
+      "C": "Demokratiya baʼzan qadriyatlar tahqirlanişiga sabab bölişi taʼkidlangan.",
+      "D": "Qahramonning barça xatti-harakatlari demokratik jamiyatga xos xususiyatlarni namoyon etadi."
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Bo‘rttirilgan tasvirlar orqali matbuotning mantiqsiz faoliyati masxara qilingan.",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: Börttirilgan tasvirlar orqali matbuotning mantiqsiz faoliyati masxara qilingan.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -30814,17 +30814,17 @@ window.QUESTIONS_DB = [
     "id": "auth-ona-1-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Fonetika",
-    "question": "Rasmdagi gap oxiriga qaysi tinish belgisi qo'yiladi?",
+    "topic": "Punktuatsiya",
+    "question": "Rasmdagi gap oxiriga qaysi tiniş belgisi qöyiladi?",
     "image": "assets/questions/s5_ona_tinish.svg",
     "options": {
-      "A": "So'roq belgisi (?)",
+      "A": "Söroq belgisi (?)",
       "B": "Nuqta (.)",
       "C": "Undov belgisi (!)",
       "D": "Vergul (,)"
     },
     "answer": "A",
-    "explanation": "Gap so'roq mazmunda — oxiriga so'roq belgisi qo'yiladi.",
+    "explanation": "Gap söroq mazmunda — oxiriga söroq belgisi qöyiladi.",
     "session": 5,
     "difficulty": "easy"
   },
@@ -30832,11 +30832,11 @@ window.QUESTIONS_DB = [
     "id": "auth-ona-2-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "So'z turkumlari",
-    "question": "Jadvalda «Ertaga men kelaman» gapidagi fe'l zamoni o'rniga «?» qo'yilgan. U qaysi zamon?",
+    "topic": "Morfologiya",
+    "question": "Jadvalda «Ertaga men kelaman» gapidagi feʼl zamoni örniga «?» qöyilgan. U qaysi zamon?",
     "image": "assets/questions/s5_ona_zamon.svg",
     "options": {
-      "A": "O'tgan zamon",
+      "A": "Ötgan zamon",
       "B": "Hozirgi zamon",
       "C": "Buyruq mayli",
       "D": "Kelasi zamon"
@@ -30850,17 +30850,17 @@ window.QUESTIONS_DB = [
     "id": "auth-ona-3-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Adabiyot",
-    "question": "Sifat darajalari jadvalida orttirma daraja uchun misol o'rniga «?» qo'yilgan. To'g'ri javobni tanlang.",
+    "topic": "Morfologiya. Sifat darajalari",
+    "question": "Sifat darajalari jadvalida orttirma daraja uçun misol örniga «?» qöyilgan. Töğri javobni tanlang.",
     "image": "assets/questions/s5_ona_daraja.svg",
     "options": {
-      "A": "juda yaxshi emas",
-      "B": "eng chiroyli",
-      "C": "chiroyligina",
-      "D": "chiroyli-chiroyli"
+      "A": "çiroyliça",
+      "B": "eng çiroyli",
+      "C": "çiroyligina",
+      "D": "çiroyli-çiroyli"
     },
     "answer": "B",
-    "explanation": "Orttirma daraja «eng» so'zi bilan yasaladi: eng chiroyli.",
+    "explanation": "Orttirma daraja «eng» sözi bilan yasaladi: eng çiroyli.",
     "session": 5,
     "difficulty": "easy"
   },
@@ -34612,8 +34612,8 @@ window.QUESTIONS_DB = [
     "id": "vz-ona-1-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_ona_01.png",
     "options": {
       "A": "A variant",
@@ -34622,7 +34622,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) muassasa, mutasaddi, muarrix",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) muassasa, mutasaddi, muarrix",
     "session": 5,
     "difficulty": "hard"
   },
@@ -34648,8 +34648,8 @@ window.QUESTIONS_DB = [
     "id": "vz-ona-3-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_ona_03.png",
     "options": {
       "A": "A variant",
@@ -34658,7 +34658,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) monand, muvofiq, yarasha",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) monand, muvofiq, yaraşa",
     "session": 5,
     "difficulty": "hard"
   },
@@ -34684,8 +34684,8 @@ window.QUESTIONS_DB = [
     "id": "vz-ona-5-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_ona_05.png",
     "options": {
       "A": "A variant",
@@ -34694,7 +34694,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) Olmosdek serqirra, oftobda cho‘qqilari yarqirab turgan qorlik tog‘lar sari yaqinlashib borar edik.",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) Olmosdek serqirra, oftobda çöqqilari yarqirab turgan qorlik toğlar sari yaqinlaşib borar edik.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -34720,8 +34720,8 @@ window.QUESTIONS_DB = [
     "id": "vz-ona-8-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_ona_08.png",
     "options": {
       "A": "A variant",
@@ -34730,7 +34730,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) Barcha sof fe’llar xabar mayli shaklida qo‘llangan.",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) Barça sof feʼllar xabar mayli şaklida qöllangan.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -34756,8 +34756,8 @@ window.QUESTIONS_DB = [
     "id": "vz-ona-11-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_ona_11.png",
     "options": {
       "A": "A variant",
@@ -34766,7 +34766,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) Gapda kiritma ishtirok etgan.",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) Gapda kiritma iştirok etgan.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -34792,8 +34792,8 @@ window.QUESTIONS_DB = [
     "id": "vz-ona-13-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_ona_13.png",
     "options": {
       "A": "A variant",
@@ -34802,7 +34802,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) Mustamlaka o‘lkaning ma’naviy tanazzulga ro‘para qilingani ifoda etilgan.",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) Mustamlaka ölkaning maʼnaviy tanazzulga röpara qilingani ifoda etilgan.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -34828,8 +34828,8 @@ window.QUESTIONS_DB = [
     "id": "vz-ona-18-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_ona_18.png",
     "options": {
       "A": "A variant",
@@ -34838,7 +34838,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) Paxta tolasining sifatiga qarab baholanadi.",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) Paxta tolasining sifatiga qarab baholanadi.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -34864,8 +34864,8 @@ window.QUESTIONS_DB = [
     "id": "vz-ona-20-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_ona_20.png",
     "options": {
       "A": "A variant",
@@ -34874,7 +34874,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) Paxtadan kinosanoat mahsulotlari ham ishlab chiqariladi.",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) Paxtadan kinosanoat mahsulotlari ham işlab çiqariladi.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -34900,8 +34900,8 @@ window.QUESTIONS_DB = [
     "id": "vz-ona-22-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_ona_22.png",
     "options": {
       "A": "A variant",
@@ -34910,7 +34910,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 4",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) 4",
     "session": 5,
     "difficulty": "hard"
   },
@@ -34936,8 +34936,8 @@ window.QUESTIONS_DB = [
     "id": "vz-ona-24-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_ona_24.png",
     "options": {
       "A": "A variant",
@@ -34946,7 +34946,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) Professor favqulodda iste’dod egasi bo‘lsa-da, insoniyat uchun xavfli kimsa edi.",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) Professor favqulodda isteʼdod egasi bölsa-da, insoniyat uçun xavfli kimsa edi.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -34972,8 +34972,8 @@ window.QUESTIONS_DB = [
     "id": "vz-ona-27-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_ona_27.png",
     "options": {
       "A": "A variant",
@@ -34982,7 +34982,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) Manfaatli bo‘lmagan ilm insoniyat uchun xatarli hisoblanadi.",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) Manfaatli bölmagan ilm insoniyat uçun xatarli hisoblanadi.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -35008,8 +35008,8 @@ window.QUESTIONS_DB = [
     "id": "vz-ona-29-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_ona_29.png",
     "options": {
       "A": "A variant",
@@ -35018,7 +35018,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) Oshiqning ko‘zgu singari pokiza qalbida har lahzada yor yodi aks etib turadi.",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) Oşiqning közgu singari pokiza qalbida har lahzada yor yodi aks etib turadi.",
     "session": 5,
     "difficulty": "hard"
   },
@@ -35044,8 +35044,8 @@ window.QUESTIONS_DB = [
     "id": "vz-ona-31-s5",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_ona_31.png",
     "options": {
       "A": "A variant",
@@ -35054,7 +35054,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) Oshiqning ozurda ko‘ngli o‘ljaga qiyoslangan.",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) Oşiqning ozurda köngli öljaga qiyoslangan.",
     "session": 5,
     "difficulty": "hard"
   },
