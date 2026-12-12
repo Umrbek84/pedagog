@@ -92,39 +92,82 @@
   }
 
   var NEG = { emas: 1, yoq: 1, yoqdir: 1, qilmayman: 1, bermayman: 1, olmayman: 1, kerakmas: 1, shartemas: 1, otkazmayman: 1, qoymayman: 1 };
-  function scoreOpen(text, blockKey) {
-    var rub = rubricFor(blockKey);
-    var W = words(text);
-    var joined = ' ' + W.join(' ') + ' ';
+  // javobni 1)-4) bandlarga bo'lish (mezon i -> i-band)
+  function splitParts(text) {
+    var re = /(?:^|[\s;:.,!?])([1-4])\s*[\)\.:]/g, m, marks = [];
+    while ((m = re.exec(text)) !== null) {
+      var n = +m[1];
+      if (n === marks.length + 1) marks.push({ n: n, at: m.index + m[0].length });
+    }
+    if (marks.length < 4) return null;
+    var parts = [];
+    for (var k = 0; k < 4; k++) parts.push(text.slice(marks[k].at, k < 3 ? marks[k + 1].at : text.length));
+    return parts;
+  }
+  var GENERIC = /^(oquvch|dars|mashgul|topshiriq|mezon|baho|baholash|natija|maqsad|sinf|kerak|boshqa|qanday|yozing|hamma)/;
+  // aniq element: son yoki case matnidagi aniq so'z (mavzu, asbob, o'quvchi holati)
+  function hasConcrete(partWords, caseWords) {
+    for (var i = 0; i < partWords.length; i++) {
+      var w = partWords[i];
+      if (/[0-9]/.test(w)) return true;
+      if (w.length >= 6 && !GENERIC.test(w) && caseWords[w.slice(0, 6)]) return true;
+    }
+    return false;
+  }
+  function matchStems(c, W) {
+    // c.s dagi nechta har xil o'zak W da uchraydi (inkor bo'lmagan holda)
     function negated(idx, len) {
       for (var k = idx + len; k < Math.min(W.length, idx + len + 3); k++) if (NEG[W[k]]) return true;
       return false;
     }
-    var met = rub.map(function (c) {
-      return c.s.some(function (st) {
-        if (st === '#num') return W.some(function (w) { return /[0-9]/.test(w); });
-        var parts = words(st);
-        if (!parts.length) return false;
-        for (var i = 0; i + parts.length <= W.length; i++) {
-          var ok = true;
-          for (var j = 0; j < parts.length; j++) {
-            var p = parts[j], w = W[i + j];
-            if ((parts.length === 1 && p.length <= 3) ? w !== p : w.indexOf(p) !== 0) { ok = false; break; }
-          }
-          if (ok && !negated(i, parts.length)) return true;
+    var hit = 0, used = {};
+    c.s.forEach(function (st) {
+      var parts = words(st);
+      if (!parts.length) return;
+      for (var i = 0; i + parts.length <= W.length; i++) {
+        var ok = true;
+        for (var j = 0; j < parts.length; j++) {
+          var p = parts[j], w = W[i + j];
+          if ((parts.length === 1 && p.length <= 3) ? w !== p : w.indexOf(p) !== 0) { ok = false; break; }
         }
-        return false;
-      });
+        if (ok && !negated(i, parts.length)) {
+          hit++;
+          for (var u = 0; u < parts.length; u++) used[i + u] = 1;
+          return;
+        }
+      }
     });
-    var n = met.filter(Boolean).length;
-    var score = rub.length ? n / rub.length : 0;
+    return { hit: hit, used: used };
+  }
+  function scoreOpen(text, blockKey, caseText) {
+    var rub = rubricFor(blockKey);
+    var W = words(text);
+    var parts = splitParts(text);
+    var numbered = blockKey !== 'farq';       // differensiatsiya topshirig'ida raqamli bandlar yo'q
+    var cw = {};
+    words(caseText || '').forEach(function (w) { if (w.length >= 6) cw[w.slice(0, 6)] = 1; });
+    var vals = [], allUsed = {};
+    rub.forEach(function (c, i) {
+      var seg = (numbered && parts) ? words(parts[i]) : W;
+      var m = matchStems(c, seg);
+      var v = 0;
+      if (m.hit >= 2 && hasConcrete(seg, cw)) v = 1;
+      else if (m.hit >= 1) v = 0.5;
+      vals.push(v);
+      if (!(numbered && parts)) { Object.keys(m.used).forEach(function (k) { allUsed[k] = 1; }); }
+      else { Object.keys(m.used).forEach(function (k) { allUsed[i + '_' + k] = 1; }); }
+    });
+    var score = rub.length ? vals.reduce(function (a, b) { return a + b; }, 0) / rub.length : 0;
     var uniq = {}; W.forEach(function (x) { uniq[x] = 1; });
     var uniqRatio = W.length ? Object.keys(uniq).length / W.length : 1;
+    var density = W.length ? Object.keys(allUsed).length / W.length : 0;
     var note = '';
+    if (numbered && !parts) { score = Math.min(score, 0.5); note = 'noparts'; }
     if (W.length < 15) { score = 0; note = 'short'; }
+    else if (W.length < 25) { score = Math.min(score, 0.25); note = 'mid'; }
     else if (W.length < 40) { score = Math.min(score, 0.5); note = 'mid'; }
-    if (W.length >= 15 && (uniqRatio < 0.55)) { score = Math.min(score, 0.25); note = 'stuff'; }
-    return { met: met, score: score, words: W.length, short: W.length < 40, note: note, manual: note === 'stuff', rubric: rub };
+    if (W.length >= 15 && (uniqRatio < 0.55 || density > 0.4)) { score = Math.min(score, 0.25); note = 'stuff'; }
+    return { met: vals.map(function (v) { return v > 0; }), vals: vals, score: score, words: W.length, short: W.length < 40, note: note, manual: note === 'stuff' || note === 'noparts', rubric: rub };
   }
 
   // ball: 0..1
@@ -132,7 +175,7 @@
     if (!q || !q.isCase) return 0;
     if (q.ctype === 'mcq') return ans && q.w[ans] != null ? q.w[ans] : 0;
     var t = (ans || '').trim();
-    return t ? scoreOpen(t, q.blockKey).score : 0;
+    return t ? scoreOpen(t, q.blockKey, q.caseText).score : 0;
   }
   function isFull(q, ans) { return score(q, ans) >= 0.999; }
 
@@ -174,7 +217,7 @@
       if (v.charAt(0) !== '~') return { user: '', sc: 0, text: '' };
       var text = '';
       try { text = decodeURIComponent(v.slice(1)); } catch (e) { text = v.slice(1); }
-      var res = scoreOpen(text, q.blockKey);
+      var res = scoreOpen(text, q.blockKey, q.caseText);
       return { user: text, sc: res.score, text: text, res: res };
     }
     var L = v.toUpperCase();
@@ -216,7 +259,7 @@
       box.style.display = 'block';
       box.innerHTML = '<div style="font-size:0.78rem; font-weight:800; letter-spacing:.04em; color:#2563eb; margin-bottom:0.3rem;">📌 PEDAGOGIK VAZIYAT (' + esc(q.topic) + ') — topshiriq ' + pos + '/' + perBlock + '</div>' + esc(q.caseText);
       if (idx === 0) {
-        box.innerHTML += `<details open style="margin-top:0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:10px; font-size:0.92rem; line-height:1.55; overflow:hidden;"><summary style="cursor:pointer; padding:0.6rem 0.9rem; font-weight:800; color:#1d4ed8; background:#eff6ff;">ℹ️ Bu mashg'ulot qanday ishlanadi</summary><div style="padding:0.6rem 0.9rem 0.8rem;"><div style="margin-bottom:0.5rem;"><b>📋 Tuzilishi.</b> 5 ta pedagogik vaziyat. Har birida 4 ta test va 1 ta yozma topshiriq. Jami 25 topshiriq, vaqt — <b>60 daqiqa</b>.</div><div style="margin-bottom:0.5rem;"><b>✅ Test.</b> To'g'ri javob — 1 ball, qisman to'g'ri — 0,5 ball, noto'g'ri — 0 ball.</div><div style="margin-bottom:0.5rem;"><b>✍️ Yozma topshiriq.</b> Javobni o'zingiz yozing (kamida 40 so'z). Nusxa ko'chirib qo'yish mumkin emas. 15 so'zdan kam javobga ball berilmaydi. Har bir mezon 0,25 ball, jami 1 ball. Mezonlar topshiriq matnidagi 1–4 bandlarga mos: har bir bandga alohida to'xtaling va javobni vaziyatga bog'lab yozing.</div><div style="margin-bottom:0.5rem;"><b>⌨️ Yozuv.</b> Lotin yoki kirill — istalgan klaviaturada yozish mumkin, ikkalasi ham bir xil baholanadi.</div><div><b>📊 Natija.</b> Tugatgandan so'ng darhol ko'rsatiladi: ball, foiz, har bir topshiriq bo'yicha to'g'ri javob va tahlil. Yozma javob ballari dastlabki hisoblanadi va keyinroq aniqlashtirilishi mumkin.</div></div></details>`;
+        box.innerHTML += `<details open style="margin-top:0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:10px; font-size:0.92rem; line-height:1.55; overflow:hidden;"><summary style="cursor:pointer; padding:0.6rem 0.9rem; font-weight:800; color:#1d4ed8; background:#eff6ff;">ℹ️ Bu mashg'ulot qanday ishlanadi</summary><div style="padding:0.6rem 0.9rem 0.8rem;"><div style="margin-bottom:0.5rem;"><b>📋 Tuzilishi.</b> 5 ta pedagogik vaziyat. Har birida 4 ta test va 1 ta yozma topshiriq. Jami 25 topshiriq, vaqt — <b>60 daqiqa</b>.</div><div style="margin-bottom:0.5rem;"><b>✅ Test.</b> To'g'ri javob — 1 ball, qisman to'g'ri — 0,5 ball, noto'g'ri — 0 ball.</div><div style="margin-bottom:0.5rem;"><b>✍️ Yozma topshiriq.</b> Javobni o'zingiz yozing (kamida 40 so'z). Nusxa ko'chirib qo'yish mumkin emas. Javobni 1)–4) bandlar bo'yicha, raqam qo'yib yozing: har bir band alohida baholanadi (har biri 0,25 ball, jami 1 ball). Har bandda aniq misol keltiring (son, sinf, mavzu, asbob yoki o'quvchi holati). 15 so'zdan kam javobga ball berilmaydi, 25 so'zdan kam javob ko'pi bilan 0,25 ball oladi.</div><div style="margin-bottom:0.5rem;"><b>⌨️ Yozuv.</b> Lotin yoki kirill — istalgan klaviaturada yozish mumkin, ikkalasi ham bir xil baholanadi.</div><div><b>📊 Natija.</b> Tugatgandan so'ng darhol ko'rsatiladi: ball, foiz, har bir topshiriq bo'yicha to'g'ri javob va tahlil. Yozma javob ballari dastlabki hisoblanadi va keyinroq aniqlashtirilishi mumkin.</div></div></details>`;
       }
     }
     var qEl = document.getElementById('questionText');
@@ -303,15 +346,15 @@
         (cls === 'partial' ? '<div style="margin-top:0.5rem; font-size:0.84rem; color:#92400e;">Tanlangan javob qisman maqbul: yo\'nalish to\'g\'ri, lekin to\'liq emas.</div>' : '');
     } else {
       var t = (ans || '').trim();
-      var res = t ? scoreOpen(t, q.blockKey) : { met: [], rubric: rubricFor(q.blockKey), short: false };
+      var res = t ? scoreOpen(t, q.blockKey, q.caseText) : { met: [], vals: [], rubric: rubricFor(q.blockKey), short: false };
       var rows = res.rubric.map(function (c, i) {
-        var ok = res.met[i];
-        return '<div style="display:flex; gap:0.5rem; font-size:0.88rem; padding:2px 0;"><b style="color:' + (ok ? '#059669' : '#dc2626') + ';">' + (ok ? '✓' : '✗') + '</b><span>' + esc(c.k) + '</span></div>';
+        var vv = res.vals ? res.vals[i] : (res.met[i] ? 1 : 0), ok = vv > 0;
+        return '<div style="display:flex; gap:0.5rem; font-size:0.88rem; padding:2px 0;"><b style="color:' + (vv >= 1 ? '#059669' : (ok ? '#d97706' : '#dc2626')) + ';">' + (vv >= 1 ? '✓' : (ok ? '◐' : '✗')) + '</b><span>' + esc(c.k) + '</span></div>';
       }).join('');
       body = '<div style="margin-top:0.5rem; font-size:0.8rem; color:var(--text-muted);">Sizning javobingiz:</div>' +
         '<div style="white-space:pre-wrap; padding:0.6rem 0.8rem; background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; font-size:0.92rem;">' + (t ? esc(t) : '<i>Javob yozilmagan</i>') + '</div>' +
         '<div style="margin-top:0.6rem; font-size:0.84rem; font-weight:700;">Javobda mezonlar bo\'yicha nimalar ko\'rinadi:</div>' + rows +
-        (t && res.note ? '<div style="margin-top:0.4rem; font-size:0.82rem; color:#92400e;">' + (res.note === 'short' ? 'Javob juda qisqa (15 so\'zdan kam): ball berilmadi.' : res.note === 'mid' ? 'Javob qisqa (40 so\'zdan kam): ball cheklandi.' : 'Javobda so\'zlar takrorlangan: ball mutaxassis ko\'rigidan keyin aniqlashtiriladi.') + '</div>' : '') +
+        (t && res.note ? '<div style="margin-top:0.4rem; font-size:0.82rem; color:#92400e;">' + (res.note === 'short' ? 'Javob juda qisqa (15 so\'zdan kam): ball berilmadi.' : res.note === 'mid' ? 'Javob qisqa (40 so\'zdan kam): ball cheklandi.' : res.note === 'noparts' ? 'Javob 1)–4) bandlarga bo\'lib yozilmagan: ball cheklandi.' : 'Javobda so\'zlar takrorlangan: ball mutaxassis ko\'rigidan keyin aniqlashtiriladi.') + '</div>' : '') +
         '<div style="margin-top:0.5rem; padding:0.5rem 0.75rem; background:var(--bg); border-radius:var(--radius-sm); font-size:0.82rem; color:var(--text-muted);">📖 <b>Eslatma:</b> ochiq javoblar dastlab avtomatik, so\'ng mutaxassis ko\'rigi bilan aniqlashtiriladi.</div>';
     }
     d.innerHTML = head +
