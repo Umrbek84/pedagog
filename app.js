@@ -1725,15 +1725,8 @@ function openPinModal() {
 
   // Botdan PIN-kod olish havolasini tayyorlash
   const botBtn = document.getElementById('getPinFromBotBtn');
-  if (botBtn && state.teacherInfo) {
-    const payload = {
-      name: state.teacherInfo.name || '',
-      school: state.teacherInfo.school || '',
-      subject: state.teacherInfo.subject || '',
-      session: state.teacherInfo.session || 4
-    };
-    botBtn.href = generateTelegramBotLink('pin', payload);
-  }
+  // PIN-kodlar endi @umamatov_uz_bot orqali beriladi (oddiy havola, start-parametrsiz)
+  if (botBtn) botBtn.href = 'https://t.me/umamatov_uz_bot';
 
   document.getElementById('pinModal').classList.add('open');
   setTimeout(() => pinInput?.focus(), 200);
