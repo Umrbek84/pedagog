@@ -647,8 +647,9 @@ function updateQuestionCountForSubject(subjectVal, sessionVal) {
   
   const isCaseSession = !!(window.CaseEngine && subjectVal && CaseEngine.applies(subjectVal, sNum));
   if (isCaseSession) {
-    qSelect.value = "25";
-    if (tSelect) tSelect.value = "75"; // case: 25 topshiriq / 75 daqiqa
+    const hyb = CaseEngine.hybridCount(subjectVal);
+    qSelect.value = hyb ? "40" : "25";
+    if (tSelect) tSelect.value = hyb ? "90" : "75"; // case: 25 topshiriq / 75 daqiqa; aralash: +fan savollari / 90 daqiqa
   } else if (is40Q) {
     qSelect.value = "40";
     if (tSelect) tSelect.value = "50"; // 40 ta savolga 50 daqiqa
@@ -715,7 +716,8 @@ function refreshSessionDropdown(subjectVal) {
     const dateLabel = dInfo ? ` (${dInfo.label})` : '';
     const is40ForNum = is12 && !/nemis|fransuz/i.test(subjectVal || '') && (num >= 5 || (isSpecialSession4 && num === 4));
     const isCaseNum = !!(window.CaseEngine && subjectVal && CaseEngine.applies(subjectVal, num));
-    const qCountStr = isCaseNum ? "25 topshiriq, 75 daqiqa" : (is40ForNum ? "40 ta savol" : "25 ta savol");
+    const hybNum = isCaseNum ? CaseEngine.hybridCount(subjectVal) : 0;
+    const qCountStr = isCaseNum ? (hybNum ? `${hybNum} ta fan savoli + 25 topshiriq, ${CaseEngine.timeLimitFor(subjectVal)} daqiqa` : "25 topshiriq, 75 daqiqa") : (is40ForNum ? "40 ta savol" : "25 ta savol");
 
     if (num <= 3) {
       opt.disabled = true;
@@ -1922,9 +1924,19 @@ async function startExamSession() {
 
   // 5-mashg'ulot, amaliy fanlar: case-asosidagi baholash (tajriba)
   const caseItems = (window.CaseEngine && CaseEngine.applies(state.teacherInfo.subject, currentSession)) ? CaseEngine.build(state.teacherInfo) : null;
-  if (caseItems) state.timeLimitMinutes = CaseEngine.TIME_LIMIT_MIN;
+  if (caseItems) state.timeLimitMinutes = CaseEngine.timeLimitFor(state.teacherInfo.subject);
 
-  let matched = caseItems || state.allQuestions.filter(q => {
+  // Aralash format (Ona tili): avval bazadagi fan savollari, so'ng pedagogik mahorat topshiriqlari
+  let hybridPrefix = [];
+  if (caseItems) {
+    const hn = CaseEngine.hybridCount(state.teacherInfo.subject);
+    if (hn) {
+      const pool = state.allQuestions.filter(q => q.subject && q.subject.toLowerCase() === state.teacherInfo.subject.toLowerCase() && q.session === currentSession);
+      hybridPrefix = shuffleArray([...pool]).slice(0, hn).map(shuffleQuestionOptions);
+    }
+  }
+
+  let matched = caseItems ? hybridPrefix.concat(caseItems) : state.allQuestions.filter(q => {
     return q.subject && 
            q.subject.toLowerCase() === state.teacherInfo.subject.toLowerCase() &&
            q.session === currentSession;
@@ -2206,10 +2218,10 @@ function openFinishModal() {
 
   // Pedagogik vaziyat mashg'ulotida: bo'sh yoki juda qisqa yozma topshiriqlar haqida ogohlantirish
   let caseNote = '';
-  if (state.activeQuestions[0] && state.activeQuestions[0].isCase) {
+  if (state.activeQuestions.some(q => q.isCase)) {
     let blank = 0, short = 0;
     state.activeQuestions.forEach((q, i) => {
-      if (q.ctype !== 'mcq') {
+      if (q.isCase && q.ctype !== 'mcq') {
         const t = String(state.userAnswers[i] || '').trim();
         const w = t ? t.split(/\s+/).length : 0;
         if (!w) blank++; else if (w < 25) short++;
@@ -2241,7 +2253,7 @@ function finishExam(forceSave = false) {
   applyExamBlurMask(false);
 
   let correctCount = 0;
-  const isCaseExam = !!(state.activeQuestions[0] && state.activeQuestions[0].isCase && window.CaseEngine);
+  const isCaseExam = !!(state.activeQuestions.some(q => q.isCase) && window.CaseEngine);
   state.caseSummary = null;
   if (isCaseExam) {
     state.caseSummary = CaseEngine.summary(state.activeQuestions, state.userAnswers);

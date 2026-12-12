@@ -14,6 +14,10 @@
     return null;
   }
   function bank() { return window.CASE_BANK || null; }
+  // Aralash format: bazadagi fan savollari (milliy sertifikat uslubi) + pedagogik mahorat topshiriqlari
+  var HYBRID = { 'Ona tili': 15 };
+  function hybridCount(subject) { var c = canonSubject(subject); return (c && HYBRID[c]) || 0; }
+  function timeLimitFor(subject) { return TIME_LIMIT_MIN + hybridCount(subject); }
   function applies(subject, session) {
     return parseInt(session, 10) === SESSION && !!bank() && !!canonSubject(subject);
   }
@@ -292,8 +296,8 @@
     if (box) {
       box.style.display = 'block';
       box.innerHTML = '<div style="font-size:0.78rem; font-weight:800; letter-spacing:.04em; color:#2563eb; margin-bottom:0.3rem;">📌 PEDAGOGIK VAZIYAT (' + esc(q.topic) + ') — topshiriq ' + pos + '/' + perBlock + '</div>' + esc(q.caseText);
-      if (idx === 0) {
-        box.innerHTML += `<details open style="margin-top:0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:10px; font-size:0.92rem; line-height:1.55; overflow:hidden;"><summary style="cursor:pointer; padding:0.6rem 0.9rem; font-weight:800; color:#1d4ed8; background:#eff6ff;">ℹ️ Bu mashg'ulot qanday ishlanadi</summary><div style="padding:0.6rem 0.9rem 0.8rem;"><div style="margin-bottom:0.5rem;"><b>📋 Tuzilishi.</b> 5 ta pedagogik vaziyat. Har birida 4 ta test va 1 ta yozma topshiriq. Jami 25 topshiriq, vaqt — <b>75 daqiqa</b>.</div><div style="margin-bottom:0.5rem;"><b>✅ Test.</b> To'g'ri javob — 1 ball, qisman to'g'ri — 0,5 ball, noto'g'ri — 0 ball.</div><div style="margin-bottom:0.5rem;"><b>✍️ Yozma topshiriq.</b> Javobni o'zingiz yozing (kamida 40 so'z). Nusxa ko'chirib qo'yish mumkin emas. Javobni 1)–4) bandlar bo'yicha, raqam qo'yib yozing: har bir band alohida baholanadi (har biri 0,25 ball, jami 1 ball). Har bandda aniq misol keltiring (son, sinf, mavzu, asbob yoki o'quvchi holati). 15 so'zdan kam javobga ball berilmaydi, 25 so'zdan kam javob ko'pi bilan 0,25 ball oladi.</div><div style="margin-bottom:0.5rem;"><b>⌨️ Yozuv.</b> Lotin yoki kirill — istalgan klaviaturada yozish mumkin, ikkalasi ham bir xil baholanadi.</div><div><b>📊 Natija.</b> Tugatgandan so'ng darhol ko'rsatiladi: ball, foiz, har bir topshiriq bo'yicha to'g'ri javob va tahlil. Yozma javob ballari dastlabki hisoblanadi va keyinroq aniqlashtirilishi mumkin.</div></div></details>`;
+      if (q.blockIdx === 0 && q.itemIdx === 0) {
+        box.innerHTML += `<details open style="margin-top:0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:10px; font-size:0.92rem; line-height:1.55; overflow:hidden;"><summary style="cursor:pointer; padding:0.6rem 0.9rem; font-weight:800; color:#1d4ed8; background:#eff6ff;">ℹ️ Bu mashg'ulot qanday ishlanadi</summary><div style="padding:0.6rem 0.9rem 0.8rem;"><div style="margin-bottom:0.5rem;"><b>📋 Tuzilishi.</b> 5 ta pedagogik vaziyat. Har birida 4 ta test va 1 ta yozma topshiriq. Jami 25 topshiriq${hybridCount(st.teacherInfo && st.teacherInfo.subject) ? ' (undan oldin ' + hybridCount(st.teacherInfo.subject) + ' ta fan savoli beriladi)' : ''}, vaqt — <b>${timeLimitFor(st.teacherInfo && st.teacherInfo.subject)} daqiqa</b>.</div><div style="margin-bottom:0.5rem;"><b>✅ Test.</b> To'g'ri javob — 1 ball, qisman to'g'ri — 0,5 ball, noto'g'ri — 0 ball.</div><div style="margin-bottom:0.5rem;"><b>✍️ Yozma topshiriq.</b> Javobni o'zingiz yozing (kamida 40 so'z). Nusxa ko'chirib qo'yish mumkin emas. Javobni 1)–4) bandlar bo'yicha, raqam qo'yib yozing: har bir band alohida baholanadi (har biri 0,25 ball, jami 1 ball). Har bandda aniq misol keltiring (son, sinf, mavzu, asbob yoki o'quvchi holati). 15 so'zdan kam javobga ball berilmaydi, 25 so'zdan kam javob ko'pi bilan 0,25 ball oladi.</div><div style="margin-bottom:0.5rem;"><b>⌨️ Yozuv.</b> Lotin yoki kirill — istalgan klaviaturada yozish mumkin, ikkalasi ham bir xil baholanadi.</div><div><b>📊 Natija.</b> Tugatgandan so'ng darhol ko'rsatiladi: ball, foiz, har bir topshiriq bo'yicha to'g'ri javob va tahlil. Yozma javob ballari dastlabki hisoblanadi va keyinroq aniqlashtirilishi mumkin.</div></div></details>`;
       }
     }
     var qEl = document.getElementById('questionText');
@@ -400,11 +404,11 @@
   function summary(questions, answers) {
     var total = questions.length, sum = 0, full = 0, part = 0;
     questions.forEach(function (q, i) {
-      var s = score(q, answers[i]);
+      var s = q && q.isCase ? score(q, answers[i]) : ((q && q.answer && answers[i] && String(answers[i]).toUpperCase() === String(q.answer).toUpperCase()) ? 1 : 0);
       sum += s; if (s >= 0.999) full++; else if (s > 0) part++;
     });
     return { total: total, score: Math.round(sum * 10) / 10, full: full, part: part, none: total - full - part };
   }
 
-  window.CaseEngine = { applies: applies, build: build, score: score, isFull: isFull, encode: encode, byId: byId, evalStored: evalStored, scoreOpen: scoreOpen, renderQuestion: renderQuestion, clear: clear, reviewItem: reviewItem, summary: summary, TIME_LIMIT_MIN: TIME_LIMIT_MIN, _norm: norm };
+  window.CaseEngine = { applies: applies, build: build, score: score, isFull: isFull, encode: encode, byId: byId, evalStored: evalStored, scoreOpen: scoreOpen, renderQuestion: renderQuestion, clear: clear, reviewItem: reviewItem, summary: summary, hybridCount: hybridCount, timeLimitFor: timeLimitFor, TIME_LIMIT_MIN: TIME_LIMIT_MIN, _norm: norm };
 })();
