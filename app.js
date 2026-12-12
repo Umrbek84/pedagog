@@ -1931,7 +1931,8 @@ async function startExamSession() {
   if (caseItems) {
     const hn = CaseEngine.hybridCount(state.teacherInfo.subject);
     if (hn) {
-      const pool = state.allQuestions.filter(q => q.subject && q.subject.toLowerCase() === state.teacherInfo.subject.toLowerCase() && q.session === currentSession);
+      const okIds = CaseEngine.hybridPool(state.teacherInfo.subject);
+      const pool = state.allQuestions.filter(q => q.subject && q.subject.toLowerCase() === state.teacherInfo.subject.toLowerCase() && q.session === currentSession && (!okIds || okIds.includes(q.id)));
       hybridPrefix = shuffleArray([...pool]).slice(0, hn).map(shuffleQuestionOptions);
     }
   }

@@ -12145,7 +12145,7 @@ window.QUESTIONS_DB = [
       "C": "'Kecha va kunduz' — Cho'lpon"
     },
     "answer": "D",
-    "explanation": "Abdulla Qodiriy 1922-1925-yillarda yozgan 'O'tkan kunlar' romani o'zbek adabiyotidagi ilk romandir."
+    "explanation": "Abdulla Qodiriyning 'O'tkan kunlar' romani o'zbek adabiyotidagi ilk tarixiy romandir."
   },
   {
     "id": "ot-34-s5",
@@ -12224,7 +12224,7 @@ window.QUESTIONS_DB = [
     "topic": "11-sinf Sintaksis. Ko'p komponentli murakkab qo'shma gap",
     "question": "Uch yoki undan ortiq sodda gaplardan tashkil topgan, turli xil bog'lanish vositalarini o'zida birlashtirgan sintaktik butunlik nima deyiladi?",
     "options": {
-      "B": "Murakkab qo'shma gap (aralash turdagi qo'shma gap)",
+      "B": "Murakkab qo'shma gap",
       "A": "So'z-gap",
       "C": "Yoyiq sodda gap",
       "D": "Ajratilgan bo'lakli gap"
@@ -12239,9 +12239,9 @@ window.QUESTIONS_DB = [
     "difficulty": "hard",
     "grade_span": "5-11",
     "topic": "11-sinf Adabiyot. Aruz vazni asoslari",
-    "question": "Aruz vaznida hijolar qanday asosiy turlarga bo'linadi va vazn nimalarning tartibli takrorlanishiga asoslanadi?",
+    "question": "Aruz vazni nimalarning tartibli takrorlanishiga asoslanadi?",
     "options": {
-      "C": "Qisqa, cho'ziq va o'ta cho'ziq hijolarning qonuniy almashinuviga",
+      "C": "Qisqa va cho'ziq hijolarning qonuniy almashinuviga",
       "A": "Qofiyadosh so'zlarning bosh harflariga",
       "B": "Faqat urg'uli va urg'usiz bo'g'inlarga",
       "D": "Faqat hijolarning son-sanog'ining tengligiga"
@@ -29303,7 +29303,7 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Ona tili bo'yicha namunaviy test",
-    "question": "Qaysi javobda so‘z qo‘llash bilan bo‘g‘liq xatolik mavjud?",
+    "question": "Qaysi javobda so‘z qo‘llash bilan bog‘liq xatolik mavjud?",
     "image": null,
     "options": {
       "A": "O‘ziga tikilib turgan odamlardan ko‘zlarini olib qochdi.",
