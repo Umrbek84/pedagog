@@ -958,6 +958,25 @@ function applyExamBlurMask(isBlur) {
 }
 window.applyExamBlurMask = applyExamBlurMask;
 
+// Test davomida telefon ekrani o'z-o'zidan o'chib qolmasligi uchun (ekran o'chishi "chiqish" deb hisoblanmasin)
+let _examWakeLock = null;
+async function keepExamScreenAwake() {
+  try {
+    if (!state.isExamActive || state.isBlocked) {
+      if (_examWakeLock) { try { await _examWakeLock.release(); } catch (e) {} _examWakeLock = null; }
+      return;
+    }
+    if (!('wakeLock' in navigator) || document.hidden) return;
+    if (_examWakeLock && !_examWakeLock.released) return;
+    _examWakeLock = await navigator.wakeLock.request('screen');
+    _examWakeLock.addEventListener('release', () => { _examWakeLock = null; });
+  } catch (e) { /* qo'llab-quvvatlanmasa yoki rad etilsa — jim o'tamiz */ }
+}
+setInterval(keepExamScreenAwake, 4000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) keepExamScreenAwake(); });
+document.addEventListener('touchstart', keepExamScreenAwake, { passive: true });
+document.addEventListener('click', keepExamScreenAwake);
+
 function setupAntiCheatListeners() {
   const triggerViolation = (awayMs) => {
     if (!state.isExamActive || state.isBlocked || state.isMasterMode) return;
