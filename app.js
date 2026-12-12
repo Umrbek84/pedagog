@@ -3895,39 +3895,13 @@ function monRenderTeacherDetail(keepScroll) {
           <h3 style="margin:0; font-size:1.02rem;">📝 Savollar ro'yxati</h3>
           <label style="font-size:0.88rem; cursor:pointer;"><input type="checkbox" ${S.onlyWrong ? 'checked' : ''} onchange="monDetailToggleWrong(this.checked)"> Faqat noto'g'ri / javobsiz savollar</label>
         </div>
-        ${shownItems.map(i => {
-          const q = i.q;
+        <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">${shownItems.map(i => {
           const idx = items.indexOf(i) + 1;
-          if (q.isCase) {
-            const pc = i.ok ? '#059669' : i.partial ? '#d97706' : '#dc2626';
-            const bg = i.ok ? '#f0fdf4' : i.partial ? '#fffbeb' : '#fef2f2';
-            const bd = i.ok ? '#bbf7d0' : i.partial ? '#fde68a' : '#fecaca';
-            const lbl = i.ok ? "✓ To'liq to'g'ri" : i.partial ? `◐ Qisman (${Math.round(i.sc * 100) / 100})` : (i.user ? "✗ Noto'g'ri" : '✗ Javobsiz');
-            const stim = q.itemIdx === 0 ? `<div style="margin:0.6rem 0 0.35rem; padding:0.55rem 0.8rem; background:#eff6ff; border-left:4px solid #2563eb; border-radius:6px; font-size:0.86rem;"><b style="color:#2563eb;">📌 ${monEsc(q.topic)} • ${monEsc(q.caseId)} (${monEsc(q.caseDomain || '')})</b><br>${monEsc(q.caseText)}</div>` : '';
-            let det;
-            if (q.ctype === 'mcq') {
-              det = `<div style="margin-top:0.35rem; font-size:0.85rem;">Berilgan javob: <b style="color:${pc};">${monEsc(i.user ? (i.user + ') ' + (q.options[i.user] || '')) : 'Javob belgilanmagan')}</b></div>` +
-                (i.ok ? '' : `<div style="font-size:0.85rem;">Eng maqbul javob: <b style="color:#059669;">${monEsc(q.answer + ') ' + (q.options[q.answer] || ''))}</b></div>`);
-            } else {
-              const res = i.res;
-              det = `<div style="margin-top:0.35rem; font-size:0.78rem; color:#64748b;">Yozilgan javob${res ? ` (${res.words} ta so'z)` : ''}:</div>
-                <div style="white-space:pre-wrap; padding:0.5rem 0.7rem; background:#fff; border:1px solid #e2e8f0; border-radius:6px; font-size:0.88rem;">${i.text ? monEsc(i.text) : '<i>Javob yozilmagan</i>'}</div>` +
-                (res ? `<div style="margin-top:0.35rem; font-size:0.82rem;">${res.rubric.map((c, ci) => `<span style="display:inline-block; margin:2px 8px 2px 0; color:${res.met[ci] ? '#059669' : '#dc2626'};">${res.met[ci] ? '✓' : '✗'} ${monEsc(c.k)}</span>`).join('')}</div>` + (res.note ? `<div style="font-size:0.8rem; color:#b45309;">⚠ ${res.note === 'short' ? 'Javob 15 so\'zdan kam: ball berilmadi.' : res.note === 'mid' ? 'Javob 40 so\'zdan kam: ball cheklangan.' : res.note === 'noparts' ? 'Javob 1)–4) bandlarga bo\'linmagan: qo\'lda tekshirish kerak.' : 'So\'zlar takrorlangan (kalit so\'z to\'ldirish ehtimoli): qo\'lda tekshirish kerak.'}</div>` : '') : '');
-            }
-            return `${stim}<div style="border:1px solid ${bd}; background:${bg}; border-radius:8px; padding:0.6rem 0.8rem; margin-bottom:0.5rem;">
-              <div style="display:flex; justify-content:space-between; gap:0.5rem; font-size:0.8rem; color:#64748b;"><span><b>${idx}-topshiriq</b> • ${q.ctype === 'open' ? 'OCHIQ' : 'yopiq'}</span><span style="display:flex; gap:0.7rem; align-items:center;">${i.sec != null ? `<span title="Shu topshiriqqa sarflangan vaqt" style="padding:1px 7px; border-radius:10px; font-weight:700; background:#e2e8f0; color:#334155;">⏱ ${monFmtSec(i.sec)}</span>` : ''}<b style="color:${pc};">${lbl}</b></span></div>
-              <div style="margin-top:0.25rem; font-size:0.9rem;">${monEsc(q.question)}</div>${det}</div>`;
-          }
-          const userTxt = i.user ? `${i.user}) ${formatCleanMath(q.options[i.user] || '')}` : 'Javob belgilanmagan';
-          const corrTxt = `${q.answer}) ${formatCleanMath(q.options[q.answer] || '')}`;
-          return `<div style="border:1px solid ${i.ok ? '#bbf7d0' : '#fecaca'}; background:${i.ok ? '#f0fdf4' : '#fef2f2'}; border-radius:8px; padding:0.6rem 0.8rem; margin-bottom:0.5rem;">
-            <div style="display:flex; justify-content:space-between; gap:0.5rem; font-size:0.8rem; color:#64748b;"><span><b>${idx}-savol</b> • ${monEsc(q.topic || '')}</span><span style="display:flex; gap:0.7rem; align-items:center;">${i.sec != null ? `<span title="Shu savolga sarflangan vaqt" style="padding:1px 7px; border-radius:10px; font-weight:700; background:${i.sec < 4 ? '#fee2e2' : i.sec < 8 ? '#fef3c7' : '#e2e8f0'}; color:${i.sec < 4 ? '#b91c1c' : i.sec < 8 ? '#b45309' : '#334155'};">⏱ ${monFmtSec(i.sec)}</span>` : ''}<b style="color:${i.ok ? '#059669' : '#dc2626'};">${i.ok ? "✓ To'g'ri" : (i.user ? "✗ Noto'g'ri" : '✗ Javobsiz')}</b></span></div>
-            <div style="margin-top:0.25rem; font-size:0.9rem;">${monEsc(formatCleanMath(q.question))}</div>
-            ${q.image ? `<img src="${monEsc(q.image)}" style="max-width:100%; max-height:170px; margin-top:0.35rem; border-radius:6px;" loading="lazy">` : ''}
-            <div style="margin-top:0.35rem; font-size:0.85rem;">Berilgan javob: <b style="color:${i.ok ? '#059669' : '#dc2626'};">${monEsc(userTxt)}</b></div>
-            ${i.ok ? '' : `<div style="font-size:0.85rem;">To'g'ri javob: <b style="color:#059669;">${monEsc(corrTxt)}</b></div>`}
-          </div>`;
-        }).join('') || `<div style="color:#059669; padding:0.6rem;">Xato javoblar yo'q.</div>`}`;
+          const col = i.ok ? '#059669' : i.partial ? '#d97706' : '#dc2626';
+          const bg = i.ok ? '#ecfdf5' : i.partial ? '#fffbeb' : '#fef2f2';
+          const mark = i.ok ? '✓' : i.partial ? '◐' : '✗';
+          return `<span style="min-width:48px; text-align:center; padding:0.35rem 0.4rem; border:2px solid ${col}; background:${bg}; color:${col}; border-radius:8px; font-weight:700;">${idx}${mark}</span>`;
+        }).join('') || `<div style="color:#059669; padding:0.6rem;">Xato javoblar yo'q.</div>`}</div>`;
     }
   } else if (att) {
     analysisHtml = `<div style="margin-top:1rem; padding:0.8rem; background:#f8fafc; border-radius:8px; color:#64748b; font-size:0.88rem;">
