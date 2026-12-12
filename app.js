@@ -697,6 +697,14 @@ function refreshSessionDropdown(subjectVal) {
     }
   }
 
+  // Fan tanlanganda: bugungi yoki eng yaqin navbatdagi mashg'ulot (o'tib ketgani emas); keyingisi yo'q bo'lsa oxirgi ochiqi
+  let targetSession = latestOpenSession;
+  for (let num = 5; num <= 12; num++) {
+    const dInfo = matchedDates.find(d => d.num === num);
+    const needQ = (is12 && !/nemis|fransuz/i.test(subjectVal || '')) ? 40 : 25;
+    if (dInfo && dInfo.date >= todayStr && countSessionQuestions(subjectVal, num) >= needQ) { targetSession = num; break; }
+  }
+
   const prevVal = parseInt(sessionSelect.value || "0", 10);
   sessionSelect.innerHTML = '';
 
@@ -721,7 +729,7 @@ function refreshSessionDropdown(subjectVal) {
 
       if (haveQ >= needQ && dateReached) {
         opt.disabled = false;
-        if (num === latestOpenSession) {
+        if (num === targetSession) {
           opt.style.fontWeight = '800';
           opt.style.color = '#047857';
           opt.style.background = '#ecfdf5';
@@ -737,7 +745,13 @@ function refreshSessionDropdown(subjectVal) {
       } else if (haveQ >= needQ) {
         opt.disabled = false;
         opt.style.color = '#1e293b';
-        opt.textContent = `🔒 ${num}-mashg'ulot${dateLabel} — Kuni kelgach ochiladi / Universal PIN (${qCountStr})`;
+        if (num === targetSession) {
+          opt.style.fontWeight = '800';
+          opt.style.color = '#1d4ed8';
+          opt.textContent = `🔥 ${num}-mashg'ulot${dateLabel} — NAVBATDAGI (${qCountStr})`;
+        } else {
+          opt.textContent = `🔒 ${num}-mashg'ulot${dateLabel} — Kuni kelgach ochiladi / Universal PIN (${qCountStr})`;
+        }
         if (prevVal === num) opt.selected = true;
       } else {
         opt.disabled = true;
@@ -749,7 +763,7 @@ function refreshSessionDropdown(subjectVal) {
   }
 
   // Fan tanlanganda mashg'ulot sanadan kelib chiqib avtomatik belgilanadi (bugungi faol mashg'ulot)
-  sessionSelect.value = String(latestOpenSession);
+  sessionSelect.value = String(targetSession);
 }
 
 function mapSubjectToKrs(raw) {
