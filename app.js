@@ -715,12 +715,15 @@ function refreshSessionDropdown(subjectVal) {
     }
   }
 
-  // Fan tanlanganda: bugungi yoki eng yaqin navbatdagi mashg'ulot (o'tib ketgani emas); keyingisi yo'q bo'lsa oxirgi ochiqi
+  // Fan tanlanganda: kuni kelgan eng oxirgi mashg'ulot (bugungi yoki kuni o'tgan, kelmay qolganlar uchun) — keyingi mashg'ulot faqat o'z kuni kelganda tanlanadi.
+  // 5-mashg'ulotdan oldin hali kuni kelgan mashg'ulot bo'lmasa: eng yaqin navbatdagi mashg'ulot
   let targetSession = latestOpenSession;
-  for (let num = 5; num <= 12; num++) {
-    const dInfo = matchedDates.find(d => d.num === num);
-    const needQ = (is12 && !/nemis|fransuz/i.test(subjectVal || '')) ? 40 : 25;
-    if (dInfo && dInfo.date >= todayStr && countSessionQuestions(subjectVal, num) >= needQ) { targetSession = num; break; }
+  if (latestOpenSession < 5) {
+    for (let num = 5; num <= 12; num++) {
+      const dInfo = matchedDates.find(d => d.num === num);
+      const needQ = (is12 && !/nemis|fransuz/i.test(subjectVal || '')) ? 40 : 25;
+      if (dInfo && dInfo.date >= todayStr && countSessionQuestions(subjectVal, num) >= needQ) { targetSession = num; break; }
+    }
   }
 
   const prevVal = parseInt(sessionSelect.value || "0", 10);
