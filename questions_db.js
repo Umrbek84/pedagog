@@ -1726,16 +1726,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "easy",
     "grade_span": "1-4",
-    "topic": "2-sinf Matematika. Ko'paytirish tushunchasi",
-    "question": "Bir xil qo'shiluvchilarning yig'indisini topish qaysi amal bilan almashtiriladi?",
+    "topic": "2-sinf Matematika. Köpaytiriş tuşunçasi",
+    "question": "Bir xil qöşiluvçilarning yiğindisini topiş qaysi amal bilan almaştiriladi?",
     "options": {
-      "A": "Ko'paytirish amali bilan",
-      "B": "Ayirish amali bilan",
-      "C": "Taqqoslash amali bilan",
-      "D": "Bo'lish amali bilan"
+      "A": "Köpaytiriş amali bilan",
+      "B": "Ayiriş amali bilan",
+      "C": "Taqqoslaş amali bilan",
+      "D": "Böliş amali bilan"
     },
     "answer": "A",
-    "explanation": "2-sinf Matematika: Bir xil qo'shiluvchilar yig'indisini topish ko'paytirish amali bilan almashtiriladi (masalan, 3 + 3 + 3 = 3 * 3)."
+    "explanation": "2-sinf Matematika: bir xil qöşiluvçilar yiğindisi köpaytiriş bilan almaştiriladi (masalan, 3 + 3 + 3 = 3 · 3)."
   },
   {
     "id": "bt-22-s5",
@@ -1743,16 +1743,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "easy",
     "grade_span": "1-4",
-    "topic": "2-sinf Ona tili. So'z turkumlari (Ot)",
-    "question": "Kim? yoki Nima? so'rog'iga javob bo'ladigan so'zlar qanday ma'noni bildiradi?",
+    "topic": "2-sinf Ona tili. Söz turkumlari (Ot)",
+    "question": "Kim? yoki Nima? söroğiga javob böladigan sözlar qanday maʼnoni bildiradi?",
     "options": {
-      "B": "Shaxs va narsa nomini",
       "A": "Belgi va xususiyatni",
+      "B": "Şaxs va narsa nomini",
       "C": "Harakat va holatni",
-      "D": "Narsaning son-sanog'ini"
+      "D": "Narsaning son-sanoğini"
     },
     "answer": "B",
-    "explanation": "2-sinf Ona tili: Kim? yoki Nima? so'rog'iga javob bo'lgan so'zlar shaxs va narsa nomini (ot) bildiradi."
+    "explanation": "2-sinf Ona tili: Kim? yoki Nima? söroğiga javob bölgan sözlar şaxs va narsa nomini (ot) bildiradi."
   },
   {
     "id": "bt-23-s5",
@@ -1760,12 +1760,12 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "easy",
     "grade_span": "1-4",
-    "topic": "2-sinf Matematika. Uzunlik o'lchov birliklari",
-    "question": "1 metrda necha santimetr bor?",
+    "topic": "2-sinf Matematika. Uzunlik ölçov birliklari",
+    "question": "1 metrda neça santimetr bor?",
     "options": {
-      "C": "100 santimetr",
       "A": "1000 santimetr",
       "B": "50 santimetr",
+      "C": "100 santimetr",
       "D": "10 santimetr"
     },
     "answer": "C",
@@ -1777,16 +1777,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "easy",
     "grade_span": "1-4",
-    "topic": "2-sinf O'qish savodxonligi. Bosh harflar imlosi",
-    "question": "Quyidagi so'zlardan qaysi biri doimo bosh harf bilan yoziladi?",
+    "topic": "2-sinf Ona tili. Boş harflar imlosi",
+    "question": "Qaysi qatordagi sözlar doimo boş harf bilan yoziladi?",
     "options": {
-      "D": "Kishilarning ismi, familiyasi va shahar nomlari",
-      "A": "Daryo va daraxt nomlari",
-      "B": "Rang va shakl bildiruvchi so'zlar",
-      "C": "Barcha narsalar nomi"
+      "A": "olma, daryo, maktab",
+      "B": "Anvar, Toşkent, Amudaryo",
+      "C": "qizil, katta, yumaloq",
+      "D": "öqidi, yozdi, çizdi"
     },
-    "answer": "D",
-    "explanation": "Boshlang'ich imlo qoidasi: Atoqli otlar (kishi ismlari, shahar, qishloq nomlari) doimo bosh harf bilan yoziladi."
+    "answer": "B",
+    "explanation": "Boşlanğiç imlo qoidasi: atoqli otlar (kişi ismlari, şahar, daryo nomlari) doimo boş harf bilan yoziladi."
   },
   {
     "id": "bt-25-s5",
@@ -1795,15 +1795,15 @@ window.QUESTIONS_DB = [
     "difficulty": "easy",
     "grade_span": "1-4",
     "topic": "2-sinf Tabiiy fanlar. Yil fasllari",
-    "question": "Kuz faslining oylari to'g'ri ko'rsatilgan qatorni toping:",
+    "question": "Kuz faslining oylari töğri körsatilgan qatorni toping:",
     "options": {
-      "B": "Sentabr, oktabr, noyabr",
       "A": "Mart, aprel, may",
+      "B": "Sentabr, oktabr, noyabr",
       "C": "Dekabr, yanvar, fevral",
       "D": "Iyun, iyul, avgust"
     },
     "answer": "B",
-    "explanation": "2-sinf Tabiiy fanlar: Kuz oylari — sentabr, oktabr va noyabr."
+    "explanation": "2-sinf Tabiiy fanlar: kuz oylari — sentabr, oktabr va noyabr."
   },
   {
     "id": "bt-26-s5",
@@ -1811,16 +1811,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "easy",
     "grade_span": "1-4",
-    "topic": "2-sinf Matematika. To'g'ri to'rtburchak",
-    "question": "To'g'ri to'rtburchakning nechta burchagi bor va ular qanday burchaklar?",
+    "topic": "2-sinf Matematika. Töğri törtburçak",
+    "question": "Töğri törtburçakning neçta burçagi bor va ular qanday burçaklar?",
     "options": {
-      "C": "4 ta to'g'ri burchagi bor",
-      "A": "2 ta to'g'ri va 2 ta o'tkir burchagi bor",
-      "B": "4 ta o'tmas burchagi bor",
-      "D": "3 ta o'tkir burchagi bor"
+      "A": "2 ta töğri va 2 ta ötkir burçak",
+      "B": "4 ta ötmas burçak",
+      "C": "4 ta töğri burçak",
+      "D": "3 ta ötkir va 1 ta töğri burçak"
     },
     "answer": "C",
-    "explanation": "2-sinf Matematika: To'g'ri to'rtburchakning barcha 4 ta burchagi to'g'ri burchak (90 gradus) hisoblanadi."
+    "explanation": "2-sinf Matematika: töğri törtburçakning barça 4 ta burçagi töğri burçak (90 gradus)."
   },
   {
     "id": "bt-27-s5",
@@ -1828,16 +1828,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "easy",
     "grade_span": "1-4",
-    "topic": "2-sinf Ona tili. Harakat bildiruvchi so'zlar (Fe'l)",
-    "question": "Harakat bildiruvchi so'zlarga qaysi so'roqlar beriladi?",
+    "topic": "2-sinf Ona tili. Harakat bildiruvçi sözlar (Feʼl)",
+    "question": "Harakat bildiruvçi sözlarga qaysi söroqlar beriladi?",
     "options": {
-      "D": "Nima qildi? Nima qilyapti? Nima qiladi?",
-      "A": "Kim? Nima?",
-      "B": "Qanday? Qanaqa?",
-      "C": "Nechta? Qancha?"
+      "A": "Kim? Nima? Kimlar?",
+      "B": "Qanday? Qanaqa? Qaysi?",
+      "C": "Neçta? Qança? Neçançi? Qaysi?",
+      "D": "Nima qildi? Nima qilyapti?"
     },
     "answer": "D",
-    "explanation": "2-sinf Ona tili: Harakat va holat bildiruvchi so'zlar nima qildi? nima qilyapti? nima qiladi? so'roqlariga javob bo'ladi."
+    "explanation": "2-sinf Ona tili: harakat va holat bildiruvçi sözlar nima qildi? nima qilyapti? nima qiladi? söroqlariga javob böladi."
   },
   {
     "id": "bt-28-s5",
@@ -1845,16 +1845,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "medium",
     "grade_span": "1-4",
-    "topic": "3-sinf Matematika. Ko'paytirish jadvali va xossalari",
-    "question": "Noma'lum ko'paytuvchini topish uchun nima qilish kerak?",
+    "topic": "3-sinf Matematika. Köpaytiriş jadvali va xossalari",
+    "question": "Nomaʼlum köpaytuvçini topiş uçun nima qiliş kerak?",
     "options": {
-      "A": "Ko'paytmani ma'lum ko'paytuvchiga bo'lish kerak",
-      "B": "Ko'paytuvchilarni o'zaro ko'paytirish kerak",
-      "C": "Ko'paytmaga ma'lum ko'paytuvchini qo'shish kerak",
-      "D": "Ko'paytmadan ma'lum ko'paytuvchini ayirish kerak"
+      "A": "Köpaytmani maʼlum köpaytuvçiga böliş kerak",
+      "B": "Köpaytuvçilarni özaro köpaytiriş kerak",
+      "C": "Köpaytmaga maʼlum köpaytuvçini qöşiş kerak",
+      "D": "Köpaytmadan maʼlum köpaytuvçini ayiriş kerak"
     },
     "answer": "A",
-    "explanation": "3-sinf Matematika qoidasi: Noma'lum ko'paytuvchini topish uchun ko'paytmani ma'lum ko'paytuvchiga bo'lish kerak."
+    "explanation": "3-sinf Matematika qoidasi: nomaʼlum köpaytuvçini topiş uçun köpaytmani maʼlum köpaytuvçiga böliş kerak."
   },
   {
     "id": "bt-29-s5",
@@ -1862,16 +1862,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "medium",
     "grade_span": "1-4",
-    "topic": "3-sinf Ona tili. So'z tarkibi (Asos va qo'shimcha)",
-    "question": "So'zning ma'no bildiruvchi eng kichik, bo'linmas qismi nima deb ataladi?",
+    "topic": "3-sinf Ona tili. Söz tarkibi (Asos va qöşimça)",
+    "question": "Sözning qöşimçalarsiz qolgan, asosiy luğaviy maʼnoni bildiruvçi qismi nima deb ataladi?",
     "options": {
-      "C": "So'zning asosi (o'zagi)",
-      "A": "So'z yasovchi qo'shimcha",
-      "B": "Bo'g'in",
-      "D": "Shakl yasovchi qo'shimcha"
+      "A": "Söz yasovçi qöşimça",
+      "B": "Böğin",
+      "C": "Sözning asosi (özagi)",
+      "D": "Şakl yasovçi qöşimça"
     },
     "answer": "C",
-    "explanation": "3-sinf Ona tili: So'zning asosiy leksik ma'nosini saqlovchi bo'linmas qismi asos (o'zak) deb ataladi."
+    "explanation": "3-sinf Ona tili: sözning asosiy luğaviy maʼnosini saqlovçi qismi asos (özak) deb ataladi."
   },
   {
     "id": "bt-30-s5",
@@ -1879,16 +1879,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "medium",
     "grade_span": "1-4",
-    "topic": "3-sinf Matematika. To'g'ri to'rtburchak perimetri",
-    "question": "Bo'yi 8 sm, eni 4 sm bo'lgan to'g'ri to'rtburchakning perimetri qanchaga teng?",
+    "topic": "3-sinf Matematika. Töğri törtburçak perimetri",
+    "question": "Böyi 8 sm, eni 4 sm bölgan töğri törtburçakning perimetri qançaga teng?",
     "options": {
-      "D": "24 sm",
       "A": "32 sm",
       "B": "16 sm",
-      "C": "12 sm"
+      "C": "12 sm",
+      "D": "24 sm"
     },
     "answer": "D",
-    "explanation": "3-sinf Matematika: Perimetr P = (a + b) * 2 = (8 + 4) * 2 = 12 * 2 = 24 sm."
+    "explanation": "3-sinf Matematika: P = (a + b) · 2 = (8 + 4) · 2 = 24 sm."
   },
   {
     "id": "bt-31-s5",
@@ -1896,16 +1896,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "medium",
     "grade_span": "1-4",
-    "topic": "3-sinf Ona tili. Gapning bosh bo'laklari",
-    "question": "'Dono o'quvchilar kitobni qiziqib o'qimoqdalar.' Ushbu gapda ega va kesim to'g'ri topilgan qatorni aniqlang:",
+    "topic": "3-sinf Ona tili. Gapning boş bölaklari",
+    "question": "«Dono öquvçilar kitobni qiziqib öqimoqdalar.» Uşbu gapda ega va kesim töğri topilgan qatorni aniqlang:",
     "options": {
-      "A": "Ega — o'quvchilar, kesim — o'qimoqdalar",
+      "A": "Ega — öquvçilar, kesim — öqimoqdalar",
       "B": "Ega — dono, kesim — kitobni",
-      "C": "Ega — o'quvchilar, kesim — qiziqib",
-      "D": "Ega — kitobni, kesim — o'qimoqdalar"
+      "C": "Ega — öquvçilar, kesim — qiziqib",
+      "D": "Ega — kitobni, kesim — öqimoqdalar"
     },
     "answer": "A",
-    "explanation": "3-sinf Ona tili: Kimlar? — o'quvchilar (ega), nima qilmoqdalar? — o'qimoqdalar (kesim)."
+    "explanation": "3-sinf Ona tili: Kimlar? — öquvçilar (ega), nima qilmoqdalar? — öqimoqdalar (kesim)."
   },
   {
     "id": "bt-32-s5",
@@ -1913,16 +1913,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "medium",
     "grade_span": "1-4",
-    "topic": "3-sinf Tabiiy fanlar. Tirik organizmlar guruhlari",
-    "question": "O'simliklar oziqlanishiga ko'ra qaysi guruhga mansub?",
+    "topic": "3-sinf Tabiiy fanlar. Ösimliklarning oziqlanişi",
+    "question": "Yaşil ösimliklar qanday oziqlanadi?",
     "options": {
-      "B": "Avtotrof (o'ziga zarur organik moddalarni o'zi sintez qiladi)",
-      "A": "Faqat tayyor ozuqa bilan oziqlanuvchilarga",
-      "C": "Parazit organizmlarga",
-      "D": "Yirtqich hayvonlar guruhiga"
+      "A": "Tuproqdan tayyor oziqni faqat ildizi orqali sörib oladi",
+      "B": "Yoruğlikda barglarida oziq moddani özi hosil qiladi",
+      "C": "Hayvonlar kabi boşqa tirik organizmlar bilan oziqlanadi",
+      "D": "Oziq moddalarni faqat yomğir suvi bilan birga oladi"
     },
     "answer": "B",
-    "explanation": "3-sinf Tabiiy fanlar: Yashil o'simliklar quyosh nuri yordamida fotosintez qilib o'z ozuqasini o'zi hosil qiladi (avtotroflar)."
+    "explanation": "3-sinf Tabiiy fanlar: yaşil ösimliklar quyoş nuri yordamida barglarida oziq moddani özi hosil qiladi (fotosintez); ildiz suv va tuzlarni söradi."
   },
   {
     "id": "bt-33-s5",
@@ -1930,16 +1930,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "medium",
     "grade_span": "1-4",
-    "topic": "3-sinf Matematika. Qoldiqli bo'lish",
-    "question": "29 sonini 4 ga bo'lganda to'liqsiz bo'linma va qoldiq necha bo'ladi?",
+    "topic": "3-sinf Matematika. Qoldiqli böliş",
+    "question": "29 sonini 4 ga bölganda töliqsiz bölinma va qoldiq neça böladi?",
     "options": {
-      "D": "To'liqsiz bo'linma 7, qoldiq 1",
-      "A": "To'liqsiz bo'linma 6, qoldiq 5",
-      "B": "To'liqsiz bo'linma 7, qoldiq 2",
-      "C": "To'liqsiz bo'linma 8, qoldiq 0"
+      "A": "Töliqsiz bölinma 6, qoldiq 5",
+      "B": "Töliqsiz bölinma 7, qoldiq 2",
+      "C": "Töliqsiz bölinma 8, qoldiq 0",
+      "D": "Töliqsiz bölinma 7, qoldiq 1"
     },
     "answer": "D",
-    "explanation": "3-sinf Matematika: 29 = 4 * 7 + 1. Bo'linma 7, qoldiq 1."
+    "explanation": "3-sinf Matematika: 29 = 4 · 7 + 1. Bölinma 7, qoldiq 1 (qoldiq böluvçidan kiçik böladi)."
   },
   {
     "id": "bt-34-s5",
@@ -1947,16 +1947,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "medium",
     "grade_span": "1-4",
-    "topic": "3-sinf Ona tili. Sifat darajalari va ma'nolari",
-    "question": "Quyidagi qatorlardan qaysi birida narsaning ta'mini bildiruvchi sifatlar berilgan?",
+    "topic": "3-sinf Ona tili. Sifat",
+    "question": "Quyidagi qatorlardan qaysi birida narsaning taʼmini bildiruvçi sifatlar berilgan?",
     "options": {
-      "A": "Shirin, nordon, achchiq, sho'r",
-      "B": "Yumaloq, cho'ziq, yassi",
-      "C": "Qizil, sariq, yashil, ko'k",
-      "D": "Katta, kichik, keng, tor"
+      "A": "Şirin, nordon, aççiq, şör",
+      "B": "Yumaloq, çöziq, yassi, uçli",
+      "C": "Qizil, sariq, yaşil, kök",
+      "D": "Katta, kiçik, keng, tor"
     },
     "answer": "A",
-    "explanation": "3-sinf Ona tili: Shirin, nordon, achchiq, sho'r so'zlari ta'm bildiruvchi sifatlardir."
+    "explanation": "3-sinf Ona tili: şirin, nordon, aççiq, şör sözlari taʼm bildiruvçi sifatlardir."
   },
   {
     "id": "bt-35-s5",
@@ -1964,16 +1964,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "medium",
     "grade_span": "1-4",
-    "topic": "3-sinf Matematika. Vaqt o'lchov birliklari",
-    "question": "3 sutka necha soatdan iborat?",
+    "topic": "3-sinf Matematika. Vaqt ölçov birliklari",
+    "question": "3 sutka neça soatdan iborat?",
     "options": {
-      "B": "72 soat",
       "A": "48 soat",
+      "B": "72 soat",
       "C": "60 soat",
       "D": "96 soat"
     },
     "answer": "B",
-    "explanation": "3-sinf Matematika: 1 sutka = 24 soat bo'lgani uchun 3 sutka = 3 * 24 = 72 soat."
+    "explanation": "3-sinf Matematika: 1 sutka = 24 soat, 3 sutka = 3 · 24 = 72 soat."
   },
   {
     "id": "bt-36-s5",
@@ -1982,15 +1982,15 @@ window.QUESTIONS_DB = [
     "difficulty": "hard",
     "grade_span": "1-4",
     "topic": "3-4-sinf Matematika. Murakkab matnli masala",
-    "question": "Do'konga 6 qutida 12 tadan daftar va 4 qutida 15 tadan qalam keltirildi. Do'konga jami qancha o'quv quroli keltirilgan?",
+    "question": "Dökonga 6 qutida 12 tadan daftar va 4 qutida 15 tadan qalam keltirildi. Dökonga jami qança öquv quroli keltirilgan?",
     "options": {
-      "C": "132 ta",
       "A": "144 ta",
       "B": "128 ta",
+      "C": "132 ta",
       "D": "120 ta"
     },
     "answer": "C",
-    "explanation": "Daftarlar soni: 6 * 12 = 72 ta. Qalamlar soni: 4 * 15 = 60 ta. Jami: 72 + 60 = 132 ta."
+    "explanation": "Daftarlar: 6 · 12 = 72 ta. Qalamlar: 4 · 15 = 60 ta. Jami: 72 + 60 = 132 ta."
   },
   {
     "id": "bt-37-s5",
@@ -1998,16 +1998,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "hard",
     "grade_span": "1-4",
-    "topic": "3-4-sinf Ona tili. So'z yasovchi va shakl yasovchi qo'shimchalar",
-    "question": "Quyidagi so'zlardan qaysi birida yangi so'z yasovchi qo'shimcha qatnashgan?",
+    "topic": "3-4-sinf Ona tili. Söz yasovçi va şakl yasovçi qöşimçalar",
+    "question": "Quyidagi sözlardan qaysi birida yangi söz yasovçi qöşimça qatnaşgan?",
     "options": {
-      "A": "Bog'bon",
-      "B": "Bog'ning",
-      "C": "Bog'lar",
-      "D": "Bog'da"
+      "A": "Boğbon",
+      "B": "Boğning",
+      "C": "Boğlar",
+      "D": "Boğda"
     },
     "answer": "A",
-    "explanation": "-bon qo'shimchasi shaxs oti yasovchi so'z yasovchi qo'shimcha (bog'bon). Qolganlari kelishik va ko'plik qo'shimchalari bo'lib, shakl yasovchidir."
+    "explanation": "-bon qöşimçasi şaxs oti yasaydi (boğbon). Qolganlarida kelişik va köplik qöşimçalari bor, ular şakl yasovçi."
   },
   {
     "id": "bt-38-s5",
@@ -2015,16 +2015,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "hard",
     "grade_span": "1-4",
-    "topic": "3-4-sinf Matematika. Yuzani hisoblash va taqqoslash",
-    "question": "Kvadrat shaklidagi tomorqaning perimetri 36 metr bo'lsa, uning yuzi necha kvadrat metrga teng?",
+    "topic": "3-4-sinf Matematika. Yuzani hisoblaş",
+    "question": "Kvadrat şaklidagi tomorqaning perimetri 36 metr bölsa, uning yuzi neça kvadrat metrga teng?",
     "options": {
-      "B": "81 kv metr",
       "A": "64 kv metr",
+      "B": "81 kv metr",
       "C": "36 kv metr",
       "D": "72 kv metr"
     },
     "answer": "B",
-    "explanation": "Kvadrat tomoni a = 36 / 4 = 9 metr. Yuzi S = a * a = 9 * 9 = 81 kv metr."
+    "explanation": "Kvadrat tomoni 36 : 4 = 9 metr. Yuzi 9 · 9 = 81 kv metr."
   },
   {
     "id": "bt-39-s5",
@@ -2032,16 +2032,16 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "hard",
     "grade_span": "1-4",
-    "topic": "3-4-sinf Ona tili. Qismlarga ajratish va tinish belgilari",
-    "question": "Qaysi gapda uyushiq bo'laklar orasida vergul to'g'ri qo'yilgan?",
+    "topic": "3-4-sinf Ona tili. Uyuşiq bölaklarda tiniş belgilari",
+    "question": "Qaysi gapda uyuşiq bölaklar orasida vergul töğri qöyilgan?",
     "options": {
-      "C": "Bog'imizda olma, anor, nok va shaftoli mevalari g'arq pishdi.",
-      "A": "Bog'imizda olma anor, nok, va shaftoli mevalari g'arq pishdi.",
-      "B": "Bog'imizda, olma, anor nok va shaftoli mevalari g'arq pishdi.",
-      "D": "Bog'imizda olma anor nok shaftoli mevalari g'arq pishdi."
+      "A": "Boğimizda olma anor, nok, va şaftoli ğarq pişdi.",
+      "B": "Boğimizda, olma, anor nok va şaftoli ğarq pişdi.",
+      "C": "Boğimizda olma, anor, nok va şaftoli ğarq pişdi.",
+      "D": "Boğimizda olma anor nok şaftoli ğarq pişdi."
     },
     "answer": "C",
-    "explanation": "Teng bog'langan uyushiq bo'laklar orasida vergul qo'yiladi, yakka 'va' bog'lovchisidan oldin vergul qo'yilmaydi."
+    "explanation": "Uyuşiq bölaklar orasida vergul qöyiladi, yakka «va» boğlovçisidan oldin vergul qöyilmaydi."
   },
   {
     "id": "bt-40-s5",
@@ -2049,104 +2049,356 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "hard",
     "grade_span": "1-4",
-    "topic": "3-4-sinf Tabiiy fanlar. Suvning tabiatda aylanishi",
-    "question": "Suvning suyuq holatdan gaz (bug') holatiga o'tishi va yana sovuq havoda suyuqlikka aylanishi jarayonlari mos ravishda qanday ataladi?",
+    "topic": "3-4-sinf Tabiiy fanlar. Suvning tabiatda aylanişi",
+    "question": "Suvning suyuq holatdan buğga ötişi va buğning sovib, yana suyuqlikka aylanişi mos ravişda qanday ataladi?",
     "options": {
-      "D": "Bug'lanish va kondensatsiya",
-      "A": "Diffuziya va filtrlash",
-      "B": "Eriydiganlik va muzlash",
-      "C": "Cho'kish va erish"
+      "A": "Qaynaş va buğning tarqalişi",
+      "B": "Eriş va muzlaş",
+      "C": "Çökiş va suvning tozalanişi",
+      "D": "Buğlaniş va kondensatsiya"
     },
     "answer": "D",
-    "explanation": "Tabiiy fanlar: Suyuqlikdan bug'ga aylanish — bug'lanish, bug'ning soviydi va suyuqlikka aylanishi — kondensatsiya deyiladi."
+    "explanation": "Tabiiy fanlar: suyuqlikning buğga aylanişi — buğlaniş, buğning sovib suyuqlikka aylanişi — kondensatsiya."
   },
   {
     "id": "bt-krs-6-s5",
     "subject": "Boshlang'ich ta'lim",
     "session": 5,
+    "difficulty": "medium",
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "'Kelajak soatlari' tadbirlarining bosh strategik maqsadi nimalardan iborat?",
+    "topic": "2-mavzu: «Kelajak soatlari» samaradorligini oşirişda pedagogning roli",
+    "question": "«Kelajak soatlari» maşğulotlarining boş maqsadi nimadan iborat?",
     "options": {
-      "B": "O'quvchilarning o'zini anglashi, kelajakdagi kasbiy va ta'limiy yo'nalishini ongli rejalashtirishiga ko'maklashish",
-      "A": "O'quvchilarni faqat akademik nazariy bilimlar bilan cheklab o'qitish",
-      "C": "Dars jadvalidagi bo'sh soatlarni qo'shimcha nazorat ishlari bilan to'ldirish",
-      "D": "O'quvchilarga faqat an'anaviy kasblar ro'yxatini yodlatish va qat'iy yo'naltirish"
+      "A": "Öquvçini faqat akademik bilimlar bilan çeklab, dars soatlarini köpaytiriş",
+      "B": "Öquvçiga özini anglaş va kelajak yölini ongli tanlaşda kömaklaşiş",
+      "C": "Dars jadvalidagi böş soatlarni qöşimça nazorat işlari bilan töldiriş",
+      "D": "Öquvçilarga maşhur kasblar röyxatini yodlatib, kasbni öqituvçi belgilaşi"
     },
     "answer": "B",
-    "explanation": "2-ILOVA: 'Kelajak soatlari' o'quvchilarning o'zini anglashi, shaxsiy maqsad qo'yishi va ongli kasb tanlashini ta'minlaydi.",
-    "difficulty": "medium"
+    "explanation": "«Kelajak soatlari» öquvçining özini anglaşi, maqsad qöyişi va ongli kasb tanlaşiga kömaklaşadi."
   },
   {
     "id": "bt-krs-7-s5",
     "subject": "Boshlang'ich ta'lim",
     "session": 5,
+    "difficulty": "medium",
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "XXI asr kompetensiyalarining '4C' modeli tarkibiga qaysi ko'nikmalar to'plami kiradi?",
+    "topic": "2-mavzu: «Kelajak soatlari» samaradorligini oşirişda pedagogning roli",
+    "question": "XXI asr kompetensiyalarining «4C» modeli tarkibiga qaysi könikmalar kiradi?",
     "options": {
-      "C": "Tanqidiy fikrlash, ijodkorlik, muloqot va hamkorlik (Critical thinking, Creativity, Communication, Collaboration)",
-      "A": "Texnika xavfsizligi, chizma chizish, yozma nutq va hisobot tayyorlash",
-      "B": "Boshqarish, jazolash, baholash va tekshirish (Control, Penalty, Grading, Checking)",
-      "D": "Yodlash, takrorlash, hisoblash va tez o'qish (Memorization, Repetition, Calculation, Speed)"
+      "A": "Texnika xavfsizligi, çizmaçilik, yozma nutq va hisobot",
+      "B": "Nazorat, jazolaş, baholaş va tekşiriş",
+      "C": "Tanqidiy fikrlaş, ijodkorlik, muloqot va hamkorlik",
+      "D": "Yodlaş, takrorlaş, hisoblaş va tez öqiş"
     },
     "answer": "C",
-    "explanation": "4C modeli — zamonaviy dunyoda talab etiladigan to'rtta asosiy kompetensiya: tanqidiy fikrlash, kreativlik, kommunikatsiya va kollaboratsiya.",
-    "difficulty": "medium"
+    "explanation": "4C — tanqidiy fikrlaş, ijodkorlik, muloqot va hamkorlik."
   },
   {
     "id": "bt-krs-8-s5",
     "subject": "Boshlang'ich ta'lim",
     "session": 5,
-    "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "Rasmda 10 talik lentalar va birlik kubiklar berilgan. Rasm qaysi sonni ko'rsatadi?",
-    "options": {
-      "A": "11",
-      "B": "65",
-      "C": "506",
-      "D": "56"
-    },
-    "answer": "D",
-    "explanation": "5 ta o'nlik va 6 ta birlik: 50 + 6 = 56.",
     "difficulty": "medium",
-    "image": "assets/questions/s5_bosh_razryad.svg"
+    "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
+    "topic": "2-mavzu: «Kelajak soatlari» samaradorligini oşirişda pedagogning roli",
+    "question": "Boşlanğiç sinfda «Kelajak soatlari»da kasblar bilan taniştirişning yoşga eng mos usuli qaysi?",
+    "options": {
+      "A": "Kasb egasi bilan uçraşuv va rolli öyinda kasbni sinab köriş",
+      "B": "Kasblar röyxati va taʼriflarini daftarga köçirib yodlaş",
+      "C": "Yuqori maoş beradigan kasblar haqida maʼruza tinglaş",
+      "D": "Har bir öquvçining kelajak kasbini öqituvçi belgilaşi"
+    },
+    "answer": "A",
+    "explanation": "Kiçik yoşdagi öquvçi kasbni körib, sinab körib, kasb egasiga savol berib anglaydi; yodlaş va maʼruza qiziqiş uyğotmaydi."
   },
   {
     "id": "bt-krs-9-s5",
     "subject": "Boshlang'ich ta'lim",
     "session": 5,
-    "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "Hafta kunlari ketma-ketligida Chorshanbadan keyin qaysi kun keladi?",
-    "options": {
-      "A": "Dushanba",
-      "B": "Juma",
-      "C": "Payshanba",
-      "D": "Shanba"
-    },
-    "answer": "C",
-    "explanation": "Seshanba → chorshanba → payshanba.",
     "difficulty": "hard",
-    "image": "assets/questions/s5_bosh_hafta.svg"
+    "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
+    "topic": "2-mavzu: «Kelajak soatlari» samaradorligini oşirişda pedagogning roli",
+    "question": "Qaysi topşiriq 4C modelidagi «hamkorlik» könikmasini eng köp rivojlantiradi?",
+    "options": {
+      "A": "Guruhda rollarni taqsimlab, birgalikda «Bizning mahalla» maketini yasaş",
+      "B": "Har bir öquvçi darslikdagi maşqni mustaqil va jim holda bajarişi",
+      "C": "Öqituvçi aytgan qoidani butun sinf bir ovozdan takrorlaşi",
+      "D": "Eng tez yeçgan öquvçini doskaga çiqarib, unga namuna sifatida qaraş"
+    },
+    "answer": "A",
+    "explanation": "Hamkorlik — umumiy maqsad uçun rollarni taqsimlab, kelişib işlaş."
   },
   {
     "id": "bt-krs-10-s5",
     "subject": "Boshlang'ich ta'lim",
     "session": 5,
+    "difficulty": "hard",
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "2-mavzu: 'Kelajak soatlari' samaradorligini oshirishda pedagogning roli",
-    "question": "47 va 74 sonlari orasiga qaysi belgini qo'yish kerak (◯ o'rniga)?",
+    "topic": "2-mavzu: «Kelajak soatlari» samaradorligini oşirişda pedagogning roli",
+    "question": "«Kelajak soati»da 3-sinf öquvçisining tanqidiy fikrlaşini rivojlantiradigan savol qaysi?",
     "options": {
-      "A": "<",
-      "B": ">",
-      "C": "=",
-      "D": "+"
+      "A": "«Şifokor işda qanday rangdagi kiyim kiyadi?»",
+      "B": "«Şifoxonada şifokordan boşqa yana qaysi kasb egalari işlaydi?»",
+      "C": "«Nima uçun şifokor qölini tez-tez yuvadi deb öylaysan?»",
+      "D": "«Şifokorlar odatda qaysi binolarda işlaydi?»"
+    },
+    "answer": "C",
+    "explanation": "Tanqidiy fikrlaş sabab-oqibatni izlaşni talab qiladi («nima uçun?»); qolganlari faqat maʼlumot topiş savollari."
+  },
+  {
+    "id": "bt-y1-s5",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 5,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "3-sinf Matematika. Köpaytiriş xossalari",
+    "question": "7 · 25 · 4 ifodaning qiymati neçaga teng?",
+    "options": {
+      "A": "175",
+      "B": "700",
+      "C": "280",
+      "D": "725"
+    },
+    "answer": "B",
+    "explanation": "Qulay usul: 25 · 4 = 100, 7 · 100 = 700 (köpaytuvçilarni guruhlaş)."
+  },
+  {
+    "id": "bt-y2-s5",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 5,
+    "difficulty": "easy",
+    "grade_span": "1-4",
+    "topic": "3-sinf Matematika. Tenglama",
+    "question": "Tenglamani yeçing: x · 6 = 54",
+    "options": {
+      "A": "x = 8",
+      "B": "x = 48",
+      "C": "x = 9",
+      "D": "x = 60"
+    },
+    "answer": "C",
+    "explanation": "Nomaʼlum köpaytuvçi: x = 54 : 6 = 9."
+  },
+  {
+    "id": "bt-y3-s5",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 5,
+    "difficulty": "hard",
+    "grade_span": "1-4",
+    "topic": "3-4-sinf Matematika. Böliniş",
+    "question": "Ikki xonali sonlardan neçtasi 9 ga qoldiqsiz bölinadi?",
+    "options": {
+      "A": "9 ta",
+      "B": "11 ta",
+      "C": "12 ta",
+      "D": "10 ta"
+    },
+    "answer": "D",
+    "explanation": "18, 27, 36, 45, 54, 63, 72, 81, 90, 99 — jami 10 ta (9 · 2 dan 9 · 11 gaça)."
+  },
+  {
+    "id": "bt-y4-s5",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 5,
+    "difficulty": "hard",
+    "grade_span": "1-4",
+    "topic": "3-4-sinf Matematika. Matnli masala",
+    "question": "Sinfda 24 ta öquvçi bor. Qizlar öğil bolalardan 4 taga köp. Sinfda neçta qiz bor?",
+    "options": {
+      "A": "14 ta",
+      "B": "10 ta",
+      "C": "12 ta",
+      "D": "16 ta"
     },
     "answer": "A",
-    "explanation": "47 < 74 (47 kichik, 74 katta).",
+    "explanation": "(24 + 4) : 2 = 14 ta qiz, öğil bolalar 10 ta: 14 + 10 = 24, 14 − 10 = 4."
+  },
+  {
+    "id": "bt-y5-s5",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 5,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "3-sinf Matematika. Vaqt",
+    "question": "Soat 8:45 da boşlangan dars 45 daqiqa davom etdi. Dars soat neçada tugadi?",
+    "options": {
+      "A": "9:15 da",
+      "B": "9:45 da",
+      "C": "9:30 da",
+      "D": "9:00 da"
+    },
+    "answer": "C",
+    "explanation": "8:45 + 15 daqiqa = 9:00, yana 30 daqiqa = 9:30."
+  },
+  {
+    "id": "bt-y6-s5",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 5,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "2-sinf Ona tili. Tovuş va harf",
+    "question": "Qaysi sözda harflar soni tovuşlar sonidan köp?",
+    "options": {
+      "A": "tong",
+      "B": "kitob",
+      "C": "olma",
+      "D": "daftar"
+    },
+    "answer": "A",
+    "explanation": "«tong» sözida 4 harf, lekin 3 tovuş bor: «ng» harf birikmasi bitta tovuşni bildiradi."
+  },
+  {
+    "id": "bt-y7-s5",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 5,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "3-4-sinf Ona tili. Undalma",
+    "question": "Qaysi gapda undalma bor?",
+    "options": {
+      "A": "Bolalar darsga keç qolmadi.",
+      "B": "Bolalar, darsga keç qolmang.",
+      "C": "Bolalarning darsi erta boşlandi.",
+      "D": "Bolalar va ustoz darsga keldi."
+    },
+    "answer": "B",
+    "explanation": "Undalma — nutq qaratilgan şaxs nomi, vergul bilan ajratiladi: «Bolalar, darsga keç qolmang»."
+  },
+  {
+    "id": "bt-y8-s5",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 5,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "2-3-sinf Ona tili. Undoşlar imlosi",
+    "question": "Qaysi söz oxirida yozilişi va aytilişi farq qiladigan undoş bor?",
+    "options": {
+      "A": "qalam",
+      "B": "daftar",
+      "C": "kitob",
+      "D": "silgi"
+    },
+    "answer": "C",
+    "explanation": "«kitob» sözi oxirida «b» yoziladi, lekin [p] kabi aytiladi; sözni özgartirib tekşiriladi: kitobim."
+  },
+  {
+    "id": "bt-y9-s5",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 5,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "2-sinf Ona tili. Böğin",
+    "question": "Qaysi qatordagi sözlarning hammasi uç böğinli?",
+    "options": {
+      "A": "maktabimiz, öquvçilar, gul",
+      "B": "ona, bola, uka",
+      "C": "kitoblarim, daftar, sinfdoş",
+      "D": "daftarlar, qalamdon, kitobxon"
+    },
+    "answer": "D",
+    "explanation": "daf-tar-lar, qa-lam-don, ki-tob-xon — uçtadan böğin (sözda neçta unli bölsa, şunça böğin böladi)."
+  },
+  {
+    "id": "bt-y10-s5",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 5,
     "difficulty": "hard",
-    "image": "assets/questions/s5_bosh_taqqos.svg"
+    "grade_span": "1-4",
+    "topic": "Öqiş savodxonligi. PIRLS xalqaro tadqiqoti",
+    "question": "PIRLS tadqiqotida öquvçilar qaysi ikki maqsadda öqişi baholanadi?",
+    "options": {
+      "A": "Tez öqiş va matnni ovoz çiqarib ifodali öqiş",
+      "B": "Badiiy tajriba uçun va axborot oliş uçun öqiş",
+      "C": "Yodlab oliş uçun va köçirib yoziş uçun öqiş",
+      "D": "Darslikni öqiş va qöşimça adabiyot öqiş"
+    },
+    "answer": "B",
+    "explanation": "PIRLS badiiy matnni (badiiy tajriba uçun) va axborot matnini (axborot oliş va undan foydalaniş uçun) öqişni baholaydi."
+  },
+  {
+    "id": "bt-y11-s5",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 5,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "Öqiş savodxonligi. Söz ustida işlaş",
+    "question": "Öquvçi matndagi «qiziquvçan» sözining maʼnosini luğatsiz, gapdagi boşqa sözlarga tayanib topdi. Bu qaysi könikma?",
+    "options": {
+      "A": "Matnni öz sözlari bilan qayta hikoya qiliş",
+      "B": "Ifodali öqiş texnikasi",
+      "C": "Kontekstdan söz maʼnosini aniqlaş",
+      "D": "Matnga reja tuziş va sarlavha qöyiş"
+    },
+    "answer": "C",
+    "explanation": "Notaniş söz maʼnosini gapdagi vaziyatdan (kontekstdan) taxmin qiliş öqib tuşunişning muhim könikmasi."
+  },
+  {
+    "id": "bt-y12-s5",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 5,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "Öqiş savodxonligi. Matn tuzilişi",
+    "question": "Ertakdagi voqealar ketma-ketligini tiklaş könikmasini tekşiriş uçun qaysi topşiriq eng mos?",
+    "options": {
+      "A": "Ertakdagi notaniş sözlarni luğat daftariga köçiriş",
+      "B": "Aralaştirilgan rasmlarni voqealar tartibida joylaştiriş",
+      "C": "Ertakni bir neça marta ovoz çiqarib ifodali öqiş",
+      "D": "Ertak qahramonining rasmini çizib, rangli qalamda böyaş"
+    },
+    "answer": "B",
+    "explanation": "Rasmlarni voqea tartibida joylaştiriş ketma-ketlikni tuşunganini bevosita körsatadi."
+  },
+  {
+    "id": "bt-y13-s5",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 5,
+    "difficulty": "easy",
+    "grade_span": "1-4",
+    "topic": "4-sinf Tabiiy fanlar. Energiya manbalari",
+    "question": "Quyidagilardan qaysi biri qayta tiklanadigan energiya manbai?",
+    "options": {
+      "A": "Kömir",
+      "B": "Neft",
+      "C": "Tabiiy gaz",
+      "D": "Quyoş nuri"
+    },
+    "answer": "D",
+    "explanation": "Quyoş, şamol va suv oqimi qayta tiklanadi; kömir, neft va gaz esa tugaydigan manbalar."
+  },
+  {
+    "id": "bt-y14-s5",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 5,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "4-sinf Tabiiy fanlar. Yerning harakati",
+    "question": "Yerning öz öqi atrofida bir marta töliq aylanişi nimaga sabab böladi?",
+    "options": {
+      "A": "Keça va kunduzning almaşinişiga",
+      "B": "Yil fasllarining almaşinişiga",
+      "C": "Oyning tölişib, kamayişiga",
+      "D": "Şamol va yomğirning paydo bölişiga"
+    },
+    "answer": "A",
+    "explanation": "Yer öz öqi atrofida bir sutkada aylanadi: keça va kunduz almaşadi. Fasllar Yerning Quyoş atrofida aylanişi bilan boğliq."
+  },
+  {
+    "id": "bt-y15-s5",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 5,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "3-sinf Tabiiy fanlar. Hayvonlar",
+    "question": "Qaysi hayvonning tana harorati atrof-muhit haroratiga boğliq (sovuqqonli)?",
+    "options": {
+      "A": "Muşuk",
+      "B": "Toşbaqa",
+      "C": "Kaptar",
+      "D": "Sigir"
+    },
+    "answer": "B",
+    "explanation": "Sudralib yuruvçilar (toşbaqa, kaltakesak) sovuqqonli; sutemizuvçilar va quşlar issiqqonli."
   },
   {
     "id": "bt-41-s6",
