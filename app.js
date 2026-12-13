@@ -2244,7 +2244,7 @@ function openFinishModal() {
     state.activeQuestions.forEach((q, i) => {
       if (q.isCase && q.ctype !== 'mcq') {
         const t = String(state.userAnswers[i] || '').trim();
-        const w = t ? t.split(/\s+/).length : 0;
+        const w = t ? (CaseEngine.countWords ? CaseEngine.countWords(t) : t.split(/\s+/).length) : 0;
         if (!w) blank++; else if (w < 25) short++;
         if (w && CaseEngine.needsParts && CaseEngine.needsParts(q) && CaseEngine.partMarks(t) < 4) noParts.push(i + 1);
       }
@@ -2253,7 +2253,7 @@ function openFinishModal() {
       caseNote = `<br><span style="color: var(--danger); font-weight: 700;">✍️ Yozma topshiriqlardan ${blank} tasi bo'sh, ${short} tasi 25 so'zdan kam.</span> Har bir yozma topshiriq 1 ballgacha beradi. To'liq yozilmasa ball yo'qoladi. Orqaga qaytib to'ldirishingiz mumkin.`;
     }
     if (noParts.length) {
-      caseNote += `<br><span style="color: #b45309; font-weight: 700;">🔢 ${noParts.join(', ')}-topshiriq javobi 1), 2), 3), 4) bandlarga ajratilmagan.</span> Bandlarga ajratilmagan javob 0,5 balldan oshmaydi. Orqaga qaytib, har bir bandni yangi qatordan o'z raqami bilan boshlang.`;
+      caseNote += `<br><span style="color: #b45309; font-weight: 700;">🔢 ${noParts.join(', ')}-topshiriq javobida 1), 2), 3), 4) bandlarning hammasi to'ldirilmagan.</span> Bandlarga ajratilmagan javob 0,5 balldan oshmaydi, bo'sh qoldirilgan band esa ball olmaydi. Orqaga qaytib, har bir bandni yangi qatordan o'z raqami bilan boshlab to'ldiring.`;
     }
     if (state.activeQuestions.some(q => q.isCase && /^(ona|bsh)-/.test(String(q.caseId || ''))) && CaseEngine.yy) caseNote = CaseEngine.yy(caseNote);
   }
