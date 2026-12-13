@@ -133,6 +133,14 @@
     for (var k = 0; k < 4; k++) parts.push(text.slice(marks[k].at, k < 3 ? marks[k + 1].at : text.length));
     return parts;
   }
+  // Yozma topshiriq 1)–4) bandlar bilan yozilishi kerakmi (differensiatsiya topshirig'ida bandlar yo'q)
+  function needsParts(q) { return !!q && q.ctype !== 'mcq' && String(q.blockKey || '').replace(/^(ona|bsh)_/, '') !== 'farq'; }
+  // Javobda ketma-ket topilgan band raqamlari soni (0–4): 1) 2) 3) 4)
+  function partMarks(text) {
+    var re = /(?:^|[\s;:.,!?])([1-4])\s*[\)\.:]/g, m, n = 0;
+    while ((m = re.exec(String(text || ''))) !== null) { if (+m[1] === n + 1) n++; if (n === 4) break; }
+    return n;
+  }
   var GENERIC = /^(oquvch|dars|mashgul|topshiriq|mezon|baho|baholash|natija|maqsad|sinf|kerak|boshqa|qanday|yozing|hamma)/;
   // aniq element: son yoki case matnidagi aniq so'z (mavzu, asbob, o'quvchi holati)
   function hasConcrete(partWords, caseWords) {
@@ -331,7 +339,7 @@
       box.style.display = 'block';
       box.innerHTML = '<div style="font-size:0.78rem; font-weight:800; letter-spacing:.04em; color:#2563eb; margin-bottom:0.3rem;">📌 PEDAGOGIK VAZIYAT (' + esc(q.topic) + ') — topshiriq ' + pos + '/' + perBlock + '</div>' + esc(q.caseText);
       if (q.blockIdx === 0 && q.itemIdx === 0) {
-        box.innerHTML += `<details open style="margin-top:0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:10px; font-size:0.92rem; line-height:1.55; overflow:hidden;"><summary style="cursor:pointer; padding:0.6rem 0.9rem; font-weight:800; color:#1d4ed8; background:#eff6ff;">ℹ️ Bu mashg'ulot qanday ishlanadi</summary><div style="padding:0.6rem 0.9rem 0.8rem;"><div style="margin-bottom:0.5rem;"><b>📋 Tuzilishi.</b> 5 ta pedagogik vaziyat. Har birida 4 ta test va 1 ta yozma topshiriq. Jami 25 topshiriq${hybridCount(st.teacherInfo && st.teacherInfo.subject) ? ' (undan oldin ' + hybridCount(st.teacherInfo.subject) + ' ta fan savoli beriladi)' : ''}, vaqt — <b>${timeLimitFor(st.teacherInfo && st.teacherInfo.subject)} daqiqa</b>.</div><div style="margin-bottom:0.5rem;"><b>✅ Test.</b> To'g'ri javob — 1 ball, qisman to'g'ri — 0,5 ball, noto'g'ri — 0 ball.</div><div style="margin-bottom:0.5rem;"><b>✍️ Yozma topshiriq.</b> Javobni o'zingiz yozing (kamida 40 so'z). Nusxa ko'chirib qo'yish mumkin emas. Javobni 1)–4) bandlar bo'yicha, raqam qo'yib yozing: har bir band alohida baholanadi (har biri 0,25 ball, jami 1 ball). Har bandda aniq misol keltiring (son, sinf, mavzu, asbob yoki o'quvchi holati). 15 so'zdan kam javobga ball berilmaydi, 25 so'zdan kam javob ko'pi bilan 0,25 ball oladi.</div><div style="margin-bottom:0.5rem;"><b>⌨️ Yozuv.</b> Lotin yoki kirill — istalgan klaviaturada yozish mumkin, ikkalasi ham bir xil baholanadi.</div><div><b>📊 Natija.</b> Tugatgandan so'ng darhol ko'rsatiladi: ball, foiz va har bir topshiriq raqami yonida belgi (✓ to'g'ri, ◐ qisman, ✗ xato). Yozma javob ballari dastlabki hisoblanadi va keyinroq aniqlashtirilishi mumkin.</div></div></details>`;
+        box.innerHTML += `<details open style="margin-top:0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:10px; font-size:0.92rem; line-height:1.55; overflow:hidden;"><summary style="cursor:pointer; padding:0.6rem 0.9rem; font-weight:800; color:#1d4ed8; background:#eff6ff;">ℹ️ Bu mashg'ulot qanday ishlanadi</summary><div style="padding:0.6rem 0.9rem 0.8rem;"><div style="margin-bottom:0.5rem;"><b>📋 Tuzilishi.</b> 5 ta pedagogik vaziyat. Har birida 4 ta test va 1 ta yozma topshiriq. Jami 25 topshiriq${hybridCount(st.teacherInfo && st.teacherInfo.subject) ? ' (undan oldin ' + hybridCount(st.teacherInfo.subject) + ' ta fan savoli beriladi)' : ''}, vaqt — <b>${timeLimitFor(st.teacherInfo && st.teacherInfo.subject)} daqiqa</b>.</div><div style="margin-bottom:0.5rem;"><b>✅ Test.</b> To'g'ri javob — 1 ball, qisman to'g'ri — 0,5 ball, noto'g'ri — 0 ball.</div><div style="margin-bottom:0.5rem;"><b>✍️ Yozma topshiriq.</b> Javobni o'zingiz yozing (kamida 40 so'z). Nusxa ko'chirib qo'yish mumkin emas. Javobni 1)–4) bandlar bo'yicha, raqam qo'yib yozing: har bir band alohida baholanadi (har biri 0,25 ball, jami 1 ball). Bandlarga ajratilmagan javob mazmuni to'g'ri bo'lsa ham ko'pi bilan 0,5 ball oladi. Har bandda aniq misol keltiring (son, sinf, mavzu, asbob yoki o'quvchi holati). 15 so'zdan kam javobga ball berilmaydi, 25 so'zdan kam javob ko'pi bilan 0,25 ball oladi.</div><div style="margin-bottom:0.5rem;"><b>⌨️ Yozuv.</b> Lotin yoki kirill — istalgan klaviaturada yozish mumkin, ikkalasi ham bir xil baholanadi.</div><div><b>📊 Natija.</b> Tugatgandan so'ng darhol ko'rsatiladi: ball, foiz va har bir topshiriq raqami yonida belgi (✓ to'g'ri, ◐ qisman, ✗ xato). Yozma javob ballari dastlabki hisoblanadi va keyinroq aniqlashtirilishi mumkin.</div></div></details>`;
       }
     }
     if (isOna(q)) { yyTree(box); yyTree(document.getElementById('currentQGrade')); }
@@ -364,16 +372,32 @@
       var ta = document.createElement('textarea');
       ta.id = 'caseOpenText';
       ta.rows = 9;
-      ta.placeholder = T("Javobingizni shu yerga o'zingiz yozing (kamida 40 so'z, 4–6 gap). Savoldagi har bir bandga alohida to'xtaling.");
+      var np = needsParts(q);
+      ta.placeholder = np
+        ? T("1) ...\n2) ...\n3) ...\n4) ...\n\nJavobni shu yerga o'zingiz yozing (kamida 40 so'z). Har bir band yangi qatordan o'z raqami bilan boshlansin.")
+        : T("Javobingizni shu yerga o'zingiz yozing (kamida 40 so'z, 4–6 gap). Savoldagi har bir bandga alohida to'xtaling.");
+      if (np) {
+        var hint = document.createElement('div');
+        hint.id = 'casePartsHint';
+        hint.style.cssText = 'margin-bottom:0.45rem; padding:0.55rem 0.75rem; background:#fffbeb; border:1px solid #f59e0b; border-radius:8px; font-size:0.88rem; line-height:1.45; color:#78350f;';
+        hint.innerHTML = T("<b>✍️ Javob 1), 2), 3), 4) bandlarga ajratib yoziladi.</b> Savoldagi har bir bandga javobni yangi qatordan o'sha band raqami bilan boshlang: <b>1)</b> ... <b>2)</b> ... <b>3)</b> ... <b>4)</b> ... Har bir band alohida baholanadi. Bandlarga ajratilmagan javob mazmuni to'g'ri bo'lsa ham 0,5 balldan oshmaydi.");
+        wrap.appendChild(hint);
+      }
       ta.style.cssText = 'width:100%; box-sizing:border-box; padding:0.75rem; border:2px solid #cbd5e1; border-radius:8px; font:inherit; font-size:0.97rem; line-height:1.5; resize:vertical;';
       ta.value = st.userAnswers[idx] || '';
       var info = document.createElement('div');
       info.id = 'caseOpenInfo';
       info.style.cssText = 'margin-top:0.35rem; font-size:0.82rem; color:#64748b;';
+      function bandTxt(t) {
+        if (!np) return '';
+        var k = partMarks(t);
+        return k >= 4 ? ' Bandlar: 1) 2) 3) 4) ✓' : ' Bandlar: ' + k + '/4' + (String(t).trim() ? ', keyingi band «' + (k + 1) + ')» raqami bilan boshlansin' : '') + '.';
+      }
       function upd() {
         var t = ta.value;
         var n = (t.trim().match(/\S+/g) || []).length;
-        info.textContent = T('So\'zlar soni: ' + n + (n < 40 ? ' (kamida 40 so\'z yozing)' : '') + '. Javobni o\'zingiz yozing: nusxa qo\'yish o\'chirilgan.');
+        info.textContent = T('So\'zlar soni: ' + n + (n < 40 ? ' (kamida 40 so\'z yozing)' : '') + '.' + bandTxt(t) + ' Javobni o\'zingiz yozing: nusxa qo\'yish o\'chirilgan.');
+        info.style.color = (np && t.trim() && partMarks(t) < 4) ? '#b45309' : '#64748b';
         if (t.trim()) st.userAnswers[idx] = t; else delete st.userAnswers[idx];
         hooks.save(true); hooks.nav();
       }
@@ -394,7 +418,8 @@
       wrap.appendChild(ta); wrap.appendChild(info);
       container.parentNode.insertBefore(wrap, container.nextSibling);
       var n0 = (ta.value.trim().match(/\S+/g) || []).length;
-      info.textContent = T('So\'zlar soni: ' + n0 + (n0 < 25 ? ' (kamida 25–40 so\'z yozish tavsiya etiladi)' : '') + '. Javobni o\'zingiz yozing: nusxa qo\'yish o\'chirilgan.');
+      info.textContent = T('So\'zlar soni: ' + n0 + (n0 < 25 ? ' (kamida 25–40 so\'z yozish tavsiya etiladi)' : '') + '.' + bandTxt(ta.value) + ' Javobni o\'zingiz yozing: nusxa qo\'yish o\'chirilgan.');
+      info.style.color = (np && ta.value.trim() && partMarks(ta.value) < 4) ? '#b45309' : '#64748b';
     }
   }
 
@@ -446,5 +471,5 @@
     return { total: total, score: Math.round(sum * 10) / 10, full: full, part: part, none: total - full - part };
   }
 
-  window.CaseEngine = { applies: applies, build: build, score: score, isFull: isFull, encode: encode, byId: byId, evalStored: evalStored, scoreOpen: scoreOpen, renderQuestion: renderQuestion, clear: clear, reviewItem: reviewItem, summary: summary, hybridCount: hybridCount, hybridPool: hybridPool, timeLimitFor: timeLimitFor, TIME_LIMIT_MIN: TIME_LIMIT_MIN, _norm: norm };
+  window.CaseEngine = { yy: yy, needsParts: needsParts, partMarks: partMarks, applies: applies, build: build, score: score, isFull: isFull, encode: encode, byId: byId, evalStored: evalStored, scoreOpen: scoreOpen, renderQuestion: renderQuestion, clear: clear, reviewItem: reviewItem, summary: summary, hybridCount: hybridCount, hybridPool: hybridPool, timeLimitFor: timeLimitFor, TIME_LIMIT_MIN: TIME_LIMIT_MIN, _norm: norm };
 })();
