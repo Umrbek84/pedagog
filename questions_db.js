@@ -7596,7 +7596,7 @@ window.QUESTIONS_DB = [
     "question": "Yangi Konstitutsiyada har bir insonning qanday atrof-muhitga ega böliş huquqi belgilab qöyildi?",
     "options": {
       "C": "Qulay atrof-muhitga, uning holati töğrisidagi işonçli axborotga ega böliş huquqi",
-      "A": "Qöriqxonalardan bepul foydalaniş huquqi",
+      "A": "Qöriqxonalar, milliy boğlar va dam oliş maskanlaridan yil davomida bepul foydalaniş huquqi",
       "B": "Faqat şahar hududida yaşaş huquqi",
       "D": "Tabiat resurslarini çeklovsiz işlatiş huquqi"
     },
@@ -7664,7 +7664,7 @@ window.QUESTIONS_DB = [
     "question": "Konstitutsiyaga binoan, voyaga yetgan, mehnatga layoqatli farzandlarning ota-onalari oldidagi burçi nima?",
     "options": {
       "D": "Öz ota-onalari haqida ğamxörlik qilişga majburdirlar",
-      "A": "Faqat moddiy vasiyat oliş huquqiga ega",
+      "A": "Ota-onasidan faqat moddiy vasiyat va meros oliş huquqiga ega, boşqa burçi yöq",
       "B": "Heç qanday huquqiy burçga ega emas",
       "C": "Faqat birga yaşaşga majburdirlar"
     },
@@ -7819,7 +7819,7 @@ window.QUESTIONS_DB = [
       "C": "Meros qoldiruvçining bolalari, eri (xotini) va ota-onasi",
       "A": "Bobo va buvilar",
       "B": "Toğalar va amakilar",
-      "D": "Aka-ukalar va opa-singillar"
+      "D": "Aka-ukalar, opa-singillar va ularning farzandlari (jiyanlar)"
     },
     "answer": "C",
     "explanation": "11-sinf Huquq: Fuqarolik kodeksining 1135-moddasiga binoan bolalari, turmuş örtoği va ota-onasi teng uluşlarda 1-navbatdagi merosxörlardir.",
@@ -7852,7 +7852,7 @@ window.QUESTIONS_DB = [
     "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
       "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
-      "A": "Barça dars işlanmalarini faqat sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik",
+      "A": "Barça dars işlanmalarini faqat sunʼiy intellektga yozdirib, ularni öqituvçi tahlili va tekşiruvidan ötkazmasdan darsda qöllaş",
       "C": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş",
       "D": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş"
     },
@@ -7871,7 +7871,7 @@ window.QUESTIONS_DB = [
       "C": "Tizimning mutlaqo töqima, haqiqatga töğri kelmaydigan maʼlumotlarni işonçli ohangda yaratib berişi",
       "A": "Öquvçining kompyuter oldida çarçab qolişi",
       "B": "Matn şrifti va formatining buzilib körinişi",
-      "D": "Dasturning tez va xatosiz işlaş körsatkiçining ortişi"
+      "D": "Dasturning tez va xatosiz işlaş körsatkiçi oşib, foydalanuvçi sörovlariga avvalgidan ancha aniqroq javob qaytarişi"
     },
     "answer": "C",
     "explanation": "AI gallyutsinatsiyasi — sunʼiy intellekt modelining mavjud bölmagan soxta fakt yoki manbalarni haqiqat deb taqdim etiş xususiyatidir.",
@@ -7888,7 +7888,7 @@ window.QUESTIONS_DB = [
       "D": "Öquvçilarning ismi, familiyasi, yaşaş manzili va şaxsiy maʼlumotlarini oçiq AI platformalariga kiritiş",
       "A": "Taʼlimiy maqsadlar uçun şaxssizlaştirilgan namunaviy savollar tuziş",
       "B": "Faqat umumiy mavzular böyiça maşqlar yaratiş uçun sörov kiritiş",
-      "C": "Öquvçilarga raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş"
+      "C": "Öquvçilarga raqamli xavfsizlik, maxfiylik va şaxsiy maʼlumotlar himoyasi qoidalarini hayotiy misollar bilan tuşuntiriş"
     },
     "answer": "D",
     "explanation": "Şaxsiy daxlsizlik va maʼlumotlar xavfsizligi qonuniga köra, öquvçilarning şaxsiy maʼlumotlarini oçiq AI tizimlariga yuklaş qatʼiyan taqiqlanadi.",
@@ -7903,7 +7903,7 @@ window.QUESTIONS_DB = [
     "question": "Huquq darslarida öquvçilarning sunʼiy intellekt vositalarida tayyorlangan mustaqil işlarini baholaşda pedagog qaysi eng işonçli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
     "options": {
       "A": "Olingan natijani oğzaki himoya qildiriş, dalillaş jarayoni va şaxsiy tanqidiy xulosalarni tekşiriş",
-      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholaş",
+      "B": "Matn hajmiga, undagi murakkab ilmiy atamalar soniga va foydalanilgan manbalar röyxatining uzunligiga qarab baholaş",
       "C": "Faqat onlayn plagiat tekşiruvçi dastur foiziga kör-körona işoniş",
       "D": "Matn çiroyli şriftda rasmiylaştirilganiga qarab yuqori ball qöyiş"
     },
@@ -7921,7 +7921,7 @@ window.QUESTIONS_DB = [
     "options": {
       "C": "Örgatilgan maʼlumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
       "A": "Faqat bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmaslik lozim",
-      "B": "Sunʼiy intellekt faqat kompyuter protsessorini qizdirib yuborişi mumkin; buning uçun sovutgiçni yoqiş kerak",
+      "B": "Sunʼiy intellekt faqat kompyuter protsessorini qizdirib yuborişi mumkin; buning uçun dars davomida qurilma sovutgiçini doimiy yoqib qöyiş kerak",
       "D": "Sunʼiy intellekt heç qaçon xato qilmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart"
     },
     "answer": "C",
@@ -15214,7 +15214,7 @@ window.QUESTIONS_DB = [
       "C": "Renessans (Uyğoniş davri)",
       "A": "Buyuk kaşfiyotlar",
       "B": "Gumanizm inqilobi",
-      "D": "Salib yurişlari davri"
+      "D": "Salib yurişlari va feodal tarqoqlik davri"
     },
     "answer": "C",
     "explanation": "8-sinf Jahon tarixi: Italiyada boşlangan Renessans davri Leonardo da Vinçi, Mikelanjelo va boşqa daholarni kaşf etgan.",
@@ -15433,7 +15433,7 @@ window.QUESTIONS_DB = [
     "question": "Ikkinçi jahon uruşi rasman qaçon va qaysi davlatning sözsiz taslim böliş aktiga qöl qöyilişi bilan yakunlangan?",
     "options": {
       "C": "1945-yil 2-sentyabr, Yaponiya",
-      "A": "1945-yil 9-may, Germaniya",
+      "A": "1945-yil 9-may, faşistlar Germaniyasi",
       "B": "1945-yil 24-oktyabr, BMT",
       "D": "1945-yil 6-avgust, AQŞ"
     },
@@ -15468,7 +15468,7 @@ window.QUESTIONS_DB = [
     "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
       "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
-      "A": "Barça dars işlanmalarini faqat sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik",
+      "A": "Barça dars işlanmalarini faqat sunʼiy intellektga yozdirib, ularni öqituvçi tahlili va tekşiruvidan ötkazmasdan darsda qöllaş",
       "C": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş",
       "D": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş"
     },
@@ -15485,7 +15485,7 @@ window.QUESTIONS_DB = [
     "question": "Sunʼiy intellekt modellarida uçraydigan «gallyutsinatsiya» (hallucination) tuşunçasi nimani anglatadi?",
     "options": {
       "C": "Tizimning mutlaqo töqima, haqiqatga töğri kelmaydigan maʼlumotlarni işonçli ohangda yaratib berişi",
-      "A": "Dasturning tez va xatosiz işlaş körsatkiçining ortişi",
+      "A": "Dasturning tez va xatosiz işlaş körsatkiçi oşib, foydalanuvçi sörovlariga avvalgidan ancha aniqroq javob qaytarişi",
       "B": "Öquvçining kompyuter oldida çarçab qolişi",
       "D": "Matn şrifti va formatining buzilib körinişi"
     },
@@ -15502,7 +15502,7 @@ window.QUESTIONS_DB = [
     "question": "Taʼlimda öquvçilar şaxsiy maʼlumotlari (privacy) xavfsizligini taʼminlaşda öqituvçining qaysi harakati qatʼiyan man etiladi?",
     "options": {
       "D": "Öquvçilarning ismi, familiyasi, yaşaş manzili va şaxsiy maʼlumotlarini oçiq AI platformalariga kiritiş",
-      "A": "Öquvçilarga raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş",
+      "A": "Öquvçilarga raqamli xavfsizlik, maxfiylik va şaxsiy maʼlumotlar himoyasi qoidalarini hayotiy misollar bilan tuşuntiriş",
       "B": "Faqat umumiy mavzular böyiça maşqlar yaratiş uçun sörov kiritiş",
       "C": "Taʼlimiy maqsadlar uçun şaxssizlaştirilgan namunaviy savollar tuziş"
     },
@@ -15519,7 +15519,7 @@ window.QUESTIONS_DB = [
     "question": "Tarix darslarida öquvçilarning sunʼiy intellekt vositalarida tayyorlangan mustaqil işlarini baholaşda pedagog qaysi eng işonçli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
     "options": {
       "A": "Olingan natijani oğzaki himoya qildiriş, dalillaş jarayoni va şaxsiy tanqidiy xulosalarni tekşiriş",
-      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholaş",
+      "B": "Matn hajmiga, undagi murakkab ilmiy atamalar soniga va foydalanilgan manbalar röyxatining uzunligiga qarab baholaş",
       "C": "Matn çiroyli şriftda rasmiylaştirilganiga qarab yuqori ball qöyiş",
       "D": "Faqat onlayn plagiat tekşiruvçi dastur foiziga kör-körona işoniş"
     },
@@ -15537,7 +15537,7 @@ window.QUESTIONS_DB = [
     "options": {
       "C": "Örgatilgan maʼlumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
       "A": "Sunʼiy intellekt heç qaçon xato qilmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart",
-      "B": "Sunʼiy intellekt faqat kompyuter protsessorini qizdirib yuborişi mumkin; buning uçun sovutgiçni yoqiş kerak",
+      "B": "Sunʼiy intellekt faqat kompyuter protsessorini qizdirib yuborişi mumkin; buning uçun dars davomida qurilma sovutgiçini doimiy yoqib qöyiş kerak",
       "D": "Faqat bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmaslik lozim"
     },
     "answer": "C",
@@ -21444,7 +21444,7 @@ window.QUESTIONS_DB = [
     "topic": "6-sinf Vatan tuyğusi. Taʼlim va tarbiya uyğunligi",
     "question": "Maʼrifatparvar Abdulla Avloniy taʼlim va tarbiya haqida qanday maşhur fikrni bildirgan?",
     "options": {
-      "A": "Ilm va hunar insonning faqat moddiy farovonligini taʼminlovçi vositadir",
+      "A": "Ilm va hunar insonning faqat moddiy farovonligini va jamiyatdagi mavqeini taʼminlovçi asosiy vositadir",
       "B": "Taʼlim insonning aqlini, tarbiya esa faqat jismoniy kuçini çiniqtiradi",
       "C": "Tarbiya va taʼlim bir-biridan mustaqil holda olib borilişi zarur",
       "D": "Tarbiya biz uçun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir"
@@ -21498,7 +21498,7 @@ window.QUESTIONS_DB = [
       "A": "Lotinça «qudrat» sözidan olingan bölib, jismoniy barkamollikni bildiradi",
       "B": "Yunonça «hikmat» sözidan olingan bölib, faqat ilmiy bilimlarni bildiradi",
       "C": "Arabça «maʼno» sözidan olingan bölib, insonning ruhiy olami va axloqiy fazilatlarini bildiradi",
-      "D": "Forsça «farovonlik» sözidan olingan bölib, moddiy boylik töplaşni bildiradi"
+      "D": "Forsça «farovonlik» sözidan olingan bölib, insonning moddiy boylik töplaşi va turmuş darajasini bildiradi"
     },
     "answer": "C",
     "explanation": "Maʼnaviyat — arabça «maʼnolar majmui» degan sözdan bölib, insonning ruhiy, axloqiy va maʼrifiy saviyasini anglatadi.",
@@ -21513,7 +21513,7 @@ window.QUESTIONS_DB = [
     "question": "Şarq mutafakkirlari taʼlimotida «Komil inson» kim?",
     "options": {
       "A": "Mol-mulki va ijtimoiy mavqei yuqori bölgan badavlat şaxs",
-      "B": "Jamiyat taşvişlaridan çetlaşib, yolğiz hayot keçiruvçi şaxs",
+      "B": "Jamiyat taşvişlaridan çetlaşib, odamlardan uzoqda yolğiz va zohidona hayot keçiruvçi şaxs",
       "C": "Jismoniy, maʼnaviy, axloqiy va aqliy yetuklikni özida mujassam etgan şaxs",
       "D": "Davlat boşqaruvida yuqori lavozimni egallagan rahbar şaxs"
     },
@@ -21548,7 +21548,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Şaxsiy daromadi va iqtisodiy imkoniyatlarini aniq baholay olişi",
       "B": "Özining qaysi xalqqa mansubligi, ona tili, madaniyati va tarixiy ildizlarini çuqur his etişi",
-      "C": "Öz milliy anʼanalarini boşqa xalqlar madaniyatidan ustun qöyib qiyoslaşi",
+      "C": "Öz milliy anʼanalari va urf-odatlarini boşqa xalqlar madaniyatidan doimo ustun qöyib qiyoslaşi",
       "D": "Jamiyatdagi ijtimoiy mavqei va kasbiy yutuqlarini doimiy tarğib qilişi"
     },
     "answer": "B",
@@ -21600,7 +21600,7 @@ window.QUESTIONS_DB = [
       "A": "Diniy eʼtiqodlarni butunlay taqiqlaş orqali",
       "B": "Turli din va eʼtiqod vakillarining tinç-totuv yaşaşi va qonun oldida tengligi bilan",
       "C": "Faqat bir dinga erkinlik beriş orqali",
-      "D": "Diniy konfessiyalarni majburiy birlaştiriş orqali"
+      "D": "Mamlakatdagi barça diniy konfessiyalarni yagona davlat taşkilotiga majburiy birlaştiriş orqali"
     },
     "answer": "B",
     "explanation": "Konstitutsiyamizga binoan, barça diniy konfessiyalar qonun oldida teng bölib, bağrikenglik yurtimizdagi tinçlik asosidir.",
@@ -21632,7 +21632,7 @@ window.QUESTIONS_DB = [
     "question": "Şarq maʼnaviyatida «Kattaga hurmat, kiçikka izzat» qoidasi nima uçun muhim hisoblanadi?",
     "options": {
       "A": "Avlodlar örtasidagi uzviylik, mehr-oqibat va jamiyatdagi totuvlikni saqlab qoliş uçun",
-      "B": "Kattalarga sözsiz böysuniş majburiyatini yuklaş uçun",
+      "B": "Kattalarga har qanday vaziyatda sözsiz böysuniş majburiyatini kiçiklar zimmasiga yuklaş uçun",
       "C": "Faqatgina rasmiy marosimlarda körsatiş uçun",
       "D": "Kiçiklarning huquqlarini çeklaş uçun"
     },
@@ -21666,7 +21666,7 @@ window.QUESTIONS_DB = [
     "question": "Globallaşuv şaroitida yoşlarda «axborot madaniyati»ni şakllantiriş nima uçun dolzarb?",
     "options": {
       "A": "Internet va ijtimoiy tarmoqlardagi soxta va zararli maʼlumotlarni saralab, töğri xulosa çiqara olişi uçun",
-      "B": "Raqamli qurilmalarning texnik quvvatini oşiriş va dasturlarni tezroq işlaşini taʼminlaş uçun",
+      "B": "Raqamli qurilmalarning texnik quvvatini oşiriş, dasturlarni tezroq işlatiş va internet tezligini kötariş uçun",
       "C": "Öquvçilarni raqamli texnologiyalardan va internet tarmoğidan butunlay uzoqlaştiriş uçun",
       "D": "Axborot manbalarini tekşirmasdan, eng ommabop sahifalar xulosasiga tayaniş uçun"
     },
@@ -21762,6 +21762,176 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "image": "assets/questions/s6_tarb_stop.svg"
+  },
+  {
+    "id": "tarb-26-s6",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Tarbiya. Konstitutsiya va fuqarolik",
+    "question": "Özbekiston Respublikasi Konstitutsiyasining yangi tahriri umumxalq referendumida qaçon qabul qilingan?",
+    "options": {
+      "A": "2023-yil 30-aprelda",
+      "B": "1992-yil 8-dekabrda",
+      "C": "2021-yil 24-oktyabrda",
+      "D": "2017-yil 7-fevralda"
+    },
+    "answer": "A",
+    "explanation": "Konstitutsiyaning yangi tahriri 2023-yil 30-aprelda umumxalq referendumida qabul qilingan. 1992-yil 8-dekabr esa birinçi Konstitutsiya qabul qilingan sana.",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "tarb-27-s6",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Tarbiya. Davlat ramzlari: madhiya",
+    "question": "Özbekiston Respublikasi Davlat madhiyasi matnining muallifi kim?",
+    "options": {
+      "A": "Erkin Vohidov",
+      "B": "Muhammad Yusuf",
+      "C": "Zulfiya",
+      "D": "Abdulla Oripov"
+    },
+    "answer": "D",
+    "explanation": "Davlat madhiyasi 1992-yil 10-dekabrda qabul qilingan: matni Abdulla Oripovniki, musiqasi Mutal Burhonovniki.",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "tarb-28-s6",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Tarbiya. Davlat ramzlari: gerb",
+    "question": "Davlat gerbidagi qanotlarini yoyib turgan qaysi quş baxt va erksevarlik ramzi hisoblanadi?",
+    "options": {
+      "A": "Burgut",
+      "B": "Humo",
+      "C": "Laylak",
+      "D": "Loçin"
+    },
+    "answer": "B",
+    "explanation": "Davlat gerbi 1992-yil 2-iyulda qabul qilingan. Undagi qanotlarini yoyib turgan Humo quşi baxt, erksevarlik va olijanoblik ramzidir.",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "tarb-29-s6",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Tarbiya. Abdulla Avloniy va axloq taʼlimi",
+    "question": "Abdulla Avloniy xulqlarni «yaxşi xulqlar» va «yomon xulqlar»ga ajratib tuşuntirgan asari qaysi?",
+    "options": {
+      "A": "«Qutadğu bilig» (Baxtga eltuvçi bilim)",
+      "B": "«Mahbub ul-qulub»",
+      "C": "«Turkiy guliston yoxud axloq»",
+      "D": "«Hibat ul-haqoyiq»"
+    },
+    "answer": "C",
+    "explanation": "Abdulla Avloniyning «Turkiy guliston yoxud axloq» asarida xulqlar yaxşi va yomon xulqlarga ajratib tuşuntiriladi. Qolgan asarlar Yusuf Xos Hojib, Alişer Navoiy va Ahmad Yugnakiyga tegişli.",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tarb-30-s6",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Tarbiya. Ajdodlar merosi va odob-axloq",
+    "question": "Davlat boşqaruvi va odob-axloq haqidagi «Qutadğu bilig» dostonining muallifi kim?",
+    "options": {
+      "A": "Yusuf Xos Hojib",
+      "B": "Mahmud Koşğariy",
+      "C": "Ahmad Yugnakiy",
+      "D": "Alişer Navoiy"
+    },
+    "answer": "A",
+    "explanation": "«Qutadğu bilig» (Baxtga eltuvçi bilim) dostoni XI asrda Yusuf Xos Hojib tomonidan yozilgan.",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "tarb-31-s6",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Tarbiya. Inson huquqlari va burçlari",
+    "question": "Inson huquqlari umumjahon deklaratsiyasi qaçon qabul qilingan?",
+    "options": {
+      "A": "1945-yil 24-oktyabrda",
+      "B": "1948-yil 10-dekabrda",
+      "C": "1989-yil 20-noyabrda",
+      "D": "1966-yil 16-dekabrda"
+    },
+    "answer": "B",
+    "explanation": "Inson huquqlari umumjahon deklaratsiyasi BMT Boş Assambleyasida 1948-yil 10-dekabrda qabul qilingan. 1989-yil 20-noyabr Bola huquqlari töğrisidagi konvensiya qabul qilingan sana.",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tarb-32-s6",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Tarbiya. Ekologik madaniyat",
+    "question": "BMT Boş Assambleyasi 2021-yil 18-mayda qabul qilgan rezolyutsiyada Orolböyi mintaqasi qanday hudud deb eʼlon qilindi?",
+    "options": {
+      "A": "Erkin iqtisodiy zona",
+      "B": "Xalqaro turizm va dam oliş zonasi",
+      "C": "Favqulodda ekologik vaziyat va qatʼiy karantin hududi",
+      "D": "Ekologik innovatsiyalar va texnologiyalar hududi"
+    },
+    "answer": "D",
+    "explanation": "BMT Boş Assambleyasi 2021-yil 18-mayda Orolböyi mintaqasini ekologik innovatsiyalar va texnologiyalar hududi deb eʼlon qilgan.",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tarb-33-s6",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Tarbiya. Raqamli gigiyena va kiberbulling",
+    "question": "Öquvçi ijtimoiy tarmoqdagi sinf guruhida sinfdoşi haqoratlanayotganini kördi. Eng töğri harakat qaysi?",
+    "options": {
+      "A": "Haqoratga javoban özi ham qöpol izoh yozib qöyadi",
+      "B": "Xabarni boşqa guruhlarga ham yuborib, nima bölayotganini hammaga körsatadi",
+      "C": "Xabarni tarqatmay, dalilni saqlab, öqituvçi yoki ota-onaga aytadi",
+      "D": "Heç kimga aytmay, sinf guruhidan jimgina çiqib ketadi"
+    },
+    "answer": "C",
+    "explanation": "Kiberbullingda xabarni tarqatmaslik, dalilni (skrinşotni) saqlaş va kattalarga xabar beriş töğri yöl. Javoban haqorat yoki tarqatiş vaziyatni oğirlaştiradi.",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tarb-34-s6",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Tarbiya. Mehnat tarbiyasi va xalq anʼanalari",
+    "question": "Xalqimizning «haşar» anʼanasi nimani anglatadi?",
+    "options": {
+      "A": "Mahalla ahli yoki qarindoşlarning biror işni beğaraz, birgalikda bajarişi",
+      "B": "Davlat tomonidan aholiga majburiy ravişda yuklatiladigan haq tölanmaydigan iş",
+      "C": "Bayram kunlari ötkaziladigan sport musobaqalari va xalq öyinlari",
+      "D": "Yangi uy qurilganda qöni-qöşnilarga beriladigan ziyofat"
+    },
+    "answer": "A",
+    "explanation": "Haşar — mahalla ahli, qöni-qöşni yoki qarindoşlarning biror işni (uy quriş, obodonlaştiriş) beğaraz, birgalikda bajariş anʼanasi. U mehnatsevarlik va hamjihatlikni tarbiyalaydi.",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "tarb-35-s6",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Tarbiya. Milliy bayramlar va qadriyatlar",
+    "question": "Navruz 2009-yilda qaysi xalqaro taşkilot tomonidan insoniyatning nomoddiy madaniy merosi röyxatiga kiritilgan?",
+    "options": {
+      "A": "YUNISEF (BMT Bolalar jamğarmasi)",
+      "B": "YUNESKO",
+      "C": "Jahon soğliqni saqlaş taşkiloti",
+      "D": "Xalqaro Qizil Xoç qömitasi"
+    },
+    "answer": "B",
+    "explanation": "Navruz 2009-yilda YUNESKOning insoniyat nomoddiy madaniy merosi röyxatiga kiritilgan.",
+    "session": 6,
+    "difficulty": "easy"
   },
   {
     "id": "mus-1-s4",
