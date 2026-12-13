@@ -7507,7 +7507,7 @@ window.QUESTIONS_DB = [
     "id": "huq-41-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "8-sinf Davlat va huquq asoslari. Vijdon erkinligi",
+    "topic": "8-sinf Davlat va huquq asoslari. Shaxsiy huquq va erkinliklar",
     "question": "Har bir inson xohlagan dinga e'tiqod qilish yoki hech qaysi dinga e'tiqod qilmaslik huquqiga egaligi qanday erkinlik deb ataladi?",
     "options": {
       "A": "Vijdon erkinligi",
@@ -7524,7 +7524,7 @@ window.QUESTIONS_DB = [
     "id": "huq-42-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "8-sinf Davlat va huquq asoslari. Mehnat shartnomasi",
+    "topic": "8-sinf Davlat va huquq asoslari. Mehnat huquqi asoslari",
     "question": "Xodim bilan ish beruvchi o'rtasida mehnat munosabatlarini belgilovchi asosiy hujjat qaysi?",
     "options": {
       "B": "Mehnat shartnomasi",
@@ -7541,7 +7541,7 @@ window.QUESTIONS_DB = [
     "id": "huq-43-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "8-sinf Davlat va huquq asoslari. Notariat",
+    "topic": "8-sinf Davlat va huquq asoslari. Huquqni muhofaza qiluvchi organlar",
     "question": "Hujjatlarning haqiqiyligini, bitimlarni va ishonchnomalarni qonuniy tasdiqlovchi organ nima deb ataladi?",
     "options": {
       "C": "Notariat",
@@ -7575,7 +7575,7 @@ window.QUESTIONS_DB = [
     "id": "huq-45-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "8-sinf Davlat va huquq asoslari. Referendum tushunchasi",
+    "topic": "8-sinf Davlat va huquq asoslari. Xalq hokimiyatchiligi",
     "question": "Eng muhim davlat va jamiyat masalalari bo'yicha o'tkaziladigan umumxalq ovoz berishi nima deb ataladi?",
     "options": {
       "B": "Referendum",
@@ -7643,7 +7643,7 @@ window.QUESTIONS_DB = [
     "id": "huq-49-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "10-sinf Davlat va huquq asoslari. Mahalla instituti",
+    "topic": "10-sinf Davlat va huquq asoslari. Fuqarolik jamiyati institutlari",
     "question": "O'zbekistonda fuqarolarning o'zini o'zi boshqarish organi qaysi?",
     "options": {
       "C": "Fuqarolar yig'ini (Mahalla)",
@@ -7711,8 +7711,8 @@ window.QUESTIONS_DB = [
     "id": "huq-53-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "11-sinf Huquq asoslari. Jinoyat tushunchasi",
-    "question": "Jinoyat qonunchiligi bilan taqiqlangan, jamiyat uchun xavfli bo'lgan aybli qilmish nima deb ataladi?",
+    "topic": "11-sinf Huquq asoslari. Huquqbuzarlik va javobgarlik turlari",
+    "question": "Qonunchilik bilan taqiqlangan, jamiyat uchun ijtimoiy xavfli bo'lgan aybli qilmish nima deb ataladi?",
     "options": {
       "D": "Jinoyat",
       "A": "Intizomiy nojo'ya harakat",
@@ -7728,10 +7728,10 @@ window.QUESTIONS_DB = [
     "id": "huq-54-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "11-sinf Huquq asoslari. Zaruriy mudofaa",
+    "topic": "11-sinf Huquq asoslari. Qilmishning jinoiyligini istisno qiluvchi holatlar",
     "question": "Shaxs o'zini yoki o'zganing hayotini tajovuzdan himoya qilish maqsadida tajovuzchiga zarar yetkazsa, bu qanday holat hisoblanadi?",
     "options": {
-      "A": "Zaruriy mudofaa (jinoiy javobgarlikni istisno etadi)",
+      "A": "Zaruriy mudofaa",
       "B": "Bezorilik",
       "C": "Qasddan jinoyat sodir etish",
       "D": "O'zboshimchalik"
@@ -7779,7 +7779,7 @@ window.QUESTIONS_DB = [
     "id": "huq-57-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "11-sinf Huquq asoslari. Korrupsiyaga qarshi kurash",
+    "topic": "11-sinf Huquq asoslari. Davlat xizmati va qonuniylik",
     "question": "Shaxsning o'z xizmat yoki mansab mavqeidan shaxsiy manfaatlari yo'lida qonunga xilof ravishda foydalanishi nima deyiladi?",
     "options": {
       "A": "Korrupsiya",
@@ -15123,7 +15123,7 @@ window.QUESTIONS_DB = [
     "id": "tar-41-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "5-sinf Tarixdan hikoyalar. Beruniy merosi",
+    "topic": "5-sinf Tarixdan hikoyalar. Buyuk allomalar merosi",
     "question": "Yer sharining radiusini aniq hisoblab chiqqan va Amerika qit'asi mavjudligini Kolumbdan 500 yil oldin ilmiy asoslab bergan vatandoshimiz kim?",
     "options": {
       "A": "Abu Rayhon Beruniy",
@@ -15140,7 +15140,7 @@ window.QUESTIONS_DB = [
     "id": "tar-42-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "5-sinf Tarixdan hikoyalar. Ibn Sino merosi",
+    "topic": "5-sinf Tarixdan hikoyalar. Buyuk allomalar merosi",
     "question": "G'arbda 'Avitsenna' nomi bilan mashhur bo'lgan va butun dunyo tibbiyotiga asrlar davomida darslik bo'lgan 'Tib qonunlari' asarining muallifi kim?",
     "options": {
       "B": "Abu Ali ibn Sino",
@@ -15157,7 +15157,7 @@ window.QUESTIONS_DB = [
     "id": "tar-43-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "6-sinf Qadimgi dunyo tarixi. Qadimgi Misr",
+    "topic": "6-sinf Qadimgi dunyo tarixi. Qadimgi Sharq davlatlari",
     "question": "Qadimgi dunyoning yetti mo'jizasidan biri bo'lgan Xeops piramidasi qaysi mamlakatda joylashgan?",
     "options": {
       "C": "Misr",
@@ -15175,7 +15175,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "7-sinf Jahon tarixi. O'rta asrlar",
-    "question": "O'rta asrlarda Yevropada ritsarlar, qal'alar va feodallar davri qanday ijtimoiy tuzum deb ataladi?",
+    "question": "O'rta asrlarda Yevropada ritsarlar, qal'alar va yirik yer egalari hukmron bo'lgan ijtimoiy tuzum qanday ataladi?",
     "options": {
       "D": "Feodalizm",
       "A": "Ibtidoiy jamoa",
@@ -15191,7 +15191,7 @@ window.QUESTIONS_DB = [
     "id": "tar-45-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "8-sinf O'zbekiston tarixi. Shahrisabz Oqsaroyi",
+    "topic": "8-sinf O'zbekiston tarixi. Amir Temur davri me'morchiligi",
     "question": "Amir Temur tomonidan tug'ilgan yurti Kesh (Shahrisabz)da qurdirilgan va peshtoqida 'Kimki bizning qudratimizga shubha qilsa, biz qurdirgan binolarga boqsin' degan yozuv bo'lgan saroy qaysi?",
     "options": {
       "B": "Oqsaroy",
@@ -15208,7 +15208,7 @@ window.QUESTIONS_DB = [
     "id": "tar-46-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "8-sinf Jahon tarixi. Uyg'onish davri",
+    "topic": "8-sinf Jahon tarixi. Yevropa madaniyati (XIV–XVI asrlar)",
     "question": "Yevropada XIV-XVI asrlarda san'at va ilm-fan qayta tug'ilgan davr qanday ataladi?",
     "options": {
       "C": "Renessans (Uyg'onish davri)",
@@ -15259,10 +15259,10 @@ window.QUESTIONS_DB = [
     "id": "tar-49-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "8-sinf O'zbekiston tarixi. Shohruh Mirzo davri",
+    "topic": "8-sinf O'zbekiston tarixi. Temuriylar saltanati",
     "question": "Amir Temur vafotidan so'ng Temuriylar saltanati poytaxtini Hirot shahriga ko'chirgan va 40 yildan ortiq tinchlikda boshqargan farzandi kim?",
     "options": {
-      "C": "Shohruh Mirzo",
+      "C": "Shohrux Mirzo",
       "A": "Jahongir Mirzo",
       "B": "Umarshayx",
       "D": "Mironshoh"
@@ -15446,7 +15446,7 @@ window.QUESTIONS_DB = [
     "id": "tar-60-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "10-sinf O'zbekiston tarixi. Shanxay hamkorlik tashkiloti",
+    "topic": "10-sinf O'zbekiston tarixi. O'zbekiston va xalqaro tashkilotlar",
     "question": "O'zbekiston Respublikasi 'Shanxay beshligi' tarkibiga to'laqonli a'zo sifatida qo'shilib, 2001-yilda tuzilgan xalqaro tuzilma qanday ataladi?",
     "options": {
       "D": "Shanxay hamkorlik tashkiloti (ShHT)",
@@ -21376,9 +21376,9 @@ window.QUESTIONS_DB = [
     "topic": "5-sinf Vatan tuyg'usi. Oila — Vatan timsoli",
     "question": "Nima sababdan oila jamiyatning va Vatanning eng kichik poydevori (timsoli) hisoblanadi?",
     "options": {
-      "A": "Qonunlar faqat oilada qabul qilingani uchun",
-      "B": "Oilada hech qanday tartib-qoida bo'lmagani uchun",
-      "C": "Faqat moddiy daromad keltirgani uchun",
+      "A": "Davlat qonunlari va konstitutsiyaviy me'yorlar aynan oilada qabul qilingani uchun",
+      "B": "Iqtisodiy ishlab chiqarish va kasbiy ta'limning asosiy markazi bo'lgani uchun",
+      "C": "Jamiyatning rasmiy boshqaruv idorasi vazifasini bajargani uchun",
       "D": "Vatanga muhabbat va odob-axloq fazilatlari dastlab oilada shakllangani uchun"
     },
     "answer": "D",
@@ -21391,7 +21391,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "5-sinf Vatan tuyg'usi. Sohibqiron Amir Temur o'gitlari",
-    "question": "Sohibqiron Amir Temurning davlat boshqaruvi va adolat ramzi bo'lgan mashhur shiori qaysi?",
+    "question": "Sohibqiron Amir Temurning davlat boshqaruvidagi mashhur shiori qaysi?",
     "options": {
       "A": "Mulki — davlatdadir",
       "B": "Kuch — quroldadir",
@@ -21428,9 +21428,9 @@ window.QUESTIONS_DB = [
     "question": "Milliy qadriyatlar bilan umumbashariy qadriyatlar o'rtasidagi bog'liqlik qanday ifodalanadi?",
     "options": {
       "A": "Milliy qadriyatlar umuminsoniy ezgu g'oyalar bilan boyib, uyg'unlashib boradi",
-      "B": "Ular doimo bir-birini inkor etadi",
-      "C": "Faqat chet el tajribasi qadriyat hisoblanadi",
-      "D": "Milliy qadriyatlar faqat o'tmishga tegishli bo'lib, bugunga taalluqli emas"
+      "B": "Umuminsoniy qadriyatlar milliy an'analarni asta-sekin siqib chiqaradi",
+      "C": "Milliy va umumbashariy qadriyatlar bir-biridan mustaqil rivojlanadi",
+      "D": "Umumbashariy qadriyatlar faqat xalqaro huquq doirasida amal qiladi"
     },
     "answer": "A",
     "explanation": "Haqiqiy milliy qadriyatlar umuminsoniy ezgulik, insonparvarlik va adolat tamoyillari bilan uyg'unlashgan holda rivojlanadi.",
@@ -21444,9 +21444,9 @@ window.QUESTIONS_DB = [
     "topic": "6-sinf Vatan tuyg'usi. Ta'lim va tarbiya uyg'unligi",
     "question": "Ma'rifatparvar Abdulla Avloniy ta'lim va tarbiya haqida qanday mashhur fikrni bildirgan?",
     "options": {
-      "A": "Ilm faqat boylik to'plash vositasidir",
-      "B": "Har kim faqat o'z manfaati uchun o'qishi kerak",
-      "C": "Tarbiya ta'limdan butunlay ajralgan holda o'rganiladi",
+      "A": "Ilm va hunar insonning faqat moddiy farovonligini ta'minlovchi vositadir",
+      "B": "Ta'lim insonning aqlini, tarbiya esa faqat jismoniy kuchini chiniqtiradi",
+      "C": "Tarbiya va ta'lim bir-biridan mustaqil holda olib borilishi zarur",
       "D": "Tarbiya biz uchun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir"
     },
     "answer": "D",
@@ -21461,10 +21461,10 @@ window.QUESTIONS_DB = [
     "topic": "6-sinf Vatan tuyg'usi. Tarixiy xotira",
     "question": "Tarixiy xotiraga ega bo'lgan insonning eng muhim fazilati nima?",
     "options": {
-      "A": "O'z o'tmishini, buyuk ajdodlari merosini biladi va undan g'ururlanib kelajakka intiladi",
-      "B": "O'tmishni butunlay unutib faqat bugun bilan yashaydi",
-      "C": "O'zga xalqlar tarixini o'z tariximizdan ustun qo'yadi",
-      "D": "Barcha tarixiy obidalarni buzish tarafdori bo'ladi"
+      "A": "O'z o'tmishini, buyuk ajdodlar merosini bilib, kelajakka ongli intiladi",
+      "B": "Faqat qadimiy yodgorliklarni o'qib-o'rganish bilan chegaralanib qoladi",
+      "C": "O'tmishdagi barcha an'analarni zamonaviy hayotga o'zgartirishsiz ko'chiradi",
+      "D": "Tarixiy voqealarni faqat sanalar va ismlar ro'yxati sifatida yodlab oladi"
     },
     "answer": "A",
     "explanation": "Tarixiy xotira insonni o'zligini anglashga, ajdodlar merosiga sodiq qolib, yurt ravnaqiga hissa qo'shishga o'rgatadi.",
@@ -21495,10 +21495,10 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Milliy istiqlol g'oyasi. Ma'naviyat va ma'rifat",
     "question": "'Ma'naviyat' so'zining tub ma'nosi qaysi tushunchadan olingan?",
     "options": {
-      "A": "Lotincha 'qudrat' ma'nosini bildiradi",
-      "B": "Faqatgina jismoniy kuch-quvvatni bildiradi",
+      "A": "Lotincha 'qudrat' so'zidan olingan bo'lib, jismoniy barkamollikni bildiradi",
+      "B": "Yunoncha 'hikmat' so'zidan olingan bo'lib, faqat ilmiy bilimlarni bildiradi",
       "C": "Arabcha 'ma'no' so'zidan olingan bo'lib, insonning ruhiy olami va axloqiy fazilatlarini bildiradi",
-      "D": "Moddiy boylik to'plash ma'nosini bildiradi"
+      "D": "Forscha 'farovonlik' so'zidan olingan bo'lib, moddiy boylik to'plashni bildiradi"
     },
     "answer": "C",
     "explanation": "Ma'naviyat — arabcha 'ma'nolar majmui' degan so'zdan bo'lib, insonning ruhiy, axloqiy va ma'rifiy saviyasini anglatadi.",
@@ -21512,10 +21512,10 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Milliy istiqlol g'oyasi. Komil inson g'oyasi",
     "question": "Sharq mutafakkirlari ta'limotida 'Komil inson' kim?",
     "options": {
-      "A": "Faqat mol-mulki ko'p bo'lgan inson",
-      "B": "Jamiyatdan ajralib yakkalangan inson",
+      "A": "Mol-mulki va ijtimoiy mavqei yuqori bo'lgan badavlat shaxs",
+      "B": "Jamiyat tashvishlaridan chetlashib, yolg'iz hayot kechiruvchi shaxs",
       "C": "Jismoniy, ma'naviy, axloqiy va aqliy yetuklikni o'zida mujassam etgan shaxs",
-      "D": "Faqatgina mansabdor shaxs"
+      "D": "Davlat boshqaruvida yuqori lavozimni egallagan rahbar shaxs"
     },
     "answer": "C",
     "explanation": "Komil inson — chuqur bilim, yuksak odob-axloq, vatanparvarlik va ruhiy poklik egasidir.",
@@ -21530,9 +21530,9 @@ window.QUESTIONS_DB = [
     "question": "Mafkuraviy immunitet nima?",
     "options": {
       "A": "Inson qalbini yot va buzg'unchi g'oyalardan himoya qiluvchi ma'naviy qalqon",
-      "B": "Faqat tibbiy yo'l bilan hosil qilinadigan immunitet",
-      "C": "Xorijiy tillarni o'rganishni taqiqlash",
-      "D": "Barcha yangiliklarni rad etish"
+      "B": "Axborot texnologiyalari orqali tarmoqlarni viruslardan saqlovchi dasturiy tizim",
+      "C": "Turli millat va madaniyatlar o'rtasidagi muloqotni cheklovchi ijtimoiy tartib",
+      "D": "An'anaviy qadriyatlarni saqlash maqsadida xorijiy tillarni o'rganishni cheklash"
     },
     "answer": "A",
     "explanation": "Mafkuraviy immunitet — insonni yot mafkuralar, axborot xurujlari va ma'naviy tahdidlardan himoya qiluvchi barqaror e'tiqoddir.",
@@ -21546,10 +21546,10 @@ window.QUESTIONS_DB = [
     "topic": "8-sinf Milliy istiqlol g'oyasi. O'zlikni anglash",
     "question": "Insonning o'zligini anglashi deganda nimani tushunasiz?",
     "options": {
-      "A": "Faqat shaxsiy boyligini hisoblashi",
+      "A": "Shaxsiy daromadi va iqtisodiy imkoniyatlarini aniq baholay olishi",
       "B": "O'zining qaysi xalqqa mansubligi, ona tili, madaniyati va tarixiy ildizlarini chuqur his etishi",
-      "C": "Boshqa millatlarni kamsitishi",
-      "D": "O'zini boshqalardan ustun qo'yishi"
+      "C": "O'z milliy an'analarini boshqa xalqlar madaniyatidan ustun qo'yib qiyoslashi",
+      "D": "Jamiyatdagi ijtimoiy mavqei va kasbiy yutuqlarini doimiy targ'ib qilishi"
     },
     "answer": "B",
     "explanation": "O'zlikni anglash — tarixiy ildizlarni, ona tilini, milliy qadriyatlarni bilish va faxrlanish orqali yuzaga keladi.",
@@ -21561,14 +21561,14 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "8-sinf Milliy istiqlol g'oyasi. Yuksak ma'naviyat",
-    "question": "Quyidagilardan qaysi biri yuksak ma'naviyatli insonning kundalik faoliyatida aks etadi?",
+    "question": "Yuksak ma'naviyatli shaxsning axloqiy yetukligi qaysi tamoyilda eng aniq namoyon bo'ladi?",
     "options": {
-      "A": "Birovning haqqiga xiyonat qilish",
-      "B": "Manmanlik va kibr",
-      "C": "Halollik, vatanparvarlik, kattalarga hurmat va mehnatsevarlik",
-      "D": "Befarqlik va loqaydlik"
+      "A": "O'z manfaatini jamoa qoidalaridan ustun qo'yishda",
+      "B": "So'z va amal birligi, halollik hamda ijtimoiy mas'uliyatda",
+      "C": "Barcha qarorlarni faqat tashqi nazorat ostida bajarishda",
+      "D": "Kasbiy vazifalarni rasmiy talab darajasidagina o'tashda"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "Halollik, mehr-oqibat, adolat va vatanparvarlik yuksak ma'naviyatning amaliy mezonlaridir.",
     "session": 6,
     "difficulty": "easy"
@@ -21581,9 +21581,9 @@ window.QUESTIONS_DB = [
     "question": "Fuqarolik jamiyatining eng muhim ustunlaridan biri nima?",
     "options": {
       "A": "Qonun ustuvorligi va inson huquqlarining kafolatlanganligi",
-      "B": "Fuqarolarning barcha huquqlardan mahrum etilishi",
-      "C": "Faqat davlat idoralari xohishi bilan ish ko'rish",
-      "D": "Jamoat nazoratining umuman yo'qligi"
+      "B": "Barcha ijtimoiy masalalarning faqat markaziy davlat organlari orqali hal etilishi",
+      "C": "Nodavlat tashkilotlar faoliyatining vaqtincha to'xtatib turilishi",
+      "D": "Iqtisodiy munosabatlarning ma'muriy buyruqbozlik asosida tartibga solinishi"
     },
     "answer": "A",
     "explanation": "Fuqarolik jamiyatida qonun ustuvorligi, so'z erkinligi, jamoat nazorati va inson manfaatlari birlamchi o'rinda turadi.",
@@ -21648,10 +21648,10 @@ window.QUESTIONS_DB = [
     "topic": "10-sinf Ma’naviyat asoslari. Milliy g'urur va millatchilik",
     "question": "Haqiqiy 'Milliy g'urur' bilan 'Millatchilik' (shovinizm) o'rtasidagi asosiy farq nima?",
     "options": {
-      "A": "Milliy g'urur faqat chet tili biluvchilarda bo'ladi",
-      "B": "Ular orasida hech qanday farq yo'q",
-      "C": "Milliy g'urur o'z xalqini sevib boshqalarni hurmat qiladi; millatchilik esa o'z millatini ustun qo'yib, o'zgalarni kamsitadi",
-      "D": "Millatchilik faqat ijobiy hodisa hisoblanadi"
+      "A": "Milliy g'urur faqat til va madaniyatga, millatchilik esa faqat iqtisodiyotga taalluqli bo'ladi",
+      "B": "Milliy g'urur va millatchilik o'z xalqiga muhabbat ma'nosida bir-biriga to'liq mos keladi",
+      "C": "Milliy g'urur o'z xalqini sevib, boshqalarni hurmat qiladi, millatchilik esa o'zgalarni kamsitadi",
+      "D": "Millatchilik vatanparvarlikning oliy shakli bo'lib, milliy g'urur uning boshlang'ich bosqichidir"
     },
     "answer": "C",
     "explanation": "Milliy g'urur — o'z xalqi va madaniyati bilan faxrlanish bilan birga boshqa millatlarni e'zozlash demakdir.",
@@ -21665,10 +21665,10 @@ window.QUESTIONS_DB = [
     "topic": "11-sinf Ma’naviyat asoslari. Globallashuv va axborot xavfsizligi",
     "question": "Globallashuv sharoitida yoshlarda 'axborot madaniyati'ni shakllantirish nima uchun dolzarb?",
     "options": {
-      "A": "Internet va ijtimoiy tarmoqlardagi feyk, buzg'unchi va zararli ma'lumotlarni saralab, to'g'ri xulosa chiqara olishi uchun",
-      "B": "Kompyuter tezligini oshirish uchun",
-      "C": "Internetdan butunlay foydalanmaslikni ta'minlash uchun",
-      "D": "Faqat o'yin va ko'ngilochar saytlarga kirishni o'rgatish uchun"
+      "A": "Internet va ijtimoiy tarmoqlardagi soxta va zararli ma'lumotlarni saralab, to'g'ri xulosa chiqara olishi uchun",
+      "B": "Raqamli qurilmalarning texnik quvvatini oshirish va dasturlarni tezroq ishlashini ta'minlash uchun",
+      "C": "O'quvchilarni raqamli texnologiyalardan va internet tarmog'idan butunlay uzoqlashtirish uchun",
+      "D": "Axborot manbalarini tekshirmasdan, eng ommabop sahifalar xulosasiga tayanish uchun"
     },
     "answer": "A",
     "explanation": "Axborot madaniyati — axborot oqimidan to'g'ri, foydali va xolis ma'lumotni ajrata olish ko'nikmasidir.",
@@ -26973,7 +26973,7 @@ window.QUESTIONS_DB = [
     "id": "tm-tar-6-8",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar)",
+    "topic": "DTM va Milliy standart: Qadimgi O'rta Osiyo tarixi",
     "question": "To‘maris qaysi qabila malikasi bo‘lgan?",
     "options": {
       "A": "Baqtriyaliklar",
@@ -27024,7 +27024,7 @@ window.QUESTIONS_DB = [
     "id": "tm-tar-6-12",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar)",
+    "topic": "DTM va Milliy standart: Jahon tarixi (XVI–XVII asrlar)",
     "question": "Eronda poytaxt Tabrizdan Isfahonga ko‘chirilishi qaysi sulola davrida amalga oshirilgan ?",
     "options": {
       "A": "Safaviylar",
@@ -27335,7 +27335,7 @@ window.QUESTIONS_DB = [
     "topic": "DTM va Milliy standart: Huquqiy atamalar",
     "question": "Lotin tilidan tarjima qilinganda qaysi so'z «tobelikdan ozodlikka chiqish, huquqlarda tenglashish» ma'nosini anglatadi?",
     "options": {
-      "A": "Emansipatsiyasi",
+      "A": "Emansipatsiya",
       "B": "Doktorant",
       "C": "Ekspansiya",
       "D": "Apatrid"
@@ -27519,7 +27519,7 @@ window.QUESTIONS_DB = [
     "id": "tm-huq-6-13",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Inson huquqlari institutlari",
+    "topic": "DTM va Milliy standart: Fuqarolik huquqi asoslari",
     "question": "Oldi-sotdi shartnomasida xaridorning asosiy majburiyati o'rniga «?» qo'yilgan. Qaysi javob to'g'ri?",
     "options": {
       "A": "Mahsulot uchun haq to'laydi",
@@ -27555,7 +27555,7 @@ window.QUESTIONS_DB = [
     "id": "tm-huq-6-15",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Inson huquqlari institutlari",
+    "topic": "DTM va Milliy standart: Fuqarolarning konstitutsiyaviy huquq va burchlari",
     "question": "Rasmdagi to'rtta ibora ichidan qaysi biri fuqaroning majburiyatiga kiradi?",
     "options": {
       "A": "Yashash huquqi",
