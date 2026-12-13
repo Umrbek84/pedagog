@@ -41,7 +41,7 @@
   // Aralash formatdagi fan savollari havzasi: null = shu fan va maşğulotning barça savollari (Rus tili 5-maşğulot: 26 ta töliq tekşirilgan toza OK savol)
   var HYBRID_POOL = {
     'Rus tili': {
-      'rus-31-s5':1,'rus-34-s5':1,'rus-35-s5':1,'rus-36-s5':1,'rus-38-s5':1,'rus-39-s5':1,
+      'rus-28-s5':1,'rus-31-s5':1,'rus-32-s5':1,'rus-33-s5':1,'bmba-rus-14-s5':1,'rus-34-s5':1,'rus-35-s5':1,'rus-36-s5':1,'rus-38-s5':1,'rus-39-s5':1,
       'tm-rus-5-1':1,'tm-rus-5-2':1,'tm-rus-5-3':1,'tm-rus-5-4':1,'tm-rus-5-5':1,'tm-rus-5-6':1,'tm-rus-5-7':1,'tm-rus-5-8':1,'tm-rus-5-9':1,'tm-rus-5-11':1,'tm-rus-5-14':1,
       'bmba-rus-1-s5':1,'bmba-rus-2-s5':1,'bmba-rus-5-s5':1,'bmba-rus-8-s5':1,'bmba-rus-9-s5':1,'bmba-rus-10-s5':1,'bmba-rus-11-s5':1,'bmba-rus-13-s5':1,'bmba-rus-15-s5':1
     }
