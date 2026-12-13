@@ -46,7 +46,7 @@
       'bmba-rus-1-s5':1,'bmba-rus-2-s5':1,'bmba-rus-5-s5':1,'bmba-rus-8-s5':1,'bmba-rus-9-s5':1,'bmba-rus-10-s5':1,'bmba-rus-11-s5':1,'bmba-rus-13-s5':1,'bmba-rus-15-s5':1
     }
   };
-  function hybridPool(subject) { var c = canonSubject(subject); return (c && HYBRID_POOL[c]) || null; }
+  function hybridPool(subject) { var c = canonSubject(subject); var p = c && HYBRID_POOL[c]; if (!p) return null; return Array.isArray(p) ? p : Object.keys(p); }
   function hybridCount(subject) { var c = canonSubject(subject); return (c && HYBRID[c]) || 0; }
   function timeLimitFor(subject) { return TIME_LIMIT_MIN + hybridCount(subject); }
   function applies(subject, session) {
