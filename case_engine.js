@@ -38,17 +38,12 @@
   }
   // Aralash format: bazadagi fan savollari (milliy sertifikat uslubi) + pedagogik mahorat topshiriqlari
   var HYBRID = { 'Ona tili': 15, "Boshlang'ich ta'lim": 15, 'Rus tili': 15 };
-  // Aralash formatdagi fan savollari havzasi: null = shu fan va maşğulotning barça savollari (Rus tili 5-maşğulot: 53 tadan 49 ta toza OK savol)
+  // Aralash formatdagi fan savollari havzasi: null = shu fan va maşğulotning barça savollari (Rus tili 5-maşğulot: 26 ta töliq tekşirilgan toza OK savol)
   var HYBRID_POOL = {
     'Rus tili': {
-      'rus-21-s5':1,'rus-22-s5':1,'rus-24-s5':1,'rus-25-s5':1,'rus-26-s5':1,'rus-27-s5':1,'rus-28-s5':1,'rus-30-s5':1,
-      'rus-31-s5':1,'rus-32-s5':1,'rus-33-s5':1,'rus-34-s5':1,'rus-35-s5':1,'rus-36-s5':1,'rus-38-s5':1,'rus-39-s5':1,'rus-40-s5':1,
-      'rus-krs-6-s5':1,'rus-krs-7-s5':1,'rus-krs-8-s5':1,'rus-krs-9-s5':1,'rus-krs-10-s5':1,
-      'tm-rus-5-1':1,'tm-rus-5-2':1,'tm-rus-5-3':1,'tm-rus-5-4':1,'tm-rus-5-5':1,'tm-rus-5-6':1,'tm-rus-5-7':1,
-      'tm-rus-5-8':1,'tm-rus-5-9':1,'tm-rus-5-10':1,'tm-rus-5-11':1,'tm-rus-5-12':1,'tm-rus-5-13':1,'tm-rus-5-14':1,
-      'auth-rus-1-s5':1,
-      'bmba-rus-1-s5':1,'bmba-rus-2-s5':1,'bmba-rus-5-s5':1,'bmba-rus-8-s5':1,'bmba-rus-9-s5':1,'bmba-rus-10-s5':1,
-      'bmba-rus-11-s5':1,'bmba-rus-13-s5':1,'bmba-rus-14-s5':1,'bmba-rus-15-s5':1,'bmba-rus-16-s5':1,'bmba-rus-18-s5':1
+      'rus-31-s5':1,'rus-34-s5':1,'rus-35-s5':1,'rus-36-s5':1,'rus-38-s5':1,'rus-39-s5':1,
+      'tm-rus-5-1':1,'tm-rus-5-2':1,'tm-rus-5-3':1,'tm-rus-5-4':1,'tm-rus-5-5':1,'tm-rus-5-6':1,'tm-rus-5-7':1,'tm-rus-5-8':1,'tm-rus-5-9':1,'tm-rus-5-11':1,'tm-rus-5-14':1,
+      'bmba-rus-1-s5':1,'bmba-rus-2-s5':1,'bmba-rus-5-s5':1,'bmba-rus-8-s5':1,'bmba-rus-9-s5':1,'bmba-rus-10-s5':1,'bmba-rus-11-s5':1,'bmba-rus-13-s5':1,'bmba-rus-15-s5':1
     }
   };
   function hybridPool(subject) { var c = canonSubject(subject); return (c && HYBRID_POOL[c]) || null; }
