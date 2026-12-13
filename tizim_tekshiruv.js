@@ -14,7 +14,7 @@ console.log('1) Savollar bazasi');
 global.window = {}; eval(fs.readFileSync('questions_db.js', 'utf8'));
 JSON.stringify(window.QUESTIONS_DB) === JSON.stringify(db) ? ok('questions_db.js == questions.json (' + db.length + ')') : bad('questions_db.js va questions.json farq qiladi (--build)');
 const ids = new Set(); db.forEach(q => { if (ids.has(q.id)) bad('takror id ' + q.id); ids.add(q.id); });
-let sb = 0, img = 0; for (const q of db) { const o = q.options || {}; if (!['A', 'B', 'C', 'D'].every(k => o[k] && String(o[k]).trim()) || !o[q.answer] || !q.question || !q.subject || !q.session) sb++; if (q.image && !fs.existsSync(q.image)) img++; }
+let sb = 0, img = 0; for (const q of db) { const o = q.options || {}; if (!['A', 'B', 'C', 'D'].every(k => o[k] && String(o[k]).trim()) || !o[q.answer] || !q.question || !q.subject || !q.session) sb++; if (q.image && !fs.existsSync(String(q.image).split('?')[0])) img++; }
 sb ? bad(sb + ' ta savolda sxema xatosi') : ok('barcha savollar sxemasi to\'g\'ri');
 img ? bad(img + ' ta rasm fayli yo\'q') : ok('rasm fayllari mavjud (' + db.filter(q => q.image).length + ' ta rasmli savol)');
 const core = ['matematika', 'informatika', 'fizika', 'kimyo', 'geografiya', 'tarix', 'huquq', 'biologiya', 'ona tili', 'english', 'rus tili'];
