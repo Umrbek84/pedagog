@@ -25815,7 +25815,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Kinematika (harakat, tezlik, tezlaniş)",
-    "question": "10 m/s tezlik bilan 5 s harakatlangan jism qança yo‘l bosadi?",
+    "question": "10 m/s tezlik bilan 5 s harakatlangan jism qança yöl bosadi?",
     "options": {
       "A": "15 m",
       "B": "50 m",
@@ -25849,7 +25849,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Kinematika (harakat, tezlik, tezlaniş)",
-    "question": "H balandlikdan tik yuqoriga 10 m/s tezlik bilan şarça otildi. Agar şarça 3 sekunddan so‘ng yerga tuşgan bo‘lsa, H neça metr? ( g=10 m/s²)",
+    "question": "H balandlikdan tik yuqoriga 10 m/s tezlik bilan şarça otildi. Agar şarça 3 sekunddan söng yerga tuşgan bölsa, H neça metr? ( g=10 m/s²)",
     "options": {
       "A": "12",
       "B": "13",
@@ -25866,9 +25866,9 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Kinematika (harakat, tezlik, tezlaniş)",
-    "question": "Aylana bo‘ylab tekis harakatlanayotgan jismning burçak tezligi π marta kamayib, aylana radiusi 10 marta ortsa, jismning markazga intilma tezlanişi qanday o‘zgaradi? π2=10.",
+    "question": "Aylana böylab tekis harakatlanayotgan jismning burçak tezligi π marta kamayib, aylana radiusi 10 marta ortsa, jismning markazga intilma tezlanişi qanday özgaradi? π2=10.",
     "options": {
-      "A": "o‘zgarmaydi",
+      "A": "özgarmaydi",
       "B": "2 marta kamayadi",
       "C": "2 marta ortadi",
       "D": "4 marta ortadi"
@@ -25883,7 +25883,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
-    "question": "Lift yuqoriga 1,5 m/s2 tezlaniş bilan tekis tezlanuvçan harakatlanmoqda. Undagi 60 kg massali odamning og‘irligini toping .(N) g =10m/s2",
+    "question": "Lift yuqoriga 1,5 m/s2 tezlaniş bilan tekis tezlanuvçan harakatlanmoqda. Undagi 60 kg massali odamning oğirligini toping .(N) g =10m/s2",
     "options": {
       "A": "500",
       "B": "690",
@@ -25917,7 +25917,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
-    "question": "Vaznsiz blokning ikki tarafiga o‘zaro ip bilan bog‘langan 100 g va 300 g massali yuklar osilgan. Ipdagi taranglik kuçini (N) toping. (g = 10 m/s²)",
+    "question": "Vaznsiz blokning ikki tarafiga özaro ip bilan boğlangan 100 g va 300 g massali yuklar osilgan. Ipdagi taranglik kuçini (N) toping. (g = 10 m/s²)",
     "options": {
       "A": "1,5",
       "B": "3",
@@ -25934,7 +25934,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
-    "question": "Marhabo Yerda ko‘pi bilan 5 kg massali yukni qo‘lida uşlab tura oladi. U Oyda ko‘pi bilan qanday massali (kg) yukni ko‘tara oladi? (Oyda erkin tuşiş tezlanişi Yerdagidan 6 marta kiçik.)",
+    "question": "Marhabo Yerda köpi bilan 5 kg massali yukni qölida uşlab tura oladi. U Oyda köpi bilan qanday massali (kg) yukni kötara oladi? (Oyda erkin tuşiş tezlanişi Yerdagidan 6 marta kiçik.)",
     "options": {
       "A": "25",
       "B": "20",
@@ -25968,7 +25968,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
-    "question": "Ipga osilgan massasi 3 kg bo‘lgan şarça ip osilgan nuqta balandligigaça (ip tarang, gorizontal holatda) ko‘tarilib, tinç holatdan qo‘yib yuborildi. Şarça trayektoriyaning eng quyi L nuqtasidan o‘tayotganda ipning taranglik kuçini toping (N). (g = 10 m/s²)",
+    "question": "Ipga osilgan massasi 3 kg bölgan şarça ip osilgan nuqta balandligigaça (ip tarang, gorizontal holatda) kötarilib, tinç holatdan qöyib yuborildi. Şarça trayektoriyaning eng quyi L nuqtasidan ötayotganda ipning taranglik kuçini toping (N). (g = 10 m/s²)",
     "options": {
       "A": "90",
       "B": "150",
@@ -25985,7 +25985,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
-    "question": "Ikkita o‘tkazgiçni tarmoqqa ketma ket ulangandagi tok kuçi xuddi şu o‘tkazgiçlarni parallel ulangandagi tok kuçidan 6,25 marta kam bo‘ladi. O‘tkazgiçlarni qarşiliklari neça marta farq qiladi?",
+    "question": "Ikkita ötkazgiçni tarmoqqa ketma ket ulangandagi tok kuçi xuddi şu ötkazgiçlarni parallel ulangandagi tok kuçidan 6,25 marta kam böladi. Ötkazgiçlarni qarşiliklari neça marta farq qiladi?",
     "options": {
       "A": "2",
       "B": "5",
@@ -26002,7 +26002,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
-    "question": "m massali jismga taʼsir etuvçi natijaviy kuç F bo‘lsa, uning tezlanişi qanday?",
+    "question": "m massali jismga taʼsir etuvçi natijaviy kuç F bölsa, uning tezlanişi qanday?",
     "options": {
       "A": "F/m",
       "B": "g",
@@ -26328,7 +26328,7 @@ window.QUESTIONS_DB = [
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Kimyoviy boğlaniş va molekula tuzilişi",
-    "question": "Quyidagi qatordagi moddalarda bog‘ uzunligi qanday o‘zagaradi:a) SO2, SeO2, TeO2; b) CBr4. CCl4, CF4: c) C2H6, C2H4, C2H2",
+    "question": "Quyidagi qatordagi moddalarda boğ uzunligi qanday özagaradi:a) SO2, SeO2, TeO2; b) CBr4. CCl4, CF4: c) C2H6, C2H4, C2H2",
     "options": {
       "A": "a-ortadi; b-kamayadi; c-kamayadi",
       "B": "a-ortadi; b-kamayadi; c- ortadi",
@@ -29851,11 +29851,11 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
-    "question": "Sahroyi Kabir ço‘lida izlanişlar olib borgan geologlar bir sutka davomida u yerning tabiiy şaroitida kuzatişgan o‘zgarişni aniqlang.",
+    "question": "Sahroyi Kabir çölida izlanişlar olib borgan geologlar bir sutka davomida u yerning tabiiy şaroitida kuzatişgan özgarişni aniqlang.",
     "image": null,
     "options": {
-      "A": "kunduzi havo juda quruq, keçasi esa juda nam bo‘lişi",
-      "B": "kunduzi harorat juda yuqori bo‘lişi, keçasi keskin pasayib ketişi",
+      "A": "kunduzi havo juda quruq, keçasi esa juda nam bölişi",
+      "B": "kunduzi harorat juda yuqori bölişi, keçasi keskin pasayib ketişi",
       "C": "haroratning tebranişi keça va kunduzda ham deyarli farq qilmasligi",
       "D": "keçasi hamsin şamoli, kunduzi samum şamoli kuçli esişi"
     },
@@ -29887,7 +29887,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
-    "question": "Tyanşan tog‘lari qaysi erada qaytadan ko‘tarilib yoşarganligini aniqlang.",
+    "question": "Tyanşan toğlari qaysi erada qaytadan kötarilib yoşarganligini aniqlang.",
     "image": null,
     "options": {
       "A": "paleozoy erasining 1-yarmi",
@@ -29923,12 +29923,12 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
-    "question": "“Iqlimi kontinental, qişi davomli va sovuq, yozi nisbatan quruq va issiq bo‘ladi. O‘rtaça yillik yog‘in miqdori 80–100 mm ga teng. Hududida zovur suvlarining oqiziş tufayli bir neça ko‘llar vujudga kelgan. Yerosti suvlari yuza (1,0–2,5 m) joylaşgan bo‘lib ularning suvi şo‘r. Hududida eng keng tarqalgan tuproq − o‘tloq-voha tuprog‘idir. Bu tuproq alluvial yotqiziqlar ustida vujudga kelgan bo‘lib, çirindi miqdori 2 foiz atrofida. Hududida to‘qay o‘simliklari keng tarqalgan”. Matnda tasvirlangan tabiat şaroiti qaysi tabiiy geografik okrugga oid ekanligini aniqlang.",
+    "question": "“Iqlimi kontinental, qişi davomli va sovuq, yozi nisbatan quruq va issiq böladi. Örtaça yillik yoğin miqdori 80–100 mm ga teng. Hududida zovur suvlarining oqiziş tufayli bir neça köllar vujudga kelgan. Yerosti suvlari yuza (1,0–2,5 m) joylaşgan bölib ularning suvi şör. Hududida eng keng tarqalgan tuproq − ötloq-voha tuproğidir. Bu tuproq alluvial yotqiziqlar ustida vujudga kelgan bölib, çirindi miqdori 2 foiz atrofida. Hududida töqay ösimliklari keng tarqalgan”. Matnda tasvirlangan tabiat şaroiti qaysi tabiiy geografik okrugga oid ekanligini aniqlang.",
     "image": null,
     "options": {
-      "A": "O‘rta Zarafşon",
+      "A": "Örta Zarafşon",
       "B": "Qizilqum",
-      "C": "Mirzaço‘l",
+      "C": "Mirzaçöl",
       "D": "Quyi Amudaryo"
     },
     "answer": "D",
