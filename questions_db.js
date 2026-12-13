@@ -4999,7 +4999,7 @@ window.QUESTIONS_DB = [
       "C": "A = F * s",
       "A": "A = F / s",
       "B": "A = m * g",
-      "D": "A = P * t"
+      "D": "A = F * t"
     },
     "answer": "C",
     "explanation": "Kuch va ko'chish yo'nalishi bir xil bo'lganda ish A = F * s, birligi Joul (J)."
@@ -5011,7 +5011,7 @@ window.QUESTIONS_DB = [
     "difficulty": "easy",
     "grade_span": "6-11",
     "topic": "7-sinf Mexanika. Quvvat birligi",
-    "question": "Birlik vaqt içida bajarilgan işni ifodalovçi quvvatning (N) SI dagi birligi nima?",
+    "question": "Birlik vaqt içida bajarilgan işni ifodalovçi quvvatning XBS dagi birligi nima?",
     "options": {
       "D": "Vatt (W)",
       "A": "Paskal (Pa)",
@@ -5302,9 +5302,9 @@ window.QUESTIONS_DB = [
     "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
       "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
-      "A": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş",
+      "A": "AI yozgan inşo yoki referatni manbasini körsatmay, özining mualliflik işi sifatida topşiriş",
       "C": "Barça dars işlanmalarini sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik",
-      "D": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş"
+      "D": "Sunʼiy intellektdan foydalanişni öquvçilar va hamkasblardan butunlay yaşirin saqlaş"
     },
     "answer": "B",
     "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
@@ -5319,9 +5319,9 @@ window.QUESTIONS_DB = [
     "question": "Sunʼiy intellekt modellarida uçraydigan «gallyutsinatsiya» (hallucination) tuşunçasi nimani anglatadi?",
     "options": {
       "C": "Tizimning töqima, haqiqatga töğri kelmaydigan maʼlumotni işonçli ohangda berişi",
-      "A": "Öquvçining kompyuter oldida çarçab, diqqati susayib qolişi",
-      "B": "Matn şrifti, rangi va formatining buzilib körinişi",
-      "D": "Dasturning tez va xatosiz işlaşi hamda tezligining ortişi"
+      "A": "Öquvçining kompyuter oldida uzoq ötirib çarçaşi va diqqatining susayib qolişi",
+      "B": "Ekrandagi matn şrifti, rangi va formatining buzilib, notöğri körinişi",
+      "D": "Dasturning tez va xatosiz işlaşi hamda javob beriş tezligining sezilarli ortişi"
     },
     "answer": "C",
     "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
@@ -5337,8 +5337,8 @@ window.QUESTIONS_DB = [
     "options": {
       "D": "Öquvçilarning ismi, familiyasi, yaşaş manzili va şaxsiy maʼlumotlarini oçiq AI platformalariga kiritiş",
       "A": "Öquvçilarga raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş",
-      "B": "Umumiy mavzular böyiça maşqlar yaratiş uçun sörov kiritiş",
-      "C": "Taʼlimiy maqsadlar uçun şaxssizlaştirilgan namunaviy savollar tuziş"
+      "B": "Umumiy fizika mavzulari böyiça maşq va masalalar yaratiş uçun AI ga sörov kiritiş",
+      "C": "Taʼlimiy maqsadlar uçun ism-familiyasiz, şaxssizlaştirilgan namunaviy savollar tuziş"
     },
     "answer": "D",
     "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
@@ -5353,9 +5353,9 @@ window.QUESTIONS_DB = [
     "question": "Fizika darslarida öquvçilarning sunʼiy intellekt vositalarida tayyorlangan mustaqil işlarini baholaşda pedagog qaysi eng işonçli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
     "options": {
       "A": "Olingan natijani oğzaki himoya qildiriş, dalillaş jarayoni va şaxsiy tanqidiy xulosalarni tekşiriş",
-      "B": "Onlayn plagiat tekşiruvçi dastur foiziga kör-körona işoniş",
-      "C": "Matn çiroyli şriftda rasmiylaştirilganiga qarab yuqori ball qöyiş",
-      "D": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholaş"
+      "B": "Onlayn plagiat tekşiruvçi dastur körsatgan foizga kör-körona işonib, yakuniy baho qöyiş",
+      "C": "Matn çiroyli şriftda rasmiylaştirilgani va jadvallar köpligiga qarab yuqori ball qöyiş",
+      "D": "Matn hajmiga va undagi murakkab ilmiy atamalar hamda formulalar soniga qarab baholaş"
     },
     "answer": "A",
     "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni o'quvchi qanchalik chuqur tushungani, dalillay olishi va himoya qila olishi orqali aniqlanadi.",
@@ -5370,9 +5370,9 @@ window.QUESTIONS_DB = [
     "question": "Taʼlimda sunʼiy intellektning «tarafkaşligi» (algorithmic bias) qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
     "options": {
       "C": "Örgatilgan maʼlumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
-      "A": "Bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmaslik lozim",
-      "B": "Sunʼiy intellekt şaxsiy maʼlumotlarni oşkor qilişi mumkin; buning uçun parolni almaştiriş kerak",
-      "D": "Sunʼiy intellekt xato qilmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart"
+      "A": "AI faqat texnik xatoga yöl qöyadi; pedagog bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmasligi lozim",
+      "B": "Sunʼiy intellekt şaxsiy maʼlumotlarni oşkor qilişi mumkin; buning uçun pedagog faqat parolni tez-tez almaştirişi kerak",
+      "D": "Sunʼiy intellekt xato qilmaydi va tarafkaş bölmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart"
     },
     "answer": "C",
     "explanation": "Algoritmik tarafkashlik jamiyatdagi mavjud stereotiplarni takrorlashi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarishi shart.",
@@ -6254,10 +6254,10 @@ window.QUESTIONS_DB = [
     "topic": "6-sinf Atmosfera. Şamol yönalişi",
     "question": "Şamol qanday sababga köra vujudga keladi?",
     "options": {
-      "B": "Havoning yuqori bosimli hududdan past bosimli hududga harakatlanişi",
-      "A": "Daryo va dengiz oqimlari taʼsirida",
-      "C": "Yerning içki qizişi va vulqonlar tufayli",
-      "D": "Bulutlar va yomğir harakati tufayli"
+      "B": "Havoning yuqori bosimli joydan past bosimli joyga harakatlanişi",
+      "A": "Daryo va dengiz oqimlari havoni öz ortidan ergaştirib ketişi tufayli",
+      "C": "Yerning içki qizişi va vulqonlardan çiqqan issiq gazlar tufayli",
+      "D": "Bulutlarning siljişi va yomğir tomçilarining havoni surişi tufayli"
     },
     "answer": "B",
     "explanation": "Shamol — havo massalarining yuqori bosimli sohadan past bosimli sohaga gorizontal ko'chishidir."
@@ -6286,7 +6286,7 @@ window.QUESTIONS_DB = [
     "difficulty": "easy",
     "grade_span": "5-11",
     "topic": "7-sinf Materiklar",
-    "question": "Yer şaridagi eng quruq va yagona bitta davlat joylaşgan eng kiçik materik qaysi?",
+    "question": "Aholi doimiy yaşaydigan materiklar içida eng quruq, hududida bitta davlat joylaşgan eng kiçik materik qaysi?",
     "options": {
       "D": "Avstraliya",
       "A": "Janubiy Amerika",
@@ -6371,10 +6371,10 @@ window.QUESTIONS_DB = [
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "8-sinf Özbekiston gidrografiyasi",
-    "question": "Mirzaçöl va Jizzax viloyati hududida joylaşgan yirik sunʼiy-tabiiy oqmas şör köl qaysi?",
+    "question": "Jizzax va Navoiy viloyatlari hududida joylaşgan, Sirdaryo suvi taşlanişidan hosil bölgan yirik sunʼiy-tabiiy oqmas şör köl qaysi?",
     "options": {
       "C": "Aydarköl",
-      "A": "Tuzkon köli",
+      "A": "Sarez köli",
       "B": "Çorvoq suv ombori",
       "D": "Sariqamiş köli"
     },
@@ -6388,15 +6388,15 @@ window.QUESTIONS_DB = [
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "9-sinf Özbekiston iqtisodiy geografiyasi. Energetika",
-    "question": "Özbekistonda elektr energiyasining asosiy qismi (taxminan 85-90%) qaysi turdagi elektr stansiyalarida işlab çiqariladi?",
+    "question": "Özbekistondagi yirik gidroelektr stansiyalardan biri — Çorvoq GES qaysi daryoda qurilgan?",
     "options": {
-      "D": "Issiqlik elektr stansiyalarida (IES)",
-      "A": "Atom elektr stansiyalarida (AES)",
-      "B": "Şamol stansiyalarida",
-      "C": "Gidroelektr stansiyalarida (GES)"
+      "D": "Çirçiq daryosida",
+      "A": "Zarafşon daryosida",
+      "B": "Amudaryoda",
+      "C": "Sirdaryoda"
     },
     "answer": "D",
-    "explanation": "Sirdaryo IES, Yangi Angren IES, Toshkent IES, Navoiy IES kabi issiqlik stansiyalari umumiy elektrning 85% dan ortig'ini beradi."
+    "explanation": "Çorvoq GES Toşkent viloyatida, Çirçiq daryosining yuqori oqimida — Piskom va Çotqol daryolari qöşiladigan joyda qurilgan."
   },
   {
     "id": "geo-51-s6",
@@ -6456,7 +6456,7 @@ window.QUESTIONS_DB = [
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "10-sinf Jahon tabiiy resurslari. Suv resurslari",
-    "question": "Dunyodagi eng muhim xalqaro sunʼiy suv yölilardan biri bölib, Atlantika okeani (Örta dengiz) va Hind okeanini (Qizil dengiz) boğlovçi strategik kanal qaysi?",
+    "question": "Dunyodagi eng muhim xalqaro sunʼiy suv yöllaridan biri bölib, Atlantika okeani (Örta dengiz) va Hind okeanini (Qizil dengiz) boğlovçi strategik kanal qaysi?",
     "options": {
       "A": "Suvayş kanali",
       "B": "Korinf kanali",
@@ -6506,13 +6506,13 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Demografik körsatkiçlar. HDI (Inson kamoloti indeksi)",
+    "topic": "11-sinf Demografik körsatkiçlar. HDI (Inson taraqqiyoti indeksi)",
     "question": "BMT tomonidan hisoblanadigan Inson taraqqiyoti indeksi (Human Development Index) qaysi uçta asosiy körsatkiçga tayanadi?",
     "options": {
-      "A": "Umr davomiyligi, taʼlim darajasi va aholi jon boşiga YaHM",
-      "B": "Harbiy xarajatlar, eksport hajmi va aholi soni",
-      "C": "Maydon, iqlim turi va aholi soni",
-      "D": "Şaharlaşiş, yalpi eksport va tabiiy resurslar"
+      "A": "Umr davomiyligi, taʼlim darajasi va aholi jon boşiga YaMD",
+      "B": "Harbiy xarajatlar, eksport hajmi va aholining umumiy soni",
+      "C": "Maktablar soni, iqlim turi va aholining örtaça ziçligi",
+      "D": "Şaharlaşiş darajasi, yalpi eksport va tabiiy resurslar"
     },
     "answer": "A",
     "explanation": "HDI uzoq va sog'lom umr, bilim darajasi va munosib turmush darajasini o'lchovchi kompleks ko'rsatkichdir."
@@ -10130,7 +10130,7 @@ window.QUESTIONS_DB = [
     "topic": "8-sinf Kimyo. Fenolftalein indikatori",
     "question": "Işqoriy (asosli) eritmaga fenolftalein tomizilganda eritma qanday rangga kiradi?",
     "options": {
-      "B": "Malina (töq qizil-binafşa) rangiga",
+      "B": "Malina rangiga",
       "A": "Rangsiz bölib qoladi",
       "C": "Kök rangga",
       "D": "Sariq rangga"
@@ -10196,7 +10196,7 @@ window.QUESTIONS_DB = [
     "difficulty": "medium",
     "grade_span": "7-11",
     "topic": "9-sinf Kimyo",
-    "question": "Davriy sistemaning VIIA guruh boş guruhçasida joylaşgan elementlar (F, Cl, Br, I) umumiy qanday nomlanadi?",
+    "question": "Davriy jadvalning VIIA guruhida joylaşgan elementlar (F, Cl, Br, I) umumiy qanday nomlanadi?",
     "options": {
       "C": "Galogenlar",
       "A": "Xalkogenlar",
@@ -10264,15 +10264,15 @@ window.QUESTIONS_DB = [
     "difficulty": "medium",
     "grade_span": "7-11",
     "topic": "10-sinf Organik kimyo. Bir atomli spirtlar",
-    "question": "Tibbiyotda va sanoatda keng qöllaniladigan etil spirti (etanol)ning formulasi qaysi?",
+    "question": "Bir atomli töyingan spirtlarning umumiy formulasi qaysi?",
     "options": {
-      "D": "C₂H₅OH",
-      "A": "CH₃OH",
-      "B": "CH₃COOH",
-      "C": "C₃H₇OH"
+      "D": "CₙH₂ₙ₊₁OH",
+      "A": "CₙH₂ₙ₊₁COOH",
+      "B": "CₙH₂ₙ",
+      "C": "CₙH₂ₙ₊₂"
     },
     "answer": "D",
-    "explanation": "Etanol — C₂H₅OH (CH₃OH esa zaharli metanoldir)."
+    "explanation": "Bir atomli töyingan spirtlar alkan molekulasidagi bitta vodorod atomini -OH guruhi almaştirişidan hosil böladi: CₙH₂ₙ₊₁OH (masalan, CH₃OH, C₂H₅OH). CₙH₂ₙ₊₂ — alkanlar, CₙH₂ₙ — alkenlar, CₙH₂ₙ₊₁COOH — karbon kislotalar."
   },
   {
     "id": "kim-54-s6",
@@ -10298,15 +10298,15 @@ window.QUESTIONS_DB = [
     "difficulty": "medium",
     "grade_span": "7-11",
     "topic": "11-sinf Kimyo. Molyar massa hisoblaş",
-    "question": "Sulfat kislotaning (H₂SO₄) molyar massasini (M, g/mol) hisoblang (Ar: H=1, S=32, O=16):",
+    "question": "Glyukozaning (C₆H₁₂O₆) molyar massasini (M, g/mol) hisoblang (Ar: C=12, H=1, O=16):",
     "options": {
-      "B": "98 g/mol",
-      "A": "80 g/mol",
-      "C": "96 g/mol",
-      "D": "100 g/mol"
+      "B": "180 g/mol",
+      "A": "174 g/mol",
+      "C": "192 g/mol",
+      "D": "96 g/mol"
     },
     "answer": "B",
-    "explanation": "Mr(H₂SO₄) = 1*2 + 32 + 16*4 = 2 + 32 + 64 = 98."
+    "explanation": "M(C₆H₁₂O₆) = 6·12 + 12·1 + 6·16 = 72 + 12 + 96 = 180 g/mol."
   },
   {
     "id": "kim-56-s6",
@@ -10351,7 +10351,7 @@ window.QUESTIONS_DB = [
     "topic": "11-sinf Organik kimyo. Aminokislotalarning amfoterligi",
     "question": "Aminokislotalar nima sababdan amfoter (ham kislota, ham asos xossasiga ega) xususiyat körsatadi?",
     "options": {
-      "B": "Molekulasida ham kislotali (-COOH), ham asosli (-NH₂) guruh bölganligi uçun",
+      "B": "-COOH va -NH₂ guruhlari bölgani uçun",
       "A": "Ular polimer bölgani uçun",
       "C": "Tarkibida metall atomi bölganligi uçun",
       "D": "Suvda yaxşi eriganligi uçun"
@@ -10368,13 +10368,13 @@ window.QUESTIONS_DB = [
     "topic": "11-sinf Elektrokimyo. Metallar korroziyasi",
     "question": "Temir buyumlarni korroziyadan (zanglaşdan) himoya qiliş uçun uni özidan faolroq metall (masalan, rux) bilan qoplaş qanday himoya usuli deyiladi?",
     "options": {
-      "C": "Protektorli (anodli) elektrokimyoviy himoya",
-      "A": "Termik toblaş",
-      "B": "Katodli passivatsiya",
-      "D": "Legirlaş"
+      "C": "Anodli qoplama (ruxlaş)",
+      "A": "Termik işlov (toblaş)",
+      "B": "Katodli qoplama (qalaylaş)",
+      "D": "Legirlaş (qotişma hosil qiliş)"
     },
     "answer": "C",
-    "explanation": "Rux temirdan elektrokimyoviy faol bo'lib, o'zi yemirilib temirni yemirilishdan saqlaydi (sinklash / protektorli himoya)."
+    "explanation": "Rux temirdan faolroq metall: qoplama şikastlansa ham ruxning özi yemirilib, temirni saqlaydi. Bunday qoplama anodli qoplama deyiladi (qalay esa temirga nisbatan katodli qoplama hosil qiladi)."
   },
   {
     "id": "kim-60-s6",
@@ -10401,8 +10401,8 @@ window.QUESTIONS_DB = [
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
     "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
-      "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
-      "A": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş",
+      "B": "AI bergan maʼlumotdan foydalanganda manbani oçiq körsatiş va mualliflikni hurmat qiliş",
+      "A": "Sunʼiy intellektdan foydalanilganini öquvçi va hamkasblardan butunlay yaşirin saqlaş",
       "C": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş",
       "D": "Barça dars işlanmalarini sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik"
     },
@@ -10418,10 +10418,10 @@ window.QUESTIONS_DB = [
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
     "question": "Sunʼiy intellekt modellarida uçraydigan «gallyutsinatsiya» (hallucination) tuşunçasi nimani anglatadi?",
     "options": {
-      "C": "Tizimning mutlaqo töqima, haqiqatga töğri kelmaydigan maʼlumotlarni işonçli ohangda yaratib berişi",
-      "A": "Matn şrifti va formatining buzilib körinişi",
-      "B": "Dasturning tez va xatosiz işlaş körsatkiçining ortişi",
-      "D": "Öquvçining kompyuter oldida çarçab qolişi"
+      "C": "Tizimning töqima, haqiqatga zid maʼlumotni işonçli ohangda yaratib berişi",
+      "A": "Ekranda matn şrifti va formatining buzilib, harflar aralaşib körinişi",
+      "B": "Dasturning javob beriş tezligi va xatosiz işlaş körsatkiçining keskin ortişi",
+      "D": "Öquvçining uzoq vaqt kompyuter oldida ötirib, çarçab qolişi va diqqati pasayişi"
     },
     "answer": "C",
     "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
@@ -10435,10 +10435,10 @@ window.QUESTIONS_DB = [
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
     "question": "Taʼlimda öquvçilar şaxsiy maʼlumotlari (privacy) xavfsizligini taʼminlaşda öqituvçining qaysi harakati qatʼiyan man etiladi?",
     "options": {
-      "D": "Öquvçilarning ismi, familiyasi, yaşaş manzili va şaxsiy maʼlumotlarini oçiq AI platformalariga kiritiş",
+      "D": "Öquvçilarning ismi, familiyasi va yaşaş manzilini oçiq AI platformalariga kiritiş",
       "A": "Öquvçilarga raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş",
-      "B": "Taʼlimiy maqsadlar uçun şaxssizlaştirilgan namunaviy savollar tuziş",
-      "C": "Umumiy mavzular böyiça maşqlar yaratiş uçun sörov kiritiş"
+      "B": "Taʼlimiy maqsadlar uçun ismlarsiz, şaxssizlaştirilgan namunaviy savollar tuziş",
+      "C": "Umumiy mavzular böyiça maşqlar yaratiş uçun AI ga şaxsiy maʼlumotsiz sörov kiritiş"
     },
     "answer": "D",
     "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
@@ -10452,10 +10452,10 @@ window.QUESTIONS_DB = [
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
     "question": "Kimyo darslarida öquvçilarning sunʼiy intellekt vositalarida tayyorlangan mustaqil işlarini baholaşda pedagog qaysi eng işonçli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
     "options": {
-      "A": "Olingan natijani oğzaki himoya qildiriş, dalillaş jarayoni va şaxsiy tanqidiy xulosalarni tekşiriş",
-      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholaş",
-      "C": "Onlayn plagiat tekşiruvçi dastur foiziga kör-körona işoniş",
-      "D": "Matn çiroyli şriftda rasmiylaştirilganiga qarab yuqori ball qöyiş"
+      "A": "Natijani oğzaki himoya qildiriş, dalillaş jarayoni va şaxsiy xulosalarini tekşiriş",
+      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar hamda formulalar soniga qarab baholaş",
+      "C": "Faqat onlayn plagiat tekşiruvçi dastur körsatgan foizga kör-körona işoniş",
+      "D": "Iş çiroyli şriftda va rangli jadvallar bilan rasmiylaştirilganiga qarab ball qöyiş"
     },
     "answer": "A",
     "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni o'quvchi qanchalik chuqur tushungani, dalillay olishi va himoya qila olishi orqali aniqlanadi.",
@@ -10469,10 +10469,10 @@ window.QUESTIONS_DB = [
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
     "question": "Taʼlimda sunʼiy intellektning «tarafkaşligi» (algorithmic bias) qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
     "options": {
-      "C": "Örgatilgan maʼlumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
+      "C": "Stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
       "A": "Sunʼiy intellekt şaxsiy maʼlumotlarni oşkor qilişi mumkin; buning uçun parolni almaştiriş kerak",
-      "B": "Bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmaslik lozim",
-      "D": "Sunʼiy intellekt xato qilmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart"
+      "B": "Xavf yöq; pedagog faqat bitta modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmasligi kerak",
+      "D": "Sunʼiy intellekt xato qilmaydi, şuning uçun pedagog uning barça xulosalariga töliq işonişi şart"
     },
     "answer": "C",
     "explanation": "Algoritmik tarafkashlik jamiyatdagi mavjud stereotiplarni takrorlashi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarishi shart.",
@@ -25505,15 +25505,15 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar)",
-    "question": "Plazmid membranasi va organoid membranalari örtasidagi vesikulyar transport (COPII, COPI, klatrin) qanday işlaydi?",
+    "question": "Plazma membranasi va organoid membranalari örtasidagi vesikulyar transport (COPII, COPI, klatrin) qanday işlaydi?",
     "options": {
-      "A": "Barça transportlar bir xil COPII oqsili orqali amalga oşadi",
-      "B": "Klatrin mitoxondriyada işlaydi",
-      "C": "COPII — EPT dan Goljiga anterograd transport; COPI — Golji içida retrograd va Golji→EPT; Klatrin — Golji→lizosoma va endositoz. Har bir qopqoq sistemi öz kargo taniş oqsillariga (SNARE, Rab GTPaza) ega",
-      "D": "COPI taşqi membranadan içkariga"
+      "A": "Barça vesikulalar faqat COPII bilan qoplanib, EPT dan töğri plazma membranasiga boradi",
+      "B": "Klatrin mitoxondriya içida, COPI esa yadro qobiği orqali transportni taʼminlaydi",
+      "C": "COPII: EPT → Golji; COPI: Golji → EPT (retrograd); klatrin: Golji → lizosoma va endositoz",
+      "D": "COPI endositozni, klatrin esa EPT dan Goljiga anterograd vesikulyar transportni taʼminlaydi"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). To'g'ri javob: COPII — EPT dan Goljiga anterograd transport; COPI — Golji ichida retrograd va Golji→EPT; Klatrin — Golji→lizosoma va endositoz. Har bir qopqoq sistemi o'z kargo tanish oqsillariga (SNARE, Rab GTPaza) ega",
+    "explanation": "COPII oqsili EPT dan Goljiga anterograd transportni, COPI Golji içida va Goljidan EPT ga retrograd transportni, klatrin esa Goljidan lizosomaga (endosoma orqali) taşiş va endositozni taʼminlaydi. Har bir qoplama öz yuk taniş oqsillari (SNARE, Rab GTPaza) bilan işlaydi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25538,7 +25538,7 @@ window.QUESTIONS_DB = [
     "id": "tm-bio-6-13",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar)",
+    "topic": "DTM va Milliy standart: Zoologiya (umurtqali hayvonlar)",
     "question": "Rasmdagi diagrammaga köra, quşlar turi baliqlar turidan neçtaga köp?",
     "options": {
       "A": "3",
@@ -25556,7 +25556,7 @@ window.QUESTIONS_DB = [
     "id": "tm-bio-6-14",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar)",
+    "topic": "DTM va Milliy standart: Odam anatomiyasi va fiziologiyasi",
     "question": "Inson rivojlanişi bosqiçlarida homiladan keyin «?» örniga qaysi bosqiç keladi?",
     "options": {
       "A": "Uruğlaniş",
@@ -25574,7 +25574,7 @@ window.QUESTIONS_DB = [
     "id": "tm-bio-6-15",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar)",
+    "topic": "DTM va Milliy standart: Odam anatomiyasi va fiziologiyasi",
     "question": "Jadvalda qon aylaniş tizimining asosiy aʼzosi örniga «?» qöyilgan. Bu qaysi aʼzo?",
     "options": {
       "A": "Jigar",
@@ -25849,7 +25849,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Kinematika (harakat, tezlik, tezlaniş)",
-    "question": "H balandlikdan tik yuqoriga 10 m/s tezlik bilan şarça otildi. Agar şarça 3 sekunddan söng yerga tuşgan bölsa, H neça metr? ( g=10 m/s²)",
+    "question": "H balandlikdan tik yuqoriga 10 m/s tezlik bilan şarça otildi. Agar şarça 3 soniyadan söng yerga tuşgan bölsa, H neça metr? (g = 10 m/s²)",
     "options": {
       "A": "12",
       "B": "13",
@@ -25866,7 +25866,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Kinematika (harakat, tezlik, tezlaniş)",
-    "question": "Aylana böylab tekis harakatlanayotgan jismning burçak tezligi π marta kamayib, aylana radiusi 10 marta ortsa, jismning markazga intilma tezlanişi qanday özgaradi? π2=10.",
+    "question": "Aylana böylab tekis harakatlanayotgan jismning burçak tezligi π marta kamayib, aylana radiusi 10 marta ortsa, jismning markazga intilma tezlanişi qanday özgaradi? (π² = 10)",
     "options": {
       "A": "özgarmaydi",
       "B": "2 marta kamayadi",
@@ -25883,7 +25883,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
-    "question": "Lift yuqoriga 1,5 m/s2 tezlaniş bilan tekis tezlanuvçan harakatlanmoqda. Undagi 60 kg massali odamning oğirligini toping .(N) g =10m/s2",
+    "question": "Lift yuqoriga 1,5 m/s² tezlaniş bilan tekis tezlanuvçan harakatlanmoqda. Undagi 60 kg massali odamning oğirligini toping (N). g = 10 m/s²",
     "options": {
       "A": "500",
       "B": "690",
@@ -25900,12 +25900,12 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
-    "question": "Inertsiya qonuni kim tomonidan taʼriflangan?",
+    "question": "Inersiya qonuni kim tomonidan taʼriflangan?",
     "options": {
       "A": "Galiley va Nyuton",
-      "B": "Arximed",
-      "C": "Paskal",
-      "D": "Tesla"
+      "B": "Arximed va Paskal",
+      "C": "Kepler va Kopernik",
+      "D": "Faradey va Tesla"
     },
     "answer": "A",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuchlar). To'g'ri javob: Galiley va Nyuton",
@@ -25951,7 +25951,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
-    "question": "Reaktiv dvigateldan har sekundda 12 kg gaz 3200 m/s tezlik bilan çiqmoqda. Dvigatelning tortiş kuçi (kN) qanday?",
+    "question": "Reaktiv dvigateldan har soniyada 12 kg gaz 3200 m/s tezlik bilan çiqmoqda. Dvigatelning tortiş kuçi (kN) qanday?",
     "options": {
       "A": "38,4",
       "B": "70,4",
@@ -25968,7 +25968,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
-    "question": "Ipga osilgan massasi 3 kg bölgan şarça ip osilgan nuqta balandligigaça (ip tarang, gorizontal holatda) kötarilib, tinç holatdan qöyib yuborildi. Şarça trayektoriyaning eng quyi L nuqtasidan ötayotganda ipning taranglik kuçini toping (N). (g = 10 m/s²)",
+    "question": "Ipga osilgan massasi 3 kg bölgan şarça ip osilgan nuqta balandligigaça (ip tarang, gorizontal holatda) kötarilib, tinç holatdan qöyib yuborildi. Şarça trayektoriyaning eng quyi nuqtasidan ötayotganda ipning taranglik kuçini toping (N). (g = 10 m/s²)",
     "options": {
       "A": "90",
       "B": "150",
@@ -25985,7 +25985,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Elektr zanjirlari (ketma-ket va parallel ulaniş)",
-    "question": "Ikkita ötkazgiçni tarmoqqa ketma-ket ulangandagi tok kuçi xuddi şu ötkazgiçlarni parallel ulangandagi tok kuçidan 6,25 marta kam böladi. Ötkazgiçlarni qarşiliklari neça marta farq qiladi?",
+    "question": "Ikkita ötkazgiçni tarmoqqa ketma-ket ulangandagi tok kuçi xuddi şu ötkazgiçlarni parallel ulangandagi tok kuçidan 6,25 marta kam böladi. Ötkazgiçlarning qarşiliklari neça marta farq qiladi?",
     "options": {
       "A": "2",
       "B": "5",
@@ -26331,9 +26331,9 @@ window.QUESTIONS_DB = [
     "question": "Quyidagi qatordagi moddalarda boğ uzunligi qanday özgaradi: a) SO₂, SeO₂, TeO₂; b) CBr₄, CCl₄, CF₄; c) C₂H₆, C₂H₄, C₂H₂",
     "options": {
       "A": "a-ortadi; b-kamayadi; c-kamayadi",
-      "B": "a-ortadi; b-kamayadi; c- ortadi",
-      "C": "a-ortadi; b- ortadi; c-kamayadi",
-      "D": "a-ortadi; b-ortadi; c- ortadi"
+      "B": "a-ortadi; b-kamayadi; c-ortadi",
+      "C": "a-ortadi; b-ortadi; c-kamayadi",
+      "D": "a-ortadi; b-ortadi; c-ortadi"
     },
     "answer": "A",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Kimyoviy bog'lanish va molekula tuzilishi. To'g'ri javob: a-ortadi; b-kamayadi; c-kamayadi",
@@ -29815,7 +29815,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
-    "question": "Sahroning o‘rtasida gidrogeologlar 150 m çuqurlikgaça yerni burg‘ilagandan so‘ng yer ustiga çuçuk va muzday suv fontan bo‘lib otilib oqa boşladi. Tadqiqotlar natijasida otilib çiqayotgan bu suvni tarkibida tuz va kimyoviy elementlar (Ca, Na, Cl) meʼyoridan ortiq emasligi va kundalik isteʼmolga yaroqliligi aniqlandi. Topilgan suv manbayi yer osti suvining qaysi turiga mansub ekanligini belgilang.",
+    "question": "Sahroning örtasida gidrogeologlar 150 m çuqurlikkaça yerni burğilagandan söng yer ustiga çuçuk va muzday suv fontan bölib otilib oqa boşladi. Tadqiqotlar natijasida otilib çiqayotgan bu suvning tarkibida tuz va kimyoviy elementlar (Ca, Na, Cl) meʼyoridan ortiq emasligi va kundalik isteʼmolga yaroqliligi aniqlandi. Topilgan suv manbayi yer osti suvining qaysi turiga mansub ekanligini belgilang.",
     "image": null,
     "options": {
       "A": "artezian suv",
@@ -29923,7 +29923,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
-    "question": "“Iqlimi kontinental, qişi davomli va sovuq, yozi nisbatan quruq va issiq böladi. Örtaça yillik yoğin miqdori 80–100 mm ga teng. Hududida zovur suvlarining oqiziş tufayli bir neça köllar vujudga kelgan. Yerosti suvlari yuza (1,0–2,5 m) joylaşgan bölib ularning suvi şör. Hududida eng keng tarqalgan tuproq − ötloq-voha tuproğidir. Bu tuproq alluvial yotqiziqlar ustida vujudga kelgan bölib, çirindi miqdori 2 foiz atrofida. Hududida töqay ösimliklari keng tarqalgan”. Matnda tasvirlangan tabiat şaroiti qaysi tabiiy geografik okrugga oid ekanligini aniqlang.",
+    "question": "“Iqlimi kontinental, qişi davomli va sovuq, yozi nisbatan quruq va issiq böladi. Örtaça yillik yoğin miqdori 80–100 mm ga teng. Hududida zovur suvlarining oqizilişi tufayli bir neça köllar vujudga kelgan. Yerosti suvlari yuza (1,0–2,5 m) joylaşgan bölib ularning suvi şör. Hududida eng keng tarqalgan tuproq − ötloq-voha tuproğidir. Bu tuproq alluvial yotqiziqlar ustida vujudga kelgan bölib, çirindi miqdori 2 foiz atrofida. Hududida töqay ösimliklari keng tarqalgan”. Matnda tasvirlangan tabiat şaroiti qaysi tabiiy geografik okrugga oid ekanligini aniqlang.",
     "image": null,
     "options": {
       "A": "Örta Zarafşon",
@@ -31218,7 +31218,7 @@ window.QUESTIONS_DB = [
     "id": "auth-kim-5-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Davriy sistema",
+    "topic": "Davriy jadval",
     "question": "Jadvalda kaliy elementining kimyoviy belgisi örniga «?» qöyilgan. Töğri belgini tanlang.",
     "image": "assets/questions/s6_kim_belgi.svg",
     "options": {
@@ -35940,16 +35940,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Quyidagilardan qaysi biri korxonaning tashkiliy-huquqiy şakli hisoblanadi?",
+    "question": "Quyidagilardan qaysi biri korxonaning taşkiliy-huquqiy şakli hisoblanadi?",
     "image": null,
     "options": {
-      "A": "Kooperativ",
-      "B": "Inflyatsiya",
+      "A": "Tabiiy monopoliya",
+      "B": "Inflyatsiya darajasi",
       "C": "Aksiyadorlik jamiyati",
-      "D": "Narx"
+      "D": "Bozor muvozanat narxi"
     },
     "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — Xususiy mulk",
+    "explanation": "Asosiy bilim: töğri javob — Aksiyadorlik jamiyati. Monopoliya bozor tuzilmasi, inflyatsiya va muvozanat narxi iqtisodiy körsatkiç, taşkiliy-huquqiy şakl emas.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -35976,7 +35976,7 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Bank mijozning qöygan mablağı uçun tölaydigan haq nima deyiladi?",
+    "question": "Bank mijozning qöygan mablaği uçun tölaydigan haq nima deyiladi?",
     "image": null,
     "options": {
       "A": "Soliq",
@@ -36053,11 +36053,11 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Barça hisob-kitob bank orqali böladi",
       "B": "Mahsulot butunlay eksport qilinadi",
-      "C": "Mahsulot sotiş uçun emas, öz ehtiyoji uçun işlab çiqariladi",
+      "C": "Mahsulot öz ehtiyoji uçun işlab çiqariladi",
       "D": "Mahsulot bozor uçun işlab çiqariladi"
     },
     "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — Mahsulot sotish uchun emas, o'z ehtiyoji uchun ishlab chiqariladi",
+    "explanation": "Asosiy bilim: töğri javob — Mahsulot öz ehtiyoji uçun işlab çiqariladi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36198,7 +36198,7 @@ window.QUESTIONS_DB = [
       "A": "Bank plastik kartasi",
       "B": "Soliq tölovi kvitansiyasi",
       "C": "Çiqaruvçining qarz majburiyatini tasdiqlovçi qimmatli qoğoz",
-      "D": "Korxona sotib olinganini bildiruvçi hujjat"
+      "D": "Korxona uluşiga egalik huquqini beruvçi qimmatli qoğoz"
     },
     "answer": "C",
     "explanation": "Asosiy bilim: to'g'ri javob — Chiqaruvchining qarz majburiyatini tasdiqlovchi qimmatli qog'oz",
@@ -36213,13 +36213,13 @@ window.QUESTIONS_DB = [
     "question": "Iqtisodiy ösiş nima?",
     "image": null,
     "options": {
-      "A": "YaIM hajmining uzoq muddat davomida ortib borişi",
+      "A": "Real YaIM hajmining uzoq muddat davomida ortib borişi",
       "B": "Isteʼmol bozorida narxlarning umumiy va barqaror oşib borişi",
       "C": "Mamlakatda mehnatga layoqatli aholi sonining keskin kamayişi",
       "D": "Işsizlikning ortişi"
     },
     "answer": "A",
-    "explanation": "Asosiy bilim: to'g'ri javob — YaIM hajmining uzoq muddat davomida ortib borishi",
+    "explanation": "Asosiy bilim: töğri javob — Real YaIM hajmining uzoq muddat davomida ortib borişi (nominal YaIM faqat narx oşişi hisobiga ham ösişi mumkin)",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36966,7 +36966,7 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Oylik doimiy xarajat 2 mln söm, özgaruvçi xarajat 3 mln söm bölsa, jami xarajat qança?",
+    "question": "Oylik doimiy xarajat 2 mln söm, özgaruvçan xarajat 3 mln söm bölsa, jami xarajat qança?",
     "image": null,
     "options": {
       "A": "1 mln söm",
@@ -37026,7 +37026,7 @@ window.QUESTIONS_DB = [
       "A": "Moliyaviy audit ötkaziş",
       "B": "Tovarlar inventarizatsiyasi",
       "C": "Sörovnoma (anketa)",
-      "D": "Soliq tekşiruvini kütiş"
+      "D": "Soliq tekşiruvini kutiş"
     },
     "answer": "C",
     "explanation": "Asosiy bilim: to'g'ri javob — So'rovnoma (anketa)",
@@ -37095,9 +37095,9 @@ window.QUESTIONS_DB = [
     "question": "Tadbirkor biznesni yuritişda qanday hujjatlarni yuritadi?",
     "image": null,
     "options": {
-      "A": "Faqat reklama buyurtmalari",
-      "B": "Oğzaki kelişuvlar yozuvi",
-      "C": "Reklama matnlari va postlari",
+      "A": "Faqat reklama buyurtmalari daftari",
+      "B": "Faqat oğzaki kelişuvlar va vaʼdalar",
+      "C": "Faqat mahsulot narxlari röyxati",
       "D": "Şartnomalar va moliyaviy hisobotlar"
     },
     "answer": "D",
