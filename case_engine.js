@@ -1,4 +1,4 @@
-/* Case-asosidagi baholash (5-mashg'ulot: amaliy fanlar, Ona tili va Boshlang'ich ta'lim). Ma'lumot: cases_amaliy_s5.js, cases_ona_s5.js, cases_bosh_s5.js (window.CASE_BANK) */
+/* Case-asosidagi baholash (5-mashg'ulot: amaliy fanlar, Ona tili, Boshlang'ich ta'lim va Rus tili). Ma'lumot: cases_amaliy_s5.js, cases_ona_s5.js, cases_bosh_s5.js, cases_rus_s5.js (window.CASE_BANK) */
 (function () {
   'use strict';
   var SESSION = 5;
@@ -11,6 +11,7 @@
     if (k.indexOf('tasviriy') >= 0 || k.indexOf('chizmachil') >= 0) return "Tasviriy san'at";
     if (k.indexOf('musiqa') >= 0) return 'Musiqa';
     if (k.indexOf('boshlang') >= 0) return "Boshlang'ich ta'lim";
+    if (k.indexOf('rus tili') >= 0 || (k.indexOf('rus') >= 0 && k.indexOf('adabiyot') >= 0)) return 'Rus tili';
     if (k.indexOf('ona tili') >= 0 || (k.indexOf('adabiyot') >= 0 && k.indexOf('rus') < 0 && k.indexOf('ingliz') < 0 && k.indexOf('nemis') < 0 && k.indexOf('fransuz') < 0)) return 'Ona tili';
     return null;
   }
@@ -36,7 +37,7 @@
     });
   }
   // Aralash format: bazadagi fan savollari (milliy sertifikat uslubi) + pedagogik mahorat topshiriqlari
-  var HYBRID = { 'Ona tili': 15, "Boshlang'ich ta'lim": 15 };
+  var HYBRID = { 'Ona tili': 15, "Boshlang'ich ta'lim": 15, 'Rus tili': 15 };
   // Aralash formatdagi fan savollari havzasi: null = shu fan va maşğulotning barça savollari (Ona tili 5-maşğulot: 53 ta, har öqituvçiga 15 tasi tasodifiy)
   var HYBRID_POOL = {};
   function hybridPool(subject) { var c = canonSubject(subject); return (c && HYBRID_POOL[c]) || null; }
@@ -120,7 +121,7 @@
     return any || [];
   }
 
-  var NEG = { emas: 1, yoq: 1, yoqdir: 1, qilmayman: 1, bermayman: 1, olmayman: 1, kerakmas: 1, shartemas: 1, otkazmayman: 1, qoymayman: 1 };
+  var NEG = { emas: 1, yoq: 1, yoqdir: 1, qilmayman: 1, bermayman: 1, olmayman: 1, kerakmas: 1, shartemas: 1, otkazmayman: 1, qoymayman: 1, net: 1, ne: 1, nelzya: 1, bez: 1 };
   // javobni 1)-4) bandlarga bo'lish (mezon i -> i-band)
   function splitParts(text) {
     var re = /(?:^|[\s;:.,!?])([1-4])\s*[\)\.:]/g, m, marks = [];
@@ -134,7 +135,7 @@
     return parts;
   }
   // Yozma topshiriq 1)–4) bandlar bilan yozilishi kerakmi (differensiatsiya topshirig'ida bandlar yo'q)
-  function needsParts(q) { return !!q && q.ctype !== 'mcq' && String(q.blockKey || '').replace(/^(ona|bsh)_/, '') !== 'farq'; }
+  function needsParts(q) { return !!q && q.ctype !== 'mcq' && String(q.blockKey || '').replace(/^(ona|bsh|rus)_/, '') !== 'farq'; }
   // Har bir band holati: 'ok' (raqami bor va ichida matn yozilgan), 'empty' (raqami bor, matni yo'q), 'none' (raqami yo'q)
   function bandState(text) {
     text = String(text || '');
@@ -163,7 +164,7 @@
   }
   function countWords(text, taskText) { return dropCopied(words(stripMarks(text)), taskTri(taskText)).length; }
   function copiedWords(text, taskText) { var W = words(stripMarks(text)); return W.length - dropCopied(W, taskTri(taskText)).length; }
-  var GENERIC = /^(oquvch|dars|mashgul|topshiriq|mezon|baho|baholash|natija|maqsad|sinf|kerak|boshqa|qanday|yozing|hamma)/;
+  var GENERIC = /^(oquvch|dars|mashgul|topshiriq|mezon|baho|baholash|natija|maqsad|sinf|kerak|boshqa|qanday|yozing|hamma|uchenik|urok|zadani|kriter|otsenk|rezultat|tsel|klass|nuzhno|drug|kak|napish)/;
   // aniq element: son yoki case matnidagi aniq so'z (mavzu, asbob, o'quvchi holati)
   function hasConcrete(partWords, caseWords) {
     for (var i = 0; i < partWords.length; i++) {
@@ -231,14 +232,14 @@
     var copyShare = W0 ? (W0 - W.length) / W0 : 0;
     // Ona tili va Boshlang'ich ta'lim: vaziyat matnini ko'chirib qo'yish (3 so'zli ketma-ketliklarning yarmidan ko'pi) — 0 ball
     var caseShare = 0;
-    if (/^(ona|bsh)_/.test(String(blockKey)) && caseText && W.length) {
+    if (/^(ona|bsh|rus)_/.test(String(blockKey)) && caseText && W.length) {
       var CT = words(caseText), ctri = {}, cm = {};
       for (var ci = 0; ci + 3 <= CT.length; ci++) ctri[CT[ci] + ' ' + CT[ci + 1] + ' ' + CT[ci + 2]] = 1;
       for (var cj = 0; cj + 3 <= W.length; cj++) if (ctri[W[cj] + ' ' + W[cj + 1] + ' ' + W[cj + 2]]) { cm[cj] = 1; cm[cj + 1] = 1; cm[cj + 2] = 1; }
       caseShare = Object.keys(cm).length / W.length;
     }
     var parts = splitParts(text);
-    var numbered = String(blockKey).replace(/^(ona|bsh)_/, '') !== 'farq';       // differensiatsiya topshirig'ida raqamli bandlar yo'q
+    var numbered = String(blockKey).replace(/^(ona|bsh|rus)_/, '') !== 'farq';       // differensiatsiya topshirig'ida raqamli bandlar yo'q
     var cw = {};
     words(caseText || '').forEach(function (w) { if (w.length >= 6) cw[w.slice(0, 6)] = 1; });
     var vals = [], allUsed = {};

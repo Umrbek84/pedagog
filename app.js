@@ -3741,7 +3741,7 @@ function renderTeachersMonitoringTable(rows) {
 // ==========================================================
 let monQMap = null;
 function monQuestionById(id) {
-  if (/^(tex|san|mus|ona|bsh)-\d-\d-\d$/.test(id || '') && window.CaseEngine) return CaseEngine.byId(id);
+  if (/^(tex|san|mus|ona|bsh|rus)-\d-\d-\d$/.test(id || '') && window.CaseEngine) return CaseEngine.byId(id);
   if (!monQMap) {
     monQMap = new Map();
     (window.QUESTIONS_DB || []).forEach(q => { if (q && q.id) monQMap.set(q.id, q); });
