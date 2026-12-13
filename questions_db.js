@@ -7507,16 +7507,16 @@ window.QUESTIONS_DB = [
     "id": "huq-41-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "8-sinf Davlat va huquq asoslari. Shaxsiy huquq va erkinliklar",
-    "question": "Har bir inson xohlagan dinga e'tiqod qilish yoki hech qaysi dinga e'tiqod qilmaslik huquqiga egaligi qanday erkinlik deb ataladi?",
+    "topic": "8-sinf Davlat va huquq asoslari. Şaxsiy huquq va erkinliklar",
+    "question": "Har bir inson xohlagan dinga eʼtiqod qiliş yoki heç qaysi dinga eʼtiqod qilmaslik huquqiga egaligi qanday erkinlik deb ataladi?",
     "options": {
       "A": "Vijdon erkinligi",
       "B": "Fikr erkinligi",
-      "C": "So'z erkinligi",
+      "C": "Söz erkinligi",
       "D": "Axborot erkinligi"
     },
     "answer": "A",
-    "explanation": "8-sinf Huquq: Konstitutsiyaning 35-moddasiga ko'ra hamma uchun vijdon erkinligi kafolatlanadi.",
+    "explanation": "8-sinf Huquq: Konstitutsiyaning 35-moddasiga köra hamma uçun vijdon erkinligi kafolatlanadi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -7525,15 +7525,15 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "8-11",
     "topic": "8-sinf Davlat va huquq asoslari. Mehnat huquqi asoslari",
-    "question": "Xodim bilan ish beruvchi o'rtasida mehnat munosabatlarini belgilovchi asosiy hujjat qaysi?",
+    "question": "Xodim bilan iş beruvçi örtasida mehnat munosabatlarini belgilovçi asosiy hujjat qaysi?",
     "options": {
-      "B": "Mehnat shartnomasi",
-      "A": "Mehnat daftarchasi",
+      "B": "Mehnat şartnomasi",
+      "A": "Mehnat daftarçasi",
       "C": "Buyruq",
       "D": "Diplom"
     },
     "answer": "B",
-    "explanation": "8-sinf Huquq: Mehnat shartnomasi xodim va ish beruvchi o'rtasidagi kelishuvdir.",
+    "explanation": "8-sinf Huquq: Mehnat şartnomasi xodim va iş beruvçi örtasidagi kelişuvdir.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -7541,8 +7541,8 @@ window.QUESTIONS_DB = [
     "id": "huq-43-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "8-sinf Davlat va huquq asoslari. Huquqni muhofaza qiluvchi organlar",
-    "question": "Hujjatlarning haqiqiyligini, bitimlarni va ishonchnomalarni qonuniy tasdiqlovchi organ nima deb ataladi?",
+    "topic": "8-sinf Davlat va huquq asoslari. Huquqni muhofaza qiluvçi organlar",
+    "question": "Hujjatlarning haqiqiyligini, bitimlarni va işonçnomalarni qonuniy tasdiqlovçi organ nima deb ataladi?",
     "options": {
       "C": "Notariat",
       "A": "Hokimlik",
@@ -7550,7 +7550,7 @@ window.QUESTIONS_DB = [
       "D": "Sud"
     },
     "answer": "C",
-    "explanation": "8-sinf Huquq: Notariuslar bitimlar, vasiyatnomalar va ishonchnomalarni tasdiqlash vazifasini bajaradilar.",
+    "explanation": "8-sinf Huquq: Notariuslar bitimlar, vasiyatnomalar va işonçnomalarni tasdiqlaş vazifasini bajaradilar.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -7575,16 +7575,16 @@ window.QUESTIONS_DB = [
     "id": "huq-45-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "8-sinf Davlat va huquq asoslari. Xalq hokimiyatchiligi",
-    "question": "Eng muhim davlat va jamiyat masalalari bo'yicha o'tkaziladigan umumxalq ovoz berishi nima deb ataladi?",
+    "topic": "8-sinf Davlat va huquq asoslari. Xalq hokimiyatçiligi",
+    "question": "Eng muhim davlat va jamiyat masalalari böyiça ötkaziladigan umumxalq ovoz berişi nima deb ataladi?",
     "options": {
       "B": "Referendum",
       "A": "Plenum",
-      "C": "Sotsiologik so'rov",
+      "C": "Sotsiologik sörov",
       "D": "Majlis"
     },
     "answer": "B",
-    "explanation": "8-sinf Huquq: Referendum bevosita xalq hokimiyatchiligining oliy ifodasidir.",
+    "explanation": "8-sinf Huquq: Referendum bevosita xalq hokimiyatçiligining oliy ifodasidir.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -7593,15 +7593,15 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "8-11",
     "topic": "9-sinf Davlat va huquq asoslari. Ekologik huquq",
-    "question": "Yangi Konstitutsiyada har bir insonning qanday atrof-muhitga ega bo'lish huquqi belgilab qo'yildi?",
+    "question": "Yangi Konstitutsiyada har bir insonning qanday atrof-muhitga ega böliş huquqi belgilab qöyildi?",
     "options": {
-      "C": "Qulay atrof-muhitga, uning holati to'g'risidagi ishonchli axborotga ega bo'lish huquqi",
-      "A": "Qo'riqxonalardan bepul foydalanish huquqi",
-      "B": "Faqat shahar hududida yashash huquqi",
-      "D": "Tabiat resurslarini cheklovsiz ishlatish huquqi"
+      "C": "Qulay atrof-muhitga, uning holati töğrisidagi işonçli axborotga ega böliş huquqi",
+      "A": "Qöriqxonalardan bepul foydalaniş huquqi",
+      "B": "Faqat şahar hududida yaşaş huquqi",
+      "D": "Tabiat resurslarini çeklovsiz işlatiş huquqi"
     },
     "answer": "C",
-    "explanation": "9-sinf Huquq: Yangi Konstitutsiya 49-moddasi har kimga qulay atrof-muhitda yashash huquqini kafolatlaydi.",
+    "explanation": "9-sinf Huquq: Yangi Konstitutsiya 49-moddasi har kimga qulay atrof-muhitda yaşaş huquqini kafolatlaydi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -7644,15 +7644,15 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "8-11",
     "topic": "10-sinf Davlat va huquq asoslari. Fuqarolik jamiyati institutlari",
-    "question": "O'zbekistonda fuqarolarning o'zini o'zi boshqarish organi qaysi?",
+    "question": "Özbekistonda fuqarolarning özini özi boşqariş organi qaysi?",
     "options": {
-      "C": "Fuqarolar yig'ini (Mahalla)",
-      "A": "Xalq ta'limi bo'limi",
-      "B": "Ichki ishlar bo'linmasi",
+      "C": "Fuqarolar yiğini (Mahalla)",
+      "A": "Xalq taʼlimi bölimi",
+      "B": "Içki işlar bölinmasi",
       "D": "Tuman hokimiyati"
     },
     "answer": "C",
-    "explanation": "10-sinf Huquq: Konstitutsiyaning 127-moddasiga ko'ra fuqarolarning o'zini o'zi boshqarish organlari shaharcha, qishloq, ovul va mahalla fuqarolar yig'inlaridir.",
+    "explanation": "10-sinf Huquq: Konstitutsiyaning 127-moddasiga köra fuqarolarning özini özi boşqariş organlari şaharça, qişloq, ovul va mahalla fuqarolar yiğinlaridir.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -7660,16 +7660,16 @@ window.QUESTIONS_DB = [
     "id": "huq-50-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "10-sinf Davlat va huquq asoslari. Ota-onalar va farzandlar burchi",
-    "question": "Konstitutsiyaga binoan, voyaga yetgan, mehnatga layoqatli farzandlarning ota-onalari oldidagi burchi nima?",
+    "topic": "10-sinf Davlat va huquq asoslari. Ota-onalar va farzandlar burçi",
+    "question": "Konstitutsiyaga binoan, voyaga yetgan, mehnatga layoqatli farzandlarning ota-onalari oldidagi burçi nima?",
     "options": {
-      "D": "O'z ota-onalari haqida g'amxo'rlik qilishga majburdirlar",
-      "A": "Faqat moddiy vasiyat olish huquqiga ega",
-      "B": "Hech qanday huquqiy burchga ega emas",
-      "C": "Faqat birga yashashga majburdirlar"
+      "D": "Öz ota-onalari haqida ğamxörlik qilişga majburdirlar",
+      "A": "Faqat moddiy vasiyat oliş huquqiga ega",
+      "B": "Heç qanday huquqiy burçga ega emas",
+      "C": "Faqat birga yaşaşga majburdirlar"
     },
     "answer": "D",
-    "explanation": "10-sinf Huquq: Konstitutsiyaning 80-moddasiga binoan voyaga yetgan mehnatga layoqatli farzandlar o'z ota-onalari haqida g'amxo'rlik qilishga majburdirlar.",
+    "explanation": "10-sinf Huquq: Konstitutsiyaning 80-moddasiga binoan voyaga yetgan mehnatga layoqatli farzandlar öz ota-onalari haqida ğamxörlik qilişga majburdirlar.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -7677,16 +7677,16 @@ window.QUESTIONS_DB = [
     "id": "huq-51-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "10-sinf Davlat va huquq asoslari. Mehnat shartnomasini bekor qilish",
-    "question": "Xodim o'z xohishiga ko'ra mehnat shartnomasini bekor qilmoqchi bo'lsa, bu haqda ish beruvchini qancha vaqt oldin yozma ravishda ogohlantirishi kerak?",
+    "topic": "10-sinf Davlat va huquq asoslari. Mehnat şartnomasini bekor qiliş",
+    "question": "Xodim öz xohişiga köra mehnat şartnomasini bekor qilmoqçi bölsa, bu haqda iş beruvçini qança vaqt oldin yozma ravişda ogohlantirişi kerak?",
     "options": {
       "A": "Kamida 14 kalendar kuni oldin",
       "B": "1 oy oldin",
-      "C": "Shu kunning o'zida",
+      "C": "Şu kunning özida",
       "D": "3 kun oldin"
     },
     "answer": "A",
-    "explanation": "10-sinf Huquq: Mehnat kodeksi 160-moddasiga binoan xodim ish beruvchini 14 kun oldin yozma ogohlantirishga haqli.",
+    "explanation": "10-sinf Huquq: Mehnat kodeksi 160-moddasiga binoan xodim iş beruvçini 14 kun oldin yozma ogohlantirişga haqli.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -7694,16 +7694,16 @@ window.QUESTIONS_DB = [
     "id": "huq-52-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "10-sinf Davlat va huquq asoslari. Ma'muriy jazo turlari",
-    "question": "Quyidagilardan qaysi biri ma'muriy jazo chorasi hisoblanmaydi?",
+    "topic": "10-sinf Davlat va huquq asoslari. Maʼmuriy jazo turlari",
+    "question": "Quyidagilardan qaysi biri maʼmuriy jazo çorasi hisoblanmaydi?",
     "options": {
-      "B": "Ozodlikdan mahrum qilish (qamoq jazosi)",
-      "A": "Ma'muriy qamoq (15 sutkagacha)",
+      "B": "Ozodlikdan mahrum qiliş (qamoq jazosi)",
+      "A": "Maʼmuriy qamoq (15 sutkagaça)",
       "C": "Jarima",
-      "D": "Muayyan huquqdan mahrum qilish"
+      "D": "Muayyan huquqdan mahrum qiliş"
     },
     "answer": "B",
-    "explanation": "10-sinf Huquq: Ozodlikdan mahrum qilish faqat jinoyat ishlari bo'yicha Jinoyat kodeksida ko'zda tutilgan jinoiy jazo turidir.",
+    "explanation": "10-sinf Huquq: Ozodlikdan mahrum qiliş faqat jinoyat işlari böyiça Jinoyat kodeksida közda tutilgan jinoiy jazo turidir.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -7712,15 +7712,15 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "8-11",
     "topic": "11-sinf Huquq asoslari. Huquqbuzarlik va javobgarlik turlari",
-    "question": "Qonunchilik bilan taqiqlangan, jamiyat uchun ijtimoiy xavfli bo'lgan aybli qilmish nima deb ataladi?",
+    "question": "Qonunçilik bilan taqiqlangan, jamiyat uçun ijtimoiy xavfli bölgan aybli qilmiş nima deb ataladi?",
     "options": {
       "D": "Jinoyat",
-      "A": "Intizomiy nojo'ya harakat",
+      "A": "Intizomiy nojöya harakat",
       "B": "Fuqarolik nizosi",
       "C": "Tartibbuzarlik"
     },
     "answer": "D",
-    "explanation": "11-sinf Huquq: JK 14-moddasiga muvofiq Jinoyat kodeksi bilan taqiqlangan ijtimoiy xavfli qilmish jinoyatdir.",
+    "explanation": "11-sinf Huquq: JK 14-moddasiga muvofiq Jinoyat kodeksi bilan taqiqlangan ijtimoiy xavfli qilmiş jinoyatdir.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -7728,16 +7728,16 @@ window.QUESTIONS_DB = [
     "id": "huq-54-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "11-sinf Huquq asoslari. Qilmishning jinoiyligini istisno qiluvchi holatlar",
-    "question": "Shaxs o'zini yoki o'zganing hayotini tajovuzdan himoya qilish maqsadida tajovuzchiga zarar yetkazsa, bu qanday holat hisoblanadi?",
+    "topic": "11-sinf Huquq asoslari. Qilmişning jinoiyligini istisno qiluvçi holatlar",
+    "question": "Şaxs özini yoki özganing hayotini tajovuzdan himoya qiliş maqsadida tajovuzçiga zarar yetkazsa, bu qanday holat hisoblanadi?",
     "options": {
       "A": "Zaruriy mudofaa",
       "B": "Bezorilik",
-      "C": "Qasddan jinoyat sodir etish",
-      "D": "O'zboshimchalik"
+      "C": "Qasddan jinoyat sodir etiş",
+      "D": "Özboşimçalik"
     },
     "answer": "A",
-    "explanation": "11-sinf Huquq: JK 37-moddasi: Zaruriy mudofaa chegarasidan chiqmagan holda yetkazilgan zarar jinoyat hisoblanmaydi.",
+    "explanation": "11-sinf Huquq: JK 37-moddasi: Zaruriy mudofaa çegarasidan çiqmagan holda yetkazilgan zarar jinoyat hisoblanmaydi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -7746,15 +7746,15 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "8-11",
     "topic": "11-sinf Huquq asoslari. Bolalar huquqlari konvensiyasi",
-    "question": "BMTning 'Bola huquqlari to'g'risida'gi Konvensiyasiga muvofiq, necha yoshga to'lmagan har qanday inson bola hisoblanadi?",
+    "question": "BMTning «Bola huquqlari töğrisida»gi Konvensiyasiga muvofiq, neça yoşga tölmagan har qanday inson bola hisoblanadi?",
     "options": {
-      "B": "18 yoshga to'lmagan shaxs",
-      "A": "16 yoshga to'lmagan shaxs",
-      "C": "14 yoshga to'lmagan shaxs",
-      "D": "21 yoshga to'lmagan shaxs"
+      "B": "18 yoşga tölmagan şaxs",
+      "A": "16 yoşga tölmagan şaxs",
+      "C": "14 yoşga tölmagan şaxs",
+      "D": "21 yoşga tölmagan şaxs"
     },
     "answer": "B",
-    "explanation": "11-sinf Huquq: Bola huquqlari to'g'risidagi Konvensiyaning 1-moddasiga ko'ra 18 yoshga to'lmagan har bir inson bola hisoblanadi.",
+    "explanation": "11-sinf Huquq: Bola huquqlari töğrisidagi Konvensiyaning 1-moddasiga köra 18 yoşga tölmagan har bir inson bola hisoblanadi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -7762,8 +7762,8 @@ window.QUESTIONS_DB = [
     "id": "huq-56-s6",
     "subject": "Huquq",
     "grade_span": "8-11",
-    "topic": "11-sinf Huquq asoslari. Da'vo muddati",
-    "question": "Fuqarolik qonunchiligida shaxs o'zining buzilgan huquqini himoya qilish uchun sudga murojaat qilishi mumkin bo'lgan umumiy da'vo muddati qancha?",
+    "topic": "11-sinf Huquq asoslari. Daʼvo muddati",
+    "question": "Fuqarolik qonunçiligida şaxs özining buzilgan huquqini himoya qiliş uçun sudga murojaat qilişi mumkin bölgan umumiy daʼvo muddati qança?",
     "options": {
       "C": "3 yil",
       "A": "5 yil",
@@ -7771,7 +7771,7 @@ window.QUESTIONS_DB = [
       "D": "1 yil"
     },
     "answer": "C",
-    "explanation": "11-sinf Huquq: Fuqarolik kodeksining 150-moddasiga muvofiq umumiy da'vo muddati uch yil qilib belgilangan.",
+    "explanation": "11-sinf Huquq: Fuqarolik kodeksining 150-moddasiga muvofiq umumiy daʼvo muddati uç yil qilib belgilangan.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -7780,7 +7780,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "8-11",
     "topic": "11-sinf Huquq asoslari. Davlat xizmati va qonuniylik",
-    "question": "Shaxsning o'z xizmat yoki mansab mavqeidan shaxsiy manfaatlari yo'lida qonunga xilof ravishda foydalanishi nima deyiladi?",
+    "question": "Şaxsning öz xizmat yoki mansab mavqeidan şaxsiy manfaatlari yölida qonunga xilof ravişda foydalanişi nima deyiladi?",
     "options": {
       "A": "Korrupsiya",
       "B": "Layoqatsizlik",
@@ -7788,7 +7788,7 @@ window.QUESTIONS_DB = [
       "D": "Byurokratiya"
     },
     "answer": "A",
-    "explanation": "11-sinf Huquq: 'Korrupsiyaga qarshi kurashish to'g'risida'gi Qonunda korrupsiyaning huquqiy ta'rifi mustahkamlangan.",
+    "explanation": "11-sinf Huquq: «Korrupsiyaga qarşi kuraşiş töğrisida»gi Qonunda korrupsiyaning huquqiy taʼrifi mustahkamlangan.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -7797,15 +7797,15 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "8-11",
     "topic": "11-sinf Huquq asoslari. Jinoyat subyektiv tomoni",
-    "question": "Jinoyat huquqida aybning qanday ikki asosiy shakli mavjud?",
+    "question": "Jinoyat huquqida aybning qanday ikki asosiy şakli mavjud?",
     "options": {
       "B": "Qasd va ehtiyotsizlik",
-      "A": "To'g'ri va egri",
-      "C": "Og'ir va yengil",
-      "D": "Ochiq va yashirin"
+      "A": "Töğri va egri",
+      "C": "Oğir va yengil",
+      "D": "Oçiq va yaşirin"
     },
     "answer": "B",
-    "explanation": "11-sinf Huquq: Jinoyat kodeksining 20-moddasiga muvofiq ayb qasd yoki ehtiyotsizlik shaklida ifodalanadi.",
+    "explanation": "11-sinf Huquq: Jinoyat kodeksining 20-moddasiga muvofiq ayb qasd yoki ehtiyotsizlik şaklida ifodalanadi.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -7814,15 +7814,15 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "8-11",
     "topic": "11-sinf Huquq asoslari. Fuqarolik holati va mulk",
-    "question": "Vasiyatnoma mavjud bo'lmaganda qonun bo'yicha merosxo'rlikning birinchi navbatdagi merosxo'rlari kimlar hisoblanadi?",
+    "question": "Vasiyatnoma mavjud bölmaganda qonun böyiça merosxörlikning birinçi navbatdagi merosxörlari kimlar hisoblanadi?",
     "options": {
-      "C": "Meros qoldiruvchining bolalari, eri (xotini) va ota-onasi",
+      "C": "Meros qoldiruvçining bolalari, eri (xotini) va ota-onasi",
       "A": "Bobo va buvilar",
-      "B": "Tog'alar va amakilar",
+      "B": "Toğalar va amakilar",
       "D": "Aka-ukalar va opa-singillar"
     },
     "answer": "C",
-    "explanation": "11-sinf Huquq: Fuqarolik kodeksining 1135-moddasiga binoan bolalari, turmush o'rtog'i va ota-onasi teng ulushlarda 1-navbatdagi merosxo'rlardir.",
+    "explanation": "11-sinf Huquq: Fuqarolik kodeksining 1135-moddasiga binoan bolalari, turmuş örtoği va ota-onasi teng uluşlarda 1-navbatdagi merosxörlardir.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -7848,16 +7848,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'lim jarayonida generativ sun'iy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanishda 'akademik halollik' tamoyili nimani talab qiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
-      "B": "AI yaratgan ma'lumot yoki g'oyadan foydalanilganda manbani ochiq ko'rsatish va mualliflik huquqini hurmat qilish",
-      "A": "Barcha dars ishlanmalarini faqat sun'iy intellektga yozdirib, o'qituvchi tahlilidan o'tkazmaslik",
-      "C": "Sun'iy intellektdan foydalanishni sinfda butunlay yashirin saqlash",
-      "D": "AI yozgan insho yoki referatni o'zining mualliflik ishi sifatida to'g'ridan-to'g'ri topshirish"
+      "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
+      "A": "Barça dars işlanmalarini faqat sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik",
+      "C": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş",
+      "D": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş"
     },
     "answer": "B",
-    "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
+    "explanation": "3-ILOVA: Akademik halollik sunʼiy intellekt vositalaridan olingan kontent manbasini şaffof körsatişni va plagiatga yöl qöymaslikni talab etadi.",
     "difficulty": "medium"
   },
   {
@@ -7865,16 +7865,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Sun'iy intellekt modellarida uchraydigan 'gallyutsinatsiya' (hallucination) tushunchasi nimani anglatadi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Sunʼiy intellekt modellarida uçraydigan «gallyutsinatsiya» (hallucination) tuşunçasi nimani anglatadi?",
     "options": {
-      "C": "Tizimning mutlaqo to'qima, haqiqatga to'g'ri kelmaydigan ma'lumotlarni ishonchli ohangda yaratib berishi",
-      "A": "O'quvchining kompyuter oldida charchab qolishi",
-      "B": "Matn shrifti va formatining buzilib ko'rinishi",
-      "D": "Dasturning tez va xatosiz ishlash ko'rsatkichining ortishi"
+      "C": "Tizimning mutlaqo töqima, haqiqatga töğri kelmaydigan maʼlumotlarni işonçli ohangda yaratib berişi",
+      "A": "Öquvçining kompyuter oldida çarçab qolişi",
+      "B": "Matn şrifti va formatining buzilib körinişi",
+      "D": "Dasturning tez va xatosiz işlaş körsatkiçining ortişi"
     },
     "answer": "C",
-    "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
+    "explanation": "AI gallyutsinatsiyasi — sunʼiy intellekt modelining mavjud bölmagan soxta fakt yoki manbalarni haqiqat deb taqdim etiş xususiyatidir.",
     "difficulty": "medium"
   },
   {
@@ -7882,16 +7882,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda o'quvchilar shaxsiy ma'lumotlari (privacy) xavfsizligini ta'minlashda o'qituvchining qaysi harakati qat'iyan man etiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlimda öquvçilar şaxsiy maʼlumotlari (privacy) xavfsizligini taʼminlaşda öqituvçining qaysi harakati qatʼiyan man etiladi?",
     "options": {
-      "D": "O'quvchilarning ismi, familiyasi, yashash manzili va shaxsiy ma'lumotlarini ochiq AI platformalariga kiritish",
-      "A": "Ta'limiy maqsadlar uchun shaxssizlashtirilgan namunaviy savollar tuzish",
-      "B": "Faqat umumiy mavzular bo'yicha mashqlar yaratish uchun so'rov kiritish",
-      "C": "O'quvchilarga raqamli xavfsizlik va ma'lumotlar himoyasi qoidalarini tushuntirish"
+      "D": "Öquvçilarning ismi, familiyasi, yaşaş manzili va şaxsiy maʼlumotlarini oçiq AI platformalariga kiritiş",
+      "A": "Taʼlimiy maqsadlar uçun şaxssizlaştirilgan namunaviy savollar tuziş",
+      "B": "Faqat umumiy mavzular böyiça maşqlar yaratiş uçun sörov kiritiş",
+      "C": "Öquvçilarga raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş"
     },
     "answer": "D",
-    "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
+    "explanation": "Şaxsiy daxlsizlik va maʼlumotlar xavfsizligi qonuniga köra, öquvçilarning şaxsiy maʼlumotlarini oçiq AI tizimlariga yuklaş qatʼiyan taqiqlanadi.",
     "difficulty": "medium"
   },
   {
@@ -7899,16 +7899,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Huquq darslarida o'quvchilarning sun'iy intellekt vositalarida tayyorlangan mustaqil ishlarini baholashda pedagog qaysi eng ishonchli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Huquq darslarida öquvçilarning sunʼiy intellekt vositalarida tayyorlangan mustaqil işlarini baholaşda pedagog qaysi eng işonçli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
     "options": {
-      "A": "Olingan natijani og'zaki himoya qildirish, dalillash jarayoni va shaxsiy tanqidiy xulosalarni tekshirish",
-      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholash",
-      "C": "Faqat onlayn plagiat tekshiruvchi dastur foiziga ko'r-ko'rona ishonish",
-      "D": "Matn chiroyli shriftda rasmiylashtirilganiga qarab yuqori ball qo'yish"
+      "A": "Olingan natijani oğzaki himoya qildiriş, dalillaş jarayoni va şaxsiy tanqidiy xulosalarni tekşiriş",
+      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholaş",
+      "C": "Faqat onlayn plagiat tekşiruvçi dastur foiziga kör-körona işoniş",
+      "D": "Matn çiroyli şriftda rasmiylaştirilganiga qarab yuqori ball qöyiş"
     },
     "answer": "A",
-    "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni o'quvchi qanchalik chuqur tushungani, dalillay olishi va himoya qila olishi orqali aniqlanadi.",
+    "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni öquvçi qançalik çuqur tuşungani, dalillay olişi va himoya qila olişi orqali aniqlanadi.",
     "difficulty": "hard"
   },
   {
@@ -7916,16 +7916,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda sun'iy intellektning 'tarafkashligi' (algorithmic bias) qanday xavf tug'diradi va pedagog undan qanday himoyalanishi lozim?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlimda sunʼiy intellektning «tarafkaşligi» (algorithmic bias) qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
     "options": {
-      "C": "O'rgatilgan ma'lumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berishi mumkin; pedagog har bir javobni xolis tekshirishi kerak",
-      "A": "Faqat bir xil modeldan foydalanib, boshqa muqobil manbalarga murojaat qilmaslik lozim",
-      "B": "Sun'iy intellekt faqat kompyuter protsessorini qizdirib yuborishi mumkin; buning uchun sovutgichni yoqish kerak",
-      "D": "Sun'iy intellekt hech qachon xato qilmaydi, shuning uchun pedagog uning xulosalariga to'liq ishonishi shart"
+      "C": "Örgatilgan maʼlumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
+      "A": "Faqat bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmaslik lozim",
+      "B": "Sunʼiy intellekt faqat kompyuter protsessorini qizdirib yuborişi mumkin; buning uçun sovutgiçni yoqiş kerak",
+      "D": "Sunʼiy intellekt heç qaçon xato qilmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart"
     },
     "answer": "C",
-    "explanation": "Algoritmik tarafkashlik jamiyatdagi mavjud stereotiplarni takrorlashi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarishi shart.",
+    "explanation": "Algoritmik tarafkaşlik jamiyatdagi mavjud stereotiplarni takrorlaşi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarişi şart.",
     "difficulty": "hard"
   },
   {
@@ -15124,15 +15124,15 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "5-sinf Tarixdan hikoyalar. Buyuk allomalar merosi",
-    "question": "Yer sharining radiusini aniq hisoblab chiqqan va Amerika qit'asi mavjudligini Kolumbdan 500 yil oldin ilmiy asoslab bergan vatandoshimiz kim?",
+    "question": "Yer şarining radiusini aniq hisoblab çiqqan va Amerika qitʼasi mavjudligini Kolumbdan 500 yil oldin ilmiy asoslab bergan vatandoşimiz kim?",
     "options": {
       "A": "Abu Rayhon Beruniy",
-      "B": "Mirzo Ulug'bek",
+      "B": "Mirzo Uluğbek",
       "C": "Ibn Sino",
-      "D": "Ahmad al-Farg'oniy"
+      "D": "Ahmad al-Farğoniy"
     },
     "answer": "A",
-    "explanation": "5-sinf Tarix: Beruniy 'Qonuni Ma'sudiy' va 'Hindiston' asarlari muallifi buyuk qomusiy olimdir.",
+    "explanation": "5-sinf Tarix: Beruniy «Qonuni Maʼsudiy» va «Hindiston» asarlari muallifi buyuk qomusiy olimdir.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -15141,15 +15141,15 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "5-sinf Tarixdan hikoyalar. Buyuk allomalar merosi",
-    "question": "G'arbda 'Avitsenna' nomi bilan mashhur bo'lgan va butun dunyo tibbiyotiga asrlar davomida darslik bo'lgan 'Tib qonunlari' asarining muallifi kim?",
+    "question": "Ğarbda «Avitsenna» nomi bilan maşhur bölgan va butun dunyo tibbiyotiga asrlar davomida darslik bölgan «Tib qonunlari» asarining muallifi kim?",
     "options": {
       "B": "Abu Ali ibn Sino",
       "A": "Abu Bakr ar-Roziy",
-      "C": "Ibn Rushd",
+      "C": "Ibn Ruşd",
       "D": "Farobiy"
     },
     "answer": "B",
-    "explanation": "5-sinf Tarix: Ibn Sino tibbiyot fanining asoschilaridan biri sanaladi.",
+    "explanation": "5-sinf Tarix: Ibn Sino tibbiyot fanining asosçilaridan biri sanaladi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -15157,8 +15157,8 @@ window.QUESTIONS_DB = [
     "id": "tar-43-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "6-sinf Qadimgi dunyo tarixi. Qadimgi Sharq davlatlari",
-    "question": "Qadimgi dunyoning yetti mo'jizasidan biri bo'lgan Xeops piramidasi qaysi mamlakatda joylashgan?",
+    "topic": "6-sinf Qadimgi dunyo tarixi. Qadimgi Şarq davlatlari",
+    "question": "Qadimgi dunyoning yetti möjizasidan biri bölgan Xeops piramidasi qaysi mamlakatda joylaşgan?",
     "options": {
       "C": "Misr",
       "A": "Mesopotamiya",
@@ -15166,7 +15166,7 @@ window.QUESTIONS_DB = [
       "D": "Yunoniston"
     },
     "answer": "C",
-    "explanation": "6-sinf Jahon tarixi: Xeops ehromi Qadimgi Misr fir'avnlari xotirasiga Gizadagi qurollar bilan bunyod etilgan.",
+    "explanation": "6-sinf Jahon tarixi: Xeops ehromi Qadimgi Misr firʼavnlari xotirasiga Gizadagi qurollar bilan bunyod etilgan.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -15174,8 +15174,8 @@ window.QUESTIONS_DB = [
     "id": "tar-44-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "7-sinf Jahon tarixi. O'rta asrlar",
-    "question": "O'rta asrlarda Yevropada ritsarlar, qal'alar va yirik yer egalari hukmron bo'lgan ijtimoiy tuzum qanday ataladi?",
+    "topic": "7-sinf Jahon tarixi. Örta asrlar",
+    "question": "Örta asrlarda Yevropada ritsarlar, qalʼalar va yirik yer egalari hukmron bölgan ijtimoiy tuzum qanday ataladi?",
     "options": {
       "D": "Feodalizm",
       "A": "Ibtidoiy jamoa",
@@ -15183,7 +15183,7 @@ window.QUESTIONS_DB = [
       "C": "Quldorlik"
     },
     "answer": "D",
-    "explanation": "7-sinf Jahon tarixi: O'rta asrlarda yer egaligi munosabatlariga asoslangan feodalizm tuzumi hukm surgan.",
+    "explanation": "7-sinf Jahon tarixi: Örta asrlarda yer egaligi munosabatlariga asoslangan feodalizm tuzumi hukm surgan.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -15191,13 +15191,13 @@ window.QUESTIONS_DB = [
     "id": "tar-45-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "8-sinf O'zbekiston tarixi. Amir Temur davri me'morchiligi",
-    "question": "Amir Temur tomonidan tug'ilgan yurti Kesh (Shahrisabz)da qurdirilgan va peshtoqida 'Kimki bizning qudratimizga shubha qilsa, biz qurdirgan binolarga boqsin' degan yozuv bo'lgan saroy qaysi?",
+    "topic": "8-sinf Özbekiston tarixi. Amir Temur davri meʼmorçiligi",
+    "question": "Amir Temur tomonidan tuğilgan yurti Keş (Şahrisabz)da qurdirilgan va peştoqida «Kimki bizning qudratimizga şubha qilsa, biz qurdirgan binolarga boqsin» degan yozuv bölgan saroy qaysi?",
     "options": {
       "B": "Oqsaroy",
-      "A": "Bog'i Dilkusha",
-      "C": "Bo'stonsaroy",
-      "D": "Ko'ksaroy"
+      "A": "Boği Dilkuşa",
+      "C": "Böstonsaroy",
+      "D": "Köksaroy"
     },
     "answer": "B",
     "explanation": "8-sinf Tarix: Oqsaroy Amir Temur davrining eng baland va mahobatli saroyidir.",
@@ -15209,15 +15209,15 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "8-sinf Jahon tarixi. Yevropa madaniyati (XIV–XVI asrlar)",
-    "question": "Yevropada XIV-XVI asrlarda san'at va ilm-fan qayta tug'ilgan davr qanday ataladi?",
+    "question": "Yevropada XIV-XVI asrlarda sanʼat va ilm-fan qayta tuğilgan davr qanday ataladi?",
     "options": {
-      "C": "Renessans (Uyg'onish davri)",
-      "A": "Buyuk kashfiyotlar",
+      "C": "Renessans (Uyğoniş davri)",
+      "A": "Buyuk kaşfiyotlar",
       "B": "Gumanizm inqilobi",
-      "D": "Salib yurishlari davri"
+      "D": "Salib yurişlari davri"
     },
     "answer": "C",
-    "explanation": "8-sinf Jahon tarixi: Italiyada boshlangan Renessans davri Leonardo da Vinchi, Mikelanjelo va boshqa daholarni kashf etgan.",
+    "explanation": "8-sinf Jahon tarixi: Italiyada boşlangan Renessans davri Leonardo da Vinçi, Mikelanjelo va boşqa daholarni kaşf etgan.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -15225,8 +15225,8 @@ window.QUESTIONS_DB = [
     "id": "tar-47-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "10-sinf O'zbekiston tarixi. Xalqaro e'tirof",
-    "question": "O'zbekiston Respublikasi Birlashgan Millatlar Tashkilotiga (BMT) to'la huquqli a'zo bo'lib qabul qilingan sana qaysi?",
+    "topic": "10-sinf Özbekiston tarixi. Xalqaro eʼtirof",
+    "question": "Özbekiston Respublikasi Birlaşgan Millatlar Taşkilotiga (BMT) töla huquqli aʼzo bölib qabul qilingan sana qaysi?",
     "options": {
       "D": "1992-yil 2-mart",
       "A": "1992-yil 8-dekabr",
@@ -15234,7 +15234,7 @@ window.QUESTIONS_DB = [
       "C": "1993-yil 5-may"
     },
     "answer": "D",
-    "explanation": "10-sinf Tarix: 1992-yil 2-martda Nyu-Yorkda BMT binosi oldida O'zbekiston Davlat bayrog'i ko'tarilgan.",
+    "explanation": "10-sinf Tarix: 1992-yil 2-martda Nyu-Yorkda BMT binosi oldida Özbekiston Davlat bayroği kötarilgan.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -15243,7 +15243,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "7-sinf Jahon tarixi. Arab xalifaligi",
-    "question": "751-yilda Talas daryosi bo'yida arablar va qaysi imperiya qo'shinlari o'rtasida Markaziy Osiyo taqdirini hal qilgan mashhur jang bo'lgan?",
+    "question": "751-yilda Talas daryosi böyida arablar va qaysi imperiya qöşinlari örtasida Markaziy Osiyo taqdirini hal qilgan maşhur jang bölgan?",
     "options": {
       "A": "Xitoy (Tan imperiyasi)",
       "B": "Vizantiya",
@@ -15251,7 +15251,7 @@ window.QUESTIONS_DB = [
       "D": "Hazarlar"
     },
     "answer": "A",
-    "explanation": "7-sinf Jahon tarixi: Talas jangidan keyin Xitoy qo'shinlari Movarounnahrga boshqa bostirib kirmagan va qog'oz ishlab chiqarish siri Samarqandga tarqalgan.",
+    "explanation": "7-sinf Jahon tarixi: Talas jangidan keyin Xitoy qöşinlari Movarounnahrga boşqa bostirib kirmagan va qoğoz işlab çiqariş siri Samarqandga tarqalgan.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -15259,16 +15259,16 @@ window.QUESTIONS_DB = [
     "id": "tar-49-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "8-sinf O'zbekiston tarixi. Temuriylar saltanati",
-    "question": "Amir Temur vafotidan so'ng Temuriylar saltanati poytaxtini Hirot shahriga ko'chirgan va 40 yildan ortiq tinchlikda boshqargan farzandi kim?",
+    "topic": "8-sinf Özbekiston tarixi. Temuriylar saltanati",
+    "question": "Amir Temur vafotidan söng Temuriylar saltanati poytaxtini Hirot şahriga köçirgan va 40 yildan ortiq tinçlikda boşqargan farzandi kim?",
     "options": {
-      "C": "Shohrux Mirzo",
+      "C": "Şohrux Mirzo",
       "A": "Jahongir Mirzo",
-      "B": "Umarshayx",
-      "D": "Mironshoh"
+      "B": "Umarşayx",
+      "D": "Mironşoh"
     },
     "answer": "C",
-    "explanation": "8-sinf Tarix: Shohruh Mirzo (1409-1447) Hirotni saltanat markaziga aylantirgan.",
+    "explanation": "8-sinf Tarix: Şohruh Mirzo (1409-1447) Hirotni saltanat markaziga aylantirgan.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -15276,16 +15276,16 @@ window.QUESTIONS_DB = [
     "id": "tar-50-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "8-sinf Jahon tarixi. Buyuk geografik kashfiyotlar",
-    "question": "1492-yilda Ispaniyadan g'arb tomon yo'lga chiqib, Amerikani kashf etgan dengizchi sayyoh kim?",
+    "topic": "8-sinf Jahon tarixi. Buyuk geografik kaşfiyotlar",
+    "question": "1492-yilda Ispaniyadan ğarb tomon yölga çiqib, Amerikani kaşf etgan dengizçi sayyoh kim?",
     "options": {
       "D": "Xristofor Kolumb",
       "A": "Vasko da Gama",
-      "B": "Amerigo Vespuchchi",
+      "B": "Amerigo Vespuççi",
       "C": "Fernan Magellan"
     },
     "answer": "D",
-    "explanation": "8-sinf Jahon tarixi: Kolumb 1492-yil 12-oktyabrda Yangi Dunyo qirg'oqlariga yetib borgan.",
+    "explanation": "8-sinf Jahon tarixi: Kolumb 1492-yil 12-oktyabrda Yangi Dunyo qirğoqlariga yetib borgan.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -15310,8 +15310,8 @@ window.QUESTIONS_DB = [
     "id": "tar-52-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "9-sinf Jahon tarixi. Birinchi jahon urushi",
-    "question": "Birinchi jahon urushi qaysi yillar oralig'ida bo'lib o'tgan?",
+    "topic": "9-sinf Jahon tarixi. Birinçi jahon uruşi",
+    "question": "Birinçi jahon uruşi qaysi yillar oraliğida bölib ötgan?",
     "options": {
       "B": "1914–1918 yillar",
       "A": "1917–1922 yillar",
@@ -15319,7 +15319,7 @@ window.QUESTIONS_DB = [
       "D": "1939–1945 yillar"
     },
     "answer": "B",
-    "explanation": "9-sinf Jahon tarixi: Birinchi jahon urushi 1914-yil iyulidan 1918-yil noyabrigacha davom etgan.",
+    "explanation": "9-sinf Jahon tarixi: Birinçi jahon uruşi 1914-yil iyulidan 1918-yil noyabrigaça davom etgan.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -15327,16 +15327,16 @@ window.QUESTIONS_DB = [
     "id": "tar-53-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "10-sinf O'zbekiston tarixi. 1916-yil xalq qo'zg'oloni",
-    "question": "1916-yilda Turkistonda chor Rossiyasining mardikorlikka olish to'g'risidagi farmoniga qarshi boshlangan xalq qo'zg'olonining dastlabki o'chog'i qaysi shahar bo'lgan?",
+    "topic": "10-sinf Özbekiston tarixi. 1916-yil xalq qözğoloni",
+    "question": "1916-yilda Turkistonda çor Rossiyasining mardikorlikka oliş töğrisidagi farmoniga qarşi boşlangan xalq qözğolonining dastlabki öçoği qaysi şahar bölgan?",
     "options": {
-      "D": "Xo'jand",
+      "D": "Xöjand",
       "A": "Samarqand",
       "B": "Jizzax",
-      "C": "Toshkent"
+      "C": "Toşkent"
     },
     "answer": "D",
-    "explanation": "10-sinf Tarix: 1916-yil 4-iyulda Xo'jand shahrida mardikorlikka qarshi ilk norozilik portlagan.",
+    "explanation": "10-sinf Tarix: 1916-yil 4-iyulda Xöjand şahrida mardikorlikka qarşi ilk norozilik portlagan.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -15344,16 +15344,16 @@ window.QUESTIONS_DB = [
     "id": "tar-54-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "10-sinf O'zbekiston tarixi. Ikkinchi jahon urushi",
-    "question": "Ikkinchi jahon urushi yillarida frontga ketgan 5 nafar o'g'lidan ayrilgan va barcha xalqlar mehriga sazovor bo'lgan matonatli o'zbek onasi kim?",
+    "topic": "10-sinf Özbekiston tarixi. Ikkinçi jahon uruşi",
+    "question": "Ikkinçi jahon uruşi yillarida frontga ketgan 5 nafar öğlidan ayrilgan va barça xalqlar mehriga sazovor bölgan matonatli özbek onasi kim?",
     "options": {
       "A": "Zulfiya Zokirova",
-      "B": "Hadicha Sulaymonova",
-      "C": "Saodat Sharafiddinova",
+      "B": "Hadiça Sulaymonova",
+      "C": "Saodat Şarafiddinova",
       "D": "Bahri Akramova"
     },
     "answer": "A",
-    "explanation": "10-sinf Tarix: Toshkent viloyati Xonobod qishlog'idan bo'lgan Zulfiya Zokirova matonat ramzidir (G'alaba bog'idagi 'Matonat madhiyasi' yodgorligi).",
+    "explanation": "10-sinf Tarix: Toşkent viloyati Xonobod qişloğidan bölgan Zulfiya Zokirova matonat ramzidir (Ğalaba boğidagi «Matonat madhiyasi» yodgorligi).",
     "session": 6,
     "difficulty": "medium"
   },
@@ -15361,8 +15361,8 @@ window.QUESTIONS_DB = [
     "id": "tar-55-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "10-sinf O'zbekiston tarixi. Toshkent zilzilasi",
-    "question": "Toshkent shahrida markazi 8-8.5 ball bo'lgan va shaharni vayron qilgan mashhur zilzila qaysi yili yuz bergan?",
+    "topic": "10-sinf Özbekiston tarixi. Toşkent zilzilasi",
+    "question": "Toşkent şahrida markazi 8-8.5 ball bölgan va şaharni vayron qilgan maşhur zilzila qaysi yili yuz bergan?",
     "options": {
       "B": "1966-yil 26-aprel",
       "A": "1970-yil 15-mart",
@@ -15370,7 +15370,7 @@ window.QUESTIONS_DB = [
       "D": "1956-yil 10-iyun"
     },
     "answer": "B",
-    "explanation": "10-sinf Tarix: 1966-yil 26-apreldagi zilziladan so'ng Toshkent zamonaviy qiyofada qayta tiklangan.",
+    "explanation": "10-sinf Tarix: 1966-yil 26-apreldagi zilziladan söng Toşkent zamonaviy qiyofada qayta tiklangan.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -15379,7 +15379,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "6-sinf Qadimgi dunyo tarixi. Qadimgi Rim",
-    "question": "Miloddan avvalgi 74-71 yillarda Qadimgi Rimda tarixdagi eng yirik qullar qo'zg'oloniga kim rahbarlik qilgan?",
+    "question": "Miloddan avvalgi 74-71 yillarda Qadimgi Rimda tarixdagi eng yirik qullar qözğoloniga kim rahbarlik qilgan?",
     "options": {
       "C": "Spartak",
       "A": "Yuliy Sezar",
@@ -15387,7 +15387,7 @@ window.QUESTIONS_DB = [
       "D": "Gannibal"
     },
     "answer": "C",
-    "explanation": "6-sinf Jahon tarixi: Gladiator Spartak Rimga qarshi qullar qo'zg'olonini boshqargan.",
+    "explanation": "6-sinf Jahon tarixi: Gladiator Spartak Rimga qarşi qullar qözğolonini boşqargan.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -15395,8 +15395,8 @@ window.QUESTIONS_DB = [
     "id": "tar-57-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "7-sinf O'zbekiston tarixi. Xorazmshohlar davlati",
-    "question": "1220-yilda Buxoro va Samarqandni bosib olgan Chingizxon qo'shiniga qarshi Samarqand shahrida necha kunlik mudofaa olib borilgan?",
+    "topic": "7-sinf Özbekiston tarixi. Xorazmşohlar davlati",
+    "question": "1220-yilda Buxoro va Samarqandni bosib olgan Çingizxon qöşiniga qarşi Samarqand şahrida neça kunlik mudofaa olib borilgan?",
     "options": {
       "A": "5 kun",
       "B": "20 kun",
@@ -15404,7 +15404,7 @@ window.QUESTIONS_DB = [
       "D": "12 kun"
     },
     "answer": "A",
-    "explanation": "7-sinf Tarix: Samarqand mudofaasi xiyonat oqibatida 5-kuni yengilgan va shahar talangan.",
+    "explanation": "7-sinf Tarix: Samarqand mudofaasi xiyonat oqibatida 5-kuni yengilgan va şahar talangan.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -15412,16 +15412,16 @@ window.QUESTIONS_DB = [
     "id": "tar-58-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "9-sinf O'zbekiston tarixi. Buxoroda jadid matbuoti",
-    "question": "1912-yil mart oyida Buxoroda jadidlar tomonidan chop etilgan birinchi milliy gazeta qaysi?",
+    "topic": "9-sinf Özbekiston tarixi. Buxoroda jadid matbuoti",
+    "question": "1912-yil mart oyida Buxoroda jadidlar tomonidan çop etilgan birinçi milliy gazeta qaysi?",
     "options": {
-      "B": "'Buxoroi sharif'",
-      "A": "'Najot'",
-      "C": "'Taraqqiy'",
-      "D": "'Samarqand'"
+      "B": "«Buxoroi şarif»",
+      "A": "«Najot»",
+      "C": "«Taraqqiy»",
+      "D": "«Samarqand»"
     },
     "answer": "B",
-    "explanation": "9-sinf Tarix: 1912-yil 11-martda Mirzo Siroj va jadidlar tashabbusi bilan 'Buxoroi sharif' gazetasi chiqqan.",
+    "explanation": "9-sinf Tarix: 1912-yil 11-martda Mirzo Siroj va jadidlar taşabbusi bilan «Buxoroi şarif» gazetasi çiqqan.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -15429,16 +15429,16 @@ window.QUESTIONS_DB = [
     "id": "tar-59-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "9-sinf Jahon tarixi. Ikkinchi jahon urushi tugashi",
-    "question": "Ikkinchi jahon urushi rasman qachon va qaysi davlatning so'zsiz taslim bo'lish aktiga qo'l qo'yilishi bilan yakunlangan?",
+    "topic": "9-sinf Jahon tarixi. Ikkinçi jahon uruşi tugaşi",
+    "question": "Ikkinçi jahon uruşi rasman qaçon va qaysi davlatning sözsiz taslim böliş aktiga qöl qöyilişi bilan yakunlangan?",
     "options": {
       "C": "1945-yil 2-sentyabr, Yaponiya",
       "A": "1945-yil 9-may, Germaniya",
       "B": "1945-yil 24-oktyabr, BMT",
-      "D": "1945-yil 6-avgust, AQSH"
+      "D": "1945-yil 6-avgust, AQŞ"
     },
     "answer": "C",
-    "explanation": "9-sinf Jahon tarixi: 1945-yil 2-sentyabrda 'Missuri' linkorida Yaponiya kapitulyatsiyasi imzolanib, urush tugagan.",
+    "explanation": "9-sinf Jahon tarixi: 1945-yil 2-sentyabrda «Missuri» linkorida Yaponiya kapitulyatsiyasi imzolanib, uruş tugagan.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -15446,16 +15446,16 @@ window.QUESTIONS_DB = [
     "id": "tar-60-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "10-sinf O'zbekiston tarixi. O'zbekiston va xalqaro tashkilotlar",
-    "question": "O'zbekiston Respublikasi 'Shanxay beshligi' tarkibiga to'laqonli a'zo sifatida qo'shilib, 2001-yilda tuzilgan xalqaro tuzilma qanday ataladi?",
+    "topic": "10-sinf Özbekiston tarixi. Özbekiston va xalqaro taşkilotlar",
+    "question": "Özbekiston Respublikasi «Şanxay beşligi» tarkibiga tölaqonli aʼzo sifatida qöşilib, 2001-yilda tuzilgan xalqaro tuzilma qanday ataladi?",
     "options": {
-      "D": "Shanxay hamkorlik tashkiloti (ShHT)",
+      "D": "Şanxay hamkorlik taşkiloti (ŞHT)",
       "A": "MDH",
       "B": "YEXHT",
       "C": "IHT"
     },
     "answer": "D",
-    "explanation": "10-sinf Tarix: 2001-yil iyun oyida O'zbekiston a'zo bo'lgach, tashkilot rasman ShHT deb nomlandi.",
+    "explanation": "10-sinf Tarix: 2001-yil iyun oyida Özbekiston aʼzo bölgaç, taşkilot rasman ŞHT deb nomlandi.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -15464,16 +15464,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'lim jarayonida generativ sun'iy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanishda 'akademik halollik' tamoyili nimani talab qiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
-      "B": "AI yaratgan ma'lumot yoki g'oyadan foydalanilganda manbani ochiq ko'rsatish va mualliflik huquqini hurmat qilish",
-      "A": "Barcha dars ishlanmalarini faqat sun'iy intellektga yozdirib, o'qituvchi tahlilidan o'tkazmaslik",
-      "C": "AI yozgan insho yoki referatni o'zining mualliflik ishi sifatida to'g'ridan-to'g'ri topshirish",
-      "D": "Sun'iy intellektdan foydalanishni sinfda butunlay yashirin saqlash"
+      "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
+      "A": "Barça dars işlanmalarini faqat sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik",
+      "C": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş",
+      "D": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş"
     },
     "answer": "B",
-    "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
+    "explanation": "3-ILOVA: Akademik halollik sunʼiy intellekt vositalaridan olingan kontent manbasini şaffof körsatişni va plagiatga yöl qöymaslikni talab etadi.",
     "difficulty": "medium"
   },
   {
@@ -15481,16 +15481,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Sun'iy intellekt modellarida uchraydigan 'gallyutsinatsiya' (hallucination) tushunchasi nimani anglatadi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Sunʼiy intellekt modellarida uçraydigan «gallyutsinatsiya» (hallucination) tuşunçasi nimani anglatadi?",
     "options": {
-      "C": "Tizimning mutlaqo to'qima, haqiqatga to'g'ri kelmaydigan ma'lumotlarni ishonchli ohangda yaratib berishi",
-      "A": "Dasturning tez va xatosiz ishlash ko'rsatkichining ortishi",
-      "B": "O'quvchining kompyuter oldida charchab qolishi",
-      "D": "Matn shrifti va formatining buzilib ko'rinishi"
+      "C": "Tizimning mutlaqo töqima, haqiqatga töğri kelmaydigan maʼlumotlarni işonçli ohangda yaratib berişi",
+      "A": "Dasturning tez va xatosiz işlaş körsatkiçining ortişi",
+      "B": "Öquvçining kompyuter oldida çarçab qolişi",
+      "D": "Matn şrifti va formatining buzilib körinişi"
     },
     "answer": "C",
-    "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
+    "explanation": "AI gallyutsinatsiyasi — sunʼiy intellekt modelining mavjud bölmagan soxta fakt yoki manbalarni haqiqat deb taqdim etiş xususiyatidir.",
     "difficulty": "medium"
   },
   {
@@ -15498,16 +15498,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda o'quvchilar shaxsiy ma'lumotlari (privacy) xavfsizligini ta'minlashda o'qituvchining qaysi harakati qat'iyan man etiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlimda öquvçilar şaxsiy maʼlumotlari (privacy) xavfsizligini taʼminlaşda öqituvçining qaysi harakati qatʼiyan man etiladi?",
     "options": {
-      "D": "O'quvchilarning ismi, familiyasi, yashash manzili va shaxsiy ma'lumotlarini ochiq AI platformalariga kiritish",
-      "A": "O'quvchilarga raqamli xavfsizlik va ma'lumotlar himoyasi qoidalarini tushuntirish",
-      "B": "Faqat umumiy mavzular bo'yicha mashqlar yaratish uchun so'rov kiritish",
-      "C": "Ta'limiy maqsadlar uchun shaxssizlashtirilgan namunaviy savollar tuzish"
+      "D": "Öquvçilarning ismi, familiyasi, yaşaş manzili va şaxsiy maʼlumotlarini oçiq AI platformalariga kiritiş",
+      "A": "Öquvçilarga raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş",
+      "B": "Faqat umumiy mavzular böyiça maşqlar yaratiş uçun sörov kiritiş",
+      "C": "Taʼlimiy maqsadlar uçun şaxssizlaştirilgan namunaviy savollar tuziş"
     },
     "answer": "D",
-    "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
+    "explanation": "Şaxsiy daxlsizlik va maʼlumotlar xavfsizligi qonuniga köra, öquvçilarning şaxsiy maʼlumotlarini oçiq AI tizimlariga yuklaş qatʼiyan taqiqlanadi.",
     "difficulty": "medium"
   },
   {
@@ -15515,16 +15515,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Tarix darslarida o'quvchilarning sun'iy intellekt vositalarida tayyorlangan mustaqil ishlarini baholashda pedagog qaysi eng ishonchli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Tarix darslarida öquvçilarning sunʼiy intellekt vositalarida tayyorlangan mustaqil işlarini baholaşda pedagog qaysi eng işonçli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
     "options": {
-      "A": "Olingan natijani og'zaki himoya qildirish, dalillash jarayoni va shaxsiy tanqidiy xulosalarni tekshirish",
-      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholash",
-      "C": "Matn chiroyli shriftda rasmiylashtirilganiga qarab yuqori ball qo'yish",
-      "D": "Faqat onlayn plagiat tekshiruvchi dastur foiziga ko'r-ko'rona ishonish"
+      "A": "Olingan natijani oğzaki himoya qildiriş, dalillaş jarayoni va şaxsiy tanqidiy xulosalarni tekşiriş",
+      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholaş",
+      "C": "Matn çiroyli şriftda rasmiylaştirilganiga qarab yuqori ball qöyiş",
+      "D": "Faqat onlayn plagiat tekşiruvçi dastur foiziga kör-körona işoniş"
     },
     "answer": "A",
-    "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni o'quvchi qanchalik chuqur tushungani, dalillay olishi va himoya qila olishi orqali aniqlanadi.",
+    "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni öquvçi qançalik çuqur tuşungani, dalillay olişi va himoya qila olişi orqali aniqlanadi.",
     "difficulty": "hard"
   },
   {
@@ -15532,16 +15532,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda sun'iy intellektning 'tarafkashligi' (algorithmic bias) qanday xavf tug'diradi va pedagog undan qanday himoyalanishi lozim?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlimda sunʼiy intellektning «tarafkaşligi» (algorithmic bias) qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
     "options": {
-      "C": "O'rgatilgan ma'lumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berishi mumkin; pedagog har bir javobni xolis tekshirishi kerak",
-      "A": "Sun'iy intellekt hech qachon xato qilmaydi, shuning uchun pedagog uning xulosalariga to'liq ishonishi shart",
-      "B": "Sun'iy intellekt faqat kompyuter protsessorini qizdirib yuborishi mumkin; buning uchun sovutgichni yoqish kerak",
-      "D": "Faqat bir xil modeldan foydalanib, boshqa muqobil manbalarga murojaat qilmaslik lozim"
+      "C": "Örgatilgan maʼlumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
+      "A": "Sunʼiy intellekt heç qaçon xato qilmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart",
+      "B": "Sunʼiy intellekt faqat kompyuter protsessorini qizdirib yuborişi mumkin; buning uçun sovutgiçni yoqiş kerak",
+      "D": "Faqat bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmaslik lozim"
     },
     "answer": "C",
-    "explanation": "Algoritmik tarafkashlik jamiyatdagi mavjud stereotiplarni takrorlashi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarishi shart.",
+    "explanation": "Algoritmik tarafkaşlik jamiyatdagi mavjud stereotiplarni takrorlaşi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarişi şart.",
     "difficulty": "hard"
   },
   {
@@ -21356,8 +21356,8 @@ window.QUESTIONS_DB = [
     "id": "tarb-2-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "5-sinf Vatan tuyg'usi. Davlatimiz ramzlari",
-    "question": "O'zbekiston Respublikasining Davlat bayrog'i qaysi sanada qabul qilingan?",
+    "topic": "5-sinf Vatan tuyğusi. Davlatimiz ramzlari",
+    "question": "Özbekiston Respublikasining Davlat bayroği qaysi sanada qabul qilingan?",
     "options": {
       "A": "1991-yil 31-avgustda",
       "B": "1991-yil 18-noyabrda",
@@ -21365,7 +21365,7 @@ window.QUESTIONS_DB = [
       "D": "1992-yil 8-dekabrda"
     },
     "answer": "B",
-    "explanation": "O'zbekiston Respublikasining Davlat bayrog'i 1991-yil 18-noyabrda qabul qilingan.",
+    "explanation": "Özbekiston Respublikasining Davlat bayroği 1991-yil 18-noyabrda qabul qilingan.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -21373,16 +21373,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-3-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "5-sinf Vatan tuyg'usi. Oila — Vatan timsoli",
-    "question": "Nima sababdan oila jamiyatning va Vatanning eng kichik poydevori (timsoli) hisoblanadi?",
+    "topic": "5-sinf Vatan tuyğusi. Oila — Vatan timsoli",
+    "question": "Nima sababdan oila jamiyatning va Vatanning eng kiçik poydevori (timsoli) hisoblanadi?",
     "options": {
-      "A": "Davlat qonunlari va konstitutsiyaviy me'yorlar aynan oilada qabul qilingani uchun",
-      "B": "Iqtisodiy ishlab chiqarish va kasbiy ta'limning asosiy markazi bo'lgani uchun",
-      "C": "Jamiyatning rasmiy boshqaruv idorasi vazifasini bajargani uchun",
-      "D": "Vatanga muhabbat va odob-axloq fazilatlari dastlab oilada shakllangani uchun"
+      "A": "Davlat qonunlari va konstitutsiyaviy meʼyorlar aynan oilada qabul qilingani uçun",
+      "B": "Iqtisodiy işlab çiqariş va kasbiy taʼlimning asosiy markazi bölgani uçun",
+      "C": "Jamiyatning rasmiy boşqaruv idorasi vazifasini bajargani uçun",
+      "D": "Vatanga muhabbat va odob-axloq fazilatlari dastlab oilada şakllangani uçun"
     },
     "answer": "D",
-    "explanation": "Oila mustahkam bo'lsa, jamiyat va Vatan qudratli bo'ladi. Ilk tarbiya va Vatanga muhabbat oiladan boshlanadi.",
+    "explanation": "Oila mustahkam bölsa, jamiyat va Vatan qudratli böladi. Ilk tarbiya va Vatanga muhabbat oiladan boşlanadi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -21390,16 +21390,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-4-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "5-sinf Vatan tuyg'usi. Sohibqiron Amir Temur o'gitlari",
-    "question": "Sohibqiron Amir Temurning davlat boshqaruvidagi mashhur shiori qaysi?",
+    "topic": "5-sinf Vatan tuyğusi. Sohibqiron Amir Temur ögitlari",
+    "question": "Sohibqiron Amir Temurning davlat boşqaruvidagi maşhur şiori qaysi?",
     "options": {
       "A": "Mulki — davlatdadir",
-      "B": "Kuch — quroldadir",
-      "C": "Kuch — adolatdadir",
+      "B": "Kuç — quroldadir",
+      "C": "Kuç — adolatdadir",
       "D": "Bilim — boylikdir"
     },
     "answer": "C",
-    "explanation": "Amir Temur o'zining butun hayoti va saltanat boshqaruvida 'Kuch — adolatdadir' shioriga tayangan.",
+    "explanation": "Amir Temur özining butun hayoti va saltanat boşqaruvida «Kuç — adolatdadir» şioriga tayangan.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -21407,16 +21407,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-5-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "6-sinf Vatan tuyg'usi. Vatan ozodligi – oliy saodat",
-    "question": "O'zbekiston Respublikasining davlat mustaqilligi qachon e'lon qilingan?",
+    "topic": "6-sinf Vatan tuyğusi. Vatan ozodligi – oliy saodat",
+    "question": "Özbekiston Respublikasining davlat mustaqilligi qaçon eʼlon qilingan?",
     "options": {
       "A": "1992-yil 8-dekabrda",
       "B": "1993-yil 1-yanvarda",
       "C": "1991-yil 31-avgustda",
-      "D": "1991-yil 1-sentabrda"
+      "D": "1991-yil 1-sentyabrda"
     },
     "answer": "C",
-    "explanation": "1991-yil 31-avgustda O'zbekiston mustaqilligi e'lon qilingan, 1-sentabr esa Mustaqillik kuni sifatida nishonlanadi.",
+    "explanation": "1991-yil 31-avgustda Özbekiston mustaqilligi eʼlon qilingan, 1-sentabr esa Mustaqillik kuni sifatida nişonlanadi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -21424,16 +21424,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-6-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "6-sinf Vatan tuyg'usi. Milliy va umumbashariy qadriyatlar",
-    "question": "Milliy qadriyatlar bilan umumbashariy qadriyatlar o'rtasidagi bog'liqlik qanday ifodalanadi?",
+    "topic": "6-sinf Vatan tuyğusi. Milliy va umumbaşariy qadriyatlar",
+    "question": "Milliy qadriyatlar bilan umumbaşariy qadriyatlar örtasidagi boğliqlik qanday ifodalanadi?",
     "options": {
-      "A": "Milliy qadriyatlar umuminsoniy ezgu g'oyalar bilan boyib, uyg'unlashib boradi",
-      "B": "Umuminsoniy qadriyatlar milliy an'analarni asta-sekin siqib chiqaradi",
-      "C": "Milliy va umumbashariy qadriyatlar bir-biridan mustaqil rivojlanadi",
-      "D": "Umumbashariy qadriyatlar faqat xalqaro huquq doirasida amal qiladi"
+      "A": "Milliy qadriyatlar umuminsoniy ezgu ğoyalar bilan boyib, uyğunlaşib boradi",
+      "B": "Umuminsoniy qadriyatlar milliy anʼanalarni asta-sekin siqib çiqaradi",
+      "C": "Milliy va umumbaşariy qadriyatlar bir-biridan mustaqil rivojlanadi",
+      "D": "Umumbaşariy qadriyatlar faqat xalqaro huquq doirasida amal qiladi"
     },
     "answer": "A",
-    "explanation": "Haqiqiy milliy qadriyatlar umuminsoniy ezgulik, insonparvarlik va adolat tamoyillari bilan uyg'unlashgan holda rivojlanadi.",
+    "explanation": "Haqiqiy milliy qadriyatlar umuminsoniy ezgulik, insonparvarlik va adolat tamoyillari bilan uyğunlaşgan holda rivojlanadi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -21441,16 +21441,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-7-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "6-sinf Vatan tuyg'usi. Ta'lim va tarbiya uyg'unligi",
-    "question": "Ma'rifatparvar Abdulla Avloniy ta'lim va tarbiya haqida qanday mashhur fikrni bildirgan?",
+    "topic": "6-sinf Vatan tuyğusi. Taʼlim va tarbiya uyğunligi",
+    "question": "Maʼrifatparvar Abdulla Avloniy taʼlim va tarbiya haqida qanday maşhur fikrni bildirgan?",
     "options": {
-      "A": "Ilm va hunar insonning faqat moddiy farovonligini ta'minlovchi vositadir",
-      "B": "Ta'lim insonning aqlini, tarbiya esa faqat jismoniy kuchini chiniqtiradi",
-      "C": "Tarbiya va ta'lim bir-biridan mustaqil holda olib borilishi zarur",
-      "D": "Tarbiya biz uchun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir"
+      "A": "Ilm va hunar insonning faqat moddiy farovonligini taʼminlovçi vositadir",
+      "B": "Taʼlim insonning aqlini, tarbiya esa faqat jismoniy kuçini çiniqtiradi",
+      "C": "Tarbiya va taʼlim bir-biridan mustaqil holda olib borilişi zarur",
+      "D": "Tarbiya biz uçun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir"
     },
     "answer": "D",
-    "explanation": "Abdulla Avloniy: 'Tarbiya biz uchun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir'.",
+    "explanation": "Abdulla Avloniy: «Tarbiya biz uçun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir».",
     "session": 6,
     "difficulty": "medium"
   },
@@ -21458,16 +21458,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-8-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "6-sinf Vatan tuyg'usi. Tarixiy xotira",
-    "question": "Tarixiy xotiraga ega bo'lgan insonning eng muhim fazilati nima?",
+    "topic": "6-sinf Vatan tuyğusi. Tarixiy xotira",
+    "question": "Tarixiy xotiraga ega bölgan insonning eng muhim fazilati nima?",
     "options": {
-      "A": "O'z o'tmishini, buyuk ajdodlar merosini bilib, kelajakka ongli intiladi",
-      "B": "Faqat qadimiy yodgorliklarni o'qib-o'rganish bilan chegaralanib qoladi",
-      "C": "O'tmishdagi barcha an'analarni zamonaviy hayotga o'zgartirishsiz ko'chiradi",
-      "D": "Tarixiy voqealarni faqat sanalar va ismlar ro'yxati sifatida yodlab oladi"
+      "A": "Öz ötmişini, buyuk ajdodlar merosini bilib, kelajakka ongli intiladi",
+      "B": "Faqat qadimiy yodgorliklarni öqib-örganiş bilan çegaralanib qoladi",
+      "C": "Ötmişdagi barça anʼanalarni zamonaviy hayotga özgartirişsiz köçiradi",
+      "D": "Tarixiy voqealarni faqat sanalar va ismlar röyxati sifatida yodlab oladi"
     },
     "answer": "A",
-    "explanation": "Tarixiy xotira insonni o'zligini anglashga, ajdodlar merosiga sodiq qolib, yurt ravnaqiga hissa qo'shishga o'rgatadi.",
+    "explanation": "Tarixiy xotira insonni özligini anglaşga, ajdodlar merosiga sodiq qolib, yurt ravnaqiga hissa qöşişga örgatadi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -21475,16 +21475,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-9-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "7-sinf Milliy istiqlol g'oyasi. Milliy g'oyaning bosh maqsadi",
-    "question": "Milliy istiqlol g'oyasining bosh maqsadi to'g'ri ko'rsatilgan qatorni toping:",
+    "topic": "7-sinf Milliy istiqlol ğoyasi. Milliy ğoyaning boş maqsadi",
+    "question": "Milliy istiqlol ğoyasining boş maqsadi töğri körsatilgan qatorni toping:",
     "options": {
-      "A": "Ozod va obod Vatan, erkin va farovon hayot barpo etish",
-      "B": "Faqat sanoat korxonalari sonini ko'paytirish",
-      "C": "Barcha sohada chet el andazalarini to'liq ko'chirish",
-      "D": "Faqatgina ma'muriy boshqaruvni kuchaytirish"
+      "A": "Ozod va obod Vatan, erkin va farovon hayot barpo etiş",
+      "B": "Faqat sanoat korxonalari sonini köpaytiriş",
+      "C": "Barça sohada çet el andazalarini töliq köçiriş",
+      "D": "Faqatgina maʼmuriy boşqaruvni kuçaytiriş"
     },
     "answer": "A",
-    "explanation": "O'zbekiston milliy taraqqiyot g'oyasining bosh maqsadi — Ozod va obod Vatan, erkin va farovon hayot barpo etishdir.",
+    "explanation": "Özbekiston milliy taraqqiyot ğoyasining boş maqsadi — Ozod va obod Vatan, erkin va farovon hayot barpo etişdir.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -21492,16 +21492,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-10-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "7-sinf Milliy istiqlol g'oyasi. Ma'naviyat va ma'rifat",
-    "question": "'Ma'naviyat' so'zining tub ma'nosi qaysi tushunchadan olingan?",
+    "topic": "7-sinf Milliy istiqlol ğoyasi. Maʼnaviyat va maʼrifat",
+    "question": "«Maʼnaviyat» sözining tub maʼnosi qaysi tuşunçadan olingan?",
     "options": {
-      "A": "Lotincha 'qudrat' so'zidan olingan bo'lib, jismoniy barkamollikni bildiradi",
-      "B": "Yunoncha 'hikmat' so'zidan olingan bo'lib, faqat ilmiy bilimlarni bildiradi",
-      "C": "Arabcha 'ma'no' so'zidan olingan bo'lib, insonning ruhiy olami va axloqiy fazilatlarini bildiradi",
-      "D": "Forscha 'farovonlik' so'zidan olingan bo'lib, moddiy boylik to'plashni bildiradi"
+      "A": "Lotinça «qudrat» sözidan olingan bölib, jismoniy barkamollikni bildiradi",
+      "B": "Yunonça «hikmat» sözidan olingan bölib, faqat ilmiy bilimlarni bildiradi",
+      "C": "Arabça «maʼno» sözidan olingan bölib, insonning ruhiy olami va axloqiy fazilatlarini bildiradi",
+      "D": "Forsça «farovonlik» sözidan olingan bölib, moddiy boylik töplaşni bildiradi"
     },
     "answer": "C",
-    "explanation": "Ma'naviyat — arabcha 'ma'nolar majmui' degan so'zdan bo'lib, insonning ruhiy, axloqiy va ma'rifiy saviyasini anglatadi.",
+    "explanation": "Maʼnaviyat — arabça «maʼnolar majmui» degan sözdan bölib, insonning ruhiy, axloqiy va maʼrifiy saviyasini anglatadi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -21509,16 +21509,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-11-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "7-sinf Milliy istiqlol g'oyasi. Komil inson g'oyasi",
-    "question": "Sharq mutafakkirlari ta'limotida 'Komil inson' kim?",
+    "topic": "7-sinf Milliy istiqlol ğoyasi. Komil inson ğoyasi",
+    "question": "Şarq mutafakkirlari taʼlimotida «Komil inson» kim?",
     "options": {
-      "A": "Mol-mulki va ijtimoiy mavqei yuqori bo'lgan badavlat shaxs",
-      "B": "Jamiyat tashvishlaridan chetlashib, yolg'iz hayot kechiruvchi shaxs",
-      "C": "Jismoniy, ma'naviy, axloqiy va aqliy yetuklikni o'zida mujassam etgan shaxs",
-      "D": "Davlat boshqaruvida yuqori lavozimni egallagan rahbar shaxs"
+      "A": "Mol-mulki va ijtimoiy mavqei yuqori bölgan badavlat şaxs",
+      "B": "Jamiyat taşvişlaridan çetlaşib, yolğiz hayot keçiruvçi şaxs",
+      "C": "Jismoniy, maʼnaviy, axloqiy va aqliy yetuklikni özida mujassam etgan şaxs",
+      "D": "Davlat boşqaruvida yuqori lavozimni egallagan rahbar şaxs"
     },
     "answer": "C",
-    "explanation": "Komil inson — chuqur bilim, yuksak odob-axloq, vatanparvarlik va ruhiy poklik egasidir.",
+    "explanation": "Komil inson — çuqur bilim, yuksak odob-axloq, vatanparvarlik va ruhiy poklik egasidir.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -21526,16 +21526,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-12-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "8-sinf Milliy istiqlol g'oyasi. Mafkuraviy immunitet",
+    "topic": "8-sinf Milliy istiqlol ğoyasi. Mafkuraviy immunitet",
     "question": "Mafkuraviy immunitet nima?",
     "options": {
-      "A": "Inson qalbini yot va buzg'unchi g'oyalardan himoya qiluvchi ma'naviy qalqon",
-      "B": "Axborot texnologiyalari orqali tarmoqlarni viruslardan saqlovchi dasturiy tizim",
-      "C": "Turli millat va madaniyatlar o'rtasidagi muloqotni cheklovchi ijtimoiy tartib",
-      "D": "An'anaviy qadriyatlarni saqlash maqsadida xorijiy tillarni o'rganishni cheklash"
+      "A": "Inson qalbini yot va buzğunçi ğoyalardan himoya qiluvçi maʼnaviy qalqon",
+      "B": "Axborot texnologiyalari orqali tarmoqlarni viruslardan saqlovçi dasturiy tizim",
+      "C": "Turli millat va madaniyatlar örtasidagi muloqotni çeklovçi ijtimoiy tartib",
+      "D": "Anʼanaviy qadriyatlarni saqlaş maqsadida xorijiy tillarni örganişni çeklaş"
     },
     "answer": "A",
-    "explanation": "Mafkuraviy immunitet — insonni yot mafkuralar, axborot xurujlari va ma'naviy tahdidlardan himoya qiluvchi barqaror e'tiqoddir.",
+    "explanation": "Mafkuraviy immunitet — insonni yot mafkuralar, axborot xurujlari va maʼnaviy tahdidlardan himoya qiluvçi barqaror eʼtiqoddir.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -21543,16 +21543,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-13-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "8-sinf Milliy istiqlol g'oyasi. O'zlikni anglash",
-    "question": "Insonning o'zligini anglashi deganda nimani tushunasiz?",
+    "topic": "8-sinf Milliy istiqlol ğoyasi. Özlikni anglaş",
+    "question": "Insonning özligini anglaşi deganda nimani tuşunasiz?",
     "options": {
-      "A": "Shaxsiy daromadi va iqtisodiy imkoniyatlarini aniq baholay olishi",
-      "B": "O'zining qaysi xalqqa mansubligi, ona tili, madaniyati va tarixiy ildizlarini chuqur his etishi",
-      "C": "O'z milliy an'analarini boshqa xalqlar madaniyatidan ustun qo'yib qiyoslashi",
-      "D": "Jamiyatdagi ijtimoiy mavqei va kasbiy yutuqlarini doimiy targ'ib qilishi"
+      "A": "Şaxsiy daromadi va iqtisodiy imkoniyatlarini aniq baholay olişi",
+      "B": "Özining qaysi xalqqa mansubligi, ona tili, madaniyati va tarixiy ildizlarini çuqur his etişi",
+      "C": "Öz milliy anʼanalarini boşqa xalqlar madaniyatidan ustun qöyib qiyoslaşi",
+      "D": "Jamiyatdagi ijtimoiy mavqei va kasbiy yutuqlarini doimiy tarğib qilişi"
     },
     "answer": "B",
-    "explanation": "O'zlikni anglash — tarixiy ildizlarni, ona tilini, milliy qadriyatlarni bilish va faxrlanish orqali yuzaga keladi.",
+    "explanation": "Özlikni anglaş — tarixiy ildizlarni, ona tilini, milliy qadriyatlarni biliş va faxrlaniş orqali yuzaga keladi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -21560,16 +21560,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-14-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "8-sinf Milliy istiqlol g'oyasi. Yuksak ma'naviyat",
-    "question": "Yuksak ma'naviyatli shaxsning axloqiy yetukligi qaysi tamoyilda eng aniq namoyon bo'ladi?",
+    "topic": "8-sinf Milliy istiqlol ğoyasi. Yuksak maʼnaviyat",
+    "question": "Yuksak maʼnaviyatli şaxsning axloqiy yetukligi qaysi tamoyilda eng aniq namoyon böladi?",
     "options": {
-      "A": "O'z manfaatini jamoa qoidalaridan ustun qo'yishda",
-      "B": "So'z va amal birligi, halollik hamda ijtimoiy mas'uliyatda",
-      "C": "Barcha qarorlarni faqat tashqi nazorat ostida bajarishda",
-      "D": "Kasbiy vazifalarni rasmiy talab darajasidagina o'tashda"
+      "A": "Öz manfaatini jamoa qoidalaridan ustun qöyişda",
+      "B": "Söz va amal birligi, halollik hamda ijtimoiy masʼuliyatda",
+      "C": "Barça qarorlarni faqat taşqi nazorat ostida bajarişda",
+      "D": "Kasbiy vazifalarni rasmiy talab darajasidagina ötaşda"
     },
     "answer": "B",
-    "explanation": "Halollik, mehr-oqibat, adolat va vatanparvarlik yuksak ma'naviyatning amaliy mezonlaridir.",
+    "explanation": "Halollik, mehr-oqibat, adolat va vatanparvarlik yuksak maʼnaviyatning amaliy mezonlaridir.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -21577,16 +21577,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-15-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "9-sinf Milliy istiqlol g'oyasi. Fuqarolik jamiyati",
+    "topic": "9-sinf Milliy istiqlol ğoyasi. Fuqarolik jamiyati",
     "question": "Fuqarolik jamiyatining eng muhim ustunlaridan biri nima?",
     "options": {
       "A": "Qonun ustuvorligi va inson huquqlarining kafolatlanganligi",
-      "B": "Barcha ijtimoiy masalalarning faqat markaziy davlat organlari orqali hal etilishi",
-      "C": "Nodavlat tashkilotlar faoliyatining vaqtincha to'xtatib turilishi",
-      "D": "Iqtisodiy munosabatlarning ma'muriy buyruqbozlik asosida tartibga solinishi"
+      "B": "Barça ijtimoiy masalalarning faqat markaziy davlat organlari orqali hal etilişi",
+      "C": "Nodavlat taşkilotlar faoliyatining vaqtinça töxtatib turilişi",
+      "D": "Iqtisodiy munosabatlarning maʼmuriy buyruqbozlik asosida tartibga solinişi"
     },
     "answer": "A",
-    "explanation": "Fuqarolik jamiyatida qonun ustuvorligi, so'z erkinligi, jamoat nazorati va inson manfaatlari birlamchi o'rinda turadi.",
+    "explanation": "Fuqarolik jamiyatida qonun ustuvorligi, söz erkinligi, jamoat nazorati va inson manfaatlari birlamçi örinda turadi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -21594,16 +21594,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-16-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "9-sinf Milliy istiqlol g'oyasi. Diniy bag'rikenglik",
-    "question": "O'zbekistonda diniy bag'rikenglik (tolerantlik) tamoyili qanday ta'minlanadi?",
+    "topic": "9-sinf Milliy istiqlol ğoyasi. Diniy bağrikenglik",
+    "question": "Özbekistonda diniy bağrikenglik (tolerantlik) tamoyili qanday taʼminlanadi?",
     "options": {
-      "A": "Diniy e'tiqodlarni butunlay taqiqlash orqali",
-      "B": "Turli din va e'tiqod vakillarining tinch-totuv yashashi va qonun oldida tengligi bilan",
-      "C": "Faqat bir dinga erkinlik berish orqali",
-      "D": "Diniy konfessiyalarni majburiy birlashtirish orqali"
+      "A": "Diniy eʼtiqodlarni butunlay taqiqlaş orqali",
+      "B": "Turli din va eʼtiqod vakillarining tinç-totuv yaşaşi va qonun oldida tengligi bilan",
+      "C": "Faqat bir dinga erkinlik beriş orqali",
+      "D": "Diniy konfessiyalarni majburiy birlaştiriş orqali"
     },
     "answer": "B",
-    "explanation": "Konstitutsiyamizga binoan, barcha diniy konfessiyalar qonun oldida teng bo'lib, bag'rikenglik yurtimizdagi tinchlik asosidir.",
+    "explanation": "Konstitutsiyamizga binoan, barça diniy konfessiyalar qonun oldida teng bölib, bağrikenglik yurtimizdagi tinçlik asosidir.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -21611,16 +21611,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-17-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "9-sinf Milliy istiqlol g'oyasi. Millatlararo totuvlik",
-    "question": "O'zbekistonda istiqomat qiluvchi 130 dan ortiq millat va elatlar o'rtasidagi totuvlikning ma'naviy asosi nima?",
+    "topic": "9-sinf Milliy istiqlol ğoyasi. Millatlararo totuvlik",
+    "question": "Özbekistonda istiqomat qiluvçi 130 dan ortiq millat va elatlar örtasidagi totuvlikning maʼnaviy asosi nima?",
     "options": {
-      "A": "O'zbek xalqining bag'rikengligi, mehmondo'stligi va umumiy Vatan tuyg'usi",
-      "B": "Milliy ayirmachilik g'oyalari",
-      "C": "Millatlararo muloqotni cheklash",
-      "D": "Boshqa millatlarni o'z madaniyatidan voz kechishga majburlash"
+      "A": "Özbek xalqining bağrikengligi, mehmondöstligi va umumiy Vatan tuyğusi",
+      "B": "Milliy ayirmaçilik ğoyalari",
+      "C": "Millatlararo muloqotni çeklaş",
+      "D": "Boşqa millatlarni öz madaniyatidan voz keçişga majburlaş"
     },
     "answer": "A",
-    "explanation": "Yagona Vatan tuyg'usi va bag'rikenglik ko'p millatli xalqimizning tinchligi va barqarorligi garovidir.",
+    "explanation": "Yagona Vatan tuyğusi va bağrikenglik köp millatli xalqimizning tinçligi va barqarorligi garovidir.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -21628,16 +21628,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-18-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "10-sinf Ma’naviyat asoslari. Sharqona axloq va odob",
-    "question": "Sharq ma'naviyatida 'Kattaga hurmat, kichikka izzat' qoidasi nima uchun muhim hisoblanadi?",
+    "topic": "10-sinf Maʼnaviyat asoslari. Şarqona axloq va odob",
+    "question": "Şarq maʼnaviyatida «Kattaga hurmat, kiçikka izzat» qoidasi nima uçun muhim hisoblanadi?",
     "options": {
-      "A": "Avlodlar o'rtasidagi uzviylik, mehr-oqibat va jamiyatdagi totuvlikni saqlab qolish uchun",
-      "B": "Kattalarga so'zsiz bo'ysunish majburiyatini yuklash uchun",
-      "C": "Faqatgina rasmiy marosimlarda ko'rsatish uchun",
-      "D": "Kichiklarning huquqlarini cheklash uchun"
+      "A": "Avlodlar örtasidagi uzviylik, mehr-oqibat va jamiyatdagi totuvlikni saqlab qoliş uçun",
+      "B": "Kattalarga sözsiz böysuniş majburiyatini yuklaş uçun",
+      "C": "Faqatgina rasmiy marosimlarda körsatiş uçun",
+      "D": "Kiçiklarning huquqlarini çeklaş uçun"
     },
     "answer": "A",
-    "explanation": "Kattalarga hurmat va kichiklarga shafqat o'zbek xalqining eng oliy milliy axloqiy fazilatlaridan biridir.",
+    "explanation": "Kattalarga hurmat va kiçiklarga şafqat özbek xalqining eng oliy milliy axloqiy fazilatlaridan biridir.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -21645,16 +21645,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-19-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "10-sinf Ma’naviyat asoslari. Milliy g'urur va millatchilik",
-    "question": "Haqiqiy 'Milliy g'urur' bilan 'Millatchilik' (shovinizm) o'rtasidagi asosiy farq nima?",
+    "topic": "10-sinf Maʼnaviyat asoslari. Milliy ğurur va millatçilik",
+    "question": "Haqiqiy «Milliy ğurur» bilan «Millatçilik» (şovinizm) örtasidagi asosiy farq nima?",
     "options": {
-      "A": "Milliy g'urur faqat til va madaniyatga, millatchilik esa faqat iqtisodiyotga taalluqli bo'ladi",
-      "B": "Milliy g'urur va millatchilik o'z xalqiga muhabbat ma'nosida bir-biriga to'liq mos keladi",
-      "C": "Milliy g'urur o'z xalqini sevib, boshqalarni hurmat qiladi, millatchilik esa o'zgalarni kamsitadi",
-      "D": "Millatchilik vatanparvarlikning oliy shakli bo'lib, milliy g'urur uning boshlang'ich bosqichidir"
+      "A": "Milliy ğurur faqat til va madaniyatga, millatçilik esa faqat iqtisodiyotga taalluqli böladi",
+      "B": "Milliy ğurur va millatçilik öz xalqiga muhabbat maʼnosida bir-biriga töliq mos keladi",
+      "C": "Milliy ğurur öz xalqini sevib, boşqalarni hurmat qiladi, millatçilik esa özgalarni kamsitadi",
+      "D": "Millatçilik vatanparvarlikning oliy şakli bölib, milliy ğurur uning boşlanğiç bosqiçidir"
     },
     "answer": "C",
-    "explanation": "Milliy g'urur — o'z xalqi va madaniyati bilan faxrlanish bilan birga boshqa millatlarni e'zozlash demakdir.",
+    "explanation": "Milliy ğurur — öz xalqi va madaniyati bilan faxrlaniş bilan birga boşqa millatlarni eʼzozlaş demakdir.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -21662,16 +21662,16 @@ window.QUESTIONS_DB = [
     "id": "tarb-20-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "11-sinf Ma’naviyat asoslari. Globallashuv va axborot xavfsizligi",
-    "question": "Globallashuv sharoitida yoshlarda 'axborot madaniyati'ni shakllantirish nima uchun dolzarb?",
+    "topic": "11-sinf Maʼnaviyat asoslari. Globallaşuv va axborot xavfsizligi",
+    "question": "Globallaşuv şaroitida yoşlarda «axborot madaniyati»ni şakllantiriş nima uçun dolzarb?",
     "options": {
-      "A": "Internet va ijtimoiy tarmoqlardagi soxta va zararli ma'lumotlarni saralab, to'g'ri xulosa chiqara olishi uchun",
-      "B": "Raqamli qurilmalarning texnik quvvatini oshirish va dasturlarni tezroq ishlashini ta'minlash uchun",
-      "C": "O'quvchilarni raqamli texnologiyalardan va internet tarmog'idan butunlay uzoqlashtirish uchun",
-      "D": "Axborot manbalarini tekshirmasdan, eng ommabop sahifalar xulosasiga tayanish uchun"
+      "A": "Internet va ijtimoiy tarmoqlardagi soxta va zararli maʼlumotlarni saralab, töğri xulosa çiqara olişi uçun",
+      "B": "Raqamli qurilmalarning texnik quvvatini oşiriş va dasturlarni tezroq işlaşini taʼminlaş uçun",
+      "C": "Öquvçilarni raqamli texnologiyalardan va internet tarmoğidan butunlay uzoqlaştiriş uçun",
+      "D": "Axborot manbalarini tekşirmasdan, eng ommabop sahifalar xulosasiga tayaniş uçun"
     },
     "answer": "A",
-    "explanation": "Axborot madaniyati — axborot oqimidan to'g'ri, foydali va xolis ma'lumotni ajrata olish ko'nikmasidir.",
+    "explanation": "Axborot madaniyati — axborot oqimidan töğri, foydali va xolis maʼlumotni ajrata oliş könikmasidir.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -21731,8 +21731,8 @@ window.QUESTIONS_DB = [
     "id": "tarb-24-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "6-mavzu: Xalqaro baholash dasturlari (PISA, TIMSS, PIRLS) topshiriqlari",
-    "question": "Rasmdagi diagrammaga ko'ra, bola kuniga o'rtacha necha daqiqa kitob o'qigan?",
+    "topic": "6-mavzu: Xalqaro baholaş dasturlari (PISA, TIMSS, PIRLS) topşiriqlari",
+    "question": "Rasmdagi diagrammaga köra, bola kuniga örtaça neça daqiqa kitob öqigan?",
     "options": {
       "A": "25",
       "B": "100",
@@ -26939,16 +26939,16 @@ window.QUESTIONS_DB = [
     "id": "tm-tar-6-3",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Ibtidoiy jamiyat va qadimgi O'rta Osiyo",
+    "topic": "DTM va Milliy standart: Ibtidoiy jamiyat va qadimgi Örta Osiyo",
     "question": "Eski Termiz yodgorliklariga qaysi hududlar kiradi?",
     "options": {
-      "A": "Xolchayon, Ayritom",
-      "B": "Qoratepa, Fayzitepa",
+      "A": "Xolçayon, Ayritom",
+      "B": "Afrosiyob, Varaxşa",
       "C": "Qoratepa, Zartepa",
       "D": "Qoratepa, Fayoztepa"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Ibtidoiy jamiyat va qadimgi O'rta Osiyo. To'g'ri javob: Qoratepa, Fayoztepa",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Ibtidoiy jamiyat va qadimgi Örta Osiyo. Töğri javob: Qoratepa, Fayoztepa",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26973,16 +26973,16 @@ window.QUESTIONS_DB = [
     "id": "tm-tar-6-8",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Qadimgi O'rta Osiyo tarixi",
-    "question": "To‘maris qaysi qabila malikasi bo‘lgan?",
+    "topic": "DTM va Milliy standart: Qadimgi Örta Osiyo tarixi",
+    "question": "Tömaris qaysi qabila malikasi bölgan?",
     "options": {
       "A": "Baqtriyaliklar",
       "B": "Massagetlar",
-      "C": "Sog‘dlar",
+      "C": "Soğdlar",
       "D": "Saklar"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar). To'g'ri javob: Massagetlar",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Örta asrlarda Örta Osiyo (Somoniylar, Qoraxoniylar, Xorazmşohlar). Töğri javob: Massagetlar",
     "session": 6,
     "difficulty": "medium"
   },
@@ -27007,8 +27007,8 @@ window.QUESTIONS_DB = [
     "id": "tm-tar-6-10",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar)",
-    "question": "Buyuk ipak yo‘li qaysi asrlarda eng rivojlangan davrini boshdan kechirdi?",
+    "topic": "DTM va Milliy standart: Örta asrlarda Örta Osiyo (Somoniylar, Qoraxoniylar, Xorazmşohlar)",
+    "question": "Buyuk ipak yöli qaysi asrlarda eng rivojlangan davrini boşdan keçirdi?",
     "options": {
       "A": "XIV-XV asrlar",
       "B": "IX-XII asrlar",
@@ -27016,7 +27016,7 @@ window.QUESTIONS_DB = [
       "D": "VII-VIII asrlar"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar). To'g'ri javob: IX-XII asrlar",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Örta asrlarda Örta Osiyo (Somoniylar, Qoraxoniylar, Xorazmşohlar). Töğri javob: IX-XII asrlar",
     "session": 6,
     "difficulty": "medium"
   },
@@ -27025,7 +27025,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Jahon tarixi (XVI–XVII asrlar)",
-    "question": "Eronda poytaxt Tabrizdan Isfahonga ko‘chirilishi qaysi sulola davrida amalga oshirilgan ?",
+    "question": "Eronda poytaxt Tabrizdan Isfahonga köçirilişi qaysi sulola davrida amalga oşirilgan ?",
     "options": {
       "A": "Safaviylar",
       "B": "Sosoniylar",
@@ -27033,7 +27033,7 @@ window.QUESTIONS_DB = [
       "D": "Pahlaviylar"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar). To'g'ri javob: Safaviylar",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Örta asrlarda Örta Osiyo (Somoniylar, Qoraxoniylar, Xorazmşohlar). Töğri javob: Safaviylar",
     "session": 6,
     "difficulty": "medium"
   },
@@ -27041,16 +27041,16 @@ window.QUESTIONS_DB = [
     "id": "tm-tar-6-13",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar)",
-    "question": "995-1221-yillarda Xorazmshohlar davlatining poytaxti qaysi shahar edi?",
+    "topic": "DTM va Milliy standart: Örta asrlarda Örta Osiyo (Somoniylar, Qoraxoniylar, Xorazmşohlar)",
+    "question": "995-1221-yillarda Xorazmşohlar davlatining poytaxti qaysi şahar edi?",
     "options": {
-      "A": "Urganch",
+      "A": "Urganç",
       "B": "Hazorasp",
       "C": "Kat",
       "D": "Xiva"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar). To'g'ri javob: Urganch",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Örta asrlarda Örta Osiyo (Somoniylar, Qoraxoniylar, Xorazmşohlar). Töğri javob: Urganç",
     "session": 6,
     "difficulty": "medium"
   },
@@ -27058,16 +27058,16 @@ window.QUESTIONS_DB = [
     "id": "tm-tar-6-14",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar)",
-    "question": "Qaysi Xorazmshoh o‘z hukmronligining so‘ngida “Davlat kengashi” ta’sis etadi?",
+    "topic": "DTM va Milliy standart: Örta asrlarda Örta Osiyo (Somoniylar, Qoraxoniylar, Xorazmşohlar)",
+    "question": "Qaysi Xorazmşoh öz hukmronligining söngida “Davlat kengaşi” taʼsis etadi?",
     "options": {
-      "A": "Qutbiddin Muhammad.",
-      "B": "Abulg‘oziy Bahodirxon.",
-      "C": "Alovuddin Muhammad.",
-      "D": "Jaloliddin Manguberdi."
+      "A": "Qutbiddin Muhammad",
+      "B": "Abulğoziy Bahodirxon",
+      "C": "Alovuddin Muhammad",
+      "D": "Jaloliddin Manguberdi"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: O'rta asrlarda O'rta Osiyo (Somoniylar, Qoraxoniylar, Xorazmshohlar). To'g'ri javob: Alovuddin Muhammad.",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Örta asrlarda Örta Osiyo (Somoniylar, Qoraxoniylar, Xorazmşohlar). Töğri javob: Alovuddin Muhammad.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -27333,7 +27333,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Huquqiy atamalar",
-    "question": "Lotin tilidan tarjima qilinganda qaysi so'z «tobelikdan ozodlikka chiqish, huquqlarda tenglashish» ma'nosini anglatadi?",
+    "question": "Lotin tilidan tarjima qilinganda qaysi söz «tobelikdan ozodlikka çiqiş, huquqlarda tenglaşiş» maʼnosini anglatadi?",
     "options": {
       "A": "Emansipatsiya",
       "B": "Doktorant",
@@ -27341,7 +27341,7 @@ window.QUESTIONS_DB = [
       "D": "Apatrid"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Huquqiy atamalar. To'g'ri javob: Emansipatsiyasi",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Huquqiy atamalar. Töğri javob: Emansipatsiyasi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -27350,7 +27350,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Inson huquqlari institutlari",
-    "question": "Ombudsmanning huquqlari to'g'ri berilgan javobni toping. 1) shikoyatlarni ko'rib chiqish; 2) ariza beruvchi o'z huquqlari, erkinliklari va qonuniy manfaatlarini himoya qilish uchun foydalanishi mumkin bo'lgan vositalar va yo'llarni ko'rsatish; 3) shikoyat arizasini mohiyat yuzasidan hal qilish vakolati bo'lgan tashkilot yoki mansabdor shaxsga berish; 4) ariza beruvchini huquq va qonuniy manfaatlariga daxl qiluvchi hujjatlar, qarorlar va boshqa materiallar bilan tanishtirish; 5) rad etish sabablarini majburiy tarzda ko'rsatgan holda shikoyatni ko'rib chiqishni rad etish; 6) qonunchilikka xilof bo'lmagan boshqacha choralar qo'llash; 7) qonun loyihalarining umumxalq muhokamasida erkin ishtirok etish;",
+    "question": "Ombudsmanning huquqlari töğri berilgan javobni toping. 1) şikoyatlarni körib çiqiş; 2) ariza beruvçi öz huquqlari, erkinliklari va qonuniy manfaatlarini himoya qiliş uçun foydalanişi mumkin bölgan vositalar va yöllarni körsatiş; 3) şikoyat arizasini mohiyat yuzasidan hal qiliş vakolati bölgan taşkilot yoki mansabdor şaxsga beriş; 4) ariza beruvçini huquq va qonuniy manfaatlariga daxl qiluvçi hujjatlar, qarorlar va boşqa materiallar bilan taniştiriş; 5) rad etiş sabablarini majburiy tarzda körsatgan holda şikoyatni körib çiqişni rad etiş; 6) qonunçilikka xilof bölmagan boşqaça çoralar qöllaş; 7) qonun loyihalarining umumxalq muhokamasida erkin iştirok etiş;",
     "options": {
       "A": "1,2,3,4,5,6",
       "B": "1,2,3,5,6,7",
@@ -27358,7 +27358,7 @@ window.QUESTIONS_DB = [
       "D": "1,2,3,4,5,6,7"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Inson huquqlari institutlari. To'g'ri javob: 1,2,3,4,5,6",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Inson huquqlari institutlari. Töğri javob: 1,2,3,4,5,6",
     "session": 6,
     "difficulty": "medium"
   },
@@ -27367,15 +27367,15 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Inson huquqlari institutlari",
-    "question": "Inson huquqlari sohasidagi normativ-huquqiy hujjatlarni takomillashtirish qaysi davlat tashkilotining asosiy vazifalaridan biri etib belgilangan?",
+    "question": "Inson huquqlari sohasidagi normativ-huquqiy hujjatlarni takomillaştiriş qaysi davlat taşkilotining asosiy vazifalaridan biri etib belgilangan?",
     "options": {
       "A": "Vazirlar Mahkamasi",
-      "B": "Inson huquqlari bo'yicha Milliy markaz",
+      "B": "Inson huquqlari böyiça Milliy markaz",
       "C": "Adliya vazirligi",
       "D": "Ombudsman"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Inson huquqlari institutlari. To'g'ri javob: Inson huquqlari bo'yicha Milliy markaz",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Inson huquqlari institutlari. Töğri javob: Inson huquqlari böyiça Milliy markaz",
     "session": 6,
     "difficulty": "medium"
   },
@@ -27401,15 +27401,15 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Inson huquqlari institutlari",
-    "question": "Ombudsman davlat organlari tomonidan inson huquqlariga rioya etilishi ustidan qanday nazoratni amalga oshiradi?",
+    "question": "Ombudsman davlat organlari tomonidan inson huquqlariga rioya etilişi ustidan qanday nazoratni amalga oşiradi?",
     "options": {
-      "A": "Oliy Majlis nazorati",
-      "B": "parlament nazorati",
-      "C": "qonunchilik nazorati",
+      "A": "Prokuror nazorati",
+      "B": "Parlament nazorati",
+      "C": "Qonunçilik nazorati",
       "D": "Inson huquqlari monitoringi"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Inson huquqlari institutlari. To'g'ri javob: parlament nazorati",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Inson huquqlari institutlari. Töğri javob: parlament nazorati",
     "session": 6,
     "difficulty": "medium"
   },
@@ -27435,15 +27435,15 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Inson huquqlari institutlari",
-    "question": "Inson huquqlari bo'yicha Milliy markaz qanday masalalar bo'yicha milliy ma'ruzalarni tayyorlaydi?",
+    "question": "Inson huquqlari böyiça Milliy markaz qanday masalalar böyiça milliy maʼruzalarni tayyorlaydi?",
     "options": {
-      "A": "inson huquqlari bo'yicha mintaqalararo ma'ruzalar",
-      "B": "inson huquqlariga rioya etilishi va himoya qilinmasligi",
-      "C": "kelib tushgan shikoyatlar va ularni bartaraf etish yo'llari",
-      "D": "inson huquqlariga rioya etilishi va himoya qilinishi"
+      "A": "Inson huquqlari böyiça mintaqalararo maʼruzalar",
+      "B": "Inson huquqlariga rioya etilişi va himoya qilinmasligi",
+      "C": "Kelib tuşgan şikoyatlar va ularni bartaraf etiş yöllari",
+      "D": "Inson huquqlariga rioya etilişi va himoya qilinişi"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Inson huquqlari institutlari. To'g'ri javob: inson huquqlariga rioya etilishi va himoya qilinishi",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Inson huquqlari institutlari. Töğri javob: inson huquqlariga rioya etilişi va himoya qilinişi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -27486,15 +27486,15 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Inson huquqlari institutlari",
-    "question": "Milliy Markaz inson huquqlarini himoya qilish bo'yicha qaysi subyektga O'zbekiston Respublikasining milliy ma'ruzalarini yuboradi? (Inson huquqlari bo'yicha O'zbekiston Respublikasi Milliy markazi to'g'risidagi nizom, 11-band)",
+    "question": "Milliy Markaz inson huquqlarini himoya qiliş böyiça qaysi subyektga Özbekiston Respublikasining milliy maʼruzalarini yuboradi? (Inson huquqlari böyiça Özbekiston Respublikasi Milliy markazi töğrisidagi nizom, 11-band)",
     "options": {
       "A": "Adliya vazirligi",
       "B": "Oliy Majlis",
-      "C": "O'zbekiston Prezidenti",
-      "D": "xalqaro tuzilmalar"
+      "C": "Özbekiston Prezidenti",
+      "D": "Xalqaro tuzilmalar"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Inson huquqlari institutlari. To'g'ri javob: xalqaro tuzilmalar",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Inson huquqlari institutlari. Töğri javob: xalqaro tuzilmalar",
     "session": 6,
     "difficulty": "medium"
   },
@@ -27520,15 +27520,15 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Fuqarolik huquqi asoslari",
-    "question": "Oldi-sotdi shartnomasida xaridorning asosiy majburiyati o'rniga «?» qo'yilgan. Qaysi javob to'g'ri?",
+    "question": "Oldi-sotdi şartnomasida xaridorning asosiy majburiyati örniga «?» qöyilgan. Qaysi javob töğri?",
     "options": {
-      "A": "Mahsulot uchun haq to'laydi",
-      "B": "Mahsulotni ishlab chiqaradi",
+      "A": "Mahsulot uçun haq tölaydi",
+      "B": "Mahsulotni işlab çiqaradi",
       "C": "Soliq undiradi",
-      "D": "Sud qarorini chiqaradi"
+      "D": "Sud qarorini çiqaradi"
     },
     "answer": "A",
-    "explanation": "Xaridor sotib olingan mahsulot uchun kelishilgan narxni to'laydi.",
+    "explanation": "Xaridor sotib olingan mahsulot uçun kelişilgan narxni tölaydi.",
     "session": 6,
     "difficulty": "medium",
     "image": "assets/questions/s6_huq_shartnoma.svg"
@@ -27555,16 +27555,16 @@ window.QUESTIONS_DB = [
     "id": "tm-huq-6-15",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Fuqarolarning konstitutsiyaviy huquq va burchlari",
-    "question": "Rasmdagi to'rtta ibora ichidan qaysi biri fuqaroning majburiyatiga kiradi?",
+    "topic": "DTM va Milliy standart: Fuqarolarning konstitutsiyaviy huquq va burçlari",
+    "question": "Rasmdagi törtta ibora içidan qaysi biri fuqaroning majburiyatiga kiradi?",
     "options": {
-      "A": "Yashash huquqi",
-      "B": "Ta'lim olish huquqi",
+      "A": "Yaşaş huquqi",
+      "B": "Taʼlim oliş huquqi",
       "C": "Mulkka egalik huquqi",
-      "D": "Konstitutsiyaga rioya qilish"
+      "D": "Konstitutsiyaga rioya qiliş"
     },
     "answer": "D",
-    "explanation": "Konstitutsiya va qonunlarga rioya qilish — fuqaroning majburiyati; qolganlari huquqlar.",
+    "explanation": "Konstitutsiya va qonunlarga rioya qiliş — fuqaroning majburiyati; qolganlari huquqlar.",
     "session": 6,
     "difficulty": "medium",
     "image": "assets/questions/s6_huq_majb.svg"
@@ -29914,17 +29914,17 @@ window.QUESTIONS_DB = [
     "id": "bmba-tar-10-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "O‘rta Osiyo davlatlarining XIX asr tarixiga xos bo‘lgan ma’lumotni aniqlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix böyiça namunaviy test",
+    "question": "Örta Osiyo davlatlarining XIX asr tarixiga xos bölgan maʼlumotni aniqlang.",
     "image": null,
     "options": {
-      "A": "Andijon qo‘zg‘olonining chor hukumati tomonidan bostirilishi",
-      "B": "Xivaning so‘nggi xonining taxtga o‘tirishi",
-      "C": "Markazi Qo‘qon shahri bo‘lgan Turkiston Muxtoriyatining e’lon qilinishi",
-      "D": "Buxoro amirligida so‘nggi amir hukmronligining boshlanishi"
+      "A": "Andijon qözğolonining çor hukumati tomonidan bostirilişi",
+      "B": "Xivaning sönggi xonining taxtga ötirişi",
+      "C": "Markazi Qöqon şahri bölgan Turkiston Muxtoriyatining eʼlon qilinişi",
+      "D": "Buxoro amirligida sönggi amir hukmronligining boşlanişi"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Andijon qo‘zg‘olonining chor hukumati tomonidan bostirilishi",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: Andijon qözğolonining çor hukumati tomonidan bostirilişi",
     "session": 6,
     "difficulty": "hard"
   },
@@ -29950,8 +29950,8 @@ window.QUESTIONS_DB = [
     "id": "bmba-tar-21-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "O‘rtayer dengizi sohilida vujudga kelgan va finikiyaliklar savdo markazi bo‘lgan shaharni aniqlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix böyiça namunaviy test",
+    "question": "Örtayer dengizi sohilida vujudga kelgan va finikiyaliklar savdo markazi bölgan şaharni aniqlang.",
     "image": null,
     "options": {
       "A": "Pantikapey",
@@ -29960,7 +29960,7 @@ window.QUESTIONS_DB = [
       "D": "Xersones"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Sidon",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: Sidon",
     "session": 6,
     "difficulty": "hard"
   },
@@ -29986,17 +29986,17 @@ window.QUESTIONS_DB = [
     "id": "bmba-tar-28-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Jadvalda Xiva shahrining mashhur tarixiy majmuasi o'rniga «?» qo'yilgan. U qaysi?",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix böyiça namunaviy test",
+    "question": "Jadvalda Xiva şahrining maşhur tarixiy majmuasi örniga «?» qöyilgan. U qaysi?",
     "image": "assets/questions/s6_tar_obida.svg",
     "options": {
       "A": "Registon",
-      "B": "Go'ri Amir",
-      "C": "Ichan-Qal'a",
-      "D": "Shohi Zinda"
+      "B": "Göri Amir",
+      "C": "Içan-Qalʼa",
+      "D": "Şohi Zinda"
     },
     "answer": "C",
-    "explanation": "Xivaning tarixiy markazi — Ichan-Qal'a.",
+    "explanation": "Xivaning tarixiy markazi — Içan-Qalʼa.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33856,8 +33856,8 @@ window.QUESTIONS_DB = [
     "id": "vz-tar-3-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_tar_03.png",
     "options": {
       "A": "A variant",
@@ -33866,7 +33866,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) Yustinian I",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) Yustinian I",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33892,8 +33892,8 @@ window.QUESTIONS_DB = [
     "id": "vz-tar-5-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_tar_05.png",
     "options": {
       "A": "A variant",
@@ -33902,7 +33902,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 1-a, 2-c, 3-f, 4-h, 5-i",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) 1-a, 2-c, 3-f, 4-h, 5-i",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33928,8 +33928,8 @@ window.QUESTIONS_DB = [
     "id": "vz-tar-7-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_tar_07.png",
     "options": {
       "A": "A variant",
@@ -33938,7 +33938,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) V. Vilson",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) V. Vilson",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33964,8 +33964,8 @@ window.QUESTIONS_DB = [
     "id": "vz-tar-9-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_tar_09.png",
     "options": {
       "A": "A variant",
@@ -33974,7 +33974,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 1-b, 2-d, 3-e, 4-g, 5-i",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) 1-b, 2-d, 3-e, 4-g, 5-i",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34000,8 +34000,8 @@ window.QUESTIONS_DB = [
     "id": "vz-tar-13-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_tar_13.png",
     "options": {
       "A": "A variant",
@@ -34010,7 +34010,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 1, 3, 5",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) 1, 3, 5",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34036,8 +34036,8 @@ window.QUESTIONS_DB = [
     "id": "vz-tar-15-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_tar_15.png",
     "options": {
       "A": "A variant",
@@ -34046,7 +34046,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 1, 2, 4, 6",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) 1, 2, 4, 6",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34072,8 +34072,8 @@ window.QUESTIONS_DB = [
     "id": "vz-tar-17-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_tar_17.png",
     "options": {
       "A": "A variant",
@@ -34082,7 +34082,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) a-3, b-11, c-12, d-8, e-4, f-16, g-9, h-14, i-18, j-5, k-10, l-19",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) a-3, b-11, c-12, d-8, e-4, f-16, g-9, h-14, i-18, j-5, k-10, l-19",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34108,8 +34108,8 @@ window.QUESTIONS_DB = [
     "id": "vz-tar-19-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_tar_19.png",
     "options": {
       "A": "A variant",
@@ -34118,7 +34118,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) T. Risqulov",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) T. Risqulov",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34144,8 +34144,8 @@ window.QUESTIONS_DB = [
     "id": "vz-tar-22-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_tar_22.png",
     "options": {
       "A": "A variant",
@@ -34154,7 +34154,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 1, 4, 5",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) 1, 4, 5",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34180,8 +34180,8 @@ window.QUESTIONS_DB = [
     "id": "vz-tar-25-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_tar_25.png",
     "options": {
       "A": "A variant",
@@ -34190,7 +34190,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 2, 3",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) 2, 3",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34216,8 +34216,8 @@ window.QUESTIONS_DB = [
     "id": "vz-tar-29-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_tar_29.png",
     "options": {
       "A": "A variant",
@@ -34226,7 +34226,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) \"Dastur ul-amal\"",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) \"Dastur ul-amal\"",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34252,8 +34252,8 @@ window.QUESTIONS_DB = [
     "id": "vz-tar-31-s6",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Tarix böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_tar_31.png",
     "options": {
       "A": "A variant",
@@ -34262,7 +34262,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 1-b, 2-d, 3-f, 4-g",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) 1-b, 2-d, 3-f, 4-g",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34306,8 +34306,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-2-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_02.png",
     "options": {
       "A": "A variant",
@@ -34316,7 +34316,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 1, 3, 5, 6",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) 1, 3, 5, 6",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34342,8 +34342,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-4-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_04.png",
     "options": {
       "A": "A variant",
@@ -34352,7 +34352,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) yuridik majburiyat",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) yuridik majburiyat",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34378,8 +34378,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-6-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_06.png",
     "options": {
       "A": "A variant",
@@ -34388,7 +34388,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) a-1, b-2",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) a-1, b-2",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34414,8 +34414,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-8-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_08.png",
     "options": {
       "A": "A variant",
@@ -34424,7 +34424,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) a-2, b-4",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) a-2, b-4",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34450,8 +34450,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-10-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_10.png",
     "options": {
       "A": "A variant",
@@ -34460,7 +34460,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 1, 4",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) 1, 4",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34486,8 +34486,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-12-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_12.png",
     "options": {
       "A": "A variant",
@@ -34496,7 +34496,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) har kimga ilmiy, texnikaviy va badiiy ijod erkinligi, madaniyat yutuqlaridan foydalanish huquqi kafolatlanadi",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) har kimga ilmiy, texnikaviy va badiiy ijod erkinligi, madaniyat yutuqlaridan foydalaniş huquqi kafolatlanadi",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34522,8 +34522,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-14-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_14.png",
     "options": {
       "A": "A variant",
@@ -34532,7 +34532,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 1, 2, 4, 6",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) 1, 2, 4, 6",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34558,8 +34558,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-16-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_16.png",
     "options": {
       "A": "A variant",
@@ -34568,7 +34568,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 2, 4",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) 2, 4",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34594,8 +34594,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-18-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_18.png",
     "options": {
       "A": "A variant",
@@ -34604,7 +34604,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) har bir bola uchun undiriladigan aliment miqdori qonunchilik bilan belgilangan mehnatga haq to‘lash eng kam miqdorining 28,6 foizidan kam bo‘lmasligi kerak",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) har bir bola uçun undiriladigan aliment miqdori qonunçilik bilan belgilangan mehnatga haq tölaş eng kam miqdorining 28,6 foizidan kam bölmasligi kerak",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34630,8 +34630,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-20-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_20.png",
     "options": {
       "A": "A variant",
@@ -34640,7 +34640,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 2, 4",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) 2, 4",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34666,8 +34666,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-22-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_22.png",
     "options": {
       "A": "A variant",
@@ -34676,7 +34676,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) a-1, 3, 5; b-2, 4, 6",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) a-1, 3, 5; b-2, 4, 6",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34702,8 +34702,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-25-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_25.png",
     "options": {
       "A": "A variant",
@@ -34712,7 +34712,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) I-b, d, f; II-a, c, e",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) I-b, d, f; II-a, c, e",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34738,8 +34738,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-27-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_27.png",
     "options": {
       "A": "A variant",
@@ -34748,7 +34748,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 2, 3, 6",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) 2, 3, 6",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34774,8 +34774,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-29-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_29.png",
     "options": {
       "A": "A variant",
@@ -34784,7 +34784,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 1, 4",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) 1, 4",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34810,8 +34810,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-32-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_32.png",
     "options": {
       "A": "A variant",
@@ -34820,7 +34820,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 1-a, 2-c, 3-e, 4-g, 5-i",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) 1-a, 2-c, 3-e, 4-g, 5-i",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34846,8 +34846,8 @@ window.QUESTIONS_DB = [
     "id": "vz-huq-34-s6",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Huquq böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_huq_34.png",
     "options": {
       "A": "A variant",
@@ -34856,7 +34856,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 100 foizidan kam bo‘lmagan",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) 100 foizidan kam bölmagan",
     "session": 6,
     "difficulty": "hard"
   },
