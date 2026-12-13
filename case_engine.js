@@ -403,7 +403,6 @@
       function bandTxt(t) {
         if (!np) return '';
         var b = bandState(t);
-        if (b.every(function (x) { return x === 'ok'; })) return ' Bandlar: 1) 2) 3) 4) ✓';
         return ' Bandlar: ' + b.map(function (x, i) { return (i + 1) + ') ' + (x === 'ok' ? '✓' : x === 'empty' ? "bo'sh" : "yo'q"); }).join(', ') + '.';
       }
       function upd() {
