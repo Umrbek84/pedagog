@@ -1730,9 +1730,9 @@ window.QUESTIONS_DB = [
     "question": "Bir xil qöşiluvçilarning yiğindisini topiş qaysi amal bilan almaştiriladi?",
     "options": {
       "A": "Köpaytiriş amali bilan",
-      "B": "Ayiriş amali bilan",
+      "B": "Ayiriş va qöşiş amallari bilan",
       "C": "Taqqoslaş amali bilan",
-      "D": "Böliş amali bilan"
+      "D": "Böliş va qoldiqni topiş amali bilan"
     },
     "answer": "A",
     "explanation": "2-sinf Matematika: bir xil qöşiluvçilar yiğindisi köpaytiriş bilan almaştiriladi (masalan, 3 + 3 + 3 = 3 · 3)."
@@ -1783,7 +1783,7 @@ window.QUESTIONS_DB = [
       "A": "Meva, daraxt va ösimlik nomlari",
       "B": "Kişi ismlari, şahar va daryo nomlari",
       "C": "Rang, şakl va hajm bildiruvçi sözlar",
-      "D": "Harakat va holat bildiruvçi sözlar"
+      "D": "Harakat, holat va belgi bildiruvçi sözlar"
     },
     "answer": "B",
     "explanation": "Boşlanğiç imlo qoidasi: atoqli otlar (kişi ismlari, şahar, daryo nomlari) doimo boş harf bilan yoziladi."
@@ -1800,7 +1800,7 @@ window.QUESTIONS_DB = [
       "A": "Mart, aprel, may",
       "B": "Sentabr, oktabr, noyabr",
       "C": "Dekabr, yanvar, fevral",
-      "D": "Iyun, iyul, avgust"
+      "D": "Avgust, sentabr va oktabr"
     },
     "answer": "B",
     "explanation": "2-sinf Tabiiy fanlar: kuz oylari — sentabr, oktabr va noyabr."
@@ -1866,7 +1866,7 @@ window.QUESTIONS_DB = [
     "question": "Sözning qöşimçalarsiz qolgan, asosiy luğaviy maʼnoni bildiruvçi qismi nima deb ataladi?",
     "options": {
       "A": "Söz yasovçi qöşimça",
-      "B": "Böğin",
+      "B": "Sözning birinçi böğini",
       "C": "Sözning asosi (özagi)",
       "D": "Şakl yasovçi qöşimça"
     },
@@ -1882,7 +1882,7 @@ window.QUESTIONS_DB = [
     "topic": "3-sinf Matematika. Töğri törtburçak perimetri",
     "question": "Böyi 8 sm, eni 4 sm bölgan töğri törtburçakning perimetri qançaga teng?",
     "options": {
-      "A": "32 sm",
+      "A": "32 kv. sm",
       "B": "16 sm",
       "C": "12 sm",
       "D": "24 sm"
@@ -1900,7 +1900,7 @@ window.QUESTIONS_DB = [
     "question": "«Dono öquvçilar kitobni qiziqib öqimoqdalar.» Uşbu gapda ega va kesim töğri topilgan qatorni aniqlang:",
     "options": {
       "A": "Ega — öquvçilar, kesim — öqimoqdalar",
-      "B": "Ega — dono, kesim — kitobni",
+      "B": "Ega — dono, kesim — kitobni öqimoqdalar",
       "C": "Ega — öquvçilar, kesim — qiziqib",
       "D": "Ega — kitobni, kesim — öqimoqdalar"
     },
@@ -1935,7 +1935,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Töliqsiz bölinma 6, qoldiq 5",
       "B": "Töliqsiz bölinma 7, qoldiq 2",
-      "C": "Töliqsiz bölinma 8, qoldiq 0",
+      "C": "Töliqsiz bölinma 8, qoldiq qolmaydi",
       "D": "Töliqsiz bölinma 7, qoldiq 1"
     },
     "answer": "D",
@@ -2036,7 +2036,7 @@ window.QUESTIONS_DB = [
     "question": "Qaysi gapda uyuşiq bölaklar orasida vergul töğri qöyilgan?",
     "options": {
       "A": "Boğimizda olma anor, nok, va şaftoli ğarq pişdi.",
-      "B": "Boğimizda, olma, anor nok va şaftoli ğarq pişdi.",
+      "B": "Boğimizda, olma, anor nok, va şaftoli ğarq pişdi.",
       "C": "Boğimizda olma, anor, nok va şaftoli ğarq pişdi.",
       "D": "Boğimizda olma anor nok şaftoli ğarq pişdi."
     },
@@ -2106,7 +2106,7 @@ window.QUESTIONS_DB = [
       "A": "Kasb egasi bilan uçraşuv va rolli öyinda kasbni sinab köriş",
       "B": "Kasblar röyxati va taʼriflarini daftarga köçirib yodlaş",
       "C": "Yuqori maoş beradigan kasblar haqida maʼruza tinglaş",
-      "D": "Har bir öquvçining kelajak kasbini öqituvçi belgilaşi"
+      "D": "Har bir öquvçining kelajakdagi kasbini öqituvçi oldindan belgilab berişi"
     },
     "answer": "A",
     "explanation": "Kiçik yoşdagi öquvçi kasbni körib, sinab körib, kasb egasiga savol berib anglaydi; yodlaş va maʼruza qiziqiş uyğotmaydi."
@@ -2121,7 +2121,7 @@ window.QUESTIONS_DB = [
     "question": "Qaysi topşiriq 4C modelidagi «hamkorlik» könikmasini eng köp rivojlantiradi?",
     "options": {
       "A": "Guruhda rollarni taqsimlab, birgalikda «Bizning mahalla» maketini yasaş",
-      "B": "Har bir öquvçi darslikdagi maşqni mustaqil va jim holda bajarişi",
+      "B": "Har bir öquvçi darslikdagi maşqni mustaqil, jim holda va boşqalarga qaramasdan bajarişi",
       "C": "Öqituvçi aytgan qoidani butun sinf bir ovozdan takrorlaşi",
       "D": "Eng tez yeçgan öquvçini doskaga çiqarib, unga namuna sifatida qaraş"
     },
@@ -2292,7 +2292,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "maktabimiz, öquvçilar, gul",
       "B": "ona, bola, uka",
-      "C": "kitoblarim, daftar, sinfdoş",
+      "C": "kitoblarimiz, daftarça, sinfdoş",
       "D": "daftarlar, qalamdon, kitobxon"
     },
     "answer": "D",
@@ -2307,7 +2307,7 @@ window.QUESTIONS_DB = [
     "topic": "Öqiş savodxonligi. PIRLS xalqaro tadqiqoti",
     "question": "PIRLS tadqiqotida öquvçilar qaysi ikki maqsadda öqişi baholanadi?",
     "options": {
-      "A": "Tez öqiş va matnni ovoz çiqarib ifodali öqiş",
+      "A": "Daqiqasiga tez öqiş va matnni ovoz çiqarib ifodali öqiş",
       "B": "Badiiy tajriba uçun va axborot oliş uçun öqiş",
       "C": "Yodlab oliş uçun va köçirib yoziş uçun öqiş",
       "D": "Darslikni öqiş va qöşimça adabiyot öqiş"
@@ -2341,7 +2341,7 @@ window.QUESTIONS_DB = [
     "topic": "Öqiş savodxonligi. Matn tuzilişi",
     "question": "Ertakdagi voqealar ketma-ketligini tiklaş könikmasini tekşiriş uçun qaysi topşiriq eng mos?",
     "options": {
-      "A": "Ertakdagi notaniş sözlarni luğat daftariga köçiriş",
+      "A": "Ertakdagi notaniş sözlarni topib, luğat daftariga köçiriş",
       "B": "Aralaştirilgan rasmlarni voqealar tartibida joylaştiriş",
       "C": "Ertakni bir neça marta ovoz çiqarib ifodali öqiş",
       "D": "Ertak qahramonining rasmini çizib, rangli qalamda böyaş"
@@ -2359,7 +2359,7 @@ window.QUESTIONS_DB = [
     "question": "Quyidagilardan qaysi biri qayta tiklanadigan energiya manbai?",
     "options": {
       "A": "Kömir",
-      "B": "Neft",
+      "B": "Neft mahsulotlari",
       "C": "Tabiiy gaz",
       "D": "Quyoş nuri"
     },
@@ -2392,7 +2392,7 @@ window.QUESTIONS_DB = [
     "topic": "3-sinf Tabiiy fanlar. Hayvonlar",
     "question": "Qaysi hayvonning tana harorati atrof-muhit haroratiga boğliq (sovuqqonli)?",
     "options": {
-      "A": "Muşuk",
+      "A": "Uy muşugi",
       "B": "Toşbaqa",
       "C": "Kaptar",
       "D": "Sigir"
