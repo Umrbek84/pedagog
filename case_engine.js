@@ -152,7 +152,17 @@
   function partMarks(text) { return bandState(text).filter(function (x) { return x === 'ok'; }).length; }
   // Band raqamlari (1) 2) 3) 4)) so'z hisoblanmaydi
   function stripMarks(text) { return String(text || '').replace(/(^|[\s;:.,!?])[1-4]\s*[\)\.:]/g, '$1 '); }
-  function countWords(text) { return (stripMarks(text).trim().match(/\S+/g) || []).length; }
+  // So'zlarni baholovchi bilan aynan bir xil sanash: band raqamlari va topshiriq matnidan ko'chirilgan 3 so'zli iboralar hisoblanmaydi
+  function taskTri(taskText) {
+    if (!taskText) return null;
+    var T = words(taskText);
+    if (T.length < 3) return null;
+    var tri = {};
+    for (var ti = 0; ti + 3 <= T.length; ti++) tri[T[ti] + ' ' + T[ti + 1] + ' ' + T[ti + 2]] = 1;
+    return tri;
+  }
+  function countWords(text, taskText) { return dropCopied(words(stripMarks(text)), taskTri(taskText)).length; }
+  function copiedWords(text, taskText) { var W = words(stripMarks(text)); return W.length - dropCopied(W, taskTri(taskText)).length; }
   var GENERIC = /^(oquvch|dars|mashgul|topshiriq|mezon|baho|baholash|natija|maqsad|sinf|kerak|boshqa|qanday|yozing|hamma)/;
   // aniq element: son yoki case matnidagi aniq so'z (mavzu, asbob, o'quvchi holati)
   function hasConcrete(partWords, caseWords) {
@@ -215,11 +225,7 @@
   function scoreOpen(text, blockKey, caseText, taskText) {
     var rub = rubricFor(blockKey);
     var W = words(stripMarks(text));
-    var tri = null;
-    if (taskText) {
-      var T = words(taskText);
-      if (T.length >= 3) { tri = {}; for (var ti = 0; ti + 3 <= T.length; ti++) tri[T[ti] + ' ' + T[ti + 1] + ' ' + T[ti + 2]] = 1; }
-    }
+    var tri = taskTri(taskText);
     var W0 = W.length;
     W = dropCopied(W, tri);
     var copyShare = W0 ? (W0 - W.length) / W0 : 0;
@@ -405,10 +411,13 @@
         var b = bandState(t);
         return ' Bandlar: ' + b.map(function (x, i) { return (i + 1) + ') ' + (x === 'ok' ? '✓' : x === 'empty' ? "bo'sh" : "yo'q"); }).join(', ') + '.';
       }
+      function cpTxt(t) {
+        return copiedWords(t, q.question) > 0 ? ' Topshiriq matnidan ko\'chirilgan iboralar sanalmaydi.' : '';
+      }
       function upd() {
         var t = ta.value;
-        var n = countWords(t);
-        info.textContent = T('So\'zlar soni: ' + n + (n < 40 ? ' (kamida 40 so\'z yozing)' : '') + '.' + bandTxt(t) + ' Javobni o\'zingiz yozing: nusxa qo\'yish o\'chirilgan.');
+        var n = countWords(t, q.question);
+        info.textContent = T('So\'zlar soni: ' + n + (n < 40 ? ' (kamida 40 so\'z yozing)' : '') + '.' + cpTxt(t) + bandTxt(t) + ' Javobni o\'zingiz yozing: nusxa qo\'yish o\'chirilgan.');
         info.style.color = (np && t.trim() && partMarks(t) < 4) ? '#b45309' : '#64748b';
         if (t.trim()) st.userAnswers[idx] = t; else delete st.userAnswers[idx];
         hooks.save(true); hooks.nav();
@@ -429,8 +438,8 @@
       });
       wrap.appendChild(ta); wrap.appendChild(info);
       container.parentNode.insertBefore(wrap, container.nextSibling);
-      var n0 = countWords(ta.value);
-      info.textContent = T('So\'zlar soni: ' + n0 + (n0 < 25 ? ' (kamida 25–40 so\'z yozish tavsiya etiladi)' : '') + '.' + bandTxt(ta.value) + ' Javobni o\'zingiz yozing: nusxa qo\'yish o\'chirilgan.');
+      var n0 = countWords(ta.value, q.question);
+      info.textContent = T('So\'zlar soni: ' + n0 + (n0 < 25 ? ' (kamida 25–40 so\'z yozish tavsiya etiladi)' : '') + '.' + cpTxt(ta.value) + bandTxt(ta.value) + ' Javobni o\'zingiz yozing: nusxa qo\'yish o\'chirilgan.');
       info.style.color = (np && ta.value.trim() && partMarks(ta.value) < 4) ? '#b45309' : '#64748b';
     }
   }
@@ -483,5 +492,5 @@
     return { total: total, score: Math.round(sum * 10) / 10, full: full, part: part, none: total - full - part };
   }
 
-  window.CaseEngine = { countWords: countWords, bandState: bandState, yy: yy, needsParts: needsParts, partMarks: partMarks, applies: applies, build: build, score: score, isFull: isFull, encode: encode, byId: byId, evalStored: evalStored, scoreOpen: scoreOpen, renderQuestion: renderQuestion, clear: clear, reviewItem: reviewItem, summary: summary, hybridCount: hybridCount, hybridPool: hybridPool, timeLimitFor: timeLimitFor, TIME_LIMIT_MIN: TIME_LIMIT_MIN, _norm: norm };
+  window.CaseEngine = { countWords: countWords, copiedWords: copiedWords, bandState: bandState, yy: yy, needsParts: needsParts, partMarks: partMarks, applies: applies, build: build, score: score, isFull: isFull, encode: encode, byId: byId, evalStored: evalStored, scoreOpen: scoreOpen, renderQuestion: renderQuestion, clear: clear, reviewItem: reviewItem, summary: summary, hybridCount: hybridCount, hybridPool: hybridPool, timeLimitFor: timeLimitFor, TIME_LIMIT_MIN: TIME_LIMIT_MIN, _norm: norm };
 })();

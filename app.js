@@ -2244,7 +2244,7 @@ function openFinishModal() {
     state.activeQuestions.forEach((q, i) => {
       if (q.isCase && q.ctype !== 'mcq') {
         const t = String(state.userAnswers[i] || '').trim();
-        const w = t ? (CaseEngine.countWords ? CaseEngine.countWords(t) : t.split(/\s+/).length) : 0;
+        const w = t ? (CaseEngine.countWords ? CaseEngine.countWords(t, q.question) : t.split(/\s+/).length) : 0;
         if (!w) blank++; else if (w < 25) short++;
         if (w && CaseEngine.needsParts && CaseEngine.needsParts(q) && CaseEngine.partMarks(t) < 4) noParts.push(i + 1);
       }
