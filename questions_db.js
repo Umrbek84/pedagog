@@ -1778,12 +1778,12 @@ window.QUESTIONS_DB = [
     "difficulty": "easy",
     "grade_span": "1-4",
     "topic": "2-sinf Ona tili. Boş harflar imlosi",
-    "question": "Qaysi qatordagi sözlar doimo boş harf bilan yoziladi?",
+    "question": "Qaysi sözlar imlo qoidasiga köra doimo boş harf bilan yoziladi?",
     "options": {
-      "A": "olma, daryo, maktab",
-      "B": "Anvar, Toşkent, Amudaryo",
-      "C": "qizil, katta, yumaloq",
-      "D": "öqidi, yozdi, çizdi"
+      "A": "Meva, daraxt va ösimlik nomlari",
+      "B": "Kişi ismlari, şahar va daryo nomlari",
+      "C": "Rang, şakl va hajm bildiruvçi sözlar",
+      "D": "Harakat va holat bildiruvçi sözlar"
     },
     "answer": "B",
     "explanation": "Boşlanğiç imlo qoidasi: atoqli otlar (kişi ismlari, şahar, daryo nomlari) doimo boş harf bilan yoziladi."
@@ -1833,7 +1833,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Kim? Nima? Kimlar?",
       "B": "Qanday? Qanaqa? Qaysi?",
-      "C": "Neçta? Qança? Neçançi? Qaysi?",
+      "C": "Neçta? Qança? Neçançi? Neçtadan?",
       "D": "Nima qildi? Nima qilyapti?"
     },
     "answer": "D",
@@ -2018,13 +2018,13 @@ window.QUESTIONS_DB = [
     "topic": "3-4-sinf Matematika. Yuzani hisoblaş",
     "question": "Kvadrat şaklidagi tomorqaning perimetri 36 metr bölsa, uning yuzi neça kvadrat metrga teng?",
     "options": {
-      "A": "64 kv metr",
-      "B": "81 kv metr",
-      "C": "36 kv metr",
-      "D": "72 kv metr"
+      "A": "64 kv. m",
+      "B": "81 kv. m",
+      "C": "36 kv. m",
+      "D": "72 kv. m"
     },
     "answer": "B",
-    "explanation": "Kvadrat tomoni 36 : 4 = 9 metr. Yuzi 9 · 9 = 81 kv metr."
+    "explanation": "Kvadrat tomoni 36 : 4 = 9 metr. Yuzi 9 · 9 = 81 kv. m."
   },
   {
     "id": "bt-39-s5",
