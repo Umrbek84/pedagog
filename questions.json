@@ -855,13 +855,13 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "5-sinf Botanika. Urug'ning unib chiqishi",
-    "question": "Urug' unib chiqishi uchun qanday uchta asosiy sharoit zarur?",
+    "topic": "5-sinf Botanika. Uruğning unib çiqişi",
+    "question": "Uruğ unib çiqişi uçun qanday uçta asosiy şaroit zarur?",
     "options": {
       "A": "Suv, havo (kislorod) va yetarli harorat (issiqlik)",
-      "B": "Faqat quyosh nuri",
-      "C": "Faqat qorong'ulik",
-      "D": "Faqat mineral o'g'it"
+      "B": "quyoş nuri",
+      "C": "qoronğulik",
+      "D": "mineral öğit"
     },
     "answer": "A",
     "explanation": "Urug' murtagi nafas olishi uchun kislorod, shishishi uchun namlik va fermentlar faollashuvi uchun issiqlik zarur."
@@ -872,13 +872,13 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "6-sinf Botanika. Zamburug'lar dunyosi",
-    "question": "Zamburug'lar oziqlanish xususiyatiga ko'ra o'simliklardan nimasi bilan farq qiladi?",
+    "topic": "6-sinf Botanika. Zamburuğlar dunyosi",
+    "question": "Zamburuğlar oziqlaniş xususiyatiga köra ösimliklardan nimasi bilan farq qiladi?",
     "options": {
       "B": "Fotosintez qilmaydi, tayyor organik moddalar bilan oziqlanadi (geterotrof)",
-      "A": "Hujayra qobig'iga ega emas",
-      "C": "O'zidan xlorofill ajratadi",
-      "D": "Faqat suvda yashaydi"
+      "A": "Hujayra qobiğiga ega emas",
+      "C": "Özidan xlorofill ajratadi",
+      "D": "suvda yaşaydi"
     },
     "answer": "B",
     "explanation": "Zamburug'larda xloroplastlar bo'lmaydi, ular geterotrof (saprofit yoki parazit) organizmlardir."
@@ -889,11 +889,11 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "7-sinf Zoologiya. Baliqlar nafas olishi",
-    "question": "Suvda erigan kislorod bilan nafas oluvchi baliqlarning asosiy nafas organi nima?",
+    "topic": "7-sinf Zoologiya. Baliqlar nafas olişi",
+    "question": "Suvda erigan kislorod bilan nafas oluvçi baliqlarning asosiy nafas organi nima?",
     "options": {
       "C": "Jabralar",
-      "A": "O'pka",
+      "A": "Öpka",
       "B": "Teri qoplami",
       "D": "Traxeyalar"
     },
@@ -906,12 +906,12 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "7-sinf Zoologiya. Sudralib yuruvchilar",
-    "question": "Sudralib yuruvchilar (kaltakesaklar, ilonlar, toshbaqalar) tanasi qanday qoplangan?",
+    "topic": "7-sinf Zoologiya. Sudralib yuruvçilar",
+    "question": "Sudralib yuruvçilar (kaltakesaklar, ilonlar, toşbaqalar) tanasi qanday qoplangan?",
     "options": {
-      "D": "Quruq, muguz tangachalar yoki qalqonchalar bilan",
+      "D": "Quruq, muguz tangaçalar yoki qalqonçalar bilan",
       "A": "Jun bilan",
-      "B": "Nam shilliq teri bilan",
+      "B": "Nam şilliq teri bilan",
       "C": "Pat qoplami bilan"
     },
     "answer": "D",
@@ -923,13 +923,13 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "8-sinf Odam anatomiyasi. Ovqat hazm qilish",
-    "question": "Odam organizmida ozuqa moddalarining (oqsil, yog', uglevodlar) asosiy hazm bo'lishi va qonga so'rilishi qaysi organda kechadi?",
+    "topic": "8-sinf Odam anatomiyasi. Ovqat hazm qiliş",
+    "question": "Odam organizmida ozuqa moddalarining (oqsil, yoğ, uglevodlar) asosiy hazm bölişi va qonga sörilişi qaysi organda keçadi?",
     "options": {
-      "B": "Ingichka ichakda",
-      "A": "Oshqozonda",
-      "C": "Qizilo'ngachda",
-      "D": "Yo'g'on ichakda"
+      "B": "Ingiçka içakda",
+      "A": "Oşqozonda",
+      "C": "Qizilöngaçda",
+      "D": "Yöğon içakda"
     },
     "answer": "B",
     "explanation": "Ingichka ichak vorsinkalari orqali parchalangan ozuqa moddalari qon va limfaga so'riladi."
@@ -941,12 +941,12 @@
     "difficulty": "easy",
     "grade_span": "5-11",
     "topic": "8-sinf Odam anatomiyasi. Asab tizimi",
-    "question": "Markaziy asab tizimini qaysi organlar tashkil etadi?",
+    "question": "Markaziy asab tizimini qaysi organlar taşkil etadi?",
     "options": {
-      "C": "Bosh miya va orqa miya",
-      "A": "Yurak va o'pka",
-      "B": "Faqat nerv tolalari",
-      "D": "Faqat nerv tugunlari"
+      "C": "Boş miya va orqa miya",
+      "A": "Yurak va öpka",
+      "B": "nerv tolalari",
+      "D": "nerv tugunlari"
     },
     "answer": "C",
     "explanation": "Asab tizimi markaziy (bosh miya va orqa miya) hamda periferik (nervlar va tugunlar) qismlarga bo'linadi."
@@ -957,13 +957,13 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "8-sinf Odam fiziologiyasi. Ayirish tizimi",
-    "question": "Qonni zararli moddalar va ortiqcha suvlardan tozalab, siydik hosil qiluvchi asosiy juft a'zo qaysi?",
+    "topic": "8-sinf Odam fiziologiyasi. Ayiriş tizimi",
+    "question": "Qonni zararli moddalar va ortiqça suvlardan tozalab, siydik hosil qiluvçi asosiy juft aʼzo qaysi?",
     "options": {
       "D": "Buyraklar",
       "A": "Jigar",
-      "B": "Oshqozon osti bezi",
-      "C": "O'pka"
+      "B": "Oşqozon osti bezi",
+      "C": "Öpka"
     },
     "answer": "D",
     "explanation": "Buyrak nefronlari qon plazmasini filtrlab birlamchi va ikkilamchi siydik hosil qiladi."
@@ -975,7 +975,7 @@
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "8-sinf Endokrinologiya. Qalqonsimon bez",
-    "question": "Qalqonsimon bez faoliyati va tiroksin gormoni sintezi uchun qaysi kimyoviy element zarur?",
+    "question": "Qalqonsimon bez faoliyati va tiroksin gormoni sintezi uçun qaysi kimyoviy element zarur?",
     "options": {
       "A": "Yod (I)",
       "B": "Kalsiy (Ca)",
@@ -992,11 +992,11 @@
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "9-sinf Sitologiya. Plazmatik membrana",
-    "question": "Hujayra plazmatik membranasining asosini qanday molekulalar qavati tashkil etadi?",
+    "question": "Hujayra plazmatik membranasining asosini qanday molekulalar qavati taşkil etadi?",
     "options": {
       "C": "Ikki qavatli fosfolipidlar va unga botgan oqsillar",
-      "A": "Faqat bir qavatli uglevodlar",
-      "B": "Faqat nuklein kislotalar",
+      "A": "bir qavatli uglevodlar",
+      "B": "nuklein kislotalar",
       "D": "Kristall mineral tuzlar"
     },
     "answer": "C",
@@ -1008,12 +1008,12 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "9-sinf Sitologiya. Meyoz bo'linish",
-    "question": "Meyoz bo'linish natijasida xromosomalar to'plami qanday o'zgaradi?",
+    "topic": "9-sinf Sitologiya. Meyoz böliniş",
+    "question": "Meyoz böliniş natijasida xromosomalar töplami qanday özgaradi?",
     "options": {
-      "D": "Diploid (2n) to'plamdan gaploid (n) to'plamga kamayadi (reduksiya)",
-      "A": "Nolga tenglashadi",
-      "B": "O'zgarmay qoladi (2n)",
+      "D": "Diploid (2n) töplamdan gaploid (n) töplamga kamayadi (reduksiya)",
+      "A": "Nolga tenglaşadi",
+      "B": "Özgarmay qoladi (2n)",
       "C": "Ikki baravar ortadi (4n)"
     },
     "answer": "D",
@@ -1025,13 +1025,13 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "10-sinf Genetika. O'zgaruvchanlik turlari",
-    "question": "Genotip o'zgarmagan holda tashqi muhit ta'sirida fenotipning o'zgarishi qanday o'zgaruvchanlik deb ataladi?",
+    "topic": "10-sinf Genetika",
+    "question": "Genotip özgarmagan holda taşqi muhit taʼsirida fenotipning özgarişi qanday özgaruvçanlik deb ataladi?",
     "options": {
-      "A": "Modifikatsion (fenotipik) o'zgaruvchanlik",
-      "B": "Kombinativ o'zgaruvchanlik",
-      "C": "Korelyativ o'zgaruvchanlik",
-      "D": "Mutatsion o'zgaruvchanlik"
+      "A": "Modifikatsion (fenotipik) özgaruvçanlik",
+      "B": "Kombinativ özgaruvçanlik",
+      "C": "Korelyativ özgaruvçanlik",
+      "D": "Mutatsion özgaruvçanlik"
     },
     "answer": "A",
     "explanation": "Modifikatsion o'zgaruvchanlik irsiylanmaydi va reaksiya normasi chegarasida namoyon bo'ladi."
@@ -1042,10 +1042,10 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "10-sinf Seleksiya. Geterozis hodisasi",
-    "question": "Turli zot yoki navlarni chatishtirganda birinchi bo'g'in duragaylarining o'sishi, hosildorligi va yashovchanligi ota-onadan ancha ustun bo'lishi nima deyiladi?",
+    "topic": "10-sinf Seleksiya",
+    "question": "Turli zot yoki navlarni çatiştirganda birinçi böğin duragaylarining ösişi, hosildorligi va yaşovçanligi ota-onadan ança ustun bölişi nima deyiladi?",
     "options": {
-      "B": "Geterozis (duragay kuchi)",
+      "B": "Geterozis (duragay kuçi)",
       "A": "Depressiya",
       "C": "Poliploidiya",
       "D": "Inbreeding"
@@ -1059,13 +1059,13 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "10-sinf Virusologiya. Viruslar tuzilishi",
-    "question": "Viruslarning boshqa barcha tirik organizmlardan tub farqi nimada?",
+    "topic": "10-sinf Virusologiya. Viruslar tuzilişi",
+    "question": "Viruslarning boşqa barça tirik organizmlardan tub farqi nimada?",
     "options": {
-      "D": "Hujayraviy tuzilishga ega emas va faqat tirik hujayra ichida ko'payadi",
+      "D": "Hujayraviy tuzilişga ega emas va faqat tirik hujayra içida köpayadi",
       "A": "Ular fotosintez qiladi",
-      "B": "Ularda DNK ham, RNK ham bo'lmaydi",
-      "C": "Ular ko'p hujayrali organizmlardir"
+      "B": "Ularda DNK ham, RNK ham bölmaydi",
+      "C": "Ular köp hujayrali organizmlardir"
     },
     "answer": "D",
     "explanation": "D.I. Ivanovskiy kashf etgan viruslar hujayrasiz hayot shakli bo'lib, obligat hujayra ichi parazitlaridir."
@@ -1076,13 +1076,13 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "11-sinf Evolutsiya. Tabiiy tanlanish",
-    "question": "Ch. Darvin ta'limotiga ko'ra organik olam evolutsiyasining asosiy harakatlantiruvchi kuchi nima?",
+    "topic": "11-sinf Evolutsiya",
+    "question": "Ç. Darvin taʼlimotiga köra organik olam evolutsiyasining asosiy harakatlantiruvçi kuçi nima?",
     "options": {
-      "A": "Yashash uchun kurash va tabiiy tanlanish",
-      "B": "Sun'iy mutagenez",
-      "C": "Faqat organizmlarning ichki intilishi",
-      "D": "Faqat iqlim o'zgarishi"
+      "A": "Yaşaş uçun kuraş va tabiiy tanlaniş",
+      "B": "Sunʼiy mutagenez",
+      "C": "organizmlarning içki intilişi",
+      "D": "iqlim özgarişi"
     },
     "answer": "A",
     "explanation": "Evolutsiyaning uch asosiy omili: irsiyat, o'zgaruvchanlik va tabiiy tanlanishdir."
@@ -1094,10 +1094,10 @@
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "11-sinf Ekologiya. Biotik omillar",
-    "question": "Ikki tur organizmlarining o'zaro foydali va birgalikda yashashi (masalan, lishayniklarda zamburug' va suvo't) qanday nomlanadi?",
+    "question": "Ikki tur organizmlarining özaro foydali va birgalikda yaşaşi (masalan, lişayniklarda zamburuğ va suvöt) qanday nomlanadi?",
     "options": {
       "B": "Simbioz (mutualizm)",
-      "A": "Yirtqichlik",
+      "A": "Yirtqiçlik",
       "C": "Kommensalizm",
       "D": "Parazitizm"
     },
@@ -1110,13 +1110,13 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Genetika. Xromosomaga birikkan irsiylanish",
-    "question": "Daltonizm (rang ajrata olmaslik) retsessiv geni X xromosomada joylashgan (X^d). Sog'lom tashuvchi ona (X^D X^d) va sog'lom ota (X^D Y) oilasida tug'iladigan o'g'il bolalarda kasallik ehtimoli qanday?",
+    "topic": "11-sinf Genetika. Xromosomaga birikkan irsiylaniş",
+    "question": "Daltonizm (rang ajrata olmaslik) retsessiv geni X xromosomada joylaşgan (X^d). Soğlom taşuvçi ona (X^D X^d) va soğlom ota (X^D Y) oilasida tuğiladigan öğil bolalarda kasallik ehtimoli qanday?",
     "options": {
-      "C": "O'g'illarning 50 foizida kasallik uchrashi mumkin",
-      "A": "Barcha o'g'illar 100% kasal bo'ladi",
-      "B": "Barcha o'g'illar 100% sog'lom bo'ladi",
-      "D": "O'g'illarning 25 foizida"
+      "C": "Öğillarning 50 foizida kasallik uçraşi mumkin",
+      "A": "Barça öğillar 100% kasal böladi",
+      "B": "Barça öğillar 100% soğlom böladi",
+      "D": "Öğillarning 25 foizida"
     },
     "answer": "C",
     "explanation": "O'g'il bolalar onadan X xromosomani oladi (X^D Y sog'lom, X^d Y daltonik). Demak o'g'illar orasida nisbat 50% ga 50%."
@@ -1128,12 +1128,12 @@
     "difficulty": "hard",
     "grade_span": "5-11",
     "topic": "11-sinf Molekulyar genetika. Genetik kod xususiyatlari",
-    "question": "Bitta aminokislotaning bir nechta har xil tripletlar (kodonlar) bilan kodlanishi genetik kodning qaysi xususiyati hisoblanadi?",
+    "question": "Bitta aminokislotaning bir neçta har xil tripletlar (kodonlar) bilan kodlanişi genetik kodning qaysi xususiyati hisoblanadi?",
     "options": {
-      "A": "Ayniganlik (ortiqchalik)",
+      "A": "Ayniganlik (ortiqçalik)",
       "B": "Universallik",
-      "C": "Bir ma'nolilik",
-      "D": "Ulanuvchanlik"
+      "C": "Bir maʼnolilik",
+      "D": "Ulanuvçanlik"
     },
     "answer": "A",
     "explanation": "Genetik kodda 61 ta ma'noli kodon 20 xil aminokislotani kodlaydi, bu kodning ayniganligi (degeneracy) deyiladi."
@@ -1144,12 +1144,12 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Fotosintez. Qorong'ilik bosqichi (Kalvin sikli)",
-    "question": "Fotosintezning qorong'ilik bosqichida karbonat angidrid (CO₂) ning qaytarilishi natijasida qanday yakuniy organik modda sintezlanadi?",
+    "topic": "11-sinf Fotosintez. Qoronğilik bosqiçi (Kalvin sikli)",
+    "question": "Fotosintezning qoronğilik bosqiçida karbonat angidrid (CO₂) ning qaytarilişi natijasida qanday yakuniy organik modda sintezlanadi?",
     "options": {
       "B": "Glyukoza (uglevod)",
-      "A": "Faqat kislorod",
-      "C": "Faqat suv",
+      "A": "kislorod",
+      "C": "suv",
       "D": "ATF"
     },
     "answer": "B",
@@ -1161,8 +1161,8 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Evolutsiya yo'nalishlari. Aromorfoz",
-    "question": "Tirik organizmlarning tuzilish darajasini keskin oshirib, ularga yangi yashash muhitlarini egallash imkonini bergan yirik evolutsion o'zgarish nima?",
+    "topic": "11-sinf Evolutsiya yönalişlari",
+    "question": "Tirik organizmlarning tuziliş darajasini keskin oşirib, ularga yangi yaşaş muhitlarini egallaş imkonini bergan yirik evolutsion özgariş nima?",
     "options": {
       "C": "Aromorfoz (Arogenez)",
       "A": "Umumiy degeneratsiya",
@@ -1178,13 +1178,13 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Biologiya va biotexnologiya. Gen muhandisligi",
-    "question": "Bakteriya plazmidasiga odamning insulin ishlab chiqaruvchi genini kiritish orqali tibbiy dori vositalarini olish sohasi qanday ataladi?",
+    "topic": "11-sinf Biologiya va biotexnologiya",
+    "question": "Bakteriya plazmidasiga odamning insulin işlab çiqaruvçi genini kiritiş orqali tibbiy dori vositalarini oliş sohasi qanday ataladi?",
     "options": {
       "D": "Gen muhandisligi (rekombinant DNK biotexnologiyasi)",
       "A": "Hujayra seleksiyasi",
       "B": "Gibridologik tahlil",
-      "C": "Klonal ko'paytirish"
+      "C": "Klonal köpaytiriş"
     },
     "answer": "D",
     "explanation": "Gen muhandisligi orqali E. coli bakteriyalariga inson genlari kiritilib, sanoat miqyosida inson insulini olinadi."
@@ -1194,13 +1194,13 @@
     "subject": "Biologiya",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'lim jarayonida generativ sun'iy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanishda 'akademik halollik' tamoyili nimani talab qiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ÇatGPT, Ustoz AI) vositalaridan foydalanişda ʼakademik halollikʼ tamoyili nimani talab qiladi?",
     "options": {
-      "B": "AI yaratgan ma'lumot yoki g'oyadan foydalanilganda manbani ochiq ko'rsatish va mualliflik huquqini hurmat qilish",
-      "A": "Barcha dars ishlanmalarini faqat sun'iy intellektga yozdirib, o'qituvchi tahlilidan o'tkazmaslik",
-      "C": "AI yozgan insho yoki referatni o'zining mualliflik ishi sifatida to'g'ridan-to'g'ri topshirish",
-      "D": "Sun'iy intellektdan foydalanishni sinfda butunlay yashirin saqlash"
+      "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
+      "A": "Barça dars işlanmalarini sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik",
+      "C": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş",
+      "D": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş"
     },
     "answer": "B",
     "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
@@ -1211,13 +1211,13 @@
     "subject": "Biologiya",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Sun'iy intellekt modellarida uchraydigan 'gallyutsinatsiya' (hallucination) tushunchasi nimani anglatadi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Sunʼiy intellekt modellarida uçraydigan ʼgallyutsinatsiyaʼ (hallucination) tuşunçasi nimani anglatadi?",
     "options": {
-      "C": "Tizimning mutlaqo to'qima, haqiqatga to'g'ri kelmaydigan ma'lumotlarni ishonchli ohangda yaratib berishi",
-      "A": "O'quvchining kompyuter oldida charchab qolishi",
-      "B": "Dasturning tez va xatosiz ishlash ko'rsatkichining ortishi",
-      "D": "Matn shrifti va formatining buzilib ko'rinishi"
+      "C": "Tizimning mutlaqo töqima, haqiqatga töğri kelmaydigan maʼlumotlarni işonçli ohangda yaratib berişi",
+      "A": "Öquvçining kompyuter oldida çarçab qolişi",
+      "B": "Dasturning tez va xatosiz işlaş körsatkiçining ortişi",
+      "D": "Matn şrifti va formatining buzilib körinişi"
     },
     "answer": "C",
     "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
@@ -1228,13 +1228,13 @@
     "subject": "Biologiya",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda o'quvchilar shaxsiy ma'lumotlari (privacy) xavfsizligini ta'minlashda o'qituvchining qaysi harakati qat'iyan man etiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlimda öquvçilar şaxsiy maʼlumotlari (privacy) xavfsizligini taʼminlaşda öqituvçining qaysi harakati qatʼiyan man etiladi?",
     "options": {
-      "D": "O'quvchilarning ismi, familiyasi, yashash manzili va shaxsiy ma'lumotlarini ochiq AI platformalariga kiritish",
-      "A": "Ta'limiy maqsadlar uchun shaxssizlashtirilgan namunaviy savollar tuzish",
-      "B": "Faqat umumiy mavzular bo'yicha mashqlar yaratish uchun so'rov kiritish",
-      "C": "O'quvchilarga raqamli xavfsizlik va ma'lumotlar himoyasi qoidalarini tushuntirish"
+      "D": "Öquvçilarning ismi, familiyasi, yaşaş manzili va şaxsiy maʼlumotlarini oçiq AI platformalariga kiritiş",
+      "A": "Taʼlimiy maqsadlar uçun şaxssizlaştirilgan namunaviy savollar tuziş",
+      "B": "umumiy mavzular böyiça maşqlar yaratiş uçun sörov kiritiş",
+      "C": "Öquvçilarga raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş"
     },
     "answer": "D",
     "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
@@ -1245,13 +1245,13 @@
     "subject": "Biologiya",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Biologiya darslarida o'quvchilarning sun'iy intellekt vositalarida tayyorlangan mustaqil ishlarini baholashda pedagog qaysi eng ishonchli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Biologiya darslarida öquvçilarning sunʼiy intellekt vositalarida tayyorlangan mustaqil işlarini baholaşda pedagog qaysi eng işonçli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
     "options": {
-      "A": "Olingan natijani og'zaki himoya qildirish, dalillash jarayoni va shaxsiy tanqidiy xulosalarni tekshirish",
-      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholash",
-      "C": "Faqat onlayn plagiat tekshiruvchi dastur foiziga ko'r-ko'rona ishonish",
-      "D": "Matn chiroyli shriftda rasmiylashtirilganiga qarab yuqori ball qo'yish"
+      "A": "Olingan natijani oğzaki himoya qildiriş, dalillaş jarayoni va şaxsiy tanqidiy xulosalarni tekşiriş",
+      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholaş",
+      "C": "onlayn plagiat tekşiruvçi dastur foiziga kör-körona işoniş",
+      "D": "Matn çiroyli şriftda rasmiylaştirilganiga qarab yuqori ball qöyiş"
     },
     "answer": "A",
     "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni o'quvchi qanchalik chuqur tushungani, dalillay olishi va himoya qila olishi orqali aniqlanadi.",
@@ -1262,13 +1262,13 @@
     "subject": "Biologiya",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda sun'iy intellektning 'tarafkashligi' (algorithmic bias) qanday xavf tug'diradi va pedagog undan qanday himoyalanishi lozim?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlimda sunʼiy intellektning ʼtarafkaşligiʼ (algorithmic bias) qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
     "options": {
-      "C": "O'rgatilgan ma'lumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berishi mumkin; pedagog har bir javobni xolis tekshirishi kerak",
-      "A": "Faqat bir xil modeldan foydalanib, boshqa muqobil manbalarga murojaat qilmaslik lozim",
-      "B": "Sun'iy intellekt hech qachon xato qilmaydi, shuning uchun pedagog uning xulosalariga to'liq ishonishi shart",
-      "D": "Sun'iy intellekt faqat kompyuter protsessorini qizdirib yuborishi mumkin; buning uchun sovutgichni yoqish kerak"
+      "C": "Örgatilgan maʼlumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
+      "A": "bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmaslik lozim",
+      "B": "Sunʼiy intellekt xato qilmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart",
+      "D": "Sunʼiy intellekt kompyuter protsessorini qizdirib yuborişi mumkin; buning uçun sovutgiçni yoqiş kerak"
     },
     "answer": "C",
     "explanation": "Algoritmik tarafkashlik jamiyatdagi mavjud stereotiplarni takrorlashi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarishi shart.",
@@ -4958,8 +4958,8 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "6-11",
-    "topic": "6-sinf Fizika. Haroratni o'lchash",
-    "question": "Haroratni o'lchash uchun qaysi asbob ishlatiladi?",
+    "topic": "6-sinf Fizika. Haroratni ölçaş",
+    "question": "Haroratni ölçaş uçun qaysi asbob işlatiladi?",
     "options": {
       "A": "Termometr",
       "B": "Barometr",
@@ -4975,12 +4975,12 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "6-11",
-    "topic": "7-sinf Mexanika. Inersiya hodisasi",
-    "question": "Tashqi kuchlar ta'siri bo'lmaganda jismning o'zining tinch yoki to'g'ri chiziqli tekis harakat holatini saqlash xususiyati nima deyiladi?",
+    "topic": "7-sinf Mexanika",
+    "question": "Taşqi kuçlar taʼsiri bölmaganda jismning özining tinç yoki töğri çiziqli tekis harakat holatini saqlaş xususiyati nima deyiladi?",
     "options": {
       "B": "Inersiya",
       "A": "Deformatsiya",
-      "C": "Ishqalanish",
+      "C": "Işqalaniş",
       "D": "Gravitatsiya"
     },
     "answer": "B",
@@ -4992,8 +4992,8 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "6-11",
-    "topic": "7-sinf Mexanika. Mexanik ish",
-    "question": "F kuch ta'sirida jism s masofaga ko'chganda bajarilgan mexanik ish qaysi formula bilan aniqlanadi?",
+    "topic": "7-sinf Mexanika. Mexanik iş",
+    "question": "F kuç taʼsirida jism s masofaga köçganda bajarilgan mexanik iş qaysi formula bilan aniqlanadi?",
     "options": {
       "C": "A = F * s",
       "A": "A = F / s",
@@ -5010,7 +5010,7 @@
     "difficulty": "easy",
     "grade_span": "6-11",
     "topic": "7-sinf Mexanika. Quvvat birligi",
-    "question": "Birlik vaqt ichida bajarilgan ishni ifodalovchi quvvatning (N) SI dagi birligi nima?",
+    "question": "Birlik vaqt içida bajarilgan işni ifodalovçi quvvatning (N) SI dagi birligi nima?",
     "options": {
       "D": "Vatt (W)",
       "A": "Paskal (Pa)",
@@ -5027,7 +5027,7 @@
     "difficulty": "easy",
     "grade_span": "6-11",
     "topic": "8-sinf Issiqlik miqdori",
-    "question": "Massasi m bo'lgan jismni Δt haroratga qizdirish uchun sarflanadigan issiqlik miqdori qaysi formula bilan hisoblanadi?",
+    "question": "Massasi m bölgan jismni Δt haroratga qizdiriş uçun sarflanadigan issiqlik miqdori qaysi formula bilan hisoblanadi?",
     "options": {
       "B": "Q = c * m * Δt",
       "A": "Q = λ * m",
@@ -5043,8 +5043,8 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "6-11",
-    "topic": "8-sinf Elektr toki. Tok kuchi",
-    "question": "O'tkazgich ko'ndalang kesimidan t vaqtda o'tgan q zaryad orqali tok kuchi qaysi formula bilan aniqlanadi?",
+    "topic": "8-sinf Elektr toki. Tok kuçi",
+    "question": "Ötkazgiç köndalang kesimidan t vaqtda ötgan q zaryad orqali tok kuçi qaysi formula bilan aniqlanadi?",
     "options": {
       "C": "I = q / t",
       "A": "I = q * t",
@@ -5061,12 +5061,12 @@
     "difficulty": "easy",
     "grade_span": "6-11",
     "topic": "8-sinf Magnitizm. Doimiy magnitlar",
-    "question": "Doimiy magnitning nechta qutbi bor va ular qanday nomlanadi?",
+    "question": "Doimiy magnitning neçta qutbi bor va ular qanday nomlanadi?",
     "options": {
-      "D": "2 ta: Shimoliy (N) va Janubiy (S)",
+      "D": "2 ta: Şimoliy (N) va Janubiy (S)",
       "A": "4 ta qutbi bor",
       "B": "3 ta qutbi bor",
-      "C": "Faqat bitta musbat qutbi bor"
+      "C": "bitta musbat qutbi bor"
     },
     "answer": "D",
     "explanation": "Har qanday magnit doimo ikki qutbli (North va South) bo'ladi, bir xil qutblar itarishadi, qarama-qarshi qutblar tortishadi."
@@ -5078,7 +5078,7 @@
     "difficulty": "medium",
     "grade_span": "6-11",
     "topic": "8-sinf Elektr zanjiri. Elektr quvvati",
-    "question": "Elektr asbobi 220 V kuchlanish ostida ishlab, 2 A tok iste'mol qilmoqda. Uning quvvatini toping:",
+    "question": "Elektr asbobi 220 V kuçlaniş ostida işlab, 2 A tok isteʼmol qilmoqda. Uning quvvatini toping:",
     "options": {
       "A": "440 W",
       "B": "222 W",
@@ -5094,8 +5094,8 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "6-11",
-    "topic": "9-sinf Mexanika. Erkin tushish tezlanishi",
-    "question": "Balandlikdan erkin tushayotgan jism t = 3 soniyada qancha masofani bosib o'tadi? (g ≈ 10 m/s², h = gt²/2)",
+    "topic": "9-sinf Mexanika. Erkin tuşiş tezlanişi",
+    "question": "Balandlikdan erkin tuşayotgan jism t = 3 soniyada qança masofani bosib ötadi? (g ≈ 10 m/s², h = gt²/2)",
     "options": {
       "C": "45 metr",
       "A": "15 metr",
@@ -5111,8 +5111,8 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "6-11",
-    "topic": "9-sinf Mexanika. Impuls saqlanish qonuni",
-    "question": "Massasi m = 1000 kg bo'lgan avtomobil v = 20 m/s tezlik bilan harakatlanmoqda. Uning harakat miqdori (impulsi p = m*v) qancha?",
+    "topic": "9-sinf Mexanika. Impuls saqlaniş qonuni",
+    "question": "Massasi m = 1000 kg bölgan avtomobil v = 20 m/s tezlik bilan harakatlanmoqda. Uning harakat miqdori (impulsi p = m*v) qança?",
     "options": {
       "D": "20 000 kg*m/s",
       "A": "50 kg*m/s",
@@ -5128,8 +5128,8 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "6-11",
-    "topic": "9-sinf To'lqinlar. To'lqin uzunligi va tezligi",
-    "question": "Chastotasi ν = 500 Hz bo'lgan tovush to'lqinining havodagi tarqalish tezligi v = 340 m/s bo'lsa, to'lqin uzunligini (λ = v / ν) toping:",
+    "topic": "9-sinf Tölqinlar. Tölqin uzunligi va tezligi",
+    "question": "Çastotasi ν = 500 Hz bölgan tovuş tölqinining havodagi tarqaliş tezligi v = 340 m/s bölsa, tölqin uzunligini (λ = v / ν) toping:",
     "options": {
       "A": "0.68 metr",
       "B": "0.34 metr",
@@ -5148,10 +5148,10 @@
     "topic": "10-sinf Termodinamika. Termodinamikaning 1-qonuni",
     "question": "Tizimga berilgan Q issiqlik miqdori nimaga sarflanadi?",
     "options": {
-      "B": "Tizimning ichki energiyasini o'zgartirishga (ΔU) va uning bajargan ishiga (A)",
-      "A": "Faqat jism massasini oshirishga",
-      "C": "Faqat bosimni kamaytirishga",
-      "D": "To'liq yo'q bo'lib ketadi"
+      "B": "Tizimning içki energiyasini özgartirişga (ΔU) va uning bajargan işiga (A)",
+      "A": "jism massasini oşirişga",
+      "C": "bosimni kamaytirişga",
+      "D": "Töliq yöq bölib ketadi"
     },
     "answer": "B",
     "explanation": "Termodinamikaning I qonuni energiyaning saqlanish ifodasidir: Q = ΔU + A."
@@ -5163,11 +5163,11 @@
     "difficulty": "medium",
     "grade_span": "6-11",
     "topic": "10-sinf Elektrostatika. Kulon qonuni",
-    "question": "Nuqtaviy zaryadlar orasidagi masofa 2 marta oshirilsa, ular orasidagi o'zaro ta'sir kuchi qanday o'zgaradi?",
+    "question": "Nuqtaviy zaryadlar orasidagi masofa 2 marta oşirilsa, ular orasidagi özaro taʼsir kuçi qanday özgaradi?",
     "options": {
       "D": "4 marta kamayadi",
       "A": "2 marta kamayadi",
-      "B": "O'zgarmaydi",
+      "B": "Özgarmaydi",
       "C": "4 marta ortadi"
     },
     "answer": "D",
@@ -5180,7 +5180,7 @@
     "difficulty": "medium",
     "grade_span": "6-11",
     "topic": "10-sinf Optika. Yupqa linza formulasi",
-    "question": "Fokus masofasi F = 0.2 metr bo'lgan yig'uvchi linzaning optik kuchi (D = 1 / F) necha dioptriyaga teng?",
+    "question": "Fokus masofasi F = 0.2 metr bölgan yiğuvçi linzaning optik kuçi (D = 1 / F) neça dioptriyaga teng?",
     "options": {
       "A": "5 dptr (musbat)",
       "B": "-5 dptr (manfiy)",
@@ -5196,8 +5196,8 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "6-11",
-    "topic": "11-sinf Elektromagnit tebranishlar. Tomson formulasi",
-    "question": "Induktivligi L va sig'imi C bo'lgan tebranish konturining xususiy tebranish davri qaysi formula bilan aniqlanadi?",
+    "topic": "11-sinf Elektromagnit tebranişlar. Tomson formulasi",
+    "question": "Induktivligi L va siğimi C bölgan tebraniş konturining xususiy tebraniş davri qaysi formula bilan aniqlanadi?",
     "options": {
       "B": "T = 2π * √(L * C)",
       "A": "T = 1 / (L * C)",
@@ -5214,7 +5214,7 @@
     "difficulty": "hard",
     "grade_span": "6-11",
     "topic": "11-sinf Termodinamika. Kanno sikli FIK",
-    "question": "Isitgichining harorati T₁ = 400 K, sovutgichining harorati T₂ = 300 K bo'lgan ideal issiqlik mashinasining maksimal foydali ish koeffitsiyenti (FIK) qanchaga teng?",
+    "question": "Isitgiçining harorati T₁ = 400 K, sovutgiçining harorati T₂ = 300 K bölgan ideal issiqlik maşinasining maksimal foydali iş koeffitsiyenti (FIK) qançaga teng?",
     "options": {
       "C": "25% (0.25)",
       "A": "33.3%",
@@ -5230,8 +5230,8 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "6-11",
-    "topic": "11-sinf To'lqin optikasi. Difraksion panjara",
-    "question": "Davri d bo'lgan difraksion panjarada k-tartibli bosh maksimum kuzatilish sharti qaysi formulada to'g'ri ifodalangan?",
+    "topic": "11-sinf Tölqin optikasi. Difraksion panjara",
+    "question": "Davri d bölgan difraksion panjarada k-tartibli boş maksimum kuzatiliş şarti qaysi formulada töğri ifodalangan?",
     "options": {
       "A": "d * sin φ = k * λ",
       "B": "d * cos φ = k * λ",
@@ -5248,7 +5248,7 @@
     "difficulty": "hard",
     "grade_span": "6-11",
     "topic": "11-sinf Atom fizikasi. Bor postulatlari",
-    "question": "Nils Borning ikkinchi postulatiga ko'ra, elektron bir statsionar orbitadan (E_m) boshqa orbitaga (E_n) o'tganda nurlanadigan foton chastotasi nimaga teng?",
+    "question": "Nils Borning ikkinçi postulatiga köra, elektron bir statsionar orbitadan (E_m) boşqa orbitaga (E_n) ötganda nurlanadigan foton çastotasi nimaga teng?",
     "options": {
       "B": "h * ν = E_m - E_n",
       "A": "h = (E_m - E_n) * ν",
@@ -5264,8 +5264,8 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "6-11",
-    "topic": "11-sinf Yadro fizikasi. Yadro bog'lanish energiyasi va massa defekti",
-    "question": "Atom yadrosini tashkil qiluvchi erkin nuklonlar massalari yig'indisi va yadro massasi orasidagi farq nima deyiladi?",
+    "topic": "11-sinf Yadro fizikasi",
+    "question": "Atom yadrosini taşkil qiluvçi erkin nuklonlar massalari yiğindisi va yadro massasi orasidagi farq nima deyiladi?",
     "options": {
       "C": "Massa defekti (Δm)",
       "A": "Kritik massa",
@@ -5281,13 +5281,13 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "6-11",
-    "topic": "11-sinf Astronomiya. Kepler qonunlari",
-    "question": "Sayyoralarning Quyosh atrofida aylanish davrlari kvadratlarining ularning orbitasi katta yarim o'qlari kublariga nisbati o'zaro tengligi Keplerning nechanchi qonuni?",
+    "topic": "11-sinf Astronomiya",
+    "question": "Sayyoralarning Quyoş atrofida aylaniş davrlari kvadratlarining ularning orbitasi katta yarim öqlari kublariga nisbati özaro tengligi Keplerning neçançi qonuni?",
     "options": {
-      "D": "Keplerning uchinchi qonuni (T₁² / T₂² = a₁³ / a₂³)",
-      "A": "Keplerning birinchi qonuni",
-      "B": "Keplerning ikkinchi qonuni",
-      "C": "Butun olam tortishish qonuni"
+      "D": "Keplerning uçinçi qonuni (T₁² / T₂² = a₁³ / a₂³)",
+      "A": "Keplerning birinçi qonuni",
+      "B": "Keplerning ikkinçi qonuni",
+      "C": "Butun olam tortişiş qonuni"
     },
     "answer": "D",
     "explanation": "Keplerning III garmonik qonuni sayyoralar aylanish davrlari va ularning Quyoshdan o'rtacha masofalari o'rtasidagi nisbatni beradi."
@@ -5297,13 +5297,13 @@
     "subject": "Fizika",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'lim jarayonida generativ sun'iy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanishda 'akademik halollik' tamoyili nimani talab qiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ÇatGPT, Ustoz AI) vositalaridan foydalanişda ʼakademik halollikʼ tamoyili nimani talab qiladi?",
     "options": {
-      "B": "AI yaratgan ma'lumot yoki g'oyadan foydalanilganda manbani ochiq ko'rsatish va mualliflik huquqini hurmat qilish",
-      "A": "AI yozgan insho yoki referatni o'zining mualliflik ishi sifatida to'g'ridan-to'g'ri topshirish",
-      "C": "Barcha dars ishlanmalarini faqat sun'iy intellektga yozdirib, o'qituvchi tahlilidan o'tkazmaslik",
-      "D": "Sun'iy intellektdan foydalanishni sinfda butunlay yashirin saqlash"
+      "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
+      "A": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş",
+      "C": "Barça dars işlanmalarini sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik",
+      "D": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş"
     },
     "answer": "B",
     "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
@@ -5314,13 +5314,13 @@
     "subject": "Fizika",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Sun'iy intellekt modellarida uchraydigan 'gallyutsinatsiya' (hallucination) tushunchasi nimani anglatadi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Sunʼiy intellekt modellarida uçraydigan ʼgallyutsinatsiyaʼ (hallucination) tuşunçasi nimani anglatadi?",
     "options": {
-      "C": "Tizimning mutlaqo to'qima, haqiqatga to'g'ri kelmaydigan ma'lumotlarni ishonchli ohangda yaratib berishi",
-      "A": "O'quvchining kompyuter oldida charchab qolishi",
-      "B": "Matn shrifti va formatining buzilib ko'rinishi",
-      "D": "Dasturning tez va xatosiz ishlash ko'rsatkichining ortishi"
+      "C": "Tizimning mutlaqo töqima, haqiqatga töğri kelmaydigan maʼlumotlarni işonçli ohangda yaratib berişi",
+      "A": "Öquvçining kompyuter oldida çarçab qolişi",
+      "B": "Matn şrifti va formatining buzilib körinişi",
+      "D": "Dasturning tez va xatosiz işlaş körsatkiçining ortişi"
     },
     "answer": "C",
     "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
@@ -5331,13 +5331,13 @@
     "subject": "Fizika",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda o'quvchilar shaxsiy ma'lumotlari (privacy) xavfsizligini ta'minlashda o'qituvchining qaysi harakati qat'iyan man etiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlimda öquvçilar şaxsiy maʼlumotlari (privacy) xavfsizligini taʼminlaşda öqituvçining qaysi harakati qatʼiyan man etiladi?",
     "options": {
-      "D": "O'quvchilarning ismi, familiyasi, yashash manzili va shaxsiy ma'lumotlarini ochiq AI platformalariga kiritish",
-      "A": "O'quvchilarga raqamli xavfsizlik va ma'lumotlar himoyasi qoidalarini tushuntirish",
-      "B": "Faqat umumiy mavzular bo'yicha mashqlar yaratish uchun so'rov kiritish",
-      "C": "Ta'limiy maqsadlar uchun shaxssizlashtirilgan namunaviy savollar tuzish"
+      "D": "Öquvçilarning ismi, familiyasi, yaşaş manzili va şaxsiy maʼlumotlarini oçiq AI platformalariga kiritiş",
+      "A": "Öquvçilarga raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş",
+      "B": "umumiy mavzular böyiça maşqlar yaratiş uçun sörov kiritiş",
+      "C": "Taʼlimiy maqsadlar uçun şaxssizlaştirilgan namunaviy savollar tuziş"
     },
     "answer": "D",
     "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
@@ -5348,13 +5348,13 @@
     "subject": "Fizika",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Fizika darslarida o'quvchilarning sun'iy intellekt vositalarida tayyorlangan mustaqil ishlarini baholashda pedagog qaysi eng ishonchli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Fizika darslarida öquvçilarning sunʼiy intellekt vositalarida tayyorlangan mustaqil işlarini baholaşda pedagog qaysi eng işonçli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
     "options": {
-      "A": "Olingan natijani og'zaki himoya qildirish, dalillash jarayoni va shaxsiy tanqidiy xulosalarni tekshirish",
-      "B": "Faqat onlayn plagiat tekshiruvchi dastur foiziga ko'r-ko'rona ishonish",
-      "C": "Matn chiroyli shriftda rasmiylashtirilganiga qarab yuqori ball qo'yish",
-      "D": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholash"
+      "A": "Olingan natijani oğzaki himoya qildiriş, dalillaş jarayoni va şaxsiy tanqidiy xulosalarni tekşiriş",
+      "B": "onlayn plagiat tekşiruvçi dastur foiziga kör-körona işoniş",
+      "C": "Matn çiroyli şriftda rasmiylaştirilganiga qarab yuqori ball qöyiş",
+      "D": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholaş"
     },
     "answer": "A",
     "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni o'quvchi qanchalik chuqur tushungani, dalillay olishi va himoya qila olishi orqali aniqlanadi.",
@@ -5365,13 +5365,13 @@
     "subject": "Fizika",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda sun'iy intellektning 'tarafkashligi' (algorithmic bias) qanday xavf tug'diradi va pedagog undan qanday himoyalanishi lozim?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlimda sunʼiy intellektning ʼtarafkaşligiʼ (algorithmic bias) qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
     "options": {
-      "C": "O'rgatilgan ma'lumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berishi mumkin; pedagog har bir javobni xolis tekshirishi kerak",
-      "A": "Faqat bir xil modeldan foydalanib, boshqa muqobil manbalarga murojaat qilmaslik lozim",
-      "B": "Sun'iy intellekt faqat kompyuter protsessorini qizdirib yuborishi mumkin; buning uchun sovutgichni yoqish kerak",
-      "D": "Sun'iy intellekt hech qachon xato qilmaydi, shuning uchun pedagog uning xulosalariga to'liq ishonishi shart"
+      "C": "Örgatilgan maʼlumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
+      "A": "bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmaslik lozim",
+      "B": "Sunʼiy intellekt kompyuter protsessorini qizdirib yuborişi mumkin; buning uçun sovutgiçni yoqiş kerak",
+      "D": "Sunʼiy intellekt xato qilmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart"
     },
     "answer": "C",
     "explanation": "Algoritmik tarafkashlik jamiyatdagi mavjud stereotiplarni takrorlashi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarishi shart.",
@@ -6234,11 +6234,11 @@
     "difficulty": "easy",
     "grade_span": "5-11",
     "topic": "5-sinf Geografiya. Ufq tomonlari",
-    "question": "Ufqning to'rtta asosiy tomoni to'g'ri ko'rsatilgan qatorni toping:",
+    "question": "Ufqning törtta asosiy tomoni töğri körsatilgan qatorni toping:",
     "options": {
-      "A": "Shimol, Janub, Sharq, G'arb",
-      "B": "Tog', Daryo, Dengiz, Cho'l",
-      "C": "Shimoli-sharq, Janubi-g'arb",
+      "A": "Şimol, Janub, Şarq, Ğarb",
+      "B": "Toğ, Daryo, Dengiz, Çöl",
+      "C": "Şimoli-şarq, Janubi-ğarb",
       "D": "Ekvator, Qutb, Tropik, Meridian"
     },
     "answer": "A",
@@ -6250,13 +6250,13 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "6-sinf Atmosfera. Shamol yo'nalishi",
-    "question": "Shamol qanday sababga ko'ra vujudga keladi?",
+    "topic": "6-sinf Atmosfera. Şamol yönalişi",
+    "question": "Şamol qanday sababga köra vujudga keladi?",
     "options": {
-      "B": "Havo bosimining yuqori bosimli hududdan past bosimli hududga harakatlanishi natijasida",
-      "A": "Daryo oqimlari ta'sirida",
-      "C": "Yerning ichki qizishi tufayli",
-      "D": "Faqat bulutlar harakati tufayli"
+      "B": "Havo bosimining yuqori bosimli hududdan past bosimli hududga harakatlanişi natijasida",
+      "A": "Daryo oqimlari taʼsirida",
+      "C": "Yerning içki qizişi tufayli",
+      "D": "bulutlar harakati tufayli"
     },
     "answer": "B",
     "explanation": "Shamol — havo massalarining yuqori bosimli sohadan past bosimli sohaga gorizontal ko'chishidir."
@@ -6267,13 +6267,13 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "6-sinf Gidrosfera. Dunyodagi eng chuqur ko'l",
-    "question": "Yer sharidagi eng chuqur va chuchuk suv zaxirasiga eng boy chuchuk ko'l qaysi?",
+    "topic": "6-sinf Gidrosfera. Dunyodagi eng çuqur köl",
+    "question": "Yer şaridagi eng çuqur va çuçuk suv zaxirasiga eng boy çuçuk köl qaysi?",
     "options": {
-      "C": "Baykal ko'li (Rossiya)",
-      "A": "Kaspiy dengiz-ko'li",
-      "B": "Yuqori ko'l",
-      "D": "Viktoriya ko'li"
+      "C": "Baykal köli (Rossiya)",
+      "A": "Kaspiy dengiz-köli",
+      "B": "Yuqori köl",
+      "D": "Viktoriya köli"
     },
     "answer": "C",
     "explanation": "Baykal ko'li (chuqurligi 1642 m) dunyodagi eng chuqur ko'l bo'lib, yer yuzidagi suyuq chuchuk suvning 20% ini saqlaydi."
@@ -6284,8 +6284,8 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "7-sinf Materiklar. Avstraliya",
-    "question": "Yer sharidagi eng quruq va yagona bitta davlat joylashgan eng kichik materik qaysi?",
+    "topic": "7-sinf Materiklar",
+    "question": "Yer şaridagi eng quruq va yagona bitta davlat joylaşgan eng kiçik materik qaysi?",
     "options": {
       "D": "Avstraliya",
       "A": "Janubiy Amerika",
@@ -6302,12 +6302,12 @@
     "difficulty": "easy",
     "grade_span": "5-11",
     "topic": "7-sinf Materiklar. Antarktida",
-    "question": "Antarktida materigining o'ziga xos xususiyati nimada?",
+    "question": "Antarktida materigining öziga xos xususiyati nimada?",
     "options": {
       "B": "Yer yuzidagi eng sovuq va qalin muz qatlami bilan qoplangan materik",
-      "A": "Eng zich o'rmonlar joylashgan materik",
-      "C": "Eng ko'p aholi yashaydigan materik",
-      "D": "Sersuv daryolari ko'p materik"
+      "A": "Eng ziç örmonlar joylaşgan materik",
+      "C": "Eng köp aholi yaşaydigan materik",
+      "D": "Sersuv daryolari köp materik"
     },
     "answer": "B",
     "explanation": "Antarktida doimiy qalin muz bilan qoplangan, dunyo muzliklarining 90% ga yaqini shu yerda."
@@ -6318,8 +6318,8 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "8-sinf O'zbekiston geografiyasi. Maydoni",
-    "question": "O'zbekiston Respublikasining umumiy yer maydoni qanchaga teng?",
+    "topic": "8-sinf Özbekiston geografiyasi. Maydoni",
+    "question": "Özbekiston Respublikasining umumiy yer maydoni qançaga teng?",
     "options": {
       "C": "448.9 ming kvadrat kilometr (km²)",
       "A": "550.0 ming km²",
@@ -6335,13 +6335,13 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "8-sinf O'zbekiston geografiyasi. Eng baland nuqta",
-    "question": "O'zbekiston hududidagi eng baland cho'qqi qaysi va u qaysi tog' tizmasida joylashgan?",
+    "topic": "8-sinf Özbekiston geografiyasi. Eng baland nuqta",
+    "question": "Özbekiston hududidagi eng baland çöqqi qaysi va u qaysi toğ tizmasida joylaşgan?",
     "options": {
-      "D": "Hazrati Sulton cho'qqisi (4643 m) — Hisor tizmasida",
-      "A": "Bobotog' cho'qqisi",
-      "B": "Katta Chimyon (3309 m) — Chotqol tizmasida",
-      "C": "Nurota cho'qqisi"
+      "D": "Hazrati Sulton çöqqisi (4643 m) — Hisor tizmasida",
+      "A": "Bobotoğ çöqqisi",
+      "B": "Katta Çimyon (3309 m) — Çotqol tizmasida",
+      "C": "Nurota çöqqisi"
     },
     "answer": "D",
     "explanation": "Hisor tizmasidagi Hazrati Sulton cho'qqisi (4643 m) O'zbekistonning eng baland nuqtasidir."
@@ -6352,12 +6352,12 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "8-sinf O'zbekiston tabiiy zonalari. Cho'llar",
-    "question": "Amudaryo va Sirdaryo oralig'ida joylashgan qumli keng sahro qaysi?",
+    "topic": "8-sinf Özbekiston tabiiy zonalari. Çöllar",
+    "question": "Amudaryo va Sirdaryo oraliğida joylaşgan qumli keng sahro qaysi?",
     "options": {
-      "A": "Qizilqum cho'li",
-      "B": "Qoraqum cho'li",
-      "C": "Mirzacho'l",
+      "A": "Qizilqum çöli",
+      "B": "Qoraqum çöli",
+      "C": "Mirzaçöl",
       "D": "Ustyurt platosi"
     },
     "answer": "A",
@@ -6369,13 +6369,13 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "8-sinf O'zbekiston gidrografiyasi. Ko'llar",
-    "question": "Mirzacho'l va Jizzax viloyati hududida joylashgan yirik sun'iy-tabiiy oqmas sho'r ko'l qaysi?",
+    "topic": "8-sinf Özbekiston gidrografiyasi",
+    "question": "Mirzaçöl va Jizzax viloyati hududida joylaşgan yirik sunʼiy-tabiiy oqmas şör köl qaysi?",
     "options": {
-      "C": "Aydarko'l (Aydar-Arnasoy ko'llar tizimi)",
-      "A": "Tuzkon ko'li",
-      "B": "Chorvoq suv ombori",
-      "D": "Sariqamish ko'li"
+      "C": "Aydarköl (Aydar-Arnasoy köllar tizimi)",
+      "A": "Tuzkon köli",
+      "B": "Çorvoq suv ombori",
+      "D": "Sariqamiş köli"
     },
     "answer": "C",
     "explanation": "Aydar-Arnasoy ko'llar tizimi Sirdaryodan ortiqcha suv tashlanishi hisobiga shakllangan yirik ko'ldir."
@@ -6386,12 +6386,12 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "9-sinf O'zbekiston iqtisodiy geografiyasi. Energetika",
-    "question": "O'zbekistonda elektr energiyasining asosiy qismi (taxminan 85-90%) qaysi turdagi elektr stansiyalarida ishlab chiqariladi?",
+    "topic": "9-sinf Özbekiston iqtisodiy geografiyasi. Energetika",
+    "question": "Özbekistonda elektr energiyasining asosiy qismi (taxminan 85-90%) qaysi turdagi elektr stansiyalarida işlab çiqariladi?",
     "options": {
-      "D": "Issiqlik elektr stansiyalarida (IES - tabiiy gaz va ko'mir)",
+      "D": "Issiqlik elektr stansiyalarida (IES - tabiiy gaz va kömir)",
       "A": "Atom elektr stansiyalarida (AES)",
-      "B": "Faqat shamol stansiyalarida",
+      "B": "şamol stansiyalarida",
       "C": "Gidroelektr stansiyalarida (GES)"
     },
     "answer": "D",
@@ -6404,12 +6404,12 @@
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "9-sinf Sanoat. Avtomobilsozlik",
-    "question": "O'zbekistonda yengil avtomobillar ishlab chiqaruvchi asosiy sanoat zavodi qaysi shaharda joylashgan?",
+    "question": "Özbekistonda yengil avtomobillar işlab çiqaruvçi asosiy sanoat zavodi qaysi şaharda joylaşgan?",
     "options": {
-      "A": "Asaka shahri (Andijon viloyati)",
-      "B": "Qo'qon shahri",
-      "C": "Samarqand shahri",
-      "D": "Buxoro shahri"
+      "A": "Asaka şahri (Andijon viloyati)",
+      "B": "Qöqon şahri",
+      "C": "Samarqand şahri",
+      "D": "Buxoro şahri"
     },
     "answer": "A",
     "explanation": "Asaka shahrida 'UzAuto Motors' (sobiq UzDaewoo / GM Uzbekistan) avtomobil zavodi faoliyat yuritadi."
@@ -6420,13 +6420,13 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "9-sinf Iqtisodiy rayonlashtirish. Markaziy iqtisodiy rayon",
-    "question": "O'zbekiston Respublikasi poytaxti joylashgan, sanoat va ilmiy salohiyati eng yuqori bo'lgan iqtisodiy rayon qaysi?",
+    "topic": "9-sinf Iqtisodiy rayonlaştiriş",
+    "question": "Özbekiston Respublikasi poytaxti joylaşgan, sanoat va ilmiy salohiyati eng yuqori bölgan iqtisodiy rayon qaysi?",
     "options": {
-      "B": "Toshkent iqtisodiy rayoni",
-      "A": "Zarafshon iqtisodiy rayoni",
+      "B": "Toşkent iqtisodiy rayoni",
+      "A": "Zarafşon iqtisodiy rayoni",
       "C": "Quyi Amudaryo rayoni",
-      "D": "Farg'ona iqtisodiy rayoni"
+      "D": "Farğona iqtisodiy rayoni"
     },
     "answer": "B",
     "explanation": "Toshkent iqtisodiy rayoni (Toshkent shahri va viloyati) mamlakat YaIM va sanoatining eng katta ulushini beradi."
@@ -6437,8 +6437,8 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "10-sinf Jahon siyosiy xaritasi. Davlat boshqaruv shakllari",
-    "question": "Davlat boshlig'i merosiy monarx bo'lib, uning vakolatlari parlament va konstitutsiya bilan cheklangan davlat boshqaruv shakli qanday ataladi?",
+    "topic": "10-sinf Jahon siyosiy xaritasi. Davlat boşqaruv şakllari",
+    "question": "Davlat boşliği merosiy monarx bölib, uning vakolatlari parlament va konstitutsiya bilan çeklangan davlat boşqaruv şakli qanday ataladi?",
     "options": {
       "D": "Konstitutsiyaviy monarxiya (masalan, Buyuk Britaniya, Yaponiya)",
       "A": "Mutlaq monarxiya",
@@ -6455,9 +6455,9 @@
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "10-sinf Jahon tabiiy resurslari. Suv resurslari",
-    "question": "Dunyodagi eng katta sun'iy suv yo'li bo'lib, Atlantika okeani (O'rta dengiz) va Hind okeanini (Qizil dengiz) bog'lovchi strategik kanal qaysi?",
+    "question": "Dunyodagi eng katta sunʼiy suv yöli bölib, Atlantika okeani (Örta dengiz) va Hind okeanini (Qizil dengiz) boğlovçi strategik kanal qaysi?",
     "options": {
-      "A": "Suvaysh kanali",
+      "A": "Suvayş kanali",
       "B": "Korinf kanali",
       "C": "Panama kanali",
       "D": "Kil kanali"
@@ -6471,13 +6471,13 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "10-sinf Jahon qishloq xo'jaligi. 'Yashil inqilob'",
-    "question": "XX asrning ikkinchi yarmida rivojlanayotgan mamlakatlarda donli ekinlar hosildorligini keskin oshirgan agrar jarayon nima deyiladi?",
+    "topic": "10-sinf Jahon qişloq xöjaligi",
+    "question": "XX asrning ikkinçi yarmida rivojlanayotgan mamlakatlarda donli ekinlar hosildorligini keskin oşirgan agrar jarayon nima deyiladi?",
     "options": {
-      "B": "'Yashil inqilob'",
-      "A": "Kollektivlashtirish",
-      "C": "Urbanizatsiya portlashi",
-      "D": "Sanoat to'ntarishi"
+      "B": "ʼYaşil inqilobʼ",
+      "A": "Kollektivlaştiriş",
+      "C": "Urbanizatsiya portlaşi",
+      "D": "Sanoat töntarişi"
     },
     "answer": "B",
     "explanation": "Yangi serhosil navlar, sun'iy sug'orish va o'g'itlar qo'llash orqali oziq-ovqat yetishmovchiligini kamaytirish 'Yashil inqilob' deyiladi."
@@ -6489,7 +6489,7 @@
     "difficulty": "hard",
     "grade_span": "5-11",
     "topic": "11-sinf Jahon iqtisodiyoti. Xalqaro integratsiya",
-    "question": "Umumiy valyuta (Yevro) va bojxona ittifoqiga ega bo'lgan dunyodagi eng rivojlangan mintaqaviy integratsion iqtisodiy-siyosiy blok qaysi?",
+    "question": "Umumiy valyuta (Yevro) va bojxona ittifoqiga ega bölgan dunyodagi eng rivojlangan mintaqaviy integratsion iqtisodiy-siyosiy blok qaysi?",
     "options": {
       "C": "Yevropa Ittifoqi (YeI / EU)",
       "A": "NAFTA (USMCA)",
@@ -6505,13 +6505,13 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Demografik ko'rsatkichlar. HDI (Inson kamoloti indeksi)",
-    "question": "BMT tomonidan hisoblanadigan Inson taraqqiyoti indeksi (Human Development Index) qaysi uchta asosiy ko'rsatkichga tayanadi?",
+    "topic": "11-sinf Demografik körsatkiçlar. HDI (Inson kamoloti indeksi)",
+    "question": "BMT tomonidan hisoblanadigan Inson taraqqiyoti indeksi (Human Development Index) qaysi uçta asosiy körsatkiçga tayanadi?",
     "options": {
-      "A": "Kutilayotgan umr ko'rish davomiyligi, ta'lim darajasi va aholi jon boshiga to'g'ri keladigan YaHM",
-      "B": "Faqat mamlakatning harbiy xarajatlari",
-      "C": "Faqat umumiy aholi soni va maydoni",
-      "D": "Faqat shaharlashish ko'rsatkichi"
+      "A": "Kutilayotgan umr köriş davomiyligi, taʼlim darajasi va aholi jon boşiga töğri keladigan YaHM",
+      "B": "mamlakatning harbiy xarajatlari",
+      "C": "umumiy aholi soni va maydoni",
+      "D": "şaharlaşiş körsatkiçi"
     },
     "answer": "A",
     "explanation": "HDI uzoq va sog'lom umr, bilim darajasi va munosib turmush darajasini o'lchovchi kompleks ko'rsatkichdir."
@@ -6522,13 +6522,13 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Iqlim o'zgarishi. Parnik effekti",
-    "question": "Yer atmosferasida qaysi gazlarning ortishi issiqlik nurlarining koinotga chiqib ketishini to'sib, global isishga sabab bo'lmoqda?",
+    "topic": "11-sinf Iqlim özgarişi. Parnik effekti",
+    "question": "Yer atmosferasida qaysi gazlarning ortişi issiqlik nurlarining koinotga çiqib ketişini tösib, global isişga sabab bölmoqda?",
     "options": {
-      "B": "Karbonat angidrid (CO₂), metan (CH₄) va suv bug'lari",
-      "A": "Faqat argon",
-      "C": "Faqat geliy va vodorod",
-      "D": "Faqat kislorod va azot"
+      "B": "Karbonat angidrid (CO₂), metan (Ç₄) va suv buğlari",
+      "A": "argon",
+      "C": "geliy va vodorod",
+      "D": "kislorod va azot"
     },
     "answer": "B",
     "explanation": "Issiqxona gazlari (CO₂, CH₄, N₂O) yer yuzasining infraqizil nurlanishini yutib global iqlim isishini keltirib chiqaradi."
@@ -6539,11 +6539,11 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Iqtisodiy geografiya. O'zbekiston xalqaro transport koridorlari",
-    "question": "O'zbekistonning jahon dengiz portlariga chiqishini ta'minlovchi eng qisqa istiqbolli temiryo'l loyihasi qaysi?",
+    "topic": "11-sinf Iqtisodiy geografiya",
+    "question": "Özbekistonning jahon dengiz portlariga çiqişini taʼminlovçi eng qisqa istiqbolli temiryöl loyihasi qaysi?",
     "options": {
-      "C": "'Xitoy – Qirg'iziston – O'zbekiston' va 'Toshkent – Kobul – Peshovar' (Transafg'on)",
-      "A": "Panamerika temiryo'li",
+      "C": "ʼXitoy – Qirğiziston – Özbekistonʼ va ʼToşkent – Kobul – Peşovarʼ (Transafğon)",
+      "A": "Panamerika temiryöli",
       "B": "Baykal-Amur magistrali",
       "D": "Transsibir magistrali"
     },
@@ -6556,8 +6556,8 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Geografik xaritalar tili. Izogipslar (Gorizontallar)",
-    "question": "Topografik xaritada relyefning bir xil mutlaq balandlikka ega bo'lgan nuqtalarini birlashtiruvchi egri chiziqlar nima deb ataladi?",
+    "topic": "11-sinf Geografik xaritalar tili",
+    "question": "Topografik xaritada relyefning bir xil mutlaq balandlikka ega bölgan nuqtalarini birlaştiruvçi egri çiziqlar nima deb ataladi?",
     "options": {
       "D": "Gorizontallar (Izogipslar)",
       "A": "Izotermalar",
@@ -6572,13 +6572,13 @@
     "subject": "Geografiya",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'lim jarayonida generativ sun'iy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanishda 'akademik halollik' tamoyili nimani talab qiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ÇatGPT, Ustoz AI) vositalaridan foydalanişda ʼakademik halollikʼ tamoyili nimani talab qiladi?",
     "options": {
-      "B": "AI yaratgan ma'lumot yoki g'oyadan foydalanilganda manbani ochiq ko'rsatish va mualliflik huquqini hurmat qilish",
-      "A": "Sun'iy intellektdan foydalanishni sinfda butunlay yashirin saqlash",
-      "C": "Barcha dars ishlanmalarini faqat sun'iy intellektga yozdirib, o'qituvchi tahlilidan o'tkazmaslik",
-      "D": "AI yozgan insho yoki referatni o'zining mualliflik ishi sifatida to'g'ridan-to'g'ri topshirish"
+      "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
+      "A": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş",
+      "C": "Barça dars işlanmalarini sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik",
+      "D": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş"
     },
     "answer": "B",
     "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
@@ -6589,13 +6589,13 @@
     "subject": "Geografiya",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Sun'iy intellekt modellarida uchraydigan 'gallyutsinatsiya' (hallucination) tushunchasi nimani anglatadi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Sunʼiy intellekt modellarida uçraydigan ʼgallyutsinatsiyaʼ (hallucination) tuşunçasi nimani anglatadi?",
     "options": {
-      "C": "Tizimning mutlaqo to'qima, haqiqatga to'g'ri kelmaydigan ma'lumotlarni ishonchli ohangda yaratib berishi",
-      "A": "Matn shrifti va formatining buzilib ko'rinishi",
-      "B": "O'quvchining kompyuter oldida charchab qolishi",
-      "D": "Dasturning tez va xatosiz ishlash ko'rsatkichining ortishi"
+      "C": "Tizimning mutlaqo töqima, haqiqatga töğri kelmaydigan maʼlumotlarni işonçli ohangda yaratib berişi",
+      "A": "Matn şrifti va formatining buzilib körinişi",
+      "B": "Öquvçining kompyuter oldida çarçab qolişi",
+      "D": "Dasturning tez va xatosiz işlaş körsatkiçining ortişi"
     },
     "answer": "C",
     "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
@@ -6606,13 +6606,13 @@
     "subject": "Geografiya",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda o'quvchilar shaxsiy ma'lumotlari (privacy) xavfsizligini ta'minlashda o'qituvchining qaysi harakati qat'iyan man etiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlimda öquvçilar şaxsiy maʼlumotlari (privacy) xavfsizligini taʼminlaşda öqituvçining qaysi harakati qatʼiyan man etiladi?",
     "options": {
-      "D": "O'quvchilarning ismi, familiyasi, yashash manzili va shaxsiy ma'lumotlarini ochiq AI platformalariga kiritish",
-      "A": "Faqat umumiy mavzular bo'yicha mashqlar yaratish uchun so'rov kiritish",
-      "B": "O'quvchilarga raqamli xavfsizlik va ma'lumotlar himoyasi qoidalarini tushuntirish",
-      "C": "Ta'limiy maqsadlar uchun shaxssizlashtirilgan namunaviy savollar tuzish"
+      "D": "Öquvçilarning ismi, familiyasi, yaşaş manzili va şaxsiy maʼlumotlarini oçiq AI platformalariga kiritiş",
+      "A": "umumiy mavzular böyiça maşqlar yaratiş uçun sörov kiritiş",
+      "B": "Öquvçilarga raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş",
+      "C": "Taʼlimiy maqsadlar uçun şaxssizlaştirilgan namunaviy savollar tuziş"
     },
     "answer": "D",
     "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
@@ -6623,13 +6623,13 @@
     "subject": "Geografiya",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Geografiya darslarida o'quvchilarning sun'iy intellekt vositalarida tayyorlangan mustaqil ishlarini baholashda pedagog qaysi eng ishonchli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Geografiya darslarida öquvçilarning sunʼiy intellekt vositalarida tayyorlangan mustaqil işlarini baholaşda pedagog qaysi eng işonçli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
     "options": {
-      "A": "Olingan natijani og'zaki himoya qildirish, dalillash jarayoni va shaxsiy tanqidiy xulosalarni tekshirish",
-      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholash",
-      "C": "Matn chiroyli shriftda rasmiylashtirilganiga qarab yuqori ball qo'yish",
-      "D": "Faqat onlayn plagiat tekshiruvchi dastur foiziga ko'r-ko'rona ishonish"
+      "A": "Olingan natijani oğzaki himoya qildiriş, dalillaş jarayoni va şaxsiy tanqidiy xulosalarni tekşiriş",
+      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholaş",
+      "C": "Matn çiroyli şriftda rasmiylaştirilganiga qarab yuqori ball qöyiş",
+      "D": "onlayn plagiat tekşiruvçi dastur foiziga kör-körona işoniş"
     },
     "answer": "A",
     "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni o'quvchi qanchalik chuqur tushungani, dalillay olishi va himoya qila olishi orqali aniqlanadi.",
@@ -6640,13 +6640,13 @@
     "subject": "Geografiya",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda sun'iy intellektning 'tarafkashligi' (algorithmic bias) qanday xavf tug'diradi va pedagog undan qanday himoyalanishi lozim?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlimda sunʼiy intellektning ʼtarafkaşligiʼ (algorithmic bias) qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
     "options": {
-      "C": "O'rgatilgan ma'lumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berishi mumkin; pedagog har bir javobni xolis tekshirishi kerak",
-      "A": "Sun'iy intellekt hech qachon xato qilmaydi, shuning uchun pedagog uning xulosalariga to'liq ishonishi shart",
-      "B": "Sun'iy intellekt faqat kompyuter protsessorini qizdirib yuborishi mumkin; buning uchun sovutgichni yoqish kerak",
-      "D": "Faqat bir xil modeldan foydalanib, boshqa muqobil manbalarga murojaat qilmaslik lozim"
+      "C": "Örgatilgan maʼlumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
+      "A": "Sunʼiy intellekt xato qilmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart",
+      "B": "Sunʼiy intellekt kompyuter protsessorini qizdirib yuborişi mumkin; buning uçun sovutgiçni yoqiş kerak",
+      "D": "bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmaslik lozim"
     },
     "answer": "C",
     "explanation": "Algoritmik tarafkashlik jamiyatdagi mavjud stereotiplarni takrorlashi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarishi shart.",
@@ -10062,9 +10062,9 @@
     "question": "Kislorod gazi qanday rang va hidga ega?",
     "options": {
       "A": "Rangsiz va hidsiz gaz",
-      "B": "Sariq rangli, o'tkir hidli",
-      "C": "Ko'k rangli, shirin hidli",
-      "D": "Qo'ng'ir rangli, hidli"
+      "B": "Sariq rangli, ötkir hidli",
+      "C": "Kök rangli, şirin hidli",
+      "D": "Qönğir rangli, hidli"
     },
     "answer": "A",
     "explanation": "Oddiy sharoitda kislorod (O₂) rangsiz, ta'msiz va hidsiz gaz bo'lib, yonishni va nafas olishni ta'minlaydi."
@@ -10076,10 +10076,10 @@
     "difficulty": "easy",
     "grade_span": "7-11",
     "topic": "7-sinf Kimyo. Suvning tarkibi",
-    "question": "Suv molekulasi (H₂O) qaysi elementlarning atomlaridan tashkil topgan?",
+    "question": "Suv molekulasi (H₂O) qaysi elementlarning atomlaridan taşkil topgan?",
     "options": {
       "B": "2 ta vodorod va 1 ta kislorod atomidan",
-      "A": "Faqat vodoroddan",
+      "A": "vodoroddan",
       "C": "Azot va kisloroddan",
       "D": "1 ta vodorod va 2 ta kislorod atomidan"
     },
@@ -10093,7 +10093,7 @@
     "difficulty": "easy",
     "grade_span": "7-11",
     "topic": "8-sinf Kimyo. Asoslar",
-    "question": "O'yuvchi natriy (kaustik soda) deb ataluvchi asosning kimyoviy formulasi qaysi?",
+    "question": "Öyuvçi natriy (kaustik soda) deb ataluvçi asosning kimyoviy formulasi qaysi?",
     "options": {
       "C": "NaOH",
       "A": "NaCl",
@@ -10110,7 +10110,7 @@
     "difficulty": "easy",
     "grade_span": "7-11",
     "topic": "8-sinf Kimyo. Tuzlar nomenklaturasi",
-    "question": "Osh tuzi deb ataladigan kimyoviy moddaning ilmiy nomi va formulasi qaysi?",
+    "question": "Oş tuzi deb ataladigan kimyoviy moddaning ilmiy nomi va formulasi qaysi?",
     "options": {
       "D": "Natriy xlorid (NaCl)",
       "A": "Magniy nitrat (Mg(NO₃)₂)",
@@ -10127,11 +10127,11 @@
     "difficulty": "easy",
     "grade_span": "7-11",
     "topic": "8-sinf Kimyo. Fenolftalein indikatori",
-    "question": "Ishqoriy (asosli) eritmaga fenolftalein tomizilganda eritma qanday rangga kiradi?",
+    "question": "Işqoriy (asosli) eritmaga fenolftalein tomizilganda eritma qanday rangga kiradi?",
     "options": {
-      "B": "Malina (to'q qizil-binafsha) rangiga",
-      "A": "Rangsiz bo'lib qoladi",
-      "C": "Ko'k rangga",
+      "B": "Malina (töq qizil-binafşa) rangiga",
+      "A": "Rangsiz bölib qoladi",
+      "C": "Kök rangga",
       "D": "Sariq rangga"
     },
     "answer": "B",
@@ -10144,11 +10144,11 @@
     "difficulty": "easy",
     "grade_span": "7-11",
     "topic": "8-sinf Kimyo. Metallar xossasi",
-    "question": "Oddiy xona haroratida suyuq holatda bo'ladigan yagona metall qaysi?",
+    "question": "Oddiy xona haroratida suyuq holatda böladigan yagona metall qaysi?",
     "options": {
       "C": "Simob (Hg)",
       "A": "Temir (Fe)",
-      "B": "Qo'rg'oshin (Pb)",
+      "B": "Qörğoşin (Pb)",
       "D": "Mis (Cu)"
     },
     "answer": "C",
@@ -10161,10 +10161,10 @@
     "difficulty": "easy",
     "grade_span": "7-11",
     "topic": "9-sinf Kimyo. Allotropiya",
-    "question": "Uglerod elementining ikkita eng mashhur allotropik shakl o'zgarishi qaysilar?",
+    "question": "Uglerod elementining ikkita eng maşhur allotropik şakl özgarişi qaysilar?",
     "options": {
       "D": "Olmos va grafit",
-      "A": "Temir va po'lat",
+      "A": "Temir va pölat",
       "B": "Oq fosfor va qizil fosfor",
       "C": "Kislorod va ozon"
     },
@@ -10177,13 +10177,13 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "7-11",
-    "topic": "8-sinf Kimyo. Kimyoviy reaksiya tiplari",
-    "question": "Zn + 2HCl → ZnCl₂ + H₂↑ reaksiyasi qaysi turdagi kimyoviy reaksiyaga misol bo'ladi?",
+    "topic": "8-sinf Kimyo",
+    "question": "Zn + 2HCl → ZnCl₂ + H₂↑ reaksiyasi qaysi turdagi kimyoviy reaksiyaga misol böladi?",
     "options": {
-      "A": "O'rin olish reaksiyasi",
-      "B": "Almashinish reaksiyasi",
-      "C": "Birikish reaksiyasi",
-      "D": "Parchalanish reaksiyasi"
+      "A": "Örin oliş reaksiyasi",
+      "B": "Almaşiniş reaksiyasi",
+      "C": "Birikiş reaksiyasi",
+      "D": "Parçalaniş reaksiyasi"
     },
     "answer": "A",
     "explanation": "Oddiy modda (Zn) murakkab modda tarkibidagi element (H) o'rnini olmoqda, bu o'rin olish reaksiyasidir."
@@ -10194,12 +10194,12 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "7-11",
-    "topic": "9-sinf Kimyo. Galogenlar",
-    "question": "Davriy sistemaning VIIA guruh bosh guruhchasida joylashgan elementlar (F, Cl, Br, I) umumiy qanday nomlanadi?",
+    "topic": "9-sinf Kimyo",
+    "question": "Davriy sistemaning VIIA guruh boş guruhçasida joylaşgan elementlar (F, Cl, Br, I) umumiy qanday nomlanadi?",
     "options": {
-      "C": "Galogenlar ('tuz tug'diruvchilar')",
+      "C": "Galogenlar (ʼtuz tuğdiruvçilarʼ)",
       "A": "Xalkogenlar",
-      "B": "Ishqoriy metallar",
+      "B": "Işqoriy metallar",
       "D": "Inert gazlar"
     },
     "answer": "C",
@@ -10212,7 +10212,7 @@
     "difficulty": "medium",
     "grade_span": "7-11",
     "topic": "9-sinf Kimyo. Ammiak sintezi",
-    "question": "Ammiak (NH₃) sanoat miqyosida qaysi oddiy moddalarning bevosita birikishidan olinadi?",
+    "question": "Ammiak (NH₃) sanoat miqyosida qaysi oddiy moddalarning bevosita birikişidan olinadi?",
     "options": {
       "D": "Azot (N₂) va Vodorod (H₂)",
       "A": "Ammoniy xlorid va ohak",
@@ -10229,11 +10229,11 @@
     "difficulty": "medium",
     "grade_span": "7-11",
     "topic": "10-sinf Organik kimyo. Alkinlar",
-    "question": "Tarkibida bitta uchbog' (-C≡C-) tutgan to'yinmagan uglevodorodlarning eng oddiy vakili atsetilenning formulasi qaysi?",
+    "question": "Tarkibida bitta uçboğ (-C≡C-) tutgan töyinmagan uglevodorodlarning eng oddiy vakili atsetilenning formulasi qaysi?",
     "options": {
       "A": "C₂H₂",
       "B": "C₂H₆",
-      "C": "CH₄",
+      "C": "Ç₄",
       "D": "C₂H₄"
     },
     "answer": "A",
@@ -10246,7 +10246,7 @@
     "difficulty": "medium",
     "grade_span": "7-11",
     "topic": "10-sinf Organik kimyo. Aromatik uglevodorodlar (Benzol)",
-    "question": "Benzol molekulasining kimyoviy formulasi va undagi gibridlanish turi qanday?",
+    "question": "Benzol molekulasining kimyoviy formulasi va undagi gibridlaniş turi qanday?",
     "options": {
       "B": "C₆H₆; uglerod atomlari sp² gibridlangan",
       "A": "C₆H₁₀; gibridlanmagan",
@@ -10263,11 +10263,11 @@
     "difficulty": "medium",
     "grade_span": "7-11",
     "topic": "10-sinf Organik kimyo. Bir atomli spirtlar",
-    "question": "Tibbiyotda va sanoatda keng qo'llaniladigan etil spirti (etanol)ning formulasi qaysi?",
+    "question": "Tibbiyotda va sanoatda keng qöllaniladigan etil spirti (etanol)ning formulasi qaysi?",
     "options": {
       "D": "C₂H₅OH",
-      "A": "CH₃OH",
-      "B": "CH₃COOH",
+      "A": "Ç₃OH",
+      "B": "Ç₃COOH",
       "C": "C₃H₇OH"
     },
     "answer": "D",
@@ -10296,7 +10296,7 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "7-11",
-    "topic": "11-sinf Kimyo. Molyar massa hisoblash",
+    "topic": "11-sinf Kimyo. Molyar massa hisoblaş",
     "question": "Sulfat kislotaning (H₂SO₄) nisbiy molekulyar massasini (Mr) hisoblang (Ar: H=1, S=32, O=16):",
     "options": {
       "B": "98 g/mol",
@@ -10314,7 +10314,7 @@
     "difficulty": "hard",
     "grade_span": "7-11",
     "topic": "11-sinf Kimyoviy kinetika. Vant-Goff qoidasi",
-    "question": "Harorat koeffitsiyenti γ = 2 bo'lgan reaksiyaning harorati 20°C dan 50°C gacha (ΔT = 30°C) ko'tarilganda reaksiya tezligi necha marta ortadi?",
+    "question": "Harorat koeffitsiyenti γ = 2 bölgan reaksiyaning harorati 20°C dan 50°C gaça (ΔT = 30°C) kötarilganda reaksiya tezligi neça marta ortadi?",
     "options": {
       "C": "8 marta (2³ = 8)",
       "A": "16 marta",
@@ -10330,13 +10330,13 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "7-11",
-    "topic": "11-sinf Analitik kimyo. Eritmalar pH ko'rsatkichi",
-    "question": "Vodorod ionlari konsentratsiyasi [H⁺] = 10⁻⁴ mol/l bo'lgan eritmaning pH qiymati nechaga teng va u qanday muhitni ko'rsatadi?",
+    "topic": "11-sinf Analitik kimyo. Eritmalar pH körsatkiçi",
+    "question": "Vodorod ionlari konsentratsiyasi [H⁺] = 10⁻⁴ mol/l bölgan eritmaning pH qiymati neçaga teng va u qanday muhitni körsatadi?",
     "options": {
       "A": "pH = 4; kislotali muhit",
-      "B": "pH = 14; o'ta ishqoriy",
+      "B": "pH = 14; öta işqoriy",
       "C": "pH = 7; neytral muhit",
-      "D": "pH = 10; ishqoriy muhit"
+      "D": "pH = 10; işqoriy muhit"
     },
     "answer": "A",
     "explanation": "pH = -lg[H⁺] = -lg(10⁻⁴) = 4. pH < 7 bo'lgani sababli kislotali muhit."
@@ -10348,12 +10348,12 @@
     "difficulty": "hard",
     "grade_span": "7-11",
     "topic": "11-sinf Organik kimyo. Aminokislotalarning amfoterligi",
-    "question": "Aminokislotalar nima sababdan amfoter (ham kislota, ham asos xossasiga ega) xususiyat ko'rsatadi?",
+    "question": "Aminokislotalar nima sababdan amfoter (ham kislota, ham asos xossasiga ega) xususiyat körsatadi?",
     "options": {
-      "B": "Molekulasida ham kislotali (-COOH), ham asosli (-NH₂) guruh bo'lganligi uchun",
-      "A": "Ular polimer bo'lgani uchun",
-      "C": "Tarkibida metall atomi bo'lganligi uchun",
-      "D": "Faqat suvda yaxshi eriganligi uchun"
+      "B": "Molekulasida ham kislotali (-COOH), ham asosli (-NH₂) guruh bölganligi uçun",
+      "A": "Ular polimer bölgani uçun",
+      "C": "Tarkibida metall atomi bölganligi uçun",
+      "D": "suvda yaxşi eriganligi uçun"
     },
     "answer": "B",
     "explanation": "Aminokislotalarda -NH₂ guruhi kislotalar bilan, -COOH guruhi esa asoslar bilan reaksiyaga kirishadi (amfoterlik)."
@@ -10365,12 +10365,12 @@
     "difficulty": "hard",
     "grade_span": "7-11",
     "topic": "11-sinf Elektrokimyo. Metallar korroziyasi",
-    "question": "Temir buyumlarni korroziyadan (zanglashdan) himoya qilish uchun uni o'zidan faolroq metall (masalan, rux) bilan qoplash qanday himoya usuli deyiladi?",
+    "question": "Temir buyumlarni korroziyadan (zanglaşdan) himoya qiliş uçun uni özidan faolroq metall (masalan, rux) bilan qoplaş qanday himoya usuli deyiladi?",
     "options": {
       "C": "Protektorli (anodli) elektrokimyoviy himoya",
-      "A": "Termik toblash",
+      "A": "Termik toblaş",
       "B": "Katodli passivatsiya",
-      "D": "Legirlash"
+      "D": "Legirlaş"
     },
     "answer": "C",
     "explanation": "Rux temirdan elektrokimyoviy faol bo'lib, o'zi yemirilib temirni yemirilishdan saqlaydi (sinklash / protektorli himoya)."
@@ -10382,12 +10382,12 @@
     "difficulty": "hard",
     "grade_span": "7-11",
     "topic": "11-sinf Biokimyo. Uglevodlar (Kraxmal va Sellyuloza)",
-    "question": "Kraxmalga yod (I₂) eritmasi ta'sir ettirilganda qanday xarakterli sifat reaksiyasi kuzatiladi?",
+    "question": "Kraxmalga yod (I₂) eritmasi taʼsir ettirilganda qanday xarakterli sifat reaksiyasi kuzatiladi?",
     "options": {
-      "D": "To'q ko'k rang hosil bo'ladi",
-      "A": "Oq cho'kma hosil bo'ladi",
-      "B": "Qizil cho'kma tushadi",
-      "C": "Gaz ajralib chiqadi"
+      "D": "Töq kök rang hosil böladi",
+      "A": "Oq çökma hosil böladi",
+      "B": "Qizil çökma tuşadi",
+      "C": "Gaz ajralib çiqadi"
     },
     "answer": "D",
     "explanation": "Kraxmalning amiloza spirallari ichiga yod molekulalari joylashib ko'k rangli klatrat birikma hosil qiladi."
@@ -10397,13 +10397,13 @@
     "subject": "Kimyo",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'lim jarayonida generativ sun'iy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanishda 'akademik halollik' tamoyili nimani talab qiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ÇatGPT, Ustoz AI) vositalaridan foydalanişda ʼakademik halollikʼ tamoyili nimani talab qiladi?",
     "options": {
-      "B": "AI yaratgan ma'lumot yoki g'oyadan foydalanilganda manbani ochiq ko'rsatish va mualliflik huquqini hurmat qilish",
-      "A": "Sun'iy intellektdan foydalanishni sinfda butunlay yashirin saqlash",
-      "C": "AI yozgan insho yoki referatni o'zining mualliflik ishi sifatida to'g'ridan-to'g'ri topshirish",
-      "D": "Barcha dars ishlanmalarini faqat sun'iy intellektga yozdirib, o'qituvchi tahlilidan o'tkazmaslik"
+      "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
+      "A": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş",
+      "C": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş",
+      "D": "Barça dars işlanmalarini sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik"
     },
     "answer": "B",
     "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
@@ -10414,13 +10414,13 @@
     "subject": "Kimyo",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Sun'iy intellekt modellarida uchraydigan 'gallyutsinatsiya' (hallucination) tushunchasi nimani anglatadi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Sunʼiy intellekt modellarida uçraydigan ʼgallyutsinatsiyaʼ (hallucination) tuşunçasi nimani anglatadi?",
     "options": {
-      "C": "Tizimning mutlaqo to'qima, haqiqatga to'g'ri kelmaydigan ma'lumotlarni ishonchli ohangda yaratib berishi",
-      "A": "Matn shrifti va formatining buzilib ko'rinishi",
-      "B": "Dasturning tez va xatosiz ishlash ko'rsatkichining ortishi",
-      "D": "O'quvchining kompyuter oldida charchab qolishi"
+      "C": "Tizimning mutlaqo töqima, haqiqatga töğri kelmaydigan maʼlumotlarni işonçli ohangda yaratib berişi",
+      "A": "Matn şrifti va formatining buzilib körinişi",
+      "B": "Dasturning tez va xatosiz işlaş körsatkiçining ortişi",
+      "D": "Öquvçining kompyuter oldida çarçab qolişi"
     },
     "answer": "C",
     "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
@@ -10431,13 +10431,13 @@
     "subject": "Kimyo",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda o'quvchilar shaxsiy ma'lumotlari (privacy) xavfsizligini ta'minlashda o'qituvchining qaysi harakati qat'iyan man etiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlimda öquvçilar şaxsiy maʼlumotlari (privacy) xavfsizligini taʼminlaşda öqituvçining qaysi harakati qatʼiyan man etiladi?",
     "options": {
-      "D": "O'quvchilarning ismi, familiyasi, yashash manzili va shaxsiy ma'lumotlarini ochiq AI platformalariga kiritish",
-      "A": "O'quvchilarga raqamli xavfsizlik va ma'lumotlar himoyasi qoidalarini tushuntirish",
-      "B": "Ta'limiy maqsadlar uchun shaxssizlashtirilgan namunaviy savollar tuzish",
-      "C": "Faqat umumiy mavzular bo'yicha mashqlar yaratish uchun so'rov kiritish"
+      "D": "Öquvçilarning ismi, familiyasi, yaşaş manzili va şaxsiy maʼlumotlarini oçiq AI platformalariga kiritiş",
+      "A": "Öquvçilarga raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş",
+      "B": "Taʼlimiy maqsadlar uçun şaxssizlaştirilgan namunaviy savollar tuziş",
+      "C": "umumiy mavzular böyiça maşqlar yaratiş uçun sörov kiritiş"
     },
     "answer": "D",
     "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
@@ -10448,13 +10448,13 @@
     "subject": "Kimyo",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Kimyo darslarida o'quvchilarning sun'iy intellekt vositalarida tayyorlangan mustaqil ishlarini baholashda pedagog qaysi eng ishonchli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Kimyo darslarida öquvçilarning sunʼiy intellekt vositalarida tayyorlangan mustaqil işlarini baholaşda pedagog qaysi eng işonçli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
     "options": {
-      "A": "Olingan natijani og'zaki himoya qildirish, dalillash jarayoni va shaxsiy tanqidiy xulosalarni tekshirish",
-      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholash",
-      "C": "Faqat onlayn plagiat tekshiruvchi dastur foiziga ko'r-ko'rona ishonish",
-      "D": "Matn chiroyli shriftda rasmiylashtirilganiga qarab yuqori ball qo'yish"
+      "A": "Olingan natijani oğzaki himoya qildiriş, dalillaş jarayoni va şaxsiy tanqidiy xulosalarni tekşiriş",
+      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholaş",
+      "C": "onlayn plagiat tekşiruvçi dastur foiziga kör-körona işoniş",
+      "D": "Matn çiroyli şriftda rasmiylaştirilganiga qarab yuqori ball qöyiş"
     },
     "answer": "A",
     "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni o'quvchi qanchalik chuqur tushungani, dalillay olishi va himoya qila olishi orqali aniqlanadi.",
@@ -10465,13 +10465,13 @@
     "subject": "Kimyo",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda sun'iy intellektning 'tarafkashligi' (algorithmic bias) qanday xavf tug'diradi va pedagog undan qanday himoyalanishi lozim?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlimda sunʼiy intellektning ʼtarafkaşligiʼ (algorithmic bias) qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
     "options": {
-      "C": "O'rgatilgan ma'lumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berishi mumkin; pedagog har bir javobni xolis tekshirishi kerak",
-      "A": "Sun'iy intellekt faqat kompyuter protsessorini qizdirib yuborishi mumkin; buning uchun sovutgichni yoqish kerak",
-      "B": "Faqat bir xil modeldan foydalanib, boshqa muqobil manbalarga murojaat qilmaslik lozim",
-      "D": "Sun'iy intellekt hech qachon xato qilmaydi, shuning uchun pedagog uning xulosalariga to'liq ishonishi shart"
+      "C": "Örgatilgan maʼlumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
+      "A": "Sunʼiy intellekt kompyuter protsessorini qizdirib yuborişi mumkin; buning uçun sovutgiçni yoqiş kerak",
+      "B": "bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmaslik lozim",
+      "D": "Sunʼiy intellekt xato qilmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart"
     },
     "answer": "C",
     "explanation": "Algoritmik tarafkashlik jamiyatdagi mavjud stereotiplarni takrorlashi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarishi shart.",
@@ -25334,12 +25334,12 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Hujayra biologiyasi va sitologiya",
-    "question": "Hujayra yadrosini birinchi marta kim kashf etgan?",
+    "question": "Hujayra yadrosini birinçi marta kim kaşf etgan?",
     "options": {
       "A": "Robert Hooke",
-      "B": "Rudolf Virchow",
+      "B": "Rudolf Virçow",
       "C": "Robert Brown",
-      "D": "Theodor Schwann"
+      "D": "Theodor Sçwann"
     },
     "answer": "C",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. To'g'ri javob: Robert Brown",
@@ -25351,9 +25351,9 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Hujayra biologiyasi va sitologiya",
-    "question": "UPR (unfolded protein response — noto'g'ri katlanmagan oqsil javobi) qaysi organoidda boshlanadi va qanday sensorlar ishtirok etadi?",
+    "question": "UPR (unfolded protein response — notöğri katlanmagan oqsil javobi) qaysi organoidda boşlanadi va qanday sensorlar iştirok etadi?",
     "options": {
-      "A": "Donador EPT da; IRE1, PERK, ATF6 — uch sensor noto'g'ri katlanmagan oqsillar to'planishini sezadi va oqsil sintezini kamaytiradi, shaperonlarni ko'paytiradi",
+      "A": "Donador EPT da; IRE1, PERK, ATF6 — uç sensor notöğri katlanmagan oqsillar töplanişini sezadi va oqsil sintezini kamaytiradi, şaperonlarni köpaytiradi",
       "B": "Mitoxondriyada; sitoxrom-c sensorlari",
       "C": "Lizosomada; katepsin sensorlari",
       "D": "Yadroda; p53 sensori"
@@ -25368,12 +25368,12 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Hujayra biologiyasi va sitologiya",
-    "question": "Mitozda bo'linish dugi (spindle) qaysi organoiddan hosil bo'ladi?",
+    "question": "Mitozda böliniş dugi (spindle) qaysi organoiddan hosil böladi?",
     "options": {
       "A": "Ribosomadan",
       "B": "Mitoxondriyadan",
-      "C": "Endoplazmatik to'rdan",
-      "D": "Sentrosoma (sentriolalar) dan chiquvchi mikrotubulalardan"
+      "C": "Endoplazmatik tördan",
+      "D": "Sentrosoma (sentriolalar) dan çiquvçi mikrotubulalardan"
     },
     "answer": "D",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. To'g'ri javob: Sentrosoma (sentriolalar) dan chiquvchi mikrotubulalardan",
@@ -25385,7 +25385,7 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Hujayra biologiyasi va sitologiya",
-    "question": "Metafazada nima sodir bo'ladi?",
+    "question": "Metafazada nima sodir böladi?",
     "options": {
       "A": "Xromosomalar kondensatsiyalanadi",
       "B": "Xromosomalar hujayra ekvatorial tekisligiga (metafaza plastinkasi) tiziladi",
@@ -25402,7 +25402,7 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Hujayra biologiyasi va sitologiya",
-    "question": "MASALA: Donador EPT da har daqiqada 1000 ta oqsil sintezlanadi. Ularning 60% lizosomaga, 30% ekzositozga, 10% membranaga yo'naltiriladi. Bir soatda lizosomaga nechta oqsil yetib boradi?",
+    "question": "MASALA: Donador EPT da har daqiqada 1000 ta oqsil sintezlanadi. Ularning 60% lizosomaga, 30% ekzositozga, 10% membranaga yönaltiriladi. Bir soatda lizosomaga neçta oqsil yetib boradi?",
     "options": {
       "A": "6000 ta",
       "B": "36 000 ta",
@@ -25419,12 +25419,12 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar)",
-    "question": "Miyelin qobig'ining vazifasi nima?",
+    "question": "Miyelin qobiğining vazifasi nima?",
     "options": {
-      "A": "Impulsni tezlashtirish va aksonni izolyatsiya qilish",
-      "B": "Sinapsis hosil qilish",
-      "C": "Neyronni ozuq berish",
-      "D": "Neytotransmitter saqlash"
+      "A": "Impulsni tezlaştiriş va aksonni izolyatsiya qiliş",
+      "B": "Sinapsis hosil qiliş",
+      "C": "Neyronni ozuq beriş",
+      "D": "Neytotransmitter saqlaş"
     },
     "answer": "A",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). To'g'ri javob: Impulsni tezlashtirish va aksonni izolyatsiya qilish",
@@ -25436,11 +25436,11 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar)",
-    "question": "Insulin qaysi a'zoda ishlab chiqariladi?",
+    "question": "Insulin qaysi aʼzoda işlab çiqariladi?",
     "options": {
       "A": "Qalqonsimon bez",
       "B": "Jigar",
-      "C": "Oshqozon osti bezi (pankreas) — beta hujayralar",
+      "C": "Oşqozon osti bezi (pankreas) — beta hujayralar",
       "D": "Buyrak"
     },
     "answer": "C",
@@ -25470,12 +25470,12 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar)",
-    "question": "Gipofiz (asosiy bez) qayerda joylashgan?",
+    "question": "Gipofiz (asosiy bez) qayerda joylaşgan?",
     "options": {
-      "A": "Bosh miyaning ensa qismida",
+      "A": "Boş miyaning ensa qismida",
       "B": "Qalqonsimon bez yonida",
       "C": "Buyrak ustida",
-      "D": "Bosh miya asosida, Türk egari (sella turcica) da"
+      "D": "Boş miya asosida, Türk egari (sella turcica) da"
     },
     "answer": "D",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). To'g'ri javob: Bosh miya asosida, Türk egari (sella turcica) da",
@@ -25504,12 +25504,12 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar)",
-    "question": "Plazmid membranasi va organoid membranalari o'rtasidagi vesikulyar transport (COPII, COPI, klatrin) qanday ishlaydi?",
+    "question": "Plazmid membranasi va organoid membranalari örtasidagi vesikulyar transport (COPII, COPI, klatrin) qanday işlaydi?",
     "options": {
-      "A": "Barcha transportlar bir xil COPII oqsili orqali amalga oshadi",
-      "B": "Klatrin faqat mitoxondriyada ishlaydi",
-      "C": "COPII — EPT dan Goljiga anterograd transport; COPI — Golji ichida retrograd va Golji→EPT; Klatrin — Golji→lizosoma va endositoz. Har bir qopqoq sistemi o'z kargo tanish oqsillariga (SNARE, Rab GTPaza) ega",
-      "D": "COPI faqat tashqi membranadan ichkariga"
+      "A": "Barça transportlar bir xil COPII oqsili orqali amalga oşadi",
+      "B": "Klatrin mitoxondriyada işlaydi",
+      "C": "COPII — EPT dan Goljiga anterograd transport; COPI — Golji içida retrograd va Golji→EPT; Klatrin — Golji→lizosoma va endositoz. Har bir qopqoq sistemi öz kargo taniş oqsillariga (SNARE, Rab GTPaza) ega",
+      "D": "COPI taşqi membranadan içkariga"
     },
     "answer": "C",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). To'g'ri javob: COPII — EPT dan Goljiga anterograd transport; COPI — Golji ichida retrograd va Golji→EPT; Klatrin — Golji→lizosoma va endositoz. Har bir qopqoq sistemi o'z kargo tanish oqsillariga (SNARE, Rab GTPaza) ega",
@@ -25521,12 +25521,12 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar)",
-    "question": "Aminokislotaning umumiy tuzilishida qaysi guruhlar majburiy ravishda mavjud?",
+    "question": "Aminokislotaning umumiy tuzilişida qaysi guruhlar majburiy ravişda mavjud?",
     "options": {
       "A": "Fosfat guruhi va qand",
-      "B": "Faqat amin guruhi (-NH_2)",
-      "C": "Faqat karboksil guruhi (-COOH)",
-      "D": "Amin guruhi (-NH_2), karboksil guruhi (-COOH), vodorod atomi va R-yon zanjir — barchasi bir alfa-uglerodga bog'liq"
+      "B": "amin guruhi (-NH_2)",
+      "C": "karboksil guruhi (-COOH)",
+      "D": "Amin guruhi (-NH_2), karboksil guruhi (-COOH), vodorod atomi va R-yon zanjir — barçasi bir alfa-uglerodga boğliq"
     },
     "answer": "D",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). To'g'ri javob: Amin guruhi (-NH_2), karboksil guruhi (-COOH), vodorod atomi va R-yon zanjir — barchasi bir alfa-uglerodga bog'liq",
@@ -25538,7 +25538,7 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar)",
-    "question": "Rasmdagi diagrammaga ko'ra, qushlar turi baliqlar turidan nechtaga ko'p?",
+    "question": "Rasmdagi diagrammaga köra, quşlar turi baliqlar turidan neçtaga köp?",
     "options": {
       "A": "3",
       "B": "8",
@@ -25556,11 +25556,11 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar)",
-    "question": "Inson rivojlanishi bosqichlarida homiladan keyin «?» o'rniga qaysi bosqich keladi?",
+    "question": "Inson rivojlanişi bosqiçlarida homiladan keyin «?» örniga qaysi bosqiç keladi?",
     "options": {
-      "A": "Urug'lanish",
+      "A": "Uruğlaniş",
       "B": "Qarilik",
-      "C": "Tug'ilish",
+      "C": "Tuğiliş",
       "D": "Kamolot"
     },
     "answer": "C",
@@ -25574,12 +25574,12 @@
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar)",
-    "question": "Jadvalda qon aylanish tizimining asosiy a'zosi o'rniga «?» qo'yilgan. Bu qaysi a'zo?",
+    "question": "Jadvalda qon aylaniş tizimining asosiy aʼzosi örniga «?» qöyilgan. Bu qaysi aʼzo?",
     "options": {
       "A": "Jigar",
       "B": "Yurak",
       "C": "Buyrak",
-      "D": "Me'da osti bezi"
+      "D": "Meʼda osti bezi"
     },
     "answer": "B",
     "explanation": "Qon aylanish tizimining markaziy a'zosi — yurak.",
@@ -25813,8 +25813,8 @@
     "id": "tm-fiz-6-1",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Kinematika (harakat, tezlik, tezlanish)",
-    "question": "10 m/s tezlik bilan 5 s harakatlangan jism qancha yo‘l bosadi?",
+    "topic": "DTM va Milliy standart: Kinematika (harakat, tezlik, tezlaniş)",
+    "question": "10 m/s tezlik bilan 5 s harakatlangan jism qança yo‘l bosadi?",
     "options": {
       "A": "15 m",
       "B": "50 m",
@@ -25830,8 +25830,8 @@
     "id": "tm-fiz-6-2",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Kinematika (harakat, tezlik, tezlanish)",
-    "question": "Tosh gorizontga burchak ostida v_0=25 m/s boshlang'ich tezlik bilan otildi. Otilgandan 1,2 s o'tgach uning tezligi 17 m/s ga teng bo'ldi. Tosh otilgan sathdan qanday maksimal balandlikka ko'tariladi? g=10 m/s² deb oling, havo qarshiligini hisobga olmang.",
+    "topic": "DTM va Milliy standart: Kinematika (harakat, tezlik, tezlaniş)",
+    "question": "Toş gorizontga burçak ostida v_0=25 m/s boşlanğiç tezlik bilan otildi. Otilgandan 1,2 s ötgaç uning tezligi 17 m/s ga teng böldi. Toş otilgan sathdan qanday maksimal balandlikka kötariladi? g=10 m/s² deb oling, havo qarşiligini hisobga olmang.",
     "options": {
       "A": "11,25 m",
       "B": "20 m",
@@ -25847,8 +25847,8 @@
     "id": "tm-fiz-6-3",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Kinematika (harakat, tezlik, tezlanish)",
-    "question": "H balandlikdan tik yuqoriga 10 m/s tezlik bilan sharcha otildi. Agar sharcha 3 sekunddan so‘ng yerga tushgan bo‘lsa, H necha metr? ( g=10 m/s²)",
+    "topic": "DTM va Milliy standart: Kinematika (harakat, tezlik, tezlaniş)",
+    "question": "H balandlikdan tik yuqoriga 10 m/s tezlik bilan şarça otildi. Agar şarça 3 sekunddan so‘ng yerga tuşgan bo‘lsa, H neça metr? ( g=10 m/s²)",
     "options": {
       "A": "12",
       "B": "13",
@@ -25864,8 +25864,8 @@
     "id": "tm-fiz-6-4",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Kinematika (harakat, tezlik, tezlanish)",
-    "question": "Aylana bo‘ylab tekis harakatlanayotgan jismning burchak tezligi π marta kamayib, aylana radiusi 10 marta ortsa, jismning markazga intilma tezlanishi qanday o‘zgaradi? π2=10.",
+    "topic": "DTM va Milliy standart: Kinematika (harakat, tezlik, tezlaniş)",
+    "question": "Aylana bo‘ylab tekis harakatlanayotgan jismning burçak tezligi π marta kamayib, aylana radiusi 10 marta ortsa, jismning markazga intilma tezlanişi qanday o‘zgaradi? π2=10.",
     "options": {
       "A": "o‘zgarmaydi",
       "B": "2 marta kamayadi",
@@ -25881,8 +25881,8 @@
     "id": "tm-fiz-6-5",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuchlar)",
-    "question": "Lift yuqoriga 1,5 m/s2 tezlanish bilan tekis tezlanuvchan harakatlanmoqda. Undagi 60 kg massali odamning og‘irligini toping .(N) g =10m/s2",
+    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
+    "question": "Lift yuqoriga 1,5 m/s2 tezlaniş bilan tekis tezlanuvçan harakatlanmoqda. Undagi 60 kg massali odamning og‘irligini toping .(N) g =10m/s2",
     "options": {
       "A": "500",
       "B": "690",
@@ -25898,8 +25898,8 @@
     "id": "tm-fiz-6-6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuchlar)",
-    "question": "Inertsiya qonuni kim tomonidan ta’riflangan?",
+    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
+    "question": "Inertsiya qonuni kim tomonidan taʼriflangan?",
     "options": {
       "A": "Galiley va Nyuton",
       "B": "Arximed",
@@ -25915,8 +25915,8 @@
     "id": "tm-fiz-6-7",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuchlar)",
-    "question": "Vaznsiz blokning ikki tarafiga o‘zaro ip bilan bog‘langan 100 g va 300 g massali yuklar osilgan. Ipdagi taranglik kuchini (N) toping. (g = 10 m/s²)",
+    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
+    "question": "Vaznsiz blokning ikki tarafiga o‘zaro ip bilan bog‘langan 100 g va 300 g massali yuklar osilgan. Ipdagi taranglik kuçini (N) toping. (g = 10 m/s²)",
     "options": {
       "A": "1,5",
       "B": "3",
@@ -25932,8 +25932,8 @@
     "id": "tm-fiz-6-8",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuchlar)",
-    "question": "Marhabo Yerda ko‘pi bilan 5 kg massali yukni qo‘lida ushlab tura oladi. U Oyda ko‘pi bilan qanday massali (kg) yukni ko‘tara oladi? (Oyda erkin tushish tezlanishi Yerdagidan 6 marta kichik.)",
+    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
+    "question": "Marhabo Yerda ko‘pi bilan 5 kg massali yukni qo‘lida uşlab tura oladi. U Oyda ko‘pi bilan qanday massali (kg) yukni ko‘tara oladi? (Oyda erkin tuşiş tezlanişi Yerdagidan 6 marta kiçik.)",
     "options": {
       "A": "25",
       "B": "20",
@@ -25949,8 +25949,8 @@
     "id": "tm-fiz-6-9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuchlar)",
-    "question": "Reaktiv dvigateldan har sekundda 12 kg gaz 3200 m/s tezlik bilan chiqmoqda. Dvigatelning tortish kuchi (kN) qanday?",
+    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
+    "question": "Reaktiv dvigateldan har sekundda 12 kg gaz 3200 m/s tezlik bilan çiqmoqda. Dvigatelning tortiş kuçi (kN) qanday?",
     "options": {
       "A": "38,4",
       "B": "70,4",
@@ -25966,8 +25966,8 @@
     "id": "tm-fiz-6-10",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuchlar)",
-    "question": "Ipga osilgan massasi 3 kg bo‘lgan sharcha ip osilgan nuqta balandligigacha (ip tarang, gorizontal holatda) ko‘tarilib, tinch holatdan qo‘yib yuborildi. Sharcha trayektoriyaning eng quyi L nuqtasidan o‘tayotganda ipning taranglik kuchini toping (N). (g = 10 m/s²)",
+    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
+    "question": "Ipga osilgan massasi 3 kg bo‘lgan şarça ip osilgan nuqta balandligigaça (ip tarang, gorizontal holatda) ko‘tarilib, tinç holatdan qo‘yib yuborildi. Şarça trayektoriyaning eng quyi L nuqtasidan o‘tayotganda ipning taranglik kuçini toping (N). (g = 10 m/s²)",
     "options": {
       "A": "90",
       "B": "150",
@@ -25983,8 +25983,8 @@
     "id": "tm-fiz-6-11",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuchlar)",
-    "question": "Ikkita o‘tkazgichni tarmoqqa ketma ket ulangandagi tok kuchi xuddi shu o‘tkazgichlarni parallel ulangandagi tok kuchidan 6,25 marta kam bo‘ladi. O‘tkazgichlarni qarshiliklari necha marta farq qiladi?",
+    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
+    "question": "Ikkita o‘tkazgiçni tarmoqqa ketma ket ulangandagi tok kuçi xuddi şu o‘tkazgiçlarni parallel ulangandagi tok kuçidan 6,25 marta kam bo‘ladi. O‘tkazgiçlarni qarşiliklari neça marta farq qiladi?",
     "options": {
       "A": "2",
       "B": "5",
@@ -26000,8 +26000,8 @@
     "id": "tm-fiz-6-12",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuchlar)",
-    "question": "m massali jismga ta’sir etuvchi natijaviy kuch F bo‘lsa, uning tezlanishi qanday?",
+    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
+    "question": "m massali jismga taʼsir etuvçi natijaviy kuç F bo‘lsa, uning tezlanişi qanday?",
     "options": {
       "A": "F/m",
       "B": "g",
@@ -26017,8 +26017,8 @@
     "id": "tm-fiz-6-13",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuchlar)",
-    "question": "Rasmdagi massasi 2 kg bo'lgan shar 5 m balandlikda turibdi (g = 10 m/s²). Uning potensial energiyasi necha J?",
+    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
+    "question": "Rasmdagi massasi 2 kg bölgan şar 5 m balandlikda turibdi (g = 10 m/s²). Uning potensial energiyasi neça J?",
     "options": {
       "A": "10",
       "B": "100",
@@ -26035,8 +26035,8 @@
     "id": "tm-fiz-6-14",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuchlar)",
-    "question": "Jism dinamometrda havoda 10 N, suvga botirilganda 6 N ko'rsatdi. Jismga ta'sir qiluvchi Arximed kuchi necha N?",
+    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
+    "question": "Jism dinamometrda havoda 10 N, suvga botirilganda 6 N körsatdi. Jismga taʼsir qiluvçi Arximed kuçi neça N?",
     "options": {
       "A": "16",
       "B": "4",
@@ -26053,8 +26053,8 @@
     "id": "tm-fiz-6-15",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuchlar)",
-    "question": "Erkin tushayotgan jism tezligi jadvalda berilgan (g = 10 m/s²). 3 s dan keyin tezligi necha m/s?",
+    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
+    "question": "Erkin tuşayotgan jism tezligi jadvalda berilgan (g = 10 m/s²). 3 s dan keyin tezligi neça m/s?",
     "options": {
       "A": "15",
       "B": "60",
@@ -26275,11 +26275,11 @@
     "id": "tm-kim-6-3",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Atom tuzilishi va davriy qonun",
-    "question": "Elektron konfiguratsiyasi ...3s² 3p¹ bo'lgan atom kimyoviy reaksiyalarda odatda qanday faollik namoyon qiladi?",
+    "topic": "DTM va Milliy standart: Atom tuzilişi va davriy qonun",
+    "question": "Elektron konfiguratsiyasi ...3s² 3p¹ bölgan atom kimyoviy reaksiyalarda odatda qanday faollik namoyon qiladi?",
     "options": {
-      "A": "3 ta elektron ajratib chiqaradi",
-      "B": "1 ta elektron ajratib chiqaradi",
+      "A": "3 ta elektron ajratib çiqaradi",
+      "B": "1 ta elektron ajratib çiqaradi",
       "C": "3 ta elektron qabul qiladi",
       "D": "2 ta elektron qabul qiladi"
     },
@@ -26292,8 +26292,8 @@
     "id": "tm-kim-6-4",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Atom tuzilishi va davriy qonun",
-    "question": "X²⁺ ionidagi elektronlar soni Ni atomidagi elektronlar soniga teng bo'lsa, X elementni aniqlang.",
+    "topic": "DTM va Milliy standart: Atom tuzilişi va davriy qonun",
+    "question": "X²⁺ ionidagi elektronlar soni Ni atomidagi elektronlar soniga teng bölsa, X elementni aniqlang.",
     "options": {
       "A": "Mn",
       "B": "Zn",
@@ -26309,7 +26309,7 @@
     "id": "tm-kim-6-5",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Kimyoviy bog'lanish va molekula tuzilishi",
+    "topic": "DTM va Milliy standart: Kimyoviy boğlaniş va molekula tuzilişi",
     "question": "Qum (1) va quruq muz (2) ning kristall panjaralarini aniqlang.a) atom; b) molekular.",
     "options": {
       "A": "1–a; 2–b",
@@ -26326,7 +26326,7 @@
     "id": "tm-kim-6-11",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Kimyoviy bog'lanish va molekula tuzilishi",
+    "topic": "DTM va Milliy standart: Kimyoviy boğlaniş va molekula tuzilişi",
     "question": "Quyidagi qatordagi moddalarda bog‘ uzunligi qanday o‘zagaradi:a) SO2, SeO2, TeO2; b) CBr4. CCl4, CF4: c) C2H6, C2H4, C2H2",
     "options": {
       "A": "a-ortadi; b-kamayadi; c-kamayadi",
@@ -26343,13 +26343,13 @@
     "id": "tm-kim-6-12",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Kimyoviy bog'lanish va molekula tuzilishi",
-    "question": "Metanga nisbatan metanolning qaynash temperaturasi ancha yuqori bo'lishining asosiy sababi nima?",
+    "topic": "DTM va Milliy standart: Kimyoviy boğlaniş va molekula tuzilişi",
+    "question": "Metanga nisbatan metanolning qaynaş temperaturasi ança yuqori bölişining asosiy sababi nima?",
     "options": {
-      "A": "C–O bog'i C–H bog'iga nisbatan zaif",
+      "A": "C–O boği C–H boğiga nisbatan zaif",
       "B": "metanol kislorod atomiga ega va molekulyar massasi katta",
       "C": "metanol suvda erimaydi, metan esa eriydi",
-      "D": "metanoldagi –OH guruhi molekulalar orasida vodorod bog' hosil qiladi"
+      "D": "metanoldagi –OH guruhi molekulalar orasida vodorod boğ hosil qiladi"
     },
     "answer": "D",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Kimyoviy bog'lanish va molekula tuzilishi. To'g'ri javob: metanoldagi –OH guruhi molekulalar orasida vodorod bog' hosil qiladi",
@@ -26360,8 +26360,8 @@
     "id": "tm-kim-6-14",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Kimyoviy bog'lanish va molekula tuzilishi",
-    "question": "H–E birikmalarda E o'rnida F, Cl, Br, I qatori bo'ylab (F dan I ga) bog' uzunligi va bog' energiyasi qanday o'zgaradi?",
+    "topic": "DTM va Milliy standart: Kimyoviy boğlaniş va molekula tuzilişi",
+    "question": "H–E birikmalarda E örnida F, Cl, Br, I qatori böylab (F dan I ga) boğ uzunligi va boğ energiyasi qanday özgaradi?",
     "options": {
       "A": "ortadi, ortadi",
       "B": "ortadi, kamayadi",
@@ -26615,13 +26615,13 @@
     "id": "tm-geo-6-1",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Geografik qobiq va Yer haqida umumiy ma'lumot",
-    "question": "Yevropa Ittifoqining 'Destination Earth' (DestinE) tashabbusi nimani yaratishni maqsad qilgan?",
+    "topic": "DTM va Milliy standart: Geografik qobiq va Yer haqida umumiy maʼlumot",
+    "question": "Yevropa Ittifoqining ʼDestination Earthʼ (DestinE) taşabbusi nimani yaratişni maqsad qilgan?",
     "options": {
       "A": "Kosmosdagi doimiy meteorologik stansiyani",
       "B": "Yerning raqamli egizagini (yuqori aniqlikdagi iqlim va ekotizim modelini)",
-      "C": "Yangi sun'iy yo'ldosh navigatsiya tizimini",
-      "D": "Jahon kadastr ma'lumotlar bazasini"
+      "C": "Yangi sunʼiy yöldoş navigatsiya tizimini",
+      "D": "Jahon kadastr maʼlumotlar bazasini"
     },
     "answer": "B",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Geografik qobiq va Yer haqida umumiy ma'lumot. To'g'ri javob: Yerning raqamli egizagini (yuqori aniqlikdagi iqlim va ekotizim modelini)",
@@ -26632,13 +26632,13 @@
     "id": "tm-geo-6-2",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Geografik qobiq va Yer haqida umumiy ma'lumot",
-    "question": "Yerning eng ichki qatlami nima?",
+    "topic": "DTM va Milliy standart: Geografik qobiq va Yer haqida umumiy maʼlumot",
+    "question": "Yerning eng içki qatlami nima?",
     "options": {
       "A": "Yadro",
       "B": "Mantiya",
       "C": "Astenosfera",
-      "D": "Yer po'sti"
+      "D": "Yer pösti"
     },
     "answer": "A",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Geografik qobiq va Yer haqida umumiy ma'lumot. To'g'ri javob: Yadro",
@@ -26649,8 +26649,8 @@
     "id": "tm-geo-6-3",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Geografik qobiq va Yer haqida umumiy ma'lumot",
-    "question": "Yerning umumiy massasi taxminan qancha?",
+    "topic": "DTM va Milliy standart: Geografik qobiq va Yer haqida umumiy maʼlumot",
+    "question": "Yerning umumiy massasi taxminan qança?",
     "options": {
       "A": "6 × 10²⁰ kg",
       "B": "6 × 10²⁶ kg",
@@ -26666,13 +26666,13 @@
     "id": "tm-geo-6-4",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Geografik qobiq va Yer haqida umumiy ma'lumot",
-    "question": "Ichki yadro juda yuqori haroratga qaramay nima uchun qattiq holda qoladi?",
+    "topic": "DTM va Milliy standart: Geografik qobiq va Yer haqida umumiy maʼlumot",
+    "question": "Içki yadro juda yuqori haroratga qaramay nima uçun qattiq holda qoladi?",
     "options": {
       "A": "Mantiya uni sovutib turadi",
       "B": "Magnit maydon uni muzlatadi",
-      "C": "Radioaktiv yemirilish uni sovitadi",
-      "D": "Juda katta bosim erish haroratini oshiradi"
+      "C": "Radioaktiv yemiriliş uni sovitadi",
+      "D": "Juda katta bosim eriş haroratini oşiradi"
     },
     "answer": "D",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Geografik qobiq va Yer haqida umumiy ma'lumot. To'g'ri javob: Juda katta bosim erish haroratini oshiradi",
@@ -26683,13 +26683,13 @@
     "id": "tm-geo-6-5",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Litosfera va relyef (tog' jinslari, geomorfologiya)",
+    "topic": "DTM va Milliy standart: Litosfera va relyef (toğ jinslari, geomorfologiya)",
     "question": "Qaysi tektonik jarayon Atlantika okeanini kengaytirib bormoqda?",
     "options": {
-      "A": "Transformatsion siljish",
+      "A": "Transformatsion siljiş",
       "B": "Obduksiya",
       "C": "Subduksiya",
-      "D": "O'rta Atlantika tizmasidagi spreding"
+      "D": "Örta Atlantika tizmasidagi spreding"
     },
     "answer": "D",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: O'rta Atlantika tizmasidagi spreding",
@@ -26700,13 +26700,13 @@
     "id": "tm-geo-6-6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Litosfera va relyef (tog' jinslari, geomorfologiya)",
-    "question": "O'rta okean tizmalari qanday hosil bo'ladi?",
+    "topic": "DTM va Milliy standart: Litosfera va relyef (toğ jinslari, geomorfologiya)",
+    "question": "Örta okean tizmalari qanday hosil böladi?",
     "options": {
-      "A": "Plitalarning to'qnashuvidan",
-      "B": "Okean suvi bug'lanishidan",
-      "C": "Plitalar uzoqlashganda magma chiqib yangi po'st hosil bo'lishidan",
-      "D": "Meteorit tushishidan"
+      "A": "Plitalarning töqnaşuvidan",
+      "B": "Okean suvi buğlanişidan",
+      "C": "Plitalar uzoqlaşganda magma çiqib yangi pöst hosil bölişidan",
+      "D": "Meteorit tuşişidan"
     },
     "answer": "C",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: Plitalar uzoqlashganda magma chiqib yangi po'st hosil bo'lishidan",
@@ -26717,13 +26717,13 @@
     "id": "tm-geo-6-7",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Litosfera va relyef (tog' jinslari, geomorfologiya)",
-    "question": "Gravimagnit qidiruv usuli konlarni topishda qaysi xususiyatga asoslanadi?",
+    "topic": "DTM va Milliy standart: Litosfera va relyef (toğ jinslari, geomorfologiya)",
+    "question": "Gravimagnit qidiruv usuli konlarni topişda qaysi xususiyatga asoslanadi?",
     "options": {
-      "A": "Jinslarning zichlik va magnit xususiyati farqi",
+      "A": "Jinslarning ziçlik va magnit xususiyati farqi",
       "B": "Konlar haroratining farqi",
-      "C": "Atmosfera bosimi o'zgarishi",
-      "D": "Konlarning seysmik to'lqinni to'xtatishi"
+      "C": "Atmosfera bosimi özgarişi",
+      "D": "Konlarning seysmik tölqinni töxtatişi"
     },
     "answer": "A",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: Jinslarning zichlik va magnit xususiyati farqi",
@@ -26734,12 +26734,12 @@
     "id": "tm-geo-6-8",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Litosfera va relyef (tog' jinslari, geomorfologiya)",
-    "question": "Eroziya va akkumulyatsiya uzoq muddatda muvozanatlashgan, oqim kuchi cho'kindini olib o'tishga sarflanadigan daryo qanday ataladi?",
+    "topic": "DTM va Milliy standart: Litosfera va relyef (toğ jinslari, geomorfologiya)",
+    "question": "Eroziya va akkumulyatsiya uzoq muddatda muvozanatlaşgan, oqim kuçi çökindini olib ötişga sarflanadigan daryo qanday ataladi?",
     "options": {
-      "A": "Ko'milgan daryo",
-      "B": "Yosh (eroziyali) daryo",
-      "C": "Vaqtinchalik daryo",
+      "A": "Kömilgan daryo",
+      "B": "Yoş (eroziyali) daryo",
+      "C": "Vaqtinçalik daryo",
       "D": "Gradatsiyalangan daryo"
     },
     "answer": "D",
@@ -26751,13 +26751,13 @@
     "id": "tm-geo-6-9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Litosfera va relyef (tog' jinslari, geomorfologiya)",
-    "question": "Sharqiy Antarktida G'arbiy Antarktidadan geologik tuzilishi bo'yicha qanday farq qiladi?",
+    "topic": "DTM va Milliy standart: Litosfera va relyef (toğ jinslari, geomorfologiya)",
+    "question": "Şarqiy Antarktida Ğarbiy Antarktidadan geologik tuzilişi böyiça qanday farq qiladi?",
     "options": {
-      "A": "Sharqiy qism qadimiy qalqon, g'arbiy qism yosh tog'li",
+      "A": "Şarqiy qism qadimiy qalqon, ğarbiy qism yoş toğli",
       "B": "Ikkalasi bir xil tuzilgan",
-      "C": "G'arbiy qism cho'l, sharqiy qism o'rmon",
-      "D": "Sharqiy qism vulqonli, g'arbiy qism cho'kindi"
+      "C": "Ğarbiy qism çöl, şarqiy qism örmon",
+      "D": "Şarqiy qism vulqonli, ğarbiy qism çökindi"
     },
     "answer": "A",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: Sharqiy qism qadimiy qalqon, g'arbiy qism yosh tog'li",
@@ -26768,13 +26768,13 @@
     "id": "tm-geo-6-10",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Litosfera va relyef (tog' jinslari, geomorfologiya)",
-    "question": "Muzlik erib, yuk kamaygan hududda (masalan, Skandinaviya) Yer po'sti izostaziya tufayli nima qiladi?",
+    "topic": "DTM va Milliy standart: Litosfera va relyef (toğ jinslari, geomorfologiya)",
+    "question": "Muzlik erib, yuk kamaygan hududda (masalan, Skandinaviya) Yer pösti izostaziya tufayli nima qiladi?",
     "options": {
-      "A": "Sekin ko'tariladi",
+      "A": "Sekin kötariladi",
       "B": "Gorizontal siljiydi",
-      "C": "Cho'kadi",
-      "D": "O'zgarmaydi"
+      "C": "Çökadi",
+      "D": "Özgarmaydi"
     },
     "answer": "A",
     "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: Sekin ko'tariladi",
@@ -26785,8 +26785,8 @@
     "id": "tm-geo-6-11",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Litosfera va relyef (tog' jinslari, geomorfologiya)",
-    "question": "Abadiy muzloqning erishi natijasida yer yuzasi cho'kib, ko'l va botiqlar hosil bo'lish jarayoni nima deyiladi?",
+    "topic": "DTM va Milliy standart: Litosfera va relyef (toğ jinslari, geomorfologiya)",
+    "question": "Abadiy muzloqning erişi natijasida yer yuzasi çökib, köl va botiqlar hosil böliş jarayoni nima deyiladi?",
     "options": {
       "A": "Karst",
       "B": "Morena",
@@ -26802,12 +26802,12 @@
     "id": "tm-geo-6-12",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Litosfera va relyef (tog' jinslari, geomorfologiya)",
-    "question": "Kraton (qadimgi platforma yadrosi) relyefi odatda qanday bo'ladi?",
+    "topic": "DTM va Milliy standart: Litosfera va relyef (toğ jinslari, geomorfologiya)",
+    "question": "Kraton (qadimgi platforma yadrosi) relyefi odatda qanday böladi?",
     "options": {
-      "A": "Yosh va baland tog'li",
-      "B": "Faqat dengiz tubi",
-      "C": "Vulqon konuslari to'plami",
+      "A": "Yoş va baland toğli",
+      "B": "dengiz tubi",
+      "C": "Vulqon konuslari töplami",
       "D": "Qadimiy, barqaror, tekis va past"
     },
     "answer": "D",
@@ -26819,8 +26819,8 @@
     "id": "tm-geo-6-13",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Litosfera va relyef (tog' jinslari, geomorfologiya)",
-    "question": "Intruziv magma ohaktosh bilan kontaktda bo'lganda kimyoviy almashinuv natijasida hosil bo'ladigan va ko'pincha temir, mis, volfram rudalari bilan bog'liq jins qaysi?",
+    "topic": "DTM va Milliy standart: Litosfera va relyef (toğ jinslari, geomorfologiya)",
+    "question": "Intruziv magma ohaktoş bilan kontaktda bölganda kimyoviy almaşinuv natijasida hosil böladigan va köpinça temir, mis, volfram rudalari bilan boğliq jins qaysi?",
     "options": {
       "A": "Travertin",
       "B": "Mramor",
@@ -26836,12 +26836,12 @@
     "id": "tm-geo-6-14",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Litosfera va relyef (tog' jinslari, geomorfologiya)",
-    "question": "Tog' jinslari kelib chiqishiga ko'ra qanday guruhlarga bo'linadi?",
+    "topic": "DTM va Milliy standart: Litosfera va relyef (toğ jinslari, geomorfologiya)",
+    "question": "Toğ jinslari kelib çiqişiga köra qanday guruhlarga bölinadi?",
     "options": {
-      "A": "Magmatik, cho'kindi va metamorfik",
-      "B": "Og'ir va yengil",
-      "C": "Qattiq va yumshoq",
+      "A": "Magmatik, çökindi va metamorfik",
+      "B": "Oğir va yengil",
+      "C": "Qattiq va yumşoq",
       "D": "Eski va yangi"
     },
     "answer": "A",
@@ -26853,12 +26853,12 @@
     "id": "tm-geo-6-15",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Litosfera va relyef (tog' jinslari, geomorfologiya)",
+    "topic": "DTM va Milliy standart: Litosfera va relyef (toğ jinslari, geomorfologiya)",
     "question": "Avstraliya materigining (orollarsiz) eng baland nuqtasi qaysi?",
     "options": {
       "A": "Makdonnell tizmasi",
       "B": "Uluru",
-      "C": "Kosyushko tog'i",
+      "C": "Kosyuşko toği",
       "D": "Blyu-Mauntinz"
     },
     "answer": "C",
@@ -29639,7 +29639,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Modda miqdori va massa",
-    "question": "5 mol suvning (H₂O) massasi necha grammga teng? (Mr(H₂O) = 18)",
+    "question": "5 mol suvning (H₂O) massasi neça grammga teng? (Mr(H₂O) = 18)",
     "options": {
       "A": "90 g",
       "B": "18 g",
@@ -29673,7 +29673,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Asoslar",
-    "question": "Quyidagi moddalardan qaysi biri ishqor hisoblanadi?",
+    "question": "Quyidagi moddalardan qaysi biri işqor hisoblanadi?",
     "options": {
       "A": "HCl",
       "B": "NaCl",
@@ -29690,7 +29690,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Elektron konfiguratsiya",
-    "question": "Natriy atomining (Z = 11) elektron konfiguratsiyasi qaysi qatorda to'g'ri ko'rsatilgan?",
+    "question": "Natriy atomining (Z = 11) elektron konfiguratsiyasi qaysi qatorda töğri körsatilgan?",
     "options": {
       "A": "1s²2s²2p⁶3s²",
       "B": "1s²2s²2p⁶3p¹",
@@ -29813,8 +29813,8 @@
     "id": "bmba-geo-4-s6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Sahroning o‘rtasida gidrogeologlar 150 m chuqurlikgacha yerni burg‘ilagandan so‘ng yer ustiga chuchuk va muzday suv fontan bo‘lib otilib oqa boshladi. Tadqiqotlar natijasida otilib chiqayotgan bu suvni tarkibida tuz va kimyoviy elementlar (Ca, Na, Cl) me’yoridan ortiq emasligi va kundalik iste’molga yaroqliligi aniqlandi. Topilgan suv manbayi yer osti suvining qaysi turiga mansub ekanligini belgilang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
+    "question": "Sahroning o‘rtasida gidrogeologlar 150 m çuqurlikgaça yerni burg‘ilagandan so‘ng yer ustiga çuçuk va muzday suv fontan bo‘lib otilib oqa boşladi. Tadqiqotlar natijasida otilib çiqayotgan bu suvni tarkibida tuz va kimyoviy elementlar (Ca, Na, Cl) meʼyoridan ortiq emasligi va kundalik isteʼmolga yaroqliligi aniqlandi. Topilgan suv manbayi yer osti suvining qaysi turiga mansub ekanligini belgilang.",
     "image": null,
     "options": {
       "A": "artezian suv",
@@ -29849,14 +29849,14 @@
     "id": "bmba-geo-7-s6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Sahroyi Kabir cho‘lida izlanishlar olib borgan geologlar bir sutka davomida u yerning tabiiy sharoitida kuzatishgan o‘zgarishni aniqlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
+    "question": "Sahroyi Kabir ço‘lida izlanişlar olib borgan geologlar bir sutka davomida u yerning tabiiy şaroitida kuzatişgan o‘zgarişni aniqlang.",
     "image": null,
     "options": {
-      "A": "kunduzi havo juda quruq, kechasi esa juda nam bo‘lishi",
-      "B": "kunduzi harorat juda yuqori bo‘lishi, kechasi keskin pasayib ketishi",
-      "C": "haroratning tebranishi kecha va kunduzda ham deyarli farq qilmasligi",
-      "D": "kechasi hamsin shamoli, kunduzi samum shamoli kuchli esishi"
+      "A": "kunduzi havo juda quruq, keçasi esa juda nam bo‘lişi",
+      "B": "kunduzi harorat juda yuqori bo‘lişi, keçasi keskin pasayib ketişi",
+      "C": "haroratning tebranişi keça va kunduzda ham deyarli farq qilmasligi",
+      "D": "keçasi hamsin şamoli, kunduzi samum şamoli kuçli esişi"
     },
     "answer": "B",
     "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: kunduzi harorat juda yuqori bo‘lishi, kechasi keskin pasayib ketishi",
@@ -29885,8 +29885,8 @@
     "id": "bmba-geo-12-s6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Tyanshan tog‘lari qaysi erada qaytadan ko‘tarilib yosharganligini aniqlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
+    "question": "Tyanşan tog‘lari qaysi erada qaytadan ko‘tarilib yoşarganligini aniqlang.",
     "image": null,
     "options": {
       "A": "paleozoy erasining 1-yarmi",
@@ -29921,13 +29921,13 @@
     "id": "bmba-geo-14-s6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "“Iqlimi kontinental, qishi davomli va sovuq, yozi nisbatan quruq va issiq bo‘ladi. O‘rtacha yillik yog‘in miqdori 80–100 mm ga teng. Hududida zovur suvlarining oqizish tufayli bir necha ko‘llar vujudga kelgan. Yerosti suvlari yuza (1,0–2,5 m) joylashgan bo‘lib ularning suvi sho‘r. Hududida eng keng tarqalgan tuproq − o‘tloq-voha tuprog‘idir. Bu tuproq alluvial yotqiziqlar ustida vujudga kelgan bo‘lib, chirindi miqdori 2 foiz atrofida. Hududida to‘qay o‘simliklari keng tarqalgan”. Matnda tasvirlangan tabiat sharoiti qaysi tabiiy geografik okrugga oid ekanligini aniqlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
+    "question": "“Iqlimi kontinental, qişi davomli va sovuq, yozi nisbatan quruq va issiq bo‘ladi. O‘rtaça yillik yog‘in miqdori 80–100 mm ga teng. Hududida zovur suvlarining oqiziş tufayli bir neça ko‘llar vujudga kelgan. Yerosti suvlari yuza (1,0–2,5 m) joylaşgan bo‘lib ularning suvi şo‘r. Hududida eng keng tarqalgan tuproq − o‘tloq-voha tuprog‘idir. Bu tuproq alluvial yotqiziqlar ustida vujudga kelgan bo‘lib, çirindi miqdori 2 foiz atrofida. Hududida to‘qay o‘simliklari keng tarqalgan”. Matnda tasvirlangan tabiat şaroiti qaysi tabiiy geografik okrugga oid ekanligini aniqlang.",
     "image": null,
     "options": {
-      "A": "O‘rta Zarafshon",
+      "A": "O‘rta Zarafşon",
       "B": "Qizilqum",
-      "C": "Mirzacho‘l",
+      "C": "Mirzaço‘l",
       "D": "Quyi Amudaryo"
     },
     "answer": "D",
@@ -29957,14 +29957,14 @@
     "id": "bmba-geo-18-s6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Xaritada A va B shaharlar belgilangan (yuqori tomon — shimol). B shahar A shaharga nisbatan qaysi tomonda joylashgan?",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
+    "question": "Xaritada A va B şaharlar belgilangan (yuqori tomon — şimol). B şahar A şaharga nisbatan qaysi tomonda joylaşgan?",
     "image": "assets/questions/s6_geo_yonalish.svg",
     "options": {
-      "A": "Janubi-g'arbda",
-      "B": "Shimoli-g'arbda",
-      "C": "Janubi-sharqda",
-      "D": "Shimoli-sharqda"
+      "A": "Janubi-ğarbda",
+      "B": "Şimoli-ğarbda",
+      "C": "Janubi-şarqda",
+      "D": "Şimoli-şarqda"
     },
     "answer": "D",
     "explanation": "B shahar A dan yuqorida (shimol) va o'ngda (sharq) — shimoli-sharqda.",
@@ -29993,11 +29993,11 @@
     "id": "bmba-geo-22-s6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Okeanlarni maydoni bo'yicha kattadan kichikka tartiblashda Atlantikadan keyin qaysi okean keladi?",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
+    "question": "Okeanlarni maydoni böyiça kattadan kiçikka tartiblaşda Atlantikadan keyin qaysi okean keladi?",
     "image": "assets/questions/s6_geo_okean.svg",
     "options": {
-      "A": "Tinch okeani",
+      "A": "Tinç okeani",
       "B": "Karib dengizi",
       "C": "Hind okeani",
       "D": "Qora dengiz"
@@ -30029,8 +30029,8 @@
     "id": "bmba-geo-25-s6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Xaritada ikki punkt orasidagi masofa 3 sm, masshtab 1 : 100 000 (1 sm — 1 km). Haqiqiy masofa necha km?",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
+    "question": "Xaritada ikki punkt orasidagi masofa 3 sm, masştab 1 : 100 000 (1 sm — 1 km). Haqiqiy masofa neça km?",
     "image": "assets/questions/s6_geo_masshtab.svg",
     "options": {
       "A": "3 km",
@@ -31164,7 +31164,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Izotoplar",
-    "question": "Vodorodning eng yengil izotopi — protiy (¹H) yadrosida nechta neytron bor?",
+    "question": "Vodorodning eng yengil izotopi — protiy (¹H) yadrosida neçta neytron bor?",
     "image": null,
     "options": {
       "A": "0",
@@ -31182,7 +31182,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Kislotalar va pH",
-    "question": "Rasmdagi eritmani tayyorlashda 20 g tuz va 180 g suv olingan. Tuzning massa ulushi necha foiz?",
+    "question": "Rasmdagi eritmani tayyorlaşda 20 g tuz va 180 g suv olingan. Tuzning massa uluşi neça foiz?",
     "image": "assets/questions/s6_kim_ulush.svg",
     "options": {
       "A": "11%",
@@ -31200,7 +31200,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Formulalar",
-    "question": "2H₂ + O₂ → ?H₂O reaksiyasida tenglama to'g'ri tenglashishi uchun suv oldiga qanday koeffitsiyent qo'yiladi?",
+    "question": "2H₂ + O₂ → ?H₂O reaksiyasida tenglama töğri tenglaşişi uçun suv oldiga qanday koeffitsiyent qöyiladi?",
     "image": "assets/questions/s6_kim_koeff.svg",
     "options": {
       "A": "2",
@@ -31218,7 +31218,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Davriy sistema",
-    "question": "Jadvalda kaliy elementining kimyoviy belgisi o'rniga «?» qo'yilgan. To'g'ri belgini tanlang.",
+    "question": "Jadvalda kaliy elementining kimyoviy belgisi örniga «?» qöyilgan. Töğri belgini tanlang.",
     "image": "assets/questions/s6_kim_belgi.svg",
     "options": {
       "A": "Ka",
@@ -32063,8 +32063,8 @@
     "id": "vz-fiz-2-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_02.png",
     "options": {
       "A": "A variant",
@@ -32099,8 +32099,8 @@
     "id": "vz-fiz-4-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_04.png",
     "options": {
       "A": "A variant",
@@ -32135,8 +32135,8 @@
     "id": "vz-fiz-6-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_06.png",
     "options": {
       "A": "A variant",
@@ -32171,8 +32171,8 @@
     "id": "vz-fiz-8-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_08.png",
     "options": {
       "A": "A variant",
@@ -32207,8 +32207,8 @@
     "id": "vz-fiz-10-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_10.png",
     "options": {
       "A": "A variant",
@@ -32243,8 +32243,8 @@
     "id": "vz-fiz-12-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_12.png",
     "options": {
       "A": "A variant",
@@ -32279,8 +32279,8 @@
     "id": "vz-fiz-14-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_14.png",
     "options": {
       "A": "A variant",
@@ -32315,8 +32315,8 @@
     "id": "vz-fiz-16-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_16.png",
     "options": {
       "A": "A variant",
@@ -32351,8 +32351,8 @@
     "id": "vz-fiz-18-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_18.png",
     "options": {
       "A": "A variant",
@@ -32387,8 +32387,8 @@
     "id": "vz-fiz-20-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_20.png",
     "options": {
       "A": "A variant",
@@ -32423,8 +32423,8 @@
     "id": "vz-fiz-22-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_22.png",
     "options": {
       "A": "A variant",
@@ -32459,8 +32459,8 @@
     "id": "vz-fiz-24-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_24.png",
     "options": {
       "A": "A variant",
@@ -32495,8 +32495,8 @@
     "id": "vz-fiz-26-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_26.png",
     "options": {
       "A": "A variant",
@@ -32531,8 +32531,8 @@
     "id": "vz-fiz-28-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_28.png",
     "options": {
       "A": "A variant",
@@ -32567,8 +32567,8 @@
     "id": "vz-fiz-30-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_30.png",
     "options": {
       "A": "A variant",
@@ -32603,8 +32603,8 @@
     "id": "vz-fiz-32-s6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-166). Fizika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_fiz_32.png",
     "options": {
       "A": "A variant",
@@ -32639,8 +32639,8 @@
     "id": "vz-kim-2-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_kim_02.png",
     "options": {
       "A": "A variant",
@@ -32675,8 +32675,8 @@
     "id": "vz-kim-4-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_kim_04.png",
     "options": {
       "A": "A variant",
@@ -32711,8 +32711,8 @@
     "id": "vz-kim-6-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_kim_06.png",
     "options": {
       "A": "A variant",
@@ -32747,8 +32747,8 @@
     "id": "vz-kim-8-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_kim_08.png",
     "options": {
       "A": "A variant",
@@ -32783,8 +32783,8 @@
     "id": "vz-kim-10-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_kim_10.png",
     "options": {
       "A": "A variant",
@@ -32819,8 +32819,8 @@
     "id": "vz-kim-12-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_kim_12.png",
     "options": {
       "A": "A variant",
@@ -32855,8 +32855,8 @@
     "id": "vz-kim-14-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_kim_14.png",
     "options": {
       "A": "A variant",
@@ -32891,8 +32891,8 @@
     "id": "vz-kim-16-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_kim_16.png",
     "options": {
       "A": "A variant",
@@ -32927,8 +32927,8 @@
     "id": "vz-kim-18-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_kim_18.png",
     "options": {
       "A": "A variant",
@@ -32963,8 +32963,8 @@
     "id": "vz-kim-20-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_kim_20.png",
     "options": {
       "A": "A variant",
@@ -32999,8 +32999,8 @@
     "id": "vz-kim-22-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_kim_22.png",
     "options": {
       "A": "A variant",
@@ -33035,8 +33035,8 @@
     "id": "vz-kim-24-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_kim_24.png",
     "options": {
       "A": "A variant",
@@ -33071,8 +33071,8 @@
     "id": "vz-kim-26-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_kim_26.png",
     "options": {
       "A": "A variant",
@@ -33107,8 +33107,8 @@
     "id": "vz-kim-28-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_kim_28.png",
     "options": {
       "A": "A variant",
@@ -33143,8 +33143,8 @@
     "id": "vz-kim-30-s6",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-011). Kimyo böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_kim_30.png",
     "options": {
       "A": "A variant",
@@ -33197,8 +33197,8 @@
     "id": "vz-bio-2-s6",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_bio_02.png",
     "options": {
       "A": "A variant",
@@ -33233,8 +33233,8 @@
     "id": "vz-bio-4-s6",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_bio_04.png",
     "options": {
       "A": "A variant",
@@ -33269,8 +33269,8 @@
     "id": "vz-bio-6-s6",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_bio_06.png",
     "options": {
       "A": "A variant",
@@ -33305,8 +33305,8 @@
     "id": "vz-bio-8-s6",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_bio_08.png",
     "options": {
       "A": "A variant",
@@ -33341,8 +33341,8 @@
     "id": "vz-bio-10-s6",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_bio_10.png",
     "options": {
       "A": "A variant",
@@ -33377,8 +33377,8 @@
     "id": "vz-bio-12-s6",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_bio_12.png",
     "options": {
       "A": "A variant",
@@ -33413,8 +33413,8 @@
     "id": "vz-bio-14-s6",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_bio_14.png",
     "options": {
       "A": "A variant",
@@ -33449,8 +33449,8 @@
     "id": "vz-bio-16-s6",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_bio_16.png",
     "options": {
       "A": "A variant",
@@ -33485,8 +33485,8 @@
     "id": "vz-bio-18-s6",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_bio_18.png",
     "options": {
       "A": "A variant",
@@ -33521,8 +33521,8 @@
     "id": "vz-bio-20-s6",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_bio_20.png",
     "options": {
       "A": "A variant",
@@ -33557,8 +33557,8 @@
     "id": "vz-bio-23-s6",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_bio_23.png",
     "options": {
       "A": "A variant",
@@ -33593,8 +33593,8 @@
     "id": "vz-bio-25-s6",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_bio_25.png",
     "options": {
       "A": "A variant",
@@ -33629,8 +33629,8 @@
     "id": "vz-bio-27-s6",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_bio_27.png",
     "options": {
       "A": "A variant",
@@ -33665,8 +33665,8 @@
     "id": "vz-bio-29-s6",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_bio_29.png",
     "options": {
       "A": "A variant",
@@ -33701,8 +33701,8 @@
     "id": "vz-bio-32-s6",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Biologiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_bio_32.png",
     "options": {
       "A": "A variant",
@@ -33737,8 +33737,8 @@
     "id": "vz-geo-3-s6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_geo_03.png",
     "options": {
       "A": "A variant",
@@ -33773,8 +33773,8 @@
     "id": "vz-geo-8-s6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_geo_08.png",
     "options": {
       "A": "A variant",
@@ -33809,8 +33809,8 @@
     "id": "vz-geo-10-s6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_geo_10.png",
     "options": {
       "A": "A variant",
@@ -33845,8 +33845,8 @@
     "id": "vz-geo-17-s6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_geo_17.png",
     "options": {
       "A": "A variant",
@@ -33881,8 +33881,8 @@
     "id": "vz-geo-21-s6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_geo_21.png",
     "options": {
       "A": "A variant",
@@ -33917,8 +33917,8 @@
     "id": "vz-geo-27-s6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_geo_27.png",
     "options": {
       "A": "A variant",
@@ -33953,8 +33953,8 @@
     "id": "vz-geo-30-s6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_geo_30.png",
     "options": {
       "A": "A variant",
@@ -33989,8 +33989,8 @@
     "id": "vz-geo-32-s6",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Geografiya böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_geo_32.png",
     "options": {
       "A": "A variant",
@@ -35939,7 +35939,7 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Quyidagilardan qaysi biri mulk shakli hisoblanadi?",
+    "question": "Quyidagilardan qaysi biri mulk şakli hisoblanadi?",
     "image": null,
     "options": {
       "A": "Soliq stavkasi",
@@ -35957,13 +35957,13 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Jamg'arma nima?",
+    "question": "Jamğarma nima?",
     "image": null,
     "options": {
-      "A": "Olingan qarz",
-      "B": "Daromadning barcha sarflangan qismi",
-      "C": "Davlatga to'langan soliq",
-      "D": "Daromadning iste'mol qilinmasdan saqlab qo'yilgan qismi"
+      "A": "Tijorat bankidan uzoq muddatga olingan foizli qarz",
+      "B": "Daromadning kundalik ehtiyojlarga sarflangan barça qismi",
+      "C": "Davlatga tölangan soliq",
+      "D": "Daromadning isteʼmol qilinmasdan saqlab qöyilgan qismi"
     },
     "answer": "D",
     "explanation": "Asosiy bilim: to'g'ri javob — Daromadning iste'mol qilinmasdan saqlab qo'yilgan qismi",
@@ -35975,7 +35975,7 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Bank omonatchiga to'laydigan haq nima deyiladi?",
+    "question": "Bank omonatçiga tölaydigan haq nima deyiladi?",
     "image": null,
     "options": {
       "A": "Soliq",
@@ -35996,10 +35996,10 @@
     "question": "Valyuta kursi nima?",
     "image": null,
     "options": {
-      "A": "Kredit foizi",
-      "B": "Ish haqi darajasi",
+      "A": "Markaziy bank tomonidan belgilangan yillik kredit foizi",
+      "B": "Tarmoq korxonalarida öqituvçi va xodimlar iş haqi darajasi",
       "C": "Soliq stavkasi",
-      "D": "Bir mamlakat pulining boshqa mamlakat pul birligidagi narxi"
+      "D": "Bir mamlakat pulining boşqa mamlakat pul birligidagi narxi"
     },
     "answer": "D",
     "explanation": "Asosiy bilim: to'g'ri javob — Bir mamlakat pulining boshqa mamlakat pul birligidagi narxi",
@@ -36011,12 +36011,12 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "O'zbekiston Respublikasining milliy valyutasi qaysi?",
+    "question": "Özbekiston Respublikasining milliy valyutasi qaysi?",
     "image": null,
     "options": {
       "A": "Evro",
       "B": "Rubl",
-      "C": "So'm",
+      "C": "Söm",
       "D": "Dollar"
     },
     "answer": "C",
@@ -36032,10 +36032,10 @@
     "question": "Muqobil xarajat (imkoniyat narxi) nima?",
     "image": null,
     "options": {
-      "A": "Tanlov qilinganda voz kechilgan eng yaxshi muqobilning qiymati",
-      "B": "Davlatga to'langan soliq",
+      "A": "Tanlov qilinganda voz keçilgan eng yaxşi muqobilning qiymati",
+      "B": "Davlat byudjetiga majburiy ravışda tölanadigan yillik soliq",
       "C": "Olingan foyda miqdori",
-      "D": "Mahsulotning sotish narxi"
+      "D": "Mahsulotning bozorda xaridorlarga taklif etiladigan sotiş narxi"
     },
     "answer": "A",
     "explanation": "Asosiy bilim: to'g'ri javob — Tanlov qilinganda voz kechilgan eng yaxshi muqobilning qiymati",
@@ -36047,13 +36047,13 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Natural xo'jalikning asosiy belgisi qaysi?",
+    "question": "Natural xöjalikning asosiy belgisi qaysi?",
     "image": null,
     "options": {
-      "A": "Barcha hisob-kitob bank orqali bo'ladi",
+      "A": "Barça hisob-kitob bank orqali böladi",
       "B": "Mahsulot butunlay eksport qilinadi",
-      "C": "Mahsulot sotish uchun emas, o'z ehtiyoji uchun ishlab chiqariladi",
-      "D": "Mahsulot faqat bozor uchun ishlab chiqariladi"
+      "C": "Mahsulot sotiş uçun emas, öz ehtiyoji uçun işlab çiqariladi",
+      "D": "Mahsulot bozor uçun işlab çiqariladi"
     },
     "answer": "C",
     "explanation": "Asosiy bilim: to'g'ri javob — Mahsulot sotish uchun emas, o'z ehtiyoji uchun ishlab chiqariladi",
@@ -36065,13 +36065,13 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Bozor iqtisodiyotida narx asosan qanday shakllanadi?",
+    "question": "Bozor iqtisodiyotida narx asosan qanday şakllanadi?",
     "image": null,
     "options": {
       "A": "Tasodifiy tarzda",
-      "B": "Talab va taklifning o'zaro ta'siri orqali",
-      "C": "Faqat davlat tomonidan belgilab qo'yiladi",
-      "D": "Faqat sotuvchining xohishi bilan"
+      "B": "Talab va taklifning özaro taʼsiri orqali",
+      "C": "Markazlaşgan reja asosida davlat tomonidan belgilab qöyiladi",
+      "D": "Har bir sotuvçining şaxsiy xohişi va didiga qarab özgaradi"
     },
     "answer": "B",
     "explanation": "Asosiy bilim: to'g'ri javob — Talab va taklifning o'zaro ta'siri orqali",
@@ -36083,13 +36083,13 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Quyidagilardan qaysi biri bevosita soliqqa misol bo'ladi?",
+    "question": "Quyidagilardan qaysi biri bevosita soliqqa misol böladi?",
     "image": null,
     "options": {
-      "A": "Aksiz solig'i",
+      "A": "Aksiz soliği",
       "B": "Bojxona boji",
-      "C": "Jismoniy shaxslarning daromad solig'i",
-      "D": "Qo'shilgan qiymat solig'i (QQS)"
+      "C": "Jismoniy şaxslarning daromad soliği",
+      "D": "Qöşilgan qiymat soliği (QQS)"
     },
     "answer": "C",
     "explanation": "Asosiy bilim: to'g'ri javob — Jismoniy shaxslarning daromad solig'i",
@@ -36101,13 +36101,13 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Quyidagilardan qaysi biri bilvosita soliqqa misol bo'ladi?",
+    "question": "Quyidagilardan qaysi biri bilvosita soliqqa misol böladi?",
     "image": null,
     "options": {
-      "A": "Mol-mulk solig'i",
-      "B": "Daromad solig'i",
-      "C": "Qo'shilgan qiymat solig'i (QQS)",
-      "D": "Yer solig'i"
+      "A": "Fuqarolarning köçmas mulki uçun hisoblanadigan mahalliy soliq",
+      "B": "Korxona va xodimlarning yillik daromadidan olinadigan soliq",
+      "C": "Qöşilgan qiymat soliği (QQS)",
+      "D": "Yer soliği"
     },
     "answer": "C",
     "explanation": "Asosiy bilim: to'g'ri javob — Qo'shilgan qiymat solig'i (QQS)",
@@ -36122,10 +36122,10 @@
     "question": "Tovar nima?",
     "image": null,
     "options": {
-      "A": "Faqat davlat mulki",
-      "B": "Sotish uchun ishlab chiqarilgan foydali mehnat mahsuli",
-      "C": "Faqat qimmatbaho metall",
-      "D": "Faqat banknota"
+      "A": "Xususiylaştirilmagan umumxalq va davlat tasarrufidagi mulk",
+      "B": "Sotiş uçun işlab çiqarilgan foydali mehnat mahsuli",
+      "C": "Xalqaro zaxirada saqlanadigan qimmatbaho metall va tangalar",
+      "D": "Banknota"
     },
     "answer": "B",
     "explanation": "Asosiy bilim: to'g'ri javob — Sotish uchun ishlab chiqarilgan foydali mehnat mahsuli",
@@ -36140,10 +36140,10 @@
     "question": "Aholi daromadlarining asosiy manbalari qaysilar?",
     "image": null,
     "options": {
-      "A": "Ish haqi, tadbirkorlik daromadi va mulkdan olinadigan daromad",
-      "B": "Faqat lotereya yutug'i",
-      "C": "Faqat sovg'alar",
-      "D": "Faqat olingan qarzlar"
+      "A": "Iş haqi, tadbirkorlik daromadi va mulkdan olinadigan daromad",
+      "B": "Turli öyin va lotereyalardan tasodifiy çiqadigan yutuqlar",
+      "C": "Sovğalar",
+      "D": "Qaytarib beriş şartisiz olingan qarz va homiylik mablağlari"
     },
     "answer": "A",
     "explanation": "Asosiy bilim: to'g'ri javob — Ish haqi, tadbirkorlik daromadi va mulkdan olinadigan daromad",
@@ -36155,13 +36155,13 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Shaxsiy byudjetni rejalashtirishning to'g'ri usuli qaysi?",
+    "question": "Şaxsiy byudjetni rejalaştirişning töğri usuli qaysi?",
     "image": null,
     "options": {
-      "A": "Doimo qarz olib yashash",
-      "B": "Daromadni yashirish",
-      "C": "Barcha pulni darhol sarflash",
-      "D": "Daromad va xarajatlarni oldindan hisoblab, jamg'arma ham ko'zda tutish"
+      "A": "Qarz olib yaşaş",
+      "B": "Daromadni yaşiriş",
+      "C": "Barça pulni darhol sarflaş",
+      "D": "Daromad va xarajatlarni oldindan hisoblab, jamğarma ham közda tutiş"
     },
     "answer": "D",
     "explanation": "Asosiy bilim: to'g'ri javob — Daromad va xarajatlarni oldindan hisoblab, jamg'arma ham ko'zda tutish",
@@ -36173,13 +36173,13 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Qimmatli qog'ozlar bozorida nima oldi-sotdi qilinadi?",
+    "question": "Qimmatli qoğozlar bozorida nima oldi-sotdi qilinadi?",
     "image": null,
     "options": {
       "A": "Aksiya va obligatsiyalar",
-      "B": "Yer uchastkalari faqat",
+      "B": "Qişloq xöjaligi uçun ajratilgan yer uçastkalari",
       "C": "Meva va sabzavotlar",
-      "D": "Ish kuchi"
+      "D": "Sanoat korxonalari uçun zarur bölgan malakali iş kuçi"
     },
     "answer": "A",
     "explanation": "Asosiy bilim: to'g'ri javob — Aksiya va obligatsiyalar",
@@ -36195,9 +36195,9 @@
     "image": null,
     "options": {
       "A": "Bank plastik kartasi",
-      "B": "Soliq to'lovi kvitansiyasi",
-      "C": "Chiqaruvchining qarz majburiyatini tasdiqlovchi qimmatli qog'oz",
-      "D": "Korxona sotib olinganini bildiruvchi hujjat"
+      "B": "Soliq tölovi kvitansiyasi",
+      "C": "Çiqaruvçining qarz majburiyatini tasdiqlovçi qimmatli qoğoz",
+      "D": "Korxona sotib olinganini bildiruvçi hujjat"
     },
     "answer": "C",
     "explanation": "Asosiy bilim: to'g'ri javob — Chiqaruvchining qarz majburiyatini tasdiqlovchi qimmatli qog'oz",
@@ -36209,13 +36209,13 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Iqtisodiy o'sish nima?",
+    "question": "Iqtisodiy ösiş nima?",
     "image": null,
     "options": {
-      "A": "YaIM hajmining uzoq muddat davomida ortib borishi",
-      "B": "Narxlarning oshishi",
-      "C": "Aholi sonining kamayishi",
-      "D": "Ishsizlikning ortishi"
+      "A": "YaIM hajmining uzoq muddat davomida ortib borişi",
+      "B": "Isteʼmol bozorida narxlarning umumiy va barqaror oşib borişi",
+      "C": "Mamlakatda mehnatga layoqatli aholi sonining keskin kamayişi",
+      "D": "Işsizlikning ortişi"
     },
     "answer": "A",
     "explanation": "Asosiy bilim: to'g'ri javob — YaIM hajmining uzoq muddat davomida ortib borishi",
@@ -36227,13 +36227,13 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Pul massasi iqtisodiy o'sishdan haddan tashqari tez ko'paysa, qanday holat yuzaga keladi?",
+    "question": "Pul massasi iqtisodiy ösişdan haddan taşqari tez köpaysa, qanday holat yuzaga keladi?",
     "image": null,
     "options": {
-      "A": "Foiz stavkasining nolga tushishi",
+      "A": "Foiz stavkasining nolga tuşişi",
       "B": "Inflyatsiya",
-      "C": "Ishlab chiqarishning to'xtashi",
-      "D": "Narxlarning pasayishi"
+      "C": "Işlab çiqarişning töxtaşi",
+      "D": "Narxlarning pasayişi"
     },
     "answer": "B",
     "explanation": "Asosiy bilim: to'g'ri javob — Inflyatsiya",
@@ -36245,13 +36245,13 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Sug'urtaning asosiy vazifasi nima?",
+    "question": "Suğurtaning asosiy vazifasi nima?",
     "image": null,
     "options": {
-      "A": "Kredit berish",
-      "B": "Kutilmagan zararlardan moliyaviy himoya qilish",
-      "C": "Lotereya o'tkazish",
-      "D": "Soliq yig'ish"
+      "A": "Tadbirkorlik subyektlariga imtiyozli kredit mablağlari beriş",
+      "B": "Kutilmagan zararlardan moliyaviy himoya qiliş",
+      "C": "Lotereya ötkaziş",
+      "D": "Davlat byudjeti daromadlarini şakllantiriş uçun soliq yiğiş"
     },
     "answer": "B",
     "explanation": "Asosiy bilim: to'g'ri javob — Kutilmagan zararlardan moliyaviy himoya qilish",
@@ -36263,12 +36263,12 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Milliy valyutani emissiya qilish vakolati kimga tegishli?",
+    "question": "Milliy valyutani emissiya qiliş vakolati kimga tegişli?",
     "image": null,
     "options": {
       "A": "Savdo-sanoat palatasiga",
       "B": "Tijorat bankiga",
-      "C": "Soliq qo'mitasiga",
+      "C": "Soliq qömitasiga",
       "D": "Markaziy bankka"
     },
     "answer": "D",
@@ -36284,10 +36284,10 @@
     "question": "Mehnat bozorida nima oldi-sotdi qilinadi?",
     "image": null,
     "options": {
-      "A": "Qimmatli qog'ozlar",
-      "B": "Ko'chmas mulk",
-      "C": "Ish kuchi (mehnat xizmatlari)",
-      "D": "Chet el valyutasi"
+      "A": "Korxonalar çiqargan aksiya va davlat obligatsiyalari savdosi",
+      "B": "Şahar markazidagi bino va inşootlardan iborat köçmas mulk",
+      "C": "Iş kuçi (mehnat xizmatlari)",
+      "D": "Çet el valyutasi"
     },
     "answer": "C",
     "explanation": "Asosiy bilim: to'g'ri javob — Ish kuchi (mehnat xizmatlari)",
@@ -36299,13 +36299,13 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Quyidagilardan qaysi biri xizmat ko'rsatish sohasiga kiradi?",
+    "question": "Quyidagilardan qaysi biri xizmat körsatiş sohasiga kiradi?",
     "image": null,
     "options": {
-      "A": "Ko'mir qazib olish",
-      "B": "G'isht ishlab chiqarish",
-      "C": "Ta'lim va sog'liqni saqlash",
-      "D": "Dehqonchilik"
+      "A": "Yer osti boyliklari, kömir va gaz qazib oliş tarmoği",
+      "B": "Quriliş materiallari va ğişt işlab çiqariş sanoati",
+      "C": "Taʼlim va soğliqni saqlaş",
+      "D": "Dehqonçilik"
     },
     "answer": "C",
     "explanation": "Asosiy bilim: to'g'ri javob — Ta'lim va sog'liqni saqlash",
@@ -36320,10 +36320,10 @@
     "question": "Iqtisodiy samaradorlik nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Kam xarajat bilan ko'p natija olishni",
-      "B": "Xarajatlarni oshirishni",
-      "C": "Faqat narxni oshirishni",
-      "D": "Natijani kamaytirishni"
+      "A": "Kam xarajat bilan köp natija olişni",
+      "B": "Işlab çiqariş hajmini özgartirmay xarajatlarni oşirişni",
+      "C": "Bozorda raqobatsiz şaroitda mahsulot narxini sunʼiy oşirişni",
+      "D": "Natijani kamaytirişni"
     },
     "answer": "A",
     "explanation": "Asosiy bilim: to'g'ri javob — Kam xarajat bilan ko'p natija olishni",
@@ -36335,7 +36335,7 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Rasmdagi diagrammaga ko'ra, dollar kursi har oy o'rtacha necha so'mga oshgan?",
+    "question": "Rasmdagi diagrammaga köra, dollar kursi har oy örtaça neça sömga oşgan?",
     "image": "assets/questions/s6_iqt_kurs.svg",
     "options": {
       "A": "600",
@@ -36353,7 +36353,7 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Rasmdagi diagrammaga ko'ra, ta'limga necha mlrd so'm ajratilgan?",
+    "question": "Rasmdagi diagrammaga köra, taʼlimga neça mlrd söm ajratilgan?",
     "image": "assets/questions/s6_iqt_xarajat.svg",
     "options": {
       "A": "50",
@@ -36371,7 +36371,7 @@
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Iqtisodiy bilim asoslari",
-    "question": "Jadvalda narx oshgani sari talab kamayib borishi ko'rsatilgan. Narx 30 so'm bo'lganda talab necha dona bo'ladi?",
+    "question": "Jadvalda narx oşgani sari talab kamayib borişi körsatilgan. Narx 30 söm bölganda talab neça dona böladi?",
     "image": "assets/questions/s6_iqt_talab.svg",
     "options": {
       "A": "10",
@@ -36842,10 +36842,10 @@
     "question": "SWOT-tahlil nimani baholaydi?",
     "image": null,
     "options": {
-      "A": "Faqat xodimlar sonini",
-      "B": "Faqat soliqni",
-      "C": "Kuchli va zaif tomonlar, imkoniyatlar hamda tahdidlarni",
-      "D": "Faqat narxni"
+      "A": "Korxonada mehnat qilayotgan doimiy va mavsumiy xodimlar sonini",
+      "B": "Hisobot davrida davlat byudjetiga tölanadigan soliq miqdorini",
+      "C": "Kuçli va zaif tomonlar, imkoniyatlar hamda tahdidlarni",
+      "D": "Narxni"
     },
     "answer": "C",
     "explanation": "Asosiy bilim: to'g'ri javob — Kuchli va zaif tomonlar, imkoniyatlar hamda tahdidlarni",
@@ -36861,8 +36861,8 @@
     "image": null,
     "options": {
       "A": "Ixtiro va savdo belgisi",
-      "B": "Yer uchastkasi",
-      "C": "Bino",
+      "B": "Tadbirkorlik faoliyati uçun ajratilgan yer uçastkasi",
+      "C": "İşlab çiqariş sexi joylaşgan asosiy bino va inşoot",
       "D": "Naqd pul"
     },
     "answer": "A",
@@ -36875,13 +36875,13 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Soliq to'lash tadbirkor uchun nima hisoblanadi?",
+    "question": "Soliq tölaş tadbirkor uçun nima hisoblanadi?",
     "image": null,
     "options": {
       "A": "Ixtiyoriy xayriya",
       "B": "Qonuniy majburiyat",
-      "C": "Hech qachon majburiy emas",
-      "D": "Faqat katta korxonalar uchun majburiyat"
+      "C": "Majburiy emas",
+      "D": "Katta korxonalar uçun majburiyat"
     },
     "answer": "B",
     "explanation": "Asosiy bilim: to'g'ri javob — Qonuniy majburiyat",
@@ -36893,13 +36893,13 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Tushum 500 000 so'm, xarajat 380 000 so'm bo'lsa, foyda qancha?",
+    "question": "Tuşum 500 000 söm, xarajat 380 000 söm bölsa, foyda qança?",
     "image": null,
     "options": {
-      "A": "880 000 so'm",
-      "B": "180 000 so'm",
-      "C": "100 000 so'm",
-      "D": "120 000 so'm"
+      "A": "880 000 söm",
+      "B": "180 000 söm",
+      "C": "100 000 söm",
+      "D": "120 000 söm"
     },
     "answer": "D",
     "explanation": "Asosiy bilim: to'g'ri javob — 120 000 so'm",
@@ -36911,13 +36911,13 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Xarajat 250 000 so'm, foyda 50 000 so'm bo'lsa, tushum qancha?",
+    "question": "Xarajat 250 000 söm, foyda 50 000 söm bölsa, tuşum qança?",
     "image": null,
     "options": {
-      "A": "200 000 so'm",
-      "B": "300 000 so'm",
-      "C": "250 000 so'm",
-      "D": "50 000 so'm"
+      "A": "200 000 söm",
+      "B": "300 000 söm",
+      "C": "250 000 söm",
+      "D": "50 000 söm"
     },
     "answer": "B",
     "explanation": "Asosiy bilim: to'g'ri javob — 300 000 so'm",
@@ -36929,13 +36929,13 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Mahsulot tannarxi 8000 so'm, sotish narxi 10 000 so'm bo'lsa, bitta mahsulotdan foyda qancha?",
+    "question": "Mahsulot tannarxi 8000 söm, sotiş narxi 10 000 söm bölsa, bitta mahsulotdan foyda qança?",
     "image": null,
     "options": {
-      "A": "8000 so'm",
-      "B": "2000 so'm",
-      "C": "1000 so'm",
-      "D": "18 000 so'm"
+      "A": "8000 söm",
+      "B": "2000 söm",
+      "C": "1000 söm",
+      "D": "18 000 söm"
     },
     "answer": "B",
     "explanation": "Asosiy bilim: to'g'ri javob — 2000 so'm",
@@ -36947,7 +36947,7 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Xarajat 100 000 so'm, foyda 20 000 so'm bo'lsa, xarajatlarga nisbatan rentabellik necha foiz?",
+    "question": "Xarajat 100 000 söm, foyda 20 000 söm bölsa, xarajatlarga nisbatan rentabellik neça foiz?",
     "image": null,
     "options": {
       "A": "5 %",
@@ -36965,13 +36965,13 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Oylik doimiy xarajat 2 mln so'm, o'zgaruvchi xarajat 3 mln so'm bo'lsa, jami xarajat qancha?",
+    "question": "Oylik doimiy xarajat 2 mln söm, özgaruvçi xarajat 3 mln söm bölsa, jami xarajat qança?",
     "image": null,
     "options": {
-      "A": "1 mln so'm",
-      "B": "5 mln so'm",
-      "C": "2 mln so'm",
-      "D": "6 mln so'm"
+      "A": "1 mln söm",
+      "B": "5 mln söm",
+      "C": "2 mln söm",
+      "D": "6 mln söm"
     },
     "answer": "B",
     "explanation": "Asosiy bilim: to'g'ri javob — 5 mln so'm",
@@ -36986,10 +36986,10 @@
     "question": "Zararsizlik nuqtasi nima?",
     "image": null,
     "options": {
-      "A": "Tushum nolga teng bo'lgan holat",
-      "B": "Faqat zarar ko'riladigan holat",
-      "C": "Foyda eng ko'p bo'ladigan holat",
-      "D": "Tushum xarajatlarga teng bo'ladigan holat"
+      "A": "Tuşum nolga teng bölgan holat",
+      "B": "Zarar köriladigan holat",
+      "C": "Foyda eng köp böladigan holat",
+      "D": "Tuşum xarajatlarga teng böladigan holat"
     },
     "answer": "D",
     "explanation": "Asosiy bilim: to'g'ri javob — Tushum xarajatlarga teng bo'ladigan holat",
@@ -37004,10 +37004,10 @@
     "question": "Investor kim?",
     "image": null,
     "options": {
-      "A": "Soliq inspektori",
-      "B": "Foyda olish maqsadida biznesga mablag' kiritgan shaxs",
+      "A": "Korxona faoliyatini nazorat qiluvçi davlat soliq inspektori",
+      "B": "Foyda oliş maqsadida biznesga mablağ kiritgan şaxs",
       "C": "Oddiy xaridor",
-      "D": "Korxona xodimi"
+      "D": "Belgilangan iş haqi evaziga mehnat qiluvçi korxona xodimi"
     },
     "answer": "B",
     "explanation": "Asosiy bilim: to'g'ri javob — Foyda olish maqsadida biznesga mablag' kiritgan shaxs",
@@ -37019,13 +37019,13 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Mijozlar fikrini o'rganishning keng tarqalgan usuli qaysi?",
+    "question": "Mijozlar fikrini örganişning keng tarqalgan usuli qaysi?",
     "image": null,
     "options": {
-      "A": "Narxni oshirish",
-      "B": "Ma'lumotni yashirish",
-      "C": "So'rovnoma (anketa)",
-      "D": "Soliq to'lash"
+      "A": "Narxni oşiriş",
+      "B": "Maʼlumotni yaşiriş",
+      "C": "Sörovnoma (anketa)",
+      "D": "Soliq tölaş"
     },
     "answer": "C",
     "explanation": "Asosiy bilim: to'g'ri javob — So'rovnoma (anketa)",
@@ -37040,10 +37040,10 @@
     "question": "Biznes etikasi nima?",
     "image": null,
     "options": {
-      "A": "Foyda hisoblash formulasi",
-      "B": "Soliq turi",
-      "C": "Biznesda halollik va odob-axloq qoidalariga rioya etish",
-      "D": "Reklama shakli"
+      "A": "Korxonaning sof foydasini aniqlovçi moliyaviy hisoblaş formulasi",
+      "B": "Davlat byudjetiga tölanadigan bilvosita soliq va yiğim turi",
+      "C": "Biznesda halollik va odob-axloq qoidalariga rioya etiş",
+      "D": "Reklama şakli"
     },
     "answer": "C",
     "explanation": "Asosiy bilim: to'g'ri javob — Biznesda halollik va odob-axloq qoidalariga rioya etish",
@@ -37055,13 +37055,13 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Mahsulotning hayotiy sikli bosqichlari qaysilar?",
+    "question": "Mahsulotning hayotiy sikli bosqiçlari qaysilar?",
     "image": null,
     "options": {
-      "A": "Soliq, kredit va foyda",
-      "B": "Bozorga kirish, o'sish, yetuklik va pasayish",
+      "A": "Soliq hisoboti, bank krediti va yillik sof foyda taqsimoti",
+      "B": "Bozorga kiriş, ösiş, yetuklik va pasayiş",
       "C": "Reja, hisobot va jarima",
-      "D": "Faqat o'sish"
+      "D": "Faqat dastlabki sarmoya kiritiş va tezkor ösiş bosqiçlari"
     },
     "answer": "B",
     "explanation": "Asosiy bilim: to'g'ri javob — Bozorga kirish, o'sish, yetuklik va pasayish",
@@ -37076,9 +37076,9 @@
     "question": "Elektron tijorat nima?",
     "image": null,
     "options": {
-      "A": "Faqat bozordagi chakana savdo",
-      "B": "Bank kreditini olish",
-      "C": "Tovarni tovarga almashtirish",
+      "A": "Anʼanaviy bozor rastalarida amalga oşiriladigan çakana savdo",
+      "B": "Tijorat bankidan biznesni rivojlantiriş uçun kredit oliş",
+      "C": "Tovarni tovarga almaştiriş",
       "D": "Internet orqali tovar va xizmatlar savdosi"
     },
     "answer": "D",
@@ -37091,13 +37091,13 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Tadbirkor biznesni yuritishda qanday hujjatlarni yuritadi?",
+    "question": "Tadbirkor biznesni yuritişda qanday hujjatlarni yuritadi?",
     "image": null,
     "options": {
-      "A": "Hech qanday hujjat yuritmaydi",
-      "B": "Faqat og'zaki kelishuvlarni",
-      "C": "Faqat reklama matnlarini",
-      "D": "Shartnomalar, hisobotlar va hisob hujjatlarini"
+      "A": "Heç qanday hujjat yuritmaydi",
+      "B": "Oğzaki kelişuvlarni",
+      "C": "Reklama matnlarini",
+      "D": "Şartnomalar, hisobotlar va hisob hujjatlarini"
     },
     "answer": "D",
     "explanation": "Asosiy bilim: to'g'ri javob — Shartnomalar, hisobotlar va hisob hujjatlarini",
@@ -37109,13 +37109,13 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Soliq hisobotlarini tadbirkor qachon topshirishi kerak?",
+    "question": "Soliq hisobotlarini tadbirkor qaçon topşirişi kerak?",
     "image": null,
     "options": {
-      "A": "Hech qachon",
-      "B": "Faqat xohlagan paytda",
+      "A": "Heç qanday hisobot topşırmay, erkin faoliyat yuritadi",
+      "B": "Öziga qulay bölgan istalgan vaqtda yilda bir marta",
       "C": "Belgilangan muddatlarda",
-      "D": "Faqat foyda ko'rsagina"
+      "D": "Foyda körsagina"
     },
     "answer": "C",
     "explanation": "Asosiy bilim: to'g'ri javob — Belgilangan muddatlarda",
@@ -37127,13 +37127,13 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Xodimlarni rag'batlantirishning to'g'ri usuli qaysi?",
+    "question": "Xodimlarni rağbatlantirişning töğri usuli qaysi?",
     "image": null,
     "options": {
-      "A": "Mehnatiga munosib haq to'lash va mukofotlash",
-      "B": "Doimo jarima solish",
-      "C": "Haq to'lamaslik",
-      "D": "Sababsiz ishdan bo'shatish"
+      "A": "Mehnatiga munosib haq tölaş va mukofotlaş",
+      "B": "Kiçik keçikişlar uçun muntazam moliyaviy jarima soliş",
+      "C": "Haq tölamaslik",
+      "D": "Iş unumdorligi pasayganda xodimni ogohlantirişsiz böşatiş"
     },
     "answer": "A",
     "explanation": "Asosiy bilim: to'g'ri javob — Mehnatiga munosib haq to'lash va mukofotlash",
@@ -37148,10 +37148,10 @@
     "question": "Moliyaviy savodxonlik nima?",
     "image": null,
     "options": {
-      "A": "Shaxsiy va biznes mablag'larini oqilona boshqarish bilimi va ko'nikmasi",
-      "B": "Faqat pul sanash",
-      "C": "Faqat qarz olish",
-      "D": "Pulni faqat naqd saqlash"
+      "A": "Şaxsiy va biznes mablağlarini oqilona boşqariş bilimi va könikmasi",
+      "B": "Kassadagi naqd pulni xatosiz sanaş va bankka topşiriş tartibi",
+      "C": "Zarur bölgan barça holatlarda tanışlardan qarz olib turiş",
+      "D": "Pulni naqd saqlaş"
     },
     "answer": "A",
     "explanation": "Asosiy bilim: to'g'ri javob — Shaxsiy va biznes mablag'larini oqilona boshqarish bilimi va ko'nikmasi",
@@ -37163,13 +37163,13 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Mijozdan shikoyat kelganda tadbirkor nima qilishi kerak?",
+    "question": "Mijozdan şikoyat kelganda tadbirkor nima qilişi kerak?",
     "image": null,
     "options": {
-      "A": "Muammoni o'rganib, uni bartaraf etishi",
-      "B": "Mijozni haydab yuborishi",
-      "C": "E'tibor bermasligi",
-      "D": "Reklamani to'xtatishi"
+      "A": "Muammoni örganib, uni bartaraf etişi",
+      "B": "Mijozning eʼtirozini inobatga olmay, savdo zalidan kuzatiş",
+      "C": "Xaridor fikriga eʼtibor bermasdan, eski tartibda işlaş",
+      "D": "Reklamani töxtatişi"
     },
     "answer": "A",
     "explanation": "Asosiy bilim: to'g'ri javob — Muammoni o'rganib, uni bartaraf etishi",
@@ -37181,13 +37181,13 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Muvaffaqiyatli biznes g'oyasi nimaga asoslanishi kerak?",
+    "question": "Muvaffaqiyatli biznes ğoyasi nimaga asoslanişi kerak?",
     "image": null,
     "options": {
-      "A": "Bozor ehtiyojini qondirishga",
-      "B": "Faqat shaxsiy xohishga",
-      "C": "Faqat boshqalarni ko'r-ko'rona taqlid qilishga",
-      "D": "Faqat narxni oshirishga"
+      "A": "Bozor ehtiyojini qondirişga",
+      "B": "Şaxsiy xohişga",
+      "C": "Boşqalarni kör-körona taqlid qilişga",
+      "D": "Narxni oşirişga"
     },
     "answer": "A",
     "explanation": "Asosiy bilim: to'g'ri javob — Bozor ehtiyojini qondirishga",
@@ -37199,13 +37199,13 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Hunarmandchilik tadbirkorligi nimaga asoslanadi?",
+    "question": "Hunarmandçilik tadbirkorligi nimaga asoslanadi?",
     "image": null,
     "options": {
-      "A": "Qo'l mehnati bilan buyum yasashga",
-      "B": "Bank xizmatlariga",
-      "C": "Faqat yirik savdo markazlariga",
-      "D": "Sug'urta xizmatlariga"
+      "A": "Qöl mehnati bilan buyum yasaşga",
+      "B": "Aholiga va korxonalarga bank xizmatlari körsatişga",
+      "C": "Yirik savdo markazlari va supermarketlar tarmoğiga",
+      "D": "Suğurta xizmatlariga"
     },
     "answer": "A",
     "explanation": "Asosiy bilim: to'g'ri javob — Qo'l mehnati bilan buyum yasashga",
@@ -37217,13 +37217,13 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Dehqon xo'jaligi qanday faoliyat bilan shug'ullanadi?",
+    "question": "Dehqon xöjaligi qanday faoliyat bilan şuğullanadi?",
     "image": null,
     "options": {
-      "A": "Faqat qimmatli qog'ozlar savdosi bilan",
-      "B": "Faqat qurilish bilan",
-      "C": "Faqat bank xizmatlari bilan",
-      "D": "Qishloq xo'jaligi mahsulotlarini yetishtirish bilan"
+      "A": "Qimmatli qoğozlar savdosi bilan",
+      "B": "Quriliş bilan",
+      "C": "Bank xizmatlari bilan",
+      "D": "Qişloq xöjaligi mahsulotlarini yetiştiriş bilan"
     },
     "answer": "D",
     "explanation": "Asosiy bilim: to'g'ri javob — Qishloq xo'jaligi mahsulotlarini yetishtirish bilan",
@@ -37235,7 +37235,7 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Rasmdagi diagrammaga ko'ra, Instagram reklamasiga necha so'm ajratilgan?",
+    "question": "Rasmdagi diagrammaga köra, Instagram reklamasiga neça söm ajratilgan?",
     "image": "assets/questions/s6_tad_reklama.svg",
     "options": {
       "A": "500 000",
@@ -37289,7 +37289,7 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Rasmdagi diagrammaga ko'ra, 4 oylik o'rtacha oylik sotuv necha ming dona?",
+    "question": "Rasmdagi diagrammaga köra, 4 oylik örtaça oylik sotuv neça ming dona?",
     "image": "assets/questions/s6_tad_sotuv.svg",
     "options": {
       "A": "160",
@@ -37307,7 +37307,7 @@
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Tadbirkorlik asoslari",
-    "question": "Tadbirkor 1 kg nokni 5000 so'mdan olib, 7000 so'mdan sotadi. 10 kg nok sotilsa foyda necha so'm bo'ladi?",
+    "question": "Tadbirkor 1 kg nokni 5000 sömdan olib, 7000 sömdan sotadi. 10 kg nok sotilsa foyda neça söm böladi?",
     "image": "assets/questions/s6_tad_nok.svg",
     "options": {
       "A": "2000",

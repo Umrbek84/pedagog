@@ -3,7 +3,7 @@
   'use strict';
   var SESSION = 5;
   // fan bo'yicha case-mashg'ulot raqami (ko'rsatilmagan fanlar: SESSION)
-  var SESSION_BY = { 'Tarix': 6, 'Huquq': 6, 'Tarbiya': 6 };
+  var SESSION_BY = { 'Tarix': 6, 'Huquq': 6, 'Tarbiya': 6, 'Biologiya': 6, 'Kimyo': 6, 'Fizika': 6, 'Geografiya': 6, 'Iqtisodiy bilim asoslari': 6, 'Tadbirkorlik asoslari': 6 };
   function sessionFor(canon) { return SESSION_BY[canon] || SESSION; }
   var TIME_LIMIT_MIN = 75;
   var RUBRIC_KEYS = { loyiha: 1, xavfsizlik: 1, fikr: 1, farq: 1, kelajak: 1 };
@@ -17,6 +17,12 @@
     if (k === 'tarix' || k.indexOf('tarix') === 0 || k.indexOf("ozbekiston tarixi") >= 0) return 'Tarix';
     if (k.indexOf('huquq') >= 0) return 'Huquq';
     if (k.indexOf('tarbiya') >= 0) return 'Tarbiya';
+    if (k.indexOf('biolog') >= 0) return 'Biologiya';
+    if (k.indexOf('kimyo') >= 0) return 'Kimyo';
+    if (k.indexOf('fizika') >= 0) return 'Fizika';
+    if (k.indexOf('geograf') >= 0) return 'Geografiya';
+    if (k.indexOf('iqtisod') >= 0) return 'Iqtisodiy bilim asoslari';
+    if (k.indexOf('tadbirkor') >= 0) return 'Tadbirkorlik asoslari';
     if (k.indexOf('rus tili') >= 0 || (k.indexOf('rus') >= 0 && k.indexOf('adabiyot') >= 0)) return 'Rus tili';
     if (k.indexOf('ona tili') >= 0 || (k.indexOf('adabiyot') >= 0 && k.indexOf('rus') < 0 && k.indexOf('ingliz') < 0 && k.indexOf('nemis') < 0 && k.indexOf('fransuz') < 0)) return 'Ona tili';
     return null;
@@ -31,7 +37,7 @@
       .replace(/CH/g, 'Ç').replace(/Ch/g, 'Ç').replace(/ch/g, 'ç')
       .replace(/([A-Za-zÖöŞşÇçĞğ])['’](?=[A-Za-z])/g, '$1ʼ');
   }
-  function isOna(q) { return !!q && /^(ona|bsh|tar|huq|trb)-/.test(String(q.caseId || '')); }
+  function isOna(q) { return !!q && /^(ona|bsh|tar|huq|trb|bio|kim|fiz|geo|iqt|tad)-/.test(String(q.caseId || '')); }
   function yyTree(root) {
     if (!root || !document.createTreeWalker) return;
     var tw = document.createTreeWalker(root, 4, null), n, list = [];
@@ -43,7 +49,7 @@
     });
   }
   // Aralash format: bazadagi fan savollari (milliy sertifikat uslubi) + pedagogik mahorat topshiriqlari
-  var HYBRID = { 'Ona tili': 15, "Boshlang'ich ta'lim": 15, 'Rus tili': 15, 'Tarix': 15, 'Huquq': 15, 'Tarbiya': 15 };
+  var HYBRID = { 'Ona tili': 15, "Boshlang'ich ta'lim": 15, 'Rus tili': 15, 'Tarix': 15, 'Huquq': 15, 'Tarbiya': 15, 'Biologiya': 15, 'Kimyo': 15, 'Fizika': 15, 'Geografiya': 15, 'Iqtisodiy bilim asoslari': 15, 'Tadbirkorlik asoslari': 15 };
   // Aralash formatdagi fan savollari havzasi: null = shu fan va maşğulotning barça savollari (Rus tili 5-maşğulot: 26 ta töliq tekşirilgan toza OK savol)
   var HYBRID_POOL = {
     'Rus tili': {
@@ -53,7 +59,13 @@
     },
     'Tarix': {'tar-41-s6':1,'tar-42-s6':1,'tar-43-s6':1,'tar-44-s6':1,'tar-45-s6':1,'tar-46-s6':1,'tar-47-s6':1,'tar-48-s6':1,'tar-49-s6':1,'tar-50-s6':1,'tar-52-s6':1,'tar-53-s6':1,'tar-54-s6':1,'tar-55-s6':1,'tar-56-s6':1,'tar-57-s6':1,'tar-58-s6':1,'tar-59-s6':1,'tar-60-s6':1,'tar-krs-11-s6':1,'tar-krs-12-s6':1,'tar-krs-13-s6':1,'tar-krs-14-s6':1,'tar-krs-15-s6':1,'tm-tar-6-3':1,'tm-tar-6-8':1,'tm-tar-6-10':1,'tm-tar-6-12':1,'tm-tar-6-13':1,'tm-tar-6-14':1,'bmba-tar-10-s6':1,'bmba-tar-21-s6':1,'bmba-tar-28-s6':1,'vz-tar-3-s6':1,'vz-tar-5-s6':1,'vz-tar-7-s6':1,'vz-tar-9-s6':1,'vz-tar-13-s6':1,'vz-tar-15-s6':1,'vz-tar-17-s6':1,'vz-tar-19-s6':1,'vz-tar-22-s6':1,'vz-tar-25-s6':1,'vz-tar-29-s6':1,'vz-tar-31-s6':1},
     'Huquq': {'huq-41-s6':1,'huq-42-s6':1,'huq-43-s6':1,'huq-45-s6':1,'huq-46-s6':1,'huq-49-s6':1,'huq-50-s6':1,'huq-51-s6':1,'huq-52-s6':1,'huq-53-s6':1,'huq-54-s6':1,'huq-55-s6':1,'huq-56-s6':1,'huq-57-s6':1,'huq-58-s6':1,'huq-59-s6':1,'huq-krs-11-s6':1,'huq-krs-12-s6':1,'huq-krs-13-s6':1,'huq-krs-14-s6':1,'huq-krs-15-s6':1,'tm-huq-6-2':1,'tm-huq-6-3':1,'tm-huq-6-4':1,'tm-huq-6-6':1,'tm-huq-6-8':1,'tm-huq-6-11':1,'tm-huq-6-13':1,'tm-huq-6-15':1,'vz-huq-2-s6':1,'vz-huq-4-s6':1,'vz-huq-6-s6':1,'vz-huq-8-s6':1,'vz-huq-10-s6':1,'vz-huq-12-s6':1,'vz-huq-14-s6':1,'vz-huq-16-s6':1,'vz-huq-18-s6':1,'vz-huq-20-s6':1,'vz-huq-22-s6':1,'vz-huq-25-s6':1,'vz-huq-27-s6':1,'vz-huq-29-s6':1,'vz-huq-32-s6':1,'vz-huq-34-s6':1},
-    'Tarbiya': {'tarb-2-s6':1,'tarb-3-s6':1,'tarb-4-s6':1,'tarb-5-s6':1,'tarb-6-s6':1,'tarb-7-s6':1,'tarb-8-s6':1,'tarb-9-s6':1,'tarb-10-s6':1,'tarb-11-s6':1,'tarb-13-s6':1,'tarb-14-s6':1,'tarb-16-s6':1,'tarb-17-s6':1,'tarb-18-s6':1,'tarb-19-s6':1,'tarb-20-s6':1,'tarb-24-s6':1,'tarb-26-s6':1,'tarb-27-s6':1,'tarb-28-s6':1,'tarb-29-s6':1,'tarb-30-s6':1,'tarb-31-s6':1,'tarb-32-s6':1,'tarb-33-s6':1,'tarb-34-s6':1,'tarb-35-s6':1}
+    'Tarbiya': {'tarb-2-s6':1,'tarb-3-s6':1,'tarb-4-s6':1,'tarb-5-s6':1,'tarb-6-s6':1,'tarb-7-s6':1,'tarb-8-s6':1,'tarb-9-s6':1,'tarb-10-s6':1,'tarb-11-s6':1,'tarb-13-s6':1,'tarb-14-s6':1,'tarb-16-s6':1,'tarb-17-s6':1,'tarb-18-s6':1,'tarb-19-s6':1,'tarb-20-s6':1,'tarb-24-s6':1,'tarb-26-s6':1,'tarb-27-s6':1,'tarb-28-s6':1,'tarb-29-s6':1,'tarb-30-s6':1,'tarb-31-s6':1,'tarb-32-s6':1,'tarb-33-s6':1,'tarb-34-s6':1,'tarb-35-s6':1},
+    'Biologiya': {'bio-43-s6':1,'bio-47-s6':1,'bio-48-s6':1,'bio-59-s6':1,'tm-bio-6-1':1,'tm-bio-6-5':1,'tm-bio-6-10':1,'tm-bio-6-13':1,'tm-bio-6-14':1,'tm-bio-6-15':1,'vz-bio-2-s6':1,'vz-bio-4-s6':1,'vz-bio-6-s6':1,'vz-bio-8-s6':1,'vz-bio-10-s6':1,'vz-bio-12-s6':1,'vz-bio-14-s6':1,'vz-bio-16-s6':1,'vz-bio-18-s6':1,'vz-bio-20-s6':1,'vz-bio-23-s6':1,'vz-bio-25-s6':1,'vz-bio-27-s6':1,'vz-bio-29-s6':1,'vz-bio-32-s6':1,'bio-41-s6':1,'bio-42-s6':1,'bio-44-s6':1,'bio-45-s6':1,'bio-46-s6':1,'bio-49-s6':1,'bio-50-s6':1,'bio-51-s6':1,'bio-52-s6':1,'bio-53-s6':1},
+    'Kimyo': {'kim-41-s6':1,'kim-42-s6':1,'kim-43-s6':1,'kim-44-s6':1,'kim-46-s6':1,'kim-47-s6':1,'kim-48-s6':1,'kim-51-s6':1,'kim-53-s6':1,'kim-55-s6':1,'tm-kim-6-3':1,'tm-kim-6-4':1,'tm-kim-6-5':1,'tm-kim-6-14':1,'add-kim-6-1':1,'add-kim-6-2':1,'add-kim-6-3':1,'add-kim-6-4':1,'auth-kim-1-s6':1,'auth-kim-2-s6':1,'auth-kim-3-s6':1,'auth-kim-4-s6':1,'auth-kim-5-s6':1,'vz-kim-2-s6':1,'vz-kim-4-s6':1,'vz-kim-6-s6':1,'vz-kim-8-s6':1,'vz-kim-10-s6':1,'vz-kim-12-s6':1,'vz-kim-14-s6':1,'vz-kim-16-s6':1,'vz-kim-18-s6':1,'vz-kim-20-s6':1,'vz-kim-22-s6':1,'vz-kim-24-s6':1,'vz-kim-26-s6':1,'vz-kim-28-s6':1,'vz-kim-30-s6':1,'kim-45-s6':1,'kim-49-s6':1,'kim-50-s6':1,'kim-52-s6':1,'kim-54-s6':1,'kim-56-s6':1,'kim-57-s6':1,'kim-58-s6':1,'kim-59-s6':1,'kim-60-s6':1,'kim-krs-11-s6':1,'kim-krs-12-s6':1,'kim-krs-13-s6':1,'kim-krs-14-s6':1,'kim-krs-15-s6':1,'tm-kim-6-11':1},
+    'Fizika': {'fiz-41-s6':1,'fiz-42-s6':1,'fiz-43-s6':1,'fiz-44-s6':1,'fiz-46-s6':1,'fiz-48-s6':1,'fiz-49-s6':1,'fiz-50-s6':1,'fiz-51-s6':1,'fiz-53-s6':1,'fiz-54-s6':1,'fiz-55-s6':1,'fiz-57-s6':1,'fiz-58-s6':1,'tm-fiz-6-1':1,'tm-fiz-6-2':1,'tm-fiz-6-3':1,'tm-fiz-6-4':1,'tm-fiz-6-5':1,'tm-fiz-6-8':1,'tm-fiz-6-9':1,'tm-fiz-6-10':1,'tm-fiz-6-11':1,'tm-fiz-6-12':1,'tm-fiz-6-14':1,'tm-fiz-6-15':1,'vz-fiz-2-s6':1,'vz-fiz-4-s6':1,'vz-fiz-6-s6':1,'vz-fiz-8-s6':1,'vz-fiz-10-s6':1,'vz-fiz-12-s6':1,'vz-fiz-14-s6':1,'vz-fiz-16-s6':1,'vz-fiz-18-s6':1,'vz-fiz-20-s6':1,'vz-fiz-22-s6':1,'vz-fiz-24-s6':1,'vz-fiz-26-s6':1,'vz-fiz-28-s6':1,'vz-fiz-30-s6':1,'vz-fiz-32-s6':1,'fiz-45-s6':1,'fiz-47-s6':1,'fiz-52-s6':1,'fiz-56-s6':1,'fiz-59-s6':1,'fiz-60-s6':1,'fiz-krs-11-s6':1,'fiz-krs-12-s6':1,'fiz-krs-13-s6':1,'fiz-krs-14-s6':1,'fiz-krs-15-s6':1,'tm-fiz-6-6':1,'tm-fiz-6-7':1,'tm-fiz-6-13':1},
+    'Geografiya': {'geo-41-s6':1,'geo-44-s6':1,'geo-48-s6':1,'geo-52-s6':1,'geo-54-s6':1,'geo-55-s6':1,'tm-geo-6-2':1,'tm-geo-6-3':1,'tm-geo-6-10':1,'tm-geo-6-11':1,'tm-geo-6-13':1,'tm-geo-6-15':1,'bmba-geo-7-s6':1,'bmba-geo-12-s6':1,'bmba-geo-14-s6':1,'bmba-geo-18-s6':1,'bmba-geo-22-s6':1,'bmba-geo-25-s6':1,'vz-geo-3-s6':1,'vz-geo-8-s6':1,'vz-geo-10-s6':1,'vz-geo-17-s6':1,'vz-geo-21-s6':1,'vz-geo-27-s6':1,'vz-geo-30-s6':1,'vz-geo-32-s6':1,'geo-42-s6':1,'geo-43-s6':1,'geo-45-s6':1,'geo-46-s6':1,'geo-47-s6':1,'geo-49-s6':1,'geo-50-s6':1,'geo-51-s6':1,'geo-53-s6':1,'geo-56-s6':1,'geo-57-s6':1},
+    'Iqtisodiy bilim asoslari': {'iqt-26-s6':1,'iqt-27-s6':1,'iqt-28-s6':1,'iqt-29-s6':1,'iqt-30-s6':1,'iqt-31-s6':1,'iqt-32-s6':1,'iqt-33-s6':1,'iqt-34-s6':1,'iqt-35-s6':1,'iqt-36-s6':1,'iqt-37-s6':1,'iqt-38-s6':1,'iqt-39-s6':1,'iqt-40-s6':1,'iqt-41-s6':1,'iqt-42-s6':1,'iqt-43-s6':1,'iqt-44-s6':1,'iqt-45-s6':1,'iqt-46-s6':1,'iqt-47-s6':1,'iqt-48-s6':1,'iqt-49-s6':1,'iqt-50-s6':1},
+    'Tadbirkorlik asoslari': {'tad-26-s6':1,'tad-27-s6':1,'tad-28-s6':1,'tad-29-s6':1,'tad-30-s6':1,'tad-31-s6':1,'tad-32-s6':1,'tad-33-s6':1,'tad-34-s6':1,'tad-35-s6':1,'tad-36-s6':1,'tad-37-s6':1,'tad-38-s6':1,'tad-39-s6':1,'tad-40-s6':1,'tad-41-s6':1,'tad-42-s6':1,'tad-43-s6':1,'tad-44-s6':1,'tad-45-s6':1,'tad-46-s6':1,'tad-47-s6':1,'tad-48-s6':1,'tad-49-s6':1,'tad-50-s6':1}
   };
   function hybridPool(subject) { var c = canonSubject(subject); var p = c && HYBRID_POOL[c]; if (!p) return null; return Array.isArray(p) ? p : Object.keys(p); }
   function hybridCount(subject) { var c = canonSubject(subject); return (c && HYBRID[c]) || 0; }
@@ -151,7 +163,7 @@
     return parts;
   }
   // Yozma topshiriq 1)–4) bandlar bilan yozilishi kerakmi (differensiatsiya topshirig'ida bandlar yo'q)
-  function needsParts(q) { return !!q && q.ctype !== 'mcq' && String(q.blockKey || '').replace(/^(ona|bsh|rus|tar|huq|trb)_/, '') !== 'farq'; }
+  function needsParts(q) { return !!q && q.ctype !== 'mcq' && String(q.blockKey || '').replace(/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad)_/, '') !== 'farq'; }
   // Har bir band holati: 'ok' (raqami bor va ichida matn yozilgan), 'empty' (raqami bor, matni yo'q), 'none' (raqami yo'q)
   function bandState(text) {
     text = String(text || '');
@@ -248,14 +260,14 @@
     var copyShare = W0 ? (W0 - W.length) / W0 : 0;
     // Ona tili va Boshlang'ich ta'lim: vaziyat matnini ko'chirib qo'yish (3 so'zli ketma-ketliklarning yarmidan ko'pi) — 0 ball
     var caseShare = 0;
-    if (/^(ona|bsh|rus|tar|huq|trb)_/.test(String(blockKey)) && caseText && W.length) {
+    if (/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad)_/.test(String(blockKey)) && caseText && W.length) {
       var CT = words(caseText), ctri = {}, cm = {};
       for (var ci = 0; ci + 3 <= CT.length; ci++) ctri[CT[ci] + ' ' + CT[ci + 1] + ' ' + CT[ci + 2]] = 1;
       for (var cj = 0; cj + 3 <= W.length; cj++) if (ctri[W[cj] + ' ' + W[cj + 1] + ' ' + W[cj + 2]]) { cm[cj] = 1; cm[cj + 1] = 1; cm[cj + 2] = 1; }
       caseShare = Object.keys(cm).length / W.length;
     }
     var parts = splitParts(text);
-    var numbered = String(blockKey).replace(/^(ona|bsh|rus|tar|huq|trb)_/, '') !== 'farq';       // differensiatsiya topshirig'ida raqamli bandlar yo'q
+    var numbered = String(blockKey).replace(/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad)_/, '') !== 'farq';       // differensiatsiya topshirig'ida raqamli bandlar yo'q
     var cw = {};
     words(caseText || '').forEach(function (w) { if (w.length >= 6) cw[w.slice(0, 6)] = 1; });
     var vals = [], allUsed = {};
