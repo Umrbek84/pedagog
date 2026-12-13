@@ -865,7 +865,7 @@ window.QUESTIONS_DB = [
       "D": "Yoruğlik, mineral öğit va karbonat angidrid"
     },
     "answer": "A",
-    "explanation": "Urug' murtagi nafas olishi uchun kislorod, shishishi uchun namlik va fermentlar faollashuvi uchun issiqlik zarur."
+    "explanation": "Uruğ murtagi nafas olişi uçun kislorod, şişişi uçun namlik va fermentlar faollaşuvi uçun issiqlik zarur."
   },
   {
     "id": "bio-42-s6",
@@ -882,7 +882,7 @@ window.QUESTIONS_DB = [
       "D": "Suvda yaşaydi va fotosintez qiladi"
     },
     "answer": "B",
-    "explanation": "Zamburug'larda xloroplastlar bo'lmaydi, ular geterotrof (saprofit yoki parazit) organizmlardir."
+    "explanation": "Zamburuğlarda xloroplastlar bölmaydi, ular geterotrof (saprofit yoki parazit) organizmlardir."
   },
   {
     "id": "bio-43-s6",
@@ -899,7 +899,7 @@ window.QUESTIONS_DB = [
       "D": "Traxeyalar"
     },
     "answer": "C",
-    "explanation": "Baliqlar jabra yoylari orqali suv o'tkazib, mayda kapillyarlar yordamida kislorodni qonga o'zlashtiradi."
+    "explanation": "Baliqlar jabra yoylari orqali suv ötkazib, mayda kapillyarlar yordamida kislorodni qonga özlaştiradi."
   },
   {
     "id": "bio-44-s6",
@@ -916,7 +916,7 @@ window.QUESTIONS_DB = [
       "C": "Pat qoplami bilan"
     },
     "answer": "D",
-    "explanation": "Muguz tangachalar sudralib yuruvchilarni quruqlik sharoitida ortiqcha suv yo'qotishdan saqlaydi."
+    "explanation": "Muguz tangaçalar sudralib yuruvçilarni quruqlik şaroitida ortiqça suv yöqotişdan saqlaydi."
   },
   {
     "id": "bio-45-s6",
@@ -933,7 +933,7 @@ window.QUESTIONS_DB = [
       "D": "Yöğon içakda"
     },
     "answer": "B",
-    "explanation": "Ingichka ichak vorsinkalari orqali parchalangan ozuqa moddalari qon va limfaga so'riladi."
+    "explanation": "Ingiçka içak vorsinkalari orqali parçalangan ozuqa moddalari qon va limfaga söriladi."
   },
   {
     "id": "bio-46-s6",
@@ -950,7 +950,7 @@ window.QUESTIONS_DB = [
       "D": "Nerv tugunlari"
     },
     "answer": "C",
-    "explanation": "Asab tizimi markaziy (bosh miya va orqa miya) hamda periferik (nervlar va tugunlar) qismlarga bo'linadi."
+    "explanation": "Asab tizimi markaziy (boş miya va orqa miya) hamda periferik (nervlar va tugunlar) qismlarga bölinadi."
   },
   {
     "id": "bio-47-s6",
@@ -967,7 +967,7 @@ window.QUESTIONS_DB = [
       "C": "Öpka"
     },
     "answer": "D",
-    "explanation": "Buyrak nefronlari qon plazmasini filtrlab birlamchi va ikkilamchi siydik hosil qiladi."
+    "explanation": "Buyrak nefronlari qon plazmasini filtrlab birlamçi va ikkilamçi siydik hosil qiladi."
   },
   {
     "id": "bio-48-s6",
@@ -984,7 +984,7 @@ window.QUESTIONS_DB = [
       "D": "Temir (Fe)"
     },
     "answer": "A",
-    "explanation": "Yod yetishmaganda buqoq kasalligi kelib chiqadi, chunki tiroksin gormonining tarkibiy qismi yoddir."
+    "explanation": "Yod yetişmaganda buqoq kasalligi kelib çiqadi, çunki tiroksin gormonining tarkibiy qismi yoddir."
   },
   {
     "id": "bio-49-s6",
@@ -1001,7 +1001,7 @@ window.QUESTIONS_DB = [
       "D": "Kristall mineral tuzlar"
     },
     "answer": "C",
-    "explanation": "S. Singer va G. Nikolsonning suyuq-mozaik modeliga ko'ra membrana ikki qavat fosfolipidlardan iborat."
+    "explanation": "S. Singer va G. Nikolsonning suyuq-mozaik modeliga köra membrana ikki qavat fosfolipidlardan iborat."
   },
   {
     "id": "bio-50-s6",
@@ -1018,7 +1018,7 @@ window.QUESTIONS_DB = [
       "C": "Ikki baravar ortadi (4n)"
     },
     "answer": "D",
-    "explanation": "Meyoz reduksion bo'linish bo'lib, jinsiy hujayralarda (gametalarda) xromosomalar to'plamini 2 baravar kamaytiradi."
+    "explanation": "Meyoz reduksion böliniş bölib, jinsiy hujayralarda (gametalarda) xromosomalar töplamini 2 baravar kamaytiradi."
   },
   {
     "id": "bio-51-s6",
@@ -1035,7 +1035,7 @@ window.QUESTIONS_DB = [
       "D": "Mutatsion özgaruvçanlik"
     },
     "answer": "A",
-    "explanation": "Modifikatsion o'zgaruvchanlik irsiylanmaydi va reaksiya normasi chegarasida namoyon bo'ladi."
+    "explanation": "Modifikatsion özgaruvçanlik irsiylanmaydi va reaksiya normasi çegarasida namoyon böladi."
   },
   {
     "id": "bio-52-s6",
@@ -1052,7 +1052,7 @@ window.QUESTIONS_DB = [
       "D": "Inbriding"
     },
     "answer": "B",
-    "explanation": "Geterozis — F₁ bo'g'inda hayotchanlikning keskin oshishi; keyingi bo'g'inlarda esa bu xususiyat so'nadi."
+    "explanation": "Geterozis — F₁ böğinda hayotçanlikning keskin oşişi; keyingi böğinlarda esa bu xususiyat sönadi."
   },
   {
     "id": "bio-53-s6",
@@ -1069,7 +1069,7 @@ window.QUESTIONS_DB = [
       "C": "Ular köp hujayrali organizmlardir"
     },
     "answer": "D",
-    "explanation": "D.I. Ivanovskiy kashf etgan viruslar hujayrasiz hayot shakli bo'lib, obligat hujayra ichi parazitlaridir."
+    "explanation": "D.I. Ivanovskiy kaşf etgan viruslar hujayrasiz hayot şakli bölib, obligat hujayra içi parazitlaridir."
   },
   {
     "id": "bio-54-s6",
@@ -1086,7 +1086,7 @@ window.QUESTIONS_DB = [
       "D": "Iqlim özgarişi"
     },
     "answer": "A",
-    "explanation": "Evolutsiyaning uch asosiy omili: irsiyat, o'zgaruvchanlik va tabiiy tanlanishdir."
+    "explanation": "Evolutsiyaning uç asosiy omili: irsiyat, özgaruvçanlik va tabiiy tanlanişdir."
   },
   {
     "id": "bio-55-s6",
@@ -1103,7 +1103,7 @@ window.QUESTIONS_DB = [
       "D": "Parazitizm"
     },
     "answer": "B",
-    "explanation": "Simbioz — ikki turning bir-biriga o'zaro foyda keltirib yashash munosabatidir."
+    "explanation": "Simbioz — ikki turning bir-biriga özaro foyda keltirib yaşaş munosabatidir."
   },
   {
     "id": "bio-56-s6",
@@ -1120,7 +1120,7 @@ window.QUESTIONS_DB = [
       "D": "Öğillarning 25 foizida"
     },
     "answer": "C",
-    "explanation": "O'g'il bolalar onadan X xromosomani oladi (X^D Y sog'lom, X^d Y daltonik). Demak o'g'illar orasida nisbat 50% ga 50%."
+    "explanation": "Öğil bolalar onadan X xromosomani oladi (X^D Y soğlom, X^d Y daltonik). Demak öğillar orasida nisbat 50% ga 50%."
   },
   {
     "id": "bio-57-s6",
@@ -1137,7 +1137,7 @@ window.QUESTIONS_DB = [
       "D": "Ulanuvçanlik"
     },
     "answer": "A",
-    "explanation": "Genetik kodda 61 ta ma'noli kodon 20 xil aminokislotani kodlaydi, bu kodning ayniganligi (degeneracy) deyiladi."
+    "explanation": "Genetik kodda 61 ta maʼnoli kodon 20 xil aminokislotani kodlaydi, bu kodning ayniganligi (degeneracy) deyiladi."
   },
   {
     "id": "bio-58-s6",
@@ -1154,7 +1154,7 @@ window.QUESTIONS_DB = [
       "D": "ATF"
     },
     "answer": "B",
-    "explanation": "Kalvin tsiklida yorug'lik bosqichida to'plangan ATF va NADF·H energiyasi hisobiga CO₂ dan glyukoza sintezlanadi."
+    "explanation": "Kalvin tsiklida yoruğlik bosqiçida töplangan ATF va NADF·H energiyasi hisobiga CO₂ dan glyukoza sintezlanadi."
   },
   {
     "id": "bio-59-s6",
@@ -1171,7 +1171,7 @@ window.QUESTIONS_DB = [
       "D": "Idioadaptatsiya"
     },
     "answer": "C",
-    "explanation": "Aromorfozga misol: to'rt kamerali yurak, issiqqqonlilik, gulli o'simliklarda urug' va meva hosil bo'lishi."
+    "explanation": "Aromorfozga misol: tört kamerali yurak, issiqqqonlilik, gulli ösimliklarda uruğ va meva hosil bölişi."
   },
   {
     "id": "bio-60-s6",
@@ -1196,15 +1196,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
+    "question": "Biologiya öqituvçisi 9-sinf uçun «Fotosintez» mavzusidagi taqdimotning bir qismini ChatGPT yordamida tayyorladi. Akademik halollik talabiga qaysi yöl mos keladi?",
     "options": {
-      "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
-      "A": "Barça dars işlanmalarini sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik",
-      "C": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş",
-      "D": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş"
+      "B": "AI yordamida tayyorlangan slaydlarni belgilab, matnini darslik bilan solişturib tuzatiş",
+      "A": "Taqdimotni darslik rasmlari bilan bezab, AI ulişi haqida hamkasblarga umuman aytmaslik",
+      "C": "Taqdimotni metodik tanlovga faqat özining mualliflik işi sifatida tayyorlab topşiriş",
+      "D": "AI matnini tekşirmay qoldirib, oxirgi slaydga faqat darslik nomini manba deb yozib qöyiş"
     },
     "answer": "B",
-    "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
+    "explanation": "Akademik halollik AI yordamida tayyorlangan qismni oçiq körsatişni va uni işonçli manba (darslik) bilan tekşirib, öqituvçi masʼuliyatini saqlab qolişni talab qiladi. AI ulişini yaşiriş yoki tekşirilmagan matnni öz işi deb taqdim etiş halollikka zid.",
     "difficulty": "medium"
   },
   {
@@ -1213,15 +1213,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Sunʼiy intellekt modellarida uçraydigan «gallyutsinatsiya» (hallucination) tuşunçasi nimani anglatadi?",
+    "question": "Biologiya öqituvçisi dars uçun AI dan maʼlumot sörasa, model «hujayrada oqsil sintezi asosan mitoxondriyada boradi» degan fikrni manbaga havola bilan işonçli ohangda yozdi. Bu holat qanday baholanadi?",
     "options": {
-      "C": "Tizimning mutlaqo töqima, haqiqatga töğri kelmaydigan maʼlumotlarni işonçli ohangda yaratib berişi",
-      "A": "Öquvçining kompyuter oldida çarçab qolişi",
-      "B": "Dasturning tez va xatosiz işlaş körsatkiçining ortişi",
-      "D": "Matn şrifti va formatining buzilib körinişi"
+      "C": "Bu gallyutsinatsiya; darslik bilan solişturib, oqsil ribosomada sintezlanadi deb tuzatiş",
+      "A": "Bu algoritmik tarafkaşlik; javobni boşqa AI modeli orqali qayta yozdirib oliş kifoya qiladi",
+      "B": "Bu maʼlumot sizib çiqişi; sunʼiy intellektdan foydalanişni darhol butunlay töxtatiş",
+      "D": "Bu mualliflik huquqi buzilişi; matn oxiriga AI nomini manba sifatida yozib qöyiş yetarli"
     },
     "answer": "C",
-    "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
+    "explanation": "Gallyutsinatsiya — modelning notöğri faktni, baʼzan töqima havola bilan, işonçli ohangda berişi. Oqsil sintezi ribosomalarda boradi, mitoxondriya esa hujayraning energiya (ATF) hosil qiluvçi organoidi. Şu sabab AI javobi darslik va işonçli manbalar bilan tekşiriladi.",
     "difficulty": "medium"
   },
   {
@@ -1230,15 +1230,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Taʼlimda öquvçilar şaxsiy maʼlumotlari (privacy) xavfsizligini taʼminlaşda öqituvçining qaysi harakati qatʼiyan man etiladi?",
+    "question": "Biologiya öqituvçisi «Odam va uning salomatligi» darsi uçun sinf öquvçilarining tibbiy körik natijalarini AI yordamida tahlil qilmoqçi. Şaxsiy maʼlumotlar xavfsizligi nuqtai nazaridan qaysi harakat man etiladi?",
     "options": {
-      "D": "Öquvçilarning ismi, familiyasi, yaşaş manzili va şaxsiy maʼlumotlarini oçiq AI platformalariga kiritiş",
-      "A": "Taʼlimiy maqsadlar uçun şaxssizlaştirilgan namunaviy savollar tuziş",
-      "B": "Umumiy mavzular böyiça maşqlar yaratiş uçun sörov kiritiş",
-      "C": "Öquvçilarga raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş"
+      "D": "Öquvçilar ism-familiyasi va taşxislari yozilgan röyxatni oçiq AI ilovasiga yuklaş",
+      "A": "Faqat umumlaştirilgan körsatkiçlar (sinfdagi foiz ulişlar) asosida dars uçun misol tuziş",
+      "B": "Haqiqiy ismlar örniga şartli öquvçi nomlari qöyilgan namunaviy jadval tayyorlaş",
+      "C": "AI ga sörov kiritişdan oldin maʼlumotlardan ism va manzillarni olib taşlaş"
     },
     "answer": "D",
-    "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
+    "explanation": "Salomatlikka oid maʼlumotlar eng nozik şaxsiy maʼlumotlar sirasiga kiradi. «Şaxsga doir maʼlumotlar töğrisida»gi Qonun talabiga köra, ismi körsatilgan taşxislarni oçiq AI xizmatiga yuklaş man etiladi; taʼlimiy maqsadda faqat şaxssizlaştirilgan maʼlumotdan foydalaniladi.",
     "difficulty": "medium"
   },
   {
@@ -1247,15 +1247,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Biologiya darslarida öquvçilarning sunʼiy intellekt vositalarida tayyorlangan mustaqil işlarini baholaşda pedagog qaysi eng işonçli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
+    "question": "Öquvçi «Piyoz pöstining hujayra tuzilişi» laboratoriya işi hisobotini rasmlari bilan beçamal topşirdi, lekin uni AI yordamida tayyorlagan bölişi mumkin. Pedagog öquvçining kognitiv mustaqilligini qaysi usul bilan eng işonçli aniqlaydi?",
     "options": {
-      "A": "Olingan natijani oğzaki himoya qildiriş, dalillaş jarayoni va şaxsiy tanqidiy xulosalarni tekşiriş",
-      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholaş",
-      "C": "Onlayn plagiat tekşiruvçi dastur foiziga kör-körona işoniş",
-      "D": "Matn çiroyli şriftda rasmiylaştirilganiga qarab yuqori ball qöyiş"
+      "A": "Preparatni qayta tayyorlatib, mikroskopda körgan hujayra qismlarini izohlab berişini söraş",
+      "B": "Hisobot hajmini va undagi ilmiy atamalar sonini boşqa öquvçilarning işlari bilan solişturiş",
+      "C": "Hisobotni AI matnini aniqlovçi dasturdan ötkazib, foiz natijasiga qarab baho qöyiş",
+      "D": "Hisobotdagi rasmlarning aniqligi, rangi va bezalişiga qarab yuqori ball qöyiş"
     },
     "answer": "A",
-    "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni o'quvchi qanchalik chuqur tushungani, dalillay olishi va himoya qila olishi orqali aniqlanadi.",
+    "explanation": "Kognitiv mustaqillik bilimni amalda qöllay oliş va dalillay oliş orqali aniqlanadi: öquvçi preparatni özi tayyorlab, hujayra qobiği, sitoplazma va yadroni körsatib tuşuntira olsa, iş özlaştirilgan. Hajm, bezak yoki aniqlovçi dastur foizi işonçli mezon emas.",
     "difficulty": "hard"
   },
   {
@@ -1264,15 +1264,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Taʼlimda sunʼiy intellektning «tarafkaşligi» (algorithmic bias) qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
+    "question": "Biologiya öqituvçisi AI dan «biologiya va tibbiyot rivojiga hissa qöşgan olimlar» röyxatini sörasa, model faqat Yevropa va Amerikadan bölgan erkak olimlarni körsatdi. Bu holat qanday izohlanadi va pedagog nima qilişi kerak?",
     "options": {
-      "C": "Örgatilgan maʼlumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
-      "A": "Bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmaslik lozim",
-      "B": "Sunʼiy intellekt xato qilmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart",
-      "D": "Sunʼiy intellekt şaxsiy maʼlumotlarni oşkor qilişi mumkin; buning uçun parolni almaştiriş kerak"
+      "C": "Bu tarafkaşlik: maʼlumotlar bir tomonlama, röyxatni Ibn Sino, R. Franklin kabilar bilan boyitiş",
+      "A": "Bu gallyutsinatsiya: model mavjud bölmagan olimlarni töqib çiqarib, röyxatga qöşib yuborgan",
+      "B": "Bu maʼlumot sizişi: AI öqituvçining avvalgi sörovlari asosida röyxatni qisqartirgan",
+      "D": "Bu töğri natija: tan olingan olimlarning barçasi şu ikki mintaqadan çiqqan, röyxatni özgartirmaslik"
     },
     "answer": "C",
-    "explanation": "Algoritmik tarafkashlik jamiyatdagi mavjud stereotiplarni takrorlashi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarishi shart.",
+    "explanation": "Algoritmik tarafkaşlik örgatiş maʼlumotlaridagi notekislik tufayli yuzaga keladi va stereotiplarni takrorlaydi. Pedagog röyxatni tanqidiy tekşirib, tibbiyotga ulkan hissa qöşgan Ibn Sino, DNK tuzilişini örganişda muhim natija olgan Rozalind Franklin kabi olimlar bilan boyitadi.",
     "difficulty": "hard"
   },
   {
@@ -4968,7 +4968,7 @@ window.QUESTIONS_DB = [
       "D": "Manometr"
     },
     "answer": "A",
-    "explanation": "Termometr jism va muhit haroratini Selsiy, Kelvin yoki Farengeyt shkalasida o'lchaydi."
+    "explanation": "Termometr jism va muhit haroratini Selsiy, Kelvin yoki Farengeyt şkalasida ölçaydi."
   },
   {
     "id": "fiz-42-s6",
@@ -4985,7 +4985,7 @@ window.QUESTIONS_DB = [
       "D": "Gravitatsiya"
     },
     "answer": "B",
-    "explanation": "Galiley va Nyutonning 1-qonuni: Tashqi kuch ta'sir qilmasa, jism inersiya holatini saqlaydi."
+    "explanation": "Galiley va Nyutonning 1-qonuni: Taşqi kuç taʼsir qilmasa, jism inersiya holatini saqlaydi."
   },
   {
     "id": "fiz-43-s6",
@@ -5002,7 +5002,7 @@ window.QUESTIONS_DB = [
       "D": "A = F * t"
     },
     "answer": "C",
-    "explanation": "Kuch va ko'chish yo'nalishi bir xil bo'lganda ish A = F * s, birligi Joul (J)."
+    "explanation": "Kuç va köçiş yönalişi bir xil bölganda iş A = F * s, birligi Joul (J)."
   },
   {
     "id": "fiz-44-s6",
@@ -5019,7 +5019,7 @@ window.QUESTIONS_DB = [
       "C": "Nyuton (N)"
     },
     "answer": "D",
-    "explanation": "Quvvat N = A / t, birligi J/s bo'lib, Jeyms Vatt sharafiga Vatt (W) deb nomlangan."
+    "explanation": "Quvvat N = A / t, birligi J/s bölib, Jeyms Vatt şarafiga Vatt (W) deb nomlangan."
   },
   {
     "id": "fiz-45-s6",
@@ -5036,7 +5036,7 @@ window.QUESTIONS_DB = [
       "D": "Q = L * m"
     },
     "answer": "B",
-    "explanation": "c — solishtirma issiqlik sig'imi. Q = c m Δt formulasi orqali isitish yoki sovutish issiqligi topiladi."
+    "explanation": "c — soliştirma issiqlik siğimi. Q = c m Δt formulasi orqali isitiş yoki sovutiş issiqligi topiladi."
   },
   {
     "id": "fiz-46-s6",
@@ -5053,7 +5053,7 @@ window.QUESTIONS_DB = [
       "D": "I = A / q"
     },
     "answer": "C",
-    "explanation": "Tok kuchi — birlik vaqt ichida o'tgan zaryad miqdori: I = q / t, birligi Amper (A)."
+    "explanation": "Tok kuçi — birlik vaqt içida ötgan zaryad miqdori: I = q / t, birligi Amper (A)."
   },
   {
     "id": "fiz-47-s6",
@@ -5070,7 +5070,7 @@ window.QUESTIONS_DB = [
       "C": "1 ta: faqat musbat (+) qutb"
     },
     "answer": "D",
-    "explanation": "Har qanday magnit doimo ikki qutbli (North va South) bo'ladi, bir xil qutblar itarishadi, qarama-qarshi qutblar tortishadi."
+    "explanation": "Har qanday magnit doimo ikki qutbli (North va South) böladi, bir xil qutblar itarişadi, qarama-qarşi qutblar tortişadi."
   },
   {
     "id": "fiz-48-s6",
@@ -5138,7 +5138,7 @@ window.QUESTIONS_DB = [
       "D": "1,47 metr"
     },
     "answer": "A",
-    "explanation": "To'lqin uzunligi λ = v / ν = 340 / 500 = 0.68 metr."
+    "explanation": "Tölqin uzunligi λ = v / ν = 340 / 500 = 0.68 metr."
   },
   {
     "id": "fiz-52-s6",
@@ -5155,7 +5155,7 @@ window.QUESTIONS_DB = [
       "D": "Töliq yöq bölib ketadi"
     },
     "answer": "B",
-    "explanation": "Termodinamikaning I qonuni energiyaning saqlanish ifodasidir: Q = ΔU + A."
+    "explanation": "Termodinamikaning I qonuni energiyaning saqlaniş ifodasidir: Q = ΔU + A."
   },
   {
     "id": "fiz-53-s6",
@@ -5172,7 +5172,7 @@ window.QUESTIONS_DB = [
       "C": "4 marta ortadi"
     },
     "answer": "D",
-    "explanation": "Kulon kuchi masofaning kvadratiga teskari mutanosib: F ~ 1/r². Masofa 2 baravar oshsa, kuch 2² = 4 baravar kamayadi."
+    "explanation": "Kulon kuçi masofaning kvadratiga teskari mutanosib: F ~ 1/r². Masofa 2 baravar oşsa, kuç 2² = 4 baravar kamayadi."
   },
   {
     "id": "fiz-54-s6",
@@ -5189,7 +5189,7 @@ window.QUESTIONS_DB = [
       "D": "0,2 dptr"
     },
     "answer": "A",
-    "explanation": "Optik kuch D = 1 / F = 1 / 0.2 = 5 dptr."
+    "explanation": "Optik kuç D = 1 / F = 1 / 0.2 = 5 dptr."
   },
   {
     "id": "fiz-55-s6",
@@ -5206,7 +5206,7 @@ window.QUESTIONS_DB = [
       "D": "T = 2π / √(L * C)"
     },
     "answer": "B",
-    "explanation": "Tomson formulasi: Tebranish konturining erkin elektromagnit tebranishlar davri T = 2π √(LC)."
+    "explanation": "Tomson formulasi: Tebraniş konturining erkin elektromagnit tebranişlar davri T = 2π √(LC)."
   },
   {
     "id": "fiz-56-s6",
@@ -5240,7 +5240,7 @@ window.QUESTIONS_DB = [
       "D": "d * λ = k * sin φ"
     },
     "answer": "A",
-    "explanation": "Difraksion panjara formulasi: d sin φ = k λ (bu yerda k — difraksiya tartibi, λ — yorug'lik to'lqin uzunligi)."
+    "explanation": "Difraksion panjara formulasi: d sin φ = k λ (bu yerda k — difraksiya tartibi, λ — yoruğlik tölqin uzunligi)."
   },
   {
     "id": "fiz-58-s6",
@@ -5257,7 +5257,7 @@ window.QUESTIONS_DB = [
       "D": "ν = (E_m + E_n) / h"
     },
     "answer": "B",
-    "explanation": "Borning nurlanish qoidasi: Foton energiyasi hν ikki energetik sath energiyalari ayirmasiga teng: hν = E_m - E_n."
+    "explanation": "Borning nurlaniş qoidasi: Foton energiyasi hν ikki energetik sath energiyalari ayirmasiga teng: hν = E_m - E_n."
   },
   {
     "id": "fiz-59-s6",
@@ -5274,7 +5274,7 @@ window.QUESTIONS_DB = [
       "D": "Atom massasi"
     },
     "answer": "C",
-    "explanation": "Massa defekti Δm = (Z*m_p + N*m_n) - M_yadro bo'lib, E_bog'lanish = Δm * c² energiyaga aylanadi."
+    "explanation": "Massa defekti Δm = (Z*m_p + N*m_n) - M_yadro bölib, E_boğlaniş = Δm * c² energiyaga aylanadi."
   },
   {
     "id": "fiz-60-s6",
@@ -5291,7 +5291,7 @@ window.QUESTIONS_DB = [
       "C": "Butun olam tortişiş qonuni"
     },
     "answer": "D",
-    "explanation": "Keplerning III garmonik qonuni sayyoralar aylanish davrlari va ularning Quyoshdan o'rtacha masofalari o'rtasidagi nisbatni beradi."
+    "explanation": "Keplerning III garmonik qonuni sayyoralar aylaniş davrlari va ularning Quyoşdan örtaça masofalari örtasidagi nisbatni beradi."
   },
   {
     "id": "fiz-krs-11-s6",
@@ -5299,15 +5299,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
+    "question": "Fizika öqituvçisi öquvçilar uçun masalalar töplamini tayyorlaşda bir qism masalalarni AI yordamida tuzdi, bir qismini esa olimpiada töplamidan oldi. Akademik halollikka qaysi yöl mos keladi?",
     "options": {
-      "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
-      "A": "AI yozgan inşo yoki referatni manbasini körsatmay, özining mualliflik işi sifatida topşiriş",
-      "C": "Barça dars işlanmalarini sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik",
-      "D": "Sunʼiy intellektdan foydalanişni öquvçilar va hamkasblardan butunlay yaşirin saqlaş"
+      "B": "Olimpiada töplamidan olingan masalalar manbasini, AI tuzganlarini esa alohida körsatiş",
+      "A": "Barça masalalarni öz muallifligidagi töplam deb tuman metodik birlaşmasiga taqdim etiş",
+      "C": "Masalalar şartidagi sonlarni özgartirib, manbalarni körsatmasdan köpaytirib tarqatiş",
+      "D": "Faqat AI tuzgan masalalarni qoldirib, ularning javoblarini tekşirmasdan öquvçilarga beriş"
     },
     "answer": "B",
-    "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
+    "explanation": "Akademik halollik boşqa muallif masalalaridan foydalanilganda manbani, AI qöllangan qismni esa alohida körsatişni talab qiladi. Sonlarni özgartirib manbani yaşiriş mualliflik huquqini buzadi, tekşirilmagan AI masalalari esa xato javoblarga olib kelişi mumkin.",
     "difficulty": "medium"
   },
   {
@@ -5316,15 +5316,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Sunʼiy intellekt modellarida uçraydigan «gallyutsinatsiya» (hallucination) tuşunçasi nimani anglatadi?",
+    "question": "Fizika öqituvçisi AI dan maʼlumot sörasa, u «jism massasi 2 marta ortsa, erkin tuşiş tezlanişi ham 2 marta ortadi» deb yozib, mavjud bölmagan darslik sahifasiga havola berdi. Bu holatni qanday baholaş töğri?",
     "options": {
-      "C": "Tizimning töqima, haqiqatga töğri kelmaydigan maʼlumotni işonçli ohangda berişi",
-      "A": "Öquvçining kompyuter oldida uzoq ötirib çarçaşi va diqqatining susayib qolişi",
-      "B": "Ekrandagi matn şrifti, rangi va formatining buzilib, notöğri körinişi",
-      "D": "Dasturning tez va xatosiz işlaşi hamda javob beriş tezligining sezilarli ortişi"
+      "C": "Bu gallyutsinatsiya: havo qarşiligi hisobga olinmasa, tezlaniş massaga boğliq emas",
+      "A": "Bu ilmiy yangilik, uni darsda Galiley tajribasi örniga tuşuntiriş maqsadga muvofiq",
+      "B": "Bu tarafkaşlik: model boşqa mamlakat darsligiga tayangani uçun xato javob bergan",
+      "D": "Bu texnik nosozlik: sörov qayta yuborilsa, model albatta töğri javob qaytaradi"
     },
     "answer": "C",
-    "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
+    "explanation": "Gallyutsinatsiya — modelning notöğri fikrni töqima manba bilan işonçli berişi. Havo qarşiligi hisobga olinmasa, barça jismlar bir xil tezlaniş (Yer sirtida g ≈ 9,8 m/s²) bilan tuşadi, bu Galiley tajribalarida isbotlangan. AI javobi darslik bilan tekşiriladi.",
     "difficulty": "medium"
   },
   {
@@ -5333,15 +5333,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Taʼlimda öquvçilar şaxsiy maʼlumotlari (privacy) xavfsizligini taʼminlaşda öqituvçining qaysi harakati qatʼiyan man etiladi?",
+    "question": "Fizika öqituvçisi «Matematik mayatnik» laboratoriya işini videoga olib, natijalarni AI yordamida tahlil qilmoqçi. Öquvçilar şaxsiy maʼlumotlari xavfsizligi nuqtai nazaridan qaysi harakat man etiladi?",
     "options": {
-      "D": "Öquvçilarning ismi, familiyasi, yaşaş manzili va şaxsiy maʼlumotlarini oçiq AI platformalariga kiritiş",
-      "A": "Öquvçilarga raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş",
-      "B": "Umumiy fizika mavzulari böyiça maşq va masalalar yaratiş uçun AI ga sörov kiritiş",
-      "C": "Taʼlimiy maqsadlar uçun ism-familiyasiz, şaxssizlaştirilgan namunaviy savollar tuziş"
+      "D": "Öquvçilar yuzi aniq körinadigan videoni ota-onalar roziligisiz oçiq AI xizmatiga yuklaş",
+      "A": "Tajriba natijalarini (tebraniş davri, ip uzunligi) ismlarsiz jadvalga kiritib tahlil qildiriş",
+      "B": "Videoni faqat mayatnik va ölçov asboblari körinadigan qilib, öquvçilarsiz yozib oliş",
+      "C": "AI dan laboratoriya işi uçun xavfsizlik qoidalari va ölçaş tartibini tayyorlatiş"
     },
     "answer": "D",
-    "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
+    "explanation": "Öquvçining yuzi körinadigan video şaxsni aniqlaydigan maʼlumot hisoblanadi. Uni ota-onalar roziligisiz oçiq AI xizmatiga yuklaş «Şaxsga doir maʼlumotlar töğrisida»gi Qonun talablariga zid. Tahlil uçun faqat ölçov natijalari kifoya.",
     "difficulty": "medium"
   },
   {
@@ -5350,15 +5350,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Fizika darslarida öquvçilarning sunʼiy intellekt vositalarida tayyorlangan mustaqil işlarini baholaşda pedagog qaysi eng işonçli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
+    "question": "Öquvçi «Elektr zanjiri uçun Om qonuni» mavzusida AI yordamida mukammal loyiha tayyorlab keldi. Pedagog öquvçining kognitiv mustaqilligini qaysi usul bilan eng işonçli aniqlaydi?",
     "options": {
-      "A": "Olingan natijani oğzaki himoya qildiriş, dalillaş jarayoni va şaxsiy tanqidiy xulosalarni tekşiriş",
-      "B": "Onlayn plagiat tekşiruvçi dastur körsatgan foizga kör-körona işonib, yakuniy baho qöyiş",
-      "C": "Matn çiroyli şriftda rasmiylaştirilgani va jadvallar köpligiga qarab yuqori ball qöyiş",
-      "D": "Matn hajmiga va undagi murakkab ilmiy atamalar hamda formulalar soniga qarab baholaş"
+      "A": "Zanjirni yiğdirib, kuçlaniş ortganda tok kuçi qanday özgarişini aytdirib, tajribada tekşirtiriş",
+      "B": "Loyihadagi formulalar soni va grafiklarning rangli körinişiga qarab loyihaga yuqori baho qöyiş",
+      "C": "Öquvçining AI ga yozgan sörovlarini körib çiqib, ularning soniga qarab mustaqillik darajasini baholaş",
+      "D": "Loyihani sinfdoşlar ovoz berişi orqali sinfdagi eng yaxşi iş sifatida tanlab, unga baho qöyiş"
     },
     "answer": "A",
-    "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni o'quvchi qanchalik chuqur tushungani, dalillay olishi va himoya qila olishi orqali aniqlanadi.",
+    "explanation": "Kognitiv mustaqillik bilimni yangi vaziyatda qöllay oliş bilan aniqlanadi: öquvçi I = U/R asosida kuçlaniş ortganda tok kuçi ham ortişini oldindan aytib, tajribada tekşirib bersa, mavzu özlaştirilgan. Formulalar soni, bezak yoki ovoz berişi buni körsatmaydi.",
     "difficulty": "hard"
   },
   {
@@ -5367,15 +5367,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Taʼlimda sunʼiy intellektning «tarafkaşligi» (algorithmic bias) qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
+    "question": "Fizika öqituvçisi AI tuzgan masalalarda texnika va tajribaga oid barça masalalar qahramoni öğil bolalar, uy yumuşlariga oid masalalarda esa faqat qizlar ekanini payqadi. Bu holat qanday baholanadi?",
     "options": {
-      "C": "Örgatilgan maʼlumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
-      "A": "AI faqat texnik xatoga yöl qöyadi; pedagog bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmasligi lozim",
-      "B": "Sunʼiy intellekt şaxsiy maʼlumotlarni oşkor qilişi mumkin; buning uçun pedagog faqat parolni tez-tez almaştirişi kerak",
-      "D": "Sunʼiy intellekt xato qilmaydi va tarafkaş bölmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart"
+      "C": "Bu tabiiy hol: masalalar hayotiy bölişi uçun bunday taqsimotni şundayligiça qoldiriş",
+      "A": "Bu gallyutsinatsiya: masalalardagi fizik kattaliklar va ularning birliklari xato berilgan",
+      "B": "Bu gender tarafkaşligi: qahramonlarni teng taqsimlab, masalalarni stereotipdan xoli qiliş",
+      "D": "Bu mualliflik masalasi: töplamga AI nomini manba sifatida yozib qöyişning özi yetarli"
     },
-    "answer": "C",
-    "explanation": "Algoritmik tarafkashlik jamiyatdagi mavjud stereotiplarni takrorlashi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarishi shart.",
+    "answer": "B",
+    "explanation": "Örgatiş maʼlumotlaridagi stereotiplar AI masalalarida ham takrorlanadi — bu algoritmik (gender) tarafkaşlik. Pedagog masalalarni tanqidiy körib çiqib, qizlar va öğil bolalarni barça vaziyatlarda teng körsatadi, şunda masala mazmuni barça öquvçilarni fizikaga qiziqtiradi.",
     "difficulty": "hard"
   },
   {
@@ -6243,7 +6243,7 @@ window.QUESTIONS_DB = [
       "D": "Ekvator, Qutb, Tropik, Meridian"
     },
     "answer": "A",
-    "explanation": "Ufqning asosiy tomonlari: Shimol (N), Janub (S), Sharq (E) va G'arb (W)."
+    "explanation": "Ufqning asosiy tomonlari: Şimol (N), Janub (S), Şarq (E) va Ğarb (W)."
   },
   {
     "id": "geo-42-s6",
@@ -6260,7 +6260,7 @@ window.QUESTIONS_DB = [
       "D": "Bulutlarning siljişi va yomğir tomçilarining havoni surişi tufayli"
     },
     "answer": "B",
-    "explanation": "Shamol — havo massalarining yuqori bosimli sohadan past bosimli sohaga gorizontal ko'chishidir."
+    "explanation": "Şamol — havo massalarining yuqori bosimli sohadan past bosimli sohaga gorizontal köçişidir."
   },
   {
     "id": "geo-43-s6",
@@ -6277,7 +6277,7 @@ window.QUESTIONS_DB = [
       "D": "Viktoriya köli"
     },
     "answer": "C",
-    "explanation": "Baykal ko'li (chuqurligi 1642 m) dunyodagi eng chuqur ko'l bo'lib, yer yuzidagi suyuq chuchuk suvning 20% ini saqlaydi."
+    "explanation": "Baykal köli (çuqurligi 1642 m) dunyodagi eng çuqur köl bölib, yer yuzidagi suyuq çuçuk suvning 20% ini saqlaydi."
   },
   {
     "id": "geo-44-s6",
@@ -6294,7 +6294,7 @@ window.QUESTIONS_DB = [
       "C": "Afrika"
     },
     "answer": "D",
-    "explanation": "Avstraliya — eng kichik materik bo'lib, uning hududida faqat bitta davlat (Avstraliya Ittifoqi) joylashgan."
+    "explanation": "Avstraliya — eng kiçik materik bölib, uning hududida faqat bitta davlat (Avstraliya Ittifoqi) joylaşgan."
   },
   {
     "id": "geo-45-s6",
@@ -6311,7 +6311,7 @@ window.QUESTIONS_DB = [
       "D": "Sersuv daryolari va köllari eng köp bölgan materik"
     },
     "answer": "B",
-    "explanation": "Antarktida doimiy qalin muz bilan qoplangan, dunyo muzliklarining 90% ga yaqini shu yerda."
+    "explanation": "Antarktida doimiy qalin muz bilan qoplangan, dunyo muzliklarining 90% ga yaqini şu yerda."
   },
   {
     "id": "geo-46-s6",
@@ -6328,7 +6328,7 @@ window.QUESTIONS_DB = [
       "D": "120,0 ming km²"
     },
     "answer": "C",
-    "explanation": "O'zbekiston maydoni 448 978 kv km (taxminan 448.9 ming km²)."
+    "explanation": "Özbekiston maydoni 448 978 kv km (taxminan 448.9 ming km²)."
   },
   {
     "id": "geo-47-s6",
@@ -6345,7 +6345,7 @@ window.QUESTIONS_DB = [
       "C": "Nurota çöqqisi — Nurota tizmasida"
     },
     "answer": "D",
-    "explanation": "Hisor tizmasidagi Hazrati Sulton cho'qqisi (4643 m) O'zbekistonning eng baland nuqtasidir."
+    "explanation": "Hisor tizmasidagi Hazrati Sulton çöqqisi (4643 m) Özbekistonning eng baland nuqtasidir."
   },
   {
     "id": "geo-48-s6",
@@ -6362,7 +6362,7 @@ window.QUESTIONS_DB = [
       "D": "Ustyurt platosi"
     },
     "answer": "A",
-    "explanation": "Qizilqum Amudaryo va Sirdaryo daryolari oralig'idagi ulkan maydonni egallaydi."
+    "explanation": "Qizilqum Amudaryo va Sirdaryo daryolari oraliğidagi ulkan maydonni egallaydi."
   },
   {
     "id": "geo-49-s6",
@@ -6379,7 +6379,7 @@ window.QUESTIONS_DB = [
       "D": "Sariqamiş köli"
     },
     "answer": "C",
-    "explanation": "Aydar-Arnasoy ko'llar tizimi Sirdaryodan ortiqcha suv tashlanishi hisobiga shakllangan yirik ko'ldir."
+    "explanation": "Aydar-Arnasoy köllar tizimi Sirdaryodan ortiqça suv taşlanişi hisobiga şakllangan yirik köldir."
   },
   {
     "id": "geo-50-s6",
@@ -6413,7 +6413,7 @@ window.QUESTIONS_DB = [
       "D": "Buxoro şahri"
     },
     "answer": "A",
-    "explanation": "Asaka shahrida 'UzAuto Motors' (sobiq UzDaewoo / GM Uzbekistan) avtomobil zavodi faoliyat yuritadi."
+    "explanation": "Asaka şahrida 'UzAuto Motors' (sobiq UzDaewoo / GM Uzbekistan) avtomobil zavodi faoliyat yuritadi."
   },
   {
     "id": "geo-52-s6",
@@ -6430,7 +6430,7 @@ window.QUESTIONS_DB = [
       "D": "Farğona iqtisodiy rayoni"
     },
     "answer": "B",
-    "explanation": "Toshkent iqtisodiy rayoni (Toshkent shahri va viloyati) mamlakat YaIM va sanoatining eng katta ulushini beradi."
+    "explanation": "Toşkent iqtisodiy rayoni (Toşkent şahri va viloyati) mamlakat YaIM va sanoatining eng katta uluşini beradi."
   },
   {
     "id": "geo-53-s6",
@@ -6447,7 +6447,7 @@ window.QUESTIONS_DB = [
       "C": "Prezidentlik respublikasi"
     },
     "answer": "D",
-    "explanation": "Konstitutsiyaviy monarxiyada 'hukmdor hukmronlik qiladi, ammo boshqarmaydi' — hokimiyat parlament va hukumat qo'lida."
+    "explanation": "Konstitutsiyaviy monarxiyada 'hukmdor hukmronlik qiladi, ammo boşqarmaydi' — hokimiyat parlament va hukumat qölida."
   },
   {
     "id": "geo-54-s6",
@@ -6464,7 +6464,7 @@ window.QUESTIONS_DB = [
       "D": "Kil kanali"
     },
     "answer": "A",
-    "explanation": "Suvaysh kanali Yevropadan Osiyoga dengiz yo'lini bir necha ming kilometrga qisqartirgan."
+    "explanation": "Suvayş kanali Yevropadan Osiyoga dengiz yölini bir neça ming kilometrga qisqartirgan."
   },
   {
     "id": "geo-55-s6",
@@ -6481,7 +6481,7 @@ window.QUESTIONS_DB = [
       "D": "Sanoat töntarişi"
     },
     "answer": "B",
-    "explanation": "Yangi serhosil navlar, sun'iy sug'orish va o'g'itlar qo'llash orqali oziq-ovqat yetishmovchiligini kamaytirish 'Yashil inqilob' deyiladi."
+    "explanation": "Yangi serhosil navlar, sunʼiy suğoriş va öğitlar qöllaş orqali oziq-ovqat yetişmovçiligini kamaytiriş 'Yaşil inqilob' deyiladi."
   },
   {
     "id": "geo-56-s6",
@@ -6498,7 +6498,7 @@ window.QUESTIONS_DB = [
       "D": "ASEAN"
     },
     "answer": "C",
-    "explanation": "Yevropa Ittifoqi 27 ta davlatni birlashtirgan, erkin tovar, xizmat va odamlar harakatlanuvchi eng yirik integratsion tuzilmadir."
+    "explanation": "Yevropa Ittifoqi 27 ta davlatni birlaştirgan, erkin tovar, xizmat va odamlar harakatlanuvçi eng yirik integratsion tuzilmadir."
   },
   {
     "id": "geo-57-s6",
@@ -6515,7 +6515,7 @@ window.QUESTIONS_DB = [
       "D": "Şaharlaşiş darajasi, yalpi eksport va tabiiy resurslar"
     },
     "answer": "A",
-    "explanation": "HDI uzoq va sog'lom umr, bilim darajasi va munosib turmush darajasini o'lchovchi kompleks ko'rsatkichdir."
+    "explanation": "HDI uzoq va soğlom umr, bilim darajasi va munosib turmuş darajasini ölçovçi kompleks körsatkiçdir."
   },
   {
     "id": "geo-58-s6",
@@ -6532,7 +6532,7 @@ window.QUESTIONS_DB = [
       "D": "Kislorod va azot"
     },
     "answer": "B",
-    "explanation": "Issiqxona gazlari (CO₂, CH₄, N₂O) yer yuzasining infraqizil nurlanishini yutib global iqlim isishini keltirib chiqaradi."
+    "explanation": "Issiqxona gazlari (CO₂, CH₄, N₂O) yer yuzasining infraqizil nurlanişini yutib global iqlim isişini keltirib çiqaradi."
   },
   {
     "id": "geo-59-s6",
@@ -6549,7 +6549,7 @@ window.QUESTIONS_DB = [
       "D": "Transsibir magistrali"
     },
     "answer": "C",
-    "explanation": "Transafg'on temir yo'li O'zbekistonni Pokiston portlari orqali Hind okeaniga eng qisqa yo'l bilan olib chiquvchi strategik loyihadir."
+    "explanation": "Transafğon temir yöli Özbekistonni Pokiston portlari orqali Hind okeaniga eng qisqa yöl bilan olib çiquvçi strategik loyihadir."
   },
   {
     "id": "geo-60-s6",
@@ -6566,7 +6566,7 @@ window.QUESTIONS_DB = [
       "C": "Meridianlar"
     },
     "answer": "D",
-    "explanation": "Gorizontallar (izogipslar) xaritada tog' va pastliklarning balandligi hamda yonbag'ir qiyaliklarini tasvirlashda xizmat qiladi."
+    "explanation": "Gorizontallar (izogipslar) xaritada toğ va pastliklarning balandligi hamda yonbağir qiyaliklarini tasvirlaşda xizmat qiladi."
   },
   {
     "id": "geo-krs-11-s6",
@@ -6574,15 +6574,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
+    "question": "Öquvçi «Orol dengizi muammosi» loyihasiga AI yozgan matn va internetdan olingan xaritani kiritdi. Akademik halollik böyiça öqituvçi qanday talab qöyişi lozim?",
     "options": {
-      "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
-      "A": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş",
-      "C": "Barça dars işlanmalarini sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik",
-      "D": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş"
+      "B": "Xarita olingan manbani va AI qöllangan qismni körsatib, xulosani öz fikri bilan yoziş",
+      "A": "Xarita va matnni çiroyli bezab, loyihani töliq öz işi sifatida himoya qilişga ruxsat beriş",
+      "C": "Xaritaning ranglarini özgartirib, uni öquvçining özi çizgan xarita deb taqdim etiş",
+      "D": "Matnni sinonimlar bilan qayta yozdirib, manbani körsatişni umuman talab qilmaslik"
     },
     "answer": "B",
-    "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
+    "explanation": "Akademik halollik xarita va boşqa materiallarning manbasini, AI qöllangan qismni oçiq körsatişni hamda xulosaning öquvçi fikri bölişini talab qiladi. Ranglarni özgartiriş yoki sinonimlar bilan qayta yoziş muallifni yaşirişdir.",
     "difficulty": "medium"
   },
   {
@@ -6591,15 +6591,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Sunʼiy intellekt modellarida uçraydigan «gallyutsinatsiya» (hallucination) tuşunçasi nimani anglatadi?",
+    "question": "Geografiya öqituvçisi AI dan maʼlumot sörasa, model «Özbekistonning eng baland nuqtasi — Hazrati Sulton çöqqisi Farğona vodiysidagi Çotqol tizmasida» deb işonçli tarzda yozdi. Bu holat qanday baholanadi?",
     "options": {
-      "C": "Tizimning mutlaqo töqima, haqiqatga töğri kelmaydigan maʼlumotlarni işonçli ohangda yaratib berişi",
-      "A": "Matn şrifti va formatining buzilib körinişi",
-      "B": "Öquvçining kompyuter oldida çarçab qolişi",
-      "D": "Dasturning tez va xatosiz işlaş körsatkiçining ortişi"
+      "C": "Bu gallyutsinatsiya: çöqqi Surxondaryodagi Hisor tizmasida, faktni atlasdan tekşiriş",
+      "A": "Bu kartografik umumlaştiriş: kiçik masştabli xaritalarda bunday soddalaştiriş joiz sanaladi",
+      "B": "Bu maʼlumot sizişi: model yopiq davlat maʼlumotlar bazasidan nusxa olib yozgan",
+      "D": "Bu mualliflik huquqi buzilişi: javobga AI nomini manba qilib yozişning özi yetarli"
     },
     "answer": "C",
-    "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
+    "explanation": "Hazrati Sulton çöqqisi (4643 m) Surxondaryo viloyatidagi Hisor tizmasida joylaşgan. Modelning notöğri joyni işonçli ohangda berişi gallyutsinatsiyadir; AI bergan geografik faktlar atlas, darslik va rasmiy manbalar bilan solişturiladi.",
     "difficulty": "medium"
   },
   {
@@ -6608,15 +6608,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Taʼlimda öquvçilar şaxsiy maʼlumotlari (privacy) xavfsizligini taʼminlaşda öqituvçining qaysi harakati qatʼiyan man etiladi?",
+    "question": "Geografiya öqituvçisi «Mahalliy hudud xaritasi» loyihasini AI yordamida tayyorlamoqçi. Öquvçilar şaxsiy maʼlumotlari xavfsizligi nuqtai nazaridan qaysi harakat man etiladi?",
     "options": {
-      "D": "Öquvçilarning ismi, familiyasi, yaşaş manzili va şaxsiy maʼlumotlarini oçiq AI platformalariga kiritiş",
-      "A": "Umumiy mavzular böyiça maşqlar yaratiş uçun sörov kiritiş",
-      "B": "Öquvçilarga raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş",
-      "C": "Taʼlimiy maqsadlar uçun şaxssizlaştirilgan namunaviy savollar tuziş"
+      "D": "Öquvçilarning uy manzili va ism-familiyasi belgilangan xaritani oçiq AI xizmatiga yuklaş",
+      "A": "Maktab atrofidagi jamoat joylarini (bozor, park) belgilab, AI yordamida sxema tuziş",
+      "B": "Öquvçilar uydan maktabgaça bosadigan yöl masofasini ismlarsiz oraliqlarda tahlil qiliş",
+      "C": "AI dan mahalla va joy nomlarining kelib çiqişi haqida maʼlumot sörab, uni manbalardan tekşiriş"
     },
     "answer": "D",
-    "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
+    "explanation": "Uy manzili ism-familiya bilan birga öquvçining xavfsizligiga taʼsir qiluvçi şaxsiy maʼlumotdir. Uni oçiq AI xizmatiga yuklaş «Şaxsga doir maʼlumotlar töğrisida»gi Qonunga zid; loyiha uçun jamoat joylari va şaxssizlaştirilgan maʼlumot yetarli.",
     "difficulty": "medium"
   },
   {
@@ -6625,15 +6625,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Geografiya darslarida öquvçilarning sunʼiy intellekt vositalarida tayyorlangan mustaqil işlarini baholaşda pedagog qaysi eng işonçli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
+    "question": "Öquvçi «Özbekiston iqlimining xususiyatlari» mavzusida AI yordamida mukammal inşo yozib keldi. Pedagog öquvçining kognitiv mustaqilligini qaysi usul bilan eng işonçli aniqlaydi?",
     "options": {
-      "A": "Olingan natijani oğzaki himoya qildiriş, dalillaş jarayoni va şaxsiy tanqidiy xulosalarni tekşiriş",
-      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholaş",
-      "C": "Matn çiroyli şriftda rasmiylaştirilganiga qarab yuqori ball qöyiş",
-      "D": "Onlayn plagiat tekşiruvçi dastur foiziga kör-körona işoniş"
+      "A": "Boşqa şahar iqlim diagrammasini berib, harorat va yoğin özgarişini tahlil qildiriş",
+      "B": "Inşoda keltirilgan raqamlar va hudud nomlari qançalik köpligiga qarab yuqori baho qöyiş",
+      "C": "Inşoni boşqa AI ga tekşirtirib, u qöygan bahoni jurnalga özgarişsiz köçiriş",
+      "D": "Inşoga xaritalar va fotosuratlar qöşilganiga qarab qöşimça rağbat ballari beriş"
     },
     "answer": "A",
-    "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni o'quvchi qanchalik chuqur tushungani, dalillay olishi va himoya qila olishi orqali aniqlanadi.",
+    "explanation": "Kognitiv mustaqillik bilimni yangi vaziyatda qöllay oliş bilan aniqlanadi: öquvçi notaniş şahar iqlim diagrammasidan harorat va yoğin taqsimotini özi öqib, iqlim turini asoslab bersa, mavzu özlaştirilgan. Raqamlar köpligi, bezak yoki AI bahosi buni körsatmaydi.",
     "difficulty": "hard"
   },
   {
@@ -6642,15 +6642,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Taʼlimda sunʼiy intellektning «tarafkaşligi» (algorithmic bias) qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
+    "question": "Geografiya öqituvçisi AI dan Afrika mamlakatlari haqida taqdimot matni sörasa, model ularni faqat qaşşoqlik, qurğoqçilik va kasalliklar orqali tasvirlab, şaharlar va iqtisodiy rivojlaniş haqida deyarli yozmadi. Bu holat qanday baholanadi?",
     "options": {
-      "C": "Örgatilgan maʼlumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
-      "A": "Sunʼiy intellekt xato qilmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart",
-      "B": "Sunʼiy intellekt şaxsiy maʼlumotlarni oşkor qilişi mumkin; buning uçun parolni almaştiriş kerak",
-      "D": "Bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmaslik lozim"
+      "C": "Bu maʼlumot sizişi: model boşqa öqituvçilarning taqdimotlaridan nusxa olib bergan",
+      "A": "Bu gallyutsinatsiya: model Afrikada mavjud bölmagan davlatlarning nomlarini töqigan",
+      "B": "Bu töğri tasvir: materikdagi barça mamlakatlar bir xil holatda, matnni qoldiriş kerak",
+      "D": "Bu tarafkaşlik: matn bir tomonlama, uni statistik manbalar asosida muvozanatli qiliş"
     },
-    "answer": "C",
-    "explanation": "Algoritmik tarafkashlik jamiyatdagi mavjud stereotiplarni takrorlashi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarishi shart.",
+    "answer": "D",
+    "explanation": "Örgatiş maʼlumotlaridagi bir tomonlama tasavvurlar AI javobida stereotip sifatida takrorlanadi — bu algoritmik tarafkaşlik. Pedagog matnni rasmiy statistika va işonçli manbalar bilan tekşirib, mamlakatlarning rivojlaniş darajasi turliça ekanini körsatadi.",
     "difficulty": "hard"
   },
   {
@@ -10068,7 +10068,7 @@ window.QUESTIONS_DB = [
       "D": "Qönğir rangli, hidli"
     },
     "answer": "A",
-    "explanation": "Oddiy sharoitda kislorod (O₂) rangsiz, ta'msiz va hidsiz gaz bo'lib, yonishni va nafas olishni ta'minlaydi."
+    "explanation": "Oddiy şaroitda kislorod (O₂) rangsiz, taʼmsiz va hidsiz gaz bölib, yonişni va nafas olişni taʼminlaydi."
   },
   {
     "id": "kim-42-s6",
@@ -10085,7 +10085,7 @@ window.QUESTIONS_DB = [
       "D": "1 ta vodorod va 2 ta kislorod atomidan"
     },
     "answer": "B",
-    "explanation": "H₂O formulasi 2 ta vodorod (H) va 1 ta kislorod (O) atomidan iborat ekanligini ko'rsatadi."
+    "explanation": "H₂O formulasi 2 ta vodorod (H) va 1 ta kislorod (O) atomidan iborat ekanligini körsatadi."
   },
   {
     "id": "kim-43-s6",
@@ -10102,7 +10102,7 @@ window.QUESTIONS_DB = [
       "D": "KOH"
     },
     "answer": "C",
-    "explanation": "Natriy gidroksidi (NaOH) texnikada kaustik soda yoki o'yuvchi natriy deb nomlanadi."
+    "explanation": "Natriy gidroksidi (NaOH) texnikada kaustik soda yoki öyuvçi natriy deb nomlanadi."
   },
   {
     "id": "kim-44-s6",
@@ -10119,7 +10119,7 @@ window.QUESTIONS_DB = [
       "C": "Kaliy sulfat (K₂SO₄)"
     },
     "answer": "D",
-    "explanation": "Osh tuzi — natriy xlorid (NaCl) tuzi."
+    "explanation": "Oş tuzi — natriy xlorid (NaCl) tuzi."
   },
   {
     "id": "kim-45-s6",
@@ -10136,7 +10136,7 @@ window.QUESTIONS_DB = [
       "D": "Sariq rangga"
     },
     "answer": "B",
-    "explanation": "Fenolftalein faqat ishqoriy muhitda (OH⁻ ionlari bor joyda) malina rangini beradi."
+    "explanation": "Fenolftalein faqat işqoriy muhitda (OH⁻ ionlari bor joyda) malina rangini beradi."
   },
   {
     "id": "kim-46-s6",
@@ -10153,7 +10153,7 @@ window.QUESTIONS_DB = [
       "D": "Mis (Cu)"
     },
     "answer": "C",
-    "explanation": "Simob (Hg) erish harorati -39°C bo'lib, xona haroratida suyuq bo'lgan birdan-bir metalldir."
+    "explanation": "Simob (Hg) eriş harorati -39°C bölib, xona haroratida suyuq bölgan birdan-bir metalldir."
   },
   {
     "id": "kim-47-s6",
@@ -10170,7 +10170,7 @@ window.QUESTIONS_DB = [
       "C": "Kislorod va ozon"
     },
     "answer": "D",
-    "explanation": "Olmos va grafit ikkalasi ham sof uglerod (C) atomlaridan tashkil topgan turli kristall panjarali moddalardir."
+    "explanation": "Olmos va grafit ikkalasi ham sof uglerod (C) atomlaridan taşkil topgan turli kristall panjarali moddalardir."
   },
   {
     "id": "kim-48-s6",
@@ -10187,7 +10187,7 @@ window.QUESTIONS_DB = [
       "D": "Parçalaniş reaksiyasi"
     },
     "answer": "A",
-    "explanation": "Oddiy modda (Zn) murakkab modda tarkibidagi element (H) o'rnini olmoqda, bu o'rin olish reaksiyasidir."
+    "explanation": "Oddiy modda (Zn) murakkab modda tarkibidagi element (H) örnini olmoqda, bu örin oliş reaksiyasidir."
   },
   {
     "id": "kim-49-s6",
@@ -10221,7 +10221,7 @@ window.QUESTIONS_DB = [
       "C": "Azot va kislorod"
     },
     "answer": "D",
-    "explanation": "Gaber-Bosh usulida: N₂ + 3H₂ ⇄ 2NH₃ yuqori bosim va temir katalizatorligida boradi."
+    "explanation": "Gaber-Boş usulida: N₂ + 3H₂ ⇄ 2NH₃ yuqori bosim va temir katalizatorligida boradi."
   },
   {
     "id": "kim-51-s6",
@@ -10238,7 +10238,7 @@ window.QUESTIONS_DB = [
       "D": "C₂H₄"
     },
     "answer": "A",
-    "explanation": "Atsetilen (etin) — C₂H₂, alkinlar sinfining birinchi vakili."
+    "explanation": "Atsetilen (etin) — C₂H₂, alkinlar sinfining birinçi vakili."
   },
   {
     "id": "kim-52-s6",
@@ -10255,7 +10255,7 @@ window.QUESTIONS_DB = [
       "D": "C₆H₁₄; sp gibridlangan"
     },
     "answer": "B",
-    "explanation": "Benzol (Kekule formulasi C₆H₆) xalqasida barcha 6 ta uglerod atomi sp² gibridlangan tekis oltiburchak hosil qiladi."
+    "explanation": "Benzol (Kekule formulasi C₆H₆) xalqasida barça 6 ta uglerod atomi sp² gibridlangan tekis oltiburçak hosil qiladi."
   },
   {
     "id": "kim-53-s6",
@@ -10340,7 +10340,7 @@ window.QUESTIONS_DB = [
       "D": "pH = 10; işqoriy muhit"
     },
     "answer": "A",
-    "explanation": "pH = -lg[H⁺] = -lg(10⁻⁴) = 4. pH < 7 bo'lgani sababli kislotali muhit."
+    "explanation": "pH = -lg[H⁺] = -lg(10⁻⁴) = 4. pH < 7 bölgani sababli kislotali muhit."
   },
   {
     "id": "kim-58-s6",
@@ -10357,7 +10357,7 @@ window.QUESTIONS_DB = [
       "D": "Suvda yaxşi eriganligi uçun"
     },
     "answer": "B",
-    "explanation": "Aminokislotalarda -NH₂ guruhi kislotalar bilan, -COOH guruhi esa asoslar bilan reaksiyaga kirishadi (amfoterlik)."
+    "explanation": "Aminokislotalarda -NH₂ guruhi kislotalar bilan, -COOH guruhi esa asoslar bilan reaksiyaga kirişadi (amfoterlik)."
   },
   {
     "id": "kim-59-s6",
@@ -10391,7 +10391,7 @@ window.QUESTIONS_DB = [
       "C": "Gaz ajralib çiqadi"
     },
     "answer": "D",
-    "explanation": "Kraxmalning amiloza spirallari ichiga yod molekulalari joylashib ko'k rangli klatrat birikma hosil qiladi."
+    "explanation": "Kraxmalning amiloza spirallari içiga yod molekulalari joylaşib kök rangli klatrat birikma hosil qiladi."
   },
   {
     "id": "kim-krs-11-s6",
@@ -10399,15 +10399,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
+    "question": "Öquvçi «Metallarning kislotalar bilan taʼsiri» laboratoriya işi hisobotining xulosa qismini sunʼiy intellekt yordamida yozgan. Akademik halollik talabiga köra öqituvçi öquvçidan nimani talab qilişi töğri?",
     "options": {
-      "B": "AI bergan maʼlumotdan foydalanganda manbani oçiq körsatiş va mualliflikni hurmat qiliş",
-      "A": "Sunʼiy intellektdan foydalanilganini öquvçi va hamkasblardan butunlay yaşirin saqlaş",
-      "C": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş",
-      "D": "Barça dars işlanmalarini sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik"
+      "B": "AI qaysi qismda qöllanganini körsatib, xulosani öz tajriba natijalari bilan asoslaş",
+      "A": "Xulosani AI matni ekanligi bilinmasligi uçun boşqa sözlar bilan özgartirib yoziş",
+      "C": "Xulosani olib taşlab, hisobotni faqat kuzatuv jadvali va tenglamalar bilan topşiriş",
+      "D": "Hisobotga AI qöllanganini yozmasdan, xulosani sinfdoşi tekşiruvidan ötkazib qöyiş"
     },
     "answer": "B",
-    "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
+    "explanation": "Akademik halollik AI qöllangan qismni oçiq körsatişni va xulosa öquvçining öz kuzatuvlari (gaz ajraliş, eritma rangi özgariş) bilan asoslanişini talab qiladi. Matnni yaşirin qayta yoziş yoki AI ulişini körsatmaslik halollikka zid.",
     "difficulty": "medium"
   },
   {
@@ -10416,15 +10416,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Sunʼiy intellekt modellarida uçraydigan «gallyutsinatsiya» (hallucination) tuşunçasi nimani anglatadi?",
+    "question": "Kimyo öqituvçisi AI yordamida test tuzayotganda, model «Cu + 2HCl → CuCl₂ + H₂↑ reaksiyasi xona haroratida oson boradi» degan javobni tuşuntiriş bilan işonçli tarzda berdi. Bu holat qanday baholanadi?",
     "options": {
-      "C": "Tizimning töqima, haqiqatga zid maʼlumotni işonçli ohangda yaratib berişi",
-      "A": "Ekranda matn şrifti va formatining buzilib, harflar aralaşib körinişi",
-      "B": "Dasturning javob beriş tezligi va xatosiz işlaş körsatkiçining keskin ortişi",
-      "D": "Öquvçining uzoq vaqt kompyuter oldida ötirib, çarçab qolişi va diqqati pasayişi"
+      "C": "Bu gallyutsinatsiya: mis faollik qatorida vodoroddan keyin turadi, reaksiya bormaydi",
+      "A": "Bu eng yangi ilmiy maʼlumot, reaksiyani testga heç özgarişsiz kiritiş mumkin",
+      "B": "Bu tarafkaşlik, çunki model misol uçun faqat bitta metall va bitta kislotani olgan",
+      "D": "Bu maʼlumot sizişi: model öquvçilarning avvalgi javoblaridagi reaksiyani köçirib olgan"
     },
     "answer": "C",
-    "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
+    "explanation": "Mis metallarning faollik qatorida vodoroddan keyin joylaşgani uçun suyultirilgan xlorid kislotadan vodorodni siqib çiqarmaydi. Modelning notöğri reaksiyani işonçli ohangda berişi gallyutsinatsiyadir; AI tuzgan har bir tenglama darslik va faollik qatori asosida tekşiriladi.",
     "difficulty": "medium"
   },
   {
@@ -10433,15 +10433,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Taʼlimda öquvçilar şaxsiy maʼlumotlari (privacy) xavfsizligini taʼminlaşda öqituvçining qaysi harakati qatʼiyan man etiladi?",
+    "question": "Kimyo öqituvçisi öquvçilarning nazorat işi natijalarini AI yordamida tahlil qilmoqçi. Öquvçilar şaxsiy maʼlumotlari xavfsizligi nuqtai nazaridan qaysi harakat qatʼiyan man etiladi?",
     "options": {
-      "D": "Öquvçilarning ismi, familiyasi va yaşaş manzilini oçiq AI platformalariga kiritiş",
-      "A": "Öquvçilarga raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş",
-      "B": "Taʼlimiy maqsadlar uçun ismlarsiz, şaxssizlaştirilgan namunaviy savollar tuziş",
-      "C": "Umumiy mavzular böyiça maşqlar yaratiş uçun AI ga şaxsiy maʼlumotsiz sörov kiritiş"
+      "D": "Ism-familiya, tuğilgan sana va baholar yozilgan elektron jadvalni oçiq AI ga yuklaş",
+      "A": "Öquvçi ismlari örniga şartli raqamlar qöyib, faqat ballarni AI ga tahlil qildirib oliş",
+      "B": "AI dan tipik xatolar böyiça umumiy tavsiya sörab, olingan natijani özi tekşiriş",
+      "C": "Tahlil natijasini ismlarsiz, umumiy sinf körsatkiçi tarzida öquvçilarga aytiş"
     },
     "answer": "D",
-    "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
+    "explanation": "Ism-familiya va tuğilgan sana şaxsni aniqlaydigan maʼlumot, baholar esa u bilan boğlangan. «Şaxsga doir maʼlumotlar töğrisida»gi Qonunga köra bunday jadvalni rozilik va himoyasiz oçiq AI xizmatiga yuklaş man etiladi; tahlil şaxssizlaştirilgan maʼlumot bilan olib boriladi.",
     "difficulty": "medium"
   },
   {
@@ -10450,15 +10450,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Kimyo darslarida öquvçilarning sunʼiy intellekt vositalarida tayyorlangan mustaqil işlarini baholaşda pedagog qaysi eng işonçli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
+    "question": "Öquvçi «Moddaning massasini reaksiya tenglamasi böyiça hisoblaş» masalasini uyda AI yordamida xatosiz yeçib keldi. Pedagog öquvçining kognitiv mustaqilligini qaysi usul bilan eng işonçli aniqlaydi?",
     "options": {
-      "A": "Natijani oğzaki himoya qildiriş, dalillaş jarayoni va şaxsiy xulosalarini tekşiriş",
-      "B": "Matn hajmiga va undagi murakkab ilmiy atamalar hamda formulalar soniga qarab baholaş",
-      "C": "Faqat onlayn plagiat tekşiruvçi dastur körsatgan foizga kör-körona işoniş",
-      "D": "Iş çiroyli şriftda va rangli jadvallar bilan rasmiylaştirilganiga qarab ball qöyiş"
+      "A": "Sonlari özgartirilgan şunday masalani sinfda yeçtirib, har bir bosqiçini izohlatiş",
+      "B": "Yeçimdagi yakuniy javob darslik oxiridagi javob bilan mos kelişini tekşirib, baho qöyiş",
+      "C": "Yeçim qançalik qisqa va tartibli yozilganiga qarab mustaqillik darajasini baholaş",
+      "D": "Öquvçidan masalani AI yordamisiz yeçgani haqida yozma tilxat olib, baho qöyiş"
     },
     "answer": "A",
-    "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni o'quvchi qanchalik chuqur tushungani, dalillay olishi va himoya qila olishi orqali aniqlanadi.",
+    "explanation": "Kognitiv mustaqillik bilimni yangi vaziyatda qöllay oliş bilan tasdiqlanadi: öquvçi yangi sonlar bilan modda miqdori, molyar massa va proporsiyani özi tuzib, har bir bosqiçni asoslab bersa, usul özlaştirilgan. Javob mosligi yoki tilxat buni körsatmaydi.",
     "difficulty": "hard"
   },
   {
@@ -10467,15 +10467,15 @@ window.QUESTIONS_DB = [
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
-    "question": "Taʼlimda sunʼiy intellektning «tarafkaşligi» (algorithmic bias) qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
+    "question": "Kimyo öqituvçisi AI asosidagi avtomatik tekşiruv tizimi özbek tilida yozilgan töğri javoblarga ingliz tilidagi xuddi şunday javoblardan past ball qöyayotganini sezdi. Bu holat qanday baholanadi?",
     "options": {
-      "C": "Stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
-      "A": "Sunʼiy intellekt şaxsiy maʼlumotlarni oşkor qilişi mumkin; buning uçun parolni almaştiriş kerak",
-      "B": "Xavf yöq; pedagog faqat bitta modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmasligi kerak",
-      "D": "Sunʼiy intellekt xato qilmaydi, şuning uçun pedagog uning barça xulosalariga töliq işonişi şart"
+      "C": "Bu öquvçilar kamçiligi: ularni javoblarni faqat ingliz tilida yozişga örgatiş zarur",
+      "A": "Bu tarafkaşlik: tizim asosan ingliz tilidagi javoblarda örgatilgan, ballarni qölda tekşiriş",
+      "B": "Bu gallyutsinatsiya: tizim mavjud bölmagan reaksiya tenglamalarini javob sifatida taklif qilgan",
+      "D": "Bu texnik nosozlik: tizimni qayta yuklab, ballarni özgarişsiz jurnalga köçiriş yetarli"
     },
-    "answer": "C",
-    "explanation": "Algoritmik tarafkashlik jamiyatdagi mavjud stereotiplarni takrorlashi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarishi shart.",
+    "answer": "A",
+    "explanation": "Algoritmik tarafkaşlik — örgatiş maʼlumotlaridagi notekislik (bu yerda bir tilning ustunligi) tufayli tizimning bir guruhga adolatsiz munosabati. Pedagog bunday ballarni qölda qayta tekşiradi va yakuniy bahoni özi qöyadi; öquvçini aybdor qiliş yoki natijani özgarişsiz qabul qiliş notöğri.",
     "difficulty": "hard"
   },
   {
@@ -25343,7 +25343,7 @@ window.QUESTIONS_DB = [
       "D": "Theodor Schwann"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. To'g'ri javob: Robert Brown",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. Töğri javob: Robert Brown",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25360,7 +25360,7 @@ window.QUESTIONS_DB = [
       "D": "Yadroda; p53 sensori"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. To'g'ri javob: Donador EPT da; IRE1, PERK, ATF6 — uch sensor noto'g'ri katlanmagan oqsillar to'planishini sezadi va oqsil sintezini kamaytiradi, shaperonlarni ko'paytiradi",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. Töğri javob: Donador EPT da; IRE1, PERK, ATF6 — uç sensor notöğri katlanmagan oqsillar töplanişini sezadi va oqsil sintezini kamaytiradi, şaperonlarni köpaytiradi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25377,7 +25377,7 @@ window.QUESTIONS_DB = [
       "D": "Sentrosoma (sentriolalar) dan çiquvçi mikrotubulalardan"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. To'g'ri javob: Sentrosoma (sentriolalar) dan chiquvchi mikrotubulalardan",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. Töğri javob: Sentrosoma (sentriolalar) dan çiquvçi mikrotubulalardan",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25394,7 +25394,7 @@ window.QUESTIONS_DB = [
       "D": "Yadro pardasi tiklanadi"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. To'g'ri javob: Xromosomalar hujayra ekvatorial tekisligiga (metafaza plastinkasi) tiziladi",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. Töğri javob: Xromosomalar hujayra ekvatorial tekisligiga (metafaza plastinkasi) tiziladi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25411,7 +25411,7 @@ window.QUESTIONS_DB = [
       "D": "60 000 ta"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. To'g'ri javob: 36 000 ta",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Hujayra biologiyasi va sitologiya. Töğri javob: 36 000 ta",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25428,7 +25428,7 @@ window.QUESTIONS_DB = [
       "D": "Neytotransmitter saqlaş"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). To'g'ri javob: Impulsni tezlashtirish va aksonni izolyatsiya qilish",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). Töğri javob: Impulsni tezlaştiriş va aksonni izolyatsiya qiliş",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25445,7 +25445,7 @@ window.QUESTIONS_DB = [
       "D": "Buyrak"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). To'g'ri javob: Oshqozon osti bezi (pankreas) — beta hujayralar",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). Töğri javob: Oşqozon osti bezi (pankreas) — beta hujayralar",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25462,7 +25462,7 @@ window.QUESTIONS_DB = [
       "D": "Adenin, Guanin, Sitozin, Timin"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). To'g'ri javob: Adenin, Guanin, Sitozin, Urasil",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). Töğri javob: Adenin, Guanin, Sitozin, Urasil",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25479,7 +25479,7 @@ window.QUESTIONS_DB = [
       "D": "Boş miya asosida, Türk egari (sella turcica) da"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). To'g'ri javob: Bosh miya asosida, Türk egari (sella turcica) da",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). Töğri javob: Boş miya asosida, Türk egari (sella turcica) da",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25496,7 +25496,7 @@ window.QUESTIONS_DB = [
       "D": "30S va 50S"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). To'g'ri javob: 40S va 60S",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). Töğri javob: 40S va 60S",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25530,7 +25530,7 @@ window.QUESTIONS_DB = [
       "D": "Amin guruhi (-NH_2), karboksil guruhi (-COOH), vodorod atomi va R-yon zanjir — barçasi bir alfa-uglerodga boğliq"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). To'g'ri javob: Amin guruhi (-NH_2), karboksil guruhi (-COOH), vodorod atomi va R-yon zanjir — barchasi bir alfa-uglerodga bog'liq",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Molekulyar biologiya (oqsil, DNK, RNK, fermentlar). Töğri javob: Amin guruhi (-NH_2), karboksil guruhi (-COOH), vodorod atomi va R-yon zanjir — barçasi bir alfa-uglerodga boğliq",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25565,7 +25565,7 @@ window.QUESTIONS_DB = [
       "D": "Kamolot"
     },
     "answer": "C",
-    "explanation": "Homila rivojlanib, tug'ilish bilan yangi bola dunyoga keladi.",
+    "explanation": "Homila rivojlanib, tuğiliş bilan yangi bola dunyoga keladi.",
     "session": 6,
     "difficulty": "medium",
     "image": "assets/questions/s6_bio_rivojlanish.svg"
@@ -25583,7 +25583,7 @@ window.QUESTIONS_DB = [
       "D": "Meʼda osti bezi"
     },
     "answer": "B",
-    "explanation": "Qon aylanish tizimining markaziy a'zosi — yurak.",
+    "explanation": "Qon aylaniş tizimining markaziy aʼzosi — yurak.",
     "session": 6,
     "difficulty": "medium",
     "image": "assets/questions/s6_bio_tizim.svg"
@@ -25823,7 +25823,7 @@ window.QUESTIONS_DB = [
       "D": "500 m"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Kinematika (harakat, tezlik, tezlanish). To'g'ri javob: 50 m",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Kinematika (harakat, tezlik, tezlaniş). Töğri javob: 50 m",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25840,7 +25840,7 @@ window.QUESTIONS_DB = [
       "D": "31,25 m"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Kinematika (harakat, tezlik, tezlanish). To'g'ri javob: 20 m",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Kinematika (harakat, tezlik, tezlaniş). Töğri javob: 20 m",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25857,7 +25857,7 @@ window.QUESTIONS_DB = [
       "D": "23"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Kinematika (harakat, tezlik, tezlanish). To'g'ri javob: 15",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Kinematika (harakat, tezlik, tezlaniş). Töğri javob: 15",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25874,7 +25874,7 @@ window.QUESTIONS_DB = [
       "D": "4 marta ortadi"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Kinematika (harakat, tezlik, tezlanish). To'g'ri javob: o‘zgarmaydi",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Kinematika (harakat, tezlik, tezlaniş). Töğri javob: özgarmaydi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25891,7 +25891,7 @@ window.QUESTIONS_DB = [
       "D": "320"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuchlar). To'g'ri javob: 690",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuçlar). Töğri javob: 690",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25908,7 +25908,7 @@ window.QUESTIONS_DB = [
       "D": "Faradey va Tesla"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuchlar). To'g'ri javob: Galiley va Nyuton",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuçlar). Töğri javob: Galiley va Nyuton",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25925,7 +25925,7 @@ window.QUESTIONS_DB = [
       "D": "1"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuchlar). To'g'ri javob: 1,5",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuçlar). Töğri javob: 1,5",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25942,7 +25942,7 @@ window.QUESTIONS_DB = [
       "D": "5"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuchlar). To'g'ri javob: 30",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuçlar). Töğri javob: 30",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25959,7 +25959,7 @@ window.QUESTIONS_DB = [
       "D": "40,8"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuchlar). To'g'ri javob: 38,4",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuçlar). Töğri javob: 38,4",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25976,7 +25976,7 @@ window.QUESTIONS_DB = [
       "D": "50"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuchlar). To'g'ri javob: 90",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuçlar). Töğri javob: 90",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25993,7 +25993,7 @@ window.QUESTIONS_DB = [
       "D": "4"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuchlar). To'g'ri javob: 4",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuçlar). Töğri javob: 4",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26010,7 +26010,7 @@ window.QUESTIONS_DB = [
       "D": "m / F"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuchlar). To'g'ri javob: F/m",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Dinamika (Nyuton qonunlari, kuçlar). Töğri javob: F/m",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26285,7 +26285,7 @@ window.QUESTIONS_DB = [
       "D": "2 ta elektron qabul qiladi"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Atom tuzilishi va davriy qonun. To'g'ri javob: 3 ta elektron ajratib chiqaradi",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Atom tuzilişi va davriy qonun. Töğri javob: 3 ta elektron ajratib çiqaradi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26302,7 +26302,7 @@ window.QUESTIONS_DB = [
       "D": "Cr"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Atom tuzilishi va davriy qonun. To'g'ri javob: Zn",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Atom tuzilişi va davriy qonun. Töğri javob: Zn",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26319,7 +26319,7 @@ window.QUESTIONS_DB = [
       "D": "1–b; 2–a"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Kimyoviy bog'lanish va molekula tuzilishi. To'g'ri javob: 1–a; 2–b",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Kimyoviy boğlaniş va molekula tuzilişi. Töğri javob: 1–a; 2–b",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26336,7 +26336,7 @@ window.QUESTIONS_DB = [
       "D": "a-ortadi; b-ortadi; c-ortadi"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Kimyoviy bog'lanish va molekula tuzilishi. To'g'ri javob: a-ortadi; b-kamayadi; c-kamayadi",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Kimyoviy boğlaniş va molekula tuzilişi. Töğri javob: a-ortadi; b-kamayadi; c-kamayadi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26353,7 +26353,7 @@ window.QUESTIONS_DB = [
       "D": "metanoldagi –OH guruhi molekulalar orasida vodorod boğ hosil qiladi"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Kimyoviy bog'lanish va molekula tuzilishi. To'g'ri javob: metanoldagi –OH guruhi molekulalar orasida vodorod bog' hosil qiladi",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Kimyoviy boğlaniş va molekula tuzilişi. Töğri javob: metanoldagi –OH guruhi molekulalar orasida vodorod boğ hosil qiladi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26370,7 +26370,7 @@ window.QUESTIONS_DB = [
       "D": "kamayadi, kamayadi"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Kimyoviy bog'lanish va molekula tuzilishi. To'g'ri javob: ortadi, kamayadi",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Kimyoviy boğlaniş va molekula tuzilişi. Töğri javob: ortadi, kamayadi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26625,7 +26625,7 @@ window.QUESTIONS_DB = [
       "D": "Jahon kadastr maʼlumotlar bazasini"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Geografik qobiq va Yer haqida umumiy ma'lumot. To'g'ri javob: Yerning raqamli egizagini (yuqori aniqlikdagi iqlim va ekotizim modelini)",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Geografik qobiq va Yer haqida umumiy maʼlumot. Töğri javob: Yerning raqamli egizagini (yuqori aniqlikdagi iqlim va ekotizim modelini)",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26642,7 +26642,7 @@ window.QUESTIONS_DB = [
       "D": "Yer pösti"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Geografik qobiq va Yer haqida umumiy ma'lumot. To'g'ri javob: Yadro",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Geografik qobiq va Yer haqida umumiy maʼlumot. Töğri javob: Yadro",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26659,7 +26659,7 @@ window.QUESTIONS_DB = [
       "D": "6 × 10¹⁸ kg"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Geografik qobiq va Yer haqida umumiy ma'lumot. To'g'ri javob: 6 × 10²⁴ kg",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Geografik qobiq va Yer haqida umumiy maʼlumot. Töğri javob: 6 × 10²⁴ kg",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26676,7 +26676,7 @@ window.QUESTIONS_DB = [
       "D": "Juda katta bosim eriş haroratini oşiradi"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Geografik qobiq va Yer haqida umumiy ma'lumot. To'g'ri javob: Juda katta bosim erish haroratini oshiradi",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Geografik qobiq va Yer haqida umumiy maʼlumot. Töğri javob: Juda katta bosim eriş haroratini oşiradi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26693,7 +26693,7 @@ window.QUESTIONS_DB = [
       "D": "Örta Atlantika tizmasidagi spreding"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: O'rta Atlantika tizmasidagi spreding",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Litosfera va relyef (toğ jinslari, geomorfologiya). Töğri javob: Örta Atlantika tizmasidagi spreding",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26710,7 +26710,7 @@ window.QUESTIONS_DB = [
       "D": "Meteorit tuşişidan"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: Plitalar uzoqlashganda magma chiqib yangi po'st hosil bo'lishidan",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Litosfera va relyef (toğ jinslari, geomorfologiya). Töğri javob: Plitalar uzoqlaşganda magma çiqib yangi pöst hosil bölişidan",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26727,7 +26727,7 @@ window.QUESTIONS_DB = [
       "D": "Konlarning seysmik tölqinni töxtatişi"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: Jinslarning zichlik va magnit xususiyati farqi",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Litosfera va relyef (toğ jinslari, geomorfologiya). Töğri javob: Jinslarning ziçlik va magnit xususiyati farqi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26744,7 +26744,7 @@ window.QUESTIONS_DB = [
       "D": "Gradatsiyalangan daryo"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: Gradatsiyalangan daryo",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Litosfera va relyef (toğ jinslari, geomorfologiya). Töğri javob: Gradatsiyalangan daryo",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26761,7 +26761,7 @@ window.QUESTIONS_DB = [
       "D": "Şarqiy qism vulqonli, ğarbiy qism çökindi"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: Sharqiy qism qadimiy qalqon, g'arbiy qism yosh tog'li",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Litosfera va relyef (toğ jinslari, geomorfologiya). Töğri javob: Şarqiy qism qadimiy qalqon, ğarbiy qism yoş toğli",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26778,7 +26778,7 @@ window.QUESTIONS_DB = [
       "D": "Özgarmaydi"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: Sekin ko'tariladi",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Litosfera va relyef (toğ jinslari, geomorfologiya). Töğri javob: Sekin kötariladi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26795,7 +26795,7 @@ window.QUESTIONS_DB = [
       "D": "Solifluksiya"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: Termokarst",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Litosfera va relyef (toğ jinslari, geomorfologiya). Töğri javob: Termokarst",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26812,7 +26812,7 @@ window.QUESTIONS_DB = [
       "D": "Qadimiy, barqaror, tekis va past"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: Qadimiy, barqaror, tekis va past",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Litosfera va relyef (toğ jinslari, geomorfologiya). Töğri javob: Qadimiy, barqaror, tekis va past",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26829,7 +26829,7 @@ window.QUESTIONS_DB = [
       "D": "Skarn"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: Skarn",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Litosfera va relyef (toğ jinslari, geomorfologiya). Töğri javob: Skarn",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26846,7 +26846,7 @@ window.QUESTIONS_DB = [
       "D": "Eski va yangi"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: Magmatik, cho'kindi va metamorfik",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Litosfera va relyef (toğ jinslari, geomorfologiya). Töğri javob: Magmatik, çökindi va metamorfik",
     "session": 6,
     "difficulty": "medium"
   },
@@ -26863,7 +26863,7 @@ window.QUESTIONS_DB = [
       "D": "Blyu-Mauntinz"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Litosfera va relyef (tog' jinslari, geomorfologiya). To'g'ri javob: Kosyushko tog'i",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Litosfera va relyef (toğ jinslari, geomorfologiya). Töğri javob: Kosyuşko toği",
     "session": 6,
     "difficulty": "medium"
   },
@@ -29682,7 +29682,7 @@ window.QUESTIONS_DB = [
       "D": "CO₂"
     },
     "answer": "C",
-    "explanation": "NaOH suvda yaxshi eriydigan asos, ya'ni ishqor.",
+    "explanation": "NaOH suvda yaxşi eriydigan asos, yaʼni işqor.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -29699,7 +29699,7 @@ window.QUESTIONS_DB = [
       "D": "1s²2s²2p⁶3s¹"
     },
     "answer": "D",
-    "explanation": "Natriyning 11 ta elektroni: 2 + 2 + 6 + 1 = 11, tashqi qavatda 3s¹.",
+    "explanation": "Natriyning 11 ta elektroni: 2 + 2 + 6 + 1 = 11, taşqi qavatda 3s¹.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -29824,7 +29824,7 @@ window.QUESTIONS_DB = [
       "D": "grunt suvi"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: artezian suv",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: artezian suv",
     "session": 6,
     "difficulty": "hard"
   },
@@ -29860,7 +29860,7 @@ window.QUESTIONS_DB = [
       "D": "keçasi hamsin şamoli, kunduzi samum şamoli kuçli esişi"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: kunduzi harorat juda yuqori bo‘lishi, kechasi keskin pasayib ketishi",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: kunduzi harorat juda yuqori bölişi, keçasi keskin pasayib ketişi",
     "session": 6,
     "difficulty": "hard"
   },
@@ -29896,7 +29896,7 @@ window.QUESTIONS_DB = [
       "D": "kaynozoy"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: kaynozoy",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: kaynozoy",
     "session": 6,
     "difficulty": "hard"
   },
@@ -29932,7 +29932,7 @@ window.QUESTIONS_DB = [
       "D": "Quyi Amudaryo"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Quyi Amudaryo",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: Quyi Amudaryo",
     "session": 6,
     "difficulty": "hard"
   },
@@ -29968,7 +29968,7 @@ window.QUESTIONS_DB = [
       "D": "Şimoli-şarqda"
     },
     "answer": "D",
-    "explanation": "B shahar A dan yuqorida (shimol) va o'ngda (sharq) — shimoli-sharqda.",
+    "explanation": "B şahar A dan yuqorida (şimol) va öngda (şarq) — şimoli-şarqda.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -30004,7 +30004,7 @@ window.QUESTIONS_DB = [
       "D": "Janubiy okean"
     },
     "answer": "C",
-    "explanation": "Tartib: Tinch, Atlantika, Hind, Shimoliy Muz.",
+    "explanation": "Tartib: Tinç, Atlantika, Hind, Şimoliy Muz.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31156,7 +31156,7 @@ window.QUESTIONS_DB = [
       "D": "14"
     },
     "answer": "B",
-    "explanation": "Asosiy bilim: to'g'ri javob — 28",
+    "explanation": "Asosiy bilim: töğri javob — 28",
     "session": 6,
     "difficulty": "easy"
   },
@@ -31174,7 +31174,7 @@ window.QUESTIONS_DB = [
       "D": "3"
     },
     "answer": "A",
-    "explanation": "Asosiy bilim: to'g'ri javob — 0",
+    "explanation": "Asosiy bilim: töğri javob — 0",
     "session": 6,
     "difficulty": "easy"
   },
@@ -31192,7 +31192,7 @@ window.QUESTIONS_DB = [
       "D": "10%"
     },
     "answer": "D",
-    "explanation": "Eritma massasi 20 + 180 = 200 g; ulush 20 / 200 = 0,1 = 10%.",
+    "explanation": "Eritma massasi 20 + 180 = 200 g; uluş 20 / 200 = 0,1 = 10%.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -31210,7 +31210,7 @@ window.QUESTIONS_DB = [
       "D": "4"
     },
     "answer": "A",
-    "explanation": "Chap tomonda 4 ta H va 2 ta O bor; o'ng tomonda ham shuncha bo'lishi uchun 2H₂O kerak.",
+    "explanation": "Çap tomonda 4 ta H va 2 ta O bor; öng tomonda ham şunça bölişi uçun 2H₂O kerak.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -31228,7 +31228,7 @@ window.QUESTIONS_DB = [
       "D": "Kr"
     },
     "answer": "B",
-    "explanation": "Kaliyning belgisi — K (lotincha Kalium).",
+    "explanation": "Kaliyning belgisi — K (lotinça Kalium).",
     "session": 6,
     "difficulty": "easy"
   },
@@ -32074,7 +32074,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 25/8",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) 25/8",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32110,7 +32110,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 1",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) 1",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32146,7 +32146,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 34,6",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) 34,6",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32182,7 +32182,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 25/9 marta kamayadi",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) 25/9 marta kamayadi",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32218,7 +32218,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) −√3π² / 32",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) −√3π² / 32",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32254,7 +32254,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) o‘zgarmagan",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) özgarmagan",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32290,7 +32290,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 193",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) 193",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32326,7 +32326,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 5·10¹³",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) 5·10¹³",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32362,7 +32362,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) ortadi",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) ortadi",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32398,7 +32398,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 35",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) 35",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32434,7 +32434,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 4",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) 4",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32470,7 +32470,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 3/2",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) 3/2",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32506,7 +32506,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 20",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) 20",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32542,7 +32542,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 1,2",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) 1,2",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32578,7 +32578,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) mₑc",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) mₑc",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32614,7 +32614,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 3",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) 3",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32650,7 +32650,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 1, 3, 4",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) 1, 3, 4",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32686,7 +32686,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) a-6; b-5; c-2; d-3",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) a-6; b-5; c-2; d-3",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32722,7 +32722,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 2, 4",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) 2, 4",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32758,7 +32758,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) temperaturani oshirish, bosimni kamaytirish, metanning konsentratsiyasini oshirish",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) temperaturani oşiriş, bosimni kamaytiriş, metanning konsentratsiyasini oşiriş",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32794,7 +32794,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) natriy digidroortofosfat (NaH₂PO₄)",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) natriy digidroortofosfat (NaH₂PO₄)",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32830,7 +32830,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) KOH, yashil, MnO₄²⁻",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) KOH, yaşil, MnO₄²⁻",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32866,7 +32866,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 3",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) 3",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32902,7 +32902,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) Fe",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) Fe",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32938,7 +32938,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 1, 3, 4, 5",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) 1, 3, 4, 5",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32974,7 +32974,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) propan",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) propan",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33010,7 +33010,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) metanni suv bug‘i bilan konversiyasi: CH₄ + H₂O = CO + 3H₂",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) metanni suv buği bilan konversiyasi: CH₄ + H₂O = CO + 3H₂",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33046,7 +33046,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 11,04",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) 11,04",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33082,7 +33082,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 1, 2, 5",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) 1, 2, 5",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33118,7 +33118,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 1",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) 1",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33154,7 +33154,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 1 va 3 − CuSO₄ + NaOH; 2 va 4 − lakmus",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) 1 va 3 − CuSO₄ + NaOH; 2 va 4 − lakmus",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33208,7 +33208,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) a − 4, b − 1, c − 5",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) a − 4, b − 1, c − 5",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33244,7 +33244,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 1 − laktoza; 2 − maltoza; 3 − saxaroza",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) 1 − laktoza; 2 − maltoza; 3 − saxaroza",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33280,7 +33280,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 392",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) 392",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33316,7 +33316,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 2, 4, 10 − ektoderma; 1, 11 − mezoderma; 8, 9, 12 − entoderma",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) 2, 4, 10 − ektoderma; 1, 11 − mezoderma; 8, 9, 12 − entoderma",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33352,7 +33352,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 1 − XᴬY; 2 − XᴬXᵃ; 3 − XᵃY; 4 − XᴬXᵃ; 5 − XᴬY; 6 − XᵃXᵃ",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) 1 − XᴬY; 2 − XᴬXᵃ; 3 − XᵃY; 4 − XᴬXᵃ; 5 − XᴬY; 6 − XᵃXᵃ",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33388,7 +33388,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 3, 2, 6, 1, 4",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) 3, 2, 6, 1, 4",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33424,7 +33424,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 4, 5, 6",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) 4, 5, 6",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33460,7 +33460,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 1 − dumlilar; 2 − dumsizlar",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) 1 − dumlilar; 2 − dumsizlar",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33496,7 +33496,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) a − qo‘shoyoq; b − echkemar; c − qirg‘ovul",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) a − qöşoyoq; b − eçkemar; c − qirğovul",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33532,7 +33532,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) o‘pka venalaridagi qonda kislorodning konsentratsiyasi karbonat angidridning konsentratsiyasiga nisbatan yuqori",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) öpka venalaridagi qonda kislorodning konsentratsiyasi karbonat angidridning konsentratsiyasiga nisbatan yuqori",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33568,7 +33568,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 5 tasi",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) 5 tasi",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33604,7 +33604,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) a − gen allellarining tasodifiy o‘zgarishi; b − populyatsiyalarning chatishmasligi; c − individlar sonining ortib yoki kamayib ketishi",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) a − gen allellarining tasodifiy özgarişi; b − populyatsiyalarning çatişmasligi; c − individlar sonining ortib yoki kamayib ketişi",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33640,7 +33640,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) a − kallima kapalagining bargga o‘xshashligi; b − bir hujayralidan ko‘p hujayrali organizmlarning paydo bo‘lishi",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) a − kallima kapalagining bargga öxşaşligi; b − bir hujayralidan köp hujayrali organizmlarning paydo bölişi",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33676,7 +33676,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) lansetnik, dafniya, karakatitsa",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) lansetnik, dafniya, karakatitsa",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33712,7 +33712,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) a − dengiz qoploni; b − mo‘ylovdor qo‘ng‘iz; c − ilon",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) a − dengiz qoploni; b − möylovdor qönğiz; c − ilon",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33748,7 +33748,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) havo massalarining hukmronligi",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) havo massalarining hukmronligi",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33784,7 +33784,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) Afrika",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) Afrika",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33820,7 +33820,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 1",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: D) 1",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33856,7 +33856,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) Oldinlari viloyat iqtisodiyotida ASM muhim ahamiyatga ega bo‘lgan... Rangli metallar rudalarini qayta ishlash korxonasi, yirik sement zavodi ishga tushirildi.",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) Oldinlari viloyat iqtisodiyotida ASM muhim ahamiyatga ega bölgan... Rangli metallar rudalarini qayta işlaş korxonasi, yirik sement zavodi işga tuşirildi.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33892,7 +33892,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) qishloq xo‘jaligi (yeryong‘oq, makkajo‘xori, sorgo, paxta, tabiiy kauchuk, sholi yetishtirish...) – aholi bandligining asosiy sohasi hisoblanadi",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: A) qişloq xöjaligi (yeryonğoq, makkajöxori, sorgo, paxta, tabiiy kauçuk, şoli yetiştiriş...) – aholi bandligining asosiy sohasi hisoblanadi",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33928,7 +33928,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) soxta urbanizatsiya",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) soxta urbanizatsiya",
     "session": 6,
     "difficulty": "hard"
   },
@@ -33964,7 +33964,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) Patagoniya o‘lkasi",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: C) Patagoniya ölkasi",
     "session": 6,
     "difficulty": "hard"
   },
@@ -34000,7 +34000,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) Hisor",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: B) Hisor",
     "session": 6,
     "difficulty": "hard"
   },
@@ -35967,7 +35967,7 @@ window.QUESTIONS_DB = [
       "D": "Daromadning isteʼmol qilinmasdan saqlab qöyilgan qismi"
     },
     "answer": "D",
-    "explanation": "Asosiy bilim: to'g'ri javob — Daromadning iste'mol qilinmasdan saqlab qo'yilgan qismi",
+    "explanation": "Asosiy bilim: töğri javob — Daromadning isteʼmol qilinmasdan saqlab qöyilgan qismi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -35985,7 +35985,7 @@ window.QUESTIONS_DB = [
       "D": "Jarima"
     },
     "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — Omonat foizi",
+    "explanation": "Asosiy bilim: töğri javob — Omonat foizi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36003,7 +36003,7 @@ window.QUESTIONS_DB = [
       "D": "Bir mamlakat pulining boşqa mamlakat pul birligidagi narxi"
     },
     "answer": "D",
-    "explanation": "Asosiy bilim: to'g'ri javob — Bir mamlakat pulining boshqa mamlakat pul birligidagi narxi",
+    "explanation": "Asosiy bilim: töğri javob — Bir mamlakat pulining boşqa mamlakat pul birligidagi narxi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36021,7 +36021,7 @@ window.QUESTIONS_DB = [
       "D": "Dollar"
     },
     "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — So'm",
+    "explanation": "Asosiy bilim: töğri javob — Söm",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36039,7 +36039,7 @@ window.QUESTIONS_DB = [
       "D": "Mahsulotning bozorda xaridorlarga taklif etiladigan sotiş narxi"
     },
     "answer": "A",
-    "explanation": "Asosiy bilim: to'g'ri javob — Tanlov qilinganda voz kechilgan eng yaxshi muqobilning qiymati",
+    "explanation": "Asosiy bilim: töğri javob — Tanlov qilinganda voz keçilgan eng yaxşi muqobilning qiymati",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36075,7 +36075,7 @@ window.QUESTIONS_DB = [
       "D": "Har bir sotuvçining şaxsiy xohişi va didiga qarab özgaradi"
     },
     "answer": "B",
-    "explanation": "Asosiy bilim: to'g'ri javob — Talab va taklifning o'zaro ta'siri orqali",
+    "explanation": "Asosiy bilim: töğri javob — Talab va taklifning özaro taʼsiri orqali",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36093,7 +36093,7 @@ window.QUESTIONS_DB = [
       "D": "Qöşilgan qiymat soliği (QQS)"
     },
     "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — Jismoniy shaxslarning daromad solig'i",
+    "explanation": "Asosiy bilim: töğri javob — Jismoniy şaxslarning daromad soliği",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36111,7 +36111,7 @@ window.QUESTIONS_DB = [
       "D": "Yer soliği"
     },
     "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — Qo'shilgan qiymat solig'i (QQS)",
+    "explanation": "Asosiy bilim: töğri javob — Qöşilgan qiymat soliği (QQS)",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36129,7 +36129,7 @@ window.QUESTIONS_DB = [
       "D": "Banknota"
     },
     "answer": "B",
-    "explanation": "Asosiy bilim: to'g'ri javob — Sotish uchun ishlab chiqarilgan foydali mehnat mahsuli",
+    "explanation": "Asosiy bilim: töğri javob — Sotiş uçun işlab çiqarilgan foydali mehnat mahsuli",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36147,7 +36147,7 @@ window.QUESTIONS_DB = [
       "D": "Qaytarib beriş şartisiz olingan qarz va homiylik mablağlari"
     },
     "answer": "A",
-    "explanation": "Asosiy bilim: to'g'ri javob — Ish haqi, tadbirkorlik daromadi va mulkdan olinadigan daromad",
+    "explanation": "Asosiy bilim: töğri javob — Iş haqi, tadbirkorlik daromadi va mulkdan olinadigan daromad",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36165,7 +36165,7 @@ window.QUESTIONS_DB = [
       "D": "Daromad va xarajatlarni oldindan hisoblab, jamğarma qöyiş"
     },
     "answer": "D",
-    "explanation": "Asosiy bilim: to'g'ri javob — Daromad va xarajatlarni oldindan hisoblab, jamg'arma ham ko'zda tutish",
+    "explanation": "Asosiy bilim: töğri javob — Daromad va xarajatlarni oldindan hisoblab, jamğarma ham közda tutiş",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36183,7 +36183,7 @@ window.QUESTIONS_DB = [
       "D": "Sanoat korxonalari uçun zarur bölgan malakali iş kuçi"
     },
     "answer": "A",
-    "explanation": "Asosiy bilim: to'g'ri javob — Aksiya va obligatsiyalar",
+    "explanation": "Asosiy bilim: töğri javob — Aksiya va obligatsiyalar",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36201,7 +36201,7 @@ window.QUESTIONS_DB = [
       "D": "Korxona uluşiga egalik huquqini beruvçi qimmatli qoğoz"
     },
     "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — Chiqaruvchining qarz majburiyatini tasdiqlovchi qimmatli qog'oz",
+    "explanation": "Asosiy bilim: töğri javob — Çiqaruvçining qarz majburiyatini tasdiqlovçi qimmatli qoğoz",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36237,7 +36237,7 @@ window.QUESTIONS_DB = [
       "D": "Narxlarning pasayişi"
     },
     "answer": "B",
-    "explanation": "Asosiy bilim: to'g'ri javob — Inflyatsiya",
+    "explanation": "Asosiy bilim: töğri javob — Inflyatsiya",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36255,7 +36255,7 @@ window.QUESTIONS_DB = [
       "D": "Davlat byudjeti daromadlarini şakllantiriş uçun soliq yiğiş"
     },
     "answer": "B",
-    "explanation": "Asosiy bilim: to'g'ri javob — Kutilmagan zararlardan moliyaviy himoya qilish",
+    "explanation": "Asosiy bilim: töğri javob — Kutilmagan zararlardan moliyaviy himoya qiliş",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36273,7 +36273,7 @@ window.QUESTIONS_DB = [
       "D": "Markaziy bankka"
     },
     "answer": "D",
-    "explanation": "Asosiy bilim: to'g'ri javob — Markaziy bankka",
+    "explanation": "Asosiy bilim: töğri javob — Markaziy bankka",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36291,7 +36291,7 @@ window.QUESTIONS_DB = [
       "D": "Çet el valyutasi"
     },
     "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — Ish kuchi (mehnat xizmatlari)",
+    "explanation": "Asosiy bilim: töğri javob — Iş kuçi (mehnat xizmatlari)",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36309,7 +36309,7 @@ window.QUESTIONS_DB = [
       "D": "Dehqonçilik"
     },
     "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — Ta'lim va sog'liqni saqlash",
+    "explanation": "Asosiy bilim: töğri javob — Taʼlim va soğliqni saqlaş",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36327,7 +36327,7 @@ window.QUESTIONS_DB = [
       "D": "Natijani kamaytirişni"
     },
     "answer": "A",
-    "explanation": "Asosiy bilim: to'g'ri javob — Kam xarajat bilan ko'p natija olishni",
+    "explanation": "Asosiy bilim: töğri javob — Kam xarajat bilan köp natija olişni",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36345,7 +36345,7 @@ window.QUESTIONS_DB = [
       "D": "1000"
     },
     "answer": "B",
-    "explanation": "(12 600 − 12 000) / 2 = 300 so'm.",
+    "explanation": "(12 600 − 12 000) / 2 = 300 söm.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36363,7 +36363,7 @@ window.QUESTIONS_DB = [
       "D": "75"
     },
     "answer": "A",
-    "explanation": "200 mlrd ning 25% i: 200 · 0,25 = 50 mlrd so'm.",
+    "explanation": "200 mlrd ning 25% i: 200 · 0,25 = 50 mlrd söm.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36381,7 +36381,7 @@ window.QUESTIONS_DB = [
       "D": "50"
     },
     "answer": "B",
-    "explanation": "Narx har 10 so'mga oshganda talab 10 donaga kamayadi: 30 − 10 = 20.",
+    "explanation": "Narx har 10 sömga oşganda talab 10 donaga kamayadi: 30 − 10 = 20.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36849,7 +36849,7 @@ window.QUESTIONS_DB = [
       "D": "Narxni"
     },
     "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — Kuchli va zaif tomonlar, imkoniyatlar hamda tahdidlarni",
+    "explanation": "Asosiy bilim: töğri javob — Kuçli va zaif tomonlar, imkoniyatlar hamda tahdidlarni",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36867,7 +36867,7 @@ window.QUESTIONS_DB = [
       "D": "Naqd pul"
     },
     "answer": "A",
-    "explanation": "Asosiy bilim: to'g'ri javob — Ixtiro va savdo belgisi",
+    "explanation": "Asosiy bilim: töğri javob — Ixtiro va savdo belgisi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36885,7 +36885,7 @@ window.QUESTIONS_DB = [
       "D": "Katta korxonalar uçun majburiyat"
     },
     "answer": "B",
-    "explanation": "Asosiy bilim: to'g'ri javob — Qonuniy majburiyat",
+    "explanation": "Asosiy bilim: töğri javob — Qonuniy majburiyat",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36903,7 +36903,7 @@ window.QUESTIONS_DB = [
       "D": "120 000 söm"
     },
     "answer": "D",
-    "explanation": "Asosiy bilim: to'g'ri javob — 120 000 so'm",
+    "explanation": "Asosiy bilim: töğri javob — 120 000 söm",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36921,7 +36921,7 @@ window.QUESTIONS_DB = [
       "D": "50 000 söm"
     },
     "answer": "B",
-    "explanation": "Asosiy bilim: to'g'ri javob — 300 000 so'm",
+    "explanation": "Asosiy bilim: töğri javob — 300 000 söm",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36939,7 +36939,7 @@ window.QUESTIONS_DB = [
       "D": "18 000 söm"
     },
     "answer": "B",
-    "explanation": "Asosiy bilim: to'g'ri javob — 2000 so'm",
+    "explanation": "Asosiy bilim: töğri javob — 2000 söm",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36957,7 +36957,7 @@ window.QUESTIONS_DB = [
       "D": "50 %"
     },
     "answer": "B",
-    "explanation": "Asosiy bilim: to'g'ri javob — 20 %",
+    "explanation": "Asosiy bilim: töğri javob — 20 %",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36975,7 +36975,7 @@ window.QUESTIONS_DB = [
       "D": "6 mln söm"
     },
     "answer": "B",
-    "explanation": "Asosiy bilim: to'g'ri javob — 5 mln so'm",
+    "explanation": "Asosiy bilim: töğri javob — 5 mln söm",
     "session": 6,
     "difficulty": "medium"
   },
@@ -36993,7 +36993,7 @@ window.QUESTIONS_DB = [
       "D": "Tuşum xarajatlarga teng böladigan holat"
     },
     "answer": "D",
-    "explanation": "Asosiy bilim: to'g'ri javob — Tushum xarajatlarga teng bo'ladigan holat",
+    "explanation": "Asosiy bilim: töğri javob — Tuşum xarajatlarga teng böladigan holat",
     "session": 6,
     "difficulty": "medium"
   },
@@ -37011,7 +37011,7 @@ window.QUESTIONS_DB = [
       "D": "Belgilangan iş haqi evaziga mehnat qiluvçi korxona xodimi"
     },
     "answer": "B",
-    "explanation": "Asosiy bilim: to'g'ri javob — Foyda olish maqsadida biznesga mablag' kiritgan shaxs",
+    "explanation": "Asosiy bilim: töğri javob — Foyda oliş maqsadida biznesga mablağ kiritgan şaxs",
     "session": 6,
     "difficulty": "medium"
   },
@@ -37029,7 +37029,7 @@ window.QUESTIONS_DB = [
       "D": "Soliq tekşiruvini kutiş"
     },
     "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — So'rovnoma (anketa)",
+    "explanation": "Asosiy bilim: töğri javob — Sörovnoma (anketa)",
     "session": 6,
     "difficulty": "medium"
   },
@@ -37047,7 +37047,7 @@ window.QUESTIONS_DB = [
       "D": "Reklama şakli"
     },
     "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — Biznesda halollik va odob-axloq qoidalariga rioya etish",
+    "explanation": "Asosiy bilim: töğri javob — Biznesda halollik va odob-axloq qoidalariga rioya etiş",
     "session": 6,
     "difficulty": "medium"
   },
@@ -37065,7 +37065,7 @@ window.QUESTIONS_DB = [
       "D": "Faqat dastlabki sarmoya kiritiş va tezkor ösiş bosqiçlari"
     },
     "answer": "B",
-    "explanation": "Asosiy bilim: to'g'ri javob — Bozorga kirish, o'sish, yetuklik va pasayish",
+    "explanation": "Asosiy bilim: töğri javob — Bozorga kiriş, ösiş, yetuklik va pasayiş",
     "session": 6,
     "difficulty": "medium"
   },
@@ -37083,7 +37083,7 @@ window.QUESTIONS_DB = [
       "D": "Internet orqali tovar va xizmatlar savdosi"
     },
     "answer": "D",
-    "explanation": "Asosiy bilim: to'g'ri javob — Internet orqali tovar va xizmatlar savdosi",
+    "explanation": "Asosiy bilim: töğri javob — Internet orqali tovar va xizmatlar savdosi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -37101,7 +37101,7 @@ window.QUESTIONS_DB = [
       "D": "Şartnomalar va moliyaviy hisobotlar"
     },
     "answer": "D",
-    "explanation": "Asosiy bilim: to'g'ri javob — Shartnomalar, hisobotlar va hisob hujjatlarini",
+    "explanation": "Asosiy bilim: töğri javob — Şartnomalar, hisobotlar va hisob hujjatlarini",
     "session": 6,
     "difficulty": "medium"
   },
@@ -37119,7 +37119,7 @@ window.QUESTIONS_DB = [
       "D": "Foyda körsagina"
     },
     "answer": "C",
-    "explanation": "Asosiy bilim: to'g'ri javob — Belgilangan muddatlarda",
+    "explanation": "Asosiy bilim: töğri javob — Belgilangan muddatlarda",
     "session": 6,
     "difficulty": "medium"
   },
@@ -37137,7 +37137,7 @@ window.QUESTIONS_DB = [
       "D": "Iş unumdorligi pasayganda xodimni ogohlantirişsiz böşatiş"
     },
     "answer": "A",
-    "explanation": "Asosiy bilim: to'g'ri javob — Mehnatiga munosib haq to'lash va mukofotlash",
+    "explanation": "Asosiy bilim: töğri javob — Mehnatiga munosib haq tölaş va mukofotlaş",
     "session": 6,
     "difficulty": "medium"
   },
@@ -37155,7 +37155,7 @@ window.QUESTIONS_DB = [
       "D": "Pulni naqd saqlaş"
     },
     "answer": "A",
-    "explanation": "Asosiy bilim: to'g'ri javob — Shaxsiy va biznes mablag'larini oqilona boshqarish bilimi va ko'nikmasi",
+    "explanation": "Asosiy bilim: töğri javob — Şaxsiy va biznes mablağlarini oqilona boşqariş bilimi va könikmasi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -37173,7 +37173,7 @@ window.QUESTIONS_DB = [
       "D": "Reklamani töxtatişi"
     },
     "answer": "A",
-    "explanation": "Asosiy bilim: to'g'ri javob — Muammoni o'rganib, uni bartaraf etishi",
+    "explanation": "Asosiy bilim: töğri javob — Muammoni örganib, uni bartaraf etişi",
     "session": 6,
     "difficulty": "medium"
   },
@@ -37191,7 +37191,7 @@ window.QUESTIONS_DB = [
       "D": "Narxni oşirişga"
     },
     "answer": "A",
-    "explanation": "Asosiy bilim: to'g'ri javob — Bozor ehtiyojini qondirishga",
+    "explanation": "Asosiy bilim: töğri javob — Bozor ehtiyojini qondirişga",
     "session": 6,
     "difficulty": "medium"
   },
@@ -37209,7 +37209,7 @@ window.QUESTIONS_DB = [
       "D": "Suğurta xizmatlariga"
     },
     "answer": "A",
-    "explanation": "Asosiy bilim: to'g'ri javob — Qo'l mehnati bilan buyum yasashga",
+    "explanation": "Asosiy bilim: töğri javob — Qöl mehnati bilan buyum yasaşga",
     "session": 6,
     "difficulty": "medium"
   },
@@ -37227,7 +37227,7 @@ window.QUESTIONS_DB = [
       "D": "Qişloq xöjaligi mahsulotlarini yetiştiriş bilan"
     },
     "answer": "D",
-    "explanation": "Asosiy bilim: to'g'ri javob — Qishloq xo'jaligi mahsulotlarini yetishtirish bilan",
+    "explanation": "Asosiy bilim: töğri javob — Qişloq xöjaligi mahsulotlarini yetiştiriş bilan",
     "session": 6,
     "difficulty": "medium"
   },
@@ -37245,7 +37245,7 @@ window.QUESTIONS_DB = [
       "D": "30 000"
     },
     "answer": "B",
-    "explanation": "1 000 000 · 0,3 = 300 000 so'm.",
+    "explanation": "1 000 000 · 0,3 = 300 000 söm.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -37317,7 +37317,7 @@ window.QUESTIONS_DB = [
       "D": "20 000"
     },
     "answer": "D",
-    "explanation": "1 kg dan foyda 7000 − 5000 = 2000; 10 kg dan 20 000 so'm.",
+    "explanation": "1 kg dan foyda 7000 − 5000 = 2000; 10 kg dan 20 000 söm.",
     "session": 6,
     "difficulty": "medium"
   },
