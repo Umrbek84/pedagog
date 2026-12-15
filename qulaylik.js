@@ -42,6 +42,12 @@
     c: isMobile() ? 0 : (+LS.get('qz_c', '0') || 0)
   };
 
+  // Tanlangan alifbo belgisi: yangi_yozuv.js shunga qarab ishlaydi (aks holda ikki skript bir-birini cheksiz qayta yozib, sahifa qotadi)
+  function markAlpha() {
+    document.documentElement.setAttribute('data-alifbo', isMobile() ? 'new' : st.a);
+  }
+  markAlpha();
+
   // Yangi lotin -> Standart lotin
   var RX_NEW = /[şŞçÇöÖğĞ]/;
   var UP = /[A-ZÇŞÖĞ]/;
@@ -176,6 +182,7 @@
   }
 
   function applyAlpha() {
+    markAlpha();
     if (isMobile()) {
       revert();
       walkNew(document.documentElement);

@@ -8,6 +8,7 @@
   // Tutuq belgisi: sahifa şriftida (Plus Jakarta Sans) ʼ (U+02BC) yo'q, brauzer uni begona şriftdan oladi.
   // Shuning uchun ekranda ’ (U+2019) ko'rsatiladi; bazadagi ʼ o'zgarmaydi.
   var RE_TUTUQ = new RegExp('([A-Za-zÖöŞşÇçĞğ])' + AP + '(?=[A-Za-zÖöŞşÇçĞğ])', 'g');
+  var RE_TUTUQ_ESKI = new RegExp('([A-FH-NP-Za-fh-np-zÖöŞşÇçĞğ])' + AP + '(?=[A-Za-zÖöŞşÇçĞğ])', 'g'); // o', g' ga tegmaydi
   function tutuq(s) { return s && s.indexOf('ʼ') >= 0 ? s.replace(/ʼ/g, '’') : s; }
   function convWord(w) {
     if (!/[A-Za-z]/.test(w) || KEEP.test(w.replace(/[^A-Za-z]/g, ''))) return w;
@@ -26,6 +27,8 @@
   var SKIP = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, INPUT: 1, CODE: 1, PRE: 1, NOSCRIPT: 1 };
   var NOCONV = '[data-no-conv],#questionText,#optionsContainer,#caseStimulusBox,#caseOpenWrap,#currentQTopic,.review-q-text,.ans-badge,.option-text';
   var ATTRS = ['placeholder', 'title', 'alt', 'aria-label'];
+  // Eski yozuv (Sh, Ch) tanlangan bo'lsa, qulaylik.js o'tkazgan matnga tegilmaydi (cheksiz aylanish bo'lmasligi uchun)
+  function eskiYozuv() { return document.documentElement.getAttribute('data-alifbo') === 'std'; }
   function walk(root) {
     if (!root) return;
     if (root.nodeType === 3) { fixText(root); return; }
@@ -36,11 +39,11 @@
   function fixText(n) {
     var p = n.parentNode;
     if (!p || SKIP[p.nodeName]) return;
-    var v = (p.closest && p.closest(NOCONV)) ? tutuq(n.nodeValue) : conv(n.nodeValue);
+    var v = (p.closest && p.closest(NOCONV)) ? tutuq(n.nodeValue) : eskiYozuv() ? n.nodeValue.replace(RE_TUTUQ_ESKI, '$1’') : conv(n.nodeValue);
     if (v !== n.nodeValue) n.nodeValue = v;
   }
   function fixAttrs(el) {
-    if (el.closest && el.closest(NOCONV)) return;
+    if (eskiYozuv() || (el.closest && el.closest(NOCONV))) return;
     for (var i = 0; i < ATTRS.length; i++) {
       var a = el.getAttribute && el.getAttribute(ATTRS[i]);
       if (a) { var v = conv(a); if (v !== a) el.setAttribute(ATTRS[i], v); }
@@ -64,7 +67,7 @@
     }).observe(document.body, { childList: true, subtree: true, characterData: true });
   }
   ['alert', 'confirm'].forEach(function (k) {
-    var o = window[k]; window[k] = function (m) { return o.call(window, conv(String(m))); };
+    var o = window[k]; window[k] = function (m) { return o.call(window, eskiYozuv() ? String(m) : conv(String(m))); };
   });
   window.YangiYozuv = { conv: conv };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
