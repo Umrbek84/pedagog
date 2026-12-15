@@ -5,17 +5,21 @@
   var KEEP = /^(english|chrome|google|sheets?|whatsapp|telegram|excel|instagram|facebook|github|gmail|android|windows|chatgpt|gemini|claude|flash|dashboard|search|check|refresh|finish|push|publish|cache|fetch|match|batch|touch|each|which|should|chat|mash|shift|wish|fish|dish|cash|wash|push|html|pdf)$/i;
   var AP = "['ʻ‘’ʼ`′]";
   var RE_OG = new RegExp('([OoGg])' + AP, 'g');
+  // Tutuq belgisi: sahifa şriftida (Plus Jakarta Sans) ʼ (U+02BC) yo'q, brauzer uni begona şriftdan oladi.
+  // Shuning uchun ekranda ’ (U+2019) ko'rsatiladi; bazadagi ʼ o'zgarmaydi.
+  var RE_TUTUQ = new RegExp('([A-Za-zÖöŞşÇçĞğ])' + AP + '(?=[A-Za-zÖöŞşÇçĞğ])', 'g');
+  function tutuq(s) { return s && s.indexOf('ʼ') >= 0 ? s.replace(/ʼ/g, '’') : s; }
   function convWord(w) {
     if (!/[A-Za-z]/.test(w) || KEEP.test(w.replace(/[^A-Za-z]/g, ''))) return w;
     w = w.replace(RE_OG, function (m, c) { return c === 'O' ? 'Ö' : c === 'o' ? 'ö' : c === 'G' ? 'Ğ' : 'ğ'; });
     w = w.replace(/SH/g, 'Ş').replace(/Sh/g, 'Ş').replace(/sh/g, 'ş')
          .replace(/CH/g, 'Ç').replace(/Ch/g, 'Ç').replace(/ch/g, 'ç');
-    return w;
+    return w.replace(RE_TUTUQ, '$1’');
   }
   function conv(s) {
-    if (!s || !/[OoGgSsCc]/.test(s)) return s;
+    if (!s) return s;
     if (!/(['ʻ‘’ʼ`′]|sh|ch)/i.test(s)) return s;
-    return s.replace(/https?:\/\/\S+|[\w.+-]+@[\w.-]+|[A-Za-zʻ‘’ʼ'`′]+/g, function (t) {
+    return s.replace(/https?:\/\/\S+|[\w.+-]+@[\w.-]+|[A-Za-zÖöŞşÇçĞğʻ‘’ʼ'`′]+/g, function (t) {
       return /^(https?:|.*@)/.test(t) ? t : convWord(t);
     });
   }
@@ -31,8 +35,8 @@
   }
   function fixText(n) {
     var p = n.parentNode;
-    if (!p || SKIP[p.nodeName] || (p.closest && p.closest(NOCONV))) return;
-    var v = conv(n.nodeValue);
+    if (!p || SKIP[p.nodeName]) return;
+    var v = (p.closest && p.closest(NOCONV)) ? tutuq(n.nodeValue) : conv(n.nodeValue);
     if (v !== n.nodeValue) n.nodeValue = v;
   }
   function fixAttrs(el) {
