@@ -18506,7 +18506,7 @@ window.QUESTIONS_DB = [
     "id": "de-3-s5",
     "session": 5,
     "subject": "Nemis tili",
-    "topic": "Differensial ta'lim: Nemis tili",
+    "topic": "Tabaqalashtirilgan ta'lim: Nemis tili",
     "grades": "1-11",
     "question": "Turli darajadagi o'quvchilar (Binnendifferenzierung) bo'lgan sinfda nemis tilida vazifalar qanday taqsimlanadi?",
     "options": {
@@ -18794,7 +18794,7 @@ window.QUESTIONS_DB = [
     "id": "de-21-s5",
     "session": 5,
     "subject": "Nemis tili",
-    "topic": "Differensiatsiyalashgan topshiriqlar",
+    "topic": "Tabaqalashtirilgan topshiriqlar",
     "grades": "1-11",
     "question": "A1 darajasidagi nemis tili o'quvchilariga matn yuzasidan topshiriq berilganda qaysi shakl eng qulay hisoblanadi?",
     "options": {
@@ -20277,7 +20277,7 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "topic": "UDL: köp qirrali ifodalaş",
     "grades": "1-11",
-    "question": "Inklyuziv sinfda fransuz tilidagi ertak yoki hikoyani örgangaç, öquvçilarga qanday differensial yakuniy topşiriq beriş mumkin?",
+    "question": "Inklyuziv sinfda fransuz tilidagi ertak yoki hikoyani örgangaç, öquvçilarga qanday tabaqalaştirilgan yakuniy topşiriq beriş mumkin?",
     "options": {
       "A": "Barça öquvçilarga bir xil hajmdagi, kamida 10 sahifalik inşo yoziş topşiriğini beriş va uni baholaş",
       "B": "Öz xohişiga köra: rasm çizib hikoya qiliş, qisqa sahna körinişi qöyiş yoki yozma xulosa yoziş",
@@ -20508,7 +20508,7 @@ window.QUESTIONS_DB = [
       "C": "Öquvçilarga öz surʼatlarida işlaş imkonini beruvçi individual va qadamma-qadam modulli topşiriqlar taqdim etiş",
       "D": "Asosiy eʼtiborni tez özlaştiruvçilarga qaratib, qolganlarini darsdan keyingi qöşimça maşğulotga qoldiriş"
     },
-    "explanation": "Modulli va differensial topşiriqlar har bir öquvçining öz imkoniyatiga mos rivojlanişiga şaroit yaratadi.",
+    "explanation": "Modulli va tabaqalaştirilgan topşiriqlar har bir öquvçining öz imkoniyatiga mos rivojlanişiga şaroit yaratadi.",
     "answer": "C"
   },
   {
@@ -38810,7 +38810,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Baholashni bekor qilish",
-      "B": "Tabaqalashtirilgan (differensial) yondashuvni yo'lga qo'yish",
+      "B": "Tabaqalashtirilgan yondashuvni yo'lga qo'yish",
       "C": "Darsni tezroq tugatish",
       "D": "O'quvchilar sonini kamaytirish"
     },
@@ -50083,7 +50083,7 @@ window.QUESTIONS_DB = [
       "D": "Eng yuqori natijali o'quvchilarga qo'shimcha yuklama berish uchun"
     },
     "answer": "B",
-    "explanation": "Differensial topshiriqlar individual ehtiyojni hisobga oladi.",
+    "explanation": "Tabaqalashtirilgan topshiriqlar individual ehtiyojni hisobga oladi.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -71692,7 +71692,7 @@ window.QUESTIONS_DB = [
     "subject": "Nemis tili",
     "grade_span": "5-11",
     "topic": "KRS 9-mavzu: B1 darajadagi o'qib tushunish",
-    "question": "Differensial topshiriqlar nima uchun beriladi?",
+    "question": "Tabaqalashtirilgan topshiriqlar nima uchun beriladi?",
     "image": null,
     "options": {
       "A": "Har bir o'quvchining tayyorgarligiga mos qiyinlik taklif etish uchun",
@@ -71701,7 +71701,7 @@ window.QUESTIONS_DB = [
       "D": "Kuchli o'quvchilarni boshqalardan ajratib baholash uchun"
     },
     "answer": "A",
-    "explanation": "Differensiatsiya individual yondashuvni ta'minlaydi.",
+    "explanation": "Tabaqalashtirish individual yondashuvni ta'minlaydi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -98674,7 +98674,7 @@ window.QUESTIONS_DB = [
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "KRS 12-mavzu: O'qib tushunishni o'rgatishning beshta didaktik tamoyili asosida o'qish savodxonligini rivojlantirish",
-    "question": "Differensiallashtirilgan o'qitishda o'qib tushunish topshirig'i qanday tuziladi?",
+    "question": "Tabaqalashtirilgan o'qitishda o'qib tushunish topshirig'i qanday tuziladi?",
     "image": null,
     "options": {
       "A": "Barcha o'quvchilarga bir xil murakkablikda va bir xil hajmda",
