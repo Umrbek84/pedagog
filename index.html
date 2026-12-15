@@ -10,6 +10,571 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=20261215_koz1">
+  <!-- Yangi dizayn boshda: sahifa avval eski, keyin yangi korinishda chiqmasligi uchun -->
+  <style>
+#um-portal-back {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  z-index: 2147482000;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 30px;
+  background: rgba(15, 23, 42, 0.92);
+  backdrop-filter: blur(10px);
+  color: #ffffff !important;
+  font: 700 14px "Times New Roman", Tinos, Times, serif;
+  text-decoration: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+#um-portal-back:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(29, 78, 216, 0.45);
+  color: #fff !important;
+}
+#um-portal-back svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@media (max-width: 768px) {
+  #um-portal-back {
+    bottom: 18px;
+    left: 16px;
+    padding: 9px 14px;
+    font-size: 13px;
+    border-radius: 24px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+  }
+}
+</style>
+  <style id="um-theme">
+@media screen {
+  :root {
+    /* TestMakon Light, Fresh & Eye-Friendly Palette */
+    --um-bg-top: #dcfce7;
+    --um-bg-mid: #edf9f1;
+    --um-bg-light: #f7fbf8;
+    --um-bg-bottom: #ffffff;
+    --um-card-bg: #ffffff;
+    --um-card-border: #e2ebe3;
+    --um-text-dark: #0f172a;
+    --um-text-body: #334155;
+    --um-text-muted: #64748b;
+    --um-text-light: #94a3b8;
+    --um-green: #10b981;
+    --um-green-dark: #059669;
+    --um-green-soft: #ecfdf5;
+    --um-green-border: #a7f3d0;
+
+    /* Override subdomain variables to match TestMakon */
+    --bg: #ffffff !important;
+    --card: #ffffff !important;
+    --surface: #ffffff !important;
+    --ink: #0f172a !important;
+    --ink-2: #334155 !important;
+    --text-main: #0f172a !important;
+    --text-muted: #475569 !important;
+    --text-light: #64748b !important;
+    --line: #e2e8f0 !important;
+    --border: #e2e8f0 !important;
+    --primary: #10b981 !important;
+    --primary-light: #34d399 !important;
+    --primary-dark: #059669 !important;
+    --primary-subtle: #ecfdf5 !important;
+    --gold: #f59e0b !important;
+    --navy: #0f172a !important;
+  }
+
+  /* Global background: Soft fresh green at the top, fading seamlessly to white at the bottom (TestMakon style) */
+  html, body {
+    background-color: #ffffff !important;
+    background-image: linear-gradient(180deg, #dcfce7 0%, #edf9f1 180px, #f7fbf8 420px, #ffffff 750px) !important;
+    background-size: 100% 100% !important;
+    background-attachment: fixed !important;
+    background-repeat: no-repeat !important;
+    color: #334155 !important;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  }
+
+  p, span, a, button, input, select, textarea, li, div, b, strong, small, label {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  [class*="fa-"], [class*="fa-"]::before, [class*="fa-"]::after {
+    font-family: var(--fa-style-family, "Font Awesome 6 Free"), "Font Awesome 6 Brands" !important;
+  }
+
+  /* Headings: Deep dark slate with high readability (TestMakon font & style) */
+  h1, h2, h3, h4, h5, h6,
+  .brand, .brand-text, .title, .hero h1, .section-title, .banner h1, .modal-title, .section-head h2,
+  .krs-card-title {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif !important;
+    color: #0f172a !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.02em !important;
+  }
+
+  .krs-live-alert h4,
+  .krs-live-alert-text h4 {
+    color: #ffffff !important;
+  }
+
+  /* Gradient Heading Accent */
+  .hero h1, .hero-title, .banner h1, .section-head h2, .glow-title, 
+  .hero .glow-text, .nx-glow-text, .c-fan, .highlight-title {
+    color: #0f172a !important;
+    background: none !important;
+    -webkit-text-fill-color: initial !important;
+  }
+
+  /* Brand / Logo */
+  .app-header .brand-text h1, .brand-title {
+    color: #0f172a !important;
+    font-weight: 800 !important;
+    background: none !important;
+    -webkit-text-fill-color: initial !important;
+  }
+  .app-header .brand-text p, .brand-subtitle {
+    color: #64748b !important;
+  }
+
+  /* Header & Navigation */
+  header, .app-header, .header, .nav-wrap, .bbar {
+    background: rgba(255, 255, 255, 0.94) !important;
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
+    border-bottom: 1.5px solid rgba(16, 185, 129, 0.15) !important;
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.03) !important;
+    color: #0f172a !important;
+  }
+
+  /* Navigation Pills / Buttons */
+  .nav-btn, .btn-nav, .header-actions a, .header-actions button, .nav-link {
+    background: #ffffff !important;
+    border: 1.5px solid #cbd5e1 !important;
+    color: #334155 !important;
+    border-radius: 50px !important;
+    font-weight: 600 !important;
+    padding: 0.45rem 0.95rem !important;
+    transition: all 0.2s ease !important;
+  }
+  .nav-btn:hover, .btn-nav:hover, .header-actions a:hover, .header-actions button:hover, .nav-link:hover {
+    background: #ecfdf5 !important;
+    color: #059669 !important;
+    border-color: #a7f3d0 !important;
+    transform: translateY(-1px) !important;
+  }
+  .nav-btn.active, .btn-nav.active, .nav-link.active, .nav-link-highlight,
+  .nav-btn[style*="background: #059669"], .nav-btn[style*="background:#059669"] {
+    background: #10b981 !important;
+    border-color: #059669 !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25) !important;
+  }
+  .nav-link-highlight span, .nav-link-highlight * {
+    color: #ffffff !important;
+  }
+
+  /* Cards & Containers (Pure white, rounded, gentle shadow like TestMakon) */
+  .card, .container-card, .panel, .box, .widget, .card-center, .card-full,
+  .krs-card, .sheet-wrap, .setup-card, .mon-header-card, .kpi-card,
+  .davomat-controls-card, .modal-content, .question-card, .exam-card, .stat-cat-card {
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border: 1.5px solid #e2ebe3 !important;
+    border-radius: 20px !important;
+    box-shadow: 0 8px 30px -4px rgba(0, 0, 0, 0.04), 0 2px 8px -2px rgba(16, 185, 129, 0.04) !important;
+    color: #1e293b !important;
+  }
+
+  /* Setup View Specific Card */
+  .card-center {
+    max-width: 820px !important;
+    margin: 1.5rem auto !important;
+    padding: 2.25rem 2.5rem !important;
+    border: 1.5px solid #dcf2e3 !important;
+    box-shadow: 0 12px 35px -5px rgba(16, 185, 129, 0.08), 0 4px 12px -2px rgba(0, 0, 0, 0.03) !important;
+  }
+
+  .section-head .section-title {
+    color: #0f172a !important;
+    font-size: 1.5rem !important;
+    font-weight: 800 !important;
+    margin-bottom: 0.4rem !important;
+  }
+  .section-head .section-desc {
+    color: #475569 !important;
+    font-size: 0.95rem !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
+  }
+
+  /* Live System Status Banner */
+  #systemStatusBanner, .system-status-banner {
+    background: #ecfdf5 !important;
+    border: 1.5px solid #a7f3d0 !important;
+    color: #065f46 !important;
+    border-radius: 12px !important;
+    font-weight: 600 !important;
+    padding: 10px 16px !important;
+    margin-bottom: 1.25rem !important;
+  }
+  .status-indicator-dot {
+    background: #10b981 !important;
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.25) !important;
+  }
+
+  /* Proctor / Rule Notice */
+  .proctor-notice {
+    background: #f8fafc !important;
+    border: 1.5px solid #e2e8f0 !important;
+    border-left: 4px solid #10b981 !important;
+    border-radius: 12px !important;
+    color: #334155 !important;
+    padding: 1rem 1.25rem !important;
+    margin-bottom: 1.5rem !important;
+    line-height: 1.55 !important;
+  }
+  .proctor-notice b {
+    color: #0f172a !important;
+  }
+
+  /* Form Labels */
+  .form-group label, label, .form-label {
+    color: #1e293b !important;
+    font-weight: 700 !important;
+    font-size: 0.93rem !important;
+    margin-bottom: 0.5rem !important;
+    display: inline-block !important;
+  }
+
+  /* Form Inputs & Selects: Crisp white, clear border, dark readable text */
+  input, select, textarea, .form-control {
+    background: #ffffff !important;
+    border: 1.5px solid #cbd5e1 !important;
+    color: #0f172a !important;
+    border-radius: 10px !important;
+    font-size: 0.95rem !important;
+    font-weight: 600 !important;
+    padding: 11px 14px !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03) !important;
+    transition: all 0.2s ease !important;
+  }
+  input:focus, select:focus, textarea:focus, .form-control:focus {
+    border-color: #10b981 !important;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.16) !important;
+    outline: none !important;
+  }
+  select option {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  /* Settings Grid (Questions count & time) */
+  .settings-grid {
+    background: #f8fafc !important;
+    border: 1.5px solid #e2e8f0 !important;
+    border-radius: 14px !important;
+    padding: 1.25rem !important;
+    margin-bottom: 1.5rem !important;
+    color: #334155 !important;
+  }
+  .settings-grid label {
+    color: #64748b !important;
+    font-weight: 600 !important;
+  }
+  .settings-grid select {
+    background: #ffffff !important;
+    border: 1.5px solid #cbd5e1 !important;
+    color: #0f172a !important;
+  }
+
+  /* CTA Start Button */
+  #btnStartTest, .btn-primary, button.btn-primary {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 14px !important;
+    font-size: 1.08rem !important;
+    font-weight: 800 !important;
+    padding: 14px 28px !important;
+    box-shadow: 0 8px 20px -4px rgba(16, 185, 129, 0.42) !important;
+    cursor: pointer !important;
+    transition: all 0.25s ease !important;
+  }
+  #btnStartTest:hover, .btn-primary:hover, button.btn-primary:hover {
+    background: linear-gradient(135deg, #059669 0%, #047857 100%) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 12px 25px -4px rgba(16, 185, 129, 0.52) !important;
+  }
+
+  /* Subject Cards (Fan kartochkalari - TestMakon kutubxona uslubida) */
+  .fan-card-item {
+    background: #ffffff !important;
+    border: 1.5px solid #e2ebe3 !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03) !important;
+    color: #1e293b !important;
+    transition: all 0.25s ease !important;
+  }
+  .fan-card-item:hover {
+    border-color: #10b981 !important;
+    transform: translateY(-3px) !important;
+    box-shadow: 0 10px 25px -4px rgba(16, 185, 129, 0.15) !important;
+  }
+  .fan-card-name {
+    color: #0f172a !important;
+    font-weight: 700 !important;
+  }
+  .fan-card-count {
+    color: #64748b !important;
+  }
+  .fan-card-tag {
+    background: #ecfdf5 !important;
+    color: #065f46 !important;
+    border: 1px solid #a7f3d0 !important;
+    border-radius: 20px !important;
+  }
+
+  /* KRS Schedule Section */
+  .krs-filter-btn {
+    background: #ffffff !important;
+    border: 1.5px solid #cbd5e1 !important;
+    color: #334155 !important;
+    border-radius: 50px !important;
+    font-weight: 600 !important;
+    transition: all 0.2s ease !important;
+  }
+  .krs-filter-btn:hover {
+    background: #ecfdf5 !important;
+    color: #059669 !important;
+    border-color: #a7f3d0 !important;
+  }
+  .krs-filter-btn.active {
+    background: #10b981 !important;
+    color: #ffffff !important;
+    border-color: #059669 !important;
+  }
+  .krs-filter-btn.btn-today-highlight {
+    background: #fef3c7 !important;
+    color: #92400e !important;
+    border-color: #fcd34d !important;
+  }
+
+  /* Badges & Pills */
+  .badge, .pill, .chip, .tag {
+    background: #ecfdf5 !important;
+    border: 1px solid #a7f3d0 !important;
+    color: #065f46 !important;
+    border-radius: 50px !important;
+    font-weight: 600 !important;
+  }
+
+  /* Tables (Monitoring, Davomat) */
+  table {
+    background: #ffffff !important;
+    color: #1e293b !important;
+    border-color: #e2e8f0 !important;
+  }
+  th {
+    background: #f1f8f3 !important;
+    color: #166534 !important;
+    border-color: #e2e8f0 !important;
+    font-weight: 700 !important;
+  }
+  td {
+    background: #ffffff !important;
+    border-color: #f1f5f9 !important;
+    color: #1e293b !important;
+  }
+  tr:hover td {
+    background: #f0fdf4 !important;
+  }
+  .mon-table th {
+    background: #f1f8f3 !important;
+    color: #166534 !important;
+  }
+  .mon-table tbody tr td:nth-child(1), .mon-table tbody tr td:nth-child(2),
+  .mon-table tbody tr:nth-child(even) td:nth-child(1), .mon-table tbody tr:nth-child(even) td:nth-child(2) {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-weight: 600 !important;
+  }
+  .mon-table tr:hover td:nth-child(1), .mon-table tr:hover td:nth-child(2) {
+    background: #f0fdf4 !important;
+  }
+
+  /* Question & Options in Exam */
+  .option-btn, .choice-btn, .answer-option {
+    background: #ffffff !important;
+    border: 1.5px solid #e2e8f0 !important;
+    color: #1e293b !important;
+    border-radius: 12px !important;
+    transition: all 0.15s ease !important;
+  }
+  .option-btn:hover, .choice-btn:hover, .answer-option:hover {
+    background: #f0fdf4 !important;
+    border-color: #86efac !important;
+  }
+  .option-btn.selected, .choice-btn.selected, .answer-option.selected {
+    background: #ecfdf5 !important;
+    border-color: #10b981 !important;
+    color: #065f46 !important;
+    font-weight: 700 !important;
+  }
+
+  /* =========================================================
+     FOOTER: Premium Dark Signature (Bosh sahifa / umamatov.uz uslubi)
+     ========================================================= */
+  footer, .site-footer, .app-footer, .footer {
+    background: #090e1f !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: #cbd5e1 !important;
+    padding: 50px 0 36px !important;
+    margin-top: 3.5rem !important;
+    position: relative !important;
+    z-index: 10 !important;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2) !important;
+  }
+  .site-footer .wrap {
+    max-width: 1120px !important;
+    margin: 0 auto !important;
+    padding: 0 24px !important;
+  }
+  .f-top {
+    display: flex !important;
+    align-items: center !important;
+    gap: 18px !important;
+    margin-bottom: 16px !important;
+    background: transparent !important;
+  }
+  .f-logo {
+    width: 72px !important;
+    height: 72px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    border: 2.5px solid #f59e0b !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45) !important;
+  }
+  .f-name {
+    font-size: 1.4rem !important;
+    font-weight: 800 !important;
+    color: #ffffff !important;
+    margin: 0 0 2px 0 !important;
+    letter-spacing: -0.01em !important;
+  }
+  .f-role {
+    font-size: 0.82rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.08em !important;
+    color: #f59e0b !important;
+    text-transform: uppercase !important;
+    margin: 2px 0 3px 0 !important;
+  }
+  .f-slogan {
+    font-style: italic !important;
+    font-size: 0.88rem !important;
+    color: #94a3b8 !important;
+  }
+  .f-desc {
+    max-width: 650px !important;
+    font-size: 0.94rem !important;
+    color: #94a3b8 !important;
+    margin: 14px 0 22px 0 !important;
+    line-height: 1.6 !important;
+  }
+  .site-footer h5 {
+    font-size: 1.05rem !important;
+    color: #ffffff !important;
+    margin-bottom: 14px !important;
+    font-weight: 700 !important;
+  }
+  .f-links {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+    margin-bottom: 24px !important;
+  }
+  .f-links a {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    color: #f1f5f9 !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    font-size: 0.88rem !important;
+    background: rgba(255, 255, 255, 0.06) !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    border-radius: 30px !important;
+    padding: 8px 18px !important;
+    transition: all 0.2s ease !important;
+  }
+  .f-links a svg {
+    width: 16px !important;
+    height: 16px !important;
+    fill: currentColor !important;
+    flex-shrink: 0 !important;
+  }
+  .f-links a:hover {
+    border-color: rgba(255, 255, 255, 0.4) !important;
+    background: rgba(255, 255, 255, 0.14) !important;
+    color: #ffffff !important;
+    transform: translateY(-2px) !important;
+  }
+  .f-copy {
+    border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+    padding-top: 22px !important;
+    margin-top: 20px !important;
+    color: #64748b !important;
+    font-size: 0.86rem !important;
+    text-align: center !important;
+  }
+  .f-counter {
+    color: #94a3b8 !important;
+    font-size: 0.84rem !important;
+    margin-top: 8px !important;
+    text-align: center !important;
+  }
+
+  /* Portal Back Button */
+  #um-portal-back {
+    background: rgba(255, 255, 255, 0.96) !important;
+    border: 1.5px solid #cbd5e1 !important;
+    color: #1e293b !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08) !important;
+  }
+  #um-portal-back:hover {
+    background: #10b981 !important;
+    color: #ffffff !important;
+    border-color: #059669 !important;
+    box-shadow: 0 10px 25px rgba(16, 185, 129, 0.35) !important;
+  }
+
+  /* Modals */
+  .modal-overlay {
+    background: rgba(15, 23, 42, 0.45) !important;
+    backdrop-filter: blur(4px) !important;
+  }
+  .modal-content {
+    background: #ffffff !important;
+    color: #1e293b !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12) !important;
+  }
+}
+</style>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
   
 
@@ -1233,53 +1798,7 @@
 <script data-goatcounter="https://umamatov.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 
 <!-- Asosiy portal (umamatov.uz) ga qaytish tugmasi -->
-<style>
-#um-portal-back {
-  position: fixed;
-  bottom: 24px;
-  left: 24px;
-  z-index: 2147482000;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 18px;
-  border-radius: 30px;
-  background: rgba(15, 23, 42, 0.92);
-  backdrop-filter: blur(10px);
-  color: #ffffff !important;
-  font: 700 14px "Times New Roman", Tinos, Times, serif;
-  text-decoration: none !important;
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
-  cursor: pointer;
-  transition: all 0.25s ease;
-}
-#um-portal-back:hover {
-  background: #1d4ed8;
-  transform: translateY(-2px);
-  box-shadow: 0 10px 25px rgba(29, 78, 216, 0.45);
-  color: #fff !important;
-}
-#um-portal-back svg {
-  width: 18px;
-  height: 18px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2.2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-@media (max-width: 768px) {
-  #um-portal-back {
-    bottom: 18px;
-    left: 16px;
-    padding: 9px 14px;
-    font-size: 13px;
-    border-radius: 24px;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
-  }
-}
-</style>
+
 <a id="um-portal-back" href="https://umamatov.uz/" title="Asosiy portal (umamatov.uz) ga qaytish" onclick="umReturnToPortal(event)">
   <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
   <span>Asosiy portal</span>
@@ -1315,523 +1834,7 @@ function umReturnToPortal(e) {
 }
 </script>
 
-<style id="um-theme">
-@media screen {
-  :root {
-    /* TestMakon Light, Fresh & Eye-Friendly Palette */
-    --um-bg-top: #dcfce7;
-    --um-bg-mid: #edf9f1;
-    --um-bg-light: #f7fbf8;
-    --um-bg-bottom: #ffffff;
-    --um-card-bg: #ffffff;
-    --um-card-border: #e2ebe3;
-    --um-text-dark: #0f172a;
-    --um-text-body: #334155;
-    --um-text-muted: #64748b;
-    --um-text-light: #94a3b8;
-    --um-green: #10b981;
-    --um-green-dark: #059669;
-    --um-green-soft: #ecfdf5;
-    --um-green-border: #a7f3d0;
 
-    /* Override subdomain variables to match TestMakon */
-    --bg: #ffffff !important;
-    --card: #ffffff !important;
-    --surface: #ffffff !important;
-    --ink: #0f172a !important;
-    --ink-2: #334155 !important;
-    --text-main: #0f172a !important;
-    --text-muted: #475569 !important;
-    --text-light: #64748b !important;
-    --line: #e2e8f0 !important;
-    --border: #e2e8f0 !important;
-    --primary: #10b981 !important;
-    --primary-light: #34d399 !important;
-    --primary-dark: #059669 !important;
-    --primary-subtle: #ecfdf5 !important;
-    --gold: #f59e0b !important;
-    --navy: #0f172a !important;
-  }
-
-  /* Global background: Soft fresh green at the top, fading seamlessly to white at the bottom (TestMakon style) */
-  html, body {
-    background-color: #ffffff !important;
-    background-image: linear-gradient(180deg, #dcfce7 0%, #edf9f1 180px, #f7fbf8 420px, #ffffff 750px) !important;
-    background-size: 100% 100% !important;
-    background-attachment: fixed !important;
-    background-repeat: no-repeat !important;
-    color: #334155 !important;
-    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
-  }
-
-  p, span, a, button, input, select, textarea, li, div, b, strong, small, label {
-    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  }
-
-  [class*="fa-"], [class*="fa-"]::before, [class*="fa-"]::after {
-    font-family: var(--fa-style-family, "Font Awesome 6 Free"), "Font Awesome 6 Brands" !important;
-  }
-
-  /* Headings: Deep dark slate with high readability (TestMakon font & style) */
-  h1, h2, h3, h4, h5, h6,
-  .brand, .brand-text, .title, .hero h1, .section-title, .banner h1, .modal-title, .section-head h2,
-  .krs-card-title {
-    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif !important;
-    color: #0f172a !important;
-    font-weight: 800 !important;
-    letter-spacing: -0.02em !important;
-  }
-
-  .krs-live-alert h4,
-  .krs-live-alert-text h4 {
-    color: #ffffff !important;
-  }
-
-  /* Gradient Heading Accent */
-  .hero h1, .hero-title, .banner h1, .section-head h2, .glow-title, 
-  .hero .glow-text, .nx-glow-text, .c-fan, .highlight-title {
-    color: #0f172a !important;
-    background: none !important;
-    -webkit-text-fill-color: initial !important;
-  }
-
-  /* Brand / Logo */
-  .app-header .brand-text h1, .brand-title {
-    color: #0f172a !important;
-    font-weight: 800 !important;
-    background: none !important;
-    -webkit-text-fill-color: initial !important;
-  }
-  .app-header .brand-text p, .brand-subtitle {
-    color: #64748b !important;
-  }
-
-  /* Header & Navigation */
-  header, .app-header, .header, .nav-wrap, .bbar {
-    background: rgba(255, 255, 255, 0.94) !important;
-    backdrop-filter: blur(14px) !important;
-    -webkit-backdrop-filter: blur(14px) !important;
-    border-bottom: 1.5px solid rgba(16, 185, 129, 0.15) !important;
-    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.03) !important;
-    color: #0f172a !important;
-  }
-
-  /* Navigation Pills / Buttons */
-  .nav-btn, .btn-nav, .header-actions a, .header-actions button, .nav-link {
-    background: #ffffff !important;
-    border: 1.5px solid #cbd5e1 !important;
-    color: #334155 !important;
-    border-radius: 50px !important;
-    font-weight: 600 !important;
-    padding: 0.45rem 0.95rem !important;
-    transition: all 0.2s ease !important;
-  }
-  .nav-btn:hover, .btn-nav:hover, .header-actions a:hover, .header-actions button:hover, .nav-link:hover {
-    background: #ecfdf5 !important;
-    color: #059669 !important;
-    border-color: #a7f3d0 !important;
-    transform: translateY(-1px) !important;
-  }
-  .nav-btn.active, .btn-nav.active, .nav-link.active, .nav-link-highlight,
-  .nav-btn[style*="background: #059669"], .nav-btn[style*="background:#059669"] {
-    background: #10b981 !important;
-    border-color: #059669 !important;
-    color: #ffffff !important;
-    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25) !important;
-  }
-  .nav-link-highlight span, .nav-link-highlight * {
-    color: #ffffff !important;
-  }
-
-  /* Cards & Containers (Pure white, rounded, gentle shadow like TestMakon) */
-  .card, .container-card, .panel, .box, .widget, .card-center, .card-full,
-  .krs-card, .sheet-wrap, .setup-card, .mon-header-card, .kpi-card,
-  .davomat-controls-card, .modal-content, .question-card, .exam-card, .stat-cat-card {
-    background: #ffffff !important;
-    backdrop-filter: none !important;
-    -webkit-backdrop-filter: none !important;
-    border: 1.5px solid #e2ebe3 !important;
-    border-radius: 20px !important;
-    box-shadow: 0 8px 30px -4px rgba(0, 0, 0, 0.04), 0 2px 8px -2px rgba(16, 185, 129, 0.04) !important;
-    color: #1e293b !important;
-  }
-
-  /* Setup View Specific Card */
-  .card-center {
-    max-width: 820px !important;
-    margin: 1.5rem auto !important;
-    padding: 2.25rem 2.5rem !important;
-    border: 1.5px solid #dcf2e3 !important;
-    box-shadow: 0 12px 35px -5px rgba(16, 185, 129, 0.08), 0 4px 12px -2px rgba(0, 0, 0, 0.03) !important;
-  }
-
-  .section-head .section-title {
-    color: #0f172a !important;
-    font-size: 1.5rem !important;
-    font-weight: 800 !important;
-    margin-bottom: 0.4rem !important;
-  }
-  .section-head .section-desc {
-    color: #475569 !important;
-    font-size: 0.95rem !important;
-    font-weight: 500 !important;
-    line-height: 1.5 !important;
-  }
-
-  /* Live System Status Banner */
-  #systemStatusBanner, .system-status-banner {
-    background: #ecfdf5 !important;
-    border: 1.5px solid #a7f3d0 !important;
-    color: #065f46 !important;
-    border-radius: 12px !important;
-    font-weight: 600 !important;
-    padding: 10px 16px !important;
-    margin-bottom: 1.25rem !important;
-  }
-  .status-indicator-dot {
-    background: #10b981 !important;
-    box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.25) !important;
-  }
-
-  /* Proctor / Rule Notice */
-  .proctor-notice {
-    background: #f8fafc !important;
-    border: 1.5px solid #e2e8f0 !important;
-    border-left: 4px solid #10b981 !important;
-    border-radius: 12px !important;
-    color: #334155 !important;
-    padding: 1rem 1.25rem !important;
-    margin-bottom: 1.5rem !important;
-    line-height: 1.55 !important;
-  }
-  .proctor-notice b {
-    color: #0f172a !important;
-  }
-
-  /* Form Labels */
-  .form-group label, label, .form-label {
-    color: #1e293b !important;
-    font-weight: 700 !important;
-    font-size: 0.93rem !important;
-    margin-bottom: 0.5rem !important;
-    display: inline-block !important;
-  }
-
-  /* Form Inputs & Selects: Crisp white, clear border, dark readable text */
-  input, select, textarea, .form-control {
-    background: #ffffff !important;
-    border: 1.5px solid #cbd5e1 !important;
-    color: #0f172a !important;
-    border-radius: 10px !important;
-    font-size: 0.95rem !important;
-    font-weight: 600 !important;
-    padding: 11px 14px !important;
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03) !important;
-    transition: all 0.2s ease !important;
-  }
-  input:focus, select:focus, textarea:focus, .form-control:focus {
-    border-color: #10b981 !important;
-    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.16) !important;
-    outline: none !important;
-  }
-  select option {
-    background: #ffffff !important;
-    color: #0f172a !important;
-  }
-
-  /* Settings Grid (Questions count & time) */
-  .settings-grid {
-    background: #f8fafc !important;
-    border: 1.5px solid #e2e8f0 !important;
-    border-radius: 14px !important;
-    padding: 1.25rem !important;
-    margin-bottom: 1.5rem !important;
-    color: #334155 !important;
-  }
-  .settings-grid label {
-    color: #64748b !important;
-    font-weight: 600 !important;
-  }
-  .settings-grid select {
-    background: #ffffff !important;
-    border: 1.5px solid #cbd5e1 !important;
-    color: #0f172a !important;
-  }
-
-  /* CTA Start Button */
-  #btnStartTest, .btn-primary, button.btn-primary {
-    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
-    color: #ffffff !important;
-    border: none !important;
-    border-radius: 14px !important;
-    font-size: 1.08rem !important;
-    font-weight: 800 !important;
-    padding: 14px 28px !important;
-    box-shadow: 0 8px 20px -4px rgba(16, 185, 129, 0.42) !important;
-    cursor: pointer !important;
-    transition: all 0.25s ease !important;
-  }
-  #btnStartTest:hover, .btn-primary:hover, button.btn-primary:hover {
-    background: linear-gradient(135deg, #059669 0%, #047857 100%) !important;
-    transform: translateY(-2px) !important;
-    box-shadow: 0 12px 25px -4px rgba(16, 185, 129, 0.52) !important;
-  }
-
-  /* Subject Cards (Fan kartochkalari - TestMakon kutubxona uslubida) */
-  .fan-card-item {
-    background: #ffffff !important;
-    border: 1.5px solid #e2ebe3 !important;
-    border-radius: 16px !important;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03) !important;
-    color: #1e293b !important;
-    transition: all 0.25s ease !important;
-  }
-  .fan-card-item:hover {
-    border-color: #10b981 !important;
-    transform: translateY(-3px) !important;
-    box-shadow: 0 10px 25px -4px rgba(16, 185, 129, 0.15) !important;
-  }
-  .fan-card-name {
-    color: #0f172a !important;
-    font-weight: 700 !important;
-  }
-  .fan-card-count {
-    color: #64748b !important;
-  }
-  .fan-card-tag {
-    background: #ecfdf5 !important;
-    color: #065f46 !important;
-    border: 1px solid #a7f3d0 !important;
-    border-radius: 20px !important;
-  }
-
-  /* KRS Schedule Section */
-  .krs-filter-btn {
-    background: #ffffff !important;
-    border: 1.5px solid #cbd5e1 !important;
-    color: #334155 !important;
-    border-radius: 50px !important;
-    font-weight: 600 !important;
-    transition: all 0.2s ease !important;
-  }
-  .krs-filter-btn:hover {
-    background: #ecfdf5 !important;
-    color: #059669 !important;
-    border-color: #a7f3d0 !important;
-  }
-  .krs-filter-btn.active {
-    background: #10b981 !important;
-    color: #ffffff !important;
-    border-color: #059669 !important;
-  }
-  .krs-filter-btn.btn-today-highlight {
-    background: #fef3c7 !important;
-    color: #92400e !important;
-    border-color: #fcd34d !important;
-  }
-
-  /* Badges & Pills */
-  .badge, .pill, .chip, .tag {
-    background: #ecfdf5 !important;
-    border: 1px solid #a7f3d0 !important;
-    color: #065f46 !important;
-    border-radius: 50px !important;
-    font-weight: 600 !important;
-  }
-
-  /* Tables (Monitoring, Davomat) */
-  table {
-    background: #ffffff !important;
-    color: #1e293b !important;
-    border-color: #e2e8f0 !important;
-  }
-  th {
-    background: #f1f8f3 !important;
-    color: #166534 !important;
-    border-color: #e2e8f0 !important;
-    font-weight: 700 !important;
-  }
-  td {
-    background: #ffffff !important;
-    border-color: #f1f5f9 !important;
-    color: #1e293b !important;
-  }
-  tr:hover td {
-    background: #f0fdf4 !important;
-  }
-  .mon-table th {
-    background: #f1f8f3 !important;
-    color: #166534 !important;
-  }
-  .mon-table tbody tr td:nth-child(1), .mon-table tbody tr td:nth-child(2),
-  .mon-table tbody tr:nth-child(even) td:nth-child(1), .mon-table tbody tr:nth-child(even) td:nth-child(2) {
-    background: #ffffff !important;
-    color: #0f172a !important;
-    font-weight: 600 !important;
-  }
-  .mon-table tr:hover td:nth-child(1), .mon-table tr:hover td:nth-child(2) {
-    background: #f0fdf4 !important;
-  }
-
-  /* Question & Options in Exam */
-  .option-btn, .choice-btn, .answer-option {
-    background: #ffffff !important;
-    border: 1.5px solid #e2e8f0 !important;
-    color: #1e293b !important;
-    border-radius: 12px !important;
-    transition: all 0.15s ease !important;
-  }
-  .option-btn:hover, .choice-btn:hover, .answer-option:hover {
-    background: #f0fdf4 !important;
-    border-color: #86efac !important;
-  }
-  .option-btn.selected, .choice-btn.selected, .answer-option.selected {
-    background: #ecfdf5 !important;
-    border-color: #10b981 !important;
-    color: #065f46 !important;
-    font-weight: 700 !important;
-  }
-
-  /* =========================================================
-     FOOTER: Premium Dark Signature (Bosh sahifa / umamatov.uz uslubi)
-     ========================================================= */
-  footer, .site-footer, .app-footer, .footer {
-    background: #090e1f !important;
-    border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
-    color: #cbd5e1 !important;
-    padding: 50px 0 36px !important;
-    margin-top: 3.5rem !important;
-    position: relative !important;
-    z-index: 10 !important;
-    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2) !important;
-  }
-  .site-footer .wrap {
-    max-width: 1120px !important;
-    margin: 0 auto !important;
-    padding: 0 24px !important;
-  }
-  .f-top {
-    display: flex !important;
-    align-items: center !important;
-    gap: 18px !important;
-    margin-bottom: 16px !important;
-    background: transparent !important;
-  }
-  .f-logo {
-    width: 72px !important;
-    height: 72px !important;
-    border-radius: 50% !important;
-    object-fit: cover !important;
-    border: 2.5px solid #f59e0b !important;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45) !important;
-  }
-  .f-name {
-    font-size: 1.4rem !important;
-    font-weight: 800 !important;
-    color: #ffffff !important;
-    margin: 0 0 2px 0 !important;
-    letter-spacing: -0.01em !important;
-  }
-  .f-role {
-    font-size: 0.82rem !important;
-    font-weight: 800 !important;
-    letter-spacing: 0.08em !important;
-    color: #f59e0b !important;
-    text-transform: uppercase !important;
-    margin: 2px 0 3px 0 !important;
-  }
-  .f-slogan {
-    font-style: italic !important;
-    font-size: 0.88rem !important;
-    color: #94a3b8 !important;
-  }
-  .f-desc {
-    max-width: 650px !important;
-    font-size: 0.94rem !important;
-    color: #94a3b8 !important;
-    margin: 14px 0 22px 0 !important;
-    line-height: 1.6 !important;
-  }
-  .site-footer h5 {
-    font-size: 1.05rem !important;
-    color: #ffffff !important;
-    margin-bottom: 14px !important;
-    font-weight: 700 !important;
-  }
-  .f-links {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    gap: 10px !important;
-    margin-bottom: 24px !important;
-  }
-  .f-links a {
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 8px !important;
-    color: #f1f5f9 !important;
-    text-decoration: none !important;
-    font-weight: 600 !important;
-    font-size: 0.88rem !important;
-    background: rgba(255, 255, 255, 0.06) !important;
-    border: 1px solid rgba(255, 255, 255, 0.14) !important;
-    border-radius: 30px !important;
-    padding: 8px 18px !important;
-    transition: all 0.2s ease !important;
-  }
-  .f-links a svg {
-    width: 16px !important;
-    height: 16px !important;
-    fill: currentColor !important;
-    flex-shrink: 0 !important;
-  }
-  .f-links a:hover {
-    border-color: rgba(255, 255, 255, 0.4) !important;
-    background: rgba(255, 255, 255, 0.14) !important;
-    color: #ffffff !important;
-    transform: translateY(-2px) !important;
-  }
-  .f-copy {
-    border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
-    padding-top: 22px !important;
-    margin-top: 20px !important;
-    color: #64748b !important;
-    font-size: 0.86rem !important;
-    text-align: center !important;
-  }
-  .f-counter {
-    color: #94a3b8 !important;
-    font-size: 0.84rem !important;
-    margin-top: 8px !important;
-    text-align: center !important;
-  }
-
-  /* Portal Back Button */
-  #um-portal-back {
-    background: rgba(255, 255, 255, 0.96) !important;
-    border: 1.5px solid #cbd5e1 !important;
-    color: #1e293b !important;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08) !important;
-  }
-  #um-portal-back:hover {
-    background: #10b981 !important;
-    color: #ffffff !important;
-    border-color: #059669 !important;
-    box-shadow: 0 10px 25px rgba(16, 185, 129, 0.35) !important;
-  }
-
-  /* Modals */
-  .modal-overlay {
-    background: rgba(15, 23, 42, 0.45) !important;
-    backdrop-filter: blur(4px) !important;
-  }
-  .modal-content {
-    background: #ffffff !important;
-    color: #1e293b !important;
-    border: 1px solid #e2e8f0 !important;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12) !important;
-  }
-}
-</style>
 <script src="qish-bezak.js?v=20261207_1" defer></script>
 </body>
 </html>
