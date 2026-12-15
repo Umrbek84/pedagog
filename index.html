@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261207_mon_s">
+  <link rel="stylesheet" href="style.css?v=20261215_koz1">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
   
 
@@ -1016,13 +1016,15 @@
         <input type="password" id="pinInput" class="pin-input" maxlength="4" placeholder="••••" autocomplete="off" inputmode="numeric">
         <button type="button" id="togglePinVisibilityBtn" class="pin-toggle-btn" onclick="togglePinVisibility()" aria-label="PIN-kodni ko'rsatish" title="PIN-kodni ko'rsatish (Ko'zlarni ochish)">
           <span id="pinEyeIcon">
-            <svg id="eyeClosedSvg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path>
-              <line x1="1" y1="1" x2="23" y2="23"></line>
+            <svg id="eyeClosedSvg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"></path>
+              <circle cx="12" cy="12" r="3.7" fill="#334155" stroke="none"></circle>
+              <line x1="4.5" y1="3.5" x2="19.5" y2="20.5" stroke="#ffffff" stroke-width="4.4" stroke-linecap="butt"></line>
+              <line x1="4.5" y1="3.5" x2="19.5" y2="20.5"></line>
             </svg>
-            <svg id="eyeOpenSvg" style="display: none;" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-              <circle cx="12" cy="12" r="3"></circle>
+            <svg id="eyeOpenSvg" style="display: none;" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"></path>
+              <circle cx="12" cy="12" r="2.9" fill="#047857" stroke="none"></circle>
             </svg>
           </span>
         </button>
