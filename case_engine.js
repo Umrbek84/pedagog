@@ -3,7 +3,7 @@
   'use strict';
   var SESSION = 5;
   // fan bo'yicha case-mashg'ulot raqami (ko'rsatilmagan fanlar: SESSION)
-  var SESSION_BY = { 'Tarix': 6, 'Huquq': 6, 'Tarbiya': 6, 'Biologiya': 6, 'Kimyo': 6, 'Fizika': 6, 'Geografiya': 6, 'Iqtisodiy bilim asoslari': 6, 'Tadbirkorlik asoslari': 6 };
+  var SESSION_BY = { 'Tarix': 6, 'Huquq': 6, 'Tarbiya': 6, 'Biologiya': 6, 'Kimyo': 6, 'Fizika': 6, 'Geografiya': 6, 'Iqtisodiy bilim asoslari': 6, 'Tadbirkorlik asoslari': 6, 'Matematika': 6, 'Informatika': 6, 'English': 6 };
   function sessionFor(canon) { return SESSION_BY[canon] || SESSION; }
   var TIME_LIMIT_MIN = 75;
   var RUBRIC_KEYS = { loyiha: 1, xavfsizlik: 1, fikr: 1, farq: 1, kelajak: 1 };
@@ -23,6 +23,11 @@
     if (k.indexOf('geograf') >= 0) return 'Geografiya';
     if (k.indexOf('iqtisod') >= 0) return 'Iqtisodiy bilim asoslari';
     if (k.indexOf('tadbirkor') >= 0) return 'Tadbirkorlik asoslari';
+    if (k.indexOf('matemat') >= 0 || k.indexOf('algebra') >= 0 || k.indexOf('geometr') >= 0) return 'Matematika';
+    if (k.indexOf('informat') >= 0) return 'Informatika';
+    if (k.indexOf('english') >= 0 || k.indexOf('ingliz') >= 0) return 'English';
+    if (k.indexOf('nemis') >= 0 || k.indexOf('deutsch') >= 0) return 'Nemis tili';
+    if (k.indexOf('fransuz') >= 0) return 'Fransuz tili';
     if (k.indexOf('rus tili') >= 0 || (k.indexOf('rus') >= 0 && k.indexOf('adabiyot') >= 0)) return 'Rus tili';
     if (k.indexOf('ona tili') >= 0 || (k.indexOf('adabiyot') >= 0 && k.indexOf('rus') < 0 && k.indexOf('ingliz') < 0 && k.indexOf('nemis') < 0 && k.indexOf('fransuz') < 0)) return 'Ona tili';
     return null;
@@ -37,7 +42,10 @@
       .replace(/CH/g, 'Ç').replace(/Ch/g, 'Ç').replace(/ch/g, 'ç')
       .replace(/([A-Za-zÖöŞşÇçĞğ])['’](?=[A-Za-z])/g, '$1ʼ');
   }
-  function isOna(q) { return !!q && /^(ona|bsh|tar|huq|trb|bio|kim|fiz|geo|iqt|tad)-/.test(String(q.caseId || '')); }
+  // Yangi fanlar (Matematika, Informatika, xorijiy tillar): bank matni tayyor holda, vaziyat matni özgartirilmaydi
+  function RAWC(q) { return !!q && /^(mat|inf|eng|deu|fra)-/.test(String(q.caseId || '')); }
+  function FLANG(q) { var m = /^(eng|deu|fra)-/.exec(String((q && q.caseId) || '')); return m ? ({ eng: 'ingliz', deu: 'nemis', fra: 'fransuz' })[m[1]] : ''; }
+  function isOna(q) { return !!q && /^(ona|bsh|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra)-/.test(String(q.caseId || '')); }
   function yyTree(root) {
     if (!root || !document.createTreeWalker) return;
     var tw = document.createTreeWalker(root, 4, null), n, list = [];
@@ -49,7 +57,7 @@
     });
   }
   // Aralash format: bazadagi fan savollari (milliy sertifikat uslubi) + pedagogik mahorat topshiriqlari
-  var HYBRID = { 'Ona tili': 15, "Boshlang'ich ta'lim": 15, 'Rus tili': 15, 'Tarix': 15, 'Huquq': 15, 'Tarbiya': 15, 'Biologiya': 15, 'Kimyo': 15, 'Fizika': 15, 'Geografiya': 15, 'Iqtisodiy bilim asoslari': 15, 'Tadbirkorlik asoslari': 15 };
+  var HYBRID = { 'Ona tili': 15, "Boshlang'ich ta'lim": 15, 'Rus tili': 15, 'Tarix': 15, 'Huquq': 15, 'Tarbiya': 15, 'Biologiya': 15, 'Kimyo': 15, 'Fizika': 15, 'Geografiya': 15, 'Iqtisodiy bilim asoslari': 15, 'Tadbirkorlik asoslari': 15, 'Matematika': 15, 'Informatika': 15, 'English': 15 };
   // Aralash formatdagi fan savollari havzasi: null = shu fan va maşğulotning barça savollari (Rus tili 5-maşğulot: 26 ta töliq tekşirilgan toza OK savol)
   var HYBRID_POOL = {
     'Rus tili': {
@@ -65,7 +73,10 @@
     'Fizika': {'fiz-41-s6':1,'fiz-42-s6':1,'fiz-43-s6':1,'fiz-44-s6':1,'fiz-46-s6':1,'fiz-48-s6':1,'fiz-49-s6':1,'fiz-50-s6':1,'fiz-51-s6':1,'fiz-53-s6':1,'fiz-54-s6':1,'fiz-55-s6':1,'fiz-57-s6':1,'fiz-58-s6':1,'tm-fiz-6-1':1,'tm-fiz-6-2':1,'tm-fiz-6-3':1,'tm-fiz-6-4':1,'tm-fiz-6-5':1,'tm-fiz-6-8':1,'tm-fiz-6-9':1,'tm-fiz-6-10':1,'tm-fiz-6-11':1,'tm-fiz-6-12':1,'tm-fiz-6-14':1,'tm-fiz-6-15':1,'vz-fiz-2-s6':1,'vz-fiz-4-s6':1,'vz-fiz-6-s6':1,'vz-fiz-8-s6':1,'vz-fiz-10-s6':1,'vz-fiz-12-s6':1,'vz-fiz-14-s6':1,'vz-fiz-16-s6':1,'vz-fiz-18-s6':1,'vz-fiz-20-s6':1,'vz-fiz-22-s6':1,'vz-fiz-24-s6':1,'vz-fiz-26-s6':1,'vz-fiz-28-s6':1,'vz-fiz-30-s6':1,'vz-fiz-32-s6':1,'fiz-45-s6':1,'fiz-47-s6':1,'fiz-52-s6':1,'fiz-56-s6':1,'fiz-59-s6':1,'fiz-60-s6':1,'fiz-krs-11-s6':1,'fiz-krs-12-s6':1,'fiz-krs-13-s6':1,'fiz-krs-14-s6':1,'fiz-krs-15-s6':1,'tm-fiz-6-6':1,'tm-fiz-6-7':1,'tm-fiz-6-13':1},
     'Geografiya': {'geo-41-s6':1,'geo-44-s6':1,'geo-48-s6':1,'geo-52-s6':1,'geo-54-s6':1,'geo-55-s6':1,'tm-geo-6-2':1,'tm-geo-6-3':1,'tm-geo-6-10':1,'tm-geo-6-11':1,'tm-geo-6-13':1,'tm-geo-6-15':1,'bmba-geo-7-s6':1,'bmba-geo-12-s6':1,'bmba-geo-14-s6':1,'bmba-geo-18-s6':1,'bmba-geo-22-s6':1,'bmba-geo-25-s6':1,'vz-geo-3-s6':1,'vz-geo-8-s6':1,'vz-geo-10-s6':1,'vz-geo-17-s6':1,'vz-geo-21-s6':1,'vz-geo-27-s6':1,'vz-geo-30-s6':1,'vz-geo-32-s6':1,'geo-42-s6':1,'geo-43-s6':1,'geo-45-s6':1,'geo-46-s6':1,'geo-47-s6':1,'geo-49-s6':1,'geo-50-s6':1,'geo-51-s6':1,'geo-53-s6':1,'geo-56-s6':1,'geo-57-s6':1},
     'Iqtisodiy bilim asoslari': {'iqt-26-s6':1,'iqt-27-s6':1,'iqt-28-s6':1,'iqt-29-s6':1,'iqt-30-s6':1,'iqt-31-s6':1,'iqt-32-s6':1,'iqt-33-s6':1,'iqt-34-s6':1,'iqt-35-s6':1,'iqt-36-s6':1,'iqt-37-s6':1,'iqt-38-s6':1,'iqt-39-s6':1,'iqt-40-s6':1,'iqt-41-s6':1,'iqt-42-s6':1,'iqt-43-s6':1,'iqt-44-s6':1,'iqt-45-s6':1,'iqt-46-s6':1,'iqt-47-s6':1,'iqt-48-s6':1,'iqt-49-s6':1,'iqt-50-s6':1},
-    'Tadbirkorlik asoslari': {'tad-26-s6':1,'tad-27-s6':1,'tad-28-s6':1,'tad-29-s6':1,'tad-30-s6':1,'tad-31-s6':1,'tad-32-s6':1,'tad-33-s6':1,'tad-34-s6':1,'tad-35-s6':1,'tad-36-s6':1,'tad-37-s6':1,'tad-38-s6':1,'tad-39-s6':1,'tad-40-s6':1,'tad-41-s6':1,'tad-42-s6':1,'tad-43-s6':1,'tad-44-s6':1,'tad-45-s6':1,'tad-46-s6':1,'tad-47-s6':1,'tad-48-s6':1,'tad-49-s6':1,'tad-50-s6':1}
+    'Tadbirkorlik asoslari': {'tad-26-s6':1,'tad-27-s6':1,'tad-28-s6':1,'tad-29-s6':1,'tad-30-s6':1,'tad-31-s6':1,'tad-32-s6':1,'tad-33-s6':1,'tad-34-s6':1,'tad-35-s6':1,'tad-36-s6':1,'tad-37-s6':1,'tad-38-s6':1,'tad-39-s6':1,'tad-40-s6':1,'tad-41-s6':1,'tad-42-s6':1,'tad-43-s6':1,'tad-44-s6':1,'tad-45-s6':1,'tad-46-s6':1,'tad-47-s6':1,'tad-48-s6':1,'tad-49-s6':1,'tad-50-s6':1},
+    'Matematika': {'mat-41-s6':1,'mat-42-s6':1,'mat-43-s6':1,'mat-44-s6':1,'mat-45-s6':1,'mat-46-s6':1,'mat-47-s6':1,'mat-48-s6':1,'mat-49-s6':1,'mat-50-s6':1,'mat-51-s6':1,'mat-52-s6':1,'mat-53-s6':1,'mat-54-s6':1,'mat-56-s6':1,'mat-57-s6':1,'mat-58-s6':1,'mat-59-s6':1,'mat-60-s6':1,'mat-krs-11-s6':1,'mat-krs-12-s6':1,'mat-krs-13-s6':1,'mat-krs-14-s6':1,'mat-krs-15-s6':1,'tm-mat-6-1':1,'tm-mat-6-2':1,'tm-mat-6-3':1,'tm-mat-6-4':1,'tm-mat-6-5':1,'tm-mat-6-6':1,'tm-mat-6-7':1,'tm-mat-6-8':1,'tm-mat-6-9':1,'tm-mat-6-10':1,'tm-mat-6-11':1,'tm-mat-6-12':1,'tm-mat-6-13':1,'tm-mat-6-14':1,'tm-mat-6-15':1,'vz-mat-2-s6':1,'vz-mat-4-s6':1,'vz-mat-6-s6':1,'vz-mat-8-s6':1,'vz-mat-10-s6':1,'vz-mat-12-s6':1,'vz-mat-14-s6':1,'vz-mat-16-s6':1,'vz-mat-18-s6':1,'vz-mat-20-s6':1,'vz-mat-22-s6':1,'vz-mat-24-s6':1,'vz-mat-26-s6':1,'vz-mat-28-s6':1,'vz-mat-30-s6':1},
+    'Informatika': {'inf-41-s6':1,'inf-42-s6':1,'inf-43-s6':1,'inf-44-s6':1,'inf-45-s6':1,'inf-46-s6':1,'inf-47-s6':1,'inf-48-s6':1,'inf-49-s6':1,'inf-51-s6':1,'inf-52-s6':1,'inf-53-s6':1,'inf-54-s6':1,'inf-55-s6':1,'inf-56-s6':1,'inf-58-s6':1,'inf-59-s6':1,'inf-60-s6':1,'inf-krs-11-s6':1,'inf-krs-12-s6':1,'inf-krs-13-s6':1,'inf-krs-14-s6':1,'inf-krs-15-s6':1,'tm-inf-6-1':1,'tm-inf-6-2':1,'tm-inf-6-3':1,'tm-inf-6-4':1,'tm-inf-6-5':1,'tm-inf-6-6':1,'tm-inf-6-7':1,'tm-inf-6-9':1,'tm-inf-6-10':1,'tm-inf-6-11':1,'tm-inf-6-12':1,'tm-inf-6-13':1,'tm-inf-6-14':1,'tm-inf-6-15':1},
+    'English': {'eng-41-s6':1,'eng-42-s6':1,'eng-43-s6':1,'eng-44-s6':1,'eng-45-s6':1,'eng-46-s6':1,'eng-47-s6':1,'eng-48-s6':1,'eng-49-s6':1,'eng-50-s6':1,'eng-51-s6':1,'eng-52-s6':1,'eng-53-s6':1,'eng-54-s6':1,'eng-55-s6':1,'eng-56-s6':1,'eng-57-s6':1,'eng-58-s6':1,'eng-59-s6':1,'eng-60-s6':1,'eng-krs-11-s6':1,'eng-krs-12-s6':1,'eng-krs-13-s6':1,'eng-krs-14-s6':1,'eng-krs-15-s6':1,'tm-eng-6-1':1,'tm-eng-6-2':1,'tm-eng-6-3':1,'tm-eng-6-4':1,'tm-eng-6-5':1,'tm-eng-6-6':1,'tm-eng-6-7':1,'tm-eng-6-8':1,'tm-eng-6-9':1,'tm-eng-6-10':1,'tm-eng-6-11':1,'tm-eng-6-12':1,'tm-eng-6-15':1}
   };
   function hybridPool(subject) { var c = canonSubject(subject); var p = c && HYBRID_POOL[c]; if (!p) return null; return Array.isArray(p) ? p : Object.keys(p); }
   function hybridCount(subject) { var c = canonSubject(subject); return (c && HYBRID[c]) || 0; }
@@ -133,7 +144,7 @@
   }
 
   // ---- matnni normallashtirish (kirill -> lotin) va rubrika bo'yicha baholash ----
-  var CYR = { 'а':'a','б':'b','в':'v','г':'g','д':'d','е':'e','ё':'yo','ж':'j','з':'z','и':'i','й':'y','к':'k','л':'l','м':'m','н':'n','о':'o','п':'p','р':'r','с':'s','т':'t','у':'u','ф':'f','х':'x','ц':'ts','ч':'ch','ш':'sh','щ':'sh','ъ':'','ы':'i','ь':'','э':'e','ю':'yu','я':'ya','ў':'o','қ':'q','ғ':'g','ҳ':'h','ӧ':'o','ö':'o','ş':'sh','ç':'ch','ğ':'g' };
+  var CYR = { 'а':'a','б':'b','в':'v','г':'g','д':'d','е':'e','ё':'yo','ж':'j','з':'z','и':'i','й':'y','к':'k','л':'l','м':'m','н':'n','о':'o','п':'p','р':'r','с':'s','т':'t','у':'u','ф':'f','х':'x','ц':'ts','ч':'ch','ш':'sh','щ':'sh','ъ':'','ы':'i','ь':'','э':'e','ю':'yu','я':'ya','ў':'o','қ':'q','ғ':'g','ҳ':'h','ӧ':'o','ö':'o','ş':'sh','ç':'ch','ğ':'g','ä':'a','ü':'u','ß':'ss','é':'e','è':'e','ê':'e','ë':'e','à':'a','â':'a','î':'i','ï':'i','ô':'o','û':'u','ù':'u','œ':'oe','æ':'ae','ÿ':'y' };
   function norm(t) {
     var s = String(t || '').toLowerCase();
     var o = '';
@@ -149,7 +160,7 @@
     return any || [];
   }
 
-  var NEG = { emas: 1, yoq: 1, yoqdir: 1, qilmayman: 1, bermayman: 1, olmayman: 1, kerakmas: 1, shartemas: 1, otkazmayman: 1, qoymayman: 1, net: 1, ne: 1, nelzya: 1, bez: 1 };
+  var NEG = { emas: 1, yoq: 1, yoqdir: 1, qilmayman: 1, bermayman: 1, olmayman: 1, kerakmas: 1, shartemas: 1, otkazmayman: 1, qoymayman: 1, net: 1, ne: 1, nelzya: 1, bez: 1, not: 1, dont: 1, never: 1, nicht: 1, kein: 1, keine: 1, keinen: 1, pas: 1, jamais: 1 };
   // javobni 1)-4) bandlarga bo'lish (mezon i -> i-band)
   function splitParts(text) {
     var re = /(?:^|[\s;:.,!?])([1-4])\s*[\)\.:]/g, m, marks = [];
@@ -163,7 +174,7 @@
     return parts;
   }
   // Yozma topshiriq 1)–4) bandlar bilan yozilishi kerakmi (differensiatsiya topshirig'ida bandlar yo'q)
-  function needsParts(q) { return !!q && q.ctype !== 'mcq' && String(q.blockKey || '').replace(/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad)_/, '') !== 'farq'; }
+  function needsParts(q) { return !!q && q.ctype !== 'mcq' && String(q.blockKey || '').replace(/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra)_/, '') !== 'farq'; }
   // Har bir band holati: 'ok' (raqami bor va ichida matn yozilgan), 'empty' (raqami bor, matni yo'q), 'none' (raqami yo'q)
   function bandState(text) {
     text = String(text || '');
@@ -192,7 +203,7 @@
   }
   function countWords(text, taskText) { return dropCopied(words(stripMarks(text)), taskTri(taskText)).length; }
   function copiedWords(text, taskText) { var W = words(stripMarks(text)); return W.length - dropCopied(W, taskTri(taskText)).length; }
-  var GENERIC = /^(oquvch|dars|mashgul|topshiriq|mezon|baho|baholash|natija|maqsad|sinf|kerak|boshqa|qanday|yozing|hamma|uchenik|urok|zadani|kriter|otsenk|rezultat|tsel|klass|nuzhno|drug|kak|napish)/;
+  var GENERIC = /^(oquvch|dars|mashgul|topshiriq|mezon|baho|baholash|natija|maqsad|sinf|kerak|boshqa|qanday|yozing|hamma|uchenik|urok|zadani|kriter|otsenk|rezultat|tsel|klass|nuzhno|drug|kak|napish|student|pupil|learner|lesson|teacher|criteri|assess|result|object|class|schuler|unterricht|lehrer|aufgab|klasse|eleve|lecon|cours|classe|tache|enseign)/;
   // aniq element: son yoki case matnidagi aniq so'z (mavzu, asbob, o'quvchi holati)
   function hasConcrete(partWords, caseWords) {
     for (var i = 0; i < partWords.length; i++) {
@@ -260,14 +271,14 @@
     var copyShare = W0 ? (W0 - W.length) / W0 : 0;
     // Ona tili va Boshlang'ich ta'lim: vaziyat matnini ko'chirib qo'yish (3 so'zli ketma-ketliklarning yarmidan ko'pi) — 0 ball
     var caseShare = 0;
-    if (/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad)_/.test(String(blockKey)) && caseText && W.length) {
+    if (/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra)_/.test(String(blockKey)) && caseText && W.length) {
       var CT = words(caseText), ctri = {}, cm = {};
       for (var ci = 0; ci + 3 <= CT.length; ci++) ctri[CT[ci] + ' ' + CT[ci + 1] + ' ' + CT[ci + 2]] = 1;
       for (var cj = 0; cj + 3 <= W.length; cj++) if (ctri[W[cj] + ' ' + W[cj + 1] + ' ' + W[cj + 2]]) { cm[cj] = 1; cm[cj + 1] = 1; cm[cj + 2] = 1; }
       caseShare = Object.keys(cm).length / W.length;
     }
     var parts = splitParts(text);
-    var numbered = String(blockKey).replace(/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad)_/, '') !== 'farq';       // differensiatsiya topshirig'ida raqamli bandlar yo'q
+    var numbered = String(blockKey).replace(/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra)_/, '') !== 'farq';       // differensiatsiya topshirig'ida raqamli bandlar yo'q
     var cw = {};
     words(caseText || '').forEach(function (w) { if (w.length >= 6) cw[w.slice(0, 6)] = 1; });
     var vals = [], allUsed = {};
@@ -384,9 +395,9 @@
     var imgBox = document.getElementById('questionImageBox'); if (imgBox) imgBox.style.display = 'none';
     if (box) {
       box.style.display = 'block';
-      box.innerHTML = '<div style="font-size:0.78rem; font-weight:800; letter-spacing:.04em; color:#2563eb; margin-bottom:0.3rem;">📌 PEDAGOGIK VAZIYAT (' + esc(q.topic) + ') — topshiriq ' + pos + '/' + perBlock + '</div>' + esc(q.caseText);
+      box.innerHTML = '<div style="font-size:0.78rem; font-weight:800; letter-spacing:.04em; color:#2563eb; margin-bottom:0.3rem;">📌 PEDAGOGIK VAZIYAT (' + (RAWC(q) ? '<span data-raw="1">' + esc(q.topic) + '</span>' : esc(q.topic)) + ') — topshiriq ' + pos + '/' + perBlock + '</div>' + (RAWC(q) ? '<span data-raw="1">' + esc(q.caseText) + '</span>' : esc(q.caseText));
       if (q.blockIdx === 0 && q.itemIdx === 0) {
-        box.innerHTML += `<details open style="margin-top:0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:10px; font-size:0.92rem; line-height:1.55; overflow:hidden;"><summary style="cursor:pointer; padding:0.6rem 0.9rem; font-weight:800; color:#1d4ed8; background:#eff6ff;">ℹ️ Bu mashg'ulot qanday ishlanadi</summary><div style="padding:0.6rem 0.9rem 0.8rem;"><div style="margin-bottom:0.5rem;"><b>📋 Tuzilishi.</b> 5 ta pedagogik vaziyat. Har birida 4 ta test va 1 ta yozma topshiriq. Jami 25 topshiriq${hybridCount(st.teacherInfo && st.teacherInfo.subject) ? ' (undan oldin ' + hybridCount(st.teacherInfo.subject) + ' ta fan savoli beriladi)' : ''}, vaqt — <b>${timeLimitFor(st.teacherInfo && st.teacherInfo.subject)} daqiqa</b>.</div><div style="margin-bottom:0.5rem;"><b>✅ Test.</b> To'g'ri javob — 1 ball, qisman to'g'ri — 0,5 ball, noto'g'ri — 0 ball.</div><div style="margin-bottom:0.5rem;"><b>✍️ Yozma topshiriq.</b> Javobni o'zingiz yozing (kamida 40 so'z). Nusxa ko'chirib qo'yish mumkin emas. Javobni 1)–4) bandlar bo'yicha, raqam qo'yib yozing: har bir band alohida baholanadi (har biri 0,25 ball, jami 1 ball). Bandlarga ajratilmagan javob mazmuni to'g'ri bo'lsa ham ko'pi bilan 0,5 ball oladi. Har bandda aniq misol keltiring (son, sinf, mavzu, asbob yoki o'quvchi holati). 15 so'zdan kam javobga ball berilmaydi, 25 so'zdan kam javob ko'pi bilan 0,25 ball oladi.</div><div style="margin-bottom:0.5rem;"><b>⌨️ Yozuv.</b> Lotin yoki kirill — istalgan klaviaturada yozish mumkin, ikkalasi ham bir xil baholanadi.</div><div><b>📊 Natija.</b> Tugatgandan so'ng darhol ko'rsatiladi: ball, foiz va har bir topshiriq raqami yonida belgi (✓ to'g'ri, ◐ qisman, ✗ xato). Yozma javob ballari dastlabki hisoblanadi va keyinroq aniqlashtirilishi mumkin.</div></div></details>`;
+        box.innerHTML += `<details open style="margin-top:0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:10px; font-size:0.92rem; line-height:1.55; overflow:hidden;"><summary style="cursor:pointer; padding:0.6rem 0.9rem; font-weight:800; color:#1d4ed8; background:#eff6ff;">ℹ️ Bu mashg'ulot qanday ishlanadi</summary><div style="padding:0.6rem 0.9rem 0.8rem;"><div style="margin-bottom:0.5rem;"><b>📋 Tuzilishi.</b> 5 ta pedagogik vaziyat. Har birida 4 ta test va 1 ta yozma topshiriq. Jami 25 topshiriq${hybridCount(st.teacherInfo && st.teacherInfo.subject) ? ' (undan oldin ' + hybridCount(st.teacherInfo.subject) + ' ta fan savoli beriladi)' : ''}, vaqt — <b>${timeLimitFor(st.teacherInfo && st.teacherInfo.subject)} daqiqa</b>.</div><div style="margin-bottom:0.5rem;"><b>✅ Test.</b> To'g'ri javob — 1 ball, qisman to'g'ri — 0,5 ball, noto'g'ri — 0 ball.</div><div style="margin-bottom:0.5rem;"><b>✍️ Yozma topshiriq.</b> Javobni o'zingiz yozing (kamida 40 so'z). Nusxa ko'chirib qo'yish mumkin emas. Javobni 1)–4) bandlar bo'yicha, raqam qo'yib yozing: har bir band alohida baholanadi (har biri 0,25 ball, jami 1 ball). Bandlarga ajratilmagan javob mazmuni to'g'ri bo'lsa ham ko'pi bilan 0,5 ball oladi. Har bandda aniq misol keltiring (son, sinf, mavzu, asbob yoki o'quvchi holati). 15 so'zdan kam javobga ball berilmaydi, 25 so'zdan kam javob ko'pi bilan 0,25 ball oladi.</div><div style="margin-bottom:0.5rem;"><b>⌨️ Yozuv.</b> Lotin yoki kirill — istalgan klaviaturada yozish mumkin, ikkalasi ham bir xil baholanadi.</div>${FLANG(q) ? '<div style="margin-bottom:0.5rem;"><b>🌐 Til.</b> Yozma javobni ' + FLANG(q) + " tilida yoki o'zbek tilida yozish mumkin, ikkalasi ham bir xil baholanadi.</div>" : ''}<div><b>📊 Natija.</b> Tugatgandan so'ng darhol ko'rsatiladi: ball, foiz va har bir topshiriq raqami yonida belgi (✓ to'g'ri, ◐ qisman, ✗ xato). Yozma javob ballari dastlabki hisoblanadi va keyinroq aniqlashtirilishi mumkin.</div></div></details>`;
       }
     }
     if (isOna(q)) { yyTree(box); yyTree(document.getElementById('currentQGrade')); }
@@ -483,7 +494,7 @@
     var label = cls === 'correct' ? "✓ To'liq to'g'ri" : (cls === 'partial' ? '◐ Qisman (' + (Math.round(sc * 100) / 100) + ' ball)' : (ans ? "✗ Noto'g'ri" : '✗ Javobsiz'));
     var head = '';
     if (q.itemIdx === 0) {
-      head = '<div style="margin:0 0 0.6rem; padding:0.7rem 0.9rem; background:#eff6ff; border-left:5px solid #2563eb; border-radius:8px; font-size:0.92rem; line-height:1.5;"><b style="color:#2563eb;">📌 ' + esc(q.topic) + '</b><br>' + esc(q.caseText) + '</div>';
+      head = '<div style="margin:0 0 0.6rem; padding:0.7rem 0.9rem; background:#eff6ff; border-left:5px solid #2563eb; border-radius:8px; font-size:0.92rem; line-height:1.5;"><b style="color:#2563eb;">📌 ' + (RAWC(q) ? '<span data-raw="1">' + esc(q.topic) + '</span>' : esc(q.topic)) + '</b><br>' + (RAWC(q) ? '<span data-raw="1">' + esc(q.caseText) + '</span>' : esc(q.caseText)) + '</div>';
     }
     var body = '';
     if (q.ctype === 'mcq') {
@@ -506,7 +517,7 @@
         '<div style="margin-top:0.5rem; padding:0.5rem 0.75rem; background:var(--bg); border-radius:var(--radius-sm); font-size:0.82rem; color:var(--text-muted);">📖 <b>Eslatma:</b> ochiq javoblar dastlab avtomatik, so\'ng mutaxassis ko\'rigi bilan aniqlashtiriladi.</div>';
     }
     d.innerHTML = head +
-      '<div class="review-q-header"><span><b>' + (idx + 1) + '-topshiriq</b> (' + esc(q.topic) + ')</span><span style="font-weight:700; color:' + col + ';">' + label + '</span></div>' +
+      '<div class="review-q-header"><span><b>' + (idx + 1) + '-topshiriq</b> (' + (RAWC(q) ? '<span data-raw="1">' + esc(q.topic) + '</span>' : esc(q.topic)) + ')</span><span style="font-weight:700; color:' + col + ';">' + label + '</span></div>' +
       '<div class="review-q-text">' + esc(q.question) + '</div>' + body;
     if (isOna(q)) yyTree(d);
     return d;

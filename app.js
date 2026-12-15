@@ -2255,7 +2255,7 @@ function openFinishModal() {
     if (noParts.length) {
       caseNote += `<br><span style="color: #b45309; font-weight: 700;">🔢 ${noParts.join(', ')}-topshiriq javobida 1), 2), 3), 4) bandlarning hammasi to'ldirilmagan.</span> Bandlarga ajratilmagan javob 0,5 balldan oshmaydi, bo'sh qoldirilgan band esa ball olmaydi. Orqaga qaytib, har bir bandni yangi qatordan o'z raqami bilan boshlab to'ldiring.`;
     }
-    if (state.activeQuestions.some(q => q.isCase && /^(ona|bsh|tar|huq|trb|bio|kim|fiz|geo|iqt|tad)-/.test(String(q.caseId || ''))) && CaseEngine.yy) caseNote = CaseEngine.yy(caseNote);
+    if (state.activeQuestions.some(q => q.isCase && /^(ona|bsh|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra)-/.test(String(q.caseId || ''))) && CaseEngine.yy) caseNote = CaseEngine.yy(caseNote);
   }
 
   const warnEl = document.getElementById('modalWarningText');
@@ -2561,7 +2561,7 @@ function shuffleQuestionOptions(q) {
     // Rasmli savol: variantlar rasmning özida, tugmalarda «A variant» yozuvi — harf almaşmasin
     if (q.image && keys.every(k => /^[A-D]\s*variant$/i.test(q.options[k].trim()))) return q;
     const txt = keys.map(k => q.options[k]).join(' | ');
-    if (/barcha|hammasi|hamma javob|yuqoridagi|hech biri|birortasi|to'g'ri javob yo'q|\b[A-D]\s*(va|hamda|,|va\/yoki)\s*[A-D]\b|\b[A-D]\s*,\s*[A-D]\b/i.test(txt)) return q;
+    if (/barcha|barça|hammasi|hamma javob|yuqoridagi|hech biri|heç biri|birortasi|to'g'ri javob yo'q|töğri javob yöq|\b[A-D]\s*(va|hamda|,|va\/yoki)\s*[A-D]\b|\b[A-D]\s*,\s*[A-D]\b/i.test(txt)) return q;
     const orig = String(q.answer).toUpperCase();
     if (!keys.includes(orig)) return q;
     const order = keys.slice();
@@ -3741,7 +3741,7 @@ function renderTeachersMonitoringTable(rows) {
 // ==========================================================
 let monQMap = null;
 function monQuestionById(id) {
-  if (/^(tex|san|mus|ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad)-\d-\d-\d$/.test(id || '') && window.CaseEngine) return CaseEngine.byId(id);
+  if (/^(tex|san|mus|ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra)-\d-\d-\d$/.test(id || '') && window.CaseEngine) return CaseEngine.byId(id);
   if (!monQMap) {
     monQMap = new Map();
     (window.QUESTIONS_DB || []).forEach(q => { if (q && q.id) monQMap.set(q.id, q); });

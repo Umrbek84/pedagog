@@ -3738,10 +3738,10 @@ window.QUESTIONS_DB = [
     "topic": "6-grade Grammar. Questions with 'Wh-'",
     "question": "Which question word is used to ask about a place or location?",
     "options": {
-      "D": "Where",
-      "A": "Who",
+      "A": "Which",
       "B": "Why",
-      "C": "When"
+      "C": "When",
+      "D": "Where"
     },
     "answer": "D",
     "explanation": "'Where' asks about location; 'When' asks about time; 'Why' asks about reason."
@@ -3823,10 +3823,10 @@ window.QUESTIONS_DB = [
     "topic": "8-grade Grammar. Countable and Uncountable nouns",
     "question": "Which of the following nouns is uncountable and takes 'much' or 'little'?",
     "options": {
+      "A": "opportunity",
+      "B": "suitcase",
       "C": "information",
-      "A": "apple",
-      "B": "table",
-      "D": "book"
+      "D": "vegetable"
     },
     "answer": "C",
     "explanation": "'Information' is an uncountable noun in English; it cannot be made plural with -s."
@@ -3837,13 +3837,13 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "grade_span": "1-11",
-    "topic": "9-grade Grammar. Modal verbs of deduction",
-    "question": "«Look at the dark clouds! It _______ rain soon.» Which form best expresses a prediction based on present evidence?",
+    "topic": "9-grade Grammar. Future: 'be going to' for predictions",
+    "question": "'Look at the dark clouds! It _______ rain soon.' Which form best expresses a prediction based on present evidence?",
     "options": {
-      "D": "is going to",
-      "A": "can't",
+      "A": "is unlikely to",
       "B": "shouldn't",
-      "C": "might not"
+      "C": "might not",
+      "D": "is going to"
     },
     "answer": "D",
     "explanation": "Visible present evidence ('look at the dark clouds') uses 'is going to' for future predictions."
@@ -3857,10 +3857,10 @@ window.QUESTIONS_DB = [
     "topic": "9-grade Grammar. Used to + infinitive",
     "question": "What does 'I used to play the piano' imply about the speaker's present habit?",
     "options": {
-      "A": "The speaker played the piano in the past, but does not play it now",
-      "B": "The speaker still plays the piano every day",
-      "C": "The speaker will play the piano in the future",
-      "D": "The speaker is currently learning the piano"
+      "A": "The speaker played the piano in the past but does not play now",
+      "B": "The speaker still plays the piano every day, as in the past",
+      "C": "The speaker has not played yet but will start in the future",
+      "D": "The speaker is currently taking piano lessons for the first time"
     },
     "answer": "A",
     "explanation": "'Used to + verb' describes a past habit or state that is no longer true in the present."
@@ -3872,7 +3872,7 @@ window.QUESTIONS_DB = [
     "difficulty": "medium",
     "grade_span": "1-11",
     "topic": "10-grade Grammar. So vs Such",
-    "question": "Choose the correct words: 'It was _______ a beautiful day that we decided to go for a picnic.'",
+    "question": "Choose the correct word: 'It was _______ a beautiful day that we decided to go for a picnic.'",
     "options": {
       "B": "such",
       "A": "too",
@@ -3925,8 +3925,8 @@ window.QUESTIONS_DB = [
     "topic": "10-grade Vocabulary. Suffixes",
     "question": "Which suffix turns the noun 'danger' into an adjective?",
     "options": {
-      "B": "-ous (dangerous)",
       "A": "-ment",
+      "B": "-ous",
       "C": "-ly",
       "D": "-tion"
     },
@@ -4023,16 +4023,16 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'lim jarayonida generativ sun'iy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanishda 'akademik halollik' tamoyili nimani talab qiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Ingliz tili darsida öquvçilar ChatGPT yoki Ustoz AI yordamida inglizça esse (essay) yozganda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
-      "B": "AI yaratgan ma'lumot yoki g'oyadan foydalanilganda manbani ochiq ko'rsatish va mualliflik huquqini hurmat qilish",
-      "A": "Sun'iy intellektdan foydalanishni sinfda butunlay yashirin saqlash",
-      "C": "Barcha dars ishlanmalarini faqat sun'iy intellektga yozdirib, o'qituvchi tahlilidan o'tkazmaslik",
-      "D": "AI yozgan insho yoki referatni o'zining mualliflik ishi sifatida to'g'ridan-to'g'ri topshirish"
+      "A": "Ingliz tili darsida AIdan foydalanilganini öqituvçi va sinfdoşlardan butunlay yaşirin saqlaş",
+      "B": "Esseda AI bergan ğoya yoki jumlalardan foydalanilganini oçiq körsatiş va mualliflik huquqini hurmat qiliş",
+      "C": "Barça esse mavzularini AIga yozdirib, ularni öqituvçi tahlilidan ötkazmasdan baholaşga topşiriş",
+      "D": "AI yozgan inglizça esseni grammatik jihatdan tuzatib, öz mualliflik işi sifatida töğridan-töğri öqituvçiga topşiriş"
     },
     "answer": "B",
-    "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
+    "explanation": "3-ILOVA: Akademik halollik AI vositalaridan olingan kontent (ğoya, jumla, matn) manbasini şaffof körsatişni va plagiatga yöl qöymaslikni talab etadi; bu ingliz tilidagi esse va boşqa yozma işlarga ham taalluqli.",
     "difficulty": "medium"
   },
   {
@@ -4040,16 +4040,16 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Sun'iy intellekt modellarida uchraydigan 'gallyutsinatsiya' (hallucination) tushunchasi nimani anglatadi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Ingliz tili öqituvçisi AIdan grammatika qoidasi, iqtibos (quotation) yoki manba söraganda uçraydigan «gallyutsinatsiya» (hallucination) nimani anglatadi?",
     "options": {
-      "C": "Tizimning mutlaqo to'qima, haqiqatga to'g'ri kelmaydigan ma'lumotlarni ishonchli ohangda yaratib berishi",
-      "A": "Dasturning tez va xatosiz ishlash ko'rsatkichining ortishi",
-      "B": "Matn shrifti va formatining buzilib ko'rinishi",
-      "D": "O'quvchining kompyuter oldida charchab qolishi"
+      "A": "AI inglizça matnni öquvçi darajasiga moslab, soddalaştirib va qisqartirib qayta yozib berişi",
+      "B": "AI javobida inglizça matn şrifti, formati va tiniş belgilarining buzilib körinişi",
+      "C": "AI mavjud bölmagan qoida, iqtibos yoki manbani işonçli ohangda haqiqatdek töqib berişi",
+      "D": "AI bir xil sörovga har safar boşqaça, lekin töğri va asosli javoblar berişi"
     },
     "answer": "C",
-    "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
+    "explanation": "AI gallyutsinatsiyasi — modelning mavjud bölmagan soxta fakt, qoida yoki manbani haqiqat deb taqdim etişi. Şuning uçun ingliz tili öqituvçisi AI bergan qoida va iqtiboslarni luğat hamda işonçli grammatika manbalari orqali tekşiradi.",
     "difficulty": "medium"
   },
   {
@@ -4057,16 +4057,16 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda o'quvchilar shaxsiy ma'lumotlari (privacy) xavfsizligini ta'minlashda o'qituvchining qaysi harakati qat'iyan man etiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Ingliz tili öqituvçisi öquvçilar yozgan inglizça esselarni AI yordamida tekşirmoqçi. Şaxsiy maʼlumotlar xavfsizligi nuqtai nazaridan qaysi harakat qatʼiyan man etiladi?",
     "options": {
-      "D": "O'quvchilarning ismi, familiyasi, yashash manzili va shaxsiy ma'lumotlarini ochiq AI platformalariga kiritish",
-      "A": "Ta'limiy maqsadlar uchun shaxssizlashtirilgan namunaviy savollar tuzish",
-      "B": "Faqat umumiy mavzular bo'yicha mashqlar yaratish uchun so'rov kiritish",
-      "C": "O'quvchilarga raqamli xavfsizlik va ma'lumotlar himoyasi qoidalarini tushuntirish"
+      "A": "Esselardan ism-familiya va boşqa şaxsiy maʼlumotlarni olib taşlab, faqat matnni AIga grammatik tekşiruvga beriş",
+      "B": "AI yordamida umumiy mavzular böyiça inglizça maşqlar va namunaviy matnlar yaratiş uçun sörov kiritiş",
+      "C": "Öquvçilarga ingliz tili darsida raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş",
+      "D": "Öquvçilarning ism-familiyasi, manzili va şaxsiy maʼlumotlari yozilgan esselarni oçiq AI platformasiga yuklaş"
     },
     "answer": "D",
-    "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
+    "explanation": "Şaxsiy daxlsizlik va şaxsga doir maʼlumotlar himoyasi talablariga köra, öquvçilarning şaxsiy maʼlumotlarini oçiq AI tizimlariga yuklaş qatʼiyan taqiqlanadi; esselar faqat şaxssizlaştirilgan holda tekşirilişi mumkin.",
     "difficulty": "medium"
   },
   {
@@ -4074,16 +4074,16 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "English darslarida o'quvchilarning sun'iy intellekt vositalarida tayyorlangan mustaqil ishlarini baholashda pedagog qaysi eng ishonchli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Ingliz tili öqituvçisi AI yordamida tayyorlangan bölişi mumkin bölgan mustaqil işni (esse, taqdimot) baholaganda öquvçining kognitiv mustaqilligini qaysi eng işonçli usulda aniqlaydi?",
     "options": {
-      "A": "Olingan natijani og'zaki himoya qildirish, dalillash jarayoni va shaxsiy tanqidiy xulosalarni tekshirish",
-      "B": "Matn chiroyli shriftda rasmiylashtirilganiga qarab yuqori ball qo'yish",
-      "C": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholash",
-      "D": "Faqat onlayn plagiat tekshiruvchi dastur foiziga ko'r-ko'rona ishonish"
+      "A": "Öquvçiga işini inglizça oğzaki himoya qildirib, dalillari va şaxsiy tanqidiy xulosalarini tekşiriş",
+      "B": "Esse inglizça çiroyli şriftda va xatosiz rasmiylaştirilganiga qarab unga yuqori ball qöyiş",
+      "C": "Esse hajmiga va undagi murakkab akademik inglizça söz hamda atamalar soniga qarab baholaş",
+      "D": "Faqat onlayn AI-detektor dasturi körsatgan foizga töla tayanib, öquvçi bilan suhbat va boşqa usullarni qöllamaslik"
     },
     "answer": "A",
-    "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni o'quvchi qanchalik chuqur tushungani, dalillay olishi va himoya qila olishi orqali aniqlanadi.",
+    "explanation": "Haqiqiy bilim va kognitiv mustaqillik öquvçi AI bergan javobni qançalik çuqur tuşungani, uni inglizça dalillay olişi va himoya qila olişi orqali aniqlanadi.",
     "difficulty": "hard"
   },
   {
@@ -4091,16 +4091,16 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda sun'iy intellektning 'tarafkashligi' (algorithmic bias) qanday xavf tug'diradi va pedagog undan qanday himoyalanishi lozim?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "AI yaratgan inglizça matn va maşqlarda uçraydigan «algoritmik tarafkaşlik» (algorithmic bias) qanday xavf tuğdiradi va ingliz tili öqituvçisi undan qanday himoyalanişi lozim?",
     "options": {
-      "C": "O'rgatilgan ma'lumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berishi mumkin; pedagog har bir javobni xolis tekshirishi kerak",
-      "A": "Sun'iy intellekt hech qachon xato qilmaydi, shuning uchun pedagog uning xulosalariga to'liq ishonishi shart",
-      "B": "Sun'iy intellekt faqat kompyuter protsessorini qizdirib yuborishi mumkin; buning uchun sovutgichni yoqish kerak",
-      "D": "Faqat bir xil modeldan foydalanib, boshqa muqobil manbalarga murojaat qilmaslik lozim"
+      "A": "AI tayyorlagan inglizça matnlar hamişa betaraf böladi, şuning uçun öqituvçi ularni tekşirmasdan darsda işlataverişi mumkin",
+      "B": "Tarafkaşlik faqat inglizça matnlardagi imlo va grammatik xatolarni anglatadi; uni oddiy imlo tekşirgiç dasturi tuzatadi",
+      "C": "Öqitiş maʼlumotlaridagi stereotiplar tufayli AI matnlari bir tomonlama bölişi mumkin; öqituvçi ularni xolis tekşirib, tahrirlaşi kerak",
+      "D": "Xavfni kamaytiriş uçun faqat bitta tanlangan AI modelidan foydalanib, boşqa muqobil manbalar, darsliklar va luğatlarga murojaat qilmaslik kerak"
     },
     "answer": "C",
-    "explanation": "Algoritmik tarafkashlik jamiyatdagi mavjud stereotiplarni takrorlashi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarishi shart.",
+    "explanation": "Algoritmik tarafkaşlik jamiyatdagi stereotiplarni (masalan, kasb, jins yoki millatga oid) AI matnlarida takrorlaşi mumkin. Ingliz tili öqituvçisi doimo tanqidiy filtr vazifasini bajarişi şart.",
     "difficulty": "hard"
   },
   {
@@ -8785,15 +8785,15 @@ window.QUESTIONS_DB = [
     "difficulty": "easy",
     "grade_span": "5-11",
     "topic": "5-sinf Informatika. Kompyuter qurilmalari",
-    "question": "Quyidagi qurilmalardan qaysi biri axborotni kiritish qurilmasi hisoblanadi?",
+    "question": "Quyidagilardan qaysi biri axborotni kiritiş qurilmalari hisoblanadi?",
     "options": {
-      "A": "Klaviatura va sichqoncha",
-      "B": "Printer",
-      "C": "Monitor",
-      "D": "Karnay (dinamik)"
+      "A": "Klaviatura va siçqonça",
+      "B": "Printer va plotter",
+      "C": "Monitor va proyektor",
+      "D": "Karnay (dinamik) va quloqçin"
     },
     "answer": "A",
-    "explanation": "Klaviatura, sichqoncha, skaner kiritish qurilmalari; monitor, printer, dinamik esa chiqarish qurilmalaridir."
+    "explanation": "Klaviatura, siçqonça, skaner — kiritiş qurilmalari; monitor, proyektor, printer, plotter, karnay va quloqçin esa çiqariş qurilmalaridir."
   },
   {
     "id": "inf-42-s6",
@@ -8802,15 +8802,15 @@ window.QUESTIONS_DB = [
     "difficulty": "easy",
     "grade_span": "5-11",
     "topic": "6-sinf Axborot turlari",
-    "question": "Inson sezgi a'zolari orqali qabul qilinadigan axborotning eng katta qismini (taxminan 80-90%) qaysi a'zo orqali oladi?",
+    "question": "Inson sezgi aʼzolari orqali qabul qilinadigan axborotning eng katta qismini (taxminan 80–90%) qaysi aʼzo orqali oladi?",
     "options": {
-      "B": "Ko'rish a'zosi (ko'z) orqali",
-      "A": "Eshitish a'zosi (quloq) orqali",
-      "C": "Sezish (teri) orqali",
-      "D": "Ta'm bilish (til) orqali"
+      "A": "Eşitiş aʼzosi (quloq) orqali",
+      "B": "Köriş aʼzosi (köz) orqali",
+      "C": "Teri (teginiş) orqali",
+      "D": "Taʼm biliş aʼzosi (til) orqali"
     },
     "answer": "B",
-    "explanation": "Vizual axborot inson idrokining asosiy qismini tashkil qiladi."
+    "explanation": "Köriş orqali olinadigan (vizual) axborot inson idrokining asosiy qismini taşkil qiladi."
   },
   {
     "id": "inf-43-s6",
@@ -8818,16 +8818,16 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "6-sinf Dasturiy ta'minot. Operatsion tizim",
-    "question": "Kompyuter apparat vositalari va foydalanuvchi o'rtasidagi muloqotni boshqaruvchi asosiy tizimli dastur nima?",
+    "topic": "6-sinf Dasturiy taʼminot. Operatsion tizim",
+    "question": "Kompyuter apparat vositalari va foydalanuvçi örtasidagi muloqotni boşqaruvçi asosiy tizimli dastur nima?",
     "options": {
-      "C": "Operatsion tizim (Windows, Linux, macOS)",
-      "A": "Brauzer",
-      "B": "Matn muharriri",
-      "D": "Antivirus"
+      "A": "Brauzer (Google Chrome, Firefox)",
+      "B": "Matn muharriri (Microsoft Word, Notepad)",
+      "C": "Operatsion tizim (Windows, Linux)",
+      "D": "Antivirus dasturi (Kaspersky)"
     },
     "answer": "C",
-    "explanation": "Operatsion tizim kompyuterning barcha resurslarini boshqaruvchi asosiy bazaviy dasturdir."
+    "explanation": "Operatsion tizim kompyuterning barça resurslarini boşqaruvçi va foydalanuvçi bilan muloqotni taʼminlovçi asosiy tizimli dasturdir."
   },
   {
     "id": "inf-44-s6",
@@ -8836,7 +8836,7 @@ window.QUESTIONS_DB = [
     "difficulty": "easy",
     "grade_span": "5-11",
     "topic": "7-sinf Informatika. MS PowerPoint",
-    "question": "MS PowerPoint dasturida tayyorlangan taqdimotni (slayd-shouni) boshidan namoyish qilish uchun qaysi klavish bosiladi?",
+    "question": "MS PowerPoint dasturida tayyorlangan taqdimotni (slayd-şouni) boşidan namoyiş qiliş uçun qaysi klaviş bosiladi?",
     "options": {
       "D": "F5",
       "A": "Enter",
@@ -8844,7 +8844,7 @@ window.QUESTIONS_DB = [
       "C": "F1"
     },
     "answer": "D",
-    "explanation": "F5 tugmasi taqdimotni 1-slayddan boshlab to'liq ekranda namoyish etishni boshlaydi."
+    "explanation": "F5 tugmasi taqdimotni 1-slayddan boşlab töliq ekranda namoyiş etadi (Shift + F5 — joriy slayddan)."
   },
   {
     "id": "inf-45-s6",
@@ -8853,15 +8853,15 @@ window.QUESTIONS_DB = [
     "difficulty": "easy",
     "grade_span": "5-11",
     "topic": "7-sinf Internet. Brauzerlar",
-    "question": "Internetdagi veb-saytlarni ko'rish uchun mo'ljallangan dasturlar qanday ataladi?",
+    "question": "Internetdagi veb-saytlarni köriş uçun möljallangan dasturlar qanday ataladi?",
     "options": {
+      "A": "Drayver (qurilmani boşqaruvçi dastur)",
       "B": "Brauzer (Chrome, Firefox, Edge)",
-      "A": "Drayver",
-      "C": "Dasturlash muhiti",
-      "D": "Arxivator"
+      "C": "Dasturlaş muhiti (IDLE, PyCharm)",
+      "D": "Arxivator (WinRAR, 7-Zip)"
     },
     "answer": "B",
-    "explanation": "Brauzerlar — veb-sahifalar kodi (HTML/CSS/JS)ni render qilib foydalanuvchiga ko'rsatuvchi dastur."
+    "explanation": "Brauzer — veb-sahifalar kodini (HTML, CSS, JavaScript) qayta işlab, foydalanuvçiga körsatuvçi dastur."
   },
   {
     "id": "inf-46-s6",
@@ -8870,15 +8870,15 @@ window.QUESTIONS_DB = [
     "difficulty": "easy",
     "grade_span": "5-11",
     "topic": "8-sinf Informatika. Qidiruv tizimlari",
-    "question": "Internetda axborot qidirish xizmatini ko'rsatuvchi eng ommabop global qidiruv tizimi qaysi?",
+    "question": "Internetda axborot qidiriş xizmatini körsatuvçi eng ommabop global qidiruv tizimi qaysi?",
     "options": {
+      "A": "Wikipedia",
+      "B": "Gmail",
       "C": "Google",
-      "A": "MS Excel",
-      "B": "VLC Player",
-      "D": "Adobe Photoshop"
+      "D": "YouTube"
     },
     "answer": "C",
-    "explanation": "Google — dunyodagi eng yirik internet qidiruv tizimidir."
+    "explanation": "Google — dunyodagi eng yirik internet qidiruv tizimi; Wikipedia — ensiklopediya, Gmail — elektron poçta xizmati, YouTube — video xizmati."
   },
   {
     "id": "inf-47-s6",
@@ -8886,16 +8886,16 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "8-sinf Informatika. Elektron pochta (Email)",
-    "question": "Elektron pochta manzilida foydalanuvchi nomi va pochta serveri domenini ajratib turuvchi maxsus belgi qaysi?",
+    "topic": "8-sinf Informatika. Elektron poçta (Email)",
+    "question": "Elektron poçta manzilida foydalanuvçi nomi va poçta serveri domenini ajratib turuvçi maxsus belgi qaysi?",
     "options": {
-      "D": "@ (tijorat 'et' belgisi)",
-      "A": "＄ (dollar)",
-      "B": "& (ampersand)",
-      "C": "# (panjara)"
+      "A": "$ (dollar belgisi)",
+      "B": "& (ampersand belgisi)",
+      "C": "# (panjara yoki xeş belgisi)",
+      "D": "@ («at», kuçukça belgisi)"
     },
     "answer": "D",
-    "explanation": "Email manzili tuzilishi: login@server.domain (masalan: user@gmail.com)."
+    "explanation": "Elektron poçta manzili tuzilişi: login@server.domen (masalan: user@gmail.com)."
   },
   {
     "id": "inf-48-s6",
@@ -8903,8 +8903,8 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "8-sinf Dasturlash. Python satrlar (String)",
-    "question": "Python dasturida s = 'Informatika' bo'lsa, len(s) funksiyasi qanday natija qaytaradi?",
+    "topic": "8-sinf Dasturlaş. Python satrlar (String)",
+    "question": "Python dasturida s = 'Informatika' bölsa, len(s) funksiyasi qanday natija qaytaradi?",
     "options": {
       "A": "11",
       "B": "10",
@@ -8912,7 +8912,7 @@ window.QUESTIONS_DB = [
       "D": "'I'"
     },
     "answer": "A",
-    "explanation": "'Informatika' so'zida 11 ta harf bor. len() funksiyasi satr uzunligini (belgilar sonini) qaytaradi."
+    "explanation": "'Informatika' sözida 11 ta harf bor. len() funksiyasi satr uzunligini (belgilar sonini) qaytaradi."
   },
   {
     "id": "inf-49-s6",
@@ -8920,7 +8920,7 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "9-sinf Dasturlash. Python ro'yxat indekslari",
+    "topic": "9-sinf Dasturlaş. Python röyxat indekslari",
     "question": "Python tilida mevalar = ['olma', 'anor', 'nok', 'shaftoli'] berilgan. mevalar[1] qaysi elementni bildiradi?",
     "options": {
       "C": "'anor'",
@@ -8929,7 +8929,7 @@ window.QUESTIONS_DB = [
       "D": "'olma'"
     },
     "answer": "C",
-    "explanation": "Python'da indekslash 0 dan boshlanadi: 0 - olma, 1 - anor, 2 - nok, 3 - shaftoli."
+    "explanation": "Python tilida indekslaş 0 dan boşlanadi: 0 — 'olma', 1 — 'anor', 2 — 'nok', 3 — 'shaftoli'."
   },
   {
     "id": "inf-50-s6",
@@ -8937,16 +8937,16 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "9-sinf Web dasturlash. CSS tushunchasi",
-    "question": "HTML hujjatidagi elementlarning tashqi ko'rinishi, rangi, shrifti va joylashuvini bezash uchun qaysi texnologiya xizmat qiladi?",
+    "topic": "9-sinf Veb-dasturlaş. CSS tuşunçasi",
+    "question": "HTML hujjatidagi elementlarning taşqi körinişi, rangi, şrifti va joylaşuvini bezaş uçun qaysi texnologiya xizmat qiladi?",
     "options": {
-      "D": "CSS (Kaskadli uslublar jadvali)",
-      "A": "BIOS",
-      "B": "SQL",
-      "C": "HTTP"
+      "A": "BIOS (bazaviy kiritiş-çiqariş tizimi)",
+      "B": "SQL (strukturalangan sörövlar tili)",
+      "C": "HTTP (gipermatn uzatiş protokoli)",
+      "D": "CSS (kaskadli uslublar jadvali)"
     },
     "answer": "D",
-    "explanation": "CSS (Cascading Style Sheets) veb-sahifalarning vizual dizaynini yaratish uchun qo'llaniladi."
+    "explanation": "CSS (Cascading Style Sheets) veb-sahifalarning vizual dizaynini yaratiş uçun qöllaniladi."
   },
   {
     "id": "inf-51-s6",
@@ -8954,8 +8954,8 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "9-sinf Informatika. Sanoq sistemalari",
-    "question": "O'nlik sanoq sistemasidagi 13 soni ikkilik sanoq sistemasida qanday yoziladi?",
+    "topic": "9-sinf Informatika. Sanoq tizimlari",
+    "question": "Önlik sanoq tizimidagi 13 soni ikkilik sanoq tizimida qanday yoziladi?",
     "options": {
       "A": "1101",
       "B": "1011",
@@ -8971,16 +8971,16 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "10-sinf Dasturlash. Python funksiyalari (def)",
-    "question": "Python tilida maxsus foydalanuvchi funksiyasini e'lon qilish qaysi kalit so'z bilan boshlanadi?",
+    "topic": "10-sinf Dasturlaş. Python funksiyalari (def)",
+    "question": "Python tilida foydalanuvçi funksiyasini eʼlon qiliş qaysi kalit söz bilan boşlanadi?",
     "options": {
-      "B": "def",
       "A": "void",
-      "C": "proc",
+      "B": "def",
+      "C": "fun",
       "D": "function"
     },
     "answer": "B",
-    "explanation": "Python'da funksiya 'def funksiya_nomi(argumentlar):' sintaksisi orqali yaratiladi."
+    "explanation": "Python tilida funksiya 'def funksiya_nomi(argumentlar):' sintaksisi orqali yaratiladi; void — C/C++ da, fun — Kotlinda, function — JavaScriptda işlatiladi."
   },
   {
     "id": "inf-53-s6",
@@ -8989,7 +8989,7 @@ window.QUESTIONS_DB = [
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "10-sinf Tarmoq texnologiyalari. IP-manzil",
-    "question": "IPv4 protokolida IP-manzil nechta baytdan (yoki bitdan) iborat?",
+    "question": "IPv4 protokolida IP-manzil neçta baytdan (yoki bitdan) iborat?",
     "options": {
       "D": "4 bayt (32 bit)",
       "A": "2 bayt (16 bit)",
@@ -8997,7 +8997,7 @@ window.QUESTIONS_DB = [
       "C": "8 bayt (64 bit)"
     },
     "answer": "D",
-    "explanation": "IPv4 manzili 32 bit (4 bayt) dan iborat bo'lib, to'rtta nuqta bilan ajratilgan 0-255 oraliqdagi sonlar bilan yoziladi."
+    "explanation": "IPv4 manzili 32 bit (4 bayt) dan iborat bölib, nuqtalar bilan ajratilgan törtta 0–255 oraliqdagi son bilan yoziladi (masalan, 192.168.1.1)."
   },
   {
     "id": "inf-54-s6",
@@ -9005,16 +9005,16 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "10-sinf Ma'lumotlar bazasi. Birlamchi kalit (Primary Key)",
-    "question": "Ma'lumotlar bazasi jadvalida har bir yozuvni (satrni) bir qiymatli noyob identifikatsiya qiluvchi maydon nima deyiladi?",
+    "topic": "10-sinf Maʼlumotlar bazasi. Birlamçi kalit (Primary Key)",
+    "question": "Maʼlumotlar bazasi jadvalida har bir yozuvni (satrni) bir qiymatli, takrorlanmas tarzda identifikatsiya qiluvçi maydon nima deyiladi?",
     "options": {
-      "A": "Birlamchi kalit (Primary Key)",
-      "B": "Filtr",
-      "C": "Tashqi kalit (Foreign Key)",
-      "D": "Oddiy indeks"
+      "A": "Birlamçi kalit (Primary Key)",
+      "B": "Saralaş filtri (Filter)",
+      "C": "Taşqi kalit (Foreign Key)",
+      "D": "Oddiy (unikal bölmagan) indeks"
     },
     "answer": "A",
-    "explanation": "Primary Key maydoni takrorlanmas (unique) va bo'sh bo'lmagan (NOT NULL) bo'lib, har bir satrni aniq farqlaydi."
+    "explanation": "Birlamçi kalit (Primary Key) maydoni takrorlanmas (UNIQUE) va böş bölmagan (NOT NULL) bölib, har bir satrni aniq farqlaydi."
   },
   {
     "id": "inf-55-s6",
@@ -9022,16 +9022,16 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "10-sinf Kriptografiya. Asimmetrik shifrlash",
-    "question": "Asimmetrik shifrlash tizimida qanday kalitlar juftligidan foydalaniladi?",
+    "topic": "10-sinf Kriptografiya. Asimmetrik şifrlaş",
+    "question": "Asimmetrik şifrlaş tizimida qanday kalitlar juftligidan foydalaniladi?",
     "options": {
-      "B": "Ochiq kalit (Public key) va Maxfiy kalit (Private key)",
-      "A": "Faqat raqamli sertifikat",
-      "C": "Faqat login va parol",
-      "D": "Faqat bitta umumiy maxfiy kalit"
+      "A": "Bitta umumiy maxfiy kalit (Secret key) va uning nusxasi",
+      "B": "Oçiq kalit (Public key) va maxfiy kalit (Private key)",
+      "C": "Foydalanuvçi logini (Login) va unga mos parol (Password)",
+      "D": "Faqat raqamli sertifikat va unga tegişli seriya raqami"
     },
     "answer": "B",
-    "explanation": "Asimmetrik shifrlashda axborot hamma biladigan ochiq kalit bilan shifrlanadi, faqat egasida bo'lgan maxfiy kalit bilan ochiladi."
+    "explanation": "Asimmetrik şifrlaşda axborot hamma biladigan oçiq kalit bilan şifrlanadi va faqat egasida bölgan maxfiy kalit bilan oçiladi; bitta umumiy kalit simmetrik şifrlaşga xos."
   },
   {
     "id": "inf-56-s6",
@@ -9039,8 +9039,8 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Dasturlash. Python rekursiv funksiyasi",
-    "question": "Quyidagi rekursiv Python funksiyasining f(4) chaqiruvidagi natijasini toping. 1-qator: def f(n):; 2-qator: if n <= 1: return 1; 3-qator: return n * f(n - 1)",
+    "topic": "11-sinf Dasturlaş. Python rekursiv funksiyasi",
+    "question": "Quyidagi rekursiv Python funksiyasining f(4) çaqiruvidagi natijasini toping. 1-qator: def f(n):; 2-qator: if n <= 1: return 1; 3-qator: return n * f(n - 1)",
     "options": {
       "C": "24",
       "A": "12",
@@ -9056,16 +9056,16 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Algoritmlar murakkabligi. O(n log n)",
-    "question": "Tezkor saralash (Quick Sort) va birlashtirib saralash (Merge Sort) algoritmlarining o'rtacha vaqt murakkabligi qanday baholanadi?",
+    "topic": "11-sinf Algoritmlar murakkabligi",
+    "question": "Tezkor saralaş (Quick Sort) va birlaştirib saralaş (Merge Sort) algoritmlarining örtaça vaqt murakkabligi qanday baholanadi?",
     "options": {
       "A": "O(n log n)",
-      "B": "O(1)",
-      "C": "O(n)",
+      "B": "O(log n)",
+      "C": "O(n² log n)",
       "D": "O(n²)"
     },
     "answer": "A",
-    "explanation": "Merge Sort va Quick Sort kabi samarali saralash algoritmlarining o'rtacha murakkabligi O(n log n) hisoblanadi."
+    "explanation": "Merge Sort va Quick Sort kabi samarali saralaş algoritmlarining örtaça murakkabligi O(n log n); Quick Sort uçun eng yomon holat O(n²)."
   },
   {
     "id": "inf-58-s6",
@@ -9073,16 +9073,16 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Tarmoq topologiyalari. OSI modeli",
-    "question": "Xalqaro OSI tarmoq modelida ma'lumotlarni yo'naltirish (marshrutlash va IP-adreslash) qaysi pog'onada amalga oshiriladi?",
+    "topic": "11-sinf Tarmoq texnologiyalari. OSI modeli",
+    "question": "Xalqaro OSI tarmoq modelida maʼlumotlarni yönaltiriş (marşrutlaş va IP-adreslaş) qaysi poğonada amalga oşiriladi?",
     "options": {
-      "B": "Tarmoq pog'onasi (Network layer - 3-daraja)",
-      "A": "Kanal pog'onasi (Data Link layer)",
-      "C": "Amaliy pog'ona (Application layer)",
-      "D": "Transport pog'onasi (Transport layer)"
+      "A": "Fizik poğona (Physical layer, 1-daraja)",
+      "B": "Tarmoq poğonasi (Network layer, 3-daraja)",
+      "C": "Amaliy poğona (Application layer, 7-daraja)",
+      "D": "Transport poğonasi (Transport layer, 4-daraja)"
     },
     "answer": "B",
-    "explanation": "OSI 7 pog'onali modelining 3-pog'onasi — Tarmoq pog'onasi (Network Layer) bo'lib, IP routerlar shu pog'onada ishlaydi."
+    "explanation": "OSI modelining 3-poğonasi — tarmoq poğonasi (Network layer): IP-adreslaş va marşrutlaş şu poğonada bajariladi, routerlar şu darajada işlaydi."
   },
   {
     "id": "inf-59-s6",
@@ -9090,16 +9090,16 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Dasturlash. Obyektga yo'naltirilgan dasturlash (OOP)",
-    "question": "Mavjud klassning xususiyat va metodlarini yangi klassga o'zlashtirish imkonini beruvchi OOP tamoyili nima deyiladi?",
+    "topic": "11-sinf Dasturlaş. Obyektga yönaltirilgan dasturlaş (OOP)",
+    "question": "Mavjud klassning xususiyat va metodlarini yangi klassga özlaştiriş imkonini beruvçi OOP tamoyili nima deyiladi?",
     "options": {
-      "C": "Vorislik (Inheritance)",
       "A": "Inkapsulyatsiya (Encapsulation)",
       "B": "Abstraksiya (Abstraction)",
+      "C": "Vorislik, meros (Inheritance)",
       "D": "Polimorfizm (Polymorphism)"
     },
     "answer": "C",
-    "explanation": "Vorislik (Inheritance) yangi klassga ota-klassning metod va xususiyatlarini meros qilib olishga imkon beradi."
+    "explanation": "Vorislik (Inheritance) yangi klassga ota-klassning metod va xususiyatlarini meros qilib oliş imkonini beradi."
   },
   {
     "id": "inf-60-s6",
@@ -9107,32 +9107,32 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Blokcheyn va bulutli texnologiyalar",
-    "question": "Ma'lumotlar markazlashmagan holda, kriptografik bog'langan bloklar zanjirida taqsimlangan reyestrda saqlanish texnologiyasi nima?",
+    "topic": "11-sinf Blokçeyn va bulutli texnologiyalar",
+    "question": "Maʼlumotlar markazlaşmagan holda, kriptografik boğlangan bloklar zanjiridan iborat taqsimlangan reyestrda saqlanadigan texnologiya nima?",
     "options": {
-      "D": "Blokcheyn (Blockchain)",
-      "A": "Virtual xotira",
+      "A": "Virtual xotira (Virtual memory)",
       "B": "VPN server",
-      "C": "Peer-to-peer torrent"
+      "C": "Peer-to-peer torrent tarmoği",
+      "D": "Blokçeyn (Blockchain)"
     },
     "answer": "D",
-    "explanation": "Blokcheyn — taqsimlangan, xakerlikka chidamli va o'zgartirib bo'lmaydigan bloklar zanjiri tizimidir."
+    "explanation": "Blokçeyn — taqsimlangan, bloklari kriptografik boğlangan, yozuvlarini özgartiriş juda qiyin bölgan maʼlumotlar zanjiri."
   },
   {
     "id": "inf-krs-11-s6",
     "subject": "Informatika",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'lim jarayonida generativ sun'iy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanishda 'akademik halollik' tamoyili nimani talab qiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Informatika darsida öquvçilar ChatGPT kabi sunʼiy intellekt vositasi yordamida Python dasturi yozmoqda. Bu holatda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
-      "B": "AI yaratgan ma'lumot yoki g'oyadan foydalanilganda manbani ochiq ko'rsatish va mualliflik huquqini hurmat qilish",
-      "A": "AI yozgan insho yoki referatni o'zining mualliflik ishi sifatida to'g'ridan-to'g'ri topshirish",
-      "C": "Barcha dars ishlanmalarini faqat sun'iy intellektga yozdirib, o'qituvchi tahlilidan o'tkazmaslik",
-      "D": "Sun'iy intellektdan foydalanishni sinfda butunlay yashirin saqlash"
+      "A": "AI yozgan dasturni heç qanday izohsiz özining mustaqil işi sifatida topşiriş va baho oliş",
+      "B": "AI yordamida yozilgan kod qismlarini oçiq körsatiş va uning işlaşini özi tuşuntirib bera oliş",
+      "C": "Barça amaliy topşiriqlarni AI ga bajartirib, öqituvçi tekşiruvisiz platformaga yuklab qöyiş",
+      "D": "Darsda AI dan foydalanilganini öqituvçi va sinfdoşlaridan butunlay yaşirin saqlaş kerakligi"
     },
     "answer": "B",
-    "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
+    "explanation": "Akademik halollik AI vositasidan olingan kod yoki göya manbasini oçiq körsatişni va plagiatga yöl qöymaslikni talab etadi.",
     "difficulty": "medium"
   },
   {
@@ -9140,16 +9140,16 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Sun'iy intellekt modellarida uchraydigan 'gallyutsinatsiya' (hallucination) tushunchasi nimani anglatadi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Informatika öqituvçisi ChatGPT dan dars uçun Python kodi va izohlar olayotganda «gallyutsinatsiya» (hallucination) holatiga duç kelişi mumkin. Bu nimani anglatadi?",
     "options": {
-      "C": "Tizimning mutlaqo to'qima, haqiqatga to'g'ri kelmaydigan ma'lumotlarni ishonchli ohangda yaratib berishi",
-      "A": "Dasturning tez va xatosiz ishlash ko'rsatkichining ortishi",
-      "B": "Matn shrifti va formatining buzilib ko'rinishi",
-      "D": "O'quvchining kompyuter oldida charchab qolishi"
+      "A": "AI dasturning bajariliş tezligini oşirib, kodni avtomatik ravişda optimallaştirib berişi",
+      "B": "AI javobidagi kod şrifti va formatlaşi buzilib, ekranda nötöğri holda körinişi va çiqişi",
+      "C": "AI mavjud bölmagan funksiya, kutubxona yoki faktni işonarli ohangda haqiqat deb berişi",
+      "D": "Öquvçining uzoq vaqt ekran oldida işlab, körişi va diqqati sezilarli darajada çarçab qolişi"
     },
     "answer": "C",
-    "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
+    "explanation": "AI gallyutsinatsiyasi — modelning mavjud bölmagan soxta fakt, funksiya yoki manbani haqiqat deb taqdim etişi; şu sabab AI bergan kod va maʼlumot albatta tekşiriladi.",
     "difficulty": "medium"
   },
   {
@@ -9157,16 +9157,16 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda o'quvchilar shaxsiy ma'lumotlari (privacy) xavfsizligini ta'minlashda o'qituvchining qaysi harakati qat'iyan man etiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Informatika öqituvçisi sunʼiy intellekt yordamida öquvçilarning test natijalarini tahlil qilmoqçi. Şaxsiy maʼlumotlar xavfsizligi nuqtai nazaridan qaysi harakat qatʼiyan man etiladi?",
     "options": {
-      "D": "O'quvchilarning ismi, familiyasi, yashash manzili va shaxsiy ma'lumotlarini ochiq AI platformalariga kiritish",
-      "A": "Ta'limiy maqsadlar uchun shaxssizlashtirilgan namunaviy savollar tuzish",
-      "B": "Faqat umumiy mavzular bo'yicha mashqlar yaratish uchun so'rov kiritish",
-      "C": "O'quvchilarga raqamli xavfsizlik va ma'lumotlar himoyasi qoidalarini tushuntirish"
+      "A": "Natijalar jadvalini şaxssizlaştirib (ismlar örniga raqamlar qöyib) AI yordamida tahlil qiliş",
+      "B": "AI dan faqat umumiy mavzular böyiça Python maşqlari va test savollari yaratiş uçun foydalaniş",
+      "C": "Öquvçilarga raqamli xavfsizlik va şaxsiy maʼlumotlarni himoya qiliş qoidalarini tuşuntiriş",
+      "D": "Öquvçilarning ism-familiyasi, manzili va baholari yozilgan jadvalni oçiq AI platformasiga yuklaş"
     },
     "answer": "D",
-    "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
+    "explanation": "Şaxsiy maʼlumotlar töğrisidagi qonunçilikka köra, öquvçilarning şaxsiy maʼlumotlarini oçiq AI tizimlariga yuklaş taqiqlanadi; tahlil uçun maʼlumotlar oldindan şaxssizlaştiriladi.",
     "difficulty": "medium"
   },
   {
@@ -9174,16 +9174,16 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Informatika darslarida o'quvchilarning sun'iy intellekt vositalarida tayyorlangan mustaqil ishlarini baholashda pedagog qaysi eng ishonchli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Informatika darslarida öquvçilarning sunʼiy intellekt yordamida bajargan dasturlaş topşiriqlarini baholaşda pedagog kognitiv mustaqillikni qaysi eng işonçli mezon asosida aniqlay oladi?",
     "options": {
-      "A": "Olingan natijani og'zaki himoya qildirish, dalillash jarayoni va shaxsiy tanqidiy xulosalarni tekshirish",
-      "B": "Faqat onlayn plagiat tekshiruvchi dastur foiziga ko'r-ko'rona ishonish",
-      "C": "Matn chiroyli shriftda rasmiylashtirilganiga qarab yuqori ball qo'yish",
-      "D": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholash"
+      "A": "Öquvçiga yozgan kodini oğzaki himoya qildiriş va har bir qatorning vazifasini tuşuntirtiriş",
+      "B": "Faqat onlayn plagiat tekşiruvçi dastur körsatgan foizga kör-köröna işonib, şunga köra baholaş",
+      "C": "Dastur kodi çiroyli şriftda, rangli va tartibli rasmiylaştirilganiga qarab yuqori ball qöyiş",
+      "D": "Kod hajmiga, qatorlar soniga va undagi murakkab atamalar miqdoriga qarab yuqori baho qöyiş"
     },
     "answer": "A",
-    "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni o'quvchi qanchalik chuqur tushungani, dalillay olishi va himoya qila olishi orqali aniqlanadi.",
+    "explanation": "Haqiqiy bilim va kognitiv mustaqillik öquvçi AI bergan yeçimni qançalik çuqur tuşungani, uni tuşuntira olişi va himoya qila olişi orqali aniqlanadi.",
     "difficulty": "hard"
   },
   {
@@ -9191,16 +9191,16 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda sun'iy intellektning 'tarafkashligi' (algorithmic bias) qanday xavf tug'diradi va pedagog undan qanday himoyalanishi lozim?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Informatika darsida sunʼiy intellektning tasniflaş yoki tavsiya modeli bilan işlaşda «algoritmik tarafkaşlik» (algorithmic bias) qanday xavf tuğdiradi va pedagog nima qilişi lozim?",
     "options": {
-      "C": "O'rgatilgan ma'lumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berishi mumkin; pedagog har bir javobni xolis tekshirishi kerak",
-      "A": "Sun'iy intellekt hech qachon xato qilmaydi, shuning uchun pedagog uning xulosalariga to'liq ishonishi shart",
-      "B": "Faqat bir xil modeldan foydalanib, boshqa muqobil manbalarga murojaat qilmaslik lozim",
-      "D": "Sun'iy intellekt faqat kompyuter protsessorini qizdirib yuborishi mumkin; buning uchun sovutgichni yoqish kerak"
+      "A": "Sunʼiy intellekt heç qaçon xato qilmaydi, şu sabab pedagog uning barça xulosalariga töliq işonişi şart",
+      "B": "Faqat bitta modeldan foydalanib, boşqa muqobil manba va vositalarga umuman murojaat qilmaslik lozim",
+      "C": "Model öqitilgan maʼlumotlardagi stereotiplar tufayli adolatsiz xulosa beriş mumkin; natija xolis tekşiriladi",
+      "D": "Tarafkaşlik faqat protsessorni qizdirib yuboradi; buning oldini oliş uçun sovutgiçni kuçaytiriş kerak"
     },
     "answer": "C",
-    "explanation": "Algoritmik tarafkashlik jamiyatdagi mavjud stereotiplarni takrorlashi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarishi shart.",
+    "explanation": "Algoritmik tarafkaşlik öqitiş maʼlumotlaridagi stereotiplarni takrorlaşi mumkin; pedagog AI natijalariga tanqidiy yondaşib, ularni xolis tekşiradi.",
     "difficulty": "hard"
   },
   {
@@ -11334,8 +11334,8 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "5-sinf Matematika. To'g'ri to'rtburchak yuzi",
-    "question": "Eni a = 7 sm, bo'yi b = 9 sm bo'lgan to'g'ri to'rtburchakning yuzini toping:",
+    "topic": "5-sinf Matematika. Töğri törtburçak yuzi",
+    "question": "Eni a = 7 sm, böyi b = 9 sm bölgan töğri törtburçakning yuzini toping:",
     "options": {
       "A": "63 sm²",
       "B": "56 sm²",
@@ -11368,16 +11368,16 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "6-sinf Matematika. Koordinata to'g'ri chizig'i",
-    "question": "Koordinata to'g'ri chizig'ida sanoq boshi nuqtasining koordinatasi nechaga teng?",
+    "topic": "6-sinf Matematika. Koordinata töğri çiziği",
+    "question": "Koordinata töğri çiziğida sanoq boşi nuqtasining koordinatasi neçaga teng?",
     "options": {
-      "C": "0 (nol)",
       "A": "10",
       "B": "-1",
+      "C": "0",
       "D": "1"
     },
     "answer": "C",
-    "explanation": "Sanoq boshi doimo O(0) koordinatasi bilan belgilanadi."
+    "explanation": "Sanoq boşi doimo O(0) koordinatasi bilan belgilanadi."
   },
   {
     "id": "mat-44-s6",
@@ -11385,16 +11385,16 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "7-sinf Geometriya. Teng yonli uchburchak",
-    "question": "Teng yonli uchburchakning asosi burchaklari haqidagi qaysi tasdiq to'g'ri?",
+    "topic": "7-sinf Geometriya. Teng yonli uçburçak",
+    "question": "Teng yonli uçburçakning asosi burçaklari haqidagi qaysi tasdiq töğri?",
     "options": {
-      "D": "Asosidagi burchaklari o'zaro teng",
-      "A": "Uchala burchagi doimo 60° bo'ladi",
-      "B": "Asosidagi burchaklar yig'indisi 90° ga teng",
-      "C": "Asosidagi burchaklari doimo to'g'ri burchak bo'ladi"
+      "A": "Uçala burçagi doimo 60° böladi",
+      "B": "Asosidagi burçaklar yiğindisi 90° ga teng",
+      "C": "Asosidagi burçaklari doimo töğri burçak böladi",
+      "D": "Asosidagi burçaklari özaro teng"
     },
     "answer": "D",
-    "explanation": "Teorema: Teng yonli uchburchakning asosi yonidagi burchaklari doimo o'zaro tengdir."
+    "explanation": "Teorema: Teng yonli uçburçakning asosi yonidagi burçaklari doimo özaro tengdir."
   },
   {
     "id": "mat-45-s6",
@@ -11402,8 +11402,8 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "7-sinf Algebra. Birhadlar ko'paytmasi",
-    "question": "Ko'paytiring: (3x²y) * (4xy³)",
+    "topic": "7-sinf Algebra. Birhadlar köpaytmasi",
+    "question": "Köpaytiring: (3x²y) * (4xy³)",
     "options": {
       "B": "12x³y⁴",
       "A": "12x²y³",
@@ -11420,15 +11420,15 @@ window.QUESTIONS_DB = [
     "difficulty": "easy",
     "grade_span": "5-11",
     "topic": "8-sinf Geometriya. Parallelogramm xossasi",
-    "question": "Parallelogrammning qarama-qarshi tomonlari va burchaklari haqidagi to'g'ri xossa qaysi?",
+    "question": "Parallelogrammning qarama-qarşi tomonlari va burçaklari haqidagi töğri xossa qaysi?",
     "options": {
-      "C": "Qarama-qarshi tomonlari teng va qarama-qarshi burchaklari teng",
-      "A": "Diagonallari o'zaro teng",
-      "B": "Tomonlari o'zaro perpendikulyar",
-      "D": "Barcha burchaklari to'g'ri burchak"
+      "C": "Qarama-qarşi tomonlari teng va qarama-qarşi burçaklari ham teng",
+      "A": "Diagonallari teng va kesişiş nuqtasida töğri burçak hosil qiladi",
+      "B": "Qöşni tomonlari teng va qarama-qarşi burçaklari yiğindisi 180°",
+      "D": "Barça burçaklari töğri va diagonallari burçak bissektrisalari"
     },
     "answer": "C",
-    "explanation": "Parallelogrammning qarama-qarshi tomonlari parallel va teng, qarama-qarshi burchaklari o'zaro tengdir."
+    "explanation": "Parallelogrammning qarama-qarşi tomonlari parallel va teng, qarama-qarşi burçaklari özaro tengdir."
   },
   {
     "id": "mat-47-s6",
@@ -11445,7 +11445,7 @@ window.QUESTIONS_DB = [
       "C": "16"
     },
     "answer": "D",
-    "explanation": "12² = 144, shuning uchun √144 = 12."
+    "explanation": "12² = 144, şuning uçun √144 = 12."
   },
   {
     "id": "mat-48-s6",
@@ -11454,7 +11454,7 @@ window.QUESTIONS_DB = [
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "8-sinf Geometriya. Romb yuzi",
-    "question": "Diagonallari d₁ = 8 sm va d₂ = 10 sm bo'lgan rombning yuzini toping:",
+    "question": "Diagonallari d₁ = 8 sm va d₂ = 10 sm bölgan rombning yuzini toping:",
     "options": {
       "A": "40 sm²",
       "B": "20 sm²",
@@ -11470,16 +11470,16 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "9-sinf Algebra. Tengsizliklar sistemasi",
-    "question": "Tengsizliklar sistemasini yeching: { 2x + 4 > 0; x - 5 < 0 }",
+    "topic": "9-sinf Algebra. Tengsizliklar tizimi",
+    "question": "Tengsizliklar tizimini yeçing: { 2x + 4 > 0; x - 5 < 0 }",
     "options": {
       "C": "-2 < x < 5",
-      "A": "x > 5",
-      "B": "x > -2",
-      "D": "x < 5"
+      "A": "-5 < x < 2",
+      "B": "x < -2; x > 5",
+      "D": "-2 < x ≤ 5"
     },
     "answer": "C",
-    "explanation": "2x > -4 => x > -2. Ikkinchisi x < 5. Umumiy yechim: (-2; 5)."
+    "explanation": "2x > -4 => x > -2. Ikkinçisi x < 5. Umumiy yeçim: (-2; 5)."
   },
   {
     "id": "mat-50-s6",
@@ -11487,8 +11487,8 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "9-sinf Geometriya. Uchburchak yuzi (Geron formulasi)",
-    "question": "Tomonlari 5 sm, 6 sm va 7 sm bo'lgan uchburchakning yarim perimetri (p) nechaga teng?",
+    "topic": "9-sinf Geometriya. Uçburçak yuzi (Geron formulasi)",
+    "question": "Tomonlari 5 sm, 6 sm va 7 sm bölgan uçburçakning yarim perimetri (p) neçaga teng?",
     "options": {
       "D": "9 sm",
       "A": "18 sm",
@@ -11513,7 +11513,7 @@ window.QUESTIONS_DB = [
       "D": "6"
     },
     "answer": "A",
-    "explanation": "2⁵ = 32 bo'lgani uchun log₂ 32 = 5."
+    "explanation": "2⁵ = 32 bölgani uçun log₂ 32 = 5."
   },
   {
     "id": "mat-52-s6",
@@ -11521,7 +11521,7 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "10-sinf Trigonometriya. Qo'shish formulalari",
+    "topic": "10-sinf Trigonometriya. Qöşiş formulalari",
     "question": "sin(α + β) ifodaning yoyilmasi qaysi?",
     "options": {
       "B": "sin α cos β + cos α sin β",
@@ -11538,8 +11538,8 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "10-sinf Stereometriya. To'g'ri to'rtburchakli parallelepiped",
-    "question": "O'lchamlari 3 sm, 4 sm va 5 sm bo'lgan to'g'ri to'rtburchakli parallelepipedning hajmini toping:",
+    "topic": "10-sinf Stereometriya. Töğri törtburçakli parallelepiped",
+    "question": "Ölçamlari 3 sm, 4 sm va 5 sm bölgan töğri törtburçakli parallelepipedning hajmini toping:",
     "options": {
       "D": "60 sm³",
       "A": "47 sm³",
@@ -11555,8 +11555,8 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "11-sinf Kombinatorika. O'rinlashtirishlar",
-    "question": "4 ta elementdan 2 tadan o'rinlashtirishlar soni A₄² nechaga teng?",
+    "topic": "11-sinf Kombinatorika. Örinlaştirişlar",
+    "question": "4 ta elementdan 2 tadan örinlaştirişlar soni A₄² neçaga teng?",
     "options": {
       "A": "12",
       "B": "8",
@@ -11573,9 +11573,9 @@ window.QUESTIONS_DB = [
     "difficulty": "medium",
     "grade_span": "5-11",
     "topic": "11-sinf Ehtimollar nazariyasi",
-    "question": "Standart o'yin kubigi bir marta tashlanganda juft ochko (2, 4, 6) tushishi ehtimolligi qancha?",
+    "question": "Öyin soqqasi bir marta taşlanganda juft son (2, 4, 6) tuşişi ehtimolligi qança?",
     "options": {
-      "B": "1/2 (yoki 0.5)",
+      "B": "1/2",
       "A": "1/3",
       "C": "1/6",
       "D": "2/3"
@@ -11598,7 +11598,7 @@ window.QUESTIONS_DB = [
       "D": "4"
     },
     "answer": "C",
-    "explanation": "∫ 3x² dx = x³. Chegaralari 0 dan 2 gacha: 2³ - 0³ = 8 - 0 = 8."
+    "explanation": "∫ 3x² dx = x³. Çegaralari 0 dan 2 gaça: 2³ - 0³ = 8 - 0 = 8."
   },
   {
     "id": "mat-57-s6",
@@ -11607,7 +11607,7 @@ window.QUESTIONS_DB = [
     "difficulty": "hard",
     "grade_span": "5-11",
     "topic": "11-sinf Matematik analiz. Funksiyaning kritik nuqtasi",
-    "question": "f(x) = x³ - 3x funksiyaning hosilasi nolga teng bo'ladigan ekstremum nuqtalarini toping:",
+    "question": "f(x) = x³ - 3x funksiyaning hosilasi nolga teng böladigan ekstremum nuqtalarini toping:",
     "options": {
       "A": "x = ±1",
       "B": "x = 0",
@@ -11624,7 +11624,7 @@ window.QUESTIONS_DB = [
     "difficulty": "hard",
     "grade_span": "5-11",
     "topic": "11-sinf Stereometriya. Konus hajmi",
-    "question": "Asosining radiusi R = 6 sm, balandligi H = 8 sm bo'lgan konusning yasovchisi (L) va hajmi (V) qanchaga teng?",
+    "question": "Asosining radiusi R = 6 sm, balandligi H = 8 sm bölgan konusning yasovçisi (L) va hajmi (V) qançaga teng?",
     "options": {
       "B": "L = 10 sm; V = 96π sm³",
       "A": "L = 12 sm; V = 192π sm³",
@@ -11632,7 +11632,7 @@ window.QUESTIONS_DB = [
       "D": "L = 14 sm; V = 288π sm³"
     },
     "answer": "B",
-    "explanation": "Yasovchi L = √(R² + H²) = √(36 + 64) = 10 sm. Hajmi V = (1/3)πR²H = (1/3)π * 36 * 8 = 96π sm³."
+    "explanation": "Yasovçi L = √(R² + H²) = √(36 + 64) = 10 sm. Hajmi V = (1/3)πR²H = (1/3)π * 36 * 8 = 96π sm³."
   },
   {
     "id": "mat-59-s6",
@@ -11641,7 +11641,7 @@ window.QUESTIONS_DB = [
     "difficulty": "hard",
     "grade_span": "5-11",
     "topic": "11-sinf Algebra. Logarifmik tenglama",
-    "question": "Tenglamani yeching: log₃(x² - 7) = 2",
+    "question": "Tenglamani yeçing: log₃(x² - 7) = 2",
     "options": {
       "C": "x = ±4",
       "A": "x = 4",
@@ -11649,7 +11649,7 @@ window.QUESTIONS_DB = [
       "D": "x = 16"
     },
     "answer": "C",
-    "explanation": "x² - 7 = 3² = 9 => x² = 16 => x = ±4. Ikkala qiymat ham aniqlanish sohasiga (x² > 7) mos."
+    "explanation": "x² - 7 = 3² = 9 => x² = 16 => x = ±4. Ikkala qiymat ham aniqlaniş sohasiga (x² > 7) mos."
   },
   {
     "id": "mat-60-s6",
@@ -11657,32 +11657,32 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Vektorlar. Vektorlarning skalyar ko'paytmasi",
-    "question": "a(3; 4) va b(4; -3) vektorlarining skalyar ko'paytmasini va ular orasidagi burchakni aniqlang:",
+    "topic": "11-sinf Vektorlar. Vektorlarning skalyar köpaytmasi",
+    "question": "a(3; 4) va b(4; -3) vektorlarining skalyar köpaytmasini va ular orasidagi burçakni aniqlang:",
     "options": {
-      "D": "Skalyar ko'paytmasi 0 ga teng, burchak 90° (perpendikulyar)",
-      "A": "Skalyar ko'paytmasi 24, burchak 0°",
-      "B": "Skalyar ko'paytmasi 25, burchak 45°",
-      "C": "Skalyar ko'paytmasi -1, burchak 180°"
+      "D": "Skalyar köpaytma 0 ga teng, burçak 90° (perpendikulyar)",
+      "A": "Skalyar köpaytma 24 ga teng, burçak 0° (yönalişdoş)",
+      "B": "Skalyar köpaytma 25 ga teng, burçak 45° (ötkir burçak)",
+      "C": "Skalyar köpaytma -1 ga teng, burçak 180° (qarama-qarşi)"
     },
     "answer": "D",
-    "explanation": "a * b = x₁x₂ + y₁y₂ = 3 * 4 + 4 * (-3) = 12 - 12 = 0. Skalyar ko'paytma nol bo'lsa, vektorlar o'zaro perpendikulyar (90°)."
+    "explanation": "a * b = x₁x₂ + y₁y₂ = 3 * 4 + 4 * (-3) = 12 - 12 = 0. Skalyar köpaytma nol bölsa, vektorlar özaro perpendikulyar (90°)."
   },
   {
     "id": "mat-krs-11-s6",
     "subject": "Matematika",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'lim jarayonida generativ sun'iy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanishda 'akademik halollik' tamoyili nimani talab qiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Matematika darsida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) yordamida masala yoki test tuzilganda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
-      "B": "AI yaratgan ma'lumot yoki g'oyadan foydalanilganda manbani ochiq ko'rsatish va mualliflik huquqini hurmat qilish",
-      "A": "Barcha dars ishlanmalarini faqat sun'iy intellektga yozdirib, o'qituvchi tahlilidan o'tkazmaslik",
-      "C": "AI yozgan insho yoki referatni o'zining mualliflik ishi sifatida to'g'ridan-to'g'ri topshirish",
-      "D": "Sun'iy intellektdan foydalanishni sinfda butunlay yashirin saqlash"
+      "B": "AI tuzgan masala, yeçim yoki göyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
+      "A": "Barça dars işlanmalari va masala yeçimlarini AI ga yozdirib, ularni öqituvçi tekşiruvisiz darsda töğridan-töğri qöllayveriş",
+      "C": "AI yeçib bergan nazorat işi yoki loyihani öquvçining öz mustaqil işi sifatida töğridan-töğri qabul qiliş",
+      "D": "Darsda va uy vazifalarida sunʼiy intellektdan foydalanilganini öquvçilar va ota-onalardan yaşirin saqlaş"
     },
     "answer": "B",
-    "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
+    "explanation": "Akademik halollik AI tuzgan masala, yeçim yoki göyadan foydalanilganda manbani oçiq körsatişni va plagiatga yöl qöymaslikni talab etadi.",
     "difficulty": "medium"
   },
   {
@@ -11690,16 +11690,16 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Sun'iy intellekt modellarida uchraydigan 'gallyutsinatsiya' (hallucination) tushunchasi nimani anglatadi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Matematika öqituvçisi AI dan masala yeçimini söraganda model «gallyutsinatsiya» (hallucination) qilişi mumkin. Bu nimani anglatadi?",
     "options": {
-      "C": "Tizimning mutlaqo to'qima, haqiqatga to'g'ri kelmaydigan ma'lumotlarni ishonchli ohangda yaratib berishi",
-      "A": "Matn shrifti va formatining buzilib ko'rinishi",
-      "B": "O'quvchining kompyuter oldida charchab qolishi",
-      "D": "Dasturning tez va xatosiz ishlash ko'rsatkichining ortishi"
+      "C": "Model xato hisob, mavjud bölmagan teorema yoki formulani işonçli ohangda töğri deb taqdim etişi",
+      "A": "Model formulalarni ekranda töğri körsata olmay, matn şrifti va formati buzilib ketişi",
+      "B": "Öquvçi uzoq vaqt AI bilan masala yeçib, kompyuter oldida çarçab qolişi va diqqati tarqalişi",
+      "D": "Model masalalarni odatdagidan ança tezroq va xatosiz yeçib, işlaş körsatkiçining sezilarli oşişi"
     },
     "answer": "C",
-    "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
+    "explanation": "AI gallyutsinatsiyasi — modelning mavjud bölmagan teorema, formula yoki xato hisobni işonçli ohangda haqiqat deb taqdim etişi. Şuning uçun AI bergan har bir yeçimni öqituvçi tekşiradi.",
     "difficulty": "medium"
   },
   {
@@ -11707,16 +11707,16 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda o'quvchilar shaxsiy ma'lumotlari (privacy) xavfsizligini ta'minlashda o'qituvchining qaysi harakati qat'iyan man etiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Matematika öqituvçisi AI yordamida nazorat işi natijalarini tahlil qilmoqçi. Öquvçilar şaxsiy maʼlumotlari xavfsizligi nuqtayi nazaridan qaysi harakat qatʼiyan man etiladi?",
     "options": {
-      "D": "O'quvchilarning ismi, familiyasi, yashash manzili va shaxsiy ma'lumotlarini ochiq AI platformalariga kiritish",
-      "A": "O'quvchilarga raqamli xavfsizlik va ma'lumotlar himoyasi qoidalarini tushuntirish",
-      "B": "Ta'limiy maqsadlar uchun shaxssizlashtirilgan namunaviy savollar tuzish",
-      "C": "Faqat umumiy mavzular bo'yicha mashqlar yaratish uchun so'rov kiritish"
+      "D": "Öquvçilarning ism-familiyasi, manzili va baholari yozilgan jadvalni oçiq AI platformasiga yuklaş",
+      "A": "Öquvçilarga raqamli xavfsizlik va şaxsiy maʼlumotlarni himoya qiliş qoidalarini tuşuntiriş",
+      "B": "Ism-familiyasiz, şaxssizlaştirilgan ball jadvali asosida sinfdagi umumiy xatolarni çuqur tahlil qiliş",
+      "C": "AI dan faqat mavzu böyiça umumiy masala va maşqlar tuzib berişni sörab, natijani tekşiriş"
     },
     "answer": "D",
-    "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
+    "explanation": "Şaxsga doir maʼlumotlar haqidagi qonunçilikka köra öquvçilarning şaxsiy maʼlumotlari va baholarini oçiq AI tizimlariga yuklaş qatʼiyan taqiqlanadi; tahlil uçun şaxssizlaştirilgan maʼlumot işlatiladi.",
     "difficulty": "medium"
   },
   {
@@ -11724,16 +11724,16 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Matematika darslarida o'quvchilarning sun'iy intellekt vositalarida tayyorlangan mustaqil ishlarini baholashda pedagog qaysi eng ishonchli mezon asosida kognitiv mustaqillikni aniqlay oladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Matematika darslarida öquvçilarning sunʼiy intellekt yordamida bajargan mustaqil işlarini baholaşda pedagog kognitiv mustaqillikni qaysi eng işonçli mezon asosida aniqlay oladi?",
     "options": {
-      "A": "Olingan natijani og'zaki himoya qildirish, dalillash jarayoni va shaxsiy tanqidiy xulosalarni tekshirish",
-      "B": "Matn chiroyli shriftda rasmiylashtirilganiga qarab yuqori ball qo'yish",
-      "C": "Matn hajmiga va undagi murakkab ilmiy atamalar soniga qarab baholash",
-      "D": "Faqat onlayn plagiat tekshiruvchi dastur foiziga ko'r-ko'rona ishonish"
+      "A": "Yeçimni oğzaki himoya qildiriş, isbot qadamlarini tuşuntiriş va öxşaş masalani yeçdirib köriş",
+      "B": "Yeçim çiroyli şriftda, formulalar muharririda puxta rasmiylaştirilganiga qarab yuqori ball qöyiş",
+      "C": "Yeçim hajmiga hamda undagi murakkab matematik atama va belgilar soniga qarab baho qöyiş",
+      "D": "Faqat onlayn plagiat yoki AI matnini aniqlovçi dastur körsatgan foizga körkörona işoniş"
     },
     "answer": "A",
-    "explanation": "Haqiqiy bilim va kognitiv mustaqillik AI bergan javobni o'quvchi qanchalik chuqur tushungani, dalillay olishi va himoya qila olishi orqali aniqlanadi.",
+    "explanation": "Kognitiv mustaqillik öquvçi AI bergan yeçimni qançalik çuqur tuşungani, isbotlay olişi va öxşaş masalaga qöllay olişi orqali aniqlanadi.",
     "difficulty": "hard"
   },
   {
@@ -11741,16 +11741,16 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda sun'iy intellektning 'tarafkashligi' (algorithmic bias) qanday xavf tug'diradi va pedagog undan qanday himoyalanishi lozim?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Matematika taʼlimida sunʼiy intellektning «tarafkaşligi» (algorithmic bias) qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
     "options": {
-      "C": "O'rgatilgan ma'lumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berishi mumkin; pedagog har bir javobni xolis tekshirishi kerak",
-      "A": "Sun'iy intellekt faqat kompyuter protsessorini qizdirib yuborishi mumkin; buning uchun sovutgichni yoqish kerak",
-      "B": "Faqat bir xil modeldan foydalanib, boshqa muqobil manbalarga murojaat qilmaslik lozim",
-      "D": "Sun'iy intellekt hech qachon xato qilmaydi, shuning uchun pedagog uning xulosalariga to'liq ishonishi shart"
+      "C": "Örgatiş maʼlumotlaridagi stereotiplar tufayli AI masala matnlarida yoki öquvçilarni baholaşda adolatsiz xulosa beriş mumkin; pedagog har bir natijani xolis tekşiradi",
+      "A": "AI murakkab hisoblaşlarda kompyuter protsessorini qizdirib, işni sekinlaştiriş mumkin; pedagog buning uçun kuçliroq kompyuter va qöşimça sovutgiç işlatadi",
+      "B": "AI murakkab masalalarda ayrim hisob xatolariga yöl qöyişi mumkin; pedagog buning oldini oliş uçun faqat bitta modeldan foydalanib, boşqa manbalarga murojaat qilmaydi",
+      "D": "AI faqat formulalar asosida işlagani uçun matematikada xolislikdan heç qaçon çetga çiqmaydi; pedagog uning barça xulosalariga töliq işonişi mumkin"
     },
     "answer": "C",
-    "explanation": "Algoritmik tarafkashlik jamiyatdagi mavjud stereotiplarni takrorlashi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarishi shart.",
+    "explanation": "Algoritmik tarafkaşlik örgatiş maʼlumotlaridagi stereotiplarni takrorlaşi mumkin (masalan, masala matnlarida yoki öquvçilarni baholaşda). Pedagog doimo tanqidiy filtr vazifasini bajaradi.",
     "difficulty": "hard"
   },
   {
@@ -18877,16 +18877,16 @@ window.QUESTIONS_DB = [
     "id": "de-1-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Formativ va summativ baholash farqi",
+    "topic": "Formativ va summativ baholaş farqi",
     "grades": "1-11",
-    "question": "Nemis tili ta'limida formativ baholashning (Formative Beurteilung) asosiy maqsadi nima?",
+    "question": "Nemis tili taʼlimida formativ baholaşning (Formative Beurteilung) asosiy maqsadi nima?",
     "options": {
-      "A": "Ta'lim jarayonini doimiy kuzatib, o'quvchining kuchli va bo'sh tomonlarini aniqlash hamda o'z vaqtida metodik yordam ko'rsatish",
-      "B": "O'quvchilarni taqdirlash yoki jazolash",
-      "C": "Davlat imtihonlariga rasmiy ball berish",
-      "D": "Chorak oxirida yakuniy reyting baholarini qo'yish"
+      "A": "Taʼlim jarayonini doimiy kuzatib, öquvçining kuçli va böş tomonlarini aniqlaş hamda öz vaqtida metodik yordam körsatiş",
+      "B": "Çorak davomida öquvçilar töplagan ballarni jamlab, ularni taqdirlaş yoki ogohlantiriş uçun reyting röyxatini tuzib boriş",
+      "C": "Davlat imtihonlari va xalqaro sertifikat sinovlari uçun öquvçining til darajasini rasmiy ball bilan qayd etib, hujjatlaştiriş",
+      "D": "Çorak yoki öquv yili oxirida öquvçining umumiy natijasini aniqlab, yakuniy reyting bahosini jurnalga qöyiş"
     },
-    "explanation": "Formativ baholash ta'lim jarayonini yaxshilash, o'quvchiga rivojlanish uchun qayta aloqa (Feedback) berishga qaratilgan.",
+    "explanation": "Formativ baholaş taʼlim jarayonini yaxşilaşga, öquvçiga rivojlaniş uçun qayta aloqa (Feedback) berişga qaratilgan; yakuniy ball qöyiş summativ baholaşning vazifasi.",
     "answer": "A"
   },
   {
@@ -18895,46 +18895,46 @@ window.QUESTIONS_DB = [
     "subject": "Nemis tili",
     "topic": "CEFR B1 darajasi deskriptorlari",
     "grades": "1-11",
-    "question": "CEFR tizimi bo'yicha B1 darajadagi o'quvchi qanday til kompetensiyasiga ega bo'lishi kerak?",
+    "question": "CEFR tizimi böyiça B1 darajadagi öquvçi qanday til kompetensiyasiga ega bölişi kerak?",
     "options": {
-      "B": "Tanish mavzularda mustaqil muloqot qila olish, o'z fikr-mulohazalarini, rejalari va umidlarini qisqacha asoslab bera olish",
-      "A": "Murakkab ilmiy dissertatsiyalarni yozma tahlil qilish",
-      "C": "Faqat professional tarjimonlik qilish",
-      "D": "Faqat bitta-bitta alohida so'zlarni tanish"
+      "A": "Murakkab ilmiy va publitsistik matnlarni tahlil qilib, mavhum mavzularda nozik maʼno farqlarini ham erkin ifodalay oliş",
+      "B": "Taniş mavzularda mustaqil muloqot qila oliş, öz fikr-mulohazalarini, rejalari va umidlarini qisqaça asoslab bera oliş",
+      "C": "Faqat taniş kundalik iboralar va oddiy gaplarni tuşunib, özini va boşqalarni sodda tarzda taniştira oliş",
+      "D": "Keng doiradagi murakkab mavzularda ona tilida sözlaşuvçilar bilan heç qanday zöriqişsiz, ravon muloqot qila oliş"
     },
-    "explanation": "CEFR B1 mustaqil til egasi (selbstständige Sprachverwendung) bo'lib, tanish sohalarda erkin fikr bildirishni talab qiladi.",
+    "explanation": "CEFR B1 — mustaqil til egasi darajasi (selbstständige Sprachverwendung): taniş sohalarda fikr bildiriş, reja va umidlarni qisqaça asoslaş talab qilinadi.",
     "answer": "B"
   },
   {
     "id": "de-3-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Rubrikalar asosida baholash",
+    "topic": "Rubrikalar asosida baholaş",
     "grades": "1-11",
-    "question": "Nemis tilida yozma ishni baholash rubrikasiga qaysi mezonlar kiritilishi shart?",
+    "question": "Nemis tilida yozma işni baholaş rubrikasiga qaysi mezonlar kiritilişi şart?",
     "options": {
-      "C": "Mazmunning to'liqligi (Inhalt), matn tuzilishi (Kohärenz), leksik boylik (Wortschatz) va grammatik to'g'rilik (Korrektheit)",
-      "A": "O'quvchining partada o'tirish odobi",
-      "B": "Matnning faqat qog'ozdagi hajmi",
-      "D": "Faqat husnixatning chiroyliligi"
+      "A": "Husnixatning çiroyliligi, daftarning ozodaligi, matnning qoğozdagi hajmi va işni belgilangan muddatda topşirganlik",
+      "B": "Faqat grammatik va imlo xatolari soni; mazmun va matn tuzilişi yozma işni baholaşda alohida hisobga olinmaydi",
+      "C": "Mazmunning töliqligi (Inhalt), matn tuzilişi (Kohärenz), leksik boylik (Wortschatz) va grammatik töğrilik (Korrektheit)",
+      "D": "Öquvçining darsdagi xulqi, uy vazifalarini bajarganligi, darslarga qatnaşişi va öqituvçi bilan munosabati"
     },
-    "explanation": "Xalqaro standartlarda rubrika mazmun, mantiqiy bog'liqlik, leksik diapazon va grammatik aniqlikni baholaydi.",
+    "explanation": "Xalqaro standartlarda rubrika mazmun, mantiqiy boğliqlik, leksik diapazon va grammatik aniqlikni baholaydi.",
     "answer": "C"
   },
   {
     "id": "de-4-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Nemis tili: Passiv garov (Passiv)",
+    "topic": "Nemis tili: Majhul nisbat (Passiv)",
     "grades": "1-11",
-    "question": "\"Der Brief wird vom Lehrer korrigiert\" gapi qaysi zamon va shaklda berilgan?",
+    "question": "«Der Brief wird vom Lehrer korrigiert» gapi qaysi zamon va şaklda berilgan?",
     "options": {
-      "D": "Präsens Passiv (Hozirgi zamon majhul nisbati)",
       "A": "Perfekt Passiv",
       "B": "Aktiv Präsens",
-      "C": "Präteritum Passiv"
+      "C": "Präteritum Passiv",
+      "D": "Präsens Passiv"
     },
-    "explanation": "Präsens Passiv 'werden (Präsens) + Partizip II' formulasi bilan yasaladi.",
+    "explanation": "Präsens Passiv «werden (Präsens) + Partizip II» qolipi bilan yasaladi; bu gap hozirgi zamon majhul nisbatida.",
     "answer": "D"
   },
   {
@@ -18943,78 +18943,78 @@ window.QUESTIONS_DB = [
     "subject": "Nemis tili",
     "topic": "Samarali qayta aloqa (Feedback)",
     "grades": "1-11",
-    "question": "O'quvchining yozma nutqini tekshirishda qaysi fikr-mulohaza (Feedback) eng samarali sanaladi?",
+    "question": "Öquvçining yozma nutqini tekşirişda qaysi fikr-mulohaza (Feedback) eng samarali sanaladi?",
     "options": {
-      "B": "Yaxshi chiqqan jihatlarni e'tirof etib, aniq xatolarni qanday to'g'rilash bo'yicha yo'naltiruvchi maslahat berish",
-      "A": "Faqat 'Yomon' yoki 'Yaxshi' deb baho qo'yish",
-      "C": "Hech qanday izoh bermaslik",
-      "D": "Qizil siyoh bilan barcha so'zlarni o'chirib tashlash"
+      "A": "Iş oxiriga faqat umumiy baho va «Yaxşi» yoki «Yomon» degan qisqa izoh yozib, işni öquvçiga qaytariş",
+      "B": "Yaxşi çiqqan jihatlarni eʼtirof etib, aniq xatolarni qanday töğrilaş böyiça yönaltiruvçi maslahat beriş",
+      "C": "Barça xatolarni öqituvçining özi töğrilab, töğri şaklini yozib beriş va öquvçidan uni köçirib olişni talab qiliş",
+      "D": "Xatolar sonini sanab, ularni qizil siyoh bilan belgilab qöyiş va öquvçini sinf oldida boşqalar bilan taqqoslaş"
     },
-    "explanation": "Konstruktiv fikr-mulohaza o'quvchining motivatsiyasini saqlab, xatolar ustida ishlash yo'lini ko'rsatadi.",
+    "explanation": "Konstruktiv fikr-mulohaza öquvçining motivatsiyasini saqlab, xatolar ustida mustaqil işlaş yölini körsatadi.",
     "answer": "B"
   },
   {
     "id": "de-6-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Nemis tili: Subjunktiv II (Konjunktiv II)",
+    "topic": "Nemis tili: Konjunktiv II (şart-istak mayli)",
     "grades": "1-11",
-    "question": "Istak yoki taxminni bildiruvchi \"Ich _____ gern nach Berlin reisen\" jumlasi uchun qaysi fe'l mos keladi?",
+    "question": "Istak yoki taxminni bildiruvçi «Ich _____ gern nach Berlin reisen» jumlasi uçun qaysi feʼl mos keladi?",
     "options": {
       "C": "würde",
       "A": "war",
       "B": "werde",
       "D": "wurde"
     },
-    "explanation": "Konjunktiv II da istak va noaniqlik 'würde + Infinitiv' shaklida yasaladi.",
+    "explanation": "Konjunktiv II da istak va taxmin «würde + Infinitiv» şaklida ifodalanadi.",
     "answer": "C"
   },
   {
     "id": "de-7-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "O'zini-o'zi baholash (Selbstevaluation)",
+    "topic": "Özini özi baholaş (Selbstevaluation)",
     "grades": "1-11",
-    "question": "Goethe-Instituti va CEFR 'Can-Do Statements' (Qo'limdan keladi) jadvallarining vazifasi nima?",
+    "question": "Goethe-Instituti va CEFR «Can-Do Statements» («Qölimdan keladi») jadvallarining vazifasi nima?",
     "options": {
-      "D": "O'quvchiga o'z til ko'nikmalarini mustaqil tahlil qilish va maqsad qo'yish imkonini berish",
-      "A": "Imtihonlarni bekor qilish",
-      "B": "Darsliklarni sotish",
-      "C": "O'qituvchining dars berishini to'xtatish"
+      "A": "Öqituvçiga çorak oxirida öquvçilarga yakuniy baho qöyiş uçun tayyor ball jadvalini taqdim etiş",
+      "B": "Darslikdagi grammatik mavzularning ötiliş tartibi va har biriga ajratiladigan soatlarni belgilab beriş",
+      "C": "Sinfdagi öquvçilarni til darajasiga köra reytingga ajratib, saralaş",
+      "D": "Öquvçiga öz til könikmalarini mustaqil tahlil qiliş va maqsad qöyiş imkonini beriş"
     },
-    "explanation": "'Can-Do' deskriptorlari o'quvchining o'z-o'zini baholashini va avtonom ta'limini rivojlantiradi.",
+    "explanation": "«Can-Do» deskriptorlari öquvçining özini özi baholaşini va mustaqil (avtonom) öqişini rivojlantiradi.",
     "answer": "D"
   },
   {
     "id": "de-8-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Nemis tili: Nisbiy ergash gaplar (Relativsätze)",
+    "topic": "Nemis tili: Nisbiy ergaş gaplar (Relativsätze)",
     "grades": "1-11",
-    "question": "\"Das ist das Buch, _____ ich gestern gekauft habe\" bo'sh o'rniga qaysi nisbiy olmosh qo'yiladi?",
+    "question": "«Das ist das Buch, _____ ich gestern gekauft habe» gapida böş öringa qaysi nisbiy olmoş qöyiladi?",
     "options": {
-      "A": "das (Akkusativ Neutrum)",
+      "A": "das",
       "B": "die",
       "C": "dem",
       "D": "der"
     },
-    "explanation": "'das Buch' o'rta jinsda bo'lib, ergash gapda Akkusativ (obyekt) vazifasida kelgani uchun 'das' qo'yiladi.",
+    "explanation": "«das Buch» örta jinsda; ergaş gapda u töldiruvçi (Akkusativ) vazifasida kelgani uçun «das» qöyiladi.",
     "answer": "A"
   },
   {
     "id": "de-9-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Diagnostik baholash",
+    "topic": "Diagnostik baholaş",
     "grades": "1-11",
-    "question": "O'quv yili yoki yangi modul boshida o'tkaziladigan diagnostik testning asosiy vazifasi nima?",
+    "question": "Öquv yili yoki yangi modul boşida ötkaziladigan diagnostik testning asosiy vazifasi nima?",
     "options": {
-      "C": "O'quvchilarning boshlang'ich bilim darajasini aniqlab, dars rejasini shunga mos moslashtirish",
-      "A": "Faqat maktab reytingini aniqlash",
-      "B": "O'quvchilarga choraklik yakuniy baho qo'yish",
-      "D": "Eng past baholanganlarni sinfdan chiqarish"
+      "A": "Maktabning tumandagi reytingini aniqlaş va natijalarni yuqori taşkilotga hisobot sifatida taqdim etiş",
+      "B": "Öquvçilarga çorak uçun yakuniy baho qöyiş",
+      "C": "Öquvçilarning boşlanğiç bilim darajasini aniqlab, dars rejasini şunga mos moslaştiriş",
+      "D": "Eng past natija körsatgan öquvçilarni aniqlab, ularni boşqa guruhga ötkaziş töğrisida qaror qabul qiliş"
     },
-    "explanation": "Diagnostik baholash o'quvchilarning real ehtiyojlarini aniqlash va ta'lim dasturini korreksiya qilish uchun o'tkaziladi.",
+    "explanation": "Diagnostik baholaş öquvçilarning real ehtiyojlarini aniqlaş va öquv rejasini şunga köra tuzatiş uçun ötkaziladi.",
     "answer": "C"
   },
   {
@@ -19023,46 +19023,46 @@ window.QUESTIONS_DB = [
     "subject": "Nemis tili",
     "topic": "Nemis tili: Infinitiv iboralar (um ... zu)",
     "grades": "1-11",
-    "question": "\"Er lernt Deutsch, _____ in Deutschland zu studieren\" bo'sh joyga qaysi bog'lovchi qo'yiladi?",
+    "question": "Maqsadni bildiruvçi «Er lernt Deutsch, _____ in Deutschland zu studieren» gapida böş joyga qaysi söz qöyiladi?",
     "options": {
-      "D": "um",
-      "A": "statt",
+      "A": "da",
       "B": "ohne",
-      "C": "damit"
+      "C": "damit",
+      "D": "um"
     },
-    "explanation": "Maqsadni ifodalovchi infinitiv konstruksiya 'um ... zu + Infinitiv' (qilish uchun) shaklida bo'ladi.",
+    "explanation": "Maqsad «um ... zu + Infinitiv» (… qiliş uçun) şaklida ifodalanadi; «damit» dan keyin tuslangan feʼlli ergaş gap keladi, «ohne ... zu» esa «… qilmasdan» maʼnosini beradi.",
     "answer": "D"
   },
   {
     "id": "de-11-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "O'zaro baholash (Peerevaluation)",
+    "topic": "Özaro baholaş (Peerevaluation)",
     "grades": "1-11",
-    "question": "Nemis tili darsida o'quvchilar bir-birlarining og'zaki taqdimotlarini baholashganda qanday qoidaga amal qilishlari zarur?",
+    "question": "Nemis tili darsida öquvçilar bir-birlarining oğzaki taqdimotlarini baholaşganda qanday qoidaga amal qilişlari zarur?",
     "options": {
-      "A": "Oldindan belgilangan aniq mezonlar (kriteriyalar) asosida xolis va do'stona fikr bildirish",
-      "B": "Eng kichik xatoni ham masxara qilish",
-      "C": "Faqat a'lo baho qo'yish",
-      "D": "Faqat shaxsiy munosabatga qarab baholash"
+      "A": "Oldindan belgilangan aniq mezonlar asosida xolis va döstona fikr bildiriş",
+      "B": "Taqdimotdagi har bir kiçik xatoni sinf oldida batafsil sanab, ularni körsatib berişga eʼtibor qaratiş",
+      "C": "Döstlik munosabatini buzmaslik uçun barça sinfdoşlarga faqat eng yuqori baho qöyib, tanqid qilmaslik",
+      "D": "Faqat taqdimotçiga bölgan şaxsiy munosabatga qarab baholaş"
     },
-    "explanation": "Peerevaluation oldindan aniq ishlab chiqilgan rubrika asosida adolatli va konstruktiv o'tkazilishi shart.",
+    "explanation": "Özaro baholaş oldindan işlab çiqilgan rubrika asosida adolatli va konstruktiv ötkazilişi kerak.",
     "answer": "A"
   },
   {
     "id": "de-12-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Nemis tili: Genitiv kelishigi",
+    "topic": "Nemis tili: Genitiv kelişigi",
     "grades": "1-11",
-    "question": "\"Das Auto _____ Vaters steht in der Garage\" bo'sh o'rniga qaysi artikl qo'yiladi?",
+    "question": "«Das Auto _____ Vaters steht in der Garage» gapida böş öringa qaysi artikl qöyiladi?",
     "options": {
       "B": "des",
       "A": "den",
       "C": "dem",
       "D": "der"
     },
-    "explanation": "Genitivda muzskoy jinsdagi 'der Vater' so'zi 'des Vaters' shaklini oladi.",
+    "explanation": "Genitivda erkak jinsidagi «der Vater» sözi «des Vaters» şaklini oladi.",
     "answer": "B"
   },
   {
@@ -19073,76 +19073,76 @@ window.QUESTIONS_DB = [
     "grades": "1-11",
     "question": "Nemis tili summativ testining validligi (Validität) nimani anglatadi?",
     "options": {
-      "D": "Test aynan o'rganilgan va o'lchanishi kerak bo'lgan til kompetensiyalarini aniq o'lchashini",
-      "A": "Testning qog'ozga chiroyli chop etilganini",
-      "B": "Testda hamma a'lo baho olishini",
-      "C": "Test savollari juda qisqa bo'lishini"
+      "A": "Testni turli vaqtlarda qayta ötkazganda ham öquvçilar deyarli bir xil natija körsatişini",
+      "B": "Test savollari öquvçilar uçun oson va tuşunarli bölib, ularning köpçiligi aʼlo baho olişini",
+      "C": "Testni ötkaziş va tekşiriş uçun kam vaqt sarflanib, natijalar tez eʼlon qilinişini",
+      "D": "Test aynan örganilgan va ölçanişi kerak bölgan til kompetensiyalarini aniq ölçaşini"
     },
-    "explanation": "Testning validligi — test maqsad qilingan bilim va ko'nikmalarni qay darajada haqqoniy o'lchashidir.",
+    "explanation": "Validlik — test maqsad qilingan bilim va könikmalarni qay darajada haqqoniy ölçaşidir; natijalarning barqarorligi esa işonçlilik (Reliabilität) deyiladi.",
     "answer": "D"
   },
   {
     "id": "de-14-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Nemis tili: Sifatlarning kuchsiz turlanishi",
+    "topic": "Nemis tili: Sifatlarning kuçsiz turlanişi",
     "grades": "1-11",
-    "question": "\"Ich sehe den _____ Hund\" (alt - qari) birikmasida sifat qanday qo'shimcha oladi?",
+    "question": "«Ich sehe den _____ Hund» (alt — qari) birikmasida sifat qanday qöşimça oladi?",
     "options": {
       "A": "alten",
       "B": "altes",
       "C": "alter",
       "D": "altem"
     },
-    "explanation": "Akkusativ maskulin aniq artikldan (den) keyin sifat '-en' qo'shimchasini oladi (den alten Hund).",
+    "explanation": "Akkusativda erkak jinsidagi aniq artikldan (den) keyin sifat «-en» qöşimçasini oladi (den alten Hund).",
     "answer": "A"
   },
   {
     "id": "de-15-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Baholashda xolislik (Objektivität)",
+    "topic": "Baholaşda xolislik (Objektivität)",
     "grades": "1-11",
-    "question": "O'qituvchi o'quvchining yozma ishini baholashda subyektiv munosabatni kamaytirish uchun qaysi usuldan foydalanishi lozim?",
+    "question": "Öqituvçi öquvçining yozma işini baholaşda subyektiv munosabatni kamaytiriş uçun qaysi usuldan foydalanişi lozim?",
     "options": {
-      "B": "Anonim tekshirish (kodlash) va aniq rubrika mezonlariga tayanish",
-      "A": "Faqat xatolar sonini sanash",
-      "C": "O'quvchining oldingi chorak baholariga qarab baholash",
-      "D": "Baholashni boshqa o'quvchiga topshirish"
+      "A": "Faqat grammatik xatolar sonini sanab, mazmun va matn tuzilişini baholaşda umuman hisobga olmaslik",
+      "B": "Anonim tekşiriş (işlarni kodlaş) va aniq rubrika mezonlariga tayaniş",
+      "C": "Öquvçining avvalgi çorak baholariga va darsdagi faolligiga qarab yozma işga umumiy baho qöyiş",
+      "D": "Baholaşni sinfdagi eng aʼloçi öquvçiga topşiriş"
     },
-    "explanation": "Anonim tekshirish va kriterial rubrika baholashdagi subyektivlikni (halo effektini) bartaraf etadi.",
+    "explanation": "Anonim tekşiriş va mezonli rubrika baholaşdagi subyektivlikni (halo effektini) kamaytiradi.",
     "answer": "B"
   },
   {
     "id": "de-16-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Nemis tili: Bog'lovchi so'zlar (Konnektoren)",
+    "topic": "Nemis tili: Boğlovçi sözlar (Konnektoren)",
     "grades": "1-11",
-    "question": "\"Zwar ist es kalt, _____ die Sonne scheint\" bo'sh joyga qaysi zidlovchi so'z mos keladi?",
+    "question": "«Zwar ist es kalt, _____ die Sonne scheint» gapida böş joyga qaysi zidlovçi söz mos keladi?",
     "options": {
       "C": "aber",
       "A": "deshalb",
       "B": "weil",
       "D": "denn"
     },
-    "explanation": "'zwar ... aber' (garchi ... bo'lsa-da, lekin ...) bog'lovchi juftligi hisoblanadi.",
+    "explanation": "«zwar ... aber» (garçi ... bölsa-da, lekin ...) juft boğlovçi hisoblanadi.",
     "answer": "C"
   },
   {
     "id": "de-17-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Portfel baholash (Portfolio)",
+    "topic": "Portfel baholaş (Portfolio)",
     "grades": "1-11",
-    "question": "Nemis tili ta'limida 'Sprachenportfolio' (Til portfeli) ning asosiy pedagogik ahamiyati nimada?",
+    "question": "Nemis tili taʼlimida «Sprachenportfolio» (til portfeli)ning asosiy pedagogik ahamiyati nimada?",
     "options": {
-      "A": "O'quvchining butun yil davomidagi ijodiy ishlari, taraqqiyoti va erishgan natijalarini to'plab ko'rsatish",
-      "B": "O'quvchini darslik o'rniga ishlatish",
-      "C": "Faqat imtihon varaqalarini saqlash",
-      "D": "Faqat maktab arxivi uchun hisobot tayyorlash"
+      "A": "Öquvçining butun yil davomidagi ijodiy işlari, taraqqiyoti va erişgan natijalarini töplab körsatiş",
+      "B": "Portfelni darslik örnida işlatib, barça grammatik qoidalar va luğatni bitta jildda jamlab boriş",
+      "C": "Faqat çorak va yillik imtihon varaqalarini saqlab, ularni tekşiruv paytida taqdim etiş uçun tayyorlab qöyiş",
+      "D": "Maktab arxivi va yuqori taşkilotlar uçun har çorakda öqituvçi faoliyati haqida rasmiy hisobot tayyorlaş"
     },
-    "explanation": "Yevropa til portfeli o'quvchining uzoq muddatli shaxsiy o'sish dinamikasini hujjatlashtirish vositasidir.",
+    "explanation": "Yevropa til portfeli öquvçining uzoq muddatli şaxsiy ösiş dinamikasini hujjatlaştiriş vositasidir.",
     "answer": "A"
   },
   {
@@ -19151,85 +19151,85 @@ window.QUESTIONS_DB = [
     "subject": "Nemis tili",
     "topic": "Nemis tili: Plusquamperfekt",
     "grades": "1-11",
-    "question": "\"Nachdem er die Hausaufgaben gemacht _____, ging er spazieren\" gapiga qaysi yordamchi fe'l qo'yiladi?",
+    "question": "«Nachdem er die Hausaufgaben gemacht _____, ging er spazieren» gapiga qaysi yordamçi feʼl qöyiladi?",
     "options": {
+      "A": "wurde",
       "B": "hatte",
-      "A": "hat",
       "C": "habe",
       "D": "war"
     },
-    "explanation": "O'tmishdagi harakatdan oldin sodir bo'lgan ish-harakat uchun Plusquamperfekt ('hatte/war + Partizip II') qo'llanadi.",
+    "explanation": "Ötmişdagi boşqa harakatdan oldin bajarilgan iş uçun Plusquamperfekt («hatte/war» + Partizip II) qöllanadi; «machen» feʼli «haben» bilan tuslanadi.",
     "answer": "B"
   },
   {
     "id": "de-19-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Xatolarni to'g'rilash (Fehlerkorrektur)",
+    "topic": "Xatolarni töğrilaş (Fehlerkorrektur)",
     "grades": "1-11",
-    "question": "O'quvchi erkin gapirayotgan paytda (Fluency / nutq ravonligi mashqida) o'qituvchi xatolarni qanday to'g'rilashi maqsadga muvofiq?",
+    "question": "Öquvçi erkin gapirayotgan paytda (nutq ravonligi — Fluency maşqida) öqituvçi xatolarni qanday töğrilaşi maqsadga muvofiq?",
     "options": {
-      "C": "O'quvchining nutqini bo'lmasdan, xatolarni yozib olib, so'zlashuv yakunida umumiy muhokama qilish",
-      "A": "Xatolarga umuman e'tibor bermaslik",
-      "B": "O'quvchining o'rniga o'zi gapirib qo'yish",
-      "D": "Har bir xatoda darhol gapni bo'lib, o'quvchini to'xtatish"
+      "A": "Har bir xatoda darhol gapni bölib, töğri şaklni aytib beriş va öquvçidan uni qaytarişni talab qiliş",
+      "B": "Xatolarga umuman eʼtibor bermaslik",
+      "C": "Öquvçining nutqini bölmasdan, xatolarni yozib olib, sözlaşuv yakunida umumiy muhokama qiliş",
+      "D": "Öquvçi qiynalgan joyda uning örniga gapni özi davom ettirib, nutqni töğri şaklda yakunlab beriş"
     },
-    "explanation": "Ravonlikka (Fluency) yo'naltirilgan dars fragmentida so'zlovchini to'xtatmaslik, tahlilni oxirida qilish tavsiya etiladi.",
+    "explanation": "Ravonlikka (Fluency) yönaltirilgan maşqda sözlovçini töxtatmaslik, xatolar tahlilini oxirida qiliş tavsiya etiladi.",
     "answer": "C"
   },
   {
     "id": "de-20-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Nemis tili: Fe'llarning boshqaruvi (Dativ talab qiluvchi)",
+    "topic": "Nemis tili: Feʼllarning boşqaruvi (Dativ talab qiluvçi feʼllar)",
     "grades": "1-11",
-    "question": "Quyidagi fe'llardan qaysi biri doimo Dativ kelishigidagi to'ldiruvchini talab qiladi?",
+    "question": "Quyidagi qatorlardan qaysi birida faqat Dativ kelişigidagi töldiruvçini talab qiluvçi feʼllar berilgan?",
     "options": {
-      "D": "helfen, danken, gefallen, gehören",
-      "A": "machen, schreiben, lesen, malen",
-      "B": "sehen, hören, fragen, lieben",
-      "C": "suchen, finden, kaufen, trinken"
+      "A": "besuchen, brauchen, verstehen, malen",
+      "B": "sehen, beantworten, fragen, lieben",
+      "C": "suchen, finden, bekommen, trinken",
+      "D": "helfen, danken, gefallen, gehören"
     },
-    "explanation": "'helfen' (yordam bermoq), 'danken' (minnatdor bo'lmoq), 'gefallen' (yoqmoq) faqat Dativ bilan ishlatiladi.",
+    "explanation": "«helfen» (yordam bermoq), «danken» (minnatdorçilik bildirmoq), «gefallen» (yoqmoq), «gehören» (tegişli bölmoq) Dativ bilan işlatiladi; qolgan qatorlardagi feʼllar Akkusativ talab qiladi.",
     "answer": "D"
   },
   {
     "id": "de-21-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Baholash natijalaridan foydalanish",
+    "topic": "Baholaş natijalaridan foydalaniş",
     "grades": "1-11",
-    "question": "Test natijalari tahlili sinfda aksariyat o'quvchilar bitta grammatik mavzuda adashganini ko'rsatsa, o'qituvchi qanday xulosa chiqarishi kerak?",
+    "question": "Test natijalari tahlili sinfdagi aksariyat öquvçilar bitta grammatik mavzuda adaşganini körsatsa, öqituvçi qanday xulosa çiqarişi kerak?",
     "options": {
-      "B": "O'sha mavzuni tushuntirish metodikasini qayta ko'rib chiqib, qo'shimcha interfaol mashqlar bilan mustahkamlash",
-      "A": "O'quvchilarga faqat mustaqil o'qishni buyurish",
-      "C": "Barcha o'quvchilarga jazo berish",
-      "D": "O'sha mavzuni o'quv dasturidan butunlay chiqarib tashlash"
+      "A": "Öquvçilar uyda yetarli şuğullanmagan, şuning uçun ularga mavzuni mustaqil qayta öqib çiqişni topşiriş",
+      "B": "Öşa mavzuni tuşuntiriş metodikasini qayta körib çiqib, qöşimça interfaol maşqlar bilan mustahkamlaş",
+      "C": "Natija tasodifiy bölgani uçun keyingi mavzuga ötib, bu mavzuni yakuniy nazoratdan oldin bir marta eslatib ötiş",
+      "D": "Mavzu öquvçilar uçun murakkab ekan, şuning uçun uni taqvim-mavzu rejasidan butunlay çiqarib taşlaş"
     },
-    "explanation": "Baholash natijalari o'qituvchi uchun o'z pedagogik faoliyatini to'g'rilash (Data-driven instruction) mayoqidir.",
+    "explanation": "Baholaş natijalari öqituvçi uçun öz pedagogik faoliyatini tuzatişga asos böladi (data-driven instruction).",
     "answer": "B"
   },
   {
     "id": "de-22-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Nemis tili: Sabab ergash gaplar (da / weil)",
+    "topic": "Nemis tili: Sabab ergaş gaplar (da / weil)",
     "grades": "1-11",
-    "question": "'Da' va 'weil' bog'lovchilarining qo'llanishidagi nozik farq nimada?",
+    "question": "«Da» va «weil» boğlovçilarining qöllanişidagi nozik farq nimada?",
     "options": {
-      "C": "'Da' ko'pincha tinglovchiga oldindan ma'lum bo'lgan sababni ifodalab, bosh gapdan oldin keladi",
-      "A": "'Weil' fe'lni ikkinchi o'ringa suradi",
-      "B": "'Da' faqat o'tgan zamonda ishlatiladi",
-      "D": "Ular orasida umuman farq yo'q"
+      "A": "«Weil» bilan boşlangan ergaş gapda tuslangan feʼl ikkinçi öringa ötadi, «da» bilan esa gap oxirida keladi",
+      "B": "«Da» faqat ötgan zamondagi sababni bildiradi, «weil» esa faqat hozirgi zamondagi gaplarda işlatiladi",
+      "C": "«Da» köpinça tinglovçiga oldindan maʼlum bölgan sababni ifodalab, boş gapdan oldin keladi",
+      "D": "«Da» faqat oğzaki nutqda, «weil» esa faqat rasmiy yozma nutqda işlatiladi, boşqa farq yöq"
     },
-    "explanation": "'Da' ko'proq ma'lum sababni bildiradi va odatda gap boshida keladi (Da es regnet, bleiben wir zu Hause).",
+    "explanation": "«Da» köproq maʼlum sababni bildiradi va odatda gap boşida keladi (Da es regnet, bleiben wir zu Hause); ikkala boğlovçida ham tuslangan feʼl gap oxirida turadi.",
     "answer": "C"
   },
   {
     "id": "de-23-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "O'quvchi motivatsiyasi va baho",
+    "topic": "Nemis tili: Artikl (rasm asosida)",
     "grades": "1-11",
     "question": "Welcher Artikel passt zu «Buch»?",
     "options": {
@@ -19246,7 +19246,7 @@ window.QUESTIONS_DB = [
     "id": "de-24-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Nemis tili: So'z yasalishi (Sifat yasovchi qo'shimchalar)",
+    "topic": "Nemis tili: Sonlar (rasm asosida)",
     "grades": "1-11",
     "question": "Wie viel ist 10 + 5?",
     "options": {
@@ -19263,7 +19263,7 @@ window.QUESTIONS_DB = [
     "id": "de-25-s6",
     "session": 6,
     "subject": "Nemis tili",
-    "topic": "Metodik xulosa: Zamonaviy nemis tili o'qituvchisi",
+    "topic": "Nemis tili: Ranglar (rasm asosida)",
     "grades": "1-11",
     "question": "Welche Farbe hat das Gras (siehe Bild)?",
     "options": {
@@ -20083,96 +20083,96 @@ window.QUESTIONS_DB = [
     "id": "fr-1-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Universal dizayn (UDL) va Inklyuziya",
+    "topic": "Universal dizayn (UDL) va inklyuziya",
     "grades": "1-11",
-    "question": "Fransuz tili darslarida Universal dizayn (UDL) tamoyillarini joriy etishdan asosiy maqsad nima?",
+    "question": "Fransuz tili darslarida Universal dizayn (UDL) tamoyillarini joriy etişdan asosiy maqsad nima?",
     "options": {
-      "A": "Har bir o'quvchining individual o'rganish xususiyatlarini inobatga olgan holda to'siqlarsiz o'quv muhitini yaratish",
-      "B": "Hamma o'quvchiga bir xil qolipdagi topshiriq berish",
-      "C": "Darsliklarni butunlay bekor qilish",
-      "D": "Faqat iqtidorli o'quvchilar bilan ishlash"
+      "A": "Har bir öquvçining individual örganiş xususiyatlarini inobatga olgan holda tösiqlarsiz öquv muhitini yaratiş",
+      "B": "Barça öquvçilarga bir xil qolipdagi topşiriqlar berib, natijalarni yagona mezon böyiça taqqoslab, reyting tuzib boriş",
+      "C": "Darsliklardan voz keçib, öquv jarayonini töliq raqamli platformalar va onlayn resurslar orqali taşkil etiş",
+      "D": "Asosiy eʼtiborni iqtidorli öquvçilarga qaratib, ularni olimpiada va xalqaro sertifikat sinovlariga tayyorlaş"
     },
-    "explanation": "UDL barcha o'quvchilar, jumladan alohida ta'lim ehtiyojlari bo'lgan bolalar uchun ham o'quv jarayonini qulay va samarali qilishni ta'minlaydi.",
+    "explanation": "UDL barça öquvçilar, jumladan alohida taʼlim ehtiyojlari bölgan bolalar uçun ham öquv jarayonini qulay va samarali qilişga qaratilgan.",
     "answer": "A"
   },
   {
     "id": "fr-2-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "FLE darslarida Gamifikatsiya",
+    "topic": "FLE darslarida gamifikatsiya",
     "grades": "1-11",
-    "question": "Fransuz tili darslarida leksika va grammatikani o'rgatishda o'yinlashtirishning (Gamification) pedagogik kuchi nimada?",
+    "question": "Fransuz tili darslarida leksika va grammatikani örgatişda öyinlaştirişning (Gamification) pedagogik kuçi nimada?",
     "options": {
-      "B": "O'quvchilarda motivatsiya va qiziqishni oshirib, til materialini stressiz, qiziqarli faoliyatda o'zlashtirishga yordam berishida",
-      "A": "Darsni intizomsiz o'yin-kulgiga aylantirishida",
-      "C": "O'quvchilarni testdan butunlay ozod qilishida",
-      "D": "O'qituvchining vazifasini nolga tushirishida"
+      "A": "Darsni erkin öyin-kulgiga aylantirib, öquvçilarni grammatik qoidalarni örganiş majburiyatidan butunlay ozod qilişida",
+      "B": "Öquvçilarda motivatsiya va qiziqişni oşirib, til materialini stressiz, qiziqarli faoliyatda özlaştirişga yordam berişida",
+      "C": "Öyin natijalarini yakuniy baho sifatida qöyib, öquvçilarni oğzaki va yozma nazorat işlaridan butunlay ozod qilişida",
+      "D": "Barça maşğulotlarni avtomatlaştirilgan dasturlarga topşirib, öqituvçining darsga tayyorgarlik vazifasini butunlay yöqotişida"
     },
-    "explanation": "Gamifikatsiya til o'rganishni musobaqadosh, qiziqarli va emotsional boy faoliyatga aylantiradi.",
+    "explanation": "Gamifikatsiya til örganişni musobaqa ruhidagi, qiziqarli va hissiy jihatdan boy faoliyatga aylantiradi.",
     "answer": "B"
   },
   {
     "id": "fr-3-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "DELF standartlari bo'yicha baholash",
+    "topic": "DELF standartlari böyiça baholaş",
     "grades": "1-11",
-    "question": "Xalqaro DELF (Diplôme d'Études en Langue Française) imtihon tizimida qaysi 4 ta asosiy ko'nikma baholanadi?",
+    "question": "Xalqaro DELF (Diplôme d'études en langue française) imtihon tizimida qaysi 4 ta asosiy könikma baholanadi?",
     "options": {
+      "A": "Grammaire et vocabulaire, Traduction écrite, Dictée, Récitation de textes",
+      "B": "Littérature française, Histoire de la langue, Phonétique, Grammaire normative",
       "C": "Compréhension de l'oral, Compréhension des écrits, Production écrite, Production orale",
-      "A": "Faqat adabiyot tarixi va yod olish",
-      "B": "Faqat grammatika va leksika",
-      "D": "Faqat tarjima va husnixat"
+      "D": "Traduction écrite, Traduction orale, Calligraphie et orthographe, Lecture à haute voix"
     },
-    "explanation": "DELF 4 ta nutq faoliyati turini: tinglab tushunish, o'qib tushunish, yozma va og'zaki nutqni baholaydi.",
+    "explanation": "DELF 4 ta nutq faoliyati turini baholaydi: tinglab tuşuniş, öqib tuşuniş, yozma nutq va oğzaki nutq.",
     "answer": "C"
   },
   {
     "id": "fr-4-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Fransuz tili: Subjonctif mayli (Le Subjonctif)",
+    "topic": "Fransuz tili: Subjonctif mayli (le subjonctif)",
     "grades": "1-11",
-    "question": "\"Il faut que tu _____ tes devoirs\" gapidagi bo'sh joyga qaysi fe'l shakli mos keladi?",
+    "question": "«Il faut que tu _____ tes devoirs» gapidagi böş joyga qaysi feʼl şakli mos keladi?",
     "options": {
-      "D": "fasses (faire fe'lining Subjonctif Présent shakli)",
-      "A": "fait",
+      "A": "faisais",
       "B": "fais",
-      "C": "feras"
+      "C": "feras",
+      "D": "fasses"
     },
-    "explanation": "'Il faut que' iborasidan keyin har doim Subjonctif mayli talab qilinadi (faire -> que tu fasses).",
+    "explanation": "«Il faut que» iborasidan keyin Subjonctif mayli talab qilinadi (faire → que tu fasses).",
     "answer": "D"
   },
   {
     "id": "fr-5-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "UDL: Ko'p qirrali ifodalash",
+    "topic": "UDL: köp qirrali ifodalaş",
     "grades": "1-11",
-    "question": "Inklyuziv sinfda fransuz tilidagi ertak yoki hikoyani o'rgangach, o'quvchilarga qanday differensial yakuniy topshiriq berish mumkin?",
+    "question": "Inklyuziv sinfda fransuz tilidagi ertak yoki hikoyani örgangaç, öquvçilarga qanday differensial yakuniy topşiriq beriş mumkin?",
     "options": {
-      "B": "O'z xohishiga ko'ra: rasm chizib hikoya qilish, qisqa sahna ko'rinishi qo'yish yoki yozma xulosa yozish",
-      "A": "Hamma o'quvchiga 10 sahifalik insho yozdirish",
-      "C": "Faqat matnni yoddan aytib berish",
-      "D": "Topshiriq bermaslik"
+      "A": "Barça öquvçilarga bir xil hajmdagi, kamida 10 sahifalik inşo yoziş topşiriğini beriş va uni baholaş",
+      "B": "Öz xohişiga köra: rasm çizib hikoya qiliş, qisqa sahna körinişi qöyiş yoki yozma xulosa yoziş",
+      "C": "Har bir öquvçidan ertak matnini töliq yoddan aytib berişni va uni ifodali öqib körsatişni talab qiliş",
+      "D": "Yakuniy topşiriq bermasdan, yangi mavzuga ötiş"
     },
-    "explanation": "UDL ifodalash usullarini tanlash erkinligini beradi, bu esa har bir o'quvchiga o'z iqtidorini ko'rsatish imkonini yaratadi.",
+    "explanation": "UDL ifodalaş usullarini tanlaş erkinligini beradi, bu esa har bir öquvçiga öz qobiliyatini körsatiş imkonini yaratadi.",
     "answer": "B"
   },
   {
     "id": "fr-6-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Fransuz tili: 'Si' shart ergash gaplari",
+    "topic": "Fransuz tili: «si» şart ergaş gaplari",
     "grades": "1-11",
-    "question": "\"Si j'avais de l'argent, j'_____ un voyage en France\" gapiga qaysi fe'l shakli mos keladi?",
+    "question": "«Si j'avais de l'argent, j'_____ un voyage en France» gapiga qaysi feʼl şakli mos keladi?",
     "options": {
-      "C": "achèterais (Conditionnel Présent)",
-      "A": "achète (Présent)",
-      "B": "ai acheté (Passé Composé)",
-      "D": "achèterai (Futur Simple)"
+      "A": "avais acheté",
+      "B": "ai acheté",
+      "C": "achèterais",
+      "D": "achèterai"
     },
-    "explanation": "Shart ergash gap qoidasi: Si + Imparfait bo'lsa, bosh gapda Conditionnel Présent qo'llanadi.",
+    "explanation": "Şart ergaş gap qoidasi: «si» + Imparfait bölsa, boş gapda Conditionnel Présent qöllanadi (j'achèterais).",
     "answer": "C"
   },
   {
@@ -20183,259 +20183,259 @@ window.QUESTIONS_DB = [
     "grades": "1-11",
     "question": "FLE darslarida Kahoot, Quizlet yoki Wordwall kabi raqamli vositalarning afzalligi nimada?",
     "options": {
-      "D": "O'quvchilarga tezkor qayta aloqa (Instant Feedback) berish va darsda interfaol raqobat muhitini yaratish",
-      "A": "Kitoblarni butunlay bekor qilish",
-      "B": "O'quvchilarni sinfdan chiqarish",
-      "C": "O'qituvchini o'rnini bosish"
+      "A": "Qoğoz darsliklar va daftarlardan butunlay voz keçib, barça uy vazifalarini faqat onlayn şaklga ötkaziş",
+      "B": "Öquvçilarning oğzaki nutqi va yozma işlarini baholaşni töliq öyin ballari bilan almaştiriş",
+      "C": "Dars jarayonini töliq dasturga topşirib, öqituvçining tuşuntiriş va yönaltiriş vazifasining örnini bosiş",
+      "D": "Öquvçilarga tezkor qayta aloqa (Instant Feedback) beriş va darsda interfaol raqobat muhitini yaratiş"
     },
-    "explanation": "Raqamli o'yin platformalari tezkor formativ baholash va o'quvchilar faolligini ta'minlaydi.",
+    "explanation": "Raqamli öyin platformalari tezkor formativ baholaş va öquvçilar faolligini taʼminlaydi.",
     "answer": "D"
   },
   {
     "id": "fr-8-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Fransuz tili: Passiv nisbat (Voix passive)",
+    "topic": "Fransuz tili: Majhul nisbat (voix passive)",
     "grades": "1-11",
-    "question": "\"La tour Eiffel a été construite par Gustave Eiffel\" gapi qaysi zamonda berilgan?",
+    "question": "«La tour Eiffel a été construite par Gustave Eiffel» gapi qaysi zamonda berilgan?",
     "options": {
       "A": "Passé Composé Passif",
       "B": "Imparfait Passif",
       "C": "Plus-que-parfait Passif",
       "D": "Présent Passif"
     },
-    "explanation": "'a été + construite' Passé Composé dagi majhul nisbat shaklidir.",
+    "explanation": "«a été construite» — Passé Composé dagi majhul nisbat şakli.",
     "answer": "A"
   },
   {
     "id": "fr-9-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Formativ baholash rubrikasi: Fransuz tili",
+    "topic": "Formativ baholaş rubrikasi: fransuz tili",
     "grades": "1-11",
-    "question": "Fransuz tilida og'zaki nutqni baholashda mezonlar qanday taqsimlanadi?",
+    "question": "Fransuz tilida oğzaki nutqni baholaş rubrikasiga qaysi mezonlar kiritiladi?",
     "options": {
-      "C": "Leksik boylik, talaffuz aniqligi, grammatik tuzilish va muloqotga kirishish qobiliyati",
-      "A": "Faqat kiyinish madaniyati",
-      "B": "Faqat gapirish tezligi",
-      "D": "Faqat o'quvchining ovoz balandligi"
+      "A": "Öquvçining kiyiniş madaniyati, darsga öz vaqtida kelişi, xulqi va darsdagi umumiy faolligi",
+      "B": "Gapiriş tezligi va ovozning balandligi",
+      "C": "Leksik boylik, talaffuz aniqligi, grammatik tuziliş va muloqotga kirişiş qobiliyati",
+      "D": "Faqat grammatik xatolar soni; talaffuz va muloqot qobiliyati oğzaki nutqda alohida baholanmaydi"
     },
-    "explanation": "Og'zaki nutq baholash mezonlari mazmun, talaffuz, grammatika va interaktivlikni qamrab oladi.",
+    "explanation": "Oğzaki nutqni baholaş mezonlari mazmun, talaffuz, grammatika va interaktivlikni qamrab oladi.",
     "answer": "C"
   },
   {
     "id": "fr-10-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Fransuz tili: Nisbiy olmosh 'DONT'",
+    "topic": "Fransuz tili: Nisbiy olmoş «dont»",
     "grades": "1-11",
-    "question": "\"C'est le film _____ je t'ai parlé\" (parler de qch) bo'sh joyga qaysi nisbiy olmosh qo'yiladi?",
+    "question": "«C'est le film _____ je t'ai parlé» (parler de qch) gapida böş joyga qaysi nisbiy olmoş qöyiladi?",
     "options": {
       "D": "dont",
       "A": "où",
       "B": "qui",
       "C": "que"
     },
-    "explanation": "'de' predlogi bilan boshqariladigan fe'llar bilan nisbiy olmosh 'dont' qo'llanadi (parler de -> dont je t'ai parlé).",
+    "explanation": "«de» predlogi bilan boşqariladigan feʼllarda nisbiy olmoş «dont» qöllanadi (parler de → dont je t'ai parlé).",
     "answer": "D"
   },
   {
     "id": "fr-11-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "UDL tamoyillari: Jismoniy imkoniyati cheklangan o'quvchilar",
+    "topic": "UDL tamoyillari: jismoniy imkoniyati çeklangan öquvçilar",
     "grades": "1-11",
-    "question": "Ko'rish qobiliyati zaif bo'lgan o'quvchi uchun fransuz tili darsida qanday qulaylik yaratiladi?",
+    "question": "Köriş qobiliyati zaif bölgan öquvçi uçun fransuz tili darsida qanday qulaylik yaratiladi?",
     "options": {
-      "A": "Kattalashtirilgan shriftli materiallar, yorqin kontrast va audio yozuvlar bilan ta'minlash",
-      "B": "O'quvchiga chet tilini o'rganishni taqiqlash",
-      "C": "Faqat og'zaki qat'iy savol-javob qilish",
-      "D": "Uni oxirgi partaga o'tqazish"
+      "A": "Kattalaştirilgan şriftli materiallar, yorqin kontrast va audio yozuvlar bilan taʼminlaş",
+      "B": "Uni yozma topşiriqlardan butunlay ozod qilib, çet tili darslariga faqat tinglovçi sifatida qatnaştiriş",
+      "C": "Faqat oğzaki savol-javob ötkazib, tarqatma bermaslik",
+      "D": "Uni boşqa öquvçilarga xalaqit bermasligi uçun sinfning orqa qatoridagi alohida stolga ötqaziş"
     },
-    "explanation": "Katta shrift va audio vositalar ko'rishida nuqsoni bor o'quvchining to'siqlarsiz o'rganishini kafolatlaydi.",
+    "explanation": "Katta şrift, yorqin kontrast va audio vositalar körişida nuqsoni bor öquvçining tösiqlarsiz örganişini taʼminlaydi.",
     "answer": "A"
   },
   {
     "id": "fr-12-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Fransuz tili: Qiyosiy darajalar (Le comparatif)",
+    "topic": "Fransuz tili: Qiyosiy daraja (le comparatif)",
     "grades": "1-11",
-    "question": "\"Paul est _____ intelligent que Marc\" (ortiqlik qiyosi) jumlasi uchun qaysi so'z mos keladi?",
+    "question": "«Paul est _____ intelligent que Marc» (ortiqlik qiyosi) jumlasi uçun qaysi söz mos keladi?",
     "options": {
-      "B": "plus",
       "A": "le plus",
-      "C": "moins",
-      "D": "aussi"
+      "B": "plus",
+      "C": "aussi",
+      "D": "très"
     },
-    "explanation": "Ortiq qiyosiy daraja uchun 'plus + sifat + que' shakli qo'llaniladi.",
+    "explanation": "Ortiqlik qiyosi «plus + sifat + que» şaklida yasaladi; «le plus» orttirma daraja, «aussi» tenglik qiyosi uçun işlatiladi.",
     "answer": "B"
   },
   {
     "id": "fr-13-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "FLE darsida 'Échafaudage' (Scaffolding)",
+    "topic": "FLE darsida «échafaudage» (scaffolding)",
     "grades": "1-11",
-    "question": "O'quvchilar mustaqil dialog tuza olishlari uchun o'qituvchi boshlang'ich bosqichda beradigan nutq qoliplari nima deb ataladi?",
+    "question": "Öquvçilar mustaqil dialog tuza olişlari uçun öqituvçi boşlanğiç bosqiçda beradigan nutq qoliplari va tayançlar qanday ataladi?",
     "options": {
-      "D": "Scaffolding (Pedagogik tirgak / qo'llab-quvvatlash)",
-      "A": "Dictée (diktant)",
-      "B": "Summative test",
-      "C": "Traduction (tarjima)"
+      "A": "Dictée (eşitib yoziş orqali imlo va grammatika nazorati)",
+      "B": "Summativ test (bölim yakunidagi nazorat işi)",
+      "C": "Traduction (matnni sözma-söz tarjima qiliş)",
+      "D": "Scaffolding (pedagogik tirgak, qöllab-quvvatlaş)"
     },
-    "explanation": "Scaffolding o'quvchining mustaqil qadam qo'yishi uchun beriladigan tayanch andozalardir.",
+    "explanation": "Scaffolding — öquvçining mustaqil qadam qöyişi uçun vaqtinça beriladigan tayanç andozalar.",
     "answer": "D"
   },
   {
     "id": "fr-14-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Fransuz tili: So'z yasalishi (Prefikslar)",
+    "topic": "Fransuz tili: Söz yasalişi (prefikslar)",
     "grades": "1-11",
-    "question": "Quyidagi qaysi prefiks so'zga qarama-qarshi yoki inkor ma'no beradi?",
+    "question": "Quyidagi qaysi prefiks sözga qarama-qarşi yoki inkor maʼno beradi?",
     "options": {
-      "A": "in- / im- (possible -> impossible)",
-      "B": "sur-",
-      "C": "pré-",
-      "D": "re- / ré-"
+      "A": "in- / im- (possible → impossible)",
+      "B": "sur- (estimer → surestimer)",
+      "C": "pré- (historique → préhistorique)",
+      "D": "re- / ré- (organiser → réorganiser)"
     },
-    "explanation": "'in-, im-, il-, ir-' prefikslari inkor yoki zid ma'nodagi so'zlarni yasaydi.",
+    "explanation": "«in-, im-, il-, ir-» prefikslari inkor yoki zid maʼnodagi sözlarni yasaydi (possible → impossible).",
     "answer": "A"
   },
   {
     "id": "fr-15-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Peer Assessment (Tengdoshlar baholashi)",
+    "topic": "Peer Assessment (tengdoşlar baholaşi)",
     "grades": "1-11",
-    "question": "O'quvchilar bir-birining fransuzcha yozma ishini baholaganda qanday pedagogik samara yuzaga keladi?",
+    "question": "Öquvçilar bir-birining fransuzça yozma işini baholaganda qanday pedagogik samara yuzaga keladi?",
     "options": {
-      "B": "Tanqidiy fikrlash rivojlanadi, o'z xatolarini ham yaxshiroq ko'ra oladilar va baholash mezonlarini chuqur anglaydilar",
-      "A": "O'quvchilar bir-birlari bilan urishib qoladilar",
-      "C": "O'qituvchining darsdagi obro'si tushadi",
-      "D": "Hamma faqat besh baho qo'yadi"
+      "A": "Öquvçilar örtasida keskin raqobat kuçayib, ular bir-birining işidan faqat kamçilik qidirişga örganadi va munosabat buziladi",
+      "B": "Tanqidiy fikrlaş rivojlanadi, öz xatolarini ham yaxşiroq köra oladilar va baholaş mezonlarini çuqur anglaydilar",
+      "C": "Baholaş vazifasi töliq öquvçilarga ötadi, şuning uçun öqituvçi işlarni qayta körib çiqişi va izoh berişi şart emas",
+      "D": "Öquvçilar bir-biriga faqat eng yuqori baho qöyadi"
     },
-    "explanation": "Tengdoshlar baholashi o'quvchida tahliliy tafakkur va mas'uliyatni o'stiradi.",
+    "explanation": "Tengdoşlar baholaşi öquvçida tahliliy tafakkur va masʼuliyatni östiradi.",
     "answer": "B"
   },
   {
     "id": "fr-16-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Fransuz tili: So'roq olmoshlari (Lequel / Laquelle)",
+    "topic": "Fransuz tili: Söroq olmoşlari (lequel / laquelle)",
     "grades": "1-11",
-    "question": "\"J'ai deux stylos. _____ préfères-tu ?\" (le stylo - erkak jinsi birlik) bo'sh joyga nima qo'yiladi?",
+    "question": "«J'ai deux stylos. _____ préfères-tu ?» (le stylo — erkak jinsi, birlik) böş joyga nima qöyiladi?",
     "options": {
-      "C": "Lequel",
       "A": "Laquelle",
       "B": "Lesquels",
-      "D": "Lesquelles"
+      "C": "Lequel",
+      "D": "Quel"
     },
-    "explanation": "'stylo' erkak jinsi birlik bo'lgani sababli 'Lequel' (qaysi biri) qo'llanadi.",
+    "explanation": "«stylo» erkak jinsi, birlikda bölgani uçun «Lequel» (qaysi biri) qöllanadi; «quel» esa faqat ot bilan birga işlatiladi.",
     "answer": "C"
   },
   {
     "id": "fr-17-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Gamifikatsiya: Til labirintlari (Escape Game)",
+    "topic": "Gamifikatsiya: til labirintlari (Escape Game)",
     "grades": "1-11",
-    "question": "Fransuz tili darsida 'Jeu d'évasion' (Escape Game - jumboqli qidiruv o'yini) tashkil etish qaysi kompetensiyalarni oshiradi?",
+    "question": "Fransuz tili darsida «Jeu d'évasion» (Escape Game — jumboqli qidiruv öyini) taşkil etiş qaysi kompetensiyalarni oşiradi?",
     "options": {
-      "A": "Jamoada ishlash, matndan mantiqiy ma'lumot izlash va muammolarni birgalikda hal qilish ko'nikmalarini",
-      "B": "Faqat tez yugurishni",
-      "C": "Faqat yodlash qobiliyatini",
-      "D": "Dars intizomini bo'shashtirishni"
+      "A": "Jamoada işlaş, matndan mantiqiy maʼlumot izlaş va muammolarni birgalikda hal qiliş könikmalarini",
+      "B": "Asosan jismoniy çaqqonlik va tez yuguriş könikmalarini",
+      "C": "Faqat grammatik qoidalar va sözlar röyxatini mexanik yodlaş hamda ularni tez qaytarib aytiş qobiliyatini",
+      "D": "Individual raqobatni, çunki har bir öquvçi topşiriqlarni boşqalardan yaşirib, yolğiz bajarişga intiladi"
     },
-    "explanation": "Ta'limiy Escape Game o'quvchilarda jamoaviy hamkorlik va mantiqiy fikrlashni rivojlantiradi.",
+    "explanation": "Taʼlimiy Escape Game öquvçilarda jamoaviy hamkorlik va mantiqiy fikrlaşni rivojlantiradi.",
     "answer": "A"
   },
   {
     "id": "fr-18-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Fransuz tili: Orttirma daraja (Le superlatif)",
+    "topic": "Fransuz tili: Orttirma daraja (le superlatif)",
     "grades": "1-11",
-    "question": "\"C'est _____ film de l'année\" (le bon film - eng yaxshi film) jumlasi qanday to'g'ri shakllanadi?",
+    "question": "«C'est _____ film de l'année» (bon film — eng yaxşi film) jumlasi qanday töğri töldiriladi?",
     "options": {
-      "B": "le meilleur",
       "A": "le plus bon",
-      "C": "le bonest",
+      "B": "le meilleur",
+      "C": "le plus meilleur",
       "D": "le mieux"
     },
-    "explanation": "'bon' sifatining orttirma darajasi 'le meilleur / la meilleure' bo'ladi ('le plus bon' xato hisoblanadi).",
+    "explanation": "«bon» sifatining orttirma darajasi «le meilleur / la meilleure»; «le plus bon» va «le plus meilleur» xato, «le mieux» esa raviş (bien) uçun işlatiladi.",
     "answer": "B"
   },
   {
     "id": "fr-19-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Inklyuziv ta'limda individual traektoriya",
+    "topic": "Inklyuziv taʼlimda individual trayektoriya",
     "grades": "1-11",
-    "question": "Fransuz tilini juda tez yoki sekin o'zlashtiradigan o'quvchilar uchun eng yaxshi pedagogik yechim nima?",
+    "question": "Fransuz tilini juda tez yoki sekin özlaştiradigan öquvçilar uçun eng yaxşi pedagogik yeçim nima?",
     "options": {
-      "C": "O'quvchilarga o'z sur'atlarida ishlash imkonini beruvchi individual va qadamma-qadam modulli topshiriqlar taqdim etish",
-      "A": "Hamma bir vaqtda bitta so'zni yodlashini talab qilish",
-      "B": "Sekin o'quvchilarni darsdan ozod qilish",
-      "D": "Faqat tez o'zlashtiruvchilar bilan ishlash"
+      "A": "Sinfdagi barça öquvçilardan bir vaqtda bir xil hajmdagi sözlarni yodlaşni va bir xil surʼatda işlaşni talab qiliş",
+      "B": "Sekin özlaştiruvçi öquvçilarni murakkab topşiriqlardan ozod qilib, ularga faqat köçirib yoziş işini beriş",
+      "C": "Öquvçilarga öz surʼatlarida işlaş imkonini beruvçi individual va qadamma-qadam modulli topşiriqlar taqdim etiş",
+      "D": "Asosiy eʼtiborni tez özlaştiruvçilarga qaratib, qolganlarini darsdan keyingi qöşimça maşğulotga qoldiriş"
     },
-    "explanation": "Modulli va differensial topshiriqlar har bir o'quvchining o'z potensialiga mos rivojlanishiga sharoit yaratadi.",
+    "explanation": "Modulli va differensial topşiriqlar har bir öquvçining öz imkoniyatiga mos rivojlanişiga şaroit yaratadi.",
     "answer": "C"
   },
   {
     "id": "fr-20-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Fransuz tili: Vositali nutq (Discours indirect)",
+    "topic": "Fransuz tili: Özlaştirma gap (discours indirect)",
     "grades": "1-11",
-    "question": "To'g'ri nutq \"Il dit : 'Je suis fatigué'\" vositali nutqqa aylanganda qanday bo'ladi?",
+    "question": "«Il dit : “Je suis fatigué”.» köçirma gapi özlaştirma gapga aylantirilganda qanday böladi?",
     "options": {
-      "D": "Il dit qu'il est fatigué.",
       "A": "Il dit que je suis fatigué.",
-      "B": "Il dit être fatigué.",
-      "C": "Il dit s'il est fatigué."
+      "B": "Il dit qu'il soit fatigué.",
+      "C": "Il dit s'il est fatigué.",
+      "D": "Il dit qu'il est fatigué."
     },
-    "explanation": "Vositali nutqda 'que' bog'lovchisi qo'llanadi va olmosh shaxsga qarab o'zgaradi (qu'il est fatigué).",
+    "explanation": "Özlaştirma gapda «que» boğlovçisi qöllanadi va olmoş şaxsga qarab özgaradi (qu'il est fatigué); boş gap hozirgi zamonda bölgani uçun zamon özgarmaydi.",
     "answer": "D"
   },
   {
     "id": "fr-21-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Baholash natijalarining shaffofligi",
+    "topic": "Baholaş mezonlarining şaffofligi",
     "grades": "1-11",
-    "question": "O'qituvchi baholash mezonlarini o'quvchilarga qachon tanishtirishi lozim?",
+    "question": "Öqituvçi baholaş mezonlarini öquvçilarga qaçon taniştirişi lozim?",
     "options": {
-      "B": "Topshiriqni boshlashdan oldin (oldindan shaffof tarzda)",
-      "A": "Faqat bahoni qo'yib bo'lgandan keyin",
-      "C": "Faqat o'quvchi norozi bo'lgan taqdirda",
-      "D": "Umuman tanishtirmaslik kerak"
+      "A": "Baholar qöyib bölingandan keyin, natijalarni eʼlon qiliş paytida",
+      "B": "Topşiriqni boşlaşdan oldin (oldindan, şaffof tarzda)",
+      "C": "Faqat öquvçi bahosidan norozi bölib, eʼtiroz bildirgan taqdirda",
+      "D": "Umuman taniştirmaslik kerak"
     },
-    "explanation": "Kriterial baholashning asosiy tamoyili — mezonlarning topshiriq boshlanishidan oldin o'quvchilarga to'liq ma'lum bo'lishidir.",
+    "explanation": "Mezonli baholaşning asosiy tamoyili — mezonlar topşiriq boşlanişidan oldin öquvçilarga töliq maʼlum bölişidir.",
     "answer": "B"
   },
   {
     "id": "fr-22-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Fransuz tili: Zamonlar moslashuvi (Concordance des temps)",
+    "topic": "Fransuz tili: Zamonlar moslaşuvi (concordance des temps)",
     "grades": "1-11",
-    "question": "Bosh gap o'tgan zamonda bo'lsa (Il a dit que...), kelgusidagi harakat qaysi zamonda ifodalanadi?",
+    "question": "Boş gap ötgan zamonda bölsa (Il a dit que...), ergaş gapdagi keyinroq sodir böladigan harakat qaysi zamonda ifodalanadi?",
     "options": {
-      "C": "Conditionnel Présent (Futur dans le passé)",
-      "A": "Présent",
+      "A": "Présent de l'indicatif",
       "B": "Futur Simple",
-      "D": "Passé Composé"
+      "C": "Conditionnel Présent",
+      "D": "Plus-que-parfait"
     },
-    "explanation": "O'tmishga nisbatan kelasi zamon (Futur dans le passé) Conditionnel Présent shaklida beriladi.",
+    "explanation": "Ötmişga nisbatan kelasi zamon (futur dans le passé) Conditionnel Présent şaklida beriladi (Il a dit qu'il viendrait).",
     "answer": "C"
   },
   {
     "id": "fr-23-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Inklyuziv baholash etikasi",
+    "topic": "Fransuz tili: Artikl (rasm asosida)",
     "grades": "1-11",
     "question": "Quel article convient à « enfants » (pluriel) ?",
     "options": {
@@ -20452,7 +20452,7 @@ window.QUESTIONS_DB = [
     "id": "fr-24-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Fransuz tili: So'z yasalishi (Ot yasovchi qo'shimchalar)",
+    "topic": "Fransuz tili: Hafta kunlari (rasm asosida)",
     "grades": "1-11",
     "question": "Regardez le tableau. Quel numéro correspond à « mercredi » ?",
     "options": {
@@ -20469,7 +20469,7 @@ window.QUESTIONS_DB = [
     "id": "fr-25-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Zamonaviy FLE o'qituvchisi missiyasi",
+    "topic": "Fransuz tili: Ranglar (rasm asosida)",
     "grades": "1-11",
     "question": "Regardez le dessin. De quelle couleur est le ciel ?",
     "options": {
@@ -24321,15 +24321,15 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
-    "question": "Quyidagi fikrlarning qaysi biri notoʻgʻri?",
+    "question": "Quyidagi fikrlarning qaysi biri notöğri?",
     "options": {
-      "A": "Agar ikki qoʻshiluvchi 12 ga boʻlinsa, yigʻindi 6 ga boʻlinadi",
-      "B": "Agar berilgan son 4 ga va 2 ga boʻlinsa, bu son 8 ga ham boʻlinadi",
-      "C": "Koʻpaytmalari 3 ga boʻlinadigan ikki sondan kamida bittasi 3 ga boʻlinishi kerak",
-      "D": "Agar ikki koʻpaytuvchidan biri 13 ga boʻlinib, ikkinchisi boʻlinmasa ham koʻpaytma 13 ga boʻlinadi"
+      "A": "Agar ikki qöşiluvçi 12 ga bölinsa, yiğindi 6 ga bölinadi",
+      "B": "Agar berilgan son 4 ga va 2 ga bölinsa, bu son 8 ga ham bölinadi",
+      "C": "Köpaytmalari 3 ga bölinadigan ikki sondan kamida bittasi 3 ga bölinişi kerak",
+      "D": "Agar ikki köpaytuvçidan biri 13 ga bölinib, ikkinçisi bölinmasa ham köpaytma 13 ga bölinadi"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar). To'g'ri javob: Agar berilgan son 4 ga va 2 ga boʻlinsa, bu son 8 ga ham boʻlinadi",
+    "explanation": "B notöğri: masalan, 4 soni 4 ga ham, 2 ga ham bölinadi, lekin 8 ga bölinmaydi. A, C, D töğri: 12 ga karrali sonlar yiğindisi 6 ga ham bölinadi; 3 va 13 tub sonlar, şuning uçun köpaytma ularga bölinsa (yoki köpaytuvçilardan biri bölinsa) xulosa töğri.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24338,15 +24338,15 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Sonlar va amallar (natural, butun, ratsional, haqiqiy sonlar)",
-    "question": "7/12 kasrni aniq davriy o'nli kasr ko'rinishida yozing.",
+    "question": "7/12 kasrni çeksiz davriy önli kasr körinişida yozing.",
     "options": {
-      "A": "0.58(3)",
-      "B": "0.712",
-      "C": "0.5(8)",
-      "D": "0.75"
+      "A": "0,58(3)",
+      "B": "0,5(83)",
+      "C": "0,58(6)",
+      "D": "0,(583)"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: 0.58(3)",
+    "explanation": "7 : 12 = 0,58333... = 0,58(3).",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24355,7 +24355,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "2x³ - 3x² - 11x + 6 ni ko'paytuvchilarga ajrating.",
+    "question": "2x³ - 3x² - 11x + 6 ni köpaytuvçilarga ajrating.",
     "options": {
       "A": "(x - 3)(x + 2)(2x + 1)",
       "B": "(x - 3)(2x - 1)(x + 2)",
@@ -24363,7 +24363,7 @@ window.QUESTIONS_DB = [
       "D": "(x + 3)(2x + 1)(x - 2)"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: (x - 3)(2x - 1)(x + 2)",
+    "explanation": "x = 3 ildiz: 54 - 27 - 33 + 6 = 0. Bölsak: 2x³ - 3x² - 11x + 6 = (x - 3)(2x² + 3x - 2) = (x - 3)(2x - 1)(x + 2).",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24372,7 +24372,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "(3ⁿ⁺² - 3^n)/(3ⁿ⁺¹ + 3^n) ni soddalashtiring.",
+    "question": "(3ⁿ⁺² - 3ⁿ)/(3ⁿ⁺¹ + 3ⁿ) ni soddalaştiring.",
     "options": {
       "A": "2",
       "B": "3",
@@ -24380,7 +24380,7 @@ window.QUESTIONS_DB = [
       "D": "2/3"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: 2",
+    "explanation": "Surat: 3ⁿ(9 - 1) = 8·3ⁿ; maxraj: 3ⁿ(3 + 1) = 4·3ⁿ. Natija: 8/4 = 2.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24389,7 +24389,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "a/b = 2/3, c/d = 5/7 va b = 2d bo'lsa, (3a + 2c)/(3b + 2d) ni toping.",
+    "question": "a/b = 2/3, c/d = 5/7 va b = 2d bölsa, (3a + 2c)/(3b + 2d) ni toping.",
     "options": {
       "A": "7/10",
       "B": "16/23",
@@ -24397,7 +24397,7 @@ window.QUESTIONS_DB = [
       "D": "34/49"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: 19/28",
+    "explanation": "d = 7k desak: c = 5k, b = 14k, a = 28k/3. 3a + 2c = 28k + 10k = 38k; 3b + 2d = 42k + 14k = 56k. Natija: 38/56 = 19/28.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24406,7 +24406,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "x³ - 7x + 6 ni ko'paytuvchilarga ajrating.",
+    "question": "x³ - 7x + 6 ni köpaytuvçilarga ajrating.",
     "options": {
       "A": "(x + 1)(x - 2)(x + 3)",
       "B": "(x + 1)(x - 2)(x - 3)",
@@ -24414,7 +24414,7 @@ window.QUESTIONS_DB = [
       "D": "(x - 1)(x - 2)(x + 3)"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: (x - 1)(x - 2)(x + 3)",
+    "explanation": "x = 1 ildiz: 1 - 7 + 6 = 0. x³ - 7x + 6 = (x - 1)(x² + x - 6) = (x - 1)(x - 2)(x + 3).",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24423,15 +24423,15 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "Agar a - b = 3, ab = 10 bo'lsa, a³ - b³ ni toping.",
+    "question": "Agar a - b = 3, ab = 10 bölsa, a³ - b³ ni toping.",
     "options": {
       "A": "117",
-      "B": "99",
-      "C": "63",
-      "D": "27"
+      "B": "107",
+      "C": "129",
+      "D": "147"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: 117",
+    "explanation": "a³ - b³ = (a - b)³ + 3ab(a - b) = 27 + 3·10·3 = 27 + 90 = 117.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24440,7 +24440,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "0,(27) davriy kasrni oddiy kasr ko'rinishida yozing.",
+    "question": "0,(27) davriy kasrni oddiy kasr körinişida yozing.",
     "options": {
       "A": "3/10",
       "B": "27/100",
@@ -24448,7 +24448,7 @@ window.QUESTIONS_DB = [
       "D": "3/11"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: 3/11",
+    "explanation": "0,(27) = 27/99 = 3/11.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24465,7 +24465,7 @@ window.QUESTIONS_DB = [
       "D": "a³ + 2a²b + 2ab² + b³"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: a³ + 3a²b + 3ab² + b³",
+    "explanation": "(a + b)³ = a³ + 3a²b + 3ab² + b³ (qisqa köpaytiriş formulasi).",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24474,7 +24474,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "x² - 3x + a < 0 tengsizligining hech qanday yechimi yo'q bo'lishi uchun a ning eng kichik butun qiymati qancha?",
+    "question": "x² - 3x + a < 0 tengsizligining heç qanday yeçimi yöq bölişi uçun a ning eng kiçik butun qiymati qança?",
     "options": {
       "A": "3",
       "B": "4",
@@ -24482,7 +24482,7 @@ window.QUESTIONS_DB = [
       "D": "1"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: 3",
+    "explanation": "Tengsizlik yeçimga ega bölmasligi uçun D = 9 - 4a ≤ 0, yaʼni a ≥ 2,25 böliş kerak. Eng kiçik butun qiymat: a = 3.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24491,7 +24491,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "(5 + x)(5 - x) ni soddalashtiring.",
+    "question": "(5 + x)(5 - x) ni soddalaştiring.",
     "options": {
       "A": "10 - x²",
       "B": "25 - x²",
@@ -24499,7 +24499,7 @@ window.QUESTIONS_DB = [
       "D": "25 + x²"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: 25 - x²",
+    "explanation": "(5 + x)(5 - x) = 5² - x² = 25 - x² (kvadratlar ayirmasi).",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24508,7 +24508,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "(2a - 3b)³ dagi a²b ning koeffitsientini toping.",
+    "question": "(2a - 3b)³ dagi a²b ning koeffitsiyentini toping.",
     "options": {
       "A": "-36",
       "B": "-12",
@@ -24516,7 +24516,7 @@ window.QUESTIONS_DB = [
       "D": "12"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Algebraik ifodalar va ayniyatlar. To'g'ri javob: -36",
+    "explanation": "a²b li had: 3·(2a)²·(-3b) = 3·4a²·(-3b) = -36a²b. Koeffitsiyent: -36.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24524,8 +24524,8 @@ window.QUESTIONS_DB = [
     "id": "tm-mat-6-13",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "Sonlar ketma-ketligida «?» o'rniga qaysi son qo'yiladi? (3, 7, 11, 15, ?)",
+    "topic": "DTM va Milliy standart: Sonli ketma-ketliklar (arifmetik progressiya)",
+    "question": "Sonlar ketma-ketligida «?» örniga qaysi son qöyiladi? (3, 7, 11, 15, ?)",
     "options": {
       "A": "18",
       "B": "20",
@@ -24542,8 +24542,8 @@ window.QUESTIONS_DB = [
     "id": "tm-mat-6-14",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "To'rtburchak 8 ta teng bo'lakka bo'lingan, 3 tasi bo'yalgan. Bo'yalgan qism butunning qanday qismi?",
+    "topic": "DTM va Milliy standart: Oddiy kasrlar",
+    "question": "Törtburçak 8 ta teng bölakka bölingan, 3 tasi böyalgan. Böyalgan qism butunning qanday qismi?",
     "options": {
       "A": "3/8",
       "B": "3/5",
@@ -24551,7 +24551,7 @@ window.QUESTIONS_DB = [
       "D": "8/3"
     },
     "answer": "A",
-    "explanation": "Bo'yalgan bo'laklar 3 ta, jami 8 ta: 3/8.",
+    "explanation": "Böyalgan bölaklar 3 ta, jami 8 ta: 3/8.",
     "session": 6,
     "difficulty": "medium",
     "image": "assets/questions/s6_mat_kasr.svg"
@@ -24560,8 +24560,8 @@ window.QUESTIONS_DB = [
     "id": "tm-mat-6-15",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Algebraik ifodalar va ayniyatlar",
-    "question": "Rasmdagi aylananing diametri 14 sm. Aylana uzunligi necha sm? (π ≈ 22/7)",
+    "topic": "DTM va Milliy standart: Aylana uzunligi",
+    "question": "Rasmdagi aylananing diametri 14 sm. Aylana uzunligi neça sm? (π ≈ 22/7)",
     "options": {
       "A": "22",
       "B": "88",
@@ -24836,16 +24836,16 @@ window.QUESTIONS_DB = [
     "id": "tm-inf-6-1",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Ma'lumotlar tuzilmasi",
-    "question": "BFS (Breadth-First Search) va DFS (Depth-First Search) qaysi ma'lumotlar tuzilmasini ishlatadi?",
+    "topic": "DTM va Milliy standart: Maʼlumotlar tuzilmasi",
+    "question": "BFS (Breadth-First Search) va DFS (Depth-First Search) algoritmlari qaysi maʼlumotlar tuzilmasidan foydalanadi?",
     "options": {
-      "A": "BFS — stek; DFS — navbat",
+      "A": "BFS — stek (yoki rekursiya); DFS — navbat",
       "B": "BFS — navbat; DFS — stek (yoki rekursiya)",
-      "C": "Ikkalasi ham navbat ishlatadi",
-      "D": "Ikkalasi ham faqat massiv ishlatadi"
+      "C": "Ikkalasi ham faqat navbatdan (queue) foydalanadi",
+      "D": "Ikkalasi ham faqat stekdan (stack) foydalanadi"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Ma'lumotlar tuzilmasi. To'g'ri javob: BFS — navbat; DFS — stek (yoki rekursiya)",
+    "explanation": "BFS tugunlarni qatlamma-qatlam körib çiqadi — navbat (FIFO) kerak; DFS çuqurlikka boradi — stek (LIFO) yoki rekursiya işlatiladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24853,16 +24853,16 @@ window.QUESTIONS_DB = [
     "id": "tm-inf-6-2",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Ma'lumotlar tuzilmasi",
-    "question": "Circular queue (doiraviy navbat) oddiy navbatdan qanday afzallikka ega?",
+    "topic": "DTM va Milliy standart: Maʼlumotlar tuzilmasi",
+    "question": "Doiraviy navbat (circular queue) massiv asosidagi oddiy navbatdan qanday afzallikka ega?",
     "options": {
-      "A": "Doiraviy navbatda massiv oxiriga yetilganda bosh qismidan qayta foydalaniladi — bo'sh joylar isrof bo'lmaydi; oddiy navbatda front oldinga siljiganda orqadagi joy isrof bo'ladi",
-      "B": "Doiraviy navbat cheksiz element saqlaydi",
-      "C": "Ular o'rtasida hech qanday farq yo'q",
-      "D": "Doiraviy navbat element qo'shishda doim O(1), oddiy navbat O(n)"
+      "A": "Massiv oxiriga yetilganda boşidagi böşagan joylardan qayta foydalaniladi, xotira isrof bölmaydi",
+      "B": "Doiraviy navbat çeklanmagan sondagi elementni saqlay oladi, massiv hajmi avtomatik ravişda ösadi",
+      "C": "Ular örtasida heç qanday farq yöq, faqat elementlarni çiqariş tartibi teskari tarzda bajariladi",
+      "D": "Doiraviy navbatda elementlar LIFO tartibida, oddiy navbatda esa FIFO tartibida çiqarib olinadi"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Ma'lumotlar tuzilmasi. To'g'ri javob: Doiraviy navbatda massiv oxiriga yetilganda bosh qismidan qayta foydalaniladi — bo'sh joylar isrof bo'lmaydi; oddiy navbatda front oldinga siljiganda orqadagi joy isrof bo'ladi",
+    "explanation": "Oddiy massiv navbatida front oldinga siljiganda boşdagi kataklar böş qoladi; doiraviy navbatda indekslar (i + 1) % n bilan aylanadi va bu joylardan qayta foydalaniladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24870,16 +24870,16 @@ window.QUESTIONS_DB = [
     "id": "tm-inf-6-3",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Ma'lumotlar tuzilmasi",
-    "question": "Adjacency matrix va adjacency list graf ifodalash usullari qanday farqlanadi va qaysi birini qachon tanlash kerak?",
+    "topic": "DTM va Milliy standart: Maʼlumotlar tuzilmasi",
+    "question": "Grafni qöşnilik matritsasi (adjacency matrix) va qöşnilik röyxati (adjacency list) bilan ifodalaş qanday farqlanadi va qaysi birini qaçon tanlaş kerak?",
     "options": {
-      "A": "Adjacency list har doim afzal — xotira tejaydi",
-      "B": "Adjacency matrix — V×V massiv, O(1) qirra tekshiruvi lekin O(V²) xotira; adjacency list — O(V+E) xotira lekin qirra tekshiruvi O(degree); zichlashgan graflarda matrix, siyrak graflarda list afzal",
-      "C": "Adjacency matrix har doim afzal — qirra tekshiruvi O(1)",
-      "D": "Ular bir xil samaradorlikka ega"
+      "A": "Röyxat har doim afzal: u heç qaçon matritsadan köp xotira olmaydi va qirrani O(1) da tekşiradi",
+      "B": "Matritsa O(V²) xotira oladi, qirrani O(1) da tekşiradi (ziç graf); röyxat O(V+E) xotira oladi (siyrak graf)",
+      "C": "Matritsa har doim afzal: u O(V+E) xotira oladi, qirrani O(1) da tekşiradi va siyrak graflarga mos keladi",
+      "D": "Ikkala usul bir xil xotira (O(V²)) va bir xil tezlikka ega, tanlov faqat dasturçining odatiga boğliq"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Ma'lumotlar tuzilmasi. To'g'ri javob: Adjacency matrix — V×V massiv, O(1) qirra tekshiruvi lekin O(V²) xotira; adjacency list — O(V+E) xotira lekin qirra tekshiruvi O(degree); zichlashgan graflarda matrix, siyrak graflarda list afzal",
+    "explanation": "Qöşnilik matritsasi V×V massiv: qirra O(1) da tekşiriladi, lekin O(V²) xotira kerak — ziç graflar uçun qulay. Qöşnilik röyxati O(V+E) xotira oladi, qirra tekşiruvi O(daraja) — siyrak graflar uçun afzal.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24887,16 +24887,16 @@ window.QUESTIONS_DB = [
     "id": "tm-inf-6-4",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Ma'lumotlar tuzilmasi",
-    "question": "Interval tree va segment tree o'rtasidagi farq nima va interval tree qachon afzal?",
+    "topic": "DTM va Milliy standart: Maʼlumotlar tuzilmasi",
+    "question": "Interval tree va segment tree örtasidagi farq nima va interval tree qaçon afzal?",
     "options": {
-      "A": "Interval tree va segment tree bir xil — faqat turli ilovalar uchun ishlatiladi deyiladi",
-      "B": "Interval tree faqat sonlar oraliqlarini, segment tree esa matn oraliqlarini saqlaydi",
-      "C": "Interval tree — oraliqlarni saqlaydi va berilgan nuqtaga kesishuvchi oraliqlarni O(log n + k) da topadi; segment tree — massiv qiymatlari ustida oraliq so'rovlar; kalendarlar, geometriya muammolarida interval tree afzal",
-      "D": "Segment tree interval tree dan har doim tezroq — interval tree faqat ta'lim uchun"
+      "A": "Interval tree va segment tree aynan bir xil tuzilma bölib, ular faqat turli adabiyotlarda turliça nomlanadi",
+      "B": "Interval tree faqat sonli oraliqlarni, segment tree esa faqat matnli (satrli) oraliqlarni saqlaydi va qidiradi",
+      "C": "Interval tree oraliqlarni saqlaydi, nuqtani qamraganlarini O(log n + k) da topadi; segment tree massiv sörövlari uçun",
+      "D": "Segment tree har qanday masalada interval tree dan tezroq işlaydi, interval tree esa faqat öquv maqsadida öqitiladi"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Ma'lumotlar tuzilmasi. To'g'ri javob: Interval tree — oraliqlarni saqlaydi va berilgan nuqtaga kesishuvchi oraliqlarni O(log n + k) da topadi; segment tree — massiv qiymatlari ustida oraliq so'rovlar; kalendarlar, geometriya muammolarida interval tree afzal",
+    "explanation": "Interval tree oraliqlarni saqlaydi va berilgan nuqta (yoki oraliq) bilan kesişadigan barça oraliqlarni O(log n + k) da topadi (kalendar, geometriya masalalari); segment tree massiv qiymatlari ustidagi oraliq sörövlari (yiğindi, minimum) uçun qöllaniladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24904,16 +24904,16 @@ window.QUESTIONS_DB = [
     "id": "tm-inf-6-5",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dasturlash asoslari",
-    "question": "Funksiya parametri (parameter) va argumenti (argument) o'rtasidagi farq nima?",
+    "topic": "DTM va Milliy standart: Dasturlaş asoslari",
+    "question": "Funksiya parametri (parameter) va argumenti (argument) örtasidagi farq nima?",
     "options": {
-      "A": "Parametr faqat raqam, argument faqat matn",
-      "B": "Ular bir xil tushuncha",
-      "C": "Argument — funksiya ta'rifida; parametr — chaqirilganda beriladi",
-      "D": "Parametr — funksiya ta'rifida; argument — funksiya chaqirilganda beriladigan qiymat"
+      "A": "Parametr faqat son qiymat qabul qiladi, argument esa faqat matn (satr) qiymat qabul qiladi",
+      "B": "Ular bir xil tuşunça bölib, heç qanday farqi yöq — ikkalasi ham bir narsani bildiradi",
+      "C": "Argument — funksiya taʼrifidagi nom; parametr — funksiya çaqirilganda beriladigan qiymat",
+      "D": "Parametr — funksiya taʼrifidagi nom; argument — funksiya çaqirilganda beriladigan qiymat"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dasturlash asoslari. To'g'ri javob: Parametr — funksiya ta'rifida; argument — funksiya chaqirilganda beriladigan qiymat",
+    "explanation": "def f(x): — bu yerda x parametr; f(5) çaqiruvidagi 5 esa argument.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24921,16 +24921,16 @@ window.QUESTIONS_DB = [
     "id": "tm-inf-6-6",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dasturlash asoslari",
-    "question": "Python da mutable va immutable ob'ektlar o'rtasidagi farq funksiyaga argument sifatida berilganda qanday namoyon bo'ladi?",
+    "topic": "DTM va Milliy standart: Dasturlaş asoslari",
+    "question": "Python tilida özgaruvçan (mutable) va özgarmas (immutable) obyektlar funksiyaga argument sifatida berilganda farq qanday namoyon böladi?",
     "options": {
-      "A": "Mutable ob'ektlar (list, dict) funksiya ichida o'zgartirilsa, tashqaridagi asl ob'ekt ham o'zgaradi; immutable (int, str, tuple) o'zgartirilsa yangi ob'ekt yaratiladi, asl o'zgarmaydi",
-      "B": "Ikkalasi ham funksiya ichida o'zgartirilsa asl ob'ekt o'zgaradi",
-      "C": "Mutable ob'ektlar funksiyaga berilishi mumkin emas",
-      "D": "Ikkalasi ham funksiya ichida o'zgartirilsa asl ob'ekt o'zgarmaydi"
+      "A": "List, dict funksiya içida joyida özgartirilsa, asl obyekt ham özgaradi; int, str, tuple esa özgarmaydi",
+      "B": "Ikkala tur ham funksiya içida özgartirilsa, taşqaridagi asl obyekt har doim bir xil tarzda özgaradi",
+      "C": "Özgaruvçan obyektlarni (list, dict) funksiyaga argument sifatida beriş umuman mumkin emas, xato beradi",
+      "D": "Ikkala tur ham funksiyaga nusxa sifatida beriladi, şu sabab taşqaridagi asl obyekt heç qaçon özgarmaydi"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dasturlash asoslari. To'g'ri javob: Mutable ob'ektlar (list, dict) funksiya ichida o'zgartirilsa, tashqaridagi asl ob'ekt ham o'zgaradi; immutable (int, str, tuple) o'zgartirilsa yangi ob'ekt yaratiladi, asl o'zgarmaydi",
+    "explanation": "Python obyektga havola uzatadi: list yoki dict funksiya içida joyida özgartirilsa (masalan, append), asl obyekt ham özgaradi; int, str, tuple özgartirib bölmaydi — yangi obyekt yaratiladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24938,16 +24938,16 @@ window.QUESTIONS_DB = [
     "id": "tm-inf-6-7",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dasturlash asoslari",
-    "question": "Python da quyidagi kod natijasi nima? 1-qator: a = [1, 2, 3]; 2-qator: b = a; 3-qator: b.append(4); 4-qator: print(a)",
+    "topic": "DTM va Milliy standart: Dasturlaş asoslari",
+    "question": "Python tilida quyidagi kod natijasi nima? 1-qator: a = [1, 2, 3]; 2-qator: b = a; 3-qator: b.append(4); 4-qator: print(a)",
     "options": {
-      "A": "[4]",
+      "A": "[4, 1, 2, 3]",
       "B": "[1, 2, 3, 4]",
       "C": "Xato",
       "D": "[1, 2, 3]"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dasturlash asoslari. To'g'ri javob: [1, 2, 3, 4]",
+    "explanation": "b = a yangi röyxat yaratmaydi — ikkala özgaruvçi bitta röyxatga havola qiladi, şu sabab b.append(4) dan söng a ham [1, 2, 3, 4] böladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24955,8 +24955,8 @@ window.QUESTIONS_DB = [
     "id": "tm-inf-6-8",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dasturlash asoslari",
-    "question": "Python da quyidagi kod natijasi nima? print(type(3.14))",
+    "topic": "DTM va Milliy standart: Dasturlaş asoslari",
+    "question": "Python tilida quyidagi kod natijasi nima? print(type(3.14))",
     "options": {
       "A": "<class 'double'>",
       "B": "<class 'string'>",
@@ -24964,7 +24964,7 @@ window.QUESTIONS_DB = [
       "D": "<class 'float'>"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dasturlash asoslari. To'g'ri javob: <class 'float'>",
+    "explanation": "3.14 — haqiqiy son, Python tilida uning turi float.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24972,8 +24972,8 @@ window.QUESTIONS_DB = [
     "id": "tm-inf-6-9",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dasturlash asoslari",
-    "question": "Python da ikki o'lchamli massiv (2D array) elementiga qanday murojaat qilinadi?",
+    "topic": "DTM va Milliy standart: Dasturlaş asoslari",
+    "question": "Python tilida röyxatlar röyxati (masalan, arr = [[1, 2], [3, 4]]) körinişidagi ikki ölçamli massiv elementiga qanday murojaat qilinadi?",
     "options": {
       "A": "arr[i][j]",
       "B": "arr{i}{j}",
@@ -24981,7 +24981,7 @@ window.QUESTIONS_DB = [
       "D": "arr[i, j]"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dasturlash asoslari. To'g'ri javob: arr[i][j]",
+    "explanation": "arr[i] — i-qator (içki röyxat), arr[i][j] — undagi j-element. arr[i, j] yozuvi NumPy massivlarida işlaydi, oddiy röyxatda esa xato beradi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -24989,16 +24989,16 @@ window.QUESTIONS_DB = [
     "id": "tm-inf-6-10",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dasturlash asoslari",
-    "question": "Kommentariya (comment) nima uchun ishlatiladi?",
+    "topic": "DTM va Milliy standart: Dasturlaş asoslari",
+    "question": "Dastur kodidagi izoh (comment) nima uçun işlatiladi?",
     "options": {
-      "A": "Dasturni to'xtatish uchun",
-      "B": "O'zgaruvchi e'lon qilish uchun",
-      "C": "Kod tezroq ishlashi uchun",
-      "D": "Kodga izoh qo'shish uchun — kompilyator/interpretator uni e'tiborsiz qoldiradi"
+      "A": "Dastur bajarilişini maʼlum qatorda vaqtinça töxtatib, xatolarni qidiriş uçun",
+      "B": "Yangi özgaruvçini eʼlon qilib, unga boşlanğiç qiymat beriş uçun",
+      "C": "Kompilyatorga kodni tezroq bajariş böyiça qöşimça buyruq beriş uçun",
+      "D": "Kodga tuşuntiriş yoziş uçun — kompilyator yoki interpretator uni bajarmaydi"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dasturlash asoslari. To'g'ri javob: Kodga izoh qo'shish uchun — kompilyator/interpretator uni e'tiborsiz qoldiradi",
+    "explanation": "Izoh (Pythonda # bilan boşlanadi) dasturni tuşunişni osonlaştiradi; kompilyator yoki interpretator uni eʼtiborsiz qoldiradi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25006,8 +25006,8 @@ window.QUESTIONS_DB = [
     "id": "tm-inf-6-11",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dasturlash asoslari",
-    "question": "Python da quyidagi kod natijasi nima? 1-qator: matrix = [[i*j for j in range(1,4)] for i in range(1,4)]; 2-qator: print(matrix[1][2])",
+    "topic": "DTM va Milliy standart: Dasturlaş asoslari",
+    "question": "Python tilida quyidagi kod natijasi nima? 1-qator: matrix = [[i*j for j in range(1,4)] for i in range(1,4)]; 2-qator: print(matrix[1][2])",
     "options": {
       "A": "4",
       "B": "6",
@@ -25015,7 +25015,7 @@ window.QUESTIONS_DB = [
       "D": "3"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dasturlash asoslari. To'g'ri javob: 6",
+    "explanation": "matrix[1] — i = 2 qatori: [2, 4, 6]; uning [2] indeksli elementi (j = 3) — 6.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25023,16 +25023,16 @@ window.QUESTIONS_DB = [
     "id": "tm-inf-6-12",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dasturlash asoslari",
-    "question": "Python da quyidagi kod chiqishini aniqlang. 1-qator: def gen():; 2-qator: yield 1; 3-qator: yield 2; 4-qator: yield 3; 5-qator: g = gen(); 6-qator: print(next(g)); 7-qator: print(next(g))",
+    "topic": "DTM va Milliy standart: Dasturlaş asoslari",
+    "question": "Python tilida quyidagi kod nimani çiqaradi? 1-qator: def gen():; 2-qator: yield 1; 3-qator: yield 2; 4-qator: yield 3; 5-qator: g = gen(); 6-qator: print(next(g)); 7-qator: print(next(g))",
     "options": {
-      "A": "3 va 3",
+      "A": "2 va 3",
       "B": "Xato",
       "C": "1 va 1",
       "D": "1 va 2"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Dasturlash asoslari. To'g'ri javob: 1 va 2",
+    "explanation": "Har bir next(g) generatorni navbatdagi yield gaça davom ettiradi: birinçi çaqiruv 1 ni, ikkinçisi 2 ni qaytaradi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -25040,8 +25040,8 @@ window.QUESTIONS_DB = [
     "id": "tm-inf-6-13",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dasturlash asoslari",
-    "question": "Rasmdagi dasturda x = 3 bo'lsa, y ning qiymati nechaga teng bo'ladi?",
+    "topic": "DTM va Milliy standart: Dasturlaş asoslari",
+    "question": "Rasmdagi dasturda x = 3 bölsa, y ning qiymati neçaga teng böladi?",
     "options": {
       "A": "4",
       "B": "6",
@@ -25049,7 +25049,7 @@ window.QUESTIONS_DB = [
       "D": "8"
     },
     "answer": "A",
-    "explanation": "3 > 5 emas, shuning uchun «aks holda» bajariladi: y = 3 + 1 = 4.",
+    "explanation": "3 > 5 şarti bajarilmaydi, şu sabab «aks holda» qismi bajariladi: y = 3 + 1 = 4.",
     "session": 6,
     "difficulty": "medium",
     "image": "assets/questions/s6_inf_shart.svg"
@@ -25058,8 +25058,8 @@ window.QUESTIONS_DB = [
     "id": "tm-inf-6-14",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dasturlash asoslari",
-    "question": "Rasmda 110 ikkilik soni berilgan. Uning o'nlik sanoq sistemasidagi qiymati nechaga teng?",
+    "topic": "DTM va Milliy standart: Sanoq tizimlari",
+    "question": "Rasmda 110 ikkilik soni berilgan. Uning önlik sanoq tizimidagi qiymati neçaga teng?",
     "options": {
       "A": "3",
       "B": "7",
@@ -25067,7 +25067,7 @@ window.QUESTIONS_DB = [
       "D": "110"
     },
     "answer": "C",
-    "explanation": "4 + 2 + 0 = 6.",
+    "explanation": "Razryad oğirliklari böyiça: 1 * 4 + 1 * 2 + 0 * 1 = 6.",
     "session": 6,
     "difficulty": "medium",
     "image": "assets/questions/s6_inf_ikkilik.svg"
@@ -25076,16 +25076,16 @@ window.QUESTIONS_DB = [
     "id": "tm-inf-6-15",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dasturlash asoslari",
-    "question": "Jadvalda Backspace tugmasining vazifasi o'rniga «?» qo'yilgan. U nima qiladi?",
+    "topic": "DTM va Milliy standart: Kompyuter qurilmalari. Klaviatura",
+    "question": "Jadvalda Backspace tugmasining vazifasi örniga «?» qöyilgan. U nima qiladi?",
     "options": {
-      "A": "Yangi qator ochadi",
-      "B": "Faylni saqlaydi",
-      "C": "Dasturni yopadi",
-      "D": "Kursor oldidagi belgini o'chiradi"
+      "A": "Kursordan keyingi (öngdagi) belgini öçiradi",
+      "B": "Oçiq turgan faylni xotiraga saqlaydi",
+      "C": "Faol dastur oynasini yopib qöyadi",
+      "D": "Kursordan oldingi (çapdagi) belgini öçiradi"
     },
     "answer": "D",
-    "explanation": "Backspace kursordan oldingi (chapdagi) belgini o'chiradi.",
+    "explanation": "Backspace kursordan oldingi (çapdagi) belgini öçiradi; Delete esa kursordan keyingi (öngdagi) belgini öçiradi.",
     "session": 6,
     "difficulty": "medium",
     "image": "assets/questions/s6_inf_tugma.svg"
@@ -28599,12 +28599,12 @@ window.QUESTIONS_DB = [
     "question": "Andrew ..... eat five slices of pizza in just one meal.",
     "options": {
       "A": "can",
-      "B": "must",
-      "C": "has to",
+      "B": "cans",
+      "C": "can to",
       "D": "be able to"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Modal verbs. To'g'ri javob: can",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Modal verbs. Töğri javob: can — qobiliyat (ability) ifodalanadi; «cans», «can to» va «is»siz «be able to» bu gapda grammatik xato.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -28617,11 +28617,11 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "do",
       "B": "are",
-      "C": "can",
+      "C": "could",
       "D": "would"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Modal verbs. To'g'ri javob: would",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Modal verbs. Töğri javob: would — «Would you like…?» istak va taklifni sörovçi muloyim şakl; «tonight» aniq bir holatni bildiradi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -28638,7 +28638,7 @@ window.QUESTIONS_DB = [
       "D": "to telling"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Modal verbs. To'g'ri javob: tell",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Modal verbs. Töğri javob: tell — «daren't» modal feʼl sifatida qöllanganda undan keyin feʼlning oddiy şakli (bare infinitive) keladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -28646,7 +28646,7 @@ window.QUESTIONS_DB = [
     "id": "tm-eng-6-4",
     "subject": "English",
     "grade_span": "1-11",
-    "topic": "DTM va Milliy standart: Modal verbs",
+    "topic": "DTM va Milliy standart: be used to + -ing",
     "question": "Choose the correct answer. He is broke but he is used ... money.",
     "options": {
       "A": "to having not a",
@@ -28655,7 +28655,7 @@ window.QUESTIONS_DB = [
       "D": "to having no"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Modal verbs. To'g'ri javob: to having no",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: be used to + -ing. Töğri javob: to having no — «be used to» (körikmoq) dan keyin feʼlning -ing şakli keladi: «He is used to having no money».",
     "session": 6,
     "difficulty": "medium"
   },
@@ -28664,7 +28664,7 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "grade_span": "1-11",
     "topic": "DTM va Milliy standart: Articles, nouns and quantifiers",
-    "question": "Choose the appropriate answer.Jane likes working at night because there isn’t ... noise where she lives.",
+    "question": "Choose the appropriate answer. Jane likes working at night because there isn’t ... noise where she lives.",
     "options": {
       "A": "enough",
       "B": "a few",
@@ -28672,7 +28672,7 @@ window.QUESTIONS_DB = [
       "D": "much"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Articles, nouns and quantifiers. To'g'ri javob: much",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Articles, nouns and quantifiers. Töğri javob: much — sanalmaydigan ot (noise) bilan inkor gapda «much» işlatiladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -28681,7 +28681,7 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "grade_span": "1-11",
     "topic": "DTM va Milliy standart: Articles, nouns and quantifiers",
-    "question": "Choose the appropriate articles.... dinner we had yesterday was... very tasty one.",
+    "question": "Choose the appropriate articles. ... dinner we had yesterday was ... very tasty one.",
     "options": {
       "A": "-/-",
       "B": "a/a",
@@ -28689,7 +28689,7 @@ window.QUESTIONS_DB = [
       "D": "a/the"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Articles, nouns and quantifiers. To'g'ri javob: the/a",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Articles, nouns and quantifiers. Töğri javob: the/a — «dinner» ergaş gap bilan aniqlangan (the), «a very tasty one» esa birlikdagi sanaladigan ot örnida (a).",
     "session": 6,
     "difficulty": "medium"
   },
@@ -28706,7 +28706,7 @@ window.QUESTIONS_DB = [
       "D": "a comfortable"
     },
     "answer": "D",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Articles, nouns and quantifiers. To'g'ri javob: a comfortable",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Articles, nouns and quantifiers. Töğri javob: a comfortable — undoş tovuş bilan boşlanuvçi sifatdan oldin «a» artikli keladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -28723,7 +28723,7 @@ window.QUESTIONS_DB = [
       "D": "a little"
     },
     "answer": "A",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Articles, nouns and quantifiers. To'g'ri javob: a few",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Articles, nouns and quantifiers. Töğri javob: a few — sanaladigan köplikdagi ot (friends) bilan «a few» (bir neçta) işlatiladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -28740,7 +28740,7 @@ window.QUESTIONS_DB = [
       "D": "All"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Articles, nouns and quantifiers. To'g'ri javob: Both",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Articles, nouns and quantifiers. Töğri javob: Both — ikki kişi yoki narsa haqida gapirilganda «both» işlatiladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -28757,7 +28757,7 @@ window.QUESTIONS_DB = [
       "D": "a few"
     },
     "answer": "B",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Articles, nouns and quantifiers. To'g'ri javob: some",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Articles, nouns and quantifiers. Töğri javob: some — sanalmaydigan ot (water) bilan söraş va taklif gaplarida «some» işlatiladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -28771,10 +28771,10 @@ window.QUESTIONS_DB = [
       "A": "a few",
       "B": "few",
       "C": "little",
-      "D": "many"
+      "D": "several"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Articles, nouns and quantifiers. To'g'ri javob: little",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Articles, nouns and quantifiers. Töğri javob: little — sanalmaydigan ot (evidence) bilan «little» (deyarli yöq) maʼnosida işlatiladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -28791,7 +28791,7 @@ window.QUESTIONS_DB = [
       "D": "many"
     },
     "answer": "C",
-    "explanation": "Davlat ta'lim standarti va DTM namunasi: Articles, nouns and quantifiers. To'g'ri javob: much",
+    "explanation": "Davlat taʼlim standarti va DTM namunasi: Articles, nouns and quantifiers. Töğri javob: much — sanalmaydigan ot (money) bilan «How much» işlatiladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -28799,7 +28799,7 @@ window.QUESTIONS_DB = [
     "id": "tm-eng-6-13",
     "subject": "English",
     "grade_span": "1-11",
-    "topic": "DTM va Milliy standart: Articles, nouns and quantifiers",
+    "topic": "DTM va Milliy standart: Prepositions of place",
     "question": "Look at the picture. Where is the red ball?",
     "options": {
       "A": "It is on the table.",
@@ -28817,7 +28817,7 @@ window.QUESTIONS_DB = [
     "id": "tm-eng-6-14",
     "subject": "English",
     "grade_span": "1-11",
-    "topic": "DTM va Milliy standart: Articles, nouns and quantifiers",
+    "topic": "DTM va Milliy standart: Numbers (counting)",
     "question": "Look at the picture. How many yellow stars are there?",
     "options": {
       "A": "Three",
@@ -28835,7 +28835,7 @@ window.QUESTIONS_DB = [
     "id": "tm-eng-6-15",
     "subject": "English",
     "grade_span": "1-11",
-    "topic": "DTM va Milliy standart: Articles, nouns and quantifiers",
+    "topic": "DTM va Milliy standart: Months and seasons",
     "question": "Look at the table. Which season is July in?",
     "options": {
       "A": "winter",
@@ -31488,8 +31488,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-2-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_02.png",
     "options": {
       "A": "A variant",
@@ -31498,7 +31498,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 7",
+    "explanation": "BMBA rasmiy namunaviy testi. 4,(6) = 14/3; 2 4/7 = 18/7; 14/3 · 18/7 = 12; 12 - 3 = 9; 1,0(5) = 19/18; 9 · 19/18 = 9,5; 1/0,4 = 2,5; 9,5 - 2,5 = 7. Töğri javob: A) 7",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31524,8 +31524,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-4-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_04.png",
     "options": {
       "A": "A variant",
@@ -31534,7 +31534,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 93 500",
+    "explanation": "BMBA rasmiy namunaviy testi. 100 000 · 1,10 · 0,85 = 93 500 söm. Töğri javob: A) 93 500",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31560,8 +31560,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-6-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_06.png",
     "options": {
       "A": "A variant",
@@ -31570,7 +31570,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) (3√2 + 2√3 + √30) / 12",
+    "explanation": "BMBA rasmiy namunaviy testi. Surat va maxrajni (√2 + √3 + √5) ga köpaytiramiz: maxraj (√2 + √3)² - 5 = 2√6. Söng √6 ga köpaytirsak: (2√3 + 3√2 + √30)/12. Töğri javob: A) (3√2 + 2√3 + √30) / 12",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31596,8 +31596,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-8-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_08.png",
     "options": {
       "A": "A variant",
@@ -31606,7 +31606,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 60",
+    "explanation": "BMBA rasmiy namunaviy testi. S₂₈ = 14(a₁ + a₂₈) = 600, a₁ = 20 - 13d ⇒ 40 + d = 300/7, d = 20/7; a₂₈ = a₁₄ + 14d = 20 + 40 = 60. Töğri javob: C) 60",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31632,8 +31632,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-10-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_10.png",
     "options": {
       "A": "A variant",
@@ -31642,7 +31642,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) −11,1",
+    "explanation": "BMBA rasmiy namunaviy testi. Surat: -3·36ˣ - 108·36ˣ = -111·36ˣ; maxraj: 8·36ˣ + 2·36ˣ = 10·36ˣ. Natija: -11,1. Töğri javob: C) −11,1",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31668,8 +31668,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-12-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_12.png",
     "options": {
       "A": "A variant",
@@ -31678,7 +31678,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) III",
+    "explanation": "BMBA rasmiy namunaviy testi. P(0; 1) nuqta π/2 burçakka mos. π/2 + 3 ≈ 4,57 rad; bu π ≈ 3,14 va 3π/2 ≈ 4,71 orasida, yaʼni III çorak. Töğri javob: C) III",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31704,8 +31704,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-14-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_14.png",
     "options": {
       "A": "A variant",
@@ -31714,7 +31714,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) [4; +∞)",
+    "explanation": "BMBA rasmiy namunaviy testi. 3ˣ - 3ˣ⁻¹ = (2/3)·3ˣ; 2ˣ⁻¹ - 2ˣ⁺² + 2ˣ⁻³ = -(27/8)·2ˣ. (2/3)·3ˣ ≥ (27/8)·2ˣ ⇒ (3/2)ˣ ≥ (3/2)⁴ ⇒ x ≥ 4. Töğri javob: C) [4; +∞)",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31740,8 +31740,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-16-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_16.png",
     "options": {
       "A": "A variant",
@@ -31750,7 +31750,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 1 ta",
+    "explanation": "BMBA rasmiy namunaviy testi. x ≠ -7 da (x + 2)² - 9 = 16 ⇒ (x + 2)² = 25 ⇒ x = 3 yoki x = -7; x = -7 aniqlaniş sohasiga kirmaydi. Töğri javob: D) 1 ta",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31776,8 +31776,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-18-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_18.png",
     "options": {
       "A": "A variant",
@@ -31786,7 +31786,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 1 ta",
+    "explanation": "BMBA rasmiy namunaviy testi. 2x² + 2√2x + 1 = (√2x + 1)² ≤ 0 faqat x = -1/√2 da bajariladi. Töğri javob: B) 1 ta",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31812,8 +31812,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-20-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_20.png",
     "options": {
       "A": "A variant",
@@ -31822,7 +31822,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: A) 7 ta",
+    "explanation": "BMBA rasmiy namunaviy testi. Qiymatlar sohasi [-√52; √52], √52 ≈ 7,2. Natural sonlar: 1, 2, ..., 7. Töğri javob: A) 7 ta",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31848,8 +31848,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-22-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_22.png",
     "options": {
       "A": "A variant",
@@ -31858,7 +31858,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 4 log₂ e",
+    "explanation": "BMBA rasmiy namunaviy testi. x = π/4 da log_cos x sin x = 1 < ln π, şuning uçun f(x) = ln π - ln sin x / ln cos x. Bu kasrning π/4 dagi hosilasi -4/ln 2, demak f'(π/4) = 4/ln 2 = 4 log₂ e. Töğri javob: B) 4 log₂ e",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31884,8 +31884,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-24-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_24.png",
     "options": {
       "A": "A variant",
@@ -31894,7 +31894,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 6",
+    "explanation": "BMBA rasmiy namunaviy testi. Urinmalar xossasi: AE = (AB + AC - BC)/2 = (9 + 10 - 7)/2 = 6 sm. Töğri javob: D) 6",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31920,8 +31920,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-26-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_26.png",
     "options": {
       "A": "A variant",
@@ -31930,7 +31930,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: D) 300",
+    "explanation": "BMBA rasmiy namunaviy testi. ADE va EFB uçburçaklar öxşaş; ADE ni E atrofida burib EFB yoniga qöysak, katetlari 20 va 30 bölgan töğri burçakli uçburçak hosil böladi: S = 20·30/2 = 300 sm². Töğri javob: D) 300",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31956,8 +31956,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-28-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_28.png",
     "options": {
       "A": "A variant",
@@ -31966,7 +31966,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: B) 8√2",
+    "explanation": "BMBA rasmiy namunaviy testi. Taşqi burçak 45° ⇒ n = 360/45 = 8. S = (n/2)R² sin(360°/n) = 4·4·sin 45° = 8√2 sm². Töğri javob: B) 8√2",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31992,8 +31992,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-30-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_30.png",
     "options": {
       "A": "A variant",
@@ -32002,7 +32002,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 3√3",
+    "explanation": "BMBA rasmiy namunaviy testi. B(-6; 0); OAB teng yonli (OA = OB = 6), ∠ABO = 30° ⇒ AB = 6√3. A dan Ox gaça masofa AB·sin 30° = 3√3. Töğri javob: C) 3√3",
     "session": 6,
     "difficulty": "hard"
   },
@@ -32028,8 +32028,8 @@ window.QUESTIONS_DB = [
     "id": "vz-mat-32-s6",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika bo'yicha namunaviy test",
-    "question": "Savol rasmda berilgan. To'g'ri javobni tanlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026 (T-263). Matematika böyiça namunaviy test",
+    "question": "Savol rasmda berilgan. Töğri javobni tanlang.",
     "image": "assets/questions/vz_mat_32.png",
     "options": {
       "A": "A variant",
@@ -32038,7 +32038,7 @@ window.QUESTIONS_DB = [
       "D": "D variant"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: C) 41 ta",
+    "explanation": "BMBA rasmiy namunaviy testi. Toq raqamlarning 3 ga bölgandagi qoldiqlari: 3, 9 → 0; 1, 7 → 1; 5 → 2. Raqamlar yiğindisi 3 ga karrali sonlar: 8 + 8 + 1 + 3!·2·2·1 = 41. Töğri javob: C) 41 ta",
     "session": 6,
     "difficulty": "hard"
   },
