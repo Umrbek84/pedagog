@@ -19277,6 +19277,134 @@ window.QUESTIONS_DB = [
     "image": "assets/questions/s6_nem_gras.svg"
   },
   {
+    "id": "de-26-s6",
+    "session": 6,
+    "subject": "Nemis tili",
+    "topic": "Nemis tili: Konjunktiv II (ötgan zamon)",
+    "grades": "1-11",
+    "question": "Gapni töldiring: «Wenn du mich angerufen _____, wäre ich gekommen.»",
+    "options": {
+      "A": "hattest",
+      "B": "würdest",
+      "C": "hättest",
+      "D": "wärst"
+    },
+    "explanation": "Ötmişdagi amalga oşmagan şart Konjunktiv II ötgan zamoni bilan ifodalanadi; «anrufen» Perfektda «haben» bilan tuslangani uçun «angerufen hättest» böladi.",
+    "answer": "C"
+  },
+  {
+    "id": "de-27-s6",
+    "session": 6,
+    "subject": "Nemis tili",
+    "topic": "Nemis tili: Modal feʼlli majhul nisbat (Passiv mit Modalverb)",
+    "grades": "1-11",
+    "question": "Gapni töldiring: «Die Hausaufgaben müssen bis morgen _____.»",
+    "options": {
+      "A": "gemacht werden",
+      "B": "werden gemacht",
+      "C": "gemacht worden",
+      "D": "machen werden"
+    },
+    "explanation": "Modal feʼlli Passivda gap oxirida Partizip II va «werden» infinitivi keladi: «müssen ... gemacht werden»; «worden» faqat Perfekt va Plusquamperfekt Passivda «sein» bilan işlatiladi.",
+    "answer": "A"
+  },
+  {
+    "id": "de-28-s6",
+    "session": 6,
+    "subject": "Nemis tili",
+    "topic": "Nemis tili: Predlogli nisbiy olmoş (Präposition + Relativpronomen)",
+    "grades": "1-11",
+    "question": "Gapni töldiring: «Die Stadt, _____ ich zehn Jahre gewohnt habe, ist sehr schön.»",
+    "options": {
+      "A": "in die",
+      "B": "in den",
+      "C": "in dem",
+      "D": "in der"
+    },
+    "explanation": "«wohnen in» joyni bildiradi va Dativ talab qiladi; «die Stadt» ayol jinsida bölgani uçun nisbiy olmoş Dativda «der» böladi: «in der».",
+    "answer": "D"
+  },
+  {
+    "id": "de-29-s6",
+    "session": 6,
+    "subject": "Nemis tili",
+    "topic": "Nemis tili: Sifatlarning kuçli turlanişi",
+    "grades": "1-11",
+    "question": "Gapni töldiring: «Bei _____ Wetter bleiben wir lieber zu Hause.» (schlecht)",
+    "options": {
+      "A": "schlechten",
+      "B": "schlechtem",
+      "C": "schlechtes",
+      "D": "schlechter"
+    },
+    "explanation": "Artiklsiz qöllangan sifat kuçli turlaniş qöşimçasini oladi; «bei» Dativ talab qiladi, «das Wetter» örta jinsda, şuning uçun «schlechtem Wetter» böladi.",
+    "answer": "B"
+  },
+  {
+    "id": "de-30-s6",
+    "session": 6,
+    "subject": "Nemis tili",
+    "topic": "Nemis tili: n-turlaniş (n-Deklination)",
+    "grades": "1-11",
+    "question": "Gapni töldiring: «Kennst du den Namen des _____?» (der Junge)",
+    "options": {
+      "A": "Junges",
+      "B": "Jungen",
+      "C": "Junge",
+      "D": "Jungens"
+    },
+    "explanation": "«der Junge» n-turlanişdagi erkak jinsli ot: Nominativdan boşqa barça kelişiklarda -n qöşimçasini oladi, Genitivda -s qöşilmaydi: «des Jungen».",
+    "answer": "B"
+  },
+  {
+    "id": "de-31-s6",
+    "session": 6,
+    "subject": "Nemis tili",
+    "topic": "Nemis tili: Ergaş gapda söz tartibi (Ersatzinfinitiv)",
+    "grades": "1-11",
+    "question": "Gapni töldiring: «Ich weiß, dass er gestern nicht _____.» (Perfekt: kommen können)",
+    "options": {
+      "A": "kommen gekonnt hat",
+      "B": "kommen können hat",
+      "C": "hat kommen gekonnt",
+      "D": "hat kommen können"
+    },
+    "explanation": "Perfektda modal feʼl boşqa feʼl infinitivi bilan kelsa, Partizip II örniga infinitiv (Ersatzinfinitiv) işlatiladi; ergaş gapda tuslangan «hat» ikki infinitivdan oldin turadi: «hat kommen können».",
+    "answer": "D"
+  },
+  {
+    "id": "de-32-s6",
+    "session": 6,
+    "subject": "Nemis tili",
+    "topic": "Nemis tili: Ajralmaydigan old qöşimçali feʼllar",
+    "grades": "1-11",
+    "question": "Gapni töldiring: «Er hat den Text ins Deutsche _____.»",
+    "options": {
+      "A": "übersetzt",
+      "B": "übergesetzt",
+      "C": "geübersetzt",
+      "D": "übersetzen"
+    },
+    "explanation": "«Tarjima qilmoq» maʼnosidagi «übersetzen» ajralmaydigan feʼl, Partizip II «ge-»siz yasaladi: «übersetzt»; «übergesetzt» esa «narigi qirğoqqa ötkazmoq» maʼnosidagi ajraladigan feʼlga tegişli.",
+    "answer": "A"
+  },
+  {
+    "id": "de-33-s6",
+    "session": 6,
+    "subject": "Nemis tili",
+    "topic": "Nemis tili: Söz yasaliş (suffikslar)",
+    "grades": "1-11",
+    "question": "Gapni töldiring: «Die Freundlich_____ des Personals hat uns gefallen.»",
+    "options": {
+      "A": "-heit",
+      "B": "-ung",
+      "C": "-keit",
+      "D": "-schaft"
+    },
+    "explanation": "-lich, -ig, -bar bilan tugaydigan sifatlardan ot yasalganda -keit qöşimçasi qöşiladi: freundlich → die Freundlichkeit; -ung esa feʼl özagiga qöşiladi.",
+    "answer": "C"
+  },
+  {
     "id": "fr-1-s4",
     "session": 4,
     "subject": "Fransuz tili",
@@ -20481,6 +20609,134 @@ window.QUESTIONS_DB = [
     "explanation": "Le ciel est bleu.",
     "answer": "B",
     "image": "assets/questions/s6_fra_ciel.svg"
+  },
+  {
+    "id": "fr-26-s6",
+    "session": 6,
+    "subject": "Fransuz tili",
+    "topic": "Fransuz tili: «pour que» boğlovçisidan keyin subjonctif",
+    "grades": "1-11",
+    "question": "Gapni töldiring: «Je te prête mon livre pour que tu _____ réviser.»",
+    "options": {
+      "A": "peux",
+      "B": "puisses",
+      "C": "pourras",
+      "D": "pourrais"
+    },
+    "explanation": "«pour que» maqsad boğlovçisidan keyin har doim subjonctif işlatiladi: pouvoir → que tu puisses.",
+    "answer": "B"
+  },
+  {
+    "id": "fr-27-s6",
+    "session": 6,
+    "subject": "Fransuz tili",
+    "topic": "Fransuz tili: Conditionnel passé",
+    "grades": "1-11",
+    "question": "Gapni töldiring: «Si j'avais su, je _____ plus tôt.»",
+    "options": {
+      "A": "aurais parti",
+      "B": "serai parti",
+      "C": "étais parti",
+      "D": "serais parti"
+    },
+    "explanation": "Şart ergaş gapda plus-que-parfait kelsa, boş gapda conditionnel passé işlatiladi; «partir» être bilan tuslanadi: je serais parti.",
+    "answer": "D"
+  },
+  {
+    "id": "fr-28-s6",
+    "session": 6,
+    "subject": "Fransuz tili",
+    "topic": "Fransuz tili: Özlik feʼllarida participe passé moslaşuvi",
+    "grades": "1-11",
+    "question": "Gapni töldiring: «Elles se sont _____ les mains avant le repas.»",
+    "options": {
+      "A": "lavé",
+      "B": "lavées",
+      "C": "lavée",
+      "D": "lavés"
+    },
+    "explanation": "Bu gapda vositasiz töldiruvçi «les mains» feʼldan keyin kelgan, «se» esa vositali töldiruvçi; şuning uçun participe passé özgarmaydi: lavé.",
+    "answer": "A"
+  },
+  {
+    "id": "fr-29-s6",
+    "session": 6,
+    "subject": "Fransuz tili",
+    "topic": "Fransuz tili: Nisbiy olmoş «auquel»",
+    "grades": "1-11",
+    "question": "Gapni töldiring: «Le projet _____ je pense depuis longtemps est enfin prêt.» (penser à qch)",
+    "options": {
+      "A": "dont",
+      "B": "duquel",
+      "C": "auquel",
+      "D": "lequel"
+    },
+    "explanation": "«penser» feʼli «à» predlogi bilan boşqariladi; «le projet» erkak jinsida, birlikda bölgani uçun à + lequel = auquel; «dont» va «duquel» «de» predlogi örnida keladi.",
+    "answer": "C"
+  },
+  {
+    "id": "fr-30-s6",
+    "session": 6,
+    "subject": "Fransuz tili",
+    "topic": "Fransuz tili: Ikki olmoşning tartibi (pronoms doubles)",
+    "grades": "1-11",
+    "question": "Gapni töldiring: «Tu donnes ce livre à Paul ? — Oui, je _____ donne.»",
+    "options": {
+      "A": "le lui",
+      "B": "lui le",
+      "C": "lui en",
+      "D": "le y"
+    },
+    "explanation": "Vositasiz töldiruvçi «le» (ce livre) va vositali töldiruvçi «lui» (à Paul) birga kelganda tartib «le lui» böladi; «en» va «y» bu yerda örinsiz.",
+    "answer": "A"
+  },
+  {
+    "id": "fr-31-s6",
+    "session": 6,
+    "subject": "Fransuz tili",
+    "topic": "Fransuz tili: Murakkab inkor (ne ... personne)",
+    "grades": "1-11",
+    "question": "«Men heç kimni körmadim» maʼnosidagi qaysi gap töğri tuzilgan?",
+    "options": {
+      "A": "Je n'ai personne vu.",
+      "B": "Je ne personne ai vu.",
+      "C": "Je n'ai vu personne.",
+      "D": "Je n'ai pas vu personne."
+    },
+    "explanation": "Murakkab zamonlarda «personne» participe passé şaklidan keyin turadi va «pas» bilan birga işlatilmaydi: Je n'ai vu personne.",
+    "answer": "C"
+  },
+  {
+    "id": "fr-32-s6",
+    "session": 6,
+    "subject": "Fransuz tili",
+    "topic": "Fransuz tili: Passé simple",
+    "grades": "1-11",
+    "question": "«Ils eurent» şakli qaysi feʼlning passé simple zamonidagi şakli?",
+    "options": {
+      "A": "être",
+      "B": "voir",
+      "C": "aller",
+      "D": "avoir"
+    },
+    "explanation": "«avoir» feʼli passé simple zamonida j'eus, il eut, ils eurent tarzida tuslanadi; «être» — ils furent, «voir» — ils virent, «aller» — ils allèrent.",
+    "answer": "D"
+  },
+  {
+    "id": "fr-33-s6",
+    "session": 6,
+    "subject": "Fransuz tili",
+    "topic": "Fransuz tili: Körsatiş olmoşlari (celui, celle)",
+    "grades": "1-11",
+    "question": "Gapni töldiring: «Ce n'est pas mon stylo, c'est _____ de Paul.»",
+    "options": {
+      "A": "celle",
+      "B": "celui",
+      "C": "ceux",
+      "D": "ce"
+    },
+    "explanation": "«le stylo» erkak jinsida va birlikda bölgani uçun körsatiş olmoşi «celui» böladi; «celle» ayol jinsi, «ceux» esa köplik uçun işlatiladi.",
+    "answer": "B"
   },
   {
     "id": "tarb-1-s4",
