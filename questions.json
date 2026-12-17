@@ -2405,8 +2405,8 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "1-4",
-    "topic": "3-sinf Matematika. Ko'p xonali sonlar",
-    "question": "Eng kichik to'rt xonali son qaysi?",
+    "topic": "3-sinf Matematika. Köp xonali sonlar",
+    "question": "Eng kiçik tört xonali son qaysi?",
     "options": {
       "A": "1000",
       "B": "9999",
@@ -2414,7 +2414,7 @@
       "D": "1001"
     },
     "answer": "A",
-    "explanation": "To'rt xonali sonlar 1000 dan boshlanib 9999 gacha davom etadi. Eng kichigi 1000."
+    "explanation": "Tört xonali sonlar 1000 dan boşlanib 9999 gaça davom etadi. Eng kiçigi 1000."
   },
   {
     "id": "bt-42-s6",
@@ -2422,16 +2422,16 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "1-4",
-    "topic": "3-sinf Ona tili. Son so'z turkumi",
-    "question": "Nechta? Qancha? Nechanchi? so'roqlariga javob bo'lgan so'z turkumi nima?",
+    "topic": "3-sinf Ona tili. Söz turkumlari",
+    "question": "Neçta? Qança? Neçançi? söroqlariga javob böladigan sözlar qaysi söz turkumiga kiradi?",
     "options": {
-      "B": "Son",
       "A": "Sifat",
+      "B": "Son",
       "C": "Ot",
-      "D": "Fe'l"
+      "D": "Feʼl"
     },
     "answer": "B",
-    "explanation": "3-sinf Ona tili: Narsalarning sanoq va tartibini bildirgan so'zlar son deyiladi."
+    "explanation": "Narsaning sanoği va tartibini bildirgan sözlar son deyiladi."
   },
   {
     "id": "bt-43-s6",
@@ -2439,16 +2439,16 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "1-4",
-    "topic": "3-sinf Matematika. Massa o'lchov birliklari",
-    "question": "1 tonna necha kilogrammga teng?",
+    "topic": "3-sinf Matematika. Massa ölçov birliklari",
+    "question": "1 tonna neça kilogrammga teng?",
     "options": {
-      "C": "1000 kg",
       "A": "10 000 kg",
       "B": "100 kg",
+      "C": "1000 kg",
       "D": "500 kg"
     },
     "answer": "C",
-    "explanation": "3-sinf Matematika: 1 tonna = 1000 kg (1 sentner = 100 kg)."
+    "explanation": "1 tonna = 1000 kg (1 sentner = 100 kg)."
   },
   {
     "id": "bt-44-s6",
@@ -2456,16 +2456,16 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "1-4",
-    "topic": "4-sinf Ona tili. Gapning ifoda maqsadiga ko'ra turlari",
-    "question": "Biror xabar, ma'lumot beruvchi gap oxiriga qanday tinish belgisi qo'yiladi?",
+    "topic": "4-sinf Ona tili. Gapning ifoda maqsadiga köra turlari",
+    "question": "Biror xabar, maʼlumot beruvçi gap oxiriga qanday tiniş belgisi qöyiladi?",
     "options": {
-      "D": "Nuqta",
-      "A": "Ko'p nuqta",
+      "A": "Köp nuqta",
       "B": "Undov belgisi",
-      "C": "So'roq belgisi"
+      "C": "Söroq belgisi",
+      "D": "Nuqta"
     },
     "answer": "D",
-    "explanation": "Darak gaplar xabar bildiradi va ularning oxiriga nuqta qo'yiladi."
+    "explanation": "Darak gap xabar bildiradi, uning oxiriga nuqta qöyiladi."
   },
   {
     "id": "bt-45-s6",
@@ -2473,16 +2473,16 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "1-4",
-    "topic": "4-sinf Tabiiy fanlar. Quyosh sistemasi",
-    "question": "Yer Quyosh atrofida to'liq bir marta aylanib chiqishi uchun qancha vaqt ketadi?",
+    "topic": "4-sinf Tabiiy fanlar. Quyoş tizimi",
+    "question": "Yer Quyoş atrofida töliq bir marta aylanib çiqişi uçun qança vaqt ketadi?",
     "options": {
-      "B": "1 yil (365 yoki 366 kun)",
-      "A": "1 fasl",
-      "C": "1 sutka (24 soat)",
-      "D": "1 oy (30 kun)"
+      "A": "1 fasl (taxminan 3 oy)",
+      "B": "1 yil (taxminan 365 kun)",
+      "C": "1 sutka (taxminan 24 soat)",
+      "D": "1 oy (taxminan 30 kun)"
     },
     "answer": "B",
-    "explanation": "Yer Quyosh atrofida 1 yilda to'liq aylanadi va bu fasllar almashinishiga sabab bo'ladi."
+    "explanation": "Yer Quyoş atrofini 1 yilda töliq aylanib çiqadi, bu fasllar almaşinişi bilan bağliq."
   },
   {
     "id": "bt-46-s6",
@@ -2490,16 +2490,16 @@
     "session": 6,
     "difficulty": "easy",
     "grade_span": "1-4",
-    "topic": "4-sinf Matematika. Geometrik shakllar",
-    "question": "Hamma tomonlari o'zaro teng bo'lgan to'g'ri to'rtburchak nima deb ataladi?",
+    "topic": "4-sinf Matematika. Geometrik şakllar",
+    "question": "Hamma tomonlari özaro teng bölgan töğri törtburçak nima deb ataladi?",
     "options": {
-      "C": "Kvadrat",
       "A": "Romb",
       "B": "Parallelogramm",
+      "C": "Kvadrat",
       "D": "Trapetsiya"
     },
     "answer": "C",
-    "explanation": "Kvadrat — hamma tomonlari teng va barcha burchaklari to'g'ri bo'lgan to'g'ri to'rtburchakdir."
+    "explanation": "Kvadrat — hamma tomonlari teng va barça burçaklari töğri bölgan töğri törtburçak."
   },
   {
     "id": "bt-47-s6",
@@ -2508,15 +2508,15 @@
     "difficulty": "easy",
     "grade_span": "1-4",
     "topic": "4-sinf Ona tili. Antonimlar",
-    "question": "Quyidagi so'zlardan qaysi biri 'baland' so'ziga ma'nodosh emas, balki zid (antonim) ma'noli?",
+    "question": "Qaysi söz «baland» söziga zid (antonim) maʼnoli?",
     "options": {
-      "D": "Past",
       "A": "Ulkan",
       "B": "Yuksak",
-      "C": "Balandroq"
+      "C": "Balandroq",
+      "D": "Past"
     },
     "answer": "D",
-    "explanation": "Baland so'ziga qarama-qarshi (zid) ma'nodagi so'z — past."
+    "explanation": "«Baland» söziga qarama-qarşi maʼnodagi söz — «past»."
   },
   {
     "id": "bt-48-s6",
@@ -2524,8 +2524,8 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "1-4",
-    "topic": "4-sinf Matematika. Tenglamalar yechish",
-    "question": "Tenglamani yeching: 75 - x = 28",
+    "topic": "4-sinf Matematika. Tenglamalar",
+    "question": "Tenglamani yeçing: 75 − x = 28",
     "options": {
       "A": "x = 47",
       "B": "x = 43",
@@ -2533,7 +2533,7 @@
       "D": "x = 57"
     },
     "answer": "A",
-    "explanation": "Noma'lum ayriluvchini topish uchun kamayuvchidan ayirmani ayirish kerak: x = 75 - 28 = 47."
+    "explanation": "Nomaʼlum ayriluvçini topiş uçun kamayuvçidan ayirmani ayiramiz: x = 75 − 28 = 47."
   },
   {
     "id": "bt-49-s6",
@@ -2541,16 +2541,16 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "1-4",
-    "topic": "4-sinf Ona tili. Gapning ikkinchi darajali bo'laklari",
-    "question": "Ega va kesimdan boshqa, gapni to'ldirib, aniqlab keluvchi bo'laklar qanday ataladi?",
+    "topic": "4-sinf Ona tili. Gap bölaklari",
+    "question": "Ega va kesimdan boşqa, gapni töldirib, aniqlab keluvçi bölaklar qanday ataladi?",
     "options": {
-      "C": "Ikkinchi darajali bo'laklar (to'ldiruvchi, aniqlovchi, hol)",
-      "A": "Uyushiq bo'laklar",
-      "B": "Bosh bo'laklar",
-      "D": "Undalmalar"
+      "A": "Uyuşiq bölaklar",
+      "B": "Boş bölaklar",
+      "C": "Ikkinçi darajali bölaklar",
+      "D": "Kiriş sözlar va undalmalar"
     },
     "answer": "C",
-    "explanation": "4-sinf Ona tili: Aniqlovchi, to'ldiruvchi va hol gapning ikkinchi darajali bo'laklaridir."
+    "explanation": "Aniqlovçi, töldiruvçi va hol gapning ikkinçi darajali bölaklari hisoblanadi."
   },
   {
     "id": "bt-50-s6",
@@ -2559,15 +2559,15 @@
     "difficulty": "medium",
     "grade_span": "1-4",
     "topic": "4-sinf Matematika. Tezlik, vaqt, masofa",
-    "question": "Poyezd 60 km/soat tezlik bilan 4 soatda necha kilometr masofani bosib o'tadi?",
+    "question": "Poyezd 60 km/soat tezlik bilan 4 soatda neça kilometr masofani bosib ötadi?",
     "options": {
-      "D": "240 km",
       "A": "15 km",
       "B": "64 km",
-      "C": "180 km"
+      "C": "180 km",
+      "D": "240 km"
     },
     "answer": "D",
-    "explanation": "Masofa S = v * t = 60 km/soat * 4 soat = 240 km."
+    "explanation": "Masofa = tezlik × vaqt = 60 × 4 = 240 km."
   },
   {
     "id": "bt-51-s6",
@@ -2575,16 +2575,16 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "1-4",
-    "topic": "4-sinf Ona tili. Qo'shma otlar imlosi",
-    "question": "Quyidagi so'zlardan qaysi biri qo'shib yoziladigan qo'shma ot hisoblanadi?",
+    "topic": "4-sinf Ona tili. Qöşma sözlar imlosi",
+    "question": "Quyidagi sözlardan qaysi biri qöşib yoziladi?",
     "options": {
-      "A": "Oshqovoq",
+      "A": "Oşqovoq",
       "B": "Ota-ona",
-      "C": "Temir yo'l",
-      "D": "Oq tosh"
+      "C": "Temir yöl",
+      "D": "Oq toş"
     },
     "answer": "A",
-    "explanation": "Oshqovoq, qorabovur kabi qo'shma so'zlar yangi ma'no anglatib qo'shib yoziladi."
+    "explanation": "«Oşqovoq» kabi yangi maʼno anglatgan qöşma otlar qöşib yoziladi."
   },
   {
     "id": "bt-52-s6",
@@ -2593,15 +2593,15 @@
     "difficulty": "medium",
     "grade_span": "1-4",
     "topic": "4-sinf Tabiiy fanlar. Foydali qazilmalar",
-    "question": "Yonuvchi foydali qazilmalar to'g'ri ko'rsatilgan qatorni toping:",
+    "question": "Yonuvçi foydali qazilmalar töğri körsatilgan qatorni toping.",
     "options": {
-      "B": "Ko'mir, neft, tabiiy gaz",
-      "A": "Temir, mis, oltin",
+      "A": "Temir rudasi, mis, oltin",
+      "B": "Kömir, neft, tabiiy gaz",
       "C": "Qum, gil, gips",
-      "D": "Marmar, granit, ohaktosh"
+      "D": "Marmar, granit, ohaktoş"
     },
     "answer": "B",
-    "explanation": "Neft, ko'mir, torf va tabiiy gaz yoqilg'i-energetika qazilmalari toifasiga kiradi."
+    "explanation": "Kömir, neft, torf va tabiiy gaz yonuvçi (yoqilği) qazilmalar hisoblanadi."
   },
   {
     "id": "bt-53-s6",
@@ -2610,15 +2610,15 @@
     "difficulty": "medium",
     "grade_span": "1-4",
     "topic": "4-sinf Matematika. Amallar tartibi",
-    "question": "Ifodaning qiymatini toping: 120 + 80 : 4 - 30 = ?",
+    "question": "Ifodaning qiymatini toping: 120 + 80 : 4 − 30",
     "options": {
-      "D": "110",
       "A": "140",
       "B": "170",
-      "C": "20"
+      "C": "20",
+      "D": "110"
     },
     "answer": "D",
-    "explanation": "Avval bo'lish: 80 : 4 = 20. Keyin qo'shish va ayirish: 120 + 20 - 30 = 110."
+    "explanation": "Avval bölamiz: 80 : 4 = 20. Söng tartib bilan: 120 + 20 − 30 = 110."
   },
   {
     "id": "bt-54-s6",
@@ -2626,16 +2626,16 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "1-4",
-    "topic": "4-sinf O'qish savodxonligi. Maqollar",
-    "question": "'Ona yurting — omon bo'lsa, _______ .' Maqolning davomini to'g'ri toping:",
+    "topic": "4-sinf Öqiş savodxonligi. Maqollar",
+    "question": "«Ona yurting omon bölsa, ________.» Maqolning davomini toping.",
     "options": {
-      "A": "Rangi ro'ying somon bo'lmas",
-      "B": "Odamlar baxtli yashaydi",
-      "C": "Diling doim yayraydi",
-      "D": "Boshga tushgan sinov o'tadi"
+      "A": "rangi röying somon bölmas",
+      "B": "odamlar baxtli yaşaydi",
+      "C": "diling doim yayraydi",
+      "D": "boşga tuşgan har sinov ötadi"
     },
     "answer": "A",
-    "explanation": "O'zbek xalq maqoli: 'Ona yurting omon bo'lsa, rangi ro'ying somon bo'lmas'."
+    "explanation": "Xalq maqoli: «Ona yurting omon bölsa, rangi röying somon bölmas»."
   },
   {
     "id": "bt-55-s6",
@@ -2643,16 +2643,16 @@
     "session": 6,
     "difficulty": "medium",
     "grade_span": "1-4",
-    "topic": "4-sinf Matematika. Kasr ulushlari",
-    "question": "Sonning choragi (1/4 qismi) 15 ga teng bo'lsa, sonning o'zini toping:",
+    "topic": "4-sinf Matematika. Uluşlar",
+    "question": "Sonning çoragi (1/4 qismi) 15 ga teng. Sonning özini toping.",
     "options": {
-      "B": "60",
       "A": "75",
+      "B": "60",
       "C": "45",
       "D": "30"
     },
     "answer": "B",
-    "explanation": "Ulushiga ko'ra sonni topish uchun qiymatni ulush maxrajiga ko'paytiramiz: 15 * 4 = 60."
+    "explanation": "Uluşiga köra sonni topiş uçun 15 ni 4 ga köpaytiramiz: 15 × 4 = 60."
   },
   {
     "id": "bt-56-s6",
@@ -2660,16 +2660,16 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "1-4",
-    "topic": "4-sinf Matematika. Harakatga doir murakkab masala",
-    "question": "Ikki shahardan bir-biriga qarab bir vaqtda ikki avtomobil yo'lga chiqdi. Birining tezligi 70 km/soat, ikkinchisiniki 80 km/soat. Agar ular 3 soatdan keyin uchrashgan bo'lsa, shaharlar orasidagi masofa qancha?",
+    "topic": "4-sinf Matematika. Harakatga doir masala",
+    "question": "Ikki şahardan bir-biriga qarab bir vaqtda ikki avtomobil yölga çiqdi. Birining tezligi 70 km/soat, ikkinçisiniki 80 km/soat. Ular 3 soatdan keyin uçraşgan bölsa, şaharlar orasidagi masofa qança?",
     "options": {
-      "C": "450 km",
       "A": "420 km",
       "B": "500 km",
+      "C": "450 km",
       "D": "400 km"
     },
     "answer": "C",
-    "explanation": "Yaqinlashish tezligi: 70 + 80 = 150 km/soat. Masofa S = v_yaqin * t = 150 * 3 = 450 km."
+    "explanation": "Yaqinlaşiş tezligi: 70 + 80 = 150 km/soat. Masofa: 150 × 3 = 450 km."
   },
   {
     "id": "bt-57-s6",
@@ -2677,16 +2677,16 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "1-4",
-    "topic": "4-sinf Ona tili. So'z birikmasidagi boshqaruv",
-    "question": "Qaysi so'z birikmasida tobe so'z tushum kelishigi qo'shimchasi bilan hokim so'zga bog'langan?",
+    "topic": "4-sinf Ona tili. Söz birikmasi",
+    "question": "Qaysi söz birikmasida tobe söz hokim sözga tuşum kelişigi qöşimçasi bilan bağlangan?",
     "options": {
       "A": "Vatanni sevmoq",
       "B": "Vatanga xizmat",
-      "C": "Vatanda yashamoq",
+      "C": "Vatanda yaşamoq",
       "D": "Vatanning tabiati"
     },
     "answer": "A",
-    "explanation": "-ni qo'shimchasi tushum kelishigi qo'shimchasi (Vatanni sevmoq)."
+    "explanation": "«-ni» — tuşum kelişigi qöşimçasi: «Vatanni sevmoq»."
   },
   {
     "id": "bt-58-s6",
@@ -2694,16 +2694,16 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "1-4",
-    "topic": "4-sinf Matematika. To'g'ri to'rtburchak va kvadrat yuzalari",
-    "question": "Eni 6 metr, bo'yi 12 metr bo'lgan to'g'ri to'rtburchak shaklidagi yer maydonining yuzi va perimetri qanchaga teng?",
+    "topic": "4-sinf Matematika. Töğri törtburçakning yuzi va perimetri",
+    "question": "Eni 6 metr, böyi 12 metr bölgan töğri törtburçak şaklidagi yer maydonining yuzi va perimetri qançaga teng?",
     "options": {
-      "B": "Yuzi 72 m², perimetri 36 m",
       "A": "Yuzi 64 m², perimetri 32 m",
+      "B": "Yuzi 72 m², perimetri 36 m",
       "C": "Yuzi 72 m², perimetri 48 m",
       "D": "Yuzi 80 m², perimetri 36 m"
     },
     "answer": "B",
-    "explanation": "To'g'ri to'rtburchak yuzi S = 6 × 12 = 72 m², perimetri P = (6 + 12) × 2 = 36 m."
+    "explanation": "Yuzi: 6 × 12 = 72 m². Perimetri: (6 + 12) × 2 = 36 m."
   },
   {
     "id": "bt-59-s6",
@@ -2711,16 +2711,16 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "1-4",
-    "topic": "4-sinf Ona tili. Ko'chirma gap va muallif gapi",
-    "question": "'Ustoz: 'Kitob — insonning eng yaqin do'stidir', — dedilar.' Ushbu gapda qanday tinish belgilari to'g'ri ishlatilgan?",
+    "topic": "4-sinf Ona tili. Köçirma gap",
+    "question": "Qaysi gapda tiniş belgilari töğri qöyilgan?",
     "options": {
-      "C": "Muallif gapidan so'ng ikki nuqta, ko'chirma gap qo'shtirnoqqa olinib, undan so'ng vergul va tire qo'yilgan",
-      "A": "Hech qanday maxsus belgi qo'yilmagan",
-      "B": "Faqat tire qo'yilgan",
-      "D": "Faqat qavslar ishlatilgan"
+      "A": "«Kitob — insonning eng yaqin döstidir». — dedi ustoz.",
+      "B": "«Kitob — insonning eng yaqin döstidir» dedi ustoz.",
+      "C": "«Kitob — insonning eng yaqin döstidir», — dedi ustoz.",
+      "D": "«Kitob — insonning eng yaqin döstidir» — dedi ustoz."
     },
     "answer": "C",
-    "explanation": "Ko'chirma gap qo'shtirnoqqa olinadi; muallif gapi oldin kelsa ikki nuqta, keyin davom etsa vergul va tire qo'yiladi."
+    "explanation": "Köçirma gap muallif gapidan oldin kelsa, qöştirnoqqa olinadi va undan keyin vergul hamda tire qöyiladi."
   },
   {
     "id": "bt-60-s6",
@@ -2728,104 +2728,356 @@
     "session": 6,
     "difficulty": "hard",
     "grade_span": "1-4",
-    "topic": "4-sinf Tabiiy fanlar. Odam skeleti va muskullari",
-    "question": "Odam tanasining tayanchi bo'lib, ichki a'zolarni zararlanishdan himoya qiluvchi suyaklar majmui nima deyiladi?",
+    "topic": "4-sinf Tabiiy fanlar. Odam organizmi",
+    "question": "Odam tanasining tayançi bölib, içki aʼzolarni zararlaniştan himoya qiluvçi suyaklar majmui nima deyiladi?",
     "options": {
-      "D": "Skelet",
       "A": "Qon tomirlari",
       "B": "Teri qoplami",
-      "C": "Asab tizimi"
+      "C": "Asab tizimi",
+      "D": "Skelet"
     },
     "answer": "D",
-    "explanation": "Skelet — suyaklar tizimi bo'lib, tayanch, harakat va himoya (bosh miyani kalla suyagi, yurakni ko'krak qafasi) vazifasini bajaradi."
+    "explanation": "Skelet tayanç, harakat va himoya vazifasini bajaradi (miyani kalla suyagi, yurakni kökrak qafasi himoya qiladi)."
   },
   {
     "id": "bt-krs-11-s6",
     "subject": "Boshlang'ich ta'lim",
     "session": 6,
+    "difficulty": "medium",
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'lim jarayonida generativ sun'iy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanishda 'akademik halollik' tamoyili nimani talab qiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlim jarayonida generativ sunʼiy intellekt vositalaridan (masalan, Ustoz AI) foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
-      "B": "AI yaratgan ma'lumot yoki g'oyadan foydalanilganda manbani ochiq ko'rsatish va mualliflik huquqini hurmat qilish",
-      "A": "AI yozgan insho yoki referatni o'zining mualliflik ishi sifatida to'g'ridan-to'g'ri topshirish",
-      "C": "Barcha dars ishlanmalarini faqat sun'iy intellektga yozdirib, o'qituvchi tahlilidan o'tkazmaslik",
-      "D": "Sun'iy intellektdan foydalanishni sinfda butunlay yashirin saqlash"
+      "A": "Sunʼiy intellekt bergan ğoya yoki maʼlumotdan foydalanilganda manbani oçiq körsatiş",
+      "B": "Sunʼiy intellekt yozgan inşoni öz mualliflik işi sifatida töğridan-töğri topşiriş",
+      "C": "Dars işlanmalarini sunʼiy intellektga yozdirib, öqituvçi tahlilisiz darsda qöllaş",
+      "D": "Sunʼiy intellekt vositalarini faqat öqituvçi işlatib, öquvçilarga butunlay taqiqlaş"
     },
-    "answer": "B",
-    "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
-    "difficulty": "medium"
+    "answer": "A",
+    "explanation": "Akademik halollik sunʼiy intellektdan olingan mazmunning manbasini oçiq körsatişni va köçirmaçilikka yöl qöymaslikni talab etadi."
   },
   {
     "id": "bt-krs-12-s6",
     "subject": "Boshlang'ich ta'lim",
     "session": 6,
+    "difficulty": "medium",
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Sun'iy intellekt modellarida uchraydigan 'gallyutsinatsiya' (hallucination) tushunchasi nimani anglatadi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Sunʼiy intellekt modellarida uçraydigan «gallyutsinatsiya» tuşunçasi nimani anglatadi?",
     "options": {
-      "C": "Tizimning mutlaqo to'qima, haqiqatga to'g'ri kelmaydigan ma'lumotlarni ishonchli ohangda yaratib berishi",
-      "A": "Dasturning tez va xatosiz ishlash ko'rsatkichining ortishi",
-      "B": "Matn shrifti va formatining buzilib ko'rinishi",
-      "D": "O'quvchining kompyuter oldida charchab qolishi"
+      "A": "Matn şrifti va formati buzilib, ekranda notöğri körinib qolişi",
+      "B": "Dasturning tezligi oşib, javoblarni xatosiz qaytarişi",
+      "C": "Uzoq işlaganda öquvçining kompyuter oldida çarçab qolişi",
+      "D": "Tizimning töqima maʼlumotni işonçli ohangda haqiqat deb berişi"
     },
-    "answer": "C",
-    "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
-    "difficulty": "medium"
+    "answer": "D",
+    "explanation": "Gallyutsinatsiya — sunʼiy intellektning mavjud bölmagan fakt yoki manbani haqiqat deb taqdim etişi."
   },
   {
     "id": "bt-krs-13-s6",
     "subject": "Boshlang'ich ta'lim",
     "session": 6,
-    "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Rasmdagi kvadratning tomoni 3 sm. Uning to'rt tomoni uzunliklari yig'indisi (perimetri) necha sm?",
-    "options": {
-      "A": "12",
-      "B": "9",
-      "C": "6",
-      "D": "3"
-    },
-    "answer": "A",
-    "explanation": "P = 4 · 3 = 12 sm.",
     "difficulty": "medium",
-    "image": "assets/questions/s6_bosh_kvadrat.svg"
+    "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Boşlanğiç sinf öquvçisiga sunʼiy intellekt yordamida tavsifnoma tayyorlaşda öqituvçi qaysi harakatni qilmasligi kerak?",
+    "options": {
+      "A": "Öquvçi ismini şartli belgi bilan almaştirib, umumiy tavsif söraş",
+      "B": "Öquvçining ismi, manzili va sağliğini oçiq platformaga kiritiş",
+      "C": "Tayyor matnni öz kuzatuvlari asosida tekşirib, tahrir qiliş",
+      "D": "Tavsifnomani maktab ruxsat bergan yopiq tizimda saqlaş"
+    },
+    "answer": "B",
+    "explanation": "Öquvçining şaxsiy maʼlumotlarini oçiq sunʼiy intellekt platformalariga kiritiş mumkin emas."
   },
   {
     "id": "bt-krs-14-s6",
     "subject": "Boshlang'ich ta'lim",
     "session": 6,
+    "difficulty": "hard",
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Soat nechani ko'rsatmoqda?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "3-sinf öquvçisi uyda sunʼiy intellekt yordamida yozilgan hikoya olib keldi. Öquvçining mustaqil fikrlaşini qaysi usul eng işonçli aniqlaydi?",
     "options": {
-      "A": "12 soat",
-      "B": "6 soat",
-      "C": "5 soat",
-      "D": "4 soat"
+      "A": "Matn çiroyli bezatilganiga va hajmiga qarab baho qöyiş",
+      "B": "Faqat köçirma tekşiruvçi dastur körsatgan foizga tayaniş",
+      "C": "Öquvçiga hikoyani öz sözi bilan aytirib, savollar beriş",
+      "D": "Hikoyani tekşirmasdan sinfga namuna sifatida öqib beriş"
     },
     "answer": "C",
-    "explanation": "Kichik strelka 5 da, katta strelka 12 da: soat 5.",
-    "difficulty": "hard",
-    "image": "assets/questions/s6_bosh_soat.svg"
+    "explanation": "Öquvçi hikoyani öz sözi bilan aytib bera olsa va savollarga javob bersa, mazmunni tuşungani va mustaqil fikrlaşi körinadi."
   },
   {
     "id": "bt-krs-15-s6",
     "subject": "Boshlang'ich ta'lim",
     "session": 6,
+    "difficulty": "hard",
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Rasmda 10 talik lentalar tasvirlangan (birlik kubiklar yo'q). Rasm qaysi sonni ko'rsatadi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlimda sunʼiy intellektning «tarafkaşligi» qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
     "options": {
-      "A": "3",
-      "B": "13",
-      "C": "300",
-      "D": "30"
+      "A": "Tarafkaşlik faqat texnik nosozlik, pedagog işiga taʼsir qilmaydi",
+      "B": "Stereotip sabab adolatsiz xulosa çiqişi mumkin, javobni tekşiriş kerak",
+      "C": "Faqat bitta modeldan foydalanib, boşqa manbalarga murojaat qilmaslik kerak",
+      "D": "Sunʼiy intellekt xato qilmaydi, uning xulosalariga töliq işoniş kerak"
+    },
+    "answer": "B",
+    "explanation": "Algoritmik tarafkaşlik jamiyatdagi stereotiplarni takrorlaşi mumkin, şuning uçun pedagog har bir javobni tanqidiy tekşiradi."
+  },
+  {
+    "id": "bt-y1-s6",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 6,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "3-sinf Matematika. Uzunlik ölçov birliklari",
+    "question": "3 km 250 m neça metrga teng?",
+    "options": {
+      "A": "3250 m",
+      "B": "3025 m",
+      "C": "325 m",
+      "D": "32 500 m"
+    },
+    "answer": "A",
+    "explanation": "1 km = 1000 m. 3 km = 3000 m, 3000 + 250 = 3250 m."
+  },
+  {
+    "id": "bt-y2-s6",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 6,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "3-sinf Matematika. Böliş amali",
+    "question": "Bir qutiga 12 ta qalam joylanadi. 96 ta qalamni neça qutiga joylaş mumkin?",
+    "options": {
+      "A": "6 ta",
+      "B": "9 ta",
+      "C": "8 ta",
+      "D": "84 ta"
+    },
+    "answer": "C",
+    "explanation": "96 : 12 = 8. Demak, 8 ta quti kerak."
+  },
+  {
+    "id": "bt-y3-s6",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 6,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "4-sinf Matematika. Kasrlarni taqqoslaş",
+    "question": "Quyidagi kasrlardan qaysi biri eng katta?",
+    "options": {
+      "A": "1/5",
+      "B": "1/3",
+      "C": "1/4",
+      "D": "1/2"
     },
     "answer": "D",
-    "explanation": "3 ta o'nlik = 30.",
+    "explanation": "Suratlari teng kasrlardan maxraji kiçigi katta böladi: 1/2 eng katta."
+  },
+  {
+    "id": "bt-y4-s6",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 6,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "4-sinf Matematika. Burçaklar",
+    "question": "Soat roppa-rosa 3:00 ni körsatganda soat millari qanday burçak hosil qiladi?",
+    "options": {
+      "A": "Töğri burçak",
+      "B": "Ötkir burçak",
+      "C": "Ötmas burçak",
+      "D": "Yoyiq burçak"
+    },
+    "answer": "A",
+    "explanation": "Soat 3:00 da millar bir-biriga perpendikulyar turadi, yaʼni töğri burçak hosil böladi."
+  },
+  {
+    "id": "bt-y5-s6",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 6,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "4-sinf Matematika. Sonlarni yaxlitlaş",
+    "question": "4 768 sonini yuzlar xonasigaça yaxlitlang.",
+    "options": {
+      "A": "4 700",
+      "B": "4 770",
+      "C": "5 000",
+      "D": "4 800"
+    },
+    "answer": "D",
+    "explanation": "Önlar xonasidagi raqam 6 (5 dan katta), şuning uçun yuzlar bittaga oşadi: 4 800."
+  },
+  {
+    "id": "bt-y6-s6",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 6,
     "difficulty": "hard",
-    "image": "assets/questions/s6_bosh_onlik.svg"
+    "grade_span": "1-4",
+    "topic": "4-sinf Matematika. Matnli masala",
+    "question": "Daftar 3 000 söm, ruçka esa daftardan 1 500 söm qimmat. 2 ta daftar va 1 ta ruçka uçun qança pul tölanadi?",
+    "options": {
+      "A": "7 500 söm",
+      "B": "9 000 söm",
+      "C": "12 000 söm",
+      "D": "10 500 söm"
+    },
+    "answer": "D",
+    "explanation": "Ruçka: 3 000 + 1 500 = 4 500 söm. Jami: 2 × 3 000 + 4 500 = 10 500 söm."
+  },
+  {
+    "id": "bt-y7-s6",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 6,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "3-sinf Ona tili. Böğinlarga ajratiş",
+    "question": "Qaysi söz böğinlarga töğri ajratilgan?",
+    "options": {
+      "A": "kit-ob-xon",
+      "B": "ki-tob-xon",
+      "C": "ki-to-bxon",
+      "D": "kitob-xon"
+    },
+    "answer": "B",
+    "explanation": "Böğin unli tovuş asosida tuziladi: ki-tob-xon."
+  },
+  {
+    "id": "bt-y8-s6",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 6,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "4-sinf Ona tili. Kelişiklar",
+    "question": "«Maktabdan qaytdim» birikmasidagi «-dan» qöşimçasi qaysi kelişikka tegişli?",
+    "options": {
+      "A": "Örin-payt kelişigi",
+      "B": "Jönaliş kelişigi",
+      "C": "Qaratqiç kelişigi",
+      "D": "Çiqiş kelişigi"
+    },
+    "answer": "D",
+    "explanation": "«-dan» qöşimçasi çiqiş kelişigini bildiradi: qayerdan? — maktabdan."
+  },
+  {
+    "id": "bt-y9-s6",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 6,
+    "difficulty": "easy",
+    "grade_span": "1-4",
+    "topic": "3-sinf Ona tili. Sinonimlar",
+    "question": "«Mehribon» söziga maʼnodoş sözni toping.",
+    "options": {
+      "A": "Qattiqqöl",
+      "B": "Şafqatli",
+      "C": "Beparvo",
+      "D": "Jahldor"
+    },
+    "answer": "B",
+    "explanation": "«Mehribon» va «şafqatli» sözlari yaqin maʼnoni bildiradi."
+  },
+  {
+    "id": "bt-y10-s6",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 6,
+    "difficulty": "easy",
+    "grade_span": "1-4",
+    "topic": "4-sinf Ona tili. Feʼl zamonlari",
+    "question": "«Keça bobom qişloqdan keldi» gapidagi feʼl qaysi zamonda?",
+    "options": {
+      "A": "Hozirgi zamon",
+      "B": "Kelasi zamon",
+      "C": "Ötgan zamon",
+      "D": "Buyruq mayli"
+    },
+    "answer": "C",
+    "explanation": "«Keldi» — harakat ilgari bajarilgan, demak feʼl ötgan zamonda."
+  },
+  {
+    "id": "bt-y11-s6",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 6,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "4-sinf Öqiş savodxonligi. Matn mazmuni",
+    "question": "Matnni öqing: «Lola har kuni ertalab gullarga suv quyadi. Bir kuni u kasal bölib qoldi. Ukasi Anvar opasining işini davom ettirdi, gullar sölmadi.» Gullar nega sölmadi?",
+    "options": {
+      "A": "Ertalab yomğir yoğdi",
+      "B": "Lola tezda tuzalib qoldi",
+      "C": "Anvar ularga suv quydi",
+      "D": "Gullar soyada östirildi"
+    },
+    "answer": "C",
+    "explanation": "Matnda Anvar opasining işini, yaʼni gullarga suv quyişni davom ettirgani aytilgan."
+  },
+  {
+    "id": "bt-y12-s6",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 6,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "4-sinf Öqiş savodxonligi. Matnning asosiy fikri",
+    "question": "Matnni öqing: «Bahor kelişi bilan dalada işlar qizib ketdi. Dehqonlar yerni haydab, uruğ sepdi. Kuzda esa ular mehnatlarining mevasini terib oldilar.» Matnning asosiy fikri qaysi?",
+    "options": {
+      "A": "Bahorda havo isib, kunlar asta-sekin uzayadi",
+      "B": "Mehnat qilgan odam uning mevasini köradi",
+      "C": "Dehqonlar faqat kuzda dalada işlaydi",
+      "D": "Dalada işlaş uçun texnika köp kerak"
+    },
+    "answer": "B",
+    "explanation": "Matn bahordagi mehnat kuzda hosil bilan qaytişini körsatadi."
+  },
+  {
+    "id": "bt-y13-s6",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 6,
+    "difficulty": "easy",
+    "grade_span": "1-4",
+    "topic": "3-sinf Tabiiy fanlar. Hayvonlarning qişlaşi",
+    "question": "Quyidagi hayvonlardan qaysi biri qişda uzoq uyquga ketadi?",
+    "options": {
+      "A": "Tulki",
+      "B": "Quyon",
+      "C": "Ayiq",
+      "D": "Böri"
+    },
+    "answer": "C",
+    "explanation": "Ayiq qişni inida uyquda ötkazadi, tulki, quyon va böri qişda ham faol böladi."
+  },
+  {
+    "id": "bt-y14-s6",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 6,
+    "difficulty": "easy",
+    "grade_span": "1-4",
+    "topic": "4-sinf Tabiiy fanlar. Ösimlik qismlari",
+    "question": "Ösimlikning qaysi qismi içida uruğ yetiladi va saqlanadi?",
+    "options": {
+      "A": "Meva",
+      "B": "Ildiz",
+      "C": "Poya",
+      "D": "Barg"
+    },
+    "answer": "A",
+    "explanation": "Uruğ meva içida yetiladi va saqlanadi, meva uni himoya qiladi."
+  },
+  {
+    "id": "bt-y15-s6",
+    "subject": "Boshlang'ich ta'lim",
+    "session": 6,
+    "difficulty": "medium",
+    "grade_span": "1-4",
+    "topic": "4-sinf Tabiiy fanlar. Yoruğlik manbalari",
+    "question": "Quyidagilardan qaysi biri yoruğlikni öz-özidan taratadi?",
+    "options": {
+      "A": "Oy",
+      "B": "Oyna",
+      "C": "Quyoş",
+      "D": "Daryo suvi"
+    },
+    "answer": "C",
+    "explanation": "Quyoş — tabiiy yoruğlik manbai. Oy, oyna va suv faqat tuşgan yoruğlikni qaytaradi."
   },
   {
     "id": "eng-1-s4",
