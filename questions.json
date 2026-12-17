@@ -16382,16 +16382,16 @@
     "id": "san-41-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "1-sinf Tasviriy san'at. Mo'yqalam turlari",
-    "question": "Rassomlar bo'yoq bilan rasm chizishda qaysi asosiy quroldan foydalanadilar?",
+    "topic": "1-sinf Tasviriy sanʼat. Möyqalam",
+    "question": "Rassomlar böyoq bilan rasm çizişda qaysi asosiy quroldan foydalanadilar?",
     "options": {
-      "A": "Mo'yqalam (kistochka)",
-      "B": "Shtamp",
+      "A": "Möyqalam",
+      "B": "Öçirğiç",
       "C": "Sirkul",
-      "D": "Chizg'ich"
+      "D": "Çizğiç"
     },
     "answer": "A",
-    "explanation": "1-sinf Tasviriy san'at: Bo'yoqlar qog'oz yoki matoga mo'yqalam yordamida surtiladi.",
+    "explanation": "1-sinf Tasviriy sanʼat: Böyoqlar qoğoz yoki matoga möyqalam yordamida surtiladi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -16399,16 +16399,16 @@
     "id": "san-42-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "2-sinf Tasviriy san'at. Palitra",
-    "question": "Rassom rasm chizayotganda bo'yoqlarni aralashtirish va kerakli tuslarni hosil qilish uchun qanday taxtacha ishlatadi?",
+    "topic": "2-sinf Tasviriy sanʼat. Palitra",
+    "question": "Rassom rasm çizayotganda böyoqlarni aralaştiriş va kerakli tuslarni hosil qiliş uçun qanday taxtaça işlatadi?",
     "options": {
+      "A": "Planşet",
       "B": "Palitra",
-      "A": "Planshet",
       "C": "Molbert",
-      "D": "Etyudnik"
+      "D": "Möyqalam idişi"
     },
     "answer": "B",
-    "explanation": "2-sinf Tasviriy san'at: Palitra bo'yoqlarni aralashtirish uchun maxsus yupqa taxtachadir.",
+    "explanation": "2-sinf Tasviriy sanʼat: Palitra böyoqlarni aralaştiriş uçun maxsus yupqa taxtaçadir.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -16416,16 +16416,16 @@
     "id": "san-43-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "3-sinf Tasviriy san'at. Molbert",
-    "question": "Rassom rasm chizish uchun mato yoki qog'ozni qistirib qo'yadigan uch oyoqli yog'och dastgoh nima deb ataladi?",
+    "topic": "3-sinf Tasviriy sanʼat. Molbert",
+    "question": "Rassom rasm çiziş uçun mato yoki qoğozni qistirib qöyadigan uç oyoqli yoğoç dastgoh nima deb ataladi?",
     "options": {
+      "A": "Rasm stoli",
+      "B": "Ustaxona stoli",
       "C": "Molbert",
-      "A": "Stol",
-      "B": "Verstak",
-      "D": "Parta"
+      "D": "Kitob tokçasi"
     },
     "answer": "C",
-    "explanation": "3-sinf Tasviriy san'at: Molbert rassomning asosiy dastgohidir.",
+    "explanation": "3-sinf Tasviriy sanʼat: Molbert rassomning asosiy dastgohidir.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -16433,16 +16433,16 @@
     "id": "san-44-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "4-sinf Tasviriy san'at. Avtoportret",
-    "question": "Rassom o'zining shaxsiy qiyofasini ko'zgu orqali o'zi chizgan asar nima deb ataladi?",
+    "topic": "4-sinf Tasviriy sanʼat. Avtoportret",
+    "question": "Rassom özining şaxsiy qiyofasini közgu orqali özi çizgan asar nima deb ataladi?",
     "options": {
-      "D": "Avtoportret",
       "A": "Karikatura",
       "B": "Siluet",
-      "C": "Guruhli portret"
+      "C": "Guruhli portret",
+      "D": "Avtoportret"
     },
     "answer": "D",
-    "explanation": "4-sinf Tasviriy san'at: Rassomning o'zini o'zi tasvirlashi avtoportretdir.",
+    "explanation": "4-sinf Tasviriy sanʼat: Rassomning özini özi tasvirlaşi avtoportretdir.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -16450,16 +16450,16 @@
     "id": "san-45-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "5-sinf Tasviriy san'at. Me'morchilik (Arxitektura)",
-    "question": "Bino va inshootlarni go'zal, qulay va mustahkam qilib loyihalash va qurish san'ati nima deyiladi?",
+    "topic": "5-sinf Tasviriy sanʼat. Meʼmorçilik (Arxitektura)",
+    "question": "Bino va inşootlarni gözal, qulay va mustahkam qilib loyihalaş va quriş sanʼati nima deyiladi?",
     "options": {
-      "B": "Me'morchilik (arxitektura)",
-      "A": "Dizayn",
-      "C": "Haykaltaroshlik",
-      "D": "Grafika"
+      "A": "Dizayn (badiiy loyihalaş)",
+      "B": "Meʼmorçilik (arxitektura)",
+      "C": "Haykaltaroşlik",
+      "D": "Grafika (çizgili tasvir)"
     },
     "answer": "B",
-    "explanation": "5-sinf Tasviriy san'at: Me'morchilik fazoviy muhit yaratish san'atidir.",
+    "explanation": "5-sinf Tasviriy sanʼat: Meʼmorçilik fazoviy muhit yaratiş sanʼatidir.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -16467,16 +16467,16 @@
     "id": "san-46-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "8-sinf Chizmachilik. Sirkul vazifasi",
-    "question": "Chizmachilikda aylanalar va yoylarni chizish uchun qaysi asbob qo'llaniladi?",
+    "topic": "8-sinf Çizmaçilik. Sirkul vazifasi",
+    "question": "Çizmaçilikda aylanalar va yoylarni çiziş uçun qaysi asbob qöllaniladi?",
     "options": {
-      "C": "Sirkul",
       "A": "Transportir",
-      "B": "Reysshina",
-      "D": "Goniya"
+      "B": "Uzun çizğiç",
+      "C": "Sirkul",
+      "D": "Uçburçaklik"
     },
     "answer": "C",
-    "explanation": "8-sinf Chizmachilik: Sirkul aylanalar chizish va masofalarni o'lchab ko'chirish uchun xizmat qiladi.",
+    "explanation": "8-sinf Çizmaçilik: Sirkul aylanalar çiziş va masofalarni ölçab köçiriş uçun xizmat qiladi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -16484,16 +16484,16 @@
     "id": "san-47-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "8-sinf Chizmachilik. Transportir vazifasi",
-    "question": "Chizmachilikda burchaklarni graduslarda o'lchash va yasash uchun qaysi asbob ishlatiladi?",
+    "topic": "8-sinf Çizmaçilik. Transportir vazifasi",
+    "question": "Çizmaçilikda burçaklarni graduslarda ölçaş va yasaş uçun qaysi asbob işlatiladi?",
     "options": {
-      "D": "Transportir",
-      "A": "Kalka",
+      "A": "Kalka qoğozi",
       "B": "Sirkul",
-      "C": "Chizg'ich"
+      "C": "Çizğiç",
+      "D": "Transportir"
     },
     "answer": "D",
-    "explanation": "8-sinf Chizmachilik: Transportir yarim doira shaklida bo'lib, 0 dan 180 gradusgacha burchaklarni o'lchaydi.",
+    "explanation": "8-sinf Çizmaçilik: Transportir yarim doira şaklida bölib, 0 dan 180 gradusgaça burçaklarni ölçaydi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -16501,16 +16501,16 @@
     "id": "san-48-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "6-sinf Tasviriy san'at. Ranglar kontrasti",
-    "question": "Qizil va yashil, sariq va binafsharang, ko'k va to'q sariq ranglar bir-biriga nisbatan qanday ranglar hisoblanadi?",
+    "topic": "6-sinf Tasviriy sanʼat. Ranglar kontrasti",
+    "question": "Qizil va yaşil, sariq va binafşarang, kök va zarğaldoq ranglar bir-biriga nisbatan qanday ranglar hisoblanadi?",
     "options": {
-      "A": "Qo'shimcha (kontrast / qarama-qarshi) ranglar",
-      "B": "Turdosh ranglar",
-      "C": "Axromatik ranglar",
-      "D": "Monoxrom ranglar"
+      "A": "Qöşimça (qarama-qarşi) ranglar",
+      "B": "Turdoş (yaqin) ranglar",
+      "C": "Axromatik (rangsiz) ranglar",
+      "D": "Iliq (issiq) ranglar"
     },
     "answer": "A",
-    "explanation": "6-sinf Tasviriy san'at: Ranglar doirasida ro'parama-ro'para joylashgan ranglar qo'shimcha (kontrast) ranglar deyiladi.",
+    "explanation": "6-sinf Tasviriy sanʼat: Ranglar doirasida röparama-röpara joylaşgan ranglar qöşimça (kontrast) ranglar deyiladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -16518,16 +16518,16 @@
     "id": "san-49-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "6-sinf Tasviriy san'at. Yorug'-soya tushunchasi",
-    "question": "Dumaloq sharni qalamda tasvirlashda hajm hosil qiluvchi bosqichlar to'g'ri ketma-ketligi qaysi?",
+    "topic": "6-sinf Tasviriy sanʼat. Yoruğ-soya",
+    "question": "Şarni qalamda tasvirlaşda yoruğlikdan boşlab yoruğ-soya qismlarining töğri ketma-ketligi qaysi?",
     "options": {
-      "C": "Yorug'lik -> Yarimsoya -> Xususiy soya -> Refleks -> Tushuvchi soya",
-      "A": "Faqat qora rang",
-      "B": "Refleks -> Yorug'lik",
-      "D": "Tushuvchi soya -> Oq dog'"
+      "A": "Tuşuvçi soya → yarim soya → yoruğlik → refleks → xususiy soya",
+      "B": "Refleks → yoruğlik → tuşuvçi soya → xususiy soya → yarim soya",
+      "C": "Yoruğlik → yarim soya → xususiy soya → refleks → tuşuvçi soya",
+      "D": "Xususiy soya → yoruğlik → refleks → yarim soya → tuşuvçi soya"
     },
     "answer": "C",
-    "explanation": "6-sinf Tasviriy san'at: Hajm yorug'-soya qonuniyatlari asosida yoritiladi.",
+    "explanation": "Ketma-ketlik: yoruğlik, yarim soya, xususiy soya, refleks, tuşuvçi soya.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -16535,16 +16535,16 @@
     "id": "san-50-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "7-sinf Tasviriy san'at. Havo perspektivasi",
-    "question": "Uzoqdagi tog'lar va daraxtlarning havo qatlami tufayli ko'kish-zangori tusda va noaniqroq ko'rinishi qanday perspektiva deb ataladi?",
+    "topic": "7-sinf Tasviriy sanʼat. Havo perspektivasi",
+    "question": "Uzoqdagi toğlar va daraxtlarning havo qatlami tufayli kökiş-zangori tusda va noaniqroq körinişi qanday perspektiva deb ataladi?",
     "options": {
-      "D": "Havo perspektivasi (rang perspektivasi)",
-      "A": "Chiziqli perspektiva",
-      "B": "Qiyiq perspektiva",
-      "C": "Teskari perspektiva"
+      "A": "Çiziqli perspektiva",
+      "B": "Qiya perspektiva",
+      "C": "Teskari perspektiva",
+      "D": "Havo perspektivasi"
     },
     "answer": "D",
-    "explanation": "7-sinf Tasviriy san'at: Havo qatlami uzoqdagi narsalarni zangori va xira qilib ko'rsatadi.",
+    "explanation": "7-sinf Tasviriy sanʼat: Havo qatlami uzoqdagi narsalarni zangori va xira qilib körsatadi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -16552,16 +16552,16 @@
     "id": "san-52-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "8-sinf Chizmachilik. Uchta asosiy ko'rinish",
-    "question": "Chizmachilikda detalning fazoviy shaklini to'liq aniqlash uchun chiziladigan uchta asosiy ko'rinish qaysi?",
+    "topic": "8-sinf Çizmaçilik. Uçta asosiy köriniş",
+    "question": "Çizmaçilikda detalning fazoviy şaklini töliq aniqlaş uçun çiziladigan uçta asosiy köriniş qaysi?",
     "options": {
-      "B": "Oldidan ko'rinish (bosh ko'rinish), ustidan ko'rinish, chapdan ko'rinish",
-      "A": "Faqat bitta ko'rinish",
-      "C": "Orqadan, o'ngdan, pastdan",
-      "D": "Burchakdan ko'rinish"
+      "A": "Oldidan, orqadan va pastdan körinişlar",
+      "B": "Oldidan, ustidan va çapdan körinişlar",
+      "C": "Orqadan, öngdan va pastdan körinişlar",
+      "D": "Faqat oldidan va burçakdan körinişlar"
     },
     "answer": "B",
-    "explanation": "8-sinf Chizmachilik: Uchta o'zaro perpendikulyar tekislikka tushirilgan proyeksiyalar detal shaklini to'liq beradi.",
+    "explanation": "Asosiy körinişlar: oldidan (boş köriniş), ustidan va çapdan.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -16569,16 +16569,16 @@
     "id": "san-53-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "8-sinf Chizmachilik. Eskiz tushunchasi",
-    "question": "Chizmachilik asboblaridan foydalanmasdan, ko'zchamasi bilan nisbatlarga rioya qilgan holda qo'lda tez chiziladigan chizma nima deyiladi?",
+    "topic": "8-sinf Çizmaçilik. Eskiz tuşunçasi",
+    "question": "Çizmaçilik asboblaridan foydalanmasdan, közçamasi bilan nisbatlarga rioya qilgan holda qölda tez çiziladigan çizma nima deyiladi?",
     "options": {
-      "D": "Eskiz",
       "A": "Texnik rasm",
       "B": "Sxema",
-      "C": "Ishchi chizma"
+      "C": "Işçi çizma",
+      "D": "Eskiz"
     },
     "answer": "D",
-    "explanation": "8-sinf Chizmachilik: Eskiz qo'lda proporsiyalarni saqlagan holda o'lchamlari bilan chiziladigan dastlabki chizmadir.",
+    "explanation": "8-sinf Çizmaçilik: Eskiz qölda proporsiyalarni saqlagan holda ölçamlari bilan çiziladigan dastlabki çizmadir.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -16586,16 +16586,16 @@
     "id": "san-54-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "9-sinf Chizmachilik. Murakkab qirqimlar",
-    "question": "Ikki yoki undan ortiq parallel kesuvchi tekisliklar yordamida hosil qilingan murakkab qirqim qanday ataladi?",
+    "topic": "9-sinf Çizmaçilik. Murakkab qirqimlar",
+    "question": "Ikki yoki undan ortiq parallel kesuvçi tekisliklar yordamida hosil qilingan murakkab qirqim qanday ataladi?",
     "options": {
-      "A": "Pog'onali qirqim",
+      "A": "Poğonali qirqim",
       "B": "Mahalliy qirqim",
       "C": "Oddiy qirqim",
-      "D": "Sinig'i qirqim"
+      "D": "Siniq qirqim"
     },
     "answer": "A",
-    "explanation": "9-sinf Chizmachilik: Parallel tekisliklar orqali qilingan murakkab qirqim pog'onali qirqim deyiladi.",
+    "explanation": "9-sinf Çizmaçilik: Parallel tekisliklar orqali qilingan murakkab qirqim poğonali qirqim deyiladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -16603,16 +16603,16 @@
     "id": "san-55-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "9-sinf Chizmachilik. Rezbali birikmalar tasviri",
-    "question": "Chizmalarda bolt, gayka va shpilkali birikmalarning tashqi rezbasi qanday chiziq bilan ko'rsatiladi?",
+    "topic": "9-sinf Çizmaçilik. Rezbali birikmalar tasviri",
+    "question": "Çizmalarda bolt va vintning taşqi rezbasi qanday çiziqlar bilan körsatiladi?",
     "options": {
-      "B": "Tashqi diametri tutash yo'g'on chiziq, ichki diametri esa tutash ingichka chiziq bilan",
-      "A": "Faqat shtrix chiziq bilan",
-      "C": "Yo'g'on to'lqinsimon chiziq bilan",
-      "D": "Nuqtali chiziq bilan"
+      "A": "Ikkala diametri ham ştrix (uzuq) çiziq bilan",
+      "B": "Taşqi diametri yöğon, içkisi ingiçka tutaş çiziqda",
+      "C": "Taşqi diametri ingiçka, içkisi yöğon tutaş çiziqda",
+      "D": "Ikkala diametri ham nuqtali ingiçka çiziq bilan"
     },
     "answer": "B",
-    "explanation": "9-sinf Chizmachilik: Rezba uchdan to'rt qismi ochiq ingichka aylanacha va yo'g'on tashqi aylana bilan tasvirlanadi.",
+    "explanation": "Taşqi rezbada taşqi diametr yöğon tutaş, içki diametr ingiçka tutaş çiziq bilan çiziladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -16620,16 +16620,16 @@
     "id": "san-56-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "7-sinf Tasviriy san'at. Sfumato uslubi",
-    "question": "Leonardo da Vinchi tomonidan kashf etilgan, yorug'lik va soya o'rtasidagi chegara chiziqlarini yo'qotib, mayin bug'simon tumanlik hosil qilish uslubi nima?",
+    "topic": "7-sinf Tasviriy sanʼat. Sfumato uslubi",
+    "question": "Leonardo da Vinçi tomonidan kaşf etilgan, yoruğlik va soya örtasidagi çegara çiziqlarini yöqotib, mayin buğsimon tumanlik hosil qiliş uslubi nima?",
     "options": {
+      "A": "Grizayl",
+      "B": "Kyaroskuro",
       "C": "Sfumato",
-      "A": "Lessorovka",
-      "B": "Kiaroskuro",
       "D": "Puantilizm"
     },
     "answer": "C",
-    "explanation": "7-sinf Tasviriy san'at: Italyancha 'sfumato' — tutundek erib ketuvchi mayin o'tishlar uslubidir.",
+    "explanation": "Sfumato (italyança «tutundek») – yoruğlik va soya örtasidagi mayin, erib ketuvçi ötiş uslubi.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -16637,16 +16637,16 @@
     "id": "san-57-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "7-sinf Tasviriy san'at. Miniatyura maktablari",
-    "question": "O'rta asrlarda Markaziy Osiyo va Xurosonda miniatyura san'atining qaysi uchta yirik maktabi mashhur bo'lgan?",
+    "topic": "7-sinf Tasviriy sanʼat. Miniatyura maktablari",
+    "question": "Örta asrlarda Markaziy Osiyo va Xurosonda miniatyura sanʼatining qaysi uçta yirik maktabi maşhur bölgan?",
     "options": {
-      "A": "Hirot, Samarqand va Buxoro miniatyura maktablari",
-      "B": "Bag'dod, Damashq, Qohira",
-      "C": "Farg'ona, Xiva, Toshkent",
-      "D": "Dehli, Isfahon, Qobul"
+      "A": "Hirot, Samarqand va Buxoro maktablari",
+      "B": "Bağdod, Damaşq va Qohira maktablari",
+      "C": "Farğona, Xiva va Toşkent maktablari",
+      "D": "Dehli, Isfahon va Qobul maktablari"
     },
     "answer": "A",
-    "explanation": "7-sinf Tasviriy san'at: Hirot, Samarqand va Buxoro maktablari Sharq miniatyurasining jahon tan olgan markazlaridir.",
+    "explanation": "7-sinf Tasviriy sanʼat: Hirot, Samarqand va Buxoro maktablari Şarq miniatyurasining jahon tan olgan markazlaridir.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -16654,16 +16654,16 @@
     "id": "san-58-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "8-sinf Chizmachilik. Egri chiziqlar (Lekalo)",
-    "question": "Sirkul yordamida chizib bo'lmaydigan silliq egri chiziqlarni (ellips, parabola, evolventa) chizish uchun qaysi maxsus asbob ishlatiladi?",
+    "topic": "8-sinf Çizmaçilik. Egri çiziqlar (lekalo)",
+    "question": "Sirkul yordamida çizib bölmaydigan silliq egri çiziqlarni (ellips, parabola, evolventa) çiziş uçun qaysi maxsus asbob işlatiladi?",
     "options": {
+      "A": "Uçburçaklik",
       "B": "Lekalo",
-      "A": "Goniya",
-      "C": "Shtangensirkul",
-      "D": "Reysshina"
+      "C": "Transportir",
+      "D": "Sirkul"
     },
     "answer": "B",
-    "explanation": "8-sinf Chizmachilik: Lekalo turli egrilikdagi qirralarga ega bo'lib, nuqtalar bo'yicha egrilikni silliq birlashtiradi.",
+    "explanation": "8-sinf Çizmaçilik: Lekalo turli egrilikdagi qirralarga ega bölib, nuqtalar böyiça egrilikni silliq birlaştiradi.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -16671,16 +16671,16 @@
     "id": "san-59-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "9-sinf Chizmachilik. Sinig'i qirqim",
-    "question": "Kesuvchi tekisliklar o'zaro to'g'ri burchak ostida kesishib o'tadigan murakkab qirqim turi nima deyiladi?",
+    "topic": "9-sinf Çizmaçilik. Siniq qirqim",
+    "question": "Ikki kesuvçi tekislik özaro burçak ostida kesişadigan murakkab qirqim qanday ataladi?",
     "options": {
-      "C": "Sinig'i qirqim (lomannyy razrez)",
       "A": "Qiya qirqim",
-      "B": "Pog'onali qirqim",
-      "D": "Burchakli qirqim"
+      "B": "Poğonali qirqim",
+      "C": "Siniq qirqim",
+      "D": "Mahalliy qirqim"
     },
     "answer": "C",
-    "explanation": "9-sinf Chizmachilik: Bir-biri bilan burchak hosil qilib kesishuvchi tekisliklar orqali sinig'i qirqim hosil qilinadi.",
+    "explanation": "Kesuvçi tekisliklar özaro kesişsa siniq qirqim, parallel bölsa poğonali qirqim hosil böladi.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -16706,16 +16706,16 @@
     "subject": "Tasviriy san'at",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'lim jarayonida generativ sun'iy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanishda 'akademik halollik' tamoyili nimani talab qiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
-      "B": "AI yaratgan ma'lumot yoki g'oyadan foydalanilganda manbani ochiq ko'rsatish va mualliflik huquqini hurmat qilish",
-      "A": "AI yozgan insho yoki referatni o'zining mualliflik ishi sifatida to'g'ridan-to'g'ri topshirish",
-      "C": "Barcha dars ishlanmalarini faqat sun'iy intellektga yozdirib, o'qituvchi tahlilidan o'tkazmaslik",
-      "D": "Sun'iy intellektdan foydalanishni sinfda butunlay yashirin saqlash"
+      "A": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş",
+      "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
+      "C": "Barça dars işlanmalarini faqat sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik",
+      "D": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş"
     },
     "answer": "B",
-    "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
+    "explanation": "3-ILOVA: Akademik halollik sunʼiy intellekt vositalaridan olingan kontent manbasini şaffof körsatişni va plagiatga yöl qöymaslikni talab etadi.",
     "difficulty": "medium"
   },
   {
@@ -16723,16 +16723,16 @@
     "subject": "Tasviriy san'at",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Sun'iy intellekt modellarida uchraydigan 'gallyutsinatsiya' (hallucination) tushunchasi nimani anglatadi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Sunʼiy intellekt modellarida uçraydigan «gallyutsinatsiya» (hallucination) tuşunçasi nimani anglatadi?",
     "options": {
-      "C": "Tizimning mutlaqo to'qima, haqiqatga to'g'ri kelmaydigan ma'lumotlarni ishonchli ohangda yaratib berishi",
-      "A": "Dasturning tez va xatosiz ishlash ko'rsatkichining ortishi",
-      "B": "Matn shrifti va formatining buzilib ko'rinishi",
-      "D": "O'quvchining kompyuter oldida charchab qolishi"
+      "A": "Dasturning tez va xatosiz işlaş körsatkiçining keskin ortişi",
+      "B": "Öquvçining kompyuter oldida uzoq ötirib çarçab qolişi",
+      "C": "Tizimning töqima, haqiqatga mos kelmaydigan maʼlumotni işonçli ohangda berişi",
+      "D": "Matn şrifti va formatining ekranda buzilib körinişi"
     },
     "answer": "C",
-    "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
+    "explanation": "AI gallyutsinatsiyasi — sunʼiy intellekt modelining mavjud bölmagan soxta fakt yoki manbalarni haqiqat deb taqdim etiş xususiyatidir.",
     "difficulty": "medium"
   },
   {
@@ -16740,16 +16740,16 @@
     "subject": "Tasviriy san'at",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'limda o'quvchilar shaxsiy ma'lumotlari (privacy) xavfsizligini ta'minlashda o'qituvchining qaysi harakati qat'iyan man etiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlimda öquvçilar şaxsiy maʼlumotlari (privacy) xavfsizligini taʼminlaşda öqituvçining qaysi harakati qatʼiyan man etiladi?",
     "options": {
-      "D": "O'quvchilarning ismi, familiyasi, yashash manzili va shaxsiy ma'lumotlarini ochiq AI platformalariga kiritish",
-      "A": "Faqat umumiy mavzular bo'yicha mashqlar yaratish uchun so'rov kiritish",
-      "B": "O'quvchilarga raqamli xavfsizlik va ma'lumotlar himoyasi qoidalarini tushuntirish",
-      "C": "Ta'limiy maqsadlar uchun shaxssizlashtirilgan namunaviy savollar tuzish"
+      "A": "Faqat umumiy mavzular böyiça maşqlar yaratiş uçun sörov kiritiş",
+      "B": "Öquvçilarga raqamli xavfsizlik va maʼlumotlar himoyasi qoidalarini tuşuntiriş",
+      "C": "Taʼlimiy maqsadlar uçun şaxssizlaştirilgan namunaviy savollar tuziş",
+      "D": "Öquvçilarning ismi, manzili va şaxsiy maʼlumotlarini oçiq AI platformalariga kiritiş"
     },
     "answer": "D",
-    "explanation": "Shaxsiy daxlsizlik va ma'lumotlar xavfsizligi qonuniga ko'ra, o'quvchilarning shaxsiy ma'lumotlarini ochiq AI tizimlariga yuklash qat'iyan taqiqlanadi.",
+    "explanation": "Şaxsiy daxlsizlik va maʼlumotlar xavfsizligi qonuniga köra, öquvçilarning şaxsiy maʼlumotlarini oçiq AI tizimlariga yuklaş qatʼiyan taqiqlanadi.",
     "difficulty": "medium"
   },
   {
@@ -17645,16 +17645,16 @@
     "id": "tex-41-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "5-sinf Texnologiya. Mix sug'urish",
-    "question": "Yog'ochga xato qoqilgan mixni sug'urib olish uchun qaysi duradgorlik asbobidan foydalaniladi?",
+    "topic": "5-sinf Texnologiya. Mix suğuriş",
+    "question": "Yoğoçga xato qoqilgan mixni suğurib oliş uçun qaysi duradgorlik asbobidan foydalaniladi?",
     "options": {
-      "A": "Ombur (mixsug'urgich)",
-      "B": "Arra",
-      "C": "Randa",
-      "D": "Iskana"
+      "A": "Ombur (mix suğurgiç)",
+      "B": "Yoğoç arrasi",
+      "C": "Randa (yoğoç yonğiç)",
+      "D": "Iskana (dolota)"
     },
     "answer": "A",
-    "explanation": "5-sinf Texnologiya: Ombur jag'lari yordamida mix boshchasi qisilib sug'uriladi.",
+    "explanation": "5-sinf Texnologiya: Ombur jağlari yordamida mix boşçasi qisilib suğuriladi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -17662,16 +17662,16 @@
     "id": "tex-42-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "5-sinf Texnologiya. Shurup burash",
-    "question": "Shuruplarni yog'ochga burab kiritish yoki burab chiqarish uchun qaysi asbob ishlatiladi?",
+    "topic": "5-sinf Texnologiya. Şurup burab kiritiş",
+    "question": "Şuruplarni yoğoçga burab kiritiş yoki burab çiqariş uçun qaysi asbob işlatiladi?",
     "options": {
-      "B": "Otvyortka (buragich)",
       "A": "Egov",
-      "C": "Bolg'a",
+      "B": "Burağiç",
+      "C": "Bolğa",
       "D": "Ombur"
     },
     "answer": "B",
-    "explanation": "5-sinf Texnologiya: Otvyortka shurup boshidagi o'yiqqa moslab burash uchun xizmat qiladi.",
+    "explanation": "Şurup burağiç yordamida buraladi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -17679,16 +17679,16 @@
     "id": "tex-43-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "6-sinf Texnologiya. Yog'och yuzasini pardozlash",
-    "question": "Yog'och buyumni bo'yash yoki laklashdan oldin uning yuzasini silliqlash uchun qanday qog'oz ishlatiladi?",
+    "topic": "6-sinf Texnologiya. Yoğoç yuzasini pardozlaş",
+    "question": "Yoğoç buyumni böyaş yoki laklaşdan oldin uning yuzasini silliqlaş uçun qanday qoğoz işlatiladi?",
     "options": {
-      "C": "Jilvir qog'oz (qumqog'oz)",
-      "A": "Karton",
-      "B": "Kalka",
-      "D": "Gazeta qog'ozi"
+      "A": "Kalka qoğozi",
+      "B": "Mum qoğoz",
+      "C": "Jilvir qoğoz",
+      "D": "Gazeta qoğozi"
     },
     "answer": "C",
-    "explanation": "6-sinf Texnologiya: Jilvir qog'oz abraziv donadorlikka ega bo'lib, yuzani mayin silliqlaydi.",
+    "explanation": "Yoğoç yuzasi böyaş yoki laklaşdan oldin jilvir qoğoz bilan silliqlanadi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -17696,16 +17696,16 @@
     "id": "tex-44-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "6-sinf Texnologiya. Pazandachilikda vitaminlar",
-    "question": "Sabzavot va mevalardagi C vitaminini ko'proq saqlab qolish uchun ularni qanday idishda va qopqoq bilan pishirish kerak?",
+    "topic": "6-sinf Texnologiya. Pazandaçilikda vitaminlar",
+    "question": "Sabzavotlardagi C vitaminini köproq saqlab qoliş uçun ularni qanday pişirgan maʼqul?",
     "options": {
-      "D": "Emallangan yoki zanglamaydigan po'lat qozonda, qopqog'i yopiq holda",
-      "A": "Ochiq temir tovada",
-      "B": "Ochiq mis tog'orada",
-      "C": "Plastmassa idishda"
+      "A": "Oçiq mis idişda, qopqoği oçiq holda",
+      "B": "Temir tovada, qopqoğini oçib qöyib",
+      "C": "Plastmassa idişda, uzoq qaynatib",
+      "D": "Emallangan idişda, qopqoği yopiq holda"
     },
     "answer": "D",
-    "explanation": "6-sinf Texnologiya: C vitamini havoda tez oksidlanadi, shuning uchun qopqoq yopiq bo'lishi kerak.",
+    "explanation": "C vitamini havo, mis va temir taʼsirida tez parçalanadi; emallangan yoki zanglamaydigan idişda, qopqoq yopiq holda pişiriladi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -17713,16 +17713,16 @@
     "id": "tex-45-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "7-sinf Texnologiya. Igna va to'g'nog'ich xavfsizligi",
-    "question": "Tikuvchilik darslarida ish vaqtida igna va to'g'nog'ichlarni qayerga qadab qo'yish kerak?",
+    "topic": "7-sinf Texnologiya. Igna va töğnoğiç xavfsizligi",
+    "question": "Tikuvçilik darslarida iş vaqtida igna va töğnoğiçlarni qayerga qadab qöyiş kerak?",
     "options": {
-      "B": "Maxsus ignadon (yostiqcha)ga",
-      "A": "Kiyim yoqasiga",
-      "C": "Stol ustiga sochib qo'yish",
-      "D": "Og'izga solib turish"
+      "A": "Kiyim yoqasiga qadab qöyiş",
+      "B": "Maxsus ignadon (yostiqça)ga",
+      "C": "Stol ustiga terib qöyiş",
+      "D": "Mato çetiga qadab qöyiş"
     },
     "answer": "B",
-    "explanation": "7-sinf Texnologiya: Ignani og'izga yoki kiyimga qadash taqiqlanadi, faqat ignadonda saqlanadi.",
+    "explanation": "Igna va töğnoğiçlar faqat ignadonga qadaladi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -17730,16 +17730,16 @@
     "id": "tex-46-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "7-sinf Texnologiya. Simlarni tozalash",
-    "question": "Elektr simlarining ustki izolyatsiyasini tozalashda simning metall tomirini kesib yubormaslik uchun qaysi maxsus asbob ishlatiladi?",
+    "topic": "7-sinf Texnologiya. Simlarni tozalaş",
+    "question": "Elektr simlarining ustki izolyatsiyasini tozalaşda simning metall tomirini kesib yubormaslik uçun qaysi maxsus asbob işlatiladi?",
     "options": {
-      "C": "Stripper (izolyatsiya tozalagich)",
-      "A": "Bolg'a",
-      "B": "Bolgarika",
-      "D": "Pichoq"
+      "A": "Oşxona piçoği",
+      "B": "Uçi yassi ombur",
+      "C": "Izolyatsiya tozalagiç",
+      "D": "Yon kesgiç (bokorez)"
     },
     "answer": "C",
-    "explanation": "7-sinf Texnologiya: Stripper sim diametriga mos o'yiqqa ega bo'lib, sim o'zagiga shikast yetkazmaydi.",
+    "explanation": "Izolyatsiya tozalagiç sim tomirini kesmasdan qobiqni olib taşlaydi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -17747,16 +17747,16 @@
     "id": "tex-47-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "8-sinf Texnologiya. Qaychi xavfsizlik qoidasi",
-    "question": "Qaychini boshqa kishiga uzatayotganda xavfsizlik qoidasiga ko'ra qanday uzatish kerak?",
+    "topic": "8-sinf Texnologiya. Qayçi xavfsizlik qoidasi",
+    "question": "Qayçini boşqa kişiga uzatayotganda xavfsizlik qoidasiga köra qanday uzatiş kerak?",
     "options": {
-      "D": "Halqasini (tutqichini) oldinga qilib, tig'ini yopiq holda ushlab",
-      "A": "O'tkir uchini oldinga qaratib",
-      "B": "Otib berish kerak",
-      "C": "Ochiq holda"
+      "A": "Ötkir uçini oldinga qaratib, oçiq holda",
+      "B": "Tiğini özingizga qaratib, oçiq holda",
+      "C": "Stol ustiga oçiq holda qöyib berib",
+      "D": "Halqasini oldinga qilib, tiği yopiq holda"
     },
     "answer": "D",
-    "explanation": "8-sinf Texnologiya: O'tkir qurollar tutqichi oldinga qaratilgan holda uzatiladi.",
+    "explanation": "Qayçi halqasi (tutqiçi) bilan, tiğlari yopiq holda uzatiladi.",
     "session": 6,
     "difficulty": "easy"
   },
@@ -17764,16 +17764,16 @@
     "id": "tex-48-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "8-sinf Texnologiya. Metallarga ishlov berish",
-    "question": "Metall listlarga teshik ochishda yoki qalin simlarni kesishda qaysi chilangarlik asbobidan foydalaniladi?",
+    "topic": "8-sinf Texnologiya. Metallarga işlov beriş",
+    "question": "Metall listni kesişda yoki qalin simni çopişda qaysi çilangarlik asbobidan foydalaniladi?",
     "options": {
-      "A": "Zubilo (chopgich)",
+      "A": "Çopgiç",
       "B": "Randa",
       "C": "Iskana",
       "D": "Egov"
     },
     "answer": "A",
-    "explanation": "8-sinf Texnologiya: Zubilo metallni kesish va qirqish uchun xizmat qiluvchi po'lat asbobdir.",
+    "explanation": "Metall list va qalin sim bolğa bilan urilgan çopgiç yordamida kesiladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -17781,16 +17781,16 @@
     "id": "tex-49-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "8-sinf Texnologiya. Dasturxonga xizmat ko'rsatish (Servirovka)",
-    "question": "Klassik dasturxon bezatish qoidasiga ko'ra, likopchaning o'ng va chap tomoniga vilka va pichoq qanday qo'yiladi?",
+    "topic": "8-sinf Texnologiya. Dasturxonga xizmat körsatiş",
+    "question": "Dasturxon bezaş qoidasiga köra piçoq va vilka likopçaning qaysi tomoniga qöyiladi?",
     "options": {
-      "C": "O'ng tomonga pichoq (tig'i likopchaga qaratib), chap tomonga vilka (tishlari yuqoriga)",
-      "A": "Chap tomonga pichoq, o'ng tomonga vilka",
-      "B": "Har ikkisi likopchaning ustiga",
-      "D": "Har ikkisi ham o'ng tomonga"
+      "A": "Ikkalasi ham likopçaning öng tomoniga",
+      "B": "Piçoq çap tomonga, vilka öng tomonga",
+      "C": "Piçoq öng tomonga, vilka çap tomonga",
+      "D": "Ikkalasi ham likopçaning ustiga"
     },
     "answer": "C",
-    "explanation": "8-sinf Texnologiya: Etiket qoidasiga ko'ra pichoq o'ng qo'l tomonda, vilka esa chap tomonda bo'ladi.",
+    "explanation": "Piçoq öng tomonga (tiği likopçaga qaratib), vilka çap tomonga qöyiladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -17798,16 +17798,16 @@
     "id": "tex-50-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "8-sinf Texnologiya. Sun'iy yog'och materiallar",
-    "question": "Yog'och qirindilari va qipiqlarini smola bilan qizdirib presslash orqali olinadigan zamonaviy mebel plitasi nima deyiladi?",
+    "topic": "8-sinf Texnologiya. Sunʼiy yoğoç materiallar",
+    "question": "Yoğoç qipiği va qirindisini smola bilan qizdirib presslaş orqali olinadigan mebel plitasi nima deyiladi?",
     "options": {
-      "D": "DSP va MDF",
-      "A": "Shpon",
-      "B": "Brus",
-      "C": "Fanera"
+      "A": "Yupqa şpon qatlami",
+      "B": "Yaxlit yoğoç brus",
+      "C": "Yelimlangan fanera",
+      "D": "Qipiqli plita (DSP, MDF)"
     },
     "answer": "D",
-    "explanation": "8-sinf Texnologiya: DSP (yog'och-qirindi plitasi) va MDF mebelsozlikda asosiy materiallardir.",
+    "explanation": "Qipiq va qirindi smola bilan presslanib qipiqli plita olinadi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -17815,16 +17815,16 @@
     "id": "tex-51-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "9-sinf Texnologiya. Kasbga yo'naltirish",
-    "question": "Zamonaviy mehnat bozorida kasblar qanday 5 ta asosiy guruhga bo'linadi (Klimov tasnifi bo'yicha)?",
+    "topic": "9-sinf Texnologiya. Kasbga yönaltiriş",
+    "question": "Klimov tasnifida «Inson – Belgilar tizimi» turiga qaysi kasb kiradi?",
     "options": {
-      "A": "Inson — Texnika, Inson — Tabiat, Inson — Belgilar tizimi, Inson — Badiiy obraz, Inson — Inson",
-      "B": "Faqat erkaklar va ayollar kasblari",
-      "C": "Faqat og'ir va yengil kasblar",
-      "D": "Shahar va qishloq kasblari"
+      "A": "Dasturçi",
+      "B": "Agronom",
+      "C": "Rassom",
+      "D": "Şifokor"
     },
     "answer": "A",
-    "explanation": "9-sinf Texnologiya: Kasb tanlash psixologiyasida insonning munosabat obyektiga ko'ra 5 ta soha ajratiladi.",
+    "explanation": "Dasturçi belgilar (kod, raqam) bilan işlaydi; agronom – tabiat, rassom – badiiy obraz, şifokor – inson turiga kiradi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -17833,15 +17833,15 @@
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "9-sinf Texnologiya. Zanjirli va tasmali uzatmalar",
-    "question": "Velosiped pedali aylanishini orqa g'ildirakka uzatishda qanday mexanik uzatma turi qo'llaniladi?",
+    "question": "Velosiped pedali aylanişini orqa ğildirakka uzatişda qanday mexanik uzatma turi qöllaniladi?",
     "options": {
+      "A": "Tişli reykali uzatma",
       "B": "Zanjirli uzatma",
-      "A": "Chervyakli uzatma",
-      "C": "Tishli uzatma",
+      "C": "Tişli ğildirakli uzatma",
       "D": "Tasmali uzatma"
     },
     "answer": "B",
-    "explanation": "9-sinf Texnologiya: Velosipedda yetaklovchi va yetaklanuvchi yulduzchalar zanjir orqali bog'langan.",
+    "explanation": "Velosipedda harakat zanjirli uzatma orqali orqa ğildirakka beriladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -17849,16 +17849,16 @@
     "id": "tex-53-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "9-sinf Texnologiya. Shpon tushunchasi",
-    "question": "Qimmatbaho yog'och turlaridan shilingan juda yupqa (0.5–1 mm) yog'och qatlami nima deb ataladi?",
+    "topic": "9-sinf Texnologiya. Şpon tuşunçasi",
+    "question": "Qimmatbaho yoğoç turlaridan şilingan juda yupqa (0.5–1 mm) yoğoç qatlami nima deb ataladi?",
     "options": {
-      "D": "Shpon",
       "A": "Fanera",
-      "B": "Reysmus",
-      "C": "Laminat"
+      "B": "Qipiqli plita",
+      "C": "Laminat",
+      "D": "Şpon"
     },
     "answer": "D",
-    "explanation": "9-sinf Texnologiya: Shpon mebellarning ustki qismini qoplash uchun ishlatiladi.",
+    "explanation": "9-sinf Texnologiya: Şpon mebellarning ustki qismini qoplaş uçun işlatiladi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -17867,7 +17867,7 @@
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "9-sinf Texnologiya. Transformator vazifasi",
-    "question": "O'zgaruvchan tok zanjirida kuchlanishni oshirish yoki pasaytirish uchun qaysi elektromagnit qurilma ishlatiladi?",
+    "question": "Özgaruvçan tok zanjirida kuçlanişni oşiriş yoki pasaytiriş uçun qaysi elektromagnit qurilma işlatiladi?",
     "options": {
       "A": "Transformator",
       "B": "Rezistor",
@@ -17875,7 +17875,7 @@
       "D": "Kondensator"
     },
     "answer": "A",
-    "explanation": "9-sinf Texnologiya: Transformator elektromagnit induksiya asosida kuchlanishni o'zgartiradi.",
+    "explanation": "9-sinf Texnologiya: Transformator elektromagnit induksiya asosida kuçlanişni özgartiradi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -17883,16 +17883,16 @@
     "id": "tex-55-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "9-sinf Texnologiya. Loyihalash bosqichlari",
-    "question": "Texnologik ijodiy loyihani bajarishning birinchi bosqichi nima bilan boshlanadi?",
+    "topic": "9-sinf Texnologiya. Loyihalaş bosqiçlari",
+    "question": "Texnologik ijodiy loyihani bajarişning birinçi bosqiçi nima bilan boşlanadi?",
     "options": {
-      "B": "Muammoni aniqlash va buyumni loyihalash g'oyasini tanlash",
-      "A": "Material sotib olish",
-      "C": "Buyumni darhol sotish",
-      "D": "Hisobot yozish"
+      "A": "Material va asboblarni sotib oliş",
+      "B": "Muammoni aniqlab, buyum ğoyasini tanlaş",
+      "C": "Buyumni tayyorlab, narxini belgilaş",
+      "D": "Tayyor buyum haqida hisobot yoziş"
     },
     "answer": "B",
-    "explanation": "9-sinf Texnologiya: Har qanday loyiha ehtiyojni aniqlash va eskiz chizishdan boshlanadi.",
+    "explanation": "9-sinf Texnologiya: Har qanday loyiha ehtiyojni aniqlaş va eskiz çizişdan boşlanadi.",
     "session": 6,
     "difficulty": "medium"
   },
@@ -17900,16 +17900,16 @@
     "id": "tex-56-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "9-sinf Texnologiya. Metall qotishmalari",
-    "question": "Bronza (bronza) va latun (jez) qotishmalarining asosiy tarkibi qaysi metall asosida olinadi?",
+    "topic": "9-sinf Texnologiya. Metall qotişmalari",
+    "question": "Bronza va latun qotişmalari qaysi metall asosida olinadi?",
     "options": {
-      "C": "Mis (bronza: mis + qalay; latun: mis + rux)",
-      "A": "Kumush",
-      "B": "Qo'rg'oshin",
+      "A": "Kumuş",
+      "B": "Qörğoşin",
+      "C": "Mis",
       "D": "Temir"
     },
     "answer": "C",
-    "explanation": "9-sinf Texnologiya: Bronza va latun misning rangli qotishmalaridir.",
+    "explanation": "Bronza – mis va qalay, latun – mis va rux qotişmasi.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -17934,16 +17934,16 @@
     "id": "tex-58-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "9-sinf Texnologiya. CNC stanoklari (SDU)",
-    "question": "Sanoatda CNC (SDU — sonli dasturli boshqarish) stanoklarida keskich harakati qanday boshqariladi?",
+    "topic": "9-sinf Texnologiya. Sonli dasturli boşqariladigan (CNC) dastgohlar",
+    "question": "CNC (sonli dasturli boşqariladigan) dastgohlarda keskiç harakati qanday boşqariladi?",
     "options": {
-      "B": "Kompyuter dasturi kodi (G-kod) orqali avtomatik boshqariladi",
-      "A": "Optik ko'zgu orqali",
-      "C": "Gidravlik nasos orqali",
-      "D": "Faqat dastaki dastak yordamida"
+      "A": "Optik közgu va linzalar orqali",
+      "B": "Kompyuter dasturi (G-kod) orqali",
+      "C": "Gidravlik nasos bosimi orqali",
+      "D": "Faqat qöl dastagi yordamida"
     },
     "answer": "B",
-    "explanation": "9-sinf Texnologiya: Zamonaviy SDU stanoklari kompyuterga kiritilgan dastur bo'yicha mikron darajasida aniq ishlaydi.",
+    "explanation": "CNC dastgohida keskiç harakati kompyuter dasturi (G-kod) bilan avtomatik boşqariladi.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -17952,15 +17952,15 @@
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "9-sinf Texnologiya. Kompozit materiallar",
-    "question": "Ikki yoki undan ortiq xossalari turlicha bo'lgan materiallarni biriktirib, o'ta yengil va mustahkam buyumlar tayyorlashda ishlatiladigan zamonaviy materiallar nima deyiladi?",
+    "question": "Ikki yoki undan ortiq xossalari turliça bölgan materiallarni biriktirib, öta yengil va mustahkam buyumlar tayyorlaşda işlatiladigan zamonaviy materiallar nima deyiladi?",
     "options": {
-      "C": "Kompozit materiallar (uglerod tolasi / karbon)",
-      "A": "Oddiy po'lat",
-      "B": "Oddiy rezina",
-      "D": "Qog'oz"
+      "A": "Uglerodli oddiy pölat",
+      "B": "Tabiiy kauçuk rezina",
+      "C": "Kompozit materiallar",
+      "D": "Qattiq navli yoğoç"
     },
     "answer": "C",
-    "explanation": "9-sinf Texnologiya: Kompozitlar samolyotsozlik, avtomobilsozlik va kosmik sanoatda keng qo'llaniladi.",
+    "explanation": "Kompozit materiallar (masalan, uglerod tolasi) bir neça materialning xossasini birlaştiradi.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -17969,15 +17969,15 @@
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "9-sinf Texnologiya. Biznes-reja asoslari",
-    "question": "Texnologik mahsulot ishlab chiqarishda tayyor mahsulot tannarxi qanday shakllanadi?",
+    "question": "Mahsulot tannarxiga quyidagi xarajatlardan qaysi töplam töliq kiradi?",
     "options": {
-      "D": "Xomashyo va materiallar xarajati + elektr energiyasi + ish haqi + amortizatsiya xarajatlari",
-      "A": "Faqat ustaning xohlagan narxi",
-      "B": "Faqat do'kondagi narx",
-      "C": "Transport xarajati"
+      "A": "Bozordagi narx va ustaning xohişi",
+      "B": "Faqat xomaşyo va materiallar xarajati",
+      "C": "Faqat transport va saqlaş xarajatlari",
+      "D": "Materiallar, energiya, iş haqi, amortizatsiya"
     },
     "answer": "D",
-    "explanation": "9-sinf Texnologiya: Tannarx mahsulotni ishlab chiqarish uchun sarflangan barcha moddiy va mehnat xarajatlari yig'indisidir.",
+    "explanation": "Tannarx xomaşyo, energiya, iş haqi va amortizatsiya xarajatlaridan tuziladi.",
     "session": 6,
     "difficulty": "hard"
   },
@@ -17986,16 +17986,16 @@
     "subject": "Texnologiya",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Ta'lim jarayonida generativ sun'iy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanishda 'akademik halollik' tamoyili nimani talab qiladi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
-      "B": "AI yaratgan ma'lumot yoki g'oyadan foydalanilganda manbani ochiq ko'rsatish va mualliflik huquqini hurmat qilish",
-      "A": "Sun'iy intellektdan foydalanishni sinfda butunlay yashirin saqlash",
-      "C": "AI yozgan insho yoki referatni o'zining mualliflik ishi sifatida to'g'ridan-to'g'ri topshirish",
-      "D": "Barcha dars ishlanmalarini faqat sun'iy intellektga yozdirib, o'qituvchi tahlilidan o'tkazmaslik"
+      "A": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş",
+      "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
+      "C": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş",
+      "D": "Barça dars işlanmalarini faqat sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik"
     },
     "answer": "B",
-    "explanation": "3-ILOVA: Akademik halollik sun'iy intellekt vositalaridan olingan kontent manbasini shaffof ko'rsatishni va plagiatga yo'l qo'ymaslikni talab etadi.",
+    "explanation": "3-ILOVA: Akademik halollik sunʼiy intellekt vositalaridan olingan kontent manbasini şaffof körsatişni va plagiatga yöl qöymaslikni talab etadi.",
     "difficulty": "medium"
   },
   {
@@ -18003,16 +18003,16 @@
     "subject": "Texnologiya",
     "session": 6,
     "grade_span": "Kasbiy rivojlanish (KRK/KRS)",
-    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanishning etik va huquqiy asoslari",
-    "question": "Sun'iy intellekt modellarida uchraydigan 'gallyutsinatsiya' (hallucination) tushunchasi nimani anglatadi?",
+    "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
+    "question": "Sunʼiy intellekt modellarida uçraydigan «gallyutsinatsiya» (hallucination) tuşunçasi nimani anglatadi?",
     "options": {
-      "C": "Tizimning mutlaqo to'qima, haqiqatga to'g'ri kelmaydigan ma'lumotlarni ishonchli ohangda yaratib berishi",
-      "A": "Dasturning tez va xatosiz ishlash ko'rsatkichining ortishi",
-      "B": "O'quvchining kompyuter oldida charchab qolishi",
-      "D": "Matn shrifti va formatining buzilib ko'rinishi"
+      "A": "Dasturning tez va xatosiz işlaş körsatkiçining keskin ortişi",
+      "B": "Öquvçining kompyuter oldida uzoq ötirib çarçab qolişi",
+      "C": "Tizimning töqima, haqiqatga mos kelmaydigan maʼlumotni işonçli ohangda berişi",
+      "D": "Matn şrifti va formatining ekranda buzilib körinişi"
     },
     "answer": "C",
-    "explanation": "AI gallyutsinatsiyasi — sun'iy intellekt modelining mavjud bo'lmagan soxta fakt yoki manbalarni haqiqat deb taqdim etish xususiyatidir.",
+    "explanation": "AI gallyutsinatsiyasi — sunʼiy intellekt modelining mavjud bölmagan soxta fakt yoki manbalarni haqiqat deb taqdim etiş xususiyatidir.",
     "difficulty": "medium"
   },
   {
@@ -30447,17 +30447,17 @@
     "id": "bmba-mus-2-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "Uch, to‘rt yoki besh tovushdan iborat bo‘lgan ohangdoshning qanday atalishini aniqlang",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "Uç, tört yoki beş tovuşdan iborat bölgan ohangdoşning qanday atalişini aniqlang",
     "image": null,
     "options": {
       "A": "interval",
-      "B": "uchtovushlik",
+      "B": "uçtovuşlik",
       "C": "akkord",
       "D": "septakkord"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: akkord",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: akkord",
     "session": 6,
     "difficulty": "hard"
   },
@@ -30483,8 +30483,8 @@
     "id": "bmba-mus-4-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "Ladning birinchi bosqich tovushi nima deb ataladi?",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "Ladning birinçi bosqiç tovuşi nima deb ataladi?",
     "image": null,
     "options": {
       "A": "Dominanta",
@@ -30493,7 +30493,7 @@
       "D": "Medianta"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Tonika",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: Tonika",
     "session": 6,
     "difficulty": "hard"
   },
@@ -30519,17 +30519,17 @@
     "id": "bmba-mus-6-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "Balandligi bir hil, yozilishi turli hil bo‘lgan tonalliklar nima deb ataladi?",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "Balandligi bir hil, yozilişi turli hil bölgan tonalliklar nima deb ataladi?",
     "image": null,
     "options": {
-      "A": "Qardosh tonalliklar",
+      "A": "Qardoş (yaqin) tonalliklar",
       "B": "Parallel tonalliklar",
       "C": "Engarmonik teng tonalliklar",
-      "D": "Nomdosh tonalliklar"
+      "D": "Nomdoş tonalliklar"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Engarmonik teng tonalliklar",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: Engarmonik teng tonalliklar",
     "session": 6,
     "difficulty": "hard"
   },
@@ -30555,8 +30555,8 @@
     "id": "bmba-mus-8-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "“Des dur” uchun engarmonik teng bo‘lgan tonallik qaysi bandda to‘g‘ri ko‘rsatilgan?",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "“Des dur” uçun engarmonik teng bölgan tonallik qaysi bandda töğri körsatilgan?",
     "image": null,
     "options": {
       "A": "Dis dur",
@@ -30565,7 +30565,7 @@
       "D": "Cis dur"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Cis dur",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: Cis dur",
     "session": 6,
     "difficulty": "hard"
   },
@@ -30591,8 +30591,8 @@
     "id": "bmba-mus-13-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "Dominantsekundakkord nechanchi pog‘onadan tuziladi?",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "Dominantsekundakkord neçançi poğonadan tuziladi?",
     "image": null,
     "options": {
       "A": "VII",
@@ -30601,7 +30601,7 @@
       "D": "VI"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: IV",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: IV",
     "session": 6,
     "difficulty": "hard"
   },
@@ -30663,17 +30663,17 @@
     "id": "bmba-mus-20-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "1926 yilda tashkil topgan o‘zbek konsert-etnografik truppasining tashkilotchisi va rahbari kim bo‘lgan?",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "1926 yilda taşkil topgan özbek konsert-etnografik truppasining taşkilotçisi va rahbari kim bölgan?",
     "image": null,
     "options": {
       "A": "A.Fitrat",
-      "B": "M.Uyg‘ur",
+      "B": "M.Uyğur",
       "C": "H.H.Niyoziy",
       "D": "M.Qori-Yoqubov"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: M.Qori-Yoqubov",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: M.Qori-Yoqubov",
     "session": 6,
     "difficulty": "hard"
   },
@@ -30699,17 +30699,17 @@
     "id": "bmba-mus-22-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "Birinchi o‘zbek komik-operasi nomi va muallifi kim?",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "Birinçi özbek komik-operasi nomi va muallifi kim?",
     "image": null,
     "options": {
       "A": "“Ibtido xatosi”, Ik.Akbarov",
-      "B": "“Maysaraning ishi”, S.Yudakov",
-      "C": "“Maysaraning ishi”, Yu.Rajabiy",
-      "D": "“Olovuddinning sehrli shamchirog‘i”, S.Varelas"
+      "B": "“Maysaraning işi”, S.Yudakov",
+      "C": "“Maysaraning işi”, Yu.Rajabiy",
+      "D": "“Olovuddinning sehrli şamçiroği”, S.Varelas"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: “Maysaraning ishi”, S.Yudakov",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: “Maysaraning işi”, S.Yudakov",
     "session": 6,
     "difficulty": "hard"
   },
@@ -30735,17 +30735,17 @@
     "id": "bmba-mus-24-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "Kino musiqasida keng qo‘llaniladigan janrni belgilang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "Kino musiqasida keng qöllaniladigan janrni belgilang.",
     "image": null,
     "options": {
-      "A": "Qo‘shiq",
+      "A": "Qöşiq",
       "B": "Simfoniya",
       "C": "Sonata",
       "D": "Syuita"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Qo‘shiq",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: Qöşiq",
     "session": 6,
     "difficulty": "hard"
   },
@@ -30771,17 +30771,17 @@
     "id": "bmba-mus-29-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "V. Motsart tug‘ilgan sana va shaharni ko‘rsating.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "V. Motsart tuğilgan sana va şaharni körsating.",
     "image": null,
     "options": {
-      "A": "1756-yil Zalsburg shahrida",
-      "B": "1762-yil Parij shahrida",
-      "C": "1750-yil London shahrida",
-      "D": "1770-yil Eyzenax shahrida"
+      "A": "1756-yil Zalsburg şahrida",
+      "B": "1762-yil Parij şahrida",
+      "C": "1750-yil London şahrida",
+      "D": "1770-yil Eyzenax şahrida"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: 1756-yil Zalsburg shahrida",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: 1756-yil Zalsburg şahrida",
     "session": 6,
     "difficulty": "hard"
   },
@@ -30807,7 +30807,7 @@
     "id": "bmba-mus-31-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
     "question": "L.V. Betxovenning \"Egmont\" uvertyurasida tarixiy voqealar aks ettirilgan davlatni belgilang.",
     "image": null,
     "options": {
@@ -30817,7 +30817,7 @@
       "D": "Germaniya"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Niderland",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: Niderland",
     "session": 6,
     "difficulty": "hard"
   },
@@ -30843,8 +30843,8 @@
     "id": "bmba-mus-33-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "XVIII asr oxiri va XIX asr boshlarida Yevropa madaniyatida yuzaga kelgan badiiy yo‘nalishni aniqlang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "XVIII asr oxiri va XIX asr boşlarida Yevropa madaniyatida yuzaga kelgan badiiy yönalişni aniqlang.",
     "image": null,
     "options": {
       "A": "Barokko",
@@ -30853,7 +30853,7 @@
       "D": "Klassitsizm"
     },
     "answer": "B",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Romantizm",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: Romantizm",
     "session": 6,
     "difficulty": "hard"
   },
@@ -30879,17 +30879,17 @@
     "id": "bmba-mus-36-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "Nikolay Rimskiy-Korsakov tomonidan “Shoh Saltan haqida ertak” operasi uchun yozilgan orkestr intermediyasi nomi to‘g‘ri berilgan javobni aniqlang",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "Nikolay Rimskiy-Korsakov tomonidan “Şoh Saltan haqida ertak” operasi uçun yozilgan orkestr intermediyasi nomi töğri berilgan javobni aniqlang",
     "image": null,
     "options": {
-      "A": "“O‘ttiz uchta paxlavon”",
-      "B": "“Olmaxonning kuylashi”",
-      "C": "“Qovog‘arining parvozi”",
-      "D": "“Oqqush malika”"
+      "A": "“Öttiz uçta paxlavon”",
+      "B": "“Olmaxonning kuylaşi”",
+      "C": "“Qovoğarining parvozi”",
+      "D": "“Oqquş malika”"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: “Qovog‘arining parvozi”",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: “Qovoğarining parvozi”",
     "session": 6,
     "difficulty": "hard"
   },
@@ -30915,17 +30915,17 @@
     "id": "bmba-mus-42-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "Vengriyalik pedagog Zoltan Kodai metodikasida asosiy e’tibor nimaga qaratiladi?",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "Vengriyalik pedagog Zoltan Kodai metodikasida asosiy eʼtibor nimaga qaratiladi?",
     "image": null,
     "options": {
-      "A": "Xalq qo‘shiqlari va xor bo‘lib kuylashga",
-      "B": "Musiqa tarixini o‘rganishga",
-      "C": "Elektron musiqa yaratishga",
-      "D": "Fortepiano ijrosiga"
+      "A": "Xalq qöşiqlari va xor bölib kuylaşga",
+      "B": "Musiqa tarixini çuqur örganişga",
+      "C": "Elektron musiqa yaratişga",
+      "D": "Fortepiano ijrosini örganişga"
     },
     "answer": "A",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Xalq qo‘shiqlari va xor bo‘lib kuylashga",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: Xalq qöşiqlari va xor bölib kuylaşga",
     "session": 6,
     "difficulty": "hard"
   },
@@ -30951,17 +30951,17 @@
     "id": "bmba-mus-44-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "O‘zbek xalq musiqasining asosiy janrlaini belgilang.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "Özbek xalq musiqasining asosiy janrini belgilang.",
     "image": null,
     "options": {
       "A": "Simfoniya",
       "B": "Konsert",
       "C": "Opera",
-      "D": "Qo‘shiq"
+      "D": "Qöşiq"
     },
     "answer": "D",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Qo‘shiq",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: Qöşiq",
     "session": 6,
     "difficulty": "hard"
   },
@@ -30987,8 +30987,8 @@
     "id": "bmba-mus-46-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "O‘zbek xalq puflama cholg‘usini toping.",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "Özbek xalq puflama çolğusini toping.",
     "image": null,
     "options": {
       "A": "Dutor",
@@ -30997,7 +30997,7 @@
       "D": "Sato"
     },
     "answer": "C",
-    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekshirilgan. To'g'ri javob: Surnay",
+    "explanation": "BMBA (Davlat test markazi) rasmiy namunaviy test, javoblar kaliti bilan tekşirilgan. Töğri javob: Surnay",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31023,17 +31023,17 @@
     "id": "bmba-mus-48-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "Dinamik belgilar tovush kuchi ortib borish tartibida joylashgan. «?» o'rniga qaysi belgi qo'yiladi?",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "Dinamik belgilar tovuş kuçi ortib boriş tartibida joylaşgan. «?» örniga qaysi belgi qöyiladi?",
     "image": "assets/questions/s6_mus_dinamika.svg",
     "options": {
       "A": "ppp",
-      "B": "f (forte — baland)",
+      "B": "f",
       "C": "pp",
       "D": "mp"
     },
     "answer": "B",
-    "explanation": "Tartib: pp (juda sekin) → p (sekin) → mf (o'rtacha baland) → f (baland).",
+    "explanation": "Tartib: pp (juda past) → p (past) → mf (örtaça baland) → f (baland).",
     "session": 6,
     "difficulty": "hard"
   },
@@ -31095,8 +31095,8 @@
     "id": "bmba-mus-52-s6",
     "subject": "Musiqa",
     "grade_span": "5-11",
-    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa bo'yicha namunaviy test",
-    "question": "Sol kalitida ketma-ket uchta nota yozilgan (birinchi chiziqdan boshlab, har safar bir pog'ona yuqoriga). Ularning nomlari qanday?",
+    "topic": "Vazirlik BMBA Attestatsiya 2026. Musiqa böyiça namunaviy test",
+    "question": "Sol kalitida ketma-ket uçta nota yozilgan (birinçi çiziqdan boşlab, har safar bir poğona yuqoriga). Ularning nomlari qanday?",
     "image": "assets/questions/s6_mus_qator.svg",
     "options": {
       "A": "do – re – mi",
@@ -31105,9 +31105,145 @@
       "D": "sol – la – si"
     },
     "answer": "C",
-    "explanation": "Birinchi chiziq — mi, uning ustidagi oraliq — fa, ikkinchi chiziq — sol.",
+    "explanation": "Birinçi çiziq — mi, uning ustidagi oraliq — fa, ikkinçi çiziq — sol.",
     "session": 6,
     "difficulty": "hard"
+  },
+  {
+    "id": "mus6-q-1",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "7-sinf Musiqa. Şaşmaqom",
+    "question": "Şaşmaqom qaysi oltita maqomdan iborat?",
+    "options": {
+      "A": "Buzruk, Rost, Navo, Dugoh, Segoh, Iroq",
+      "B": "Buzruk, Rost, Navo, Dugoh, Segoh, Çorgoh",
+      "C": "Rost, Navo, Bayot, Çorgoh, Segoh, Iroq",
+      "D": "Buzruk, Ufar, Talqin, Navo, Segoh, Saqil"
+    },
+    "answer": "A",
+    "explanation": "Şaşmaqom: Buzruk, Rost, Navo, Dugoh, Segoh va Iroq maqomlari.",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus6-q-2",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "5-sinf Musiqa. Takt ölçovi",
+    "question": "Takt ölçovi 3/4 bölsa, har bir taktga qanday davomiylik siğadi?",
+    "options": {
+      "A": "Uçta çorak nota",
+      "B": "Törtta çorak nota",
+      "C": "Uçta yarim nota",
+      "D": "Ikkita çorak nota"
+    },
+    "answer": "A",
+    "explanation": "3/4: har taktda uçta çorak nota davomiyligi.",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus6-q-3",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "6-sinf Musiqa. Surʼat atamalari",
+    "question": "Asarni tez surʼatda ijro etişni qaysi atama bildiradi?",
+    "options": {
+      "A": "Allegro",
+      "B": "Adajio",
+      "C": "Andante",
+      "D": "Largo"
+    },
+    "answer": "A",
+    "explanation": "Allegro – tez, andante – örtaça, adajio va largo – sekin surʼat.",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus6-q-4",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "5-sinf Musiqa. Özbek xalq çolğulari",
+    "question": "Dutor neça torli çolğu asbobi?",
+    "options": {
+      "A": "Ikki torli",
+      "B": "Uç torli",
+      "C": "Tört torli",
+      "D": "Olti torli"
+    },
+    "answer": "A",
+    "explanation": "Dutor – ikki torli çertma çolğu.",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus6-q-5",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "6-sinf Musiqa. Tonallik",
+    "question": "Do major tonalligida kalitda neçta alteratsiya belgisi bor?",
+    "options": {
+      "A": "Birorta ham belgi yöq",
+      "B": "Bitta diyez (fa)",
+      "C": "Bitta bemol (si)",
+      "D": "Ikkita diyez (fa, do)"
+    },
+    "answer": "A",
+    "explanation": "Do major tonalligida kalit belgisi yöq.",
+    "session": 6,
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus6-q-6",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "7-sinf Musiqa. Tonallik",
+    "question": "Sol major tonalligining kalit belgisi qaysi?",
+    "options": {
+      "A": "Fa diyez",
+      "B": "Si bemol",
+      "C": "Do diyez",
+      "D": "Mi bemol"
+    },
+    "answer": "A",
+    "explanation": "Sol majorda bitta diyez – fa diyez.",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus6-q-7",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Musiqa öqitiş metodikasi. Xor bilan işlaş",
+    "question": "Xorda «zanjirli nafas» usuli nima uçun qöllanadi?",
+    "options": {
+      "A": "Uzun ibora uzilmasligi uçun nafas navbat bilan olinadi",
+      "B": "Hamma bir vaqtda nafas olib, ovozni kuçaytiradi",
+      "C": "Har taktdan keyin butun xor birga nafas oladi",
+      "D": "Faqat yakkaxon kuplet oxirida nafas oladi"
+    },
+    "answer": "A",
+    "explanation": "Zanjirli nafasda xoristlar nafasni har xil joyda oladi, ovoz uzilmaydi.",
+    "session": 6,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus6-q-8",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "6-sinf Musiqa. Intervallar",
+    "question": "Bir oktava içida neçta yarim ton bor?",
+    "options": {
+      "A": "12",
+      "B": "8",
+      "C": "7",
+      "D": "10"
+    },
+    "answer": "A",
+    "explanation": "Oktava 12 ta yarim tondan (6 ton) iborat.",
+    "session": 6,
+    "difficulty": "medium"
   },
   {
     "id": "bmba-mus-53-s5",

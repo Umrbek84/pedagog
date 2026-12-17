@@ -647,7 +647,7 @@ function updateQuestionCountForSubject(subjectVal, sessionVal) {
   
   const isCaseSession = !!(window.CaseEngine && subjectVal && CaseEngine.applies(subjectVal, sNum));
   if (isCaseSession) {
-    const hyb = CaseEngine.hybridCount(subjectVal);
+    const hyb = CaseEngine.hybridCount(subjectVal, sNum);
     qSelect.value = hyb ? "40" : "25";
     if (tSelect) tSelect.value = hyb ? "90" : "75"; // case: 25 topshiriq / 75 daqiqa; aralash: +fan savollari / 90 daqiqa
   } else if (is40Q) {
@@ -661,10 +661,10 @@ function updateQuestionCountForSubject(subjectVal, sessionVal) {
   const optQ25 = qSelect.querySelector('option[value="25"]'), optQ40 = qSelect.querySelector('option[value="40"]');
   const note = document.getElementById('settingsNote');
   if (isCaseSession) {
-    const hybN = CaseEngine.hybridCount(subjectVal);
+    const hybN = CaseEngine.hybridCount(subjectVal, sNum);
     if (hybN) {
       if (optQ40) optQ40.textContent = `40 topshiriq (${hybN} ta fan savoli + 25 pedagogik topshiriq)`;
-      if (note) note.textContent = `Bu mashg'ulot: ${hybN} ta fan savoli + 25 pedagogik topshiriq, jami ${hybN + 25} topshiriq, ${CaseEngine.timeLimitFor(subjectVal)} daqiqa. Foydalanuvchi tomonidan o'zgartirilmaydi.`;
+      if (note) note.textContent = `Bu mashg'ulot: ${hybN} ta fan savoli + 25 pedagogik topshiriq, jami ${hybN + 25} topshiriq, ${CaseEngine.timeLimitFor(subjectVal, sNum)} daqiqa. Foydalanuvchi tomonidan o'zgartirilmaydi.`;
     } else {
       if (optQ25) optQ25.textContent = "25 topshiriq (pedagogik vaziyatlar)";
       if (note) note.textContent = "Bu mashg'ulot: 25 topshiriq (5 ta pedagogik vaziyat), 75 daqiqa. Foydalanuvchi tomonidan o'zgartirilmaydi.";
@@ -736,8 +736,8 @@ function refreshSessionDropdown(subjectVal) {
     const dateLabel = dInfo ? ` (${dInfo.label})` : '';
     const is40ForNum = is12 && !/nemis|fransuz/i.test(subjectVal || '') && (num >= 5 || (isSpecialSession4 && num === 4));
     const isCaseNum = !!(window.CaseEngine && subjectVal && CaseEngine.applies(subjectVal, num));
-    const hybNum = isCaseNum ? CaseEngine.hybridCount(subjectVal) : 0;
-    const qCountStr = isCaseNum ? (hybNum ? `${hybNum} ta fan savoli + 25 topshiriq, ${CaseEngine.timeLimitFor(subjectVal)} daqiqa` : "25 topshiriq, 75 daqiqa") : (is40ForNum ? "40 ta savol" : "25 ta savol");
+    const hybNum = isCaseNum ? CaseEngine.hybridCount(subjectVal, num) : 0;
+    const qCountStr = isCaseNum ? (hybNum ? `${hybNum} ta fan savoli + 25 topshiriq, ${CaseEngine.timeLimitFor(subjectVal, num)} daqiqa` : "25 topshiriq, 75 daqiqa") : (is40ForNum ? "40 ta savol" : "25 ta savol");
 
     if (num <= 3) {
       opt.disabled = true;
@@ -1944,12 +1944,12 @@ async function startExamSession() {
 
   // 5-mashg'ulot, amaliy fanlar: case-asosidagi baholash (tajriba)
   const caseItems = (window.CaseEngine && CaseEngine.applies(state.teacherInfo.subject, currentSession)) ? CaseEngine.build(state.teacherInfo) : null;
-  if (caseItems) state.timeLimitMinutes = CaseEngine.timeLimitFor(state.teacherInfo.subject);
+  if (caseItems) state.timeLimitMinutes = CaseEngine.timeLimitFor(state.teacherInfo.subject, currentSession);
 
   // Aralash format (Ona tili): avval bazadagi fan savollari, so'ng pedagogik mahorat topshiriqlari
   let hybridPrefix = [];
   if (caseItems) {
-    const hn = CaseEngine.hybridCount(state.teacherInfo.subject);
+    const hn = CaseEngine.hybridCount(state.teacherInfo.subject, currentSession);
     if (hn) {
       const okIds = CaseEngine.hybridPool(state.teacherInfo.subject);
       const pool = state.allQuestions.filter(q => q.subject && q.subject.toLowerCase() === state.teacherInfo.subject.toLowerCase() && q.session === currentSession && (!okIds || okIds.includes(q.id)));
@@ -2255,7 +2255,7 @@ function openFinishModal() {
     if (noParts.length) {
       caseNote += `<br><span style="color: #b45309; font-weight: 700;">🔢 ${noParts.join(', ')}-topshiriq javobida 1), 2), 3), 4) bandlarning hammasi to'ldirilmagan.</span> Bandlarga ajratilmagan javob 0,5 balldan oshmaydi, bo'sh qoldirilgan band esa ball olmaydi. Orqaga qaytib, har bir bandni yangi qatordan o'z raqami bilan boshlab to'ldiring.`;
     }
-    if (state.activeQuestions.some(q => q.isCase && /^(ona|bsh|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra)-/.test(String(q.caseId || ''))) && CaseEngine.yy) caseNote = CaseEngine.yy(caseNote);
+    if (state.activeQuestions.some(q => q.isCase && /^(ona|bsh|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6)-/.test(String(q.caseId || ''))) && CaseEngine.yy) caseNote = CaseEngine.yy(caseNote);
   }
 
   const warnEl = document.getElementById('modalWarningText');
@@ -3741,7 +3741,7 @@ function renderTeachersMonitoringTable(rows) {
 // ==========================================================
 let monQMap = null;
 function monQuestionById(id) {
-  if (/^(tex|san|mus|ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra)-\d-\d-\d$/.test(id || '') && window.CaseEngine) return CaseEngine.byId(id);
+  if (/^(tex|san|mus|ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6)-\d-\d-\d$/.test(id || '') && window.CaseEngine) return CaseEngine.byId(id);
   if (!monQMap) {
     monQMap = new Map();
     (window.QUESTIONS_DB || []).forEach(q => { if (q && q.id) monQMap.set(q.id, q); });
