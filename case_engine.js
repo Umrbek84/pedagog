@@ -3,7 +3,8 @@
   'use strict';
   var SESSION = 5;
   // fan bo'yicha case-mashg'ulot raqami (ko'rsatilmagan fanlar: SESSION)
-  var SESSION_BY = { 'Tarix': 6, 'Huquq': 6, 'Tarbiya': 6, 'Biologiya': 6, 'Kimyo': 6, 'Fizika': 6, 'Geografiya': 6, 'Iqtisodiy bilim asoslari': 6, 'Tadbirkorlik asoslari': 6, 'Matematika': 6, 'Informatika': 6, 'English': 6, 'Nemis tili': 6, 'Fransuz tili': 6, 'Texnologiya': 6, "Tasviriy san'at": 6, 'Musiqa': 6, 'Ona tili': 6, "Boshlang'ich ta'lim": 6 };
+  var SESSION_BY = { 'Tarix': 6, 'Huquq': 6, 'Tarbiya': 6, 'Biologiya': 6, 'Kimyo': 6, 'Fizika': 6, 'Geografiya': 6, 'Iqtisodiy bilim asoslari': 6, 'Tadbirkorlik asoslari': 6, 'Matematika': 6, 'Informatika': 6, 'English': 6, 'Nemis tili': 6, 'Fransuz tili': 6, 'Texnologiya': 6, "Tasviriy san'at": 6, 'Musiqa': 6, 'Ona tili': 6, "Boshlang'ich ta'lim": 6, 'Rus tili': 6 };
+  // Asosiy maşğulotdan boşqa maşğulotlar: bank "Fan#sN" (5-maşğulot "Fan#s5", 7-maşğulot "Tarix#s7"), havza HYBRID_POOL["Fan#sN"], fan savollari soni HYBRID["Fan#sN"]
   function sessionFor(canon) { return SESSION_BY[canon] || SESSION; }
   var TIME_LIMIT_MIN = 75;
   var RUBRIC_KEYS = { loyiha: 1, xavfsizlik: 1, fikr: 1, farq: 1, kelajak: 1 };
@@ -43,9 +44,9 @@
       .replace(/([A-Za-zÖöŞşÇçĞğ])['’](?=[A-Za-z])/g, '$1ʼ');
   }
   // Yangi fanlar (Matematika, Informatika, xorijiy tillar): bank matni tayyor holda, vaziyat matni özgartirilmaydi
-  function RAWC(q) { return !!q && /^(mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6|bsh6)-/.test(String(q.caseId || '')); }
+  function RAWC(q) { return !!q && /^(mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6|bsh6|rus6|tar7|huq7|trb7|bio7|kim7|fiz7|geo7|iqt7|tad7)-/.test(String(q.caseId || '')); }
   function FLANG(q) { var m = /^(eng|deu|fra)-/.exec(String((q && q.caseId) || '')); return m ? ({ eng: 'ingliz', deu: 'nemis', fra: 'fransuz' })[m[1]] : ''; }
-  function isOna(q) { return !!q && /^(ona|bsh|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6|bsh6)-/.test(String(q.caseId || '')); }
+  function isOna(q) { return !!q && /^(ona|bsh|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6|bsh6|rus6|tar7|huq7|trb7|bio7|kim7|fiz7|geo7|iqt7|tad7)-/.test(String(q.caseId || '')); }
   function yyTree(root) {
     if (!root || !document.createTreeWalker) return;
     var tw = document.createTreeWalker(root, 4, null), n, list = [];
@@ -57,14 +58,25 @@
     });
   }
   // Aralash format: bazadagi fan savollari (milliy sertifikat uslubi) + pedagogik mahorat topshiriqlari
-  var HYBRID = { 'Ona tili': 15, "Boshlang'ich ta'lim": 15, 'Rus tili': 15, 'Tarix': 15, 'Huquq': 15, 'Tarbiya': 15, 'Biologiya': 15, 'Kimyo': 15, 'Fizika': 15, 'Geografiya': 15, 'Iqtisodiy bilim asoslari': 15, 'Tadbirkorlik asoslari': 15, 'Matematika': 15, 'Informatika': 15, 'English': 15, 'Nemis tili': 15, 'Fransuz tili': 15, 'Texnologiya': 15, "Tasviriy san'at": 15, 'Musiqa': 15 };
+  var HYBRID = { 'Ona tili': 15, "Boshlang'ich ta'lim": 15, 'Rus tili': 15, 'Tarix': 15, 'Huquq': 15, 'Tarbiya': 15, 'Biologiya': 15, 'Kimyo': 15, 'Fizika': 15, 'Geografiya': 15, 'Iqtisodiy bilim asoslari': 15, 'Tadbirkorlik asoslari': 15, 'Matematika': 15, 'Informatika': 15, 'English': 15, 'Nemis tili': 15, 'Fransuz tili': 15, 'Texnologiya': 15, "Tasviriy san'at": 15, 'Musiqa': 15,
+    'Tarix#s7': 15, 'Huquq#s7': 15, 'Tarbiya#s7': 15, 'Biologiya#s7': 15, 'Kimyo#s7': 15, 'Fizika#s7': 15, 'Geografiya#s7': 15, 'Iqtisodiy bilim asoslari#s7': 15, 'Tadbirkorlik asoslari#s7': 15 };
   // Aralash formatdagi fan savollari havzasi: null = shu fan va maşğulotning barça savollari (Rus tili 5-maşğulot: 26 ta töliq tekşirilgan toza OK savol)
   var HYBRID_POOL = {
-    'Rus tili': {
+    'Rus tili#s5': {
       'rus-28-s5':1,'rus-31-s5':1,'rus-32-s5':1,'rus-33-s5':1,'bmba-rus-14-s5':1,'rus-34-s5':1,'rus-35-s5':1,'rus-36-s5':1,'rus-38-s5':1,'rus-39-s5':1,
       'tm-rus-5-1':1,'tm-rus-5-2':1,'tm-rus-5-3':1,'tm-rus-5-4':1,'tm-rus-5-5':1,'tm-rus-5-6':1,'tm-rus-5-7':1,'tm-rus-5-8':1,'tm-rus-5-9':1,'tm-rus-5-11':1,'tm-rus-5-14':1,
       'bmba-rus-1-s5':1,'bmba-rus-2-s5':1,'bmba-rus-5-s5':1,'bmba-rus-8-s5':1,'bmba-rus-9-s5':1,'bmba-rus-10-s5':1,'bmba-rus-11-s5':1,'bmba-rus-13-s5':1,'bmba-rus-15-s5':1
     },
+    'Tarix#s7': ['auth-tar-m7-1-s7','auth-tar-m7-2-s7','auth-tar-m7-3-s7','auth-tar-m7-4-s7','auth-tar-m7-5-s7','auth-tar-d7-1-s7','auth-tar-d7-2-s7','auth-tar-d7-5-s7','auth-tar-d7-8-s7','auth-tar-d7-9-s7','auth-tar-d7-10-s7','auth-tar-d7-11-s7','auth-tar-d7-12-s7','tmk-tar-461-s7','tmk-tar-465-s7','tmk-tar-466-s7','tmk-tar-468-s7','tmk-tar-470-s7','tmk-tar-474-s7','tmk-tar-479-s7','tmk-tar-480-s7','tmk-tar-481-s7','tmk-tar-482-s7','tmk-tar-485-s7','tmk-tar-489-s7','tmk-tar-490-s7','tmk-tar-493-s7'],
+    'Huquq#s7': ['auth-huq-m7-1-s7','auth-huq-m7-2-s7','auth-huq-m7-3-s7','auth-huq-m7-4-s7','auth-huq-m7-5-s7','auth-huq-d7-1-s7','auth-huq-d7-4-s7','auth-huq-d7-5-s7','auth-huq-d7-6-s7','auth-huq-d7-7-s7','auth-huq-d7-10-s7','auth-huq-d7-11-s7','auth-huq-d7-12-s7','auth-huq-d7-14-s7','auth-huq-d7-15-s7','tmk-huq-226299-s7','tmk-huq-226303-s7','tmk-huq-226305-s7','tmk-huq-226306-s7','tmk-huq-226307-s7','tmk-huq-226308-s7','tmk-huq-226310-s7','tmk-huq-226311-s7','tmk-huq-226312-s7','tmk-huq-226313-s7','tmk-huq-226317-s7','tmk-huq-226318-s7','tmk-huq-226319-s7','tmk-huq-226322-s7','tmk-huq-226323-s7','tmk-huq-226324-s7','tmk-huq-226327-s7','tmk-huq-226329-s7','tmk-huq-226330-s7'],
+    'Tarbiya#s7': ['auth-tarb-m7-1-s7','auth-tarb-m7-2-s7','auth-tarb-m7-3-s7','auth-tarb-m7-4-s7','auth-tarb-m7-5-s7','auth-tarb-d7-2-s7','auth-tarb-d7-3-s7','auth-tarb-d7-6-s7','auth-tarb-d7-7-s7','auth-tarb-d7-8-s7','auth-tarb-d7-9-s7','auth-tarb-d7-10-s7','auth-tarb-d7-12-s7','auth-tarb-d7-13-s7','auth-tarb-d7-14-s7','auth-tarb-d7-15-s7','auth-tarb-d7-16-s7','auth-tarb-d7-17-s7','trb7-y1-s7','trb7-y2-s7','trb7-y3-s7','trb7-y4-s7'],
+    'Iqtisodiy bilim asoslari#s7': ['auth-iqt-m7-1-s7','auth-iqt-m7-2-s7','auth-iqt-m7-3-s7','auth-iqt-m7-4-s7','auth-iqt-m7-5-s7','auth-iqt-d7-3-s7','auth-iqt-d7-4-s7','auth-iqt-d7-5-s7','auth-iqt-d7-6-s7','auth-iqt-d7-7-s7','auth-iqt-d7-8-s7','auth-iqt-d7-9-s7','auth-iqt-d7-10-s7','auth-iqt-d7-12-s7','auth-iqt-d7-13-s7','auth-iqt-d7-16-s7','auth-iqt-d7-18-s7','auth-iqt-d7-19-s7','auth-iqt-d7-20-s7','iqt7-y1-s7','iqt7-y2-s7','iqt7-y3-s7','iqt7-y4-s7'],
+    'Tadbirkorlik asoslari#s7': ['auth-tad-m7-1-s7','auth-tad-m7-2-s7','auth-tad-m7-3-s7','auth-tad-m7-4-s7','auth-tad-m7-5-s7','auth-tad-d7-1-s7','auth-tad-d7-2-s7','auth-tad-d7-3-s7','auth-tad-d7-4-s7','auth-tad-d7-5-s7','auth-tad-d7-6-s7','auth-tad-d7-7-s7','auth-tad-d7-8-s7','auth-tad-d7-9-s7','auth-tad-d7-11-s7','auth-tad-d7-12-s7','auth-tad-d7-13-s7','auth-tad-d7-14-s7','auth-tad-d7-15-s7','auth-tad-d7-16-s7','auth-tad-d7-17-s7','auth-tad-d7-18-s7','auth-tad-d7-19-s7','tad7-y1-s7','tad7-y2-s7','tad7-y3-s7','tad7-y4-s7','tad7-y5-s7','tad7-y6-s7'],
+    'Geografiya#s7': ['auth-geo-m7-1-s7','auth-geo-m7-2-s7','auth-geo-m7-3-s7','auth-geo-m7-4-s7','auth-geo-m7-5-s7','auth-geo-d7-1-s7','auth-geo-d7-4-s7','auth-geo-d7-9-s7','auth-geo-d7-10-s7','auth-geo-d7-12-s7','auth-geo-d7-13-s7','auth-geo-d7-14-s7','tmk-geo-3330-s7','tmk-geo-3333-s7','tmk-geo-3334-s7','tmk-geo-3336-s7','tmk-geo-3338-s7','tmk-geo-3340-s7','tmk-geo-3343-s7','tmk-geo-3344-s7','tmk-geo-3347-s7','tmk-geo-3348-s7','tmk-geo-3351-s7','tmk-geo-3352-s7','tmk-geo-3354-s7','tmk-geo-3355-s7','tmk-geo-3356-s7','tmk-geo-3357-s7','tmk-geo-3360-s7','tmk-geo-3364-s7','geo7-y1-s7','geo7-y2-s7','geo7-y3-s7'],
+    'Biologiya#s7': ['auth-bio-m7-1-s7','auth-bio-m7-2-s7','auth-bio-m7-3-s7','auth-bio-m7-4-s7','auth-bio-m7-5-s7','auth-bio-d7-1-s7','auth-bio-d7-2-s7','auth-bio-d7-3-s7','auth-bio-d7-4-s7','auth-bio-d7-5-s7','auth-bio-d7-6-s7','auth-bio-d7-7-s7','auth-bio-d7-8-s7','auth-bio-d7-9-s7','auth-bio-d7-10-s7','auth-bio-d7-11-s7','auth-bio-d7-12-s7','auth-bio-d7-13-s7','auth-bio-d7-14-s7','auth-bio-d7-15-s7','tmk-bio-304-s7','tmk-bio-306-s7','tmk-bio-307-s7','tmk-bio-310-s7','auth-bio-x-3-s7','auth-bio-x-1-s7','tmk-bio-319-s7','tmk-bio-323-s7','auth-bio-x-4-s7'],
+    'Kimyo#s7': ['auth-kim-m7-1-s7','auth-kim-m7-2-s7','auth-kim-m7-3-s7','auth-kim-m7-4-s7','auth-kim-m7-5-s7','auth-kim-d7-1-s7','auth-kim-d7-2-s7','auth-kim-d7-3-s7','auth-kim-d7-4-s7','auth-kim-d7-7-s7','auth-kim-d7-8-s7','auth-kim-d7-9-s7','auth-kim-d7-10-s7','auth-kim-d7-11-s7','auth-kim-d7-12-s7','auth-kim-d7-14-s7','tmk-kim-200638-s7','tmk-kim-200639-s7','tmk-kim-200640-s7','tmk-kim-200645-s7','tmk-kim-200647-s7','tmk-kim-200648-s7','tmk-kim-200649-s7','tmk-kim-200652-s7','tmk-kim-200653-s7','tmk-kim-200654-s7','tmk-kim-200655-s7','tmk-kim-200656-s7','tmk-kim-200658-s7','tmk-kim-200659-s7','tmk-kim-200661-s7','tmk-kim-200663-s7','tmk-kim-200664-s7'],
+    'Fizika#s7': ['auth-fiz-m7-1-s7','auth-fiz-m7-2-s7','auth-fiz-m7-3-s7','auth-fiz-m7-4-s7','auth-fiz-m7-5-s7','auth-fiz-d7-1-s7','auth-fiz-d7-2-s7','auth-fiz-d7-3-s7','auth-fiz-d7-4-s7','auth-fiz-d7-5-s7','auth-fiz-d7-6-s7','auth-fiz-d7-7-s7','auth-fiz-d7-8-s7','auth-fiz-d7-9-s7','auth-fiz-d7-10-s7','auth-fiz-d7-11-s7','auth-fiz-d7-12-s7','auth-fiz-d7-13-s7','auth-fiz-d7-14-s7','auth-fiz-d7-15-s7','tmk-fiz-158-s7','tmk-fiz-167-s7','tmk-fiz-174-s7','tmk-fiz-175-s7','tmk-fiz-177-s7','tmk-fiz-179-s7','tmk-fiz-181-s7','tmk-fiz-182-s7','tmk-fiz-183-s7','tmk-fiz-186-s7','fiz7-y1-s7','fiz7-y2-s7','fiz7-y3-s7','fiz7-y4-s7','fiz7-y5-s7','fiz7-y6-s7'],
+    'Rus tili': ['rus-48-s6','rus-49-s6','rus-50-s6','rus-51-s6','rus-52-s6','rus-53-s6','rus-54-s6','rus-55-s6','rus-56-s6','rus-57-s6','rus-58-s6','rus-59-s6','rus-60-s6','rus-krs-11-s6','rus-krs-12-s6','rus-krs-13-s6','rus-krs-14-s6','rus-krs-15-s6','bmba-rus-1-s6','bmba-rus-2-s6','bmba-rus-5-s6','bmba-rus-8-s6','bmba-rus-9-s6','bmba-rus-10-s6','bmba-rus-11-s6','bmba-rus-13-s6','bmba-rus-14-s6','bmba-rus-15-s6','rus6-y1-s6','rus6-y2-s6','rus6-y3-s6','rus6-y4-s6','rus6-y5-s6'],
     'Tarix': {'tar-41-s6':1,'tar-42-s6':1,'tar-43-s6':1,'tar-44-s6':1,'tar-45-s6':1,'tar-46-s6':1,'tar-47-s6':1,'tar-48-s6':1,'tar-49-s6':1,'tar-50-s6':1,'tar-52-s6':1,'tar-53-s6':1,'tar-54-s6':1,'tar-55-s6':1,'tar-56-s6':1,'tar-57-s6':1,'tar-58-s6':1,'tar-59-s6':1,'tar-60-s6':1,'tar-krs-11-s6':1,'tar-krs-12-s6':1,'tar-krs-13-s6':1,'tar-krs-14-s6':1,'tar-krs-15-s6':1,'tm-tar-6-3':1,'tm-tar-6-8':1,'tm-tar-6-10':1,'tm-tar-6-12':1,'tm-tar-6-13':1,'tm-tar-6-14':1,'bmba-tar-10-s6':1,'bmba-tar-21-s6':1,'bmba-tar-28-s6':1,'vz-tar-3-s6':1,'vz-tar-5-s6':1,'vz-tar-7-s6':1,'vz-tar-9-s6':1,'vz-tar-13-s6':1,'vz-tar-15-s6':1,'vz-tar-17-s6':1,'vz-tar-19-s6':1,'vz-tar-22-s6':1,'vz-tar-25-s6':1,'vz-tar-29-s6':1,'vz-tar-31-s6':1},
     'Huquq': {'huq-41-s6':1,'huq-42-s6':1,'huq-43-s6':1,'huq-45-s6':1,'huq-46-s6':1,'huq-49-s6':1,'huq-50-s6':1,'huq-51-s6':1,'huq-52-s6':1,'huq-53-s6':1,'huq-54-s6':1,'huq-55-s6':1,'huq-56-s6':1,'huq-57-s6':1,'huq-58-s6':1,'huq-59-s6':1,'huq-krs-11-s6':1,'huq-krs-12-s6':1,'huq-krs-13-s6':1,'huq-krs-14-s6':1,'huq-krs-15-s6':1,'tm-huq-6-2':1,'tm-huq-6-3':1,'tm-huq-6-4':1,'tm-huq-6-6':1,'tm-huq-6-8':1,'tm-huq-6-11':1,'tm-huq-6-13':1,'tm-huq-6-15':1,'vz-huq-2-s6':1,'vz-huq-4-s6':1,'vz-huq-6-s6':1,'vz-huq-8-s6':1,'vz-huq-10-s6':1,'vz-huq-12-s6':1,'vz-huq-14-s6':1,'vz-huq-16-s6':1,'vz-huq-18-s6':1,'vz-huq-20-s6':1,'vz-huq-22-s6':1,'vz-huq-25-s6':1,'vz-huq-27-s6':1,'vz-huq-29-s6':1,'vz-huq-32-s6':1,'vz-huq-34-s6':1},
     'Tarbiya': {'tarb-2-s6':1,'tarb-3-s6':1,'tarb-4-s6':1,'tarb-5-s6':1,'tarb-6-s6':1,'tarb-7-s6':1,'tarb-8-s6':1,'tarb-9-s6':1,'tarb-10-s6':1,'tarb-11-s6':1,'tarb-13-s6':1,'tarb-14-s6':1,'tarb-16-s6':1,'tarb-17-s6':1,'tarb-18-s6':1,'tarb-19-s6':1,'tarb-20-s6':1,'tarb-24-s6':1,'tarb-26-s6':1,'tarb-27-s6':1,'tarb-28-s6':1,'tarb-29-s6':1,'tarb-30-s6':1,'tarb-31-s6':1,'tarb-32-s6':1,'tarb-33-s6':1,'tarb-34-s6':1,'tarb-35-s6':1},
@@ -86,14 +98,14 @@
     "Musiqa": {'bmba-mus-2-s6':1,'bmba-mus-4-s6':1,'bmba-mus-6-s6':1,'bmba-mus-8-s6':1,'bmba-mus-13-s6':1,'bmba-mus-20-s6':1,'bmba-mus-22-s6':1,'bmba-mus-24-s6':1,'bmba-mus-29-s6':1,'bmba-mus-31-s6':1,'bmba-mus-33-s6':1,'bmba-mus-36-s6':1,'bmba-mus-42-s6':1,'bmba-mus-44-s6':1,'bmba-mus-46-s6':1,'bmba-mus-48-s6':1,'bmba-mus-52-s6':1,'mus6-q-1':1,'mus6-q-2':1,'mus6-q-3':1,'mus6-q-4':1,'mus6-q-5':1,'mus6-q-6':1,'mus6-q-7':1,'mus6-q-8':1}
   };
   // session berilsa va u fanning joriy maşğulotidan farqli bölsa: eski maşğulot savollarining barçasi (havza çeklanmaydi)
-  function hybridPool(subject, session) { var c = canonSubject(subject); if (session != null && c && parseInt(session, 10) !== sessionFor(c)) return null; var p = c && HYBRID_POOL[c]; if (!p) return null; return Array.isArray(p) ? p : Object.keys(p); }
+  function hybridPool(subject, session) { var c = canonSubject(subject); if (!c) return null; var s = session == null ? sessionFor(c) : parseInt(session, 10); var p = s === sessionFor(c) ? HYBRID_POOL[c] : HYBRID_POOL[c + '#s' + s]; if (!p) return null; return Array.isArray(p) ? p : Object.keys(p); }
   // session berilsa: faqat fanning joriy case-maşğulotida aralaş format (eski 5-maşğulot banki aralaş emas)
   // 5-maşğulotda ham aralaş format bölgan fanlar (6-maşğulotga ötgaç qoldirilgan 5-maşğulot ham aralaş qoladi)
-  var HYBRID_OLD = { 'Ona tili': 15, "Boshlang'ich ta'lim": 15 };
-  function hybridCount(subject, session) { var c = canonSubject(subject); if (!c) return 0; if (session != null && parseInt(session, 10) !== sessionFor(c)) return (parseInt(session, 10) === SESSION && HYBRID_OLD[c]) || 0; return HYBRID[c] || 0; }
+  var HYBRID_OLD = { 'Ona tili': 15, "Boshlang'ich ta'lim": 15, 'Rus tili': 15 };
+  function hybridCount(subject, session) { var c = canonSubject(subject); if (!c) return 0; var s = parseInt(session, 10); if (session != null && s !== sessionFor(c)) return HYBRID[c + '#s' + s] || (s === SESSION && HYBRID_OLD[c]) || 0; return HYBRID[c] || 0; }
   function timeLimitFor(subject, session) { return TIME_LIMIT_MIN + hybridCount(subject, session); }
-  // 6-maşğulotga ötgan fanlarda qoldirilgan 5-maşğulot: eski bank ("Fan#s5") bilan ötkaziladi
-  function oldBank(c, session) { return (parseInt(session, 10) === SESSION && sessionFor(c) !== SESSION && bank() && bank()[c + '#s5']) || null; }
+  // Fanning asosiy maşğulotidan boşqa maşğulot: "Fan#sN" banki bilan ötkaziladi (qoldirilgan 5-maşğulot "Fan#s5", keyingi 7-maşğulot "Fan#s7")
+  function oldBank(c, session) { var s = parseInt(session, 10); return (c && s && s !== sessionFor(c) && bank() && bank()[c + '#s' + s]) || null; }
   function applies(subject, session) {
     var c = canonSubject(subject);
     return !!c && !!bank() && ((parseInt(session, 10) === sessionFor(c) && !!bank()[c]) || !!oldBank(c, session));
@@ -123,7 +135,7 @@
     var subj = canonSubject(info.subject);
     var old = oldBank(subj, info.session);
     var blocks = old || bank()[subj];
-    var base = normName(info.name) + '|' + subj + '|s' + (old ? SESSION : sessionFor(subj));
+    var base = normName(info.name) + '|' + subj + '|s' + (old ? parseInt(info.session, 10) : sessionFor(subj));
     var out = [];
     // har bir o'qituvchi uchun bloklar tartibi har xil (qo'shni o'qituvchilarda birinchi topshiriq farq qiladi)
     var bord = blocks.map(function (_, i) { return i; });
@@ -188,7 +200,7 @@
     return parts;
   }
   // Yozma topshiriq 1)–4) bandlar bilan yozilishi kerakmi (differensiatsiya topshirig'ida bandlar yo'q)
-  function needsParts(q) { return !!q && q.ctype !== 'mcq' && String(q.blockKey || '').replace(/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6|bsh6)_/, '') !== 'farq'; }
+  function needsParts(q) { return !!q && q.ctype !== 'mcq' && String(q.blockKey || '').replace(/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6|bsh6|rus6|tar7|huq7|trb7|bio7|kim7|fiz7|geo7|iqt7|tad7)_/, '') !== 'farq'; }
   // Har bir band holati: 'ok' (raqami bor va ichida matn yozilgan), 'empty' (raqami bor, matni yo'q), 'none' (raqami yo'q)
   function bandState(text) {
     text = String(text || '');
@@ -285,14 +297,14 @@
     var copyShare = W0 ? (W0 - W.length) / W0 : 0;
     // Ona tili va Boshlang'ich ta'lim: vaziyat matnini ko'chirib qo'yish (3 so'zli ketma-ketliklarning yarmidan ko'pi) — 0 ball
     var caseShare = 0;
-    if (/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6|bsh6)_/.test(String(blockKey)) && caseText && W.length) {
+    if (/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6|bsh6|rus6|tar7|huq7|trb7|bio7|kim7|fiz7|geo7|iqt7|tad7)_/.test(String(blockKey)) && caseText && W.length) {
       var CT = words(caseText), ctri = {}, cm = {};
       for (var ci = 0; ci + 3 <= CT.length; ci++) ctri[CT[ci] + ' ' + CT[ci + 1] + ' ' + CT[ci + 2]] = 1;
       for (var cj = 0; cj + 3 <= W.length; cj++) if (ctri[W[cj] + ' ' + W[cj + 1] + ' ' + W[cj + 2]]) { cm[cj] = 1; cm[cj + 1] = 1; cm[cj + 2] = 1; }
       caseShare = Object.keys(cm).length / W.length;
     }
     var parts = splitParts(text);
-    var numbered = String(blockKey).replace(/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6|bsh6)_/, '') !== 'farq';       // differensiatsiya topshirig'ida raqamli bandlar yo'q
+    var numbered = String(blockKey).replace(/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6|bsh6|rus6|tar7|huq7|trb7|bio7|kim7|fiz7|geo7|iqt7|tad7)_/, '') !== 'farq';       // differensiatsiya topshirig'ida raqamli bandlar yo'q
     var cw = {};
     words(caseText || '').forEach(function (w) { if (w.length >= 6) cw[w.slice(0, 6)] = 1; });
     var vals = [], allUsed = {};
@@ -411,7 +423,7 @@
       box.style.display = 'block';
       box.innerHTML = '<div style="font-size:0.78rem; font-weight:800; letter-spacing:.04em; color:#2563eb; margin-bottom:0.3rem;">📌 PEDAGOGIK VAZIYAT (' + (RAWC(q) ? '<span data-raw="1">' + esc(q.topic) + '</span>' : esc(q.topic)) + ') — topshiriq ' + pos + '/' + perBlock + '</div>' + (RAWC(q) ? '<span data-raw="1">' + esc(q.caseText) + '</span>' : esc(q.caseText));
       if (q.blockIdx === 0 && q.itemIdx === 0) {
-        box.innerHTML += `<details open style="margin-top:0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:10px; font-size:0.92rem; line-height:1.55; overflow:hidden;"><summary style="cursor:pointer; padding:0.6rem 0.9rem; font-weight:800; color:#1d4ed8; background:#eff6ff;">ℹ️ Bu mashg'ulot qanday ishlanadi</summary><div style="padding:0.6rem 0.9rem 0.8rem;"><div style="margin-bottom:0.5rem;"><b>📋 Tuzilishi.</b> 5 ta pedagogik vaziyat. Har birida 4 ta test va 1 ta yozma topshiriq. Jami 25 topshiriq${hybridCount(st.teacherInfo && st.teacherInfo.subject) ? ' (undan oldin ' + hybridCount(st.teacherInfo.subject) + ' ta fan savoli beriladi)' : ''}, vaqt — <b>${timeLimitFor(st.teacherInfo && st.teacherInfo.subject)} daqiqa</b>.</div><div style="margin-bottom:0.5rem;"><b>✅ Test.</b> To'g'ri javob — 1 ball, qisman to'g'ri — 0,5 ball, noto'g'ri — 0 ball.</div><div style="margin-bottom:0.5rem;"><b>✍️ Yozma topshiriq.</b> Javobni o'zingiz yozing (kamida 40 so'z). Nusxa ko'chirib qo'yish mumkin emas. Javobni 1)–4) bandlar bo'yicha, raqam qo'yib yozing: har bir band alohida baholanadi (har biri 0,25 ball, jami 1 ball). Bandlarga ajratilmagan javob mazmuni to'g'ri bo'lsa ham ko'pi bilan 0,5 ball oladi. Har bandda aniq misol keltiring (son, sinf, mavzu, asbob yoki o'quvchi holati). 15 so'zdan kam javobga ball berilmaydi, 25 so'zdan kam javob ko'pi bilan 0,25 ball oladi.</div><div style="margin-bottom:0.5rem;"><b>⌨️ Yozuv.</b> Lotin yoki kirill — istalgan klaviaturada yozish mumkin, ikkalasi ham bir xil baholanadi.</div>${FLANG(q) ? '<div style="margin-bottom:0.5rem;"><b>🌐 Til.</b> Yozma javobni ' + FLANG(q) + " tilida yoki o'zbek tilida yozish mumkin, ikkalasi ham bir xil baholanadi.</div>" : ''}<div><b>📊 Natija.</b> Tugatgandan so'ng darhol ko'rsatiladi: ball, foiz va har bir topshiriq raqami yonida belgi (✓ to'g'ri, ◐ qisman, ✗ xato). Yozma javob ballari dastlabki hisoblanadi va keyinroq aniqlashtirilishi mumkin.</div></div></details>`;
+        box.innerHTML += `<details open style="margin-top:0.8rem; background:#fff; border:1px solid #bfdbfe; border-radius:10px; font-size:0.92rem; line-height:1.55; overflow:hidden;"><summary style="cursor:pointer; padding:0.6rem 0.9rem; font-weight:800; color:#1d4ed8; background:#eff6ff;">ℹ️ Bu mashg'ulot qanday ishlanadi</summary><div style="padding:0.6rem 0.9rem 0.8rem;"><div style="margin-bottom:0.5rem;"><b>📋 Tuzilishi.</b> 5 ta pedagogik vaziyat. Har birida 4 ta test va 1 ta yozma topshiriq. Jami 25 topshiriq${hybridCount(st.teacherInfo && st.teacherInfo.subject, st.teacherInfo && st.teacherInfo.session) ? ' (undan oldin ' + hybridCount(st.teacherInfo.subject, st.teacherInfo.session) + ' ta fan savoli beriladi)' : ''}, vaqt — <b>${timeLimitFor(st.teacherInfo && st.teacherInfo.subject, st.teacherInfo && st.teacherInfo.session)} daqiqa</b>.</div><div style="margin-bottom:0.5rem;"><b>✅ Test.</b> To'g'ri javob — 1 ball, qisman to'g'ri — 0,5 ball, noto'g'ri — 0 ball.</div><div style="margin-bottom:0.5rem;"><b>✍️ Yozma topshiriq.</b> Javobni o'zingiz yozing (kamida 40 so'z). Nusxa ko'chirib qo'yish mumkin emas. Javobni 1)–4) bandlar bo'yicha, raqam qo'yib yozing: har bir band alohida baholanadi (har biri 0,25 ball, jami 1 ball). Bandlarga ajratilmagan javob mazmuni to'g'ri bo'lsa ham ko'pi bilan 0,5 ball oladi. Har bandda aniq misol keltiring (son, sinf, mavzu, asbob yoki o'quvchi holati). 15 so'zdan kam javobga ball berilmaydi, 25 so'zdan kam javob ko'pi bilan 0,25 ball oladi.</div><div style="margin-bottom:0.5rem;"><b>⌨️ Yozuv.</b> Lotin yoki kirill — istalgan klaviaturada yozish mumkin, ikkalasi ham bir xil baholanadi.</div>${FLANG(q) ? '<div style="margin-bottom:0.5rem;"><b>🌐 Til.</b> Yozma javobni ' + FLANG(q) + " tilida yoki o'zbek tilida yozish mumkin, ikkalasi ham bir xil baholanadi.</div>" : ''}<div><b>📊 Natija.</b> Tugatgandan so'ng darhol ko'rsatiladi: ball, foiz va har bir topshiriq raqami yonida belgi (✓ to'g'ri, ◐ qisman, ✗ xato). Yozma javob ballari dastlabki hisoblanadi va keyinroq aniqlashtirilishi mumkin.</div></div></details>`;
       }
     }
     if (isOna(q)) { yyTree(box); yyTree(document.getElementById('currentQGrade')); }
