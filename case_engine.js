@@ -1,9 +1,9 @@
-/* Case-asosidagi baholash (5- va 6-mashg'ulot; 6-maşğulot amaliy fanlar: cases_texnologiya_s6.js, cases_tasviriy_s6.js, cases_musiqa_s6.js; 5-mashg'ulot: amaliy fanlar, Ona tili, Boshlang'ich ta'lim va Rus tili). Ma'lumot: cases_amaliy_s5.js, cases_ona_s5.js, cases_bosh_s5.js, cases_rus_s5.js (window.CASE_BANK) */
+/* Case-asosidagi baholash (5- va 6-mashg'ulot; 6-maşğulot Ona tili: cases_ona_s6.js; amaliy fanlar: cases_texnologiya_s6.js, cases_tasviriy_s6.js, cases_musiqa_s6.js; 5-mashg'ulot: amaliy fanlar, Ona tili, Boshlang'ich ta'lim va Rus tili). Ma'lumot: cases_amaliy_s5.js, cases_ona_s5.js, cases_bosh_s5.js, cases_rus_s5.js (window.CASE_BANK) */
 (function () {
   'use strict';
   var SESSION = 5;
   // fan bo'yicha case-mashg'ulot raqami (ko'rsatilmagan fanlar: SESSION)
-  var SESSION_BY = { 'Tarix': 6, 'Huquq': 6, 'Tarbiya': 6, 'Biologiya': 6, 'Kimyo': 6, 'Fizika': 6, 'Geografiya': 6, 'Iqtisodiy bilim asoslari': 6, 'Tadbirkorlik asoslari': 6, 'Matematika': 6, 'Informatika': 6, 'English': 6, 'Nemis tili': 6, 'Fransuz tili': 6, 'Texnologiya': 6, "Tasviriy san'at": 6, 'Musiqa': 6 };
+  var SESSION_BY = { 'Tarix': 6, 'Huquq': 6, 'Tarbiya': 6, 'Biologiya': 6, 'Kimyo': 6, 'Fizika': 6, 'Geografiya': 6, 'Iqtisodiy bilim asoslari': 6, 'Tadbirkorlik asoslari': 6, 'Matematika': 6, 'Informatika': 6, 'English': 6, 'Nemis tili': 6, 'Fransuz tili': 6, 'Texnologiya': 6, "Tasviriy san'at": 6, 'Musiqa': 6, 'Ona tili': 6 };
   function sessionFor(canon) { return SESSION_BY[canon] || SESSION; }
   var TIME_LIMIT_MIN = 75;
   var RUBRIC_KEYS = { loyiha: 1, xavfsizlik: 1, fikr: 1, farq: 1, kelajak: 1 };
@@ -43,9 +43,9 @@
       .replace(/([A-Za-zÖöŞşÇçĞğ])['’](?=[A-Za-z])/g, '$1ʼ');
   }
   // Yangi fanlar (Matematika, Informatika, xorijiy tillar): bank matni tayyor holda, vaziyat matni özgartirilmaydi
-  function RAWC(q) { return !!q && /^(mat|inf|eng|deu|fra|tex6|tas6|mus6)-/.test(String(q.caseId || '')); }
+  function RAWC(q) { return !!q && /^(mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6)-/.test(String(q.caseId || '')); }
   function FLANG(q) { var m = /^(eng|deu|fra)-/.exec(String((q && q.caseId) || '')); return m ? ({ eng: 'ingliz', deu: 'nemis', fra: 'fransuz' })[m[1]] : ''; }
-  function isOna(q) { return !!q && /^(ona|bsh|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6)-/.test(String(q.caseId || '')); }
+  function isOna(q) { return !!q && /^(ona|bsh|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6)-/.test(String(q.caseId || '')); }
   function yyTree(root) {
     if (!root || !document.createTreeWalker) return;
     var tw = document.createTreeWalker(root, 4, null), n, list = [];
@@ -81,11 +81,15 @@
     'English': {'eng-41-s6':1,'eng-42-s6':1,'eng-43-s6':1,'eng-44-s6':1,'eng-45-s6':1,'eng-46-s6':1,'eng-47-s6':1,'eng-48-s6':1,'eng-49-s6':1,'eng-50-s6':1,'eng-51-s6':1,'eng-52-s6':1,'eng-53-s6':1,'eng-54-s6':1,'eng-55-s6':1,'eng-56-s6':1,'eng-57-s6':1,'eng-58-s6':1,'eng-59-s6':1,'eng-60-s6':1,'eng-krs-11-s6':1,'eng-krs-12-s6':1,'eng-krs-13-s6':1,'eng-krs-14-s6':1,'eng-krs-15-s6':1,'tm-eng-6-1':1,'tm-eng-6-2':1,'tm-eng-6-3':1,'tm-eng-6-4':1,'tm-eng-6-5':1,'tm-eng-6-6':1,'tm-eng-6-7':1,'tm-eng-6-8':1,'tm-eng-6-9':1,'tm-eng-6-10':1,'tm-eng-6-11':1,'tm-eng-6-12':1,'tm-eng-6-15':1},
     "Texnologiya": {'tex-41-s6':1,'tex-42-s6':1,'tex-43-s6':1,'tex-44-s6':1,'tex-45-s6':1,'tex-46-s6':1,'tex-47-s6':1,'tex-48-s6':1,'tex-49-s6':1,'tex-50-s6':1,'tex-51-s6':1,'tex-52-s6':1,'tex-53-s6':1,'tex-54-s6':1,'tex-55-s6':1,'tex-56-s6':1,'tex-58-s6':1,'tex-59-s6':1,'tex-60-s6':1,'tex-krs-11-s6':1,'tex-krs-12-s6':1},
     "Tasviriy san'at": {'san-41-s6':1,'san-42-s6':1,'san-43-s6':1,'san-44-s6':1,'san-45-s6':1,'san-46-s6':1,'san-47-s6':1,'san-48-s6':1,'san-49-s6':1,'san-50-s6':1,'san-52-s6':1,'san-53-s6':1,'san-54-s6':1,'san-55-s6':1,'san-56-s6':1,'san-57-s6':1,'san-58-s6':1,'san-59-s6':1,'tas-krs-11-s6':1,'tas-krs-12-s6':1,'tas-krs-13-s6':1},
+    'Ona tili': {'ot-41-s6':1,'ot-42-s6':1,'ot-43-s6':1,'ot-44-s6':1,'ot-45-s6':1,'ot-46-s6':1,'ot-47-s6':1,'ot-48-s6':1,'ot-49-s6':1,'ot-50-s6':1,'ot-51-s6':1,'ot-52-s6':1,'ot-53-s6':1,'ot-54-s6':1,'ot-55-s6':1,'ot-56-s6':1,'ot-57-s6':1,'ot-58-s6':1,'ot-59-s6':1,'ot-krs-11-s6':1,'ot-krs-12-s6':1,'ot-krs-13-s6':1,'ot-krs-14-s6':1,'ot-krs-15-s6':1,'tm-ona-6-1':1,'tm-ona-6-2':1,'tm-ona-6-4':1,'tm-ona-6-5':1,'tm-ona-6-8':1,'tm-ona-6-9':1,'tm-ona-6-10':1,'tm-ona-6-12':1,'tm-ona-6-13':1,'tm-ona-6-14':1,'tm-ona-6-15':1,'bmba-ona-9-s6':1,'bmba-ona-15-s6':1,'vz-ona-2-s6':1,'vz-ona-4-s6':1,'vz-ona-7-s6':1,'vz-ona-10-s6':1,'vz-ona-12-s6':1},
     "Musiqa": {'bmba-mus-2-s6':1,'bmba-mus-4-s6':1,'bmba-mus-6-s6':1,'bmba-mus-8-s6':1,'bmba-mus-13-s6':1,'bmba-mus-20-s6':1,'bmba-mus-22-s6':1,'bmba-mus-24-s6':1,'bmba-mus-29-s6':1,'bmba-mus-31-s6':1,'bmba-mus-33-s6':1,'bmba-mus-36-s6':1,'bmba-mus-42-s6':1,'bmba-mus-44-s6':1,'bmba-mus-46-s6':1,'bmba-mus-48-s6':1,'bmba-mus-52-s6':1,'mus6-q-1':1,'mus6-q-2':1,'mus6-q-3':1,'mus6-q-4':1,'mus6-q-5':1,'mus6-q-6':1,'mus6-q-7':1,'mus6-q-8':1}
   };
-  function hybridPool(subject) { var c = canonSubject(subject); var p = c && HYBRID_POOL[c]; if (!p) return null; return Array.isArray(p) ? p : Object.keys(p); }
+  // session berilsa va u fanning joriy maşğulotidan farqli bölsa: eski maşğulot savollarining barçasi (havza çeklanmaydi)
+  function hybridPool(subject, session) { var c = canonSubject(subject); if (session != null && c && parseInt(session, 10) !== sessionFor(c)) return null; var p = c && HYBRID_POOL[c]; if (!p) return null; return Array.isArray(p) ? p : Object.keys(p); }
   // session berilsa: faqat fanning joriy case-maşğulotida aralaş format (eski 5-maşğulot banki aralaş emas)
-  function hybridCount(subject, session) { var c = canonSubject(subject); if (!c) return 0; if (session != null && parseInt(session, 10) !== sessionFor(c)) return 0; return HYBRID[c] || 0; }
+  // 5-maşğulotda ham aralaş format bölgan fanlar (6-maşğulotga ötgaç qoldirilgan 5-maşğulot ham aralaş qoladi)
+  var HYBRID_OLD = { 'Ona tili': 15 };
+  function hybridCount(subject, session) { var c = canonSubject(subject); if (!c) return 0; if (session != null && parseInt(session, 10) !== sessionFor(c)) return (parseInt(session, 10) === SESSION && HYBRID_OLD[c]) || 0; return HYBRID[c] || 0; }
   function timeLimitFor(subject, session) { return TIME_LIMIT_MIN + hybridCount(subject, session); }
   // 6-maşğulotga ötgan fanlarda qoldirilgan 5-maşğulot: eski bank ("Fan#s5") bilan ötkaziladi
   function oldBank(c, session) { return (parseInt(session, 10) === SESSION && sessionFor(c) !== SESSION && bank() && bank()[c + '#s5']) || null; }
@@ -183,7 +187,7 @@
     return parts;
   }
   // Yozma topshiriq 1)–4) bandlar bilan yozilishi kerakmi (differensiatsiya topshirig'ida bandlar yo'q)
-  function needsParts(q) { return !!q && q.ctype !== 'mcq' && String(q.blockKey || '').replace(/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6)_/, '') !== 'farq'; }
+  function needsParts(q) { return !!q && q.ctype !== 'mcq' && String(q.blockKey || '').replace(/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6)_/, '') !== 'farq'; }
   // Har bir band holati: 'ok' (raqami bor va ichida matn yozilgan), 'empty' (raqami bor, matni yo'q), 'none' (raqami yo'q)
   function bandState(text) {
     text = String(text || '');
@@ -280,14 +284,14 @@
     var copyShare = W0 ? (W0 - W.length) / W0 : 0;
     // Ona tili va Boshlang'ich ta'lim: vaziyat matnini ko'chirib qo'yish (3 so'zli ketma-ketliklarning yarmidan ko'pi) — 0 ball
     var caseShare = 0;
-    if (/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6)_/.test(String(blockKey)) && caseText && W.length) {
+    if (/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6)_/.test(String(blockKey)) && caseText && W.length) {
       var CT = words(caseText), ctri = {}, cm = {};
       for (var ci = 0; ci + 3 <= CT.length; ci++) ctri[CT[ci] + ' ' + CT[ci + 1] + ' ' + CT[ci + 2]] = 1;
       for (var cj = 0; cj + 3 <= W.length; cj++) if (ctri[W[cj] + ' ' + W[cj + 1] + ' ' + W[cj + 2]]) { cm[cj] = 1; cm[cj + 1] = 1; cm[cj + 2] = 1; }
       caseShare = Object.keys(cm).length / W.length;
     }
     var parts = splitParts(text);
-    var numbered = String(blockKey).replace(/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6)_/, '') !== 'farq';       // differensiatsiya topshirig'ida raqamli bandlar yo'q
+    var numbered = String(blockKey).replace(/^(ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6)_/, '') !== 'farq';       // differensiatsiya topshirig'ida raqamli bandlar yo'q
     var cw = {};
     words(caseText || '').forEach(function (w) { if (w.length >= 6) cw[w.slice(0, 6)] = 1; });
     var vals = [], allUsed = {};

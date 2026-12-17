@@ -1951,7 +1951,7 @@ async function startExamSession() {
   if (caseItems) {
     const hn = CaseEngine.hybridCount(state.teacherInfo.subject, currentSession);
     if (hn) {
-      const okIds = CaseEngine.hybridPool(state.teacherInfo.subject);
+      const okIds = CaseEngine.hybridPool(state.teacherInfo.subject, currentSession);
       const pool = state.allQuestions.filter(q => q.subject && q.subject.toLowerCase() === state.teacherInfo.subject.toLowerCase() && q.session === currentSession && (!okIds || okIds.includes(q.id)));
       hybridPrefix = shuffleArray([...pool]).slice(0, hn).map(shuffleQuestionOptions);
     }
@@ -2255,7 +2255,7 @@ function openFinishModal() {
     if (noParts.length) {
       caseNote += `<br><span style="color: #b45309; font-weight: 700;">🔢 ${noParts.join(', ')}-topshiriq javobida 1), 2), 3), 4) bandlarning hammasi to'ldirilmagan.</span> Bandlarga ajratilmagan javob 0,5 balldan oshmaydi, bo'sh qoldirilgan band esa ball olmaydi. Orqaga qaytib, har bir bandni yangi qatordan o'z raqami bilan boshlab to'ldiring.`;
     }
-    if (state.activeQuestions.some(q => q.isCase && /^(ona|bsh|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6)-/.test(String(q.caseId || ''))) && CaseEngine.yy) caseNote = CaseEngine.yy(caseNote);
+    if (state.activeQuestions.some(q => q.isCase && /^(ona|bsh|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6)-/.test(String(q.caseId || ''))) && CaseEngine.yy) caseNote = CaseEngine.yy(caseNote);
   }
 
   const warnEl = document.getElementById('modalWarningText');
@@ -3741,7 +3741,7 @@ function renderTeachersMonitoringTable(rows) {
 // ==========================================================
 let monQMap = null;
 function monQuestionById(id) {
-  if (/^(tex|san|mus|ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6)-\d-\d-\d$/.test(id || '') && window.CaseEngine) return CaseEngine.byId(id);
+  if (/^(tex|san|mus|ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6)-\d-\d-\d$/.test(id || '') && window.CaseEngine) return CaseEngine.byId(id);
   if (!monQMap) {
     monQMap = new Map();
     (window.QUESTIONS_DB || []).forEach(q => { if (q && q.id) monQMap.set(q.id, q); });
