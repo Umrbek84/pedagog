@@ -1726,7 +1726,7 @@ window.QUESTIONS_DB = [
     "session": 5,
     "difficulty": "easy",
     "grade_span": "1-4",
-    "topic": "2-sinf Matematika. Köpaytiriş tuşunçasi",
+    "topic": "2-sinf Matematika. Arifmetik amallar",
     "question": "Bir xil qöşiluvçilarning yiğindisini topiş qaysi amal bilan almaştiriladi?",
     "options": {
       "A": "Köpaytiriş amali bilan",
@@ -1916,7 +1916,7 @@ window.QUESTIONS_DB = [
     "topic": "3-sinf Tabiiy fanlar. Ösimliklarning oziqlanişi",
     "question": "Yaşil ösimliklar qanday oziqlanadi?",
     "options": {
-      "A": "Tuproqdan tayyor oziqni faqat ildizi orqali sörib oladi",
+      "A": "Tuproqdan tayyor oziqni ildizi orqali sörib oladi",
       "B": "Yoruğlikda barglarida oziq moddani özi hosil qiladi",
       "C": "Hayvonlar kabi boşqa tirik organizmlar bilan oziqlanadi",
       "D": "Oziq moddalarni faqat yomğir suvi bilan birga oladi"
@@ -2819,7 +2819,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Tarafkaşlik faqat texnik nosozlik, pedagog işiga taʼsir qilmaydi",
       "B": "Stereotip sabab adolatsiz xulosa çiqişi mumkin, javobni tekşiriş kerak",
-      "C": "Faqat bitta modeldan foydalanib, boşqa manbalarga murojaat qilmaslik kerak",
+      "C": "Bitta modelga tayanib, boşqa manbalarga murojaat qilmaslik kerak",
       "D": "Sunʼiy intellekt xato qilmaydi, uning xulosalariga töliq işoniş kerak"
     },
     "answer": "B",
@@ -4038,7 +4038,7 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "easy",
     "grade_span": "1-11",
-    "topic": "7-grade Grammar. Conjunctions (and, but, because)",
+    "topic": "7-grade Grammar. Conjunctions",
     "question": "Choose the correct conjunction: 'I opened the window _______ it was very hot inside.'",
     "options": {
       "D": "because",
@@ -4089,7 +4089,7 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "grade_span": "1-11",
-    "topic": "9-grade Grammar. Future: 'be going to' for predictions",
+    "topic": "9-grade Grammar. Future forms",
     "question": "'Look at the dark clouds! It _______ rain soon.' Which form best expresses a prediction based on present evidence?",
     "options": {
       "A": "is unlikely to",
@@ -4278,9 +4278,9 @@ window.QUESTIONS_DB = [
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
     "question": "Ingliz tili darsida öquvçilar ChatGPT yoki Ustoz AI yordamida inglizça esse (essay) yozganda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
-      "A": "Ingliz tili darsida AIdan foydalanilganini öqituvçi va sinfdoşlardan butunlay yaşirin saqlaş",
+      "A": "Ingliz tili darsida AI dan foydalanganini aytmay, tayyor esseni öz kuzatuvi va xulosasi sifatida körsatiş",
       "B": "Esseda AI bergan ğoya yoki jumlalardan foydalanilganini oçiq körsatiş va mualliflik huquqini hurmat qiliş",
-      "C": "Barça esse mavzularini AIga yozdirib, ularni öqituvçi tahlilidan ötkazmasdan baholaşga topşiriş",
+      "C": "Esse mavzularini AIga yozdirib, ularni öqituvçi tahlilidan ötkazmasdan baholaşga topşiriş",
       "D": "AI yozgan inglizça esseni grammatik jihatdan tuzatib, öz mualliflik işi sifatida töğridan-töğri öqituvçiga topşiriş"
     },
     "answer": "B",
@@ -4346,8 +4346,8 @@ window.QUESTIONS_DB = [
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
     "question": "AI yaratgan inglizça matn va maşqlarda uçraydigan «algoritmik tarafkaşlik» (algorithmic bias) qanday xavf tuğdiradi va ingliz tili öqituvçisi undan qanday himoyalanişi lozim?",
     "options": {
-      "A": "AI tayyorlagan inglizça matnlar hamişa betaraf böladi, şuning uçun öqituvçi ularni tekşirmasdan darsda işlataverişi mumkin",
-      "B": "Tarafkaşlik faqat inglizça matnlardagi imlo va grammatik xatolarni anglatadi; uni oddiy imlo tekşirgiç dasturi tuzatadi",
+      "A": "AI tayyorlagan inglizça matnlar katta korpusga tayangani uçun betaraf, öqituvçi ularni tekşirmasdan işlataverişi mumkin",
+      "B": "Tarafkaşlik inglizça matnlardagi imlo va grammatik xatolar demakdir; uni oddiy imlo tekşirgiç dasturi tuzatadi",
       "C": "Öqitiş maʼlumotlaridagi stereotiplar tufayli AI matnlari bir tomonlama bölişi mumkin; öqituvçi ularni xolis tekşirib, tahrirlaşi kerak",
       "D": "Xavfni kamaytiriş uçun faqat bitta tanlangan AI modelidan foydalanib, boşqa muqobil manbalar, darsliklar va luğatlarga murojaat qilmaslik kerak"
     },
@@ -5554,7 +5554,7 @@ window.QUESTIONS_DB = [
     "question": "Fizika öqituvçisi öquvçilar uçun masalalar töplamini tayyorlaşda bir qism masalalarni AI yordamida tuzdi, bir qismini esa olimpiada töplamidan oldi. Akademik halollikka qaysi yöl mos keladi?",
     "options": {
       "B": "Olimpiada töplamidan olingan masalalar manbasini, AI tuzganlarini esa alohida körsatiş",
-      "A": "Barça masalalarni öz muallifligidagi töplam deb tuman metodik birlaşmasiga taqdim etiş",
+      "A": "Masalalarni öz muallifligidagi töplam deb tuman metodik birlaşmasiga taqdim etiş",
       "C": "Masalalar şartidagi sonlarni özgartirib, manbalarni körsatmasdan köpaytirib tarqatiş",
       "D": "Faqat AI tuzgan masalalarni qoldirib, ularning javoblarini tekşirmasdan öquvçilarga beriş"
     },
@@ -7916,8 +7916,8 @@ window.QUESTIONS_DB = [
     "question": "Konstitutsiyaga binoan, voyaga yetgan, mehnatga layoqatli farzandlarning ota-onalari oldidagi burçi nima?",
     "options": {
       "D": "Öz ota-onalari haqida ğamxörlik qilişga majburdirlar",
-      "A": "Ota-onasidan faqat moddiy vasiyat va meros oliş huquqiga ega, boşqa burçi yöq",
-      "B": "Heç qanday huquqiy burçga ega emas",
+      "A": "Ota-onasidan vasiyat va meros oliş huquqiga ega bölib, ularga moddiy yordam beriş şart emas",
+      "B": "Ota-ona bilan birga yaşasagina ularga yordam beradi",
       "C": "Faqat birga yaşaşga majburdirlar"
     },
     "answer": "D",
@@ -8104,9 +8104,9 @@ window.QUESTIONS_DB = [
     "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
       "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
-      "A": "Barça dars işlanmalarini faqat sunʼiy intellektga yozdirib, ularni öqituvçi tahlili va tekşiruvidan ötkazmasdan darsda qöllaş",
-      "C": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş",
-      "D": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş"
+      "A": "Dars işlanmalarini sunʼiy intellektga yozdirib, ularni öqituvçi tahlili va tekşiruvidan ötkazmasdan darsda qöllaş",
+      "C": "AI dan foydalanganini sinfda aytmay, tayyor matnni öz kuzatuvi va xulosasi sifatida körsatiş",
+      "D": "AI yozgan inşo yoki referatning bir neça sözini almaştirib, uni özining mualliflik işi sifatida topşiriş"
     },
     "answer": "B",
     "explanation": "3-ILOVA: Akademik halollik sunʼiy intellekt vositalaridan olingan kontent manbasini şaffof körsatişni va plagiatga yöl qöymaslikni talab etadi.",
@@ -8123,7 +8123,7 @@ window.QUESTIONS_DB = [
       "C": "Tizimning mutlaqo töqima, haqiqatga töğri kelmaydigan maʼlumotlarni işonçli ohangda yaratib berişi",
       "A": "Öquvçining kompyuter oldida çarçab qolişi",
       "B": "Matn şrifti va formatining buzilib körinişi",
-      "D": "Dasturning tez va xatosiz işlaş körsatkiçi oşib, foydalanuvçi sörovlariga avvalgidan ancha aniqroq javob qaytarişi"
+      "D": "Dasturning tez va xatosiz işlaş körsatkiçi oşib, foydalanuvçi sörovlariga avvalgidan ança aniqroq javob qaytarişi"
     },
     "answer": "C",
     "explanation": "AI gallyutsinatsiyasi — sunʼiy intellekt modelining mavjud bölmagan soxta fakt yoki manbalarni haqiqat deb taqdim etiş xususiyatidir.",
@@ -8173,8 +8173,8 @@ window.QUESTIONS_DB = [
     "options": {
       "C": "Örgatilgan maʼlumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
       "A": "Faqat bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmaslik lozim",
-      "B": "Sunʼiy intellekt faqat kompyuter protsessorini qizdirib yuborişi mumkin; buning uçun dars davomida qurilma sovutgiçini doimiy yoqib qöyiş kerak",
-      "D": "Sunʼiy intellekt heç qaçon xato qilmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart"
+      "B": "Tarafkaşlik — kompyuter protsessorining qizib ketişi; buning oldini oliş uçun dars davomida qurilma sovutgiçini yoqib qöyiş kerak",
+      "D": "AI katta hajmdagi maʼlumotga tayangani uçun uning xulosalari xolis, pedagog ularni qayta tekşirmasa ham böladi"
     },
     "answer": "C",
     "explanation": "Algoritmik tarafkaşlik jamiyatdagi mavjud stereotiplarni takrorlaşi mumkin. Pedagog doimo tanqidiy filtr vazifasini bajarişi şart.",
@@ -9070,7 +9070,7 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "easy",
     "grade_span": "5-11",
-    "topic": "6-sinf Dasturiy taʼminot. Operatsion tizim",
+    "topic": "6-sinf Dasturiy taʼminot turlari",
     "question": "Kompyuter apparat vositalari va foydalanuvçi örtasidagi muloqotni boşqaruvçi asosiy tizimli dastur nima?",
     "options": {
       "A": "Brauzer (Google Chrome, Firefox)",
@@ -9257,7 +9257,7 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "medium",
     "grade_span": "5-11",
-    "topic": "10-sinf Maʼlumotlar bazasi. Birlamçi kalit (Primary Key)",
+    "topic": "10-sinf Maʼlumotlar bazasi. Jadval kalitlari",
     "question": "Maʼlumotlar bazasi jadvalida har bir yozuvni (satrni) bir qiymatli, takrorlanmas tarzda identifikatsiya qiluvçi maydon nima deyiladi?",
     "options": {
       "A": "Birlamçi kalit (Primary Key)",
@@ -9359,7 +9359,7 @@ window.QUESTIONS_DB = [
     "session": 6,
     "difficulty": "hard",
     "grade_span": "5-11",
-    "topic": "11-sinf Blokçeyn va bulutli texnologiyalar",
+    "topic": "11-sinf Zamonaviy axborot texnologiyalari",
     "question": "Maʼlumotlar markazlaşmagan holda, kriptografik boğlangan bloklar zanjiridan iborat taqsimlangan reyestrda saqlanadigan texnologiya nima?",
     "options": {
       "A": "Virtual xotira (Virtual memory)",
@@ -9378,10 +9378,10 @@ window.QUESTIONS_DB = [
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
     "question": "Informatika darsida öquvçilar ChatGPT kabi sunʼiy intellekt vositasi yordamida Python dasturi yozmoqda. Bu holatda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
-      "A": "AI yozgan dasturni heç qanday izohsiz özining mustaqil işi sifatida topşiriş va baho oliş",
+      "A": "AI yozgan dasturni izohsiz özining mustaqil işi sifatida topşiriş va baho oliş",
       "B": "AI yordamida yozilgan kod qismlarini oçiq körsatiş va uning işlaşini özi tuşuntirib bera oliş",
-      "C": "Barça amaliy topşiriqlarni AI ga bajartirib, öqituvçi tekşiruvisiz platformaga yuklab qöyiş",
-      "D": "Darsda AI dan foydalanilganini öqituvçi va sinfdoşlaridan butunlay yaşirin saqlaş kerakligi"
+      "C": "Amaliy topşiriqlarni AI ga bajartirib, öqituvçi tekşiruvisiz platformaga yuklab qöyiş",
+      "D": "Darsda AI dan foydalanilganini öqituvçi va sinfdoşlariga aytmaslik kerakligi"
     },
     "answer": "B",
     "explanation": "Akademik halollik AI vositasidan olingan kod yoki göya manbasini oçiq körsatişni va plagiatga yöl qöymaslikni talab etadi.",
@@ -9446,10 +9446,10 @@ window.QUESTIONS_DB = [
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
     "question": "Informatika darsida sunʼiy intellektning tasniflaş yoki tavsiya modeli bilan işlaşda «algoritmik tarafkaşlik» (algorithmic bias) qanday xavf tuğdiradi va pedagog nima qilişi lozim?",
     "options": {
-      "A": "Sunʼiy intellekt heç qaçon xato qilmaydi, şu sabab pedagog uning barça xulosalariga töliq işonişi şart",
+      "A": "AI katta hajmdagi maʼlumotga tayangani uçun xolis, pedagog uning xulosalarini qayta tekşirmasa ham böladi",
       "B": "Faqat bitta modeldan foydalanib, boşqa muqobil manba va vositalarga umuman murojaat qilmaslik lozim",
       "C": "Model öqitilgan maʼlumotlardagi stereotiplar tufayli adolatsiz xulosa beriş mumkin; natija xolis tekşiriladi",
-      "D": "Tarafkaşlik faqat protsessorni qizdirib yuboradi; buning oldini oliş uçun sovutgiçni kuçaytiriş kerak"
+      "D": "Tarafkaşlik — protsessorning qizib ketişi; buning oldini oliş uçun sovutgiçni kuçaytiriş kerak"
     },
     "answer": "C",
     "explanation": "Algoritmik tarafkaşlik öqitiş maʼlumotlaridagi stereotiplarni takrorlaşi mumkin; pedagog AI natijalariga tanqidiy yondaşib, ularni xolis tekşiradi.",
@@ -10671,7 +10671,7 @@ window.QUESTIONS_DB = [
     "question": "Kimyo öqituvçisi AI yordamida test tuzayotganda, model «Cu + 2HCl → CuCl₂ + H₂↑ reaksiyasi xona haroratida oson boradi» degan javobni tuşuntiriş bilan işonçli tarzda berdi. Bu holat qanday baholanadi?",
     "options": {
       "C": "Bu gallyutsinatsiya: mis faollik qatorida vodoroddan keyin turadi, reaksiya bormaydi",
-      "A": "Bu eng yangi ilmiy maʼlumot, reaksiyani testga heç özgarişsiz kiritiş mumkin",
+      "A": "Bu eng yangi ilmiy maʼlumot, reaksiyani testga özgarişsiz kiritiş mumkin",
       "B": "Bu tarafkaşlik, çunki model misol uçun faqat bitta metall va bitta kislotani olgan",
       "D": "Bu maʼlumot sizişi: model öquvçilarning avvalgi javoblaridagi reaksiyani köçirib olgan"
     },
@@ -11640,7 +11640,7 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Geometriya. Teng yonli uçburçak",
     "question": "Teng yonli uçburçakning asosi burçaklari haqidagi qaysi tasdiq töğri?",
     "options": {
-      "A": "Uçala burçagi doimo 60° böladi",
+      "A": "Uçala burçagi 60° ga teng böladi",
       "B": "Asosidagi burçaklar yiğindisi 90° ga teng",
       "C": "Asosidagi burçaklari doimo töğri burçak böladi",
       "D": "Asosidagi burçaklari özaro teng"
@@ -11999,7 +11999,7 @@ window.QUESTIONS_DB = [
       "C": "Örgatiş maʼlumotlaridagi stereotiplar tufayli AI masala matnlarida yoki öquvçilarni baholaşda adolatsiz xulosa beriş mumkin; pedagog har bir natijani xolis tekşiradi",
       "A": "AI murakkab hisoblaşlarda kompyuter protsessorini qizdirib, işni sekinlaştiriş mumkin; pedagog buning uçun kuçliroq kompyuter va qöşimça sovutgiç işlatadi",
       "B": "AI murakkab masalalarda ayrim hisob xatolariga yöl qöyişi mumkin; pedagog buning oldini oliş uçun faqat bitta modeldan foydalanib, boşqa manbalarga murojaat qilmaydi",
-      "D": "AI faqat formulalar asosida işlagani uçun matematikada xolislikdan heç qaçon çetga çiqmaydi; pedagog uning barça xulosalariga töliq işonişi mumkin"
+      "D": "AI formulalar asosida işlagani uçun matematikada xolis böladi; pedagog uning xulosalarini qayta tekşirmasa ham böladi"
     },
     "answer": "C",
     "explanation": "Algoritmik tarafkaşlik örgatiş maʼlumotlaridagi stereotiplarni takrorlaşi mumkin (masalan, masala matnlarida yoki öquvçilarni baholaşda). Pedagog doimo tanqidiy filtr vazifasini bajaradi.",
@@ -12610,7 +12610,7 @@ window.QUESTIONS_DB = [
     "question": "Gap örtasida kelgan undalma qanday tiniş belgilari bilan ajratiladi?",
     "options": {
       "A": "Har ikki tomonidan vergul bilan",
-      "B": "Faqat oldidan vergul qöyiladi",
+      "B": "Oldidan vergul, ketidan undov belgisi bilan",
       "C": "Faqat qavsga olinadi",
       "D": "Oldidan ikki nuqta, ketidan tire bilan"
     },
@@ -12747,7 +12747,7 @@ window.QUESTIONS_DB = [
     "options": {
       "C": "Qisqa va çöziq hijolarning qonuniy almaşinuviga",
       "A": "Qofiyadoş sözlarning boş harflariga",
-      "B": "Faqat urğuli va urğusiz böğinlarga",
+      "B": "Urğuli va urğusiz böğinlarning almaşinuviga",
       "D": "Faqat hijolarning son-sanoğining tengligiga"
     },
     "answer": "C",
@@ -12984,8 +12984,8 @@ window.QUESTIONS_DB = [
     "question": "Ega III şaxs köplikda (odamlar, bolalar) bölganda kesim qanday şakllanadi?",
     "options": {
       "A": "Kesim ham köplik şaklida (-lar bilan) kela oladi",
-      "B": "Kesim faqat buyruq maylida, birlik şaklida qöllanadi",
-      "C": "Kesim doimo I şaxs birlik şaklida qöllanib keladi",
+      "B": "Kesim buyruq maylida, birlik şaklida qöllanadi",
+      "C": "Kesim I şaxs birlik şaklida qöllanib keladi",
       "D": "Kesimga heç qaçon köplik qöşimçasi qöşilmaydi"
     },
     "answer": "A",
@@ -13254,7 +13254,7 @@ window.QUESTIONS_DB = [
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
     "question": "Taʼlimda sunʼiy intellektning «tarafkaşligi» qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
     "options": {
-      "A": "Faqat bitta modeldan foydalanib, boşqa manbalarga umuman murojaat qilmaslik kerak",
+      "A": "Bitta modelga tayanib, boşqa manbalarga murojaat qilmaslik kerak",
       "B": "Tarafkaşlik faqat texnik nosozlik bölib, pedagog işiga heç qanday taʼsir qilmaydi",
       "C": "Stereotiplar tufayli adolatsiz xulosa beriş mumkin, javobni xolis tekşiriş kerak",
       "D": "Sunʼiy intellekt xato qilmaydi, şuning uçun uning xulosalariga töliq işoniş kerak"
@@ -15720,9 +15720,9 @@ window.QUESTIONS_DB = [
     "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
       "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
-      "A": "Barça dars işlanmalarini faqat sunʼiy intellektga yozdirib, ularni öqituvçi tahlili va tekşiruvidan ötkazmasdan darsda qöllaş",
-      "C": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş",
-      "D": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş"
+      "A": "Dars işlanmalarini sunʼiy intellektga yozdirib, ularni öqituvçi tahlili va tekşiruvidan ötkazmasdan darsda qöllaş",
+      "C": "AI yozgan inşo yoki referatning bir neça sözini almaştirib, uni özining mualliflik işi sifatida topşiriş",
+      "D": "AI dan foydalanganini sinfda aytmay, tayyor matnni öz kuzatuvi va xulosasi sifatida körsatiş"
     },
     "answer": "B",
     "explanation": "3-ILOVA: Akademik halollik sunʼiy intellekt vositalaridan olingan kontent manbasini şaffof körsatişni va plagiatga yöl qöymaslikni talab etadi.",
@@ -15737,7 +15737,7 @@ window.QUESTIONS_DB = [
     "question": "Sunʼiy intellekt modellarida uçraydigan «gallyutsinatsiya» (hallucination) tuşunçasi nimani anglatadi?",
     "options": {
       "C": "Tizimning mutlaqo töqima, haqiqatga töğri kelmaydigan maʼlumotlarni işonçli ohangda yaratib berişi",
-      "A": "Dasturning tez va xatosiz işlaş körsatkiçi oşib, foydalanuvçi sörovlariga avvalgidan ancha aniqroq javob qaytarişi",
+      "A": "Dasturning tez va xatosiz işlaş körsatkiçi oşib, foydalanuvçi sörovlariga avvalgidan ança aniqroq javob qaytarişi",
       "B": "Öquvçining kompyuter oldida çarçab qolişi",
       "D": "Matn şrifti va formatining buzilib körinişi"
     },
@@ -15788,8 +15788,8 @@ window.QUESTIONS_DB = [
     "question": "Taʼlimda sunʼiy intellektning «tarafkaşligi» (algorithmic bias) qanday xavf tuğdiradi va pedagog undan qanday himoyalanişi lozim?",
     "options": {
       "C": "Örgatilgan maʼlumotlar bazasidagi stereotiplar tufayli AI adolatsiz xulosa berişi mumkin; pedagog har bir javobni xolis tekşirişi kerak",
-      "A": "Sunʼiy intellekt heç qaçon xato qilmaydi, şuning uçun pedagog uning xulosalariga töliq işonişi şart",
-      "B": "Sunʼiy intellekt faqat kompyuter protsessorini qizdirib yuborişi mumkin; buning uçun dars davomida qurilma sovutgiçini doimiy yoqib qöyiş kerak",
+      "A": "AI katta hajmdagi maʼlumotga tayangani uçun uning xulosalari xolis, pedagog ularni qayta tekşirmasa ham böladi",
+      "B": "Tarafkaşlik — kompyuter protsessorining qizib ketişi; buning oldini oliş uçun dars davomida qurilma sovutgiçini yoqib qöyiş kerak",
       "D": "Faqat bir xil modeldan foydalanib, boşqa muqobil manbalarga murojaat qilmaslik lozim"
     },
     "answer": "C",
@@ -16635,7 +16635,7 @@ window.QUESTIONS_DB = [
     "id": "san-41-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "1-sinf Tasviriy sanʼat. Möyqalam",
+    "topic": "1-sinf Tasviriy sanʼat. Rasm çiziş asboblari",
     "question": "Rassomlar böyoq bilan rasm çizişda qaysi asosiy quroldan foydalanadilar?",
     "options": {
       "A": "Möyqalam",
@@ -16652,7 +16652,7 @@ window.QUESTIONS_DB = [
     "id": "san-42-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "2-sinf Tasviriy sanʼat. Palitra",
+    "topic": "2-sinf Tasviriy sanʼat. Rasm çiziş anjomlari",
     "question": "Rassom rasm çizayotganda böyoqlarni aralaştiriş va kerakli tuslarni hosil qiliş uçun qanday taxtaça işlatadi?",
     "options": {
       "A": "Planşet",
@@ -16669,7 +16669,7 @@ window.QUESTIONS_DB = [
     "id": "san-43-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "3-sinf Tasviriy sanʼat. Molbert",
+    "topic": "3-sinf Tasviriy sanʼat. Ustaxona jihozlari",
     "question": "Rassom rasm çiziş uçun mato yoki qoğozni qistirib qöyadigan uç oyoqli yoğoç dastgoh nima deb ataladi?",
     "options": {
       "A": "Rasm stoli",
@@ -16686,7 +16686,7 @@ window.QUESTIONS_DB = [
     "id": "san-44-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "4-sinf Tasviriy sanʼat. Avtoportret",
+    "topic": "4-sinf Tasviriy sanʼat. Portret janri",
     "question": "Rassom özining şaxsiy qiyofasini közgu orqali özi çizgan asar nima deb ataladi?",
     "options": {
       "A": "Karikatura",
@@ -16703,7 +16703,7 @@ window.QUESTIONS_DB = [
     "id": "san-45-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "5-sinf Tasviriy sanʼat. Meʼmorçilik (Arxitektura)",
+    "topic": "5-sinf Tasviriy sanʼat. Sanʼat turlari",
     "question": "Bino va inşootlarni gözal, qulay va mustahkam qilib loyihalaş va quriş sanʼati nima deyiladi?",
     "options": {
       "A": "Dizayn (badiiy loyihalaş)",
@@ -16720,7 +16720,7 @@ window.QUESTIONS_DB = [
     "id": "san-46-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "8-sinf Çizmaçilik. Sirkul vazifasi",
+    "topic": "8-sinf Çizmaçilik. Çizma asboblari",
     "question": "Çizmaçilikda aylanalar va yoylarni çiziş uçun qaysi asbob qöllaniladi?",
     "options": {
       "A": "Transportir",
@@ -16737,7 +16737,7 @@ window.QUESTIONS_DB = [
     "id": "san-47-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "8-sinf Çizmaçilik. Transportir vazifasi",
+    "topic": "8-sinf Çizmaçilik. Çizma asboblari",
     "question": "Çizmaçilikda burçaklarni graduslarda ölçaş va yasaş uçun qaysi asbob işlatiladi?",
     "options": {
       "A": "Kalka qoğozi",
@@ -16788,7 +16788,7 @@ window.QUESTIONS_DB = [
     "id": "san-50-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "7-sinf Tasviriy sanʼat. Havo perspektivasi",
+    "topic": "7-sinf Tasviriy sanʼat. Tasvirda masofa va çuqurlik",
     "question": "Uzoqdagi toğlar va daraxtlarning havo qatlami tufayli kökiş-zangori tusda va noaniqroq körinişi qanday perspektiva deb ataladi?",
     "options": {
       "A": "Çiziqli perspektiva",
@@ -16822,7 +16822,7 @@ window.QUESTIONS_DB = [
     "id": "san-53-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "8-sinf Çizmaçilik. Eskiz tuşunçasi",
+    "topic": "8-sinf Çizmaçilik. Çizma turlari",
     "question": "Çizmaçilik asboblaridan foydalanmasdan, közçamasi bilan nisbatlarga rioya qilgan holda qölda tez çiziladigan çizma nima deyiladi?",
     "options": {
       "A": "Texnik rasm",
@@ -16873,7 +16873,7 @@ window.QUESTIONS_DB = [
     "id": "san-56-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "7-sinf Tasviriy sanʼat. Sfumato uslubi",
+    "topic": "7-sinf Tasviriy sanʼat. Uyğoniş davri rassomlari",
     "question": "Leonardo da Vinçi tomonidan kaşf etilgan, yoruğlik va soya örtasidagi çegara çiziqlarini yöqotib, mayin buğsimon tumanlik hosil qiliş uslubi nima?",
     "options": {
       "A": "Grizayl",
@@ -16907,7 +16907,7 @@ window.QUESTIONS_DB = [
     "id": "san-58-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "8-sinf Çizmaçilik. Egri çiziqlar (lekalo)",
+    "topic": "8-sinf Çizmaçilik. Egri çiziqlar",
     "question": "Sirkul yordamida çizib bölmaydigan silliq egri çiziqlarni (ellips, parabola, evolventa) çiziş uçun qaysi maxsus asbob işlatiladi?",
     "options": {
       "A": "Uçburçaklik",
@@ -16924,7 +16924,7 @@ window.QUESTIONS_DB = [
     "id": "san-59-s6",
     "subject": "Tasviriy san'at",
     "grade_span": "1-9",
-    "topic": "9-sinf Çizmaçilik. Siniq qirqim",
+    "topic": "9-sinf Çizmaçilik. Qirqimlar",
     "question": "Ikki kesuvçi tekislik özaro burçak ostida kesişadigan murakkab qirqim qanday ataladi?",
     "options": {
       "A": "Qiya qirqim",
@@ -16962,10 +16962,10 @@ window.QUESTIONS_DB = [
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
     "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
-      "A": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş",
+      "A": "AI yozgan inşo yoki referatning bir neça sözini almaştirib, uni özining mualliflik işi sifatida topşiriş",
       "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
-      "C": "Barça dars işlanmalarini faqat sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik",
-      "D": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş"
+      "C": "Dars işlanmalarini sunʼiy intellektga yozdirib, ularni öqituvçi tahlili va tekşiruvidan ötkazmasdan darsda qöllaş",
+      "D": "AI dan foydalanganini sinfda aytmay, tayyor matnni öz kuzatuvi va xulosasi sifatida körsatiş"
     },
     "answer": "B",
     "explanation": "3-ILOVA: Akademik halollik sunʼiy intellekt vositalaridan olingan kontent manbasini şaffof körsatişni va plagiatga yöl qöymaslikni talab etadi.",
@@ -17920,7 +17920,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Egov",
       "B": "Burağiç",
-      "C": "Bolğa",
+      "C": "Duradgorlik bolğasi",
       "D": "Ombur"
     },
     "answer": "B",
@@ -17954,7 +17954,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Oçiq mis idişda, qopqoği oçiq holda",
       "B": "Temir tovada, qopqoğini oçib qöyib",
-      "C": "Plastmassa idişda, uzoq qaynatib",
+      "C": "Alyumin qozonda, suvni köp solib uzoq qaynatib",
       "D": "Emallangan idişda, qopqoği yopiq holda"
     },
     "answer": "D",
@@ -17969,7 +17969,7 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Texnologiya. Igna va töğnoğiç xavfsizligi",
     "question": "Tikuvçilik darslarida iş vaqtida igna va töğnoğiçlarni qayerga qadab qöyiş kerak?",
     "options": {
-      "A": "Kiyim yoqasiga qadab qöyiş",
+      "A": "Kiyimning yoqasi yoki yengiga qadab qöyiş",
       "B": "Maxsus ignadon (yostiqça)ga",
       "C": "Stol ustiga terib qöyiş",
       "D": "Mato çetiga qadab qöyiş"
@@ -17986,7 +17986,7 @@ window.QUESTIONS_DB = [
     "topic": "7-sinf Texnologiya. Simlarni tozalaş",
     "question": "Elektr simlarining ustki izolyatsiyasini tozalaşda simning metall tomirini kesib yubormaslik uçun qaysi maxsus asbob işlatiladi?",
     "options": {
-      "A": "Oşxona piçoği",
+      "A": "Oddiy oşxona yoki qalam piçoği",
       "B": "Uçi yassi ombur",
       "C": "Izolyatsiya tozalagiç",
       "D": "Yon kesgiç (bokorez)"
@@ -18005,7 +18005,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Ötkir uçini oldinga qaratib, oçiq holda",
       "B": "Tiğini özingizga qaratib, oçiq holda",
-      "C": "Stol ustiga oçiq holda qöyib berib",
+      "C": "Stol ustiga oçiq holda qöyib, olişni aytib qöyiş",
       "D": "Halqasini oldinga qilib, tiği yopiq holda"
     },
     "answer": "D",
@@ -18056,7 +18056,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Yupqa şpon qatlami",
       "B": "Yaxlit yoğoç brus",
-      "C": "Yelimlangan fanera",
+      "C": "Yelimlangan köp qatlamli fanera",
       "D": "Qipiqli plita (DSP, MDF)"
     },
     "answer": "D",
@@ -18073,7 +18073,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Dasturçi",
       "B": "Agronom",
-      "C": "Rassom",
+      "C": "Rassom-dizayner",
       "D": "Şifokor"
     },
     "answer": "A",
@@ -18085,7 +18085,7 @@ window.QUESTIONS_DB = [
     "id": "tex-52-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "9-sinf Texnologiya. Zanjirli va tasmali uzatmalar",
+    "topic": "9-sinf Texnologiya. Mexanik uzatmalar",
     "question": "Velosiped pedali aylanişini orqa ğildirakka uzatişda qanday mexanik uzatma turi qöllaniladi?",
     "options": {
       "A": "Tişli reykali uzatma",
@@ -18119,12 +18119,12 @@ window.QUESTIONS_DB = [
     "id": "tex-54-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "9-sinf Texnologiya. Transformator vazifasi",
+    "topic": "9-sinf Texnologiya. Elektr qurilmalari",
     "question": "Özgaruvçan tok zanjirida kuçlanişni oşiriş yoki pasaytiriş uçun qaysi elektromagnit qurilma işlatiladi?",
     "options": {
       "A": "Transformator",
       "B": "Rezistor",
-      "C": "Diod",
+      "C": "Elektromagnit rele",
       "D": "Kondensator"
     },
     "answer": "A",
@@ -18139,7 +18139,7 @@ window.QUESTIONS_DB = [
     "topic": "9-sinf Texnologiya. Loyihalaş bosqiçlari",
     "question": "Texnologik ijodiy loyihani bajarişning birinçi bosqiçi nima bilan boşlanadi?",
     "options": {
-      "A": "Material va asboblarni sotib oliş",
+      "A": "Kerakli material va asboblarni dökondan sotib oliş",
       "B": "Muammoni aniqlab, buyum ğoyasini tanlaş",
       "C": "Buyumni tayyorlab, narxini belgilaş",
       "D": "Tayyor buyum haqida hisobot yoziş"
@@ -18193,7 +18193,7 @@ window.QUESTIONS_DB = [
       "A": "Optik közgu va linzalar orqali",
       "B": "Kompyuter dasturi (G-kod) orqali",
       "C": "Gidravlik nasos bosimi orqali",
-      "D": "Faqat qöl dastagi yordamida"
+      "D": "Operator qöl dastagi va pedal yordamida"
     },
     "answer": "B",
     "explanation": "CNC dastgohida keskiç harakati kompyuter dasturi (G-kod) bilan avtomatik boşqariladi.",
@@ -18204,7 +18204,7 @@ window.QUESTIONS_DB = [
     "id": "tex-59-s6",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "9-sinf Texnologiya. Kompozit materiallar",
+    "topic": "9-sinf Texnologiya. Zamonaviy materiallar",
     "question": "Ikki yoki undan ortiq xossalari turliça bölgan materiallarni biriktirib, öta yengil va mustahkam buyumlar tayyorlaşda işlatiladigan zamonaviy materiallar nima deyiladi?",
     "options": {
       "A": "Uglerodli oddiy pölat",
@@ -18225,8 +18225,8 @@ window.QUESTIONS_DB = [
     "question": "Mahsulot tannarxiga quyidagi xarajatlardan qaysi töplam töliq kiradi?",
     "options": {
       "A": "Bozordagi narx va ustaning xohişi",
-      "B": "Faqat xomaşyo va materiallar xarajati",
-      "C": "Faqat transport va saqlaş xarajatlari",
+      "B": "Xomaşyo, materiallar va ularni dökondan olib keliş xarajati",
+      "C": "Transport va saqlaş xarajatlari hamda sotuvçi foydasi",
       "D": "Materiallar, energiya, iş haqi, amortizatsiya"
     },
     "answer": "D",
@@ -18242,10 +18242,10 @@ window.QUESTIONS_DB = [
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
     "question": "Taʼlim jarayonida generativ sunʼiy intellekt (ChatGPT, Ustoz AI) vositalaridan foydalanişda «akademik halollik» tamoyili nimani talab qiladi?",
     "options": {
-      "A": "Sunʼiy intellektdan foydalanişni sinfda butunlay yaşirin saqlaş",
+      "A": "AI dan foydalanganini sinfda aytmay, tayyor matnni öz kuzatuvi va xulosasi sifatida körsatiş",
       "B": "AI yaratgan maʼlumot yoki ğoyadan foydalanilganda manbani oçiq körsatiş va mualliflik huquqini hurmat qiliş",
-      "C": "AI yozgan inşo yoki referatni özining mualliflik işi sifatida töğridan-töğri topşiriş",
-      "D": "Barça dars işlanmalarini faqat sunʼiy intellektga yozdirib, öqituvçi tahlilidan ötkazmaslik"
+      "C": "AI yozgan inşo yoki referatning bir neça sözini almaştirib, uni özining mualliflik işi sifatida topşiriş",
+      "D": "Dars işlanmalarini sunʼiy intellektga yozdirib, ularni öqituvçi tahlili va tekşiruvidan ötkazmasdan darsda qöllaş"
     },
     "answer": "B",
     "explanation": "3-ILOVA: Akademik halollik sunʼiy intellekt vositalaridan olingan kontent manbasini şaffof körsatişni va plagiatga yöl qöymaslikni talab etadi.",
@@ -18259,8 +18259,8 @@ window.QUESTIONS_DB = [
     "topic": "3-mavzu: Pedagogik faoliyatda sunʼiy intellektdan foydalanişning etik va huquqiy asoslari",
     "question": "Sunʼiy intellekt modellarida uçraydigan «gallyutsinatsiya» (hallucination) tuşunçasi nimani anglatadi?",
     "options": {
-      "A": "Dasturning tez va xatosiz işlaş körsatkiçining keskin ortişi",
-      "B": "Öquvçining kompyuter oldida uzoq ötirib çarçab qolişi",
+      "A": "Dasturning tez va xatosiz işlaş körsatkiçi keskin ortib, javoblar avvalgidan aniqroq bölişi",
+      "B": "Öquvçining kompyuter oldida uzoq ötirib, diqqati va közi çarçab qolişi",
       "C": "Tizimning töqima, haqiqatga mos kelmaydigan maʼlumotni işonçli ohangda berişi",
       "D": "Matn şrifti va formatining ekranda buzilib körinişi"
     },
@@ -19472,7 +19472,7 @@ window.QUESTIONS_DB = [
       "A": "«Weil» bilan boşlangan ergaş gapda tuslangan feʼl ikkinçi öringa ötadi, «da» bilan esa gap oxirida keladi",
       "B": "«Da» faqat ötgan zamondagi sababni bildiradi, «weil» esa faqat hozirgi zamondagi gaplarda işlatiladi",
       "C": "«Da» köpinça tinglovçiga oldindan maʼlum bölgan sababni ifodalab, boş gapdan oldin keladi",
-      "D": "«Da» faqat oğzaki nutqda, «weil» esa faqat rasmiy yozma nutqda işlatiladi, boşqa farq yöq"
+      "D": "«Da» oğzaki nutqda, «weil» esa rasmiy yozma nutqda köproq işlatiladi, maʼno farqi yöq"
     },
     "explanation": "«Da» köproq maʼlum sababni bildiradi va odatda gap boşida keladi (Da es regnet, bleiben wir zu Hause); ikkala boğlovçida ham tuslangan feʼl gap oxirida turadi.",
     "answer": "C"
@@ -20703,7 +20703,7 @@ window.QUESTIONS_DB = [
     "id": "fr-16-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Fransuz tili: Söroq olmoşlari (lequel / laquelle)",
+    "topic": "Fransuz tili: Söroq olmoşlari",
     "grades": "1-11",
     "question": "«J'ai deux stylos. _____ préfères-tu ?» (le stylo — erkak jinsi, birlik) böş joyga nima qöyiladi?",
     "options": {
@@ -20914,7 +20914,7 @@ window.QUESTIONS_DB = [
     "id": "fr-29-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Fransuz tili: Nisbiy olmoş «auquel»",
+    "topic": "Fransuz tili: Nisbiy olmoşlar",
     "grades": "1-11",
     "question": "Gapni töldiring: «Le projet _____ je pense depuis longtemps est enfin prêt.» (penser à qch)",
     "options": {
@@ -20978,7 +20978,7 @@ window.QUESTIONS_DB = [
     "id": "fr-33-s6",
     "session": 6,
     "subject": "Fransuz tili",
-    "topic": "Fransuz tili: Körsatiş olmoşlari (celui, celle)",
+    "topic": "Fransuz tili: Körsatiş olmoşlari",
     "grades": "1-11",
     "question": "Gapni töldiring: «Ce n'est pas mon stylo, c'est _____ de Paul.»",
     "options": {
@@ -21952,7 +21952,7 @@ window.QUESTIONS_DB = [
     "topic": "6-sinf Vatan tuyğusi. Taʼlim va tarbiya uyğunligi",
     "question": "Maʼrifatparvar Abdulla Avloniy taʼlim va tarbiya haqida qanday maşhur fikrni bildirgan?",
     "options": {
-      "A": "Ilm va hunar insonning faqat moddiy farovonligini va jamiyatdagi mavqeini taʼminlovçi asosiy vositadir",
+      "A": "Ilm va hunar insonning moddiy farovonligini va jamiyatdagi mavqeini taʼminlovçi asosiy vositadir",
       "B": "Taʼlim insonning aqlini, tarbiya esa faqat jismoniy kuçini çiniqtiradi",
       "C": "Tarbiya va taʼlim bir-biridan mustaqil holda olib borilişi zarur",
       "D": "Tarbiya biz uçun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir"
@@ -21971,8 +21971,8 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Öz ötmişini, buyuk ajdodlar merosini bilib, kelajakka ongli intiladi",
       "B": "Faqat qadimiy yodgorliklarni öqib-örganiş bilan çegaralanib qoladi",
-      "C": "Ötmişdagi barça anʼanalarni zamonaviy hayotga özgartirişsiz köçiradi",
-      "D": "Tarixiy voqealarni faqat sanalar va ismlar röyxati sifatida yodlab oladi"
+      "C": "Ötmişdagi anʼanalarni zamonaviy hayotga özgarişsiz köçiradi",
+      "D": "Tarixiy voqealarni sanalar va ismlar röyxati sifatida yodlab oladi"
     },
     "answer": "A",
     "explanation": "Tarixiy xotira insonni özligini anglaşga, ajdodlar merosiga sodiq qolib, yurt ravnaqiga hissa qöşişga örgatadi.",
@@ -21987,8 +21987,8 @@ window.QUESTIONS_DB = [
     "question": "Milliy istiqlol ğoyasining boş maqsadi töğri körsatilgan qatorni toping:",
     "options": {
       "A": "Ozod va obod Vatan, erkin va farovon hayot barpo etiş",
-      "B": "Faqat sanoat korxonalari sonini köpaytiriş",
-      "C": "Barça sohada çet el andazalarini töliq köçiriş",
+      "B": "Sanoat korxonalari sonini köpaytiriş",
+      "C": "Çet el andazalarini ijtimoiy hayotga köçiriş",
       "D": "Faqatgina maʼmuriy boşqaruvni kuçaytiriş"
     },
     "answer": "A",
@@ -22105,10 +22105,10 @@ window.QUESTIONS_DB = [
     "topic": "9-sinf Milliy istiqlol ğoyasi. Diniy bağrikenglik",
     "question": "Özbekistonda diniy bağrikenglik (tolerantlik) tamoyili qanday taʼminlanadi?",
     "options": {
-      "A": "Diniy eʼtiqodlarni butunlay taqiqlaş orqali",
+      "A": "Diniy eʼtiqodlarni çeklaş orqali",
       "B": "Turli din va eʼtiqod vakillarining tinç-totuv yaşaşi va qonun oldida tengligi bilan",
       "C": "Faqat bir dinga erkinlik beriş orqali",
-      "D": "Mamlakatdagi barça diniy konfessiyalarni yagona davlat taşkilotiga majburiy birlaştiriş orqali"
+      "D": "Diniy konfessiyalarni yagona davlat taşkilotiga majburiy birlaştiriş orqali"
     },
     "answer": "B",
     "explanation": "Konstitutsiyamizga binoan, barça diniy konfessiyalar qonun oldida teng bölib, bağrikenglik yurtimizdagi tinçlik asosidir.",
@@ -22140,7 +22140,7 @@ window.QUESTIONS_DB = [
     "question": "Şarq maʼnaviyatida «Kattaga hurmat, kiçikka izzat» qoidasi nima uçun muhim hisoblanadi?",
     "options": {
       "A": "Avlodlar örtasidagi uzviylik, mehr-oqibat va jamiyatdagi totuvlikni saqlab qoliş uçun",
-      "B": "Kattalarga har qanday vaziyatda sözsiz böysuniş majburiyatini kiçiklar zimmasiga yuklaş uçun",
+      "B": "Kattalarga har qanday vaziyatda böysuniş majburiyatini kiçiklar zimmasiga yuklaş uçun",
       "C": "Faqatgina rasmiy marosimlarda körsatiş uçun",
       "D": "Kiçiklarning huquqlarini çeklaş uçun"
     },
@@ -22326,7 +22326,7 @@ window.QUESTIONS_DB = [
     "id": "tarb-29-s6",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "Tarbiya. Abdulla Avloniy va axloq taʼlimi",
+    "topic": "Tarbiya. Abdulla Avloniy merosi",
     "question": "Abdulla Avloniy xulqlarni «yaxşi xulqlar» va «yomon xulqlar»ga ajratib tuşuntirgan asari qaysi?",
     "options": {
       "A": "«Qutadğu bilig» (Baxtga eltuvçi bilim)",
@@ -25349,7 +25349,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "BFS — stek (yoki rekursiya); DFS — navbat",
       "B": "BFS — navbat; DFS — stek (yoki rekursiya)",
-      "C": "Ikkalasi ham faqat navbatdan (queue) foydalanadi",
+      "C": "Ikkalasi ham navbatdan (queue) foydalanadi",
       "D": "Ikkalasi ham faqat stekdan (stack) foydalanadi"
     },
     "answer": "B",
@@ -25381,9 +25381,9 @@ window.QUESTIONS_DB = [
     "topic": "DTM va Milliy standart: Maʼlumotlar tuzilmasi",
     "question": "Grafni qöşnilik matritsasi (adjacency matrix) va qöşnilik röyxati (adjacency list) bilan ifodalaş qanday farqlanadi va qaysi birini qaçon tanlaş kerak?",
     "options": {
-      "A": "Röyxat har doim afzal: u heç qaçon matritsadan köp xotira olmaydi va qirrani O(1) da tekşiradi",
+      "A": "Röyxat afzal: u matritsadan kam xotira oladi va qirrani O(1) da tekşiradi",
       "B": "Matritsa O(V²) xotira oladi, qirrani O(1) da tekşiradi (ziç graf); röyxat O(V+E) xotira oladi (siyrak graf)",
-      "C": "Matritsa har doim afzal: u O(V+E) xotira oladi, qirrani O(1) da tekşiradi va siyrak graflarga mos keladi",
+      "C": "Matritsa afzal: u O(V+E) xotira oladi, qirrani O(1) da tekşiradi va siyrak graflarga mos keladi",
       "D": "Ikkala usul bir xil xotira (O(V²)) va bir xil tezlikka ega, tanlov faqat dasturçining odatiga boğliq"
     },
     "answer": "B",
@@ -25398,8 +25398,8 @@ window.QUESTIONS_DB = [
     "topic": "DTM va Milliy standart: Maʼlumotlar tuzilmasi",
     "question": "Interval tree va segment tree örtasidagi farq nima va interval tree qaçon afzal?",
     "options": {
-      "A": "Interval tree va segment tree aynan bir xil tuzilma bölib, ular faqat turli adabiyotlarda turliça nomlanadi",
-      "B": "Interval tree faqat sonli oraliqlarni, segment tree esa faqat matnli (satrli) oraliqlarni saqlaydi va qidiradi",
+      "A": "Interval tree va segment tree bir xil tuzilma bölib, turli adabiyotlarda turliça nomlanadi",
+      "B": "Interval tree sonli oraliqlarni, segment tree esa matnli (satrli) oraliqlarni saqlaydi va qidiradi",
       "C": "Interval tree oraliqlarni saqlaydi, nuqtani qamraganlarini O(log n + k) da topadi; segment tree massiv sörövlari uçun",
       "D": "Segment tree har qanday masalada interval tree dan tezroq işlaydi, interval tree esa faqat öquv maqsadida öqitiladi"
     },
@@ -25415,7 +25415,7 @@ window.QUESTIONS_DB = [
     "topic": "DTM va Milliy standart: Dasturlaş asoslari",
     "question": "Funksiya parametri (parameter) va argumenti (argument) örtasidagi farq nima?",
     "options": {
-      "A": "Parametr faqat son qiymat qabul qiladi, argument esa faqat matn (satr) qiymat qabul qiladi",
+      "A": "Parametr son qiymat, argument esa matn (satr) qiymat qabul qiladigan özgaruvçi",
       "B": "Ular bir xil tuşunça bölib, heç qanday farqi yöq — ikkalasi ham bir narsani bildiradi",
       "C": "Argument — funksiya taʼrifidagi nom; parametr — funksiya çaqirilganda beriladigan qiymat",
       "D": "Parametr — funksiya taʼrifidagi nom; argument — funksiya çaqirilganda beriladigan qiymat"
@@ -25433,9 +25433,9 @@ window.QUESTIONS_DB = [
     "question": "Python tilida özgaruvçan (mutable) va özgarmas (immutable) obyektlar funksiyaga argument sifatida berilganda farq qanday namoyon böladi?",
     "options": {
       "A": "List, dict funksiya içida joyida özgartirilsa, asl obyekt ham özgaradi; int, str, tuple esa özgarmaydi",
-      "B": "Ikkala tur ham funksiya içida özgartirilsa, taşqaridagi asl obyekt har doim bir xil tarzda özgaradi",
+      "B": "Ikkala tur ham funksiya içida özgartirilsa, taşqaridagi asl obyekt ham xuddi şunday özgaradi",
       "C": "Özgaruvçan obyektlarni (list, dict) funksiyaga argument sifatida beriş umuman mumkin emas, xato beradi",
-      "D": "Ikkala tur ham funksiyaga nusxa sifatida beriladi, şu sabab taşqaridagi asl obyekt heç qaçon özgarmaydi"
+      "D": "Ikkala tur ham funksiyaga nusxa sifatida beriladi, şu sabab taşqaridagi asl obyekt özgarmay qoladi"
     },
     "answer": "A",
     "explanation": "Python obyektga havola uzatadi: list yoki dict funksiya içida joyida özgartirilsa (masalan, append), asl obyekt ham özgaradi; int, str, tuple özgartirib bölmaydi — yangi obyekt yaratiladi.",
@@ -26407,7 +26407,7 @@ window.QUESTIONS_DB = [
     "id": "tm-fiz-6-6",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "DTM va Milliy standart: Dinamika (Nyuton qonunlari, kuçlar)",
+    "topic": "DTM va Milliy standart: Dinamika (inersiya, kuçlar)",
     "question": "Inersiya qonuni kim tomonidan taʼriflangan?",
     "options": {
       "A": "Galiley va Nyuton",
@@ -28289,7 +28289,7 @@ window.QUESTIONS_DB = [
     "question": "Özbek tilida böğin köçirişda asosiy qoida qanday?",
     "options": {
       "A": "Sözning istalgan harfidan keyin ajratib köçiriladi",
-      "B": "Faqat özak bilan qöşimça çegarasidan köçiriladi",
+      "B": "Özak bilan qöşimça çegarasidan köçiriladi",
       "C": "Böğinga qarab köçiriladi, bitta harf satrda qoldirilmaydi",
       "D": "Faqat ikki harfli qismlar keyingi satrga köçiriladi"
     },
@@ -28441,7 +28441,7 @@ window.QUESTIONS_DB = [
     "topic": "DTM va Milliy standart: Leksikologiya",
     "question": "Kasb-hunar sözlari (professionalizmlar) va terminlarning asosiy farqi nimada?",
     "options": {
-      "A": "Ular orasida heç qanday farq yöq, ikkalasi bir xil tuşunça",
+      "A": "Ular sinonim atamalar, ikkalasi bir xil tuşunçani bildiradi",
       "B": "Terminlar faqat tibbiyotda, professionalizmlar faqat dehqonçilikda qöllanadi",
       "C": "Termin ilmiy sohada qatʼiy maʼnoda, professionalizm kasb egalari nutqida qöllanadi",
       "D": "Professionalizmlar davlat standartida belgilangan, terminlar belgilanmagan"
@@ -28594,8 +28594,8 @@ window.QUESTIONS_DB = [
     "topic": "DTM va Milliy standart: Grafika va orfografiya (imlo qoidalari)",
     "question": "Regressiv assimilyatsiya va progressiv assimilyatsiya örtasidagi farq?",
     "options": {
-      "A": "Regressivda tovuş faqat söz boşida, progressivda esa faqat söz oxirida özgaradi",
-      "B": "Progressiv assimilyatsiya faqat unlilarda, regressivi esa faqat undoşlarda yuz beradi",
+      "A": "Regressivda tovuş söz boşida, progressivda esa söz oxirida özgaradi",
+      "B": "Progressiv assimilyatsiya unlilarda, regressivi esa undoşlarda yuz beradi",
       "C": "Ikkalasi bitta hodisaning turli nomlari, ular örtasida heç qanday farq yöq",
       "D": "Regressivda keyingi tovuş oldingisini, progressivda oldingisi keyingisini özgartiradi"
     },
@@ -31472,7 +31472,7 @@ window.QUESTIONS_DB = [
     "question": "Xorda «zanjirli nafas» usuli nima uçun qöllanadi?",
     "options": {
       "A": "Uzun ibora uzilmasligi uçun nafas navbat bilan olinadi",
-      "B": "Hamma bir vaqtda nafas olib, ovozni kuçaytiradi",
+      "B": "Xor bir vaqtda nafas olib, ovozni kuçaytiradi",
       "C": "Har taktdan keyin butun xor birga nafas oladi",
       "D": "Faqat yakkaxon kuplet oxirida nafas oladi"
     },
@@ -36695,7 +36695,7 @@ window.QUESTIONS_DB = [
     "question": "Natural xöjalikning asosiy belgisi qaysi?",
     "image": null,
     "options": {
-      "A": "Barça hisob-kitob bank orqali böladi",
+      "A": "Hisob-kitoblar bank orqali amalga oşiriladi",
       "B": "Mahsulot butunlay eksport qilinadi",
       "C": "Mahsulot öz ehtiyoji uçun işlab çiqariladi",
       "D": "Mahsulot bozor uçun işlab çiqariladi"
@@ -37739,8 +37739,8 @@ window.QUESTIONS_DB = [
     "question": "Tadbirkor biznesni yuritişda qanday hujjatlarni yuritadi?",
     "image": null,
     "options": {
-      "A": "Faqat reklama buyurtmalari daftari",
-      "B": "Faqat oğzaki kelişuvlar va vaʼdalar",
+      "A": "Reklama buyurtmalari daftari",
+      "B": "Oğzaki kelişuvlar va vaʼdalar",
       "C": "Faqat mahsulot narxlari röyxati",
       "D": "Şartnomalar va moliyaviy hisobotlar"
     },
@@ -39809,7 +39809,7 @@ window.QUESTIONS_DB = [
     "question": "Tajribada özgaruvçilarni boşqariş nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Natijaga taʼsir etişi mumkin bölgan barça omillarni birdaniga özgartiriş",
+      "A": "Natijaga taʼsir etişi mumkin bölgan bir neça omilni birdaniga özgartiriş",
       "B": "Faqat kutilgan natija çiqqan ölçovlarni jadvalga kiritib, qolganini taşlaş",
       "C": "Har bir guruhga turli miqdordagi namuna va turli asboblarni berib qöyiş",
       "D": "Bitta omilni özgartirib, qolgan şart-şaroitni bir xil saqlaş"
@@ -42059,7 +42059,7 @@ window.QUESTIONS_DB = [
     "question": "Tajribada özgaruvçilarni boşqariş nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Barça omillarni bir vaqtda özgartirib, kuçli taʼsir oliş",
+      "A": "Bir neça omilni bir vaqtda özgartirib, kuçli taʼsir oliş",
       "B": "Faqat boğliq özgaruvçini özgartirib, natijani kuzatiş",
       "C": "Mustaqil özgaruvçini özgartirmay, ölçovlar sonini oşiriş",
       "D": "Bitta omilni özgartirib, qolganini doimiy saqlaş"
@@ -42074,16 +42074,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "KRS 7-mavzu: Tadqiqotçilik könikmalari",
-    "question": "Gipoteza nima?",
+    "question": "Quyidagilardan qaysi biri töğri tuzilgan, kuzatuv bilan tekşirib böladigan geografik gipoteza?",
     "image": null,
     "options": {
-      "A": "Kuzatuvlar asosida tasdiqlangan va umumlaştirilgan qonun",
-      "B": "Tajriba natijalarini jamlovçi yakuniy xulosa",
-      "C": "Tekşiriladigan asosli ilmiy taxmin",
-      "D": "Tadqiqot mavzusini belgilab beruvçi savol"
+      "A": "Toğlar çiroyli bölgani uçun sayyohlar ularga köproq boradi",
+      "B": "Iqlim Yer yuzidagi eng muhim va eng qiziqarli geografik omil",
+      "C": "Dengiz sathidan balandlik ortgan sari havo harorati pasayadi",
+      "D": "Kelajakdagi ob-havo tasodifiy özgaradi, uni oldindan aytib bölmaydi"
     },
     "answer": "C",
-    "explanation": "Gipoteza – tekşiriladigan ilmiy taxmin.",
+    "explanation": "Gipoteza — kuzatuv yoki ölçov bilan tekşirib böladigan, ikki özgaruvçi (balandlik va harorat) orasidagi boğliqlikni aytadigan taxmin. Qolganlari baho, umumiy fikr yoki tekşirib bölmaydigan daʼvo.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -42511,7 +42511,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Rejada şartli belgilar işlatilmaydi, xaritada işlatiladi",
       "B": "Xaritada daraja töri va proyeksiya bor, rejada yöq",
-      "C": "Xaritada faqat tabiiy, rejada faqat inson yaratgan obyektlar körsatiladi",
+      "C": "Xaritada tabiiy, rejada esa inson yaratgan obyektlar körsatiladi",
       "D": "Rejada masştab körsatilmaydi, xaritada esa albatta körsatiladi"
     },
     "answer": "B",
@@ -42779,7 +42779,7 @@ window.QUESTIONS_DB = [
     "question": "Tajribada özgaruvçilarni boşqariş nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Natijaga taʼsir etişi mumkin bölgan barça omillarni birdaniga özgartiriş",
+      "A": "Natijaga taʼsir etişi mumkin bölgan bir neça omilni birdaniga özgartiriş",
       "B": "Faqat kutilgan natija çiqqan ölçovlarni jadvalga kiritib, qolganini taşlaş",
       "C": "Bitta omilni özgartirib, qolgan şart-şaroitni bir xil saqlaş",
       "D": "Har bir guruhga turli hajmdagi eritma va turli asboblarni berib qöyiş"
@@ -44399,8 +44399,8 @@ window.QUESTIONS_DB = [
     "question": "Özbekistonda jinoiy javobgarlik qaysi yoşdan boşlanadi?",
     "image": null,
     "options": {
-      "A": "18 yoşdan, barça jinoyatlar uçun bir xil",
-      "B": "14 yoşdan, barça jinoyatlar uçun bir xil",
+      "A": "18 yoşdan, ayrim jinoyatlar uçun 16 yoşdan",
+      "B": "15 yoşdan, oğir jinoyatlar uçun 14 yoşdan",
       "C": "16 yoşdan, ayrim jinoyatlar uçun ertaroq",
       "D": "12 yoşdan, oğir jinoyatlar uçun 10 yoşdan"
     },
@@ -47117,10 +47117,10 @@ window.QUESTIONS_DB = [
     "question": "Tolerantlik nima?",
     "image": null,
     "options": {
-      "A": "Har qanday fikrga sözsiz qöşilib, öz nuqtai nazaridan voz keçiş",
+      "A": "Boşqalar fikriga qöşilib, öz nuqtai nazaridan voz keçiş",
       "B": "Boşqalarning fikri, eʼtiqodi va madaniyatini hurmat qiliş",
       "C": "Faqat öz fikrini himoya qilib, boşqaça qaraşlarni rad etiş",
-      "D": "Kelişmovçilik paytida muloqotdan butunlay çetlaniş"
+      "D": "Kelişmovçilik paytida muloqotdan çetlanib, bahsni töxtatiş"
     },
     "answer": "B",
     "explanation": "Tolerantlik – hurmat va bağrikenglik.",
@@ -48629,9 +48629,9 @@ window.QUESTIONS_DB = [
     "question": "Iqtisodiy tahlilda «boşqa şaroitlar teng bölganda» (ceteris paribus) şarti nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Barça omillar bir vaqtda özgaradi deb hisoblanadi",
+      "A": "Omillar bir vaqtda özgaradi deb hisoblanadi",
       "B": "Bitta omil özgaradi, qolganlari özgarmas deb olinadi",
-      "C": "Natija faqat narx omiliga boğliq ekani isbotlangan böladi",
+      "C": "Natija narx omiliga boğliq ekani isbotlangan deb olinadi",
       "D": "Tahlil faqat bir xil şaroitdagi bozorlarda ötkaziladi"
     },
     "answer": "B",
@@ -48644,16 +48644,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "KRS 7-mavzu: Tadqiqotçilik könikmalari",
-    "question": "Iqtisodiy gipoteza nima?",
+    "question": "Quyidagilardan qaysi biri maʼlumot bilan tekşirib böladigan iqtisodiy gipoteza?",
     "image": null,
     "options": {
-      "A": "Rasmiy statistikada qayd etilgan iqtisodiy körsatkiç",
-      "B": "Davlat tomonidan tasdiqlangan iqtisodiy rivojlaniş rejasi",
-      "C": "Köp yillik kuzatuv bilan isbotlangan iqtisodiy qonun",
-      "D": "Maʼlumot yoki kuzatuv bilan tekşiriladigan taxmin"
+      "A": "Iqtisodiyot jamiyatdagi eng muhim va eng qiziqarli soha",
+      "B": "Bozordagi narxlar tasodifiy özgaradi, ularni oldindan aytib bölmaydi",
+      "C": "Non narxi pasaysa, mahalla dökonida non sotuvi ortadi",
+      "D": "Tadbirkorlar mehnatkaş bölgani uçun köp foyda topadi"
     },
-    "answer": "D",
-    "explanation": "Gipoteza maʼlumotlar bilan tekşiriladi.",
+    "answer": "C",
+    "explanation": "Gipoteza — maʼlumot bilan tekşirib böladigan, ikki özgaruvçi (narx va sotuv hajmi) orasidagi boğliqlikni aytadigan taxmin. Qolganlari baho yoki tekşirib bölmaydigan fikr.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -49094,16 +49094,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "KRS 7-mavzu: Tadqiqotçilik könikmalari",
-    "question": "Biznes-gipoteza nima?",
+    "question": "Quyidagilardan qaysi biri sinov bilan tekşirib böladigan biznes-gipoteza?",
     "image": null,
     "options": {
-      "A": "Allaqaçon isbotlangan, tekşiruv talab qilmaydigan qoida",
-      "B": "Mijoz xatti-harakati haqida sinov bilan tekşiriladigan taxmin",
-      "C": "Tadbirkorning kelgusi yil uçun belgilagan foyda reja-topşiriği",
-      "D": "Sörov natijalaridan çiqarilgan va yakuniy deb qabul qilingan xulosa"
+      "A": "Biznes qiliş qiziqarli, şuning uçun köpçilik tadbirkor bölişi kerak",
+      "B": "Yetkazib beriş bepul bölsa, onlayn buyurtmalar soni ortadi",
+      "C": "Mijozlarning xohişini oldindan bilib bölmaydi, bozor tasodifiy",
+      "D": "Yaxşi mahsulot reklamasiz ham albatta sotiladi"
     },
     "answer": "B",
-    "explanation": "Biznes-gipoteza — mijoz yoki bozor haqidagi taxmin; u sörov, sinov yoki sotuv maʼlumoti bilan tekşiriladi.",
+    "explanation": "Biznes-gipoteza — sinov yoki maʼlumot bilan tekşirib böladigan, ikki özgaruvçi (yetkazib beriş narxi va buyurtmalar soni) orasidagi boğliqlik haqidagi taxmin.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -110261,7 +110261,7 @@ window.QUESTIONS_DB = [
     "question": "Formativ baholaşning summativ baholaşdan asosiy farqi nimada?",
     "image": null,
     "options": {
-      "A": "Formativ baholaş faqat yozma test şaklida ötkaziladi",
+      "A": "Formativ baholaş yozma test şaklida ötkazilib, ball qöyiladi",
       "B": "Öqiş jarayonida ötkazilib, keyingi qadamni belgilaydi",
       "C": "Formativ baho çorak bahosini aniqlaşning yagona asosi böladi",
       "D": "Formativ baholaş faqat bölim yoki çorak oxirida ötkaziladi"
@@ -110297,7 +110297,7 @@ window.QUESTIONS_DB = [
     "question": "Öquvçilarning özaro baholaşi adolatli bölişi uçun eng muhim şart qaysi?",
     "image": null,
     "options": {
-      "A": "Ballarni faqat aʼloçi öquvçilar qöyişi",
+      "A": "Ballarni sinfdagi aʼloçi öquvçilar qöyişi",
       "B": "Baholaşni sinf oldida ovoz beriş orqali ötkaziş",
       "C": "Oldindan kelişilgan mezon va ballni dalil bilan izohlaş",
       "D": "Har bir öquvçi faqat özi tanlagan döstining işini baholaşi"
@@ -110441,7 +110441,7 @@ window.QUESTIONS_DB = [
     "question": "Tumandagi bolalar kiyimi dökoni uçun talabni örganiş maqsadida sörov qayerda ötkazilsa, tanlanma eng xolis böladi?",
     "image": null,
     "options": {
-      "A": "Faqat dökonning doimiy mijozlari orasida",
+      "A": "Dökonning doimiy mijozlari orasida",
       "B": "Turli mahallalarda tasodifiy tanlangan ota-onalar orasida",
       "C": "Dökon egasining tanişlari va qarindoşlari orasida",
       "D": "Faqat ijtimoiy tarmoqdagi dökon sahifasi obunaçilari orasida"
