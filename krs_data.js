@@ -512,7 +512,7 @@ function checkSubjectKrsNotice(subjectName) {
       <div class="notice-icon">📅</div>
       <div style="flex: 1; min-width: 0;">
         <b>Navbatdagi KRS: ${status.nextSession.label} (${status.nextSession.num}-mashg'ulot)</b>
-        <p>Tadbirga qadar <b>${status.daysUntilNext} kun</b> qoldi. 4-mashg'ulot rasmiy testlari faol va ochiq.</p>
+        <p>Tadbirga qadar <b>${status.daysUntilNext} kun</b> qoldi. Rasmiy testlar faol va ochiq.</p>
       </div>
     `;
     noticeEl.style.display = 'flex';

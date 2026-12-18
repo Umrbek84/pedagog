@@ -1582,7 +1582,7 @@ async function handleValidateAndOpenPinModal(e) {
   let school = schoolSelect ? schoolSelect.value : '';
   if (school === 'CUSTOM_SCHOOL') school = customSchoolInput ? customSchoolInput.value.trim() : '';
   if (!school) {
-    alert("Ta'lim muassasasi (maktab)ni tanlang yoki nomini kiriting!");
+    alert("Taʼlim muassasasi (maktab)ni tanlang yoki nomini kiriting!");
     schoolSelect?.focus();
     return;
   }
@@ -3974,7 +3974,7 @@ function exportTeachersListCSV() {
     return;
   }
   const q = v => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
-  let csv = "sep=;\n№;Pedagog F.I.Sh.;Ta'lim muassasasi;KRS fani;To'plangan ball;Foiz;Qoidabuzarlik;Natija\n";
+  let csv = "sep=;\n№;Pedagog F.I.Sh.;Taʼlim muassasasi;KRS fani;To'plangan ball;Foiz;Qoidabuzarlik;Natija\n";
   monitoringFilteredList.slice().sort((a, b) =>
     compareSchoolsNatural(a.school, b.school) || a.name.localeCompare(b.name, 'uz')
   ).forEach((r, idx) => {
@@ -4035,7 +4035,7 @@ async function exportMonitoringExcel(isFullOverall = false) {
     if (schoolVal !== 'ALL') filterParts.push(schoolVal);
     if (subjectVal !== 'ALL') filterParts.push(monSubjectLabel(subjectVal));
     if (statusVal !== 'ALL') {
-      const stLabels = { PASSED: 'Topshirganlar', MISSING: 'Topshirmaganlar', EXCELLENT: "A'lo (86%+)", LOW: 'Qoniqarsiz (0-55%)', BLOCKED: 'Bloklanganlar' };
+      const stLabels = { PASSED: 'Topshirganlar', MISSING: 'Topshirmaganlar', EXCELLENT: "Aʼlo (86%+)", LOW: 'Qoniqarsiz (0-55%)', BLOCKED: 'Bloklanganlar' };
       filterParts.push(stLabels[statusVal] || statusVal);
     }
     const filterSummary = filterParts.join(' • ');
@@ -4116,7 +4116,7 @@ async function exportMonitoringExcel(isFullOverall = false) {
 
     // 1. PEDAGOGLAR RO'YXATI
     const ws1 = wb.addWorksheet("Pedagoglar_Royxati");
-    const h1 = ["№", "Pedagog F.I.Sh.", "Ta'lim muassasasi", "KRS fani", "Mashg'ulot", "Ball", "Jami", "Foiz (%)", "Qoidabuzarlik", "Holat / Natija"];
+    const h1 = ["№", "Pedagog F.I.Sh.", "Taʼlim muassasasi", "KRS fani", "Mashg'ulot", "Ball", "Jami", "Foiz (%)", "Qoidabuzarlik", "Holat / Natija"];
     const w1 = [6, 36, 24, 24, 15, 9, 9, 11, 15, 22];
     setupSheetChrome(
       ws1,
@@ -4171,7 +4171,7 @@ async function exportMonitoringExcel(isFullOverall = false) {
 
     // 2. MAKTABLAR REYTINGI (maktab raqami bo'yicha tartiblangan)
     const ws2 = wb.addWorksheet("Maktablar_Reytingi");
-    const h2 = ["№", "Ta'lim muassasasi", "Reja", "Topshirdi", "Qoldi", "Qamrov (%)", "O'rtacha ball", "O'rtacha foiz (%)", "A'lo (86%+)", "Bloklangan"];
+    const h2 = ["№", "Taʼlim muassasasi", "Reja", "Topshirdi", "Qoldi", "Qamrov (%)", "O'rtacha ball", "O'rtacha foiz (%)", "Aʼlo (86%+)", "Bloklangan"];
     const w2 = [6, 30, 10, 12, 10, 13, 14, 16, 13, 13];
     setupSheetChrome(
       ws2,
@@ -4257,7 +4257,7 @@ async function exportMonitoringExcel(isFullOverall = false) {
 
     // 3. FANLAR KESIMIDA
     const ws3 = wb.addWorksheet("Fanlar_Kesimida");
-    const h3 = ["№", "KRS fani", "Reja", "Topshirdi", "Qoldi", "Qamrov (%)", "O'rtacha ball", "O'rtacha foiz (%)", "A'lo (86%+)"];
+    const h3 = ["№", "KRS fani", "Reja", "Topshirdi", "Qoldi", "Qamrov (%)", "O'rtacha ball", "O'rtacha foiz (%)", "Aʼlo (86%+)"];
     const w3 = [6, 30, 10, 12, 10, 13, 14, 16, 13];
     setupSheetChrome(
       ws3,
@@ -4309,7 +4309,7 @@ async function exportMonitoringExcel(isFullOverall = false) {
 
     // 4. MASHG'ULOTLAR KESIMIDA UMUMIY TAHLIL (4-12-mashg'ulotlar dinamikasi)
     const ws4 = wb.addWorksheet("Mashgulotlar_Tahlili");
-    const h4 = ["Mashg'ulot", "Jami reja", "Topshirdi", "Qoldi", "Qamrov (%)", "O'rtacha ball", "O'rtacha foiz (%)", "A'lo (86%+)"];
+    const h4 = ["Mashg'ulot", "Jami reja", "Topshirdi", "Qoldi", "Qamrov (%)", "O'rtacha ball", "O'rtacha foiz (%)", "Aʼlo (86%+)"];
     const w4 = [22, 13, 13, 12, 14, 15, 17, 14];
     setupSheetChrome(
       ws4,
@@ -4845,7 +4845,7 @@ async function downloadMonitoringA4Jpg() {
       
       <div class="a4-meta-banner" style="display: flex; justify-content: space-between; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.5rem 0.85rem; margin-top: 0.85rem; font-size: 0.82rem;">
         <div><b>🕒 Holat:</b> ${formattedTime}</div>
-        <div><b>👤 Mas'ul:</b> Bosh mutaxassis <b>Umrbek Mamatov</b></div>
+        <div><b>👤 Masʼul:</b> Bosh mutaxassis <b>Umrbek Mamatov</b></div>
       </div>
     </div>
 
@@ -4883,13 +4883,13 @@ async function downloadMonitoringA4Jpg() {
         <thead>
           <tr style="background: #1e3a8a; color: #ffffff;">
             <th style="padding: 6px 8px; border: 1px solid #1e3a8a; text-align: center; width: 40px;">№</th>
-            <th style="padding: 6px 8px; border: 1px solid #1e3a8a;">Ta'lim muassasasi (Maktab)</th>
+            <th style="padding: 6px 8px; border: 1px solid #1e3a8a;">Taʼlim muassasasi (Maktab)</th>
             <th style="padding: 6px 8px; border: 1px solid #1e3a8a; text-align: center; width: 60px;">Reja</th>
             <th style="padding: 6px 8px; border: 1px solid #1e3a8a; text-align: center; width: 65px;">Topshirdi</th>
             <th style="padding: 6px 8px; border: 1px solid #1e3a8a; text-align: center; width: 60px;">Qoldi</th>
             <th style="padding: 6px 8px; border: 1px solid #1e3a8a; text-align: center; width: 75px;">Qamrov</th>
             <th style="padding: 6px 8px; border: 1px solid #1e3a8a; text-align: center; width: 85px;">O'rtacha ball</th>
-            <th style="padding: 6px 8px; border: 1px solid #1e3a8a; text-align: center; width: 80px;">A'lo (86%+)</th>
+            <th style="padding: 6px 8px; border: 1px solid #1e3a8a; text-align: center; width: 80px;">Aʼlo (86%+)</th>
           </tr>
         </thead>
         <tbody>
@@ -5086,7 +5086,7 @@ function copyDavomatTelegramText() {
 
   text += `⚠️ Barcha maktab direktorlari va o'qituvchilari testni zudlik bilan yakunlashlari so'raladi!\n`;
   text += `🌐 Test topshirish: https://pedagog.umamatov.uz\n`;
-  text += `👤 Mas'ul: Xorazm viloyati ta'lim va ilm-fan boshqarmasi huzuridagi Qo'shko'pir tumani ta'lim bo'limi Bosh mutaxassisi Umrbek Mamatov`;
+  text += `👤 Masʼul: Xorazm viloyati ta'lim va ilm-fan boshqarmasi huzuridagi Qo'shko'pir tumani ta'lim bo'limi Bosh mutaxassisi Umrbek Mamatov`;
 
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(text).then(() => {
