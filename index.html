@@ -1150,6 +1150,9 @@
           <button type="button" class="mon-tab-btn" id="tabBtnSubjects" onclick="switchMonTab('subjects')">
             📚 Fanlar kesimida
           </button>
+          <button type="button" class="mon-tab-btn" id="tabBtnTopics" onclick="switchMonTab('topics')">
+            🧩 Mavzular tahlili
+          </button>
           <button type="button" class="mon-tab-btn" id="tabBtnTeachers" onclick="switchMonTab('teachers')">
             👥 Pedagoglar ro'yxati (<span id="tabTeachersCountBadge">0</span>)
           </button>
@@ -1210,6 +1213,24 @@
             </table>
           </div>
           <p id="monSubjectsNote" style="font-size: 0.82rem; color: var(--text-muted); margin: 0.75rem 0.25rem 0;"></p>
+        </div>
+
+        <!-- 2b: Mavzular tahlili (savol va to'g'ri javoblar ko'rsatilmaydi) -->
+        <div id="monTabTopics" class="mon-tab-pane">
+          <div class="table-toolbar" style="flex-wrap: wrap; gap: 0.75rem;">
+            <label style="font-size: 0.9rem; display: flex; align-items: center; gap: 0.4rem;">Yönaliş:
+              <select id="monTopicSubject" class="form-select" style="min-width: 190px;" onchange="monTopicsRender()"></select>
+            </label>
+            <label style="font-size: 0.9rem; display: flex; align-items: center; gap: 0.4rem;">Mashğulot:
+              <select id="monTopicSession" class="form-select" onchange="monTopicsRender()">
+                <option value="">Barçasi</option>
+                <option value="4">4-mashğulot</option><option value="5">5-mashğulot</option><option value="6">6-mashğulot</option>
+                <option value="7">7-mashğulot</option><option value="8">8-mashğulot</option><option value="9">9-mashğulot</option>
+                <option value="10">10-mashğulot</option><option value="11">11-mashğulot</option><option value="12">12-mashğulot</option>
+              </select>
+            </label>
+          </div>
+          <div id="monTopicsBody"></div>
         </div>
 
         <!-- 3: Pedagoglar ro'yxati -->
@@ -1830,7 +1851,7 @@
   <script src="cases_musiqa_s6.js?v=20261217_am1"></script>
   <script src="case_engine.js?v=20261217_case42"></script>
   <script src="yangi_yozuv.js?v=20261215_alifbo1"></script>
-  <script src="app.js?v=20261218_ui1"></script>
+  <script src="app.js?v=20261218_mt1"></script>
   <script src="qulaylik.js?v=20261215_alifbo1"></script>
 <script data-goatcounter="https://umamatov.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>

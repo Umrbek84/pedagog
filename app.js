@@ -3025,13 +3025,14 @@ function normalizeSchoolName(str) {
 }
 
 function switchMonTab(tabName) {
-  const tabs = ['schools', 'subjects', 'teachers'];
+  const tabs = ['schools', 'subjects', 'topics', 'teachers'];
   tabs.forEach(t => {
     const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
     const pane = document.getElementById('monTab' + t.charAt(0).toUpperCase() + t.slice(1));
     if (btn) btn.classList.toggle('active', t === tabName);
     if (pane) pane.classList.toggle('active', t === tabName);
   });
+  if (tabName === 'topics') monTopicsRender();
 }
 
 // ==========================================================
@@ -3371,6 +3372,7 @@ async function monDoLoad() {
 
     monPopulateFilters(teachers);
     applyMonitoringFilters();
+    monTopicsPopulate();
 
     const updateEl = document.getElementById('monLastUpdated');
     if (updateEl) {
@@ -3933,6 +3935,121 @@ function monRenderTeacherDetail(keepScroll) {
   if (box && keepScroll) box.scrollTop = prevScroll;
 }
 window.monOpenTeacherDetail = monOpenTeacherDetail;
+
+// ==========================================================
+// MAVZULAR TAHLILI (tuman bo'yicha)
+//  * Qaysi mavzularda pedagoglar ko'proq qiyinchilikka duch kelayotganini ko'rsatadi.
+//  * Faqat mavzu nomi va foiz chiqadi: savol matni, variantlar va to'g'ri javoblar ko'rsatilmaydi.
+//  * Har bir pedagogning tanlangan mashğulotdagi oxirgi urinishi (javoblari saqlangani) hisobga olinadi.
+// ==========================================================
+const MON_TOPIC_MIN_ANSWERS = 5;   // bundan kam javobli mavzu «tasodifiy» bo'lmasligi uchun reytingga kirmaydi
+
+function monTopicGrade(topic) {
+  const m = /^(\d{1,2})(?:\s*[-–]\s*(\d{1,2}))?\s*-?\s*sinf/i.exec(String(topic || '').trim());
+  return m ? (m[2] ? `${m[1]}-${m[2]}-sinf` : `${m[1]}-sinf`) : '';
+}
+
+function monTopicAttempts(t, subKey, sessionNum) {
+  const bySession = new Map();
+  (t.allRecs || []).forEach(r => {
+    if (!r.answers || monKey(r.sub) !== subKey) return;
+    if (sessionNum && r.session !== sessionNum) return;
+    const cur = bySession.get(r.session);
+    if (!cur || r.seq > cur.seq) bySession.set(r.session, r);
+  });
+  return Array.from(bySession.values());
+}
+
+function monTopicsPopulate() {
+  const sel = document.getElementById('monTopicSubject');
+  if (!sel) return;
+  const prev = sel.value;
+  const subs = new Map();
+  (monTeachers || []).forEach(t => (t.allRecs || []).forEach(r => {
+    if (r.answers && r.sub && !subs.has(monKey(r.sub))) subs.set(monKey(r.sub), r.sub);
+  }));
+  const ordered = Array.from(subs.entries()).sort((a, b) => {
+    const ia = MON_SUBJECT_ORDER.indexOf(a[1]), ib = MON_SUBJECT_ORDER.indexOf(b[1]);
+    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+  });
+  sel.innerHTML = ordered.length
+    ? ordered.map(([k, sub]) => `<option value="${monEsc(k)}">${monEsc(monSubjectLabel(sub))}</option>`).join('')
+    : '<option value="">— javoblari saqlangan natija yök —</option>';
+  if (prev && subs.has(prev)) sel.value = prev;
+  const pane = document.getElementById('monTabTopics');
+  if (pane && pane.classList.contains('active')) monTopicsRender();
+}
+
+function monTopicsRender() {
+  const body = document.getElementById('monTopicsBody');
+  if (!body) return;
+  const subKey = document.getElementById('monTopicSubject')?.value || '';
+  const sessionNum = parseInt(document.getElementById('monTopicSession')?.value || '', 10) || null;
+  if (!subKey) {
+    body.innerHTML = `<div style="padding:1rem; color:#64748b;">Hozircha javoblari saqlangan natija yök.</div>`;
+    return;
+  }
+  const topics = new Map(), grades = new Map();
+  let teachersN = 0, answersN = 0;
+  (monTeachers || []).forEach(t => {
+    const atts = monTopicAttempts(t, subKey, sessionNum);
+    if (!atts.length) return;
+    let used = false;
+    atts.forEach(a => {
+      monParseAnswers(a.answers).forEach(i => {
+        const topic = String(i.q.topic || '').trim() || 'Mavzu körsatilmagan';
+        const got = i.sc != null ? i.sc : (i.ok ? 1 : 0);
+        if (!topics.has(topic)) topics.set(topic, { ok: 0, all: 0, who: new Set() });
+        const o = topics.get(topic); o.all++; o.ok += got; o.who.add(t);
+        const g = monTopicGrade(topic);
+        if (g) {
+          if (!grades.has(g)) grades.set(g, { ok: 0, all: 0 });
+          const x = grades.get(g); x.all++; x.ok += got;
+        }
+        answersN++; used = true;
+      });
+    });
+    if (used) teachersN++;
+  });
+  if (!answersN) {
+    body.innerHTML = `<div style="padding:1rem; color:#64748b;">Tanlangan yönaliş va mashğulot böyiça savollar kesimida saqlangan natija topilmadi.</div>`;
+    return;
+  }
+  const pct = v => Math.round(v.ok / v.all * 100);
+  const color = p => p >= 86 ? '#059669' : p >= 71 ? '#2563eb' : p >= 56 ? '#d97706' : '#dc2626';
+  const th = 'padding:7px 9px; border:1px solid #cbd5e1; background:#eff6ff; text-align:center; font-size:0.84rem;';
+  const td = 'padding:7px 9px; border:1px solid #e2e8f0; font-size:0.88rem;';
+  const bar = p => `<div style="display:flex; align-items:center; gap:6px;"><div style="flex:1; height:9px; background:#e2e8f0; border-radius:5px; overflow:hidden; min-width:70px;"><div style="width:${p}%; height:100%; background:${color(p)};"></div></div><b style="color:${color(p)}; min-width:38px; text-align:right;">${p}%</b></div>`;
+
+  const rated = Array.from(topics.entries()).filter(([, v]) => v.all >= MON_TOPIC_MIN_ANSWERS)
+    .sort((a, b) => pct(a[1]) - pct(b[1]) || b[1].all - a[1].all);
+  const weakest = rated.slice(0, 15);
+  const strongest = rated.length > 15 ? rated.slice(-5).reverse() : [];
+  const gradeRows = Array.from(grades.entries()).sort((a, b) => parseInt(a[0], 10) - parseInt(b[0], 10));
+
+  const topicTable = (rows, title, note) => `
+    <h3 style="margin:1.1rem 0 0.35rem; font-size:1.02rem;">${title}</h3>
+    ${note ? `<div style="font-size:0.82rem; color:#64748b; margin-bottom:0.35rem;">${note}</div>` : ''}
+    <div class="table-responsive"><table class="mon-table" style="width:100%;">
+      <thead><tr><th style="${th} width:40px;">№</th><th style="${th} text-align:left;">Mavzu</th><th style="${th}">Javoblar soni</th><th style="${th}">Pedagoglar</th><th style="${th} min-width:170px;">Özlaştiriş</th></tr></thead>
+      <tbody>${rows.map(([k, v], n) => `<tr><td style="${td} text-align:center;">${n + 1}</td><td style="${td}">${monEsc(k)}</td><td style="${td} text-align:center;">${v.all}</td><td style="${td} text-align:center;">${v.who.size}</td><td style="${td}">${bar(pct(v))}</td></tr>`).join('')}</tbody>
+    </table></div>`;
+
+  body.innerHTML = `
+    <div style="padding:0.6rem 0.8rem; background:#f8fafc; border-radius:8px; font-size:0.9rem; color:#334155;">
+      Tahlil <b>${teachersN}</b> nafar pedagogning <b>${answersN}</b> ta javobi asosida tuzildi. Savol matni va töğri javoblar körsatilmaydi, faqat mavzular böyiça umumiy natija çiqadi.
+    </div>
+    ${gradeRows.length ? `
+      <h3 style="margin:1.1rem 0 0.35rem; font-size:1.02rem;">📘 Sinf darsliklari kesimida</h3>
+      <div class="table-responsive"><table class="mon-table" style="width:100%;">
+        <thead><tr><th style="${th} text-align:left;">Sinf</th><th style="${th}">Javoblar soni</th><th style="${th} min-width:170px;">Özlaştiriş</th></tr></thead>
+        <tbody>${gradeRows.map(([g, v]) => `<tr><td style="${td}"><b>${monEsc(g)}</b></td><td style="${td} text-align:center;">${v.all}</td><td style="${td}">${bar(pct(v))}</td></tr>`).join('')}</tbody>
+      </table></div>` : ''}
+    ${weakest.length ? topicTable(weakest, '⚠️ Eng köp qiyinçilik tuğdirgan mavzular', `Kamida ${MON_TOPIC_MIN_ANSWERS} ta javob berilgan mavzular, özlaştiriş foizi pastdan yuqoriga tartiblangan.`) : `<div style="margin-top:1rem; color:#64748b;">Mavzular böyiça reyting uçun javoblar hali yetarli emas (har mavzuda kamida ${MON_TOPIC_MIN_ANSWERS} ta javob kerak).</div>`}
+    ${strongest.length ? topicTable(strongest, '✅ Eng yaxşi özlaştirilgan mavzular', '') : ''}`;
+}
+window.monTopicsRender = monTopicsRender;
+
 window.monCloseTeacherDetail = monCloseTeacherDetail;
 window.monDetailPick = monDetailPick;
 window.monDetailToggleWrong = monDetailToggleWrong;
