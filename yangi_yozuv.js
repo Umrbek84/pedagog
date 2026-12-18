@@ -1,74 +1,125 @@
-/* Yangi yozuv (ö ş ç ğ): saytning körinadigan matnini ko'rsatish paytida o'tkazadi.
-   Kod, kalitlar, fan nomlari va bazadagi qiymatlar o'zgarmaydi. */
+/* Yangi yozuv qatlami: saytda körinadigan matnni ö ş ç ğ ʼ harflariga ötkazadi.
+   Kod, fan nomi kalitlari va ma'lumotlar bazasiga TEGMAYDI: faqat ekrandagi matn (va title, placeholder,
+   aria-label, alt) almaştiriladi. Qayta ishlatilsa ham natija özgarmaydi. */
 (function () {
   'use strict';
-  var KEEP = /^(english|chrome|google|sheets?|whatsapp|telegram|excel|instagram|facebook|github|gmail|android|windows|chatgpt|gemini|claude|flash|dashboard|search|check|refresh|finish|push|publish|cache|fetch|match|batch|touch|each|which|should|chat|mash|shift|wish|fish|dish|cash|wash|push|html|pdf)$/i;
-  var AP = "['ʻ‘’ʼ`′]";
-  var RE_OG = new RegExp('([OoGg])' + AP, 'g');
-  // Tutuq belgisi: sahifa şriftida (Plus Jakarta Sans) ʼ (U+02BC) yo'q, brauzer uni begona şriftdan oladi.
-  // Shuning uchun ekranda ’ (U+2019) ko'rsatiladi; bazadagi ʼ o'zgarmaydi.
-  var RE_TUTUQ = new RegExp('([A-Za-zÖöŞşÇçĞğ])' + AP + '(?=[A-Za-zÖöŞşÇçĞğ])', 'g');
-  var RE_TUTUQ_ESKI = new RegExp('([A-FH-NP-Za-fh-np-zÖöŞşÇçĞğ])' + AP + '(?=[A-Za-zÖöŞşÇçĞğ])', 'g'); // o', g' ga tegmaydi
-  function tutuq(s) { return s && s.indexOf('ʼ') >= 0 ? s.replace(/ʼ/g, '’') : s; }
-  function convWord(w) {
-    if (!/[A-Za-z]/.test(w) || KEEP.test(w.replace(/[^A-Za-z]/g, ''))) return w;
-    w = w.replace(RE_OG, function (m, c) { return c === 'O' ? 'Ö' : c === 'o' ? 'ö' : c === 'G' ? 'Ğ' : 'ğ'; });
-    w = w.replace(/SH/g, 'Ş').replace(/Sh/g, 'Ş').replace(/sh/g, 'ş')
-         .replace(/CH/g, 'Ç').replace(/Ch/g, 'Ç').replace(/ch/g, 'ç');
-    return w.replace(RE_TUTUQ, '$1’');
+
+  // Özbekça bölmagan (chet) sözlar: sh/ch juftligi almaştirilmaydi
+  var PROTECT = {
+    english: 1, chrome: 1, switch: 1, shift: 1, search: 1, touch: 1, flash: 1, share: 1, which: 1,
+    such: 1, match: 1, batch: 1, catch: 1, fetch: 1, push: 1, hash: 1, church: 1, chat: 1, checkbox: 1,
+    check: 1, chip: 1, chips: 1, scratch: 1, whatsapp: 1, telegram: 1, instagram: 1, facebook: 1,
+    deutsch: 1, cheat: 1, cheating: 1, dashboard: 1, finish: 1, fresh: 1, matching: 1, school: 1, schools: 1,
+    schedule: 1, sheet: 1, sheets: 1, teacher: 1, teachers: 1, archive: 1, attachment: 1, cache: 1, change: 1,
+    child: 1, choice: 1, short: 1, sharp: 1, shadow: 1, shown: 1, switches: 1, tashkent: 1
+  };
+  // Pedagog ismlari (F.I.Sh.) shaxsiy bölgani uçun almaştirilmaydi: teachers_db dan lazy yig'iladi
+  var NAMES = null;
+  function names() {
+    if (NAMES || !window.TEACHERS_DB) return NAMES;
+    NAMES = {};
+    try {
+      Object.keys(window.TEACHERS_DB).forEach(function (k) {
+        (window.TEACHERS_DB[k] || []).forEach(function (t) {
+          (String(t.name || '').match(WORD) || []).forEach(function (w) { NAMES[w.toLowerCase()] = 1; });
+        });
+      });
+    } catch (e) { NAMES = null; }
+    return NAMES;
   }
-  function conv(s) {
-    if (!s) return s;
-    if (!/(['ʻ‘’ʼ`′]|sh|ch)/i.test(s)) return s;
-    return s.replace(/https?:\/\/\S+|[\w.+-]+@[\w.-]+|[A-Za-zÖöŞşÇçĞğʻ‘’ʼ'`′]+/g, function (t) {
-      return /^(https?:|.*@)/.test(t) ? t : convWord(t);
+  var SKIP_CHUNK = /:\/\/|@|\.(uz|com|me|org|html|js|json|css|png|jpg|jpeg|pdf|xlsx|csv)\b|^[\w.\-]+\/|_|^#/i;
+  var WORD = /[A-Za-z]+(?:['\u02BB\u02BC\u2018\u2019`][A-Za-z]+)*/g;
+
+  function word(w) {
+    if (PROTECT[w.toLowerCase()]) return w;
+    if (/[a-z][A-Z]/.test(w)) return w;            // kod nomlari (camelCase)
+    var nm = names(); if (nm && nm[w.toLowerCase()]) return w;
+    if (!/['\u02BB\u02BC\u2018\u2019`]|sh|ch|SH|CH|Sh|Ch/.test(w)) return w;
+    // oʻ, gʻ  ->  ö, ğ  (tutuq belgisi o, g dan keyin kelsa)
+    w = w.replace(/([oOgG])['\u02BB\u2018\u2019`\u02BC]/g, function (m, c) {
+      return c === 'o' ? '\u00F6' : c === 'O' ? '\u00D6' : c === 'g' ? '\u011F' : '\u011E';
     });
+    // qolgan tutuq belgilari: taʼlim, aʼlo, maʼlumot
+    w = w.replace(/['\u02BB\u2018\u2019`]/g, '\u02BC');
+    w = w.replace(/sh/g, '\u015F').replace(/Sh/g, '\u015E').replace(/SH/g, '\u015E')
+         .replace(/ch/g, '\u00E7').replace(/Ch/g, '\u00C7').replace(/CH/g, '\u00C7');
+    return w;
   }
-  var SKIP = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, INPUT: 1, CODE: 1, PRE: 1, NOSCRIPT: 1 };
-  var NOCONV = '[data-no-conv],#questionText,#optionsContainer,#caseStimulusBox,#caseOpenWrap,#currentQTopic,.review-q-text,.ans-badge,.option-text';
-  var ATTRS = ['placeholder', 'title', 'alt', 'aria-label'];
-  // Eski yozuv (Sh, Ch) tanlangan bo'lsa, qulaylik.js o'tkazgan matnga tegilmaydi (cheksiz aylanish bo'lmasligi uchun)
-  function eskiYozuv() { return document.documentElement.getAttribute('data-alifbo') === 'std'; }
-  function walk(root) {
-    if (!root) return;
-    if (root.nodeType === 3) { fixText(root); return; }
-    if (root.nodeType !== 1 || SKIP[root.nodeName]) return;
-    fixAttrs(root);
-    for (var c = root.firstChild; c; c = c.nextSibling) walk(c);
+
+  function conv(s) {
+    if (typeof s !== 'string' || !s) return s;
+    if (!/['\u02BB\u02BC\u2018\u2019`]|sh|ch|SH|CH|Sh|Ch/.test(s)) return s;
+    return s.split(/(\s+)/).map(function (chunk) {
+      if (!chunk || /^\s+$/.test(chunk) || SKIP_CHUNK.test(chunk)) return chunk;
+      return chunk.replace(WORD, word);
+    }).join('');
   }
-  function fixText(n) {
-    var p = n.parentNode;
-    if (!p || SKIP[p.nodeName]) return;
-    var v = (p.closest && p.closest(NOCONV)) ? tutuq(n.nodeValue) : eskiYozuv() ? n.nodeValue.replace(RE_TUTUQ_ESKI, '$1’') : conv(n.nodeValue);
-    if (v !== n.nodeValue) n.nodeValue = v;
-  }
+  window.krsYangiYozuv = conv;
+
+  var SKIP_TAG = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, NOSCRIPT: 1, CODE: 1, PRE: 1, TITLE: 0 };
+  var ATTRS = ['title', 'placeholder', 'aria-label', 'alt'];
+
   function fixAttrs(el) {
-    if (eskiYozuv() || (el.closest && el.closest(NOCONV))) return;
     for (var i = 0; i < ATTRS.length; i++) {
-      var a = el.getAttribute && el.getAttribute(ATTRS[i]);
-      if (a) { var v = conv(a); if (v !== a) el.setAttribute(ATTRS[i], v); }
+      var v = el.getAttribute(ATTRS[i]);
+      if (v) { var c = conv(v); if (c !== v) el.setAttribute(ATTRS[i], c); }
     }
   }
-  var busy = false;
-  function run(roots) {
-    if (busy) return; busy = true;
-    try { roots.forEach(walk); } finally { busy = false; }
+
+  function fix(node) {
+    if (!node) return;
+    if (node.nodeType === 3) {
+      var p = node.parentNode;
+      if (p && SKIP_TAG[p.nodeName]) return;
+      var v = node.nodeValue, c = conv(v);
+      if (c !== v) node.nodeValue = c;
+      return;
+    }
+    if (node.nodeType !== 1 || SKIP_TAG[node.nodeName]) return;
+    fixAttrs(node);
+    for (var ch = node.firstChild; ch; ch = ch.nextSibling) fix(ch);
   }
+
   function start() {
-    run([document.body]);
-    new MutationObserver(function (ms) {
-      if (busy) return;
-      var r = [];
-      ms.forEach(function (m) {
-        if (m.type === 'characterData') r.push(m.target);
-        else m.addedNodes.forEach(function (n) { r.push(n); });
-      });
-      run(r);
-    }).observe(document.body, { childList: true, subtree: true, characterData: true });
+    fix(document.documentElement);
+    var obs = new MutationObserver(function (list) {
+      for (var i = 0; i < list.length; i++) {
+        var m = list[i];
+        if (m.type === 'childList') {
+          for (var j = 0; j < m.addedNodes.length; j++) fix(m.addedNodes[j]);
+        } else if (m.type === 'characterData') {
+          fix(m.target);
+        } else if (m.type === 'attributes') {
+          fixAttrs(m.target);
+        }
+      }
+    });
+    obs.observe(document.documentElement, {
+      childList: true, subtree: true, characterData: true,
+      attributes: true, attributeFilter: ATTRS
+    });
   }
+  start();
+  document.addEventListener('DOMContentLoaded', function () { fix(document.documentElement); });
+
+  // Oynali xabarlar va nusxalanadigan matn ham yangi yozuvda bölsin
   ['alert', 'confirm'].forEach(function (k) {
-    var o = window[k]; window[k] = function (m) { return o.call(window, eskiYozuv() ? String(m) : conv(String(m))); };
+    var f = window[k];
+    window[k] = function (m) { return f.call(window, conv(m)); };
   });
-  window.YangiYozuv = { conv: conv };
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+  var pr = window.prompt;
+  window.prompt = function (m, d) { return pr.call(window, conv(m), d); };
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      var wt = navigator.clipboard.writeText.bind(navigator.clipboard);
+      navigator.clipboard.writeText = function (t) { return wt(conv(t)); };
+    }
+    if (navigator.share) {
+      var sh = navigator.share.bind(navigator);
+      navigator.share = function (d) {
+        if (d) { d = Object.assign({}, d); if (d.title) d.title = conv(d.title); if (d.text) d.text = conv(d.text); }
+        return sh(d);
+      };
+    }
+  } catch (e) { /* ba'zi brauzerlarda o'zgartirib bo'lmaydi: matn eski yozuvda qoladi */ }
 })();
