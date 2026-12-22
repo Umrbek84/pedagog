@@ -39055,11 +39055,11 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Söz örtasida ikki undoşning özaro örin almaşişi",
       "B": "Söz oxiridagi undoşning jarangsizlaşib aytilişi",
-      "C": "Söz boşiga unli orttirilişi: stol — istol",
+      "C": "Söz boşiga unli orttirilişi: stakan — istakan",
       "D": "Yonma-yon kelgan ikki unlidan birining tuşib qolişi"
     },
     "answer": "C",
-    "explanation": "Proteza — söz boşida tovuş orttirilişi (stol — istol).",
+    "explanation": "Proteza — söz boşida tovuş orttirilişi (stakan — istakan).",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39344,10 +39344,10 @@ window.QUESTIONS_DB = [
       "A": "Darslikdagi namunaviy masala va uning yeçimi matni",
       "B": "Öquvçilarning ismi, bahosi va boşqa şaxsiy maʼlumoti",
       "C": "Javob jadval yoki röyxat körinişida bölişi haqidagi talab",
-      "D": "Öquvçilar köp yöl qöyadigan tipik xatolarning umumiy tavsifi"
+      "D": "Öquvçilar köp yöl qöyadigan xatolarning umumiy tavsifi"
     },
     "answer": "B",
-    "explanation": "Öquvçining şaxsiy maʼlumoti oçiq xizmatga kiritilmaydi; namuna, format va tipik xatolar esa sörovni aniqlaştiradi.",
+    "explanation": "Öquvçining şaxsiy maʼlumoti oçiq xizmatga kiritilmaydi; namuna, format va köp uçraydigan xatolar esa sörovni aniqlaştiradi.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39899,7 +39899,7 @@ window.QUESTIONS_DB = [
     "question": "Agar rombning bir diagonali 32% ga uzaytirilib, ikkinçi diagonali 25% ga qisqartirilsa, romb yuzi qanday özgaradi?",
     "image": null,
     "options": {
-      "A": "7% ga ortadi",
+      "A": "7% ortadi",
       "B": "2% ortadi",
       "C": "2% kamayadi",
       "D": "1% kamayadi"
@@ -41988,7 +41988,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Maxfiylik, yaxlitlik, mavjudlik",
-      "B": "Tezlik, qulaylik, arzonlik",
+      "B": "Tezkorlik, foydalaniş qulayligi, arzonlik",
       "C": "Kiritiş, qayta işlaş, çiqariş",
       "D": "Saqlaş, nusxalaş, uzatiş"
     },
@@ -48164,7 +48164,7 @@ window.QUESTIONS_DB = [
       "A": "Ustiga darhol sovuq suv quyib yuboriş",
       "B": "Nam sölgi bilan asbobni qölga oliş",
       "C": "Oynani oçib, yelpib turib kutiş",
-      "D": "Tokdan uzib, kukunli öt öçirgiç"
+      "D": "Tokdan uzib, kukun bilan öçiriş"
     },
     "answer": "D",
     "explanation": "Avval kuçlaniş uziladi; suv tok ötkazadi.",
@@ -49310,7 +49310,7 @@ window.QUESTIONS_DB = [
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi nota (skripka kaliti) qaysi?",
+    "question": "Rasmdagi nota skripka kalitida yozilgan. Bu qaysi nota?",
     "image": "assets/questions/s7_mus_si.svg",
     "options": {
       "A": "si",
@@ -51362,7 +51362,7 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quel verbe utilise «être» au passé composé?",
+    "question": "Quel verbe utilise « être » au passé composé ?",
     "image": null,
     "options": {
       "A": "manger",
