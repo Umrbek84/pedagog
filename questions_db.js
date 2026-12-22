@@ -45845,7 +45845,7 @@ window.QUESTIONS_DB = [
       "D": "Надёжности"
     },
     "answer": "B",
-    "explanation": "Валидность – оценивание измеряет то, что должно измеряться.",
+    "explanation": "Валидность — оценивание измеряет то, что должно измеряться.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -45863,7 +45863,7 @@ window.QUESTIONS_DB = [
       "D": "Надёжности"
     },
     "answer": "D",
-    "explanation": "Надёжность – устойчивость и воспроизводимость результатов.",
+    "explanation": "Надёжность — устойчивость и воспроизводимость результатов.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -45881,7 +45881,7 @@ window.QUESTIONS_DB = [
       "D": "Валидности"
     },
     "answer": "A",
-    "explanation": "Прозрачность – критерии открыты заранее.",
+    "explanation": "Прозрачность — критерии открыты заранее.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -45935,7 +45935,7 @@ window.QUESTIONS_DB = [
       "D": "собака"
     },
     "answer": "A",
-    "explanation": "Гласную в слове «весна» проверяют формой «вёсны»; остальные слова – словарные.",
+    "explanation": "Гласную в слове «весна» проверяют формой «вёсны»; остальные слова — словарные.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -46061,7 +46061,7 @@ window.QUESTIONS_DB = [
       "D": "II спряжение"
     },
     "answer": "D",
-    "explanation": "Глагол «смотреть» – исключение на -еть, относится ко II спряжению (смотрят).",
+    "explanation": "Глагол «смотреть» — исключение на -еть, относится ко II спряжению (смотрят).",
     "session": 7,
     "difficulty": "hard"
   },
@@ -46457,7 +46457,7 @@ window.QUESTIONS_DB = [
       "D": "обидеть, лечить"
     },
     "answer": "A",
-    "explanation": "«Встречаться», «решать» — I спряжение (встречаются, решают); остальные глаголы — II спряжения.",
+    "explanation": "«Встречаться», «решать» — глаголы I спряжения (встречаются, решают); остальные — II спряжения.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -47118,9 +47118,9 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "17 öquvçiga «2» qöyib, keyingi mavzuga ötib ketiş",
-      "B": "Qayta tuşuntiriş",
+      "B": "Boşqa usulda qayta tuşuntiriş",
       "C": "Topşiriqni bekor qiliş",
-      "D": "Xatoni aytmay qoldiriş"
+      "D": "Xatoni aytmay, darsni davom ettiriş"
     },
     "answer": "B",
     "explanation": "Köpçilikdagi bir xil xato öqitiş usulini özgartiriş kerakligini bildiradi.",
@@ -53027,7 +53027,7 @@ window.QUESTIONS_DB = [
       "D": "4 200 J"
     },
     "answer": "C",
-    "explanation": "Q = 4200·0,5·20 = 42 000.",
+    "explanation": "Q = 4200 · 0,5 · 20 = 42 000 J.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -53234,7 +53234,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Dinamika (Nyuton qonunlari, kuçlar)",
-    "question": "Avtomobil 36 km/h tezlik bilan egrilik radiusi 20 m bölgan botiq va qavariq köprik örtasidan ötadi. Bosim kuçlari nisbati (botiq : qavariq) qança? g = 10 m/s²",
+    "question": "Avtomobil 36 km/soat tezlik bilan egrilik radiusi 20 m bölgan botiq va qavariq köprik örtasidan ötadi. Bosim kuçlari nisbati (botiq : qavariq) qança? g = 10 m/s²",
     "image": null,
     "options": {
       "A": "4",
@@ -53306,7 +53306,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Mexanik iş va quvvat",
-    "question": "Mototsiklning tortiş kuçi 350 N, tezligi 108 km/h. Uning quvvati neça kVt?",
+    "question": "Mototsiklning tortiş kuçi 350 N, tezligi 108 km/soat. Uning quvvati neça kVt?",
     "image": null,
     "options": {
       "A": "37 800",
@@ -53423,7 +53423,7 @@ window.QUESTIONS_DB = [
       "D": "5"
     },
     "answer": "C",
-    "explanation": "Har 2 daqiqada harorat 20 °C ga ortadi: 80 °C uçun 8 daqiqa kerak.",
+    "explanation": "Har 2 daqiqada 20 °C, yaʼni daqiqasiga 10 °C ortadi: 100 − 20 = 80 °C, 80 : 10 = 8 daqiqa.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -53455,7 +53455,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Ösimlik va hayvonlarning nomini hamda ular haqidagi qoidani yodlaş",
       "B": "Daraxt ekiş tadbirlarida qatnaşiş",
-      "C": "Tabiatga masʼuliyatli munosabat",
+      "C": "Tabiatga taʼsirni tuşunib, masʼuliyatli munosabat",
       "D": "Sanoatni töxtatiş tarafdori böliş"
     },
     "answer": "C",
@@ -54353,7 +54353,7 @@ window.QUESTIONS_DB = [
     "question": "Yer atmosferasining qaysi qatlamida ozon qatlami joylaşgan?",
     "image": null,
     "options": {
-      "A": "Litosferada",
+      "A": "Termosferada",
       "B": "Stratosferada",
       "C": "Troposferada",
       "D": "Mezosferada"
@@ -54642,12 +54642,12 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Yer pöstining eng ustki çökindi qatlami",
-      "B": "Plastik mantiya qatlami",
+      "B": "Yuqori mantiyaning plastik qatlami",
       "C": "Taşqi yadroning yuqorisi",
       "D": "Litosferaning bir bölagi"
     },
     "answer": "B",
-    "explanation": "Töğri javob: Plastik mantiya qatlami.",
+    "explanation": "Töğri javob: Yuqori mantiyaning plastik qatlami.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -54679,8 +54679,8 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Yer pösti va mantiya orasida",
       "B": "Taşqi yadro va içki yadro orasida",
-      "C": "Mantiya va yadro orasida",
-      "D": "Atmosfera va kosmos orasida"
+      "C": "Mantiya va taşqi yadro orasida",
+      "D": "Atmosfera va gidrosfera orasida"
     },
     "answer": "A",
     "explanation": "Töğri javob: Yer pösti va mantiya orasida.",
@@ -56825,7 +56825,7 @@ window.QUESTIONS_DB = [
       "D": "Öquvçi uçun savollar kamayganida"
     },
     "answer": "B",
-    "explanation": "Yangi darsliklar öquvçini faol örganişga yönaltiradi.",
+    "explanation": "Topşiriq, rasm va matn bir-birini töldirib, öquvçini faol örganişga yönaltiradi.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56912,7 +56912,7 @@ window.QUESTIONS_DB = [
       "A": "Burç faqat voyaga yetganlarda, huquq hammada böladi",
       "B": "Burç huquqni bekor qiladi",
       "C": "Ular bir-biriga boğliq emas",
-      "D": "Huquq va burç özaro boğliq"
+      "D": "Har bir huquq tegişli burçni ham keltirib çiqaradi"
     },
     "answer": "D",
     "explanation": "Har bir huquq masʼuliyat va burçni ham taqozo etadi.",
@@ -57073,8 +57073,8 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Boşqaning fikriga har doim qöşiliş",
       "B": "Boşqaning işini bajariş",
-      "C": "Öz hissini yaşiriş",
-      "D": "Boşqani his qiliş"
+      "C": "Öz hissini boşqalardan yaşiriş",
+      "D": "Boşqaning hissini tuşuniş"
     },
     "answer": "D",
     "explanation": "Empatiya – hamdardlik va tuşuniş qobiliyati.",
@@ -57125,7 +57125,7 @@ window.QUESTIONS_DB = [
     "question": "Şaxsiy çegara nima?",
     "image": null,
     "options": {
-      "A": "Boşqalar buzmaydigan doira",
+      "A": "Boşqalar buzmasligi kerak bölgan doira",
       "B": "Faqat kattalar belgilaydigan va özgartiradigan qoida",
       "C": "Döstlardan uzoqlaşiş odati",
       "D": "Uydagi alohida xona"
@@ -57167,7 +57167,7 @@ window.QUESTIONS_DB = [
       "D": "Qonunlar sonining kamayişi"
     },
     "answer": "B",
-    "explanation": "Korrupsiya teng imkoniyatlarni buzadi.",
+    "explanation": "Korrupsiya teng imkoniyatlarni buzadi va davlatga işonçni pasaytiradi.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -58639,7 +58639,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Faqat qişloq xöjaligi va örmonçilikka tayanadigan iqtisodiyot turi",
       "B": "Sanoatni töxtatgan iqtisodiyot",
-      "C": "Resurs tejaydigan iqtisodiyot",
+      "C": "Resurs tejab, tabiatni asraydigan iqtisodiyot",
       "D": "Quyoş energiyasini sotadigan soha"
     },
     "answer": "C",
@@ -58891,8 +58891,8 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Omonat olib, kredit beriş",
       "B": "Milliy valyutani muomalaga çiqariş",
-      "C": "Soliq undiriş",
-      "D": "Davlat byudjetini tuziş"
+      "C": "Soliq va bojlarni undiriş",
+      "D": "Davlat byudjetini ijro etiş"
     },
     "answer": "A",
     "explanation": "Banklar mablağlarni jamlab, qarz sifatida beradi.",
@@ -59084,7 +59084,7 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Yillik inflyatsiya 10 %, nominal iş haqi 21 % oşdi. Real iş haqi qança oşdi?",
+    "question": "Yillik inflyatsiya 10 %, nominal iş haqi 21 % oşdi. Aniq hisoblaganda real iş haqi qança oşdi?",
     "image": null,
     "options": {
       "A": "11 %",
@@ -61211,7 +61211,7 @@ window.QUESTIONS_DB = [
     "question": "Qaysi manba tarixiy voqeaning bevosita guvohi tomonidan qoldirilgan bölsa, u qanday ataladi?",
     "image": null,
     "options": {
-      "A": "Ilmiy maqola",
+      "A": "Ikkilamçi manba",
       "B": "Birlamçi manba",
       "C": "Darslik",
       "D": "Badiiy asar"
@@ -63389,7 +63389,7 @@ window.QUESTIONS_DB = [
     "question": "Ekologik savodxonlik nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Tabiatga masʼuliyatli munosabat",
+      "A": "Tabiatga taʼsirni tuşunib, masʼuliyatli munosabat",
       "B": "Ösimlik va hayvonlarning nomini hamda ular haqidagi qoidani yodlaş",
       "C": "Daraxt ekiş tadbirlarida qatnaşiş",
       "D": "Sanoatni töxtatiş tarafdori böliş"
