@@ -56069,7 +56069,7 @@ window.QUESTIONS_DB = [
       "D": "глаголы настоящего времени"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: глаголы прошедшего времени",
+    "explanation": "В прошедшем времени глаголы изменяются по родам: читал, читала, читало.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56087,7 +56087,7 @@ window.QUESTIONS_DB = [
       "D": "условное, изъявительное, повелительное"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: повелительное, условное, изъявительное",
+    "explanation": "Спойте — повелительное, сходил бы — условное, напишу — изъявительное наклонение.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56105,7 +56105,7 @@ window.QUESTIONS_DB = [
       "D": "шелестеть, говорить, устремить"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: нездоровится, взгрустнулось, дышится",
+    "explanation": "Эти глаголы называют состояние без действующего лица: мне нездоровится, дышится.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56123,7 +56123,7 @@ window.QUESTIONS_DB = [
       "D": "брить, стелить"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: бежать, хотеть",
+    "explanation": "Они изменяются частью по I, частью по II спряжению: хочешь — хотят, бежишь — бегут.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56141,7 +56141,7 @@ window.QUESTIONS_DB = [
       "D": "Покорившись необходимости переждать ненастье я занялся патронами."
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: Ребята слушали экскурсовода разинув рот.",
+    "explanation": "«Разинув рот» — фразеологизм со значением образа действия, он не обособляется.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56177,7 +56177,7 @@ window.QUESTIONS_DB = [
       "D": "Отшумев, замолчала листва."
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: Лиственницы смиренно сторонились, давая дорогу.",
+    "explanation": "«Давая» (что делая?) — несовершенный вид; остальные отвечают на вопрос «что сделав?».",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56213,7 +56213,7 @@ window.QUESTIONS_DB = [
       "D": "кожанный"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: безветренный",
+    "explanation": "Верно: безветренный (-енн-); муравьиный, кожаный — с одной Н, фирменный — с двумя.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56249,7 +56249,7 @@ window.QUESTIONS_DB = [
       "D": "цена, лимон, муравей"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: клюква, стекло, истина",
+    "explanation": "Клюквенный, стеклянный, истинный.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56285,7 +56285,7 @@ window.QUESTIONS_DB = [
       "D": "трудиться упорно"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: трудиться упорно",
+    "explanation": "Упорно — как?; допоздна — до какого времени?; сослепу — почему?; долго — сколько времени?",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56357,7 +56357,7 @@ window.QUESTIONS_DB = [
       "D": "находиться (с)наружи, выбирать (на)угад"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: идти (по)двое, присесть (на)корточки",
+    "explanation": "По двое, на корточки — раздельно; понаслышке, наперегонки, снаружи, наугад — слитно.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56419,17 +56419,17 @@ window.QUESTIONS_DB = [
     "id": "auth-bosh-m8-1-s8",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
-    "topic": "KRS 8-mavzu: Ma'lumotlarni tahlil qilish, talqin etish va xulosa chiqarish",
-    "question": "Jadvaldan ma'lumot olishda o'quvchini qaysi ketma-ketlikka o'rgatish to'g'ri?",
+    "topic": "KRS 8-mavzu: Maʼlumotlarni tahlil qiliş, talqin etiş va xulosa çiqariş",
+    "question": "Jadvaldan maʼlumot olişda öquvçini qaysi ketma-ketlikka örgatiş töğri?",
     "image": null,
     "options": {
-      "A": "Avval xulosani yozib, keyin jadvalga qarash",
-      "B": "Hamma sonlarni qo'shib chiqish",
-      "C": "Sarlavha, satr va ustun nomlarini o'qish, so'ng kerakli katakni topish",
-      "D": "Jadvaldagi eng katta sonni tanlash"
+      "A": "Avval xulosani yozib, keyin jadvaldan unga mos son qidiriş",
+      "B": "Jadvaldagi hamma sonni tartib bilan daftarga köçiriş",
+      "C": "Sarlavha, qator va ustun nomini öqib, kerakli katakni topiş",
+      "D": "Avval eng katta sonni topib, tagiga çiziş"
     },
     "answer": "C",
-    "explanation": "Avval jadval tuzilishi tushuniladi.",
+    "explanation": "Avval jadval tuzilişi tuşuniladi.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56437,17 +56437,17 @@ window.QUESTIONS_DB = [
     "id": "auth-bosh-m8-2-s8",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
-    "topic": "KRS 8-mavzu: Ma'lumotlarni tahlil qilish, talqin etish va xulosa chiqarish",
-    "question": "Piktogrammada bitta belgi 5 ta narsani bildirsa, o'quvchi 4 ta belgi nechta narsani bildirishini qanday topadi?",
+    "topic": "KRS 8-mavzu: Maʼlumotlarni tahlil qiliş, talqin etiş va xulosa çiqariş",
+    "question": "Piktogrammada bitta belgi 5 ta narsani bildirsa, öquvçi 4 ta belgi neçta narsani bildirişini qanday topadi?",
     "image": null,
     "options": {
-      "A": "4 ni 5 ga qo'shadi: 9",
-      "B": "5 ni 4 ga bo'lib, 1,25 oladi",
+      "A": "4 ni 5 ga qöşadi: 9",
+      "B": "5 ni 4 ga bölib, 1,25 oladi",
       "C": "Belgilar sonini sanab, 4 deb oladi",
-      "D": "4 ni 5 ga ko'paytiradi: 20"
+      "D": "4 ni 5 ga köpaytiradi: 20"
     },
     "answer": "D",
-    "explanation": "Belgi qiymati belgilar soniga ko'paytiriladi.",
+    "explanation": "Belgi qiymati belgilar soniga köpaytiriladi.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56455,17 +56455,17 @@ window.QUESTIONS_DB = [
     "id": "auth-bosh-m8-3-s8",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
-    "topic": "KRS 8-mavzu: Ma'lumotlarni tahlil qilish, talqin etish va xulosa chiqarish",
-    "question": "Ustunli diagramma o'qishda o'quvchilar ko'p yo'l qo'yadigan xato qaysi?",
+    "topic": "KRS 8-mavzu: Maʼlumotlarni tahlil qiliş, talqin etiş va xulosa çiqariş",
+    "question": "Ustunli diagramma öqişda öquvçilar köp yöl qöyadigan xato qaysi?",
     "image": null,
     "options": {
-      "A": "Eng baland ustunni topish",
-      "B": "Diagramma sarlavhasini o'qish",
-      "C": "Ustunlarni bir-biri bilan taqqoslash",
-      "D": "Shkala bo'linmasini hisobga olmay, ustun balandligini taxminan o'qish"
+      "A": "Eng baland ustunni topiş",
+      "B": "Diagramma sarlavhasini öqiş",
+      "C": "Ustunlarni bir-biri bilan taqqoslaş",
+      "D": "Şkala bölinmasini hisobga olmay, ustun balandligini taxminan öqiş"
     },
     "answer": "D",
-    "explanation": "Shkala qiymati tahlil aniqligini belgilaydi.",
+    "explanation": "Şkala qiymati tahlil aniqligini belgilaydi.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56473,17 +56473,17 @@ window.QUESTIONS_DB = [
     "id": "auth-bosh-m8-4-s8",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
-    "topic": "KRS 8-mavzu: Ma'lumotlarni tahlil qilish, talqin etish va xulosa chiqarish",
-    "question": "Ma'lumotlardan xulosa chiqarishni o'rgatishda qaysi yondashuv samarali?",
+    "topic": "KRS 8-mavzu: Maʼlumotlarni tahlil qiliş, talqin etiş va xulosa çiqariş",
+    "question": "Maʼlumotlardan xulosa çiqarişni örgatişda qaysi yondaşuv samarali?",
     "image": null,
     "options": {
-      "A": "Fikrni diagramma yoki jadvaldagi aniq dalilga tayanib asoslash",
-      "B": "Birinchi ko'ringan sonni xulosa deb olish",
-      "C": "Javobni darslikdagi namunaga moslab yozish",
-      "D": "Xulosani o'qituvchi aytib berishi"
+      "A": "Fikrni diagramma yoki jadvaldagi aniq dalilga tayanib asoslaş",
+      "B": "Birinçi köringan sonni xulosa deb oliş",
+      "C": "Javobni darslikdagi namunaga moslab yoziş",
+      "D": "Xulosani öqituvçi aytib berişi"
     },
     "answer": "A",
-    "explanation": "Xulosa dalilga asoslanishi kerak.",
+    "explanation": "Xulosa dalilga asoslanişi kerak.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56491,17 +56491,17 @@ window.QUESTIONS_DB = [
     "id": "auth-bosh-m8-5-s8",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
-    "topic": "KRS 8-mavzu: Ma'lumotlarni tahlil qilish, talqin etish va xulosa chiqarish",
-    "question": "Ikki ma'lumotni taqqoslash ko'nikmasini shakllantirish uchun qaysi savol mos?",
+    "topic": "KRS 8-mavzu: Maʼlumotlarni tahlil qiliş, talqin etiş va xulosa çiqariş",
+    "question": "Ikki maʼlumotni taqqoslaş könikmasini şakllantiriş uçun qaysi savol mos?",
     "image": null,
     "options": {
-      "A": "Ikkalasida nima o'xshash va nimasi bilan farq qiladi?",
-      "B": "Qaysi biri chiroyliroq?",
-      "C": "Bularni yodlab olish mumkinmi?",
-      "D": "Birinchisi nechanchi o'rinda?"
+      "A": "Ikkalasida nima öxşaş va nimasi bilan farq qiladi?",
+      "B": "Birinçi jadvaldagi eng katta son qaysi?",
+      "C": "Ikkinçi jadvalning sarlavhasi nima?",
+      "D": "Jadvallarda hammasi bölib neçta qator bor?"
     },
     "answer": "A",
-    "explanation": "Taqqoslash o'xshashlik va farqni topishdir.",
+    "explanation": "Taqqoslaş öxşaşlik va farqni topişdir.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -56582,7 +56582,7 @@ window.QUESTIONS_DB = [
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "To'g'ri to'rtburchakning perimetri 30 sm, eni 6 sm. Uning uzunligi qancha?",
+    "question": "Töğri törtburçakning perimetri 30 sm, eni 6 sm. Uning uzunligi qança?",
     "image": null,
     "options": {
       "A": "24 sm",
@@ -56636,16 +56636,16 @@ window.QUESTIONS_DB = [
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "«Bola kitob o'qidi» gapida ega qaysi so'z?",
+    "question": "«Bola kitob öqidi» gapida ega qaysi söz?",
     "image": null,
     "options": {
-      "A": "gapda ega yo'q",
+      "A": "gapda ega yöq",
       "B": "Bola",
-      "C": "o'qidi",
+      "C": "öqidi",
       "D": "kitob"
     },
     "answer": "B",
-    "explanation": "Ega kim? nima? so'rog'iga javob beradi: kim o'qidi? – bola.",
+    "explanation": "Ega kim? nima? söroğiga javob beradi: kim öqidi? – bola.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -56690,16 +56690,16 @@ window.QUESTIONS_DB = [
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi so'z tutuq belgisi bilan to'g'ri yozilgan?",
+    "question": "Qaysi söz tutuq belgisi bilan töğri yozilgan?",
     "image": null,
     "options": {
-      "A": "ma'lumot",
-      "B": "malum'ot",
-      "C": "mal'umot",
-      "D": "malumot'"
+      "A": "maʼlumot",
+      "B": "malumʼot",
+      "C": "malʼumot",
+      "D": "malumotʼ"
     },
     "answer": "A",
-    "explanation": "Tutuq belgisi unlidan keyin, undoshdan oldin yoziladi: ma'lumot.",
+    "explanation": "Tutuq belgisi unlidan keyin, undoşdan oldin yoziladi: maʼlumot.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -56744,7 +56744,7 @@ window.QUESTIONS_DB = [
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi hayvon sutemizuvchilarga kiradi?",
+    "question": "Qaysi hayvon sutemizuvçilarga kiradi?",
     "image": null,
     "options": {
       "A": "timsoh",
@@ -56753,7 +56753,7 @@ window.QUESTIONS_DB = [
       "D": "akula"
     },
     "answer": "C",
-    "explanation": "Delfin bolasini sut bilan boqadi, shuning uchun sutemizuvchi.",
+    "explanation": "Delfin bolasini sut bilan boqadi, şuning uçun sutemizuvçi.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -56762,16 +56762,16 @@ window.QUESTIONS_DB = [
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'simlik ildizining asosiy vazifasi nima?",
+    "question": "Ösimlik ildizining asosiy vazifasi nima?",
     "image": null,
     "options": {
-      "A": "urug' hosil qilish",
-      "B": "yorug'likni ushlash",
-      "C": "tuproqdan suv va mineral tuzlarni so'rish",
-      "D": "hid tarqatish"
+      "A": "uruğ hosil qiliş",
+      "B": "yoruğlikni uşlaş",
+      "C": "tuproqdan suv va mineral tuzlarni söriş",
+      "D": "hid tarqatiş"
     },
     "answer": "C",
-    "explanation": "Ildiz o'simlikni mustahkamlaydi va suv bilan oziq moddalar so'radi.",
+    "explanation": "Ildiz ösimlikni mustahkamlaydi va suv bilan oziq moddalar söradi.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -56798,13 +56798,13 @@ window.QUESTIONS_DB = [
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Poyezd 3 soatda 240 km yo'l bosdi. Uning tezligi qancha?",
+    "question": "Poyezd 3 soatda 240 km yöl bosdi. Uning tezligi qança?",
     "image": null,
     "options": {
-      "A": "60 km/soat",
-      "B": "720 km/soat",
+      "A": "8 km/soat",
+      "B": "60 km/soat",
       "C": "80 km/soat",
-      "D": "90 km/soat"
+      "D": "720 km/soat"
     },
     "answer": "C",
     "explanation": "Tezlik = masofa : vaqt = 240 : 3 = 80.",
@@ -56816,16 +56816,16 @@ window.QUESTIONS_DB = [
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi to'g'ri to'rtburchak katakchalarga bo'lingan. Jami nechta katakcha bor?",
+    "question": "Rasmdagi har bir katakçaning tomoni 2 sm. Böyalgan töğri törtburçakning perimetri neça santimetr?",
     "image": "assets/questions/s8_bosh_katak.svg",
     "options": {
       "A": "7",
-      "B": "10",
-      "C": "12",
-      "D": "16"
+      "B": "24",
+      "C": "28",
+      "D": "48"
     },
     "answer": "C",
-    "explanation": "3 qator · 4 ustun = 12 ta.",
+    "explanation": "Tomonlari 3 · 2 = 6 sm va 4 · 2 = 8 sm; perimetr 2 · (6 + 8) = 28 sm.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -56834,16 +56834,16 @@ window.QUESTIONS_DB = [
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmda uchta tanga ko'rsatilgan: 500, 500 va 200 so'm. Jami necha so'm bor?",
+    "question": "Rasmdagi tangalarning hammasiga 300 sömlik qalamdan neçta oliş mumkin?",
     "image": "assets/questions/s8_bosh_tanga.svg",
     "options": {
-      "A": "1200",
-      "B": "700",
-      "C": "1000",
-      "D": "1700"
+      "A": "4 ta",
+      "B": "3 ta",
+      "C": "5 ta",
+      "D": "6 ta"
     },
     "answer": "A",
-    "explanation": "500 + 500 + 200 = 1200 so'm.",
+    "explanation": "500 + 500 + 200 = 1200 söm; 1200 : 300 = 4.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -56864,6 +56864,168 @@ window.QUESTIONS_DB = [
     "explanation": "3 + 4 = 7.",
     "session": 8,
     "difficulty": "hard"
+  },
+  {
+    "id": "bsh8-y1-s8",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Maʼlumotlarni tahlil qiliş, talqin etiş va xulosa çiqariş",
+    "question": "Diagrammada 1 bölinma 4 ta kitobni bildiradi. Ustun 3 yarim bölinmaga teng. Neçta kitob?",
+    "image": null,
+    "options": {
+      "A": "12 ta",
+      "B": "14 ta",
+      "C": "16 ta",
+      "D": "7 ta"
+    },
+    "answer": "B",
+    "explanation": "3 · 4 = 12, yarim bölinma 2 ta: 12 + 2 = 14.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "bsh8-y2-s8",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Maʼlumotlarni tahlil qiliş, talqin etiş va xulosa çiqariş",
+    "question": "Jadval: duşanba 5, seşanba 8, çorşanba 11 ta non sotildi. Qaysi gap maʼlumot emas, xulosa?",
+    "image": null,
+    "options": {
+      "A": "Duşanbada 5 ta sotilgan",
+      "B": "Seşanbada 8 ta sotilgan",
+      "C": "Jadvalda uç kunlik sotuv soni berilgan",
+      "D": "Sotuv har kuni 3 taga oşgan"
+    },
+    "answer": "D",
+    "explanation": "Birinçi uçta gap jadvaldan öqiladi, törtinçisi sonlarni soliştirib topiladi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "bsh8-y3-s8",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Maʼlumotlarni tahlil qiliş, talqin etiş va xulosa çiqariş",
+    "question": "Qaysi yozuv ölçov natijasi hisoblanadi?",
+    "image": null,
+    "options": {
+      "A": "Nihol tez ösyapti",
+      "B": "Nihol yaşil",
+      "C": "Niholning böyi 7 sm",
+      "D": "Nihol keçagidan çiroyliroq"
+    },
+    "answer": "C",
+    "explanation": "Ölçov son va birlik bilan yoziladi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "bsh8-y4-s8",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "9, 12, 6 va 13 sonlarining örta arifmetik qiymati neça?",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "9",
+      "C": "8",
+      "D": "40"
+    },
+    "answer": "A",
+    "explanation": "(9 + 12 + 6 + 13) : 4 = 40 : 4 = 10.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "bsh8-y5-s8",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Son 7 ga bölinganda, eng katta qoldiq neça bölişi mumkin?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "7",
+      "C": "6",
+      "D": "8"
+    },
+    "answer": "C",
+    "explanation": "Qoldiq bölüvçidan kiçik bölişi kerak, şuning uçun eng kattasi 6.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "bsh8-y6-s8",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi sözda harflar soni tovuşlar sonidan köp?",
+    "image": null,
+    "options": {
+      "A": "non",
+      "B": "tong",
+      "C": "kitob",
+      "D": "daftar"
+    },
+    "answer": "B",
+    "explanation": "«ng» — ikki harf, bitta tovuş: tong — 4 harf, 3 tovuş.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "bsh8-y7-s8",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi sözda söz yasovçi qöşimça bor?",
+    "image": null,
+    "options": {
+      "A": "gullar",
+      "B": "gulni",
+      "C": "gulim",
+      "D": "gulzor"
+    },
+    "answer": "D",
+    "explanation": "«-zor» yangi söz yasaydi; qolganlari söz şaklini özgartiradi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "bsh8-y8-s8",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ona 32 yoşda, qizi 8 yoşda. Neça yildan keyin ona qizidan 3 baravar katta böladi?",
+    "image": null,
+    "options": {
+      "A": "4 yildan keyin",
+      "B": "8 yildan keyin",
+      "C": "3 yildan keyin",
+      "D": "2 yildan keyin"
+    },
+    "answer": "A",
+    "explanation": "4 yildan keyin ona 36, qizi 12 yoşda: 36 : 12 = 3.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "bsh8-y9-s8",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ertalab −3 °C edi, tuşda +5 °C böldi. Harorat neça gradusga kötarildi?",
+    "image": null,
+    "options": {
+      "A": "2 gradusga",
+      "B": "8 gradusga",
+      "C": "5 gradusga",
+      "D": "3 gradusga"
+    },
+    "answer": "B",
+    "explanation": "−3 dan 0 gaça 3, 0 dan 5 gaça 5: jami 8 gradus.",
+    "session": 8,
+    "difficulty": "medium"
   },
   {
     "id": "auth-tarb-m8-1-s8",
@@ -66157,17 +66319,17 @@ window.QUESTIONS_DB = [
     "id": "auth-fiz-m9-1-s9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
     "question": "TIMSS nima?",
     "image": null,
     "options": {
-      "A": "O'qituvchilar attestatsiyasining milliy dasturi",
-      "B": "Matematika va tabiiy fanlar bo'yicha xalqaro baholash tadqiqoti",
-      "C": "Xorijiy tillar bo'yicha xalqaro imtihon tizimi",
-      "D": "Maktab darsliklarini reytinglash usuli"
+      "A": "Xorijiy tillar böyiça xalqaro imtihon tizimi",
+      "B": "Matematika va tabiiy fanlar böyiça xalqaro baholaş tadqiqoti",
+      "C": "15 yoşli öquvçilarning öqiş savodxonligini baholovçi xalqaro dastur",
+      "D": "4-sinf öquvçilarining matnni öqib tuşunişini baholovçi xalqaro tadqiqot"
     },
     "answer": "B",
-    "explanation": "TIMSS o'quvchilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda solishtiradi.",
+    "explanation": "TIMSS öquvçilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda soliştiradi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66175,17 +66337,17 @@ window.QUESTIONS_DB = [
     "id": "auth-fiz-m9-2-s9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Mulohaza yuritish ko'nikmasiga qaysi faoliyat xos?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Mulohaza yuritiş könikmasiga qaysi faoliyat xos?",
     "image": null,
     "options": {
-      "A": "Jadvaldagi sonni daftarga ko'chirish",
-      "B": "Dalillar asosida xulosa chiqarib, fikrni asoslash",
-      "C": "Tayyor javobni takrorlab aytish",
-      "D": "Ta'rifni so'zma-so'z yodlab olish"
+      "A": "Taʼrifni sözma-söz yodlab oliş",
+      "B": "Dalillar asosida xulosa çiqarib, fikrni asoslaş",
+      "C": "Jadvaldagi sonni daftarga köçiriş",
+      "D": "Darslikdagi tayyor xulosani topib, uni sinfda öqib beriş"
     },
     "answer": "B",
-    "explanation": "Mulohaza dalilga tayanib fikr yuritishni talab qiladi.",
+    "explanation": "Mulohaza dalilga tayanib fikr yuritişni talab qiladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66193,17 +66355,17 @@ window.QUESTIONS_DB = [
     "id": "auth-fiz-m9-3-s9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Tadqiqotni loyihalashda dastlabki qadam qaysi?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Tadqiqotni loyihalaşda dastlabki qadam qaysi?",
     "image": null,
     "options": {
-      "A": "Xulosani e'lon qilish",
-      "B": "Savol yoki gipotezani shakllantirish",
-      "C": "Ma'lumotni tahlil qilmasdan yakunlash",
-      "D": "Natijani oldindan yozib qo'yish"
+      "A": "Asboblarni tayyorlaş",
+      "B": "Savol yoki gipotezani şakllantiriş",
+      "C": "Kuzatuv natijalarini jadvalga yozib, soliştiriş",
+      "D": "Olingan maʼlumotlar asosida diagramma çiziş"
     },
     "answer": "B",
-    "explanation": "Tadqiqot aniq savol yoki gipotezadan boshlanadi.",
+    "explanation": "Tadqiqot aniq savol yoki gipotezadan boşlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66211,17 +66373,17 @@ window.QUESTIONS_DB = [
     "id": "auth-fiz-m9-4-s9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
     "question": "Dalilga asoslangan xulosaning belgisi qaysi?",
     "image": null,
     "options": {
-      "A": "U o'qituvchining shaxsiy fikriga asoslanadi",
-      "B": "U ma'lumotlarsiz, taxmin bilan chiqariladi",
-      "C": "U kuzatilgan ma'lumotlarga tayanadi va qayta tekshirilishi mumkin",
-      "D": "U bitta kuzatuvga qarab shoshilib chiqariladi"
+      "A": "U öqituvçining şaxsiy fikriga asoslanadi",
+      "B": "U maʼlumotlarsiz, taxmin bilan çiqariladi",
+      "C": "U kuzatilgan maʼlumotlarga tayanadi va qayta tekşirilişi mumkin",
+      "D": "U bitta kuzatuvga qarab şoşilib çiqariladi"
     },
     "answer": "C",
-    "explanation": "Ishonchli xulosa ma'lumotlar bilan tasdiqlanadi.",
+    "explanation": "Işonçli xulosa maʼlumotlar bilan tasdiqlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66229,17 +66391,17 @@ window.QUESTIONS_DB = [
     "id": "auth-fiz-m9-5-s9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Muqobil tushuntirishlarni baholash nimani anglatadi?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Muqobil tuşuntirişlarni baholaş nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Bir hodisaning bir necha izohini dalil bilan solishtirish",
-      "B": "Barcha izohlarni tekshirib ko'rmasdan rad etish",
-      "C": "Birinchi eshitilgan izohni to'g'ri deb qabul qilish",
-      "D": "Izohlarni sinf ovoziga qo'yib hal qilish"
+      "A": "Bir hodisaning bir neça izohini dalil bilan soliştiriş",
+      "B": "Barça izohlarni tekşirib körmasdan rad etiş",
+      "C": "Birinçi eşitilgan izohni töğri deb qabul qiliş",
+      "D": "Izohlarni sinf ovoziga qöyib hal qiliş"
     },
     "answer": "A",
-    "explanation": "Tanlov dalillarning kuchiga qarab amalga oshiriladi.",
+    "explanation": "Tanlov dalillarning kuçiga qarab amalga oşiriladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66284,7 +66446,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Massasi 2 kg bo'lgan jismning tezligi 3 m/s bo'lsa, kinetik energiyasi necha J?",
+    "question": "Massasi 2 kg bölgan jismning tezligi 3 m/s bölsa, kinetik energiyasi neça J?",
     "image": null,
     "options": {
       "A": "9",
@@ -66302,7 +66464,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qarshiligi 44 Ω bo'lgan cho'g'lanma 220 V kuchlanishga ulansa, quvvati necha W?",
+    "question": "Qarşiligi 44 Ω bölgan çöğlanma 220 V kuçlanişga ulansa, quvvati neça Vt?",
     "image": null,
     "options": {
       "A": "1100",
@@ -66311,7 +66473,7 @@ window.QUESTIONS_DB = [
       "D": "484"
     },
     "answer": "A",
-    "explanation": "P = U²/R = 48400/44 = 1100 W.",
+    "explanation": "P = U²/R = 48400/44 = 1100 Vt.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -66338,7 +66500,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "3 Ω va 6 Ω qarshiliklar parallel ulansa, umumiy qarshilik necha Ω bo'ladi?",
+    "question": "3 Ω va 6 Ω qarşiliklar parallel ulansa, umumiy qarşilik neça Ω böladi?",
     "image": null,
     "options": {
       "A": "4,5",
@@ -66356,13 +66518,13 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Suvning 5 m chuqurlikdagi gidrostatik bosimi taxminan qancha (ρ = 1000 kg/m³, g = 10 m/s²)?",
+    "question": "Suvning 5 m çuqurlikdagi gidrostatik bosimi taxminan qança (ρ = 1000 kg/m³, g = 10 m/s²)?",
     "image": null,
     "options": {
       "A": "50 kPa",
-      "B": "10 kPa",
-      "C": "500 kPa",
-      "D": "5 kPa"
+      "B": "5 kPa",
+      "C": "2 kPa",
+      "D": "500 kPa"
     },
     "answer": "A",
     "explanation": "p = ρgh = 1000·10·5 = 50000 Pa.",
@@ -66374,7 +66536,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "2 kg suvni 10 °C ga isitish uchun qancha issiqlik kerak (c = 4200 J/(kg·°C))?",
+    "question": "2 kg suvni 10 °C ga isitiş uçun qança issiqlik kerak (c = 4200 J/(kg·°C))?",
     "image": null,
     "options": {
       "A": "840 kJ",
@@ -66428,12 +66590,12 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Jism 3 s davomida erkin tushsa (g = 10 m/s²), necha metr yo'l bosadi?",
+    "question": "Jism 3 s davomida erkin tuşsa (g = 10 m/s²), neça metr yöl bosadi?",
     "image": null,
     "options": {
       "A": "45",
-      "B": "30",
-      "C": "15",
+      "B": "9",
+      "C": "30",
       "D": "90"
     },
     "answer": "A",
@@ -66464,13 +66626,13 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Hajmi 0,002 m³ bo'lgan jism suvga to'liq botirilsa, unga ta'sir etuvchi Arximed kuchi necha N (ρ = 1000 kg/m³, g = 10 m/s²)?",
+    "question": "Hajmi 0,002 m³ bölgan jism suvga töliq botirilsa, unga taʼsir etuvçi Arximed kuçi neça N (ρ = 1000 kg/m³, g = 10 m/s²)?",
     "image": null,
     "options": {
-      "A": "0,2",
-      "B": "2",
-      "C": "200",
-      "D": "20"
+      "A": "2 N",
+      "B": "5 N",
+      "C": "200 N",
+      "D": "20 N"
     },
     "answer": "D",
     "explanation": "F = ρgV = 1000·10·0,002 = 20 N.",
@@ -66500,7 +66662,7 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Gaz izobarik isitilganda 300 K da 2 l hajm egallagan edi. 600 K da hajmi necha litr bo'ladi?",
+    "question": "Gaz izobarik isitilganda 300 K da 2 l hajm egallagan edi. 600 K da hajmi neça litr böladi?",
     "image": null,
     "options": {
       "A": "3",
@@ -66553,17 +66715,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-fiz-200215-s9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Dinamika (Nyuton qonunlari, kuchlar)",
-    "question": "Jismga bir vaqtning o‘zida 4 N va 5 N kuchlar ta’sir qilishi mumkin. Quyidagilarning qaysi biri shu kuchlarning teng ta’sir etuvchisi bo‘la olmaydi?",
+    "topic": "Dinamika (Nyuton qonunlari, kuçlar)",
+    "question": "Jismga bir vaqtning özida 4 N va 5 N kuçlar taʼsir qilişi mumkin. Quyidagilarning qaysi biri şu kuçlarning teng taʼsir etuvçisi böla olmaydi?",
     "image": null,
     "options": {
       "A": "6 N",
       "B": "9,5 N",
       "C": "1 N",
-      "D": "7,2 N"
+      "D": "9 N"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: 9,5 N",
+    "explanation": "Teng taʼsir etuvçi 5 − 4 = 1 N va 5 + 4 = 9 N oraliğida bölişi mumkin.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66571,17 +66733,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-fiz-200216-s9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Kinematika (harakat, tezlik, tezlanish)",
-    "question": "Tinch turgan mashina 1 m/s2 tezlanish bilan harakatlanibm 72 km/h tezlikka erishganida qancha masofa (m) bosib o‘tgan bo‘ladi?",
+    "topic": "Kinematika (harakat, tezlik, tezlaniş)",
+    "question": "Tinç turgan maşina 1 m/s² tezlaniş bilan harakatlanib, 72 km/soat tezlikka erişganda, qança masofa (m) bosib ötadi?",
     "image": null,
     "options": {
-      "A": "400",
-      "B": "80",
-      "C": "250",
+      "A": "20",
+      "B": "40",
+      "C": "72",
       "D": "200"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: 200",
+    "explanation": "v = 20 m/s; s = v²/(2a) = 400/2 = 200 m.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66607,8 +66769,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-fiz-200224-s9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Dinamika (Nyuton qonunlari, kuchlar)",
-    "question": "Gorizontal sirtda turgan ikki jismlarning massalari 3 kg va 5 kg, ular o‘zaro ip bilan bog‘langan. Agar 5 kg massali jismga 24 N kuch ta’sir qilsa, ular orasidagi ipda hosil bo‘ladigan taranglik kuchini (N) toping. Ishqalanish hisobga olinmasin.",
+    "topic": "Dinamika (Nyuton qonunlari, kuçlar)",
+    "question": "Gorizontal sirtda turgan 3 kg va 5 kg massali ikki jism ip bilan boğlangan. 5 kg massali jismga 24 N kuç taʼsir qilsa, ipning taranglik kuçi neça N böladi? Işqalaniş hisobga olinmasin.",
     "image": null,
     "options": {
       "A": "24",
@@ -66617,7 +66779,7 @@ window.QUESTIONS_DB = [
       "D": "15"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: 9",
+    "explanation": "a = 24/(3 + 5) = 3 m/s²; T = 3 · 3 = 9 N.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66625,17 +66787,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-fiz-200225-s9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Kinematika (harakat, tezlik, tezlanish)",
-    "question": "Mashina o‘z tezligini har 3 s da 9 m/s ga oshiradi. U o‘z tezligini 3 m/s dan 18 m/s gacha oshirguncha qancha yo‘l (m) yuradi?",
+    "topic": "Kinematika (harakat, tezlik, tezlaniş)",
+    "question": "Maşina öz tezligini har 3 s da 9 m/s ga oşiradi. U öz tezligini 3 m/s dan 18 m/s gaça oşirgunça qança yöl (m) yuradi?",
     "image": null,
     "options": {
-      "A": "50 m",
-      "B": "36 m",
-      "C": "45 m",
-      "D": "52,5 m"
+      "A": "50",
+      "B": "36",
+      "C": "45",
+      "D": "52,5"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: 52,5 m",
+    "explanation": "a = 9/3 = 3 m/s²; s = (18² − 3²)/(2 · 3) = 315/6 = 52,5 m.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66679,8 +66841,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-fiz-200234-s9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Dinamika (Nyuton qonunlari, kuchlar)",
-    "question": "Massasi 1 tonna bo‘lgan avtomobil egrilik radiusi 100 m bo‘lgan qavariq ko‘prikning o‘rtasidan 10 m/s tezlik bilan o‘tayotganda, ko‘prikni qanday kuch bilan bosadi? (g = 10 m/s²)",
+    "topic": "Dinamika (Nyuton qonunlari, kuçlar)",
+    "question": "Massasi 1 tonna bölgan avtomobil egrilik radiusi 100 m bölgan qavariq köprikning örtasidan 10 m/s tezlik bilan ötayotganda, köprikni qanday kuç bilan bosadi? (g = 10 m/s²)",
     "image": null,
     "options": {
       "A": "10 kN",
@@ -66689,7 +66851,7 @@ window.QUESTIONS_DB = [
       "D": "7,5 kN"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: 9 kN",
+    "explanation": "N = m(g − v²/R) = 1000 · (10 − 1) = 9000 N = 9 kN.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66697,17 +66859,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-fiz-200236-s9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Saqlanish qonunlari (impuls, energiya, ish, quvvat)",
-    "question": "Uzunligi 10 sm, bikrligi 900 N/m bo‘lgan prujina uzunliklari 2,5 sm va 7,5 sm bo‘lgan ikki bo‘lakka bo‘lindi. Kichik bo‘lakning bikrligini (N/m) toping.",
+    "topic": "Saqlaniş qonunlari (impuls, energiya, iş, quvvat)",
+    "question": "Uzunligi 10 sm, bikrligi 900 N/m bölgan prujina uzunliklari 2,5 sm va 7,5 sm bölgan ikki bölakka bölindi. Kiçik bölakning bikrligini (N/m) toping.",
     "image": null,
     "options": {
       "A": "900",
-      "B": "4800",
+      "B": "225",
       "C": "3600",
-      "D": "1200"
+      "D": "675"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: 3600",
+    "explanation": "Bikrlik uzunlikka teskari proporsional: 900 · 10/2,5 = 3600 N/m.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66716,16 +66878,16 @@ window.QUESTIONS_DB = [
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Statika, bosim va gidrostatika (Arximed, suyuqlik)",
-    "question": "Suvli idish tubiga muz yopishgan (u butunlay suv ichida). Muz erib ketsa, suv sathi qanday o‘zgaradi?",
+    "question": "Suvli idiş tubiga muz yopişgan (u butunlay suv içida). Muz erib ketsa, suv sathi qanday özgaradi?",
     "image": null,
     "options": {
-      "A": "ko‘tarilishi ham, pasayishi ham mumkin",
-      "B": "ko‘tariladi",
+      "A": "ortadi",
+      "B": "özgarmaydi",
       "C": "pasayadi",
-      "D": "o‘zgarmaydi"
+      "D": "avval kötarilib, keyin pasayadi"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: pasayadi",
+    "explanation": "Muz suv içida töliq hajmini egallaydi; eriganda hajmi kiçrayadi, şuning uçun sath pasayadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66751,8 +66913,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-fiz-200242-s9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "O'zgarmas tok (Om qonuni, elektr zanjiri)",
-    "question": "EYuK 3 V bo‘lgan batareyaga 1 Ω tashqi qarshilik ulanganda, batareya qutblaridagi kuchlanish 1,5 V ga teng bo‘ldi. Batareyaga 2 Ω tashqi qarshilik ulansa, uning qutblaridagi kuchlanish qanday bo‘ladi?",
+    "topic": "Özgarmas tok (Om qonuni, elektr zanjiri)",
+    "question": "EYuK 3 V bölgan batareyaga 1 Ω taşqi qarşilik ulanganda, batareya qutblaridagi kuçlaniş 1,5 V ga teng böldi. Batareyaga 2 Ω taşqi qarşilik ulansa, uning qutblaridagi kuçlaniş qanday böladi?",
     "image": null,
     "options": {
       "A": "4 V",
@@ -66761,7 +66923,7 @@ window.QUESTIONS_DB = [
       "D": "5 V"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: 2 V",
+    "explanation": "I = 1,5/1 = 1,5 A, r = (3 − 1,5)/1,5 = 1 Ω; yangi tok 3/(2 + 1) = 1 A, U = 2 V.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66823,8 +66985,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-fiz-200256-s9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Molekulyar fizika va termodinamika (gaz qonunlari, issiqlik)",
-    "question": "Rasmdagi ketma-ket zanjirda manba kuchlanishi 18 V, qarshiliklar 3 Ω va 6 Ω. Zanjirdagi tok necha A?",
+    "topic": "Özgarmas tok",
+    "question": "Rasmdagi ketma-ket zanjirda manba kuçlanişi 18 V, qarşiliklar 3 Ω va 6 Ω. Zanjirdagi tok neça A?",
     "image": "assets/questions/s9_fiz_ketma.svg",
     "options": {
       "A": "6 A",
@@ -66841,13 +67003,13 @@ window.QUESTIONS_DB = [
     "id": "tmk-fiz-200258-s9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "Statika, bosim va gidrostatika (Arximed, suyuqlik)",
-    "question": "Rasmdagi richag muvozanatda. Chap tomonda 4 m yelkada 30 N kuch, o'ng tomonda 2 m yelkada F kuch ta'sir qiladi. F necha N?",
+    "topic": "Statika",
+    "question": "Rasmdagi riçag muvozanatda. Çap tomonda 4 m yelkada 30 N kuç, öng tomonda 2 m yelkada F kuç taʼsir qiladi. F neça N?",
     "image": "assets/questions/s9_fiz_richag.svg",
     "options": {
-      "A": "15 N",
+      "A": "8 N",
       "B": "60 N",
-      "C": "30 N",
+      "C": "15 N",
       "D": "120 N"
     },
     "answer": "B",
@@ -66859,8 +67021,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-fiz-200259-s9",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "O'zgarmas tok (Om qonuni, elektr zanjiri)",
-    "question": "Rasmdagi yo'l-vaqt grafigida jism 4 s da 80 m yo'l bosgan. Jismning tezligi necha m/s?",
+    "topic": "Kinematika",
+    "question": "Rasmdagi yöl-vaqt grafigida jism 4 s da 80 m yöl bosgan. Jismning tezligi neça m/s?",
     "image": "assets/questions/s9_fiz_grafik.svg",
     "options": {
       "A": "80 m/s",
@@ -66877,17 +67039,17 @@ window.QUESTIONS_DB = [
     "id": "auth-kim-m9-1-s9",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
     "question": "TIMSS nima?",
     "image": null,
     "options": {
-      "A": "Maktab darsliklarini reytinglash usuli",
-      "B": "Matematika va tabiiy fanlar bo'yicha xalqaro baholash tadqiqoti",
-      "C": "Xorijiy tillar bo'yicha xalqaro imtihon tizimi",
-      "D": "O'qituvchilar attestatsiyasining milliy dasturi"
+      "A": "Maktab darsliklarini reytinglaş usuli",
+      "B": "Matematika va tabiiy fanlar böyiça xalqaro baholaş tadqiqoti",
+      "C": "Xorijiy tillar böyiça xalqaro imtihon tizimi",
+      "D": "Öqituvçilar attestatsiyasining milliy dasturi"
     },
     "answer": "B",
-    "explanation": "TIMSS o'quvchilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda solishtiradi.",
+    "explanation": "TIMSS öquvçilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda soliştiradi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66895,17 +67057,17 @@ window.QUESTIONS_DB = [
     "id": "auth-kim-m9-2-s9",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Mulohaza yuritish ko'nikmasiga qaysi faoliyat xos?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Mulohaza yuritiş könikmasiga qaysi faoliyat xos?",
     "image": null,
     "options": {
-      "A": "Jadvaldagi sonni daftarga ko'chirish",
-      "B": "Ta'rifni so'zma-so'z yodlab olish",
-      "C": "Tayyor javobni takrorlab aytish",
-      "D": "Dalillar asosida xulosa chiqarib, fikrni asoslash"
+      "A": "Jadvaldagi sonni daftarga köçiriş",
+      "B": "Taʼrifni sözma-söz yodlab oliş",
+      "C": "Tayyor javobni takrorlab aytiş",
+      "D": "Dalillar asosida xulosa çiqarib, fikrni asoslaş"
     },
     "answer": "D",
-    "explanation": "Mulohaza dalilga tayanib fikr yuritishni talab qiladi.",
+    "explanation": "Mulohaza dalilga tayanib fikr yuritişni talab qiladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66913,17 +67075,17 @@ window.QUESTIONS_DB = [
     "id": "auth-kim-m9-3-s9",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Tadqiqotni loyihalashda dastlabki qadam qaysi?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Tadqiqotni loyihalaşda dastlabki qadam qaysi?",
     "image": null,
     "options": {
-      "A": "Xulosani e'lon qilish",
-      "B": "Natijani oldindan yozib qo'yish",
-      "C": "Ma'lumotni tahlil qilmasdan yakunlash",
-      "D": "Savol yoki gipotezani shakllantirish"
+      "A": "Xulosani eʼlon qiliş",
+      "B": "Natijani oldindan yozib qöyiş",
+      "C": "Maʼlumotni tahlil qilmasdan yakunlaş",
+      "D": "Savol yoki gipotezani şakllantiriş"
     },
     "answer": "D",
-    "explanation": "Tadqiqot aniq savol yoki gipotezadan boshlanadi.",
+    "explanation": "Tadqiqot aniq savol yoki gipotezadan boşlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66931,17 +67093,17 @@ window.QUESTIONS_DB = [
     "id": "auth-kim-m9-4-s9",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
     "question": "Dalilga asoslangan xulosaning belgisi qaysi?",
     "image": null,
     "options": {
-      "A": "U bitta kuzatuvga qarab shoshilib chiqariladi",
-      "B": "U ma'lumotlarsiz, taxmin bilan chiqariladi",
-      "C": "U o'qituvchining shaxsiy fikriga asoslanadi",
-      "D": "U kuzatilgan ma'lumotlarga tayanadi va qayta tekshirilishi mumkin"
+      "A": "U bitta kuzatuvga qarab şoşilib çiqariladi",
+      "B": "U maʼlumotlarsiz, taxmin bilan çiqariladi",
+      "C": "U öqituvçining şaxsiy fikriga asoslanadi",
+      "D": "U kuzatilgan maʼlumotlarga tayanadi va qayta tekşirilişi mumkin"
     },
     "answer": "D",
-    "explanation": "Ishonchli xulosa ma'lumotlar bilan tasdiqlanadi.",
+    "explanation": "Işonçli xulosa maʼlumotlar bilan tasdiqlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66949,17 +67111,17 @@ window.QUESTIONS_DB = [
     "id": "auth-kim-m9-5-s9",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Muqobil tushuntirishlarni baholash nimani anglatadi?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Muqobil tuşuntirişlarni baholaş nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Barcha izohlarni tekshirib ko'rmasdan rad etish",
-      "B": "Bir hodisaning bir necha izohini dalil bilan solishtirish",
-      "C": "Izohlarni sinf ovoziga qo'yib hal qilish",
-      "D": "Birinchi eshitilgan izohni to'g'ri deb qabul qilish"
+      "A": "Barça izohlarni tekşirib körmasdan rad etiş",
+      "B": "Bir hodisaning bir neça izohini dalil bilan soliştiriş",
+      "C": "Izohlarni sinf ovoziga qöyib hal qiliş",
+      "D": "Birinçi eşitilgan izohni töğri deb qabul qiliş"
     },
     "answer": "B",
-    "explanation": "Tanlov dalillarning kuchiga qarab amalga oshiriladi.",
+    "explanation": "Tanlov dalillarning kuçiga qarab amalga oşiriladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -66986,7 +67148,7 @@ window.QUESTIONS_DB = [
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "0,1 mol Na₂CO₃ ortiqcha xlorid kislota bilan reaksiyaga kirishsa, n.sh.da necha litr CO₂ ajraladi?",
+    "question": "0,1 mol Na₂CO₃ ortiqça xlorid kislota bilan reaksiyaga kirişsa, n.ş.da neça litr CO₂ ajraladi?",
     "image": null,
     "options": {
       "A": "1,12",
@@ -67004,7 +67166,7 @@ window.QUESTIONS_DB = [
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "pH = 3 bo'lgan eritmada vodorod ionlari konsentratsiyasi qancha?",
+    "question": "pH = 3 bölgan eritmada vodorod ionlari konsentratsiyasi qança?",
     "image": null,
     "options": {
       "A": "3 mol/l",
@@ -67076,16 +67238,16 @@ window.QUESTIONS_DB = [
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "2SO₂ + O₂ ⇌ 2SO₃ muvozanat sistemasida bosim oshirilsa, muvozanat qanday siljiydi?",
+    "question": "2SO₂ + O₂ ⇌ 2SO₃ muvozanatida bosim oşirilsa, muvozanat qanday siljiydi?",
     "image": null,
     "options": {
-      "A": "O₂ hosil bo'lish tomoniga",
-      "B": "SO₃ hosil bo'lish tomoniga",
+      "A": "O₂ hosil böliş tomoniga",
+      "B": "SO₃ hosil böliş tomoniga",
       "C": "Siljimaydi",
-      "D": "SO₂ hosil bo'lish tomoniga"
+      "D": "SO₂ hosil böliş tomoniga"
     },
     "answer": "B",
-    "explanation": "Bosim oshganda gaz molekulalari soni kam tomonga (o'ngga) siljiydi.",
+    "explanation": "Bosim oşganda gaz molekulalari soni kam tomonga (öngga) siljiydi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -67094,7 +67256,7 @@ window.QUESTIONS_DB = [
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "C₄H₁₀ tarkibli modda nechta izomerga ega?",
+    "question": "C₄H₁₀ tarkibli modda neçta izomerga ega?",
     "image": null,
     "options": {
       "A": "1",
@@ -67139,7 +67301,7 @@ window.QUESTIONS_DB = [
       "D": "C₂H₆"
     },
     "answer": "B",
-    "explanation": "Etilen qo'sh bog'i bor, brom unga birikadi.",
+    "explanation": "Etilen qöş boği bor, brom unga birikadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -67148,7 +67310,7 @@ window.QUESTIONS_DB = [
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagilardan qaysi biri kuchli elektrolit?",
+    "question": "Quyidagilardan qaysi biri kuçli elektrolit?",
     "image": null,
     "options": {
       "A": "CH₃COOH",
@@ -67157,7 +67319,7 @@ window.QUESTIONS_DB = [
       "D": "H₂CO₃"
     },
     "answer": "C",
-    "explanation": "Xlorid kislota suvli eritmada to'liq dissotsilanadi.",
+    "explanation": "Xlorid kislota suvli eritmada töliq dissotsilanadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -67193,7 +67355,7 @@ window.QUESTIONS_DB = [
       "D": "Cl₂"
     },
     "answer": "C",
-    "explanation": "Faol metall ionlari o'rniga katodda suv qaytarilib, vodorod hosil bo'ladi.",
+    "explanation": "Faol metall ionlari örniga katodda suv qaytarilib, vodorod hosil böladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -67247,7 +67409,7 @@ window.QUESTIONS_DB = [
       "D": "Amfoter oksid"
     },
     "answer": "D",
-    "explanation": "Al₂O₃ kislota va ishqor bilan reaksiyaga kirishadi.",
+    "explanation": "Al₂O₃ kislota va işqor bilan reaksiyaga kirişadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -67255,8 +67417,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-kim-200708-s9",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Oksidlanish-qaytarilish reaksiyalari",
-    "question": "0,6 mol Cr₂O₇²⁻ ioni Cr³⁺ ionlariga aylanishi uchun necha mol (Nₐ ta) elektron biriktiradi?",
+    "topic": "Oksidlaniş-qaytariliş reaksiyalari",
+    "question": "0,6 mol Cr₂O₇²⁻ ioni Cr³⁺ ionlariga aylanişi uçun neça mol (Nₐ ta) elektron biriktiradi?",
     "image": null,
     "options": {
       "A": "1,8·Nₐ",
@@ -67265,7 +67427,7 @@ window.QUESTIONS_DB = [
       "D": "2·Nₐ"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: 3,6·Nₐ",
+    "explanation": "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O; 0,6 · 6 = 3,6 mol elektron.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -67292,7 +67454,7 @@ window.QUESTIONS_DB = [
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Metallar va ularning birikmalari",
-    "question": "Ishqoriy metall sulfatining bitta formula birligida 122 ta elektron bo'lsa, metallni aniqlang.",
+    "question": "Işqoriy metall sulfatining bitta formula birligida 122 ta elektron bölsa, metallni aniqlang.",
     "image": null,
     "options": {
       "A": "Rb",
@@ -67301,7 +67463,7 @@ window.QUESTIONS_DB = [
       "D": "K"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: Rb",
+    "explanation": "Me₂SO₄: 2Z + 16 + 4·8 = 122, Z = 37 — rubidiy.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -67327,8 +67489,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-kim-200713-s9",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
-    "question": "Propan va neon gazlarini aralashtirib, massasi 304 g bo'lgan gazlar aralashmasi hosil qilindi. Shu aralashmaning o'rtacha molyar massasi 38 g/mol bo'lsa, undagi propanning massasini (g) aniqlang.",
+    "topic": "Moddalar miqdori va kimyoviy hisoblaşlar (mol, stexiometriya)",
+    "question": "Propan va neon gazlarini aralaştirib, massasi 304 g bölgan gazlar aralaşmasi hosil qilindi. Şu aralaşmaning örtaça molyar massasi 38 g/mol bölsa, undagi propanning massasini (g) aniqlang.",
     "image": null,
     "options": {
       "A": "80",
@@ -67337,7 +67499,7 @@ window.QUESTIONS_DB = [
       "D": "264"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: 264",
+    "explanation": "n = 304/38 = 8 mol; 44x + 20(8 − x) = 304, x = 6 mol; 6 · 44 = 264 g.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -67345,17 +67507,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-kim-200718-s9",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Atom tuzilishi va davriy qonun",
-    "question": "Quyidagi elementlar ketma-ketligida atom radiusi qanday o‘zgaradi:Li, Na, K, Rb, I, Br, Cl, F",
+    "topic": "Atom tuzilişi va davriy qonun",
+    "question": "Li, Na, K, Rb, I, Br, Cl, F qatorida atom radiusi qanday özgaradi?",
     "image": null,
     "options": {
-      "A": "faqat kamayadi.",
-      "B": "rubidiygacha ortadi, keyin kamayadi.",
-      "C": "faqat ortadi.",
-      "D": "rubidiygacha kamayadi, keyin ortadi."
+      "A": "faqat kamayadi",
+      "B": "rubidiygaça ortadi, keyin kamayadi",
+      "C": "faqat ortadi",
+      "D": "rubidiygaça kamayadi, keyin ortadi"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: rubidiygacha ortadi, keyin kamayadi.",
+    "explanation": "Li — Rb guruhda pastga ortadi; Rb dan yodga va undan ftorga ötişda radius kiçrayadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -67364,7 +67526,7 @@ window.QUESTIONS_DB = [
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Organik kimyo: uglevodorodlar",
-    "question": "Polimerlanish darajasi nechaga teng bo'lganda propilen nisbiy molekulyar massasi 17220 ga teng bo'lgan polipropilen molekulalarini hosil qiladi?",
+    "question": "Polimerlaniş darajasi neçaga teng bölganda propilen nisbiy molekulyar massasi 17220 ga teng bölgan polipropilen molekulalarini hosil qiladi?",
     "image": null,
     "options": {
       "A": "300",
@@ -67373,7 +67535,7 @@ window.QUESTIONS_DB = [
       "D": "270"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: 410",
+    "explanation": "M(C₃H₆) = 42; 17220 : 42 = 410.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -67381,17 +67543,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-kim-200721-s9",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
-    "question": "25,6 g kisloroddan foydalanib kalsiy va is gazi yondirildi. Shunda 22,4 g kalsiy oksid va X g karbonat angidrid hosil bo‘ldi. Hosil bo‘lgan karbonat angidrid massasini (g) aniqlang.",
+    "topic": "Moddalar miqdori va kimyoviy hisoblaşlar (mol, stexiometriya)",
+    "question": "25,6 g kislorod kalsiy va is gazini yondirişga töliq sarflandi. 22,4 g kalsiy oksid hosil böldi. Hosil bölgan karbonat angidrid massasi neça gramm?",
     "image": null,
     "options": {
-      "A": "35,2.",
-      "B": "52,8.",
-      "C": "61,6.",
-      "D": "48,4."
+      "A": "35,2",
+      "B": "52,8",
+      "C": "61,6",
+      "D": "48,4"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: 52,8.",
+    "explanation": "CaO 0,4 mol — 0,2 mol O₂ (6,4 g); qolgan 19,2 g = 0,6 mol O₂ dan 1,2 mol CO₂ = 52,8 g.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -67417,17 +67579,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-kim-200729-s9",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
-    "question": "Kalsiy karbonat va natriy karbonat aralashmasi qizdirilganda 33,6 litr (n.sh.) karbonat angidrid ajralib chiqib, massasi 296 g bo‘lgan ikki modda aralashmasi hosil bo‘ldi. Dastlabki aralashmadagi metall karbonatlarining miqdorlari (mol) nisbatini aniqlang.",
+    "topic": "Moddalar miqdori va kimyoviy hisoblaşlar (mol, stexiometriya)",
+    "question": "Kalsiy karbonat va natriy karbonat aralaşmasi qizdirilganda, 33,6 l (n.ş.) karbonat angidrid ajralib, 296 g qattiq qoldiq qoldi. Dastlabki karbonatlarning mol nisbatini aniqlang (CaCO₃ : Na₂CO₃).",
     "image": null,
     "options": {
-      "A": "3:5.",
-      "B": "1:1.",
-      "C": "2:1.",
-      "D": "3:4."
+      "A": "3 : 5",
+      "B": "1 : 1",
+      "C": "2 : 1",
+      "D": "3 : 4"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: 3:4.",
+    "explanation": "CO₂ 1,5 mol — CaCO₃ 1,5 mol, CaO 84 g; Na₂CO₃ 296 − 84 = 212 g = 2 mol; 1,5 : 2 = 3 : 4.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -67525,8 +67687,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-kim-200740-s9",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Kimyoviy bog'lanish va molekula tuzilishi",
-    "question": "H–E birikmasida E o'rnida F, Cl, Br, I qatorida (HF → HI) bog' uzunligi va bog' energiyasi qanday o'zgaradi?",
+    "topic": "Kimyoviy boğlaniş va molekula tuzilişi",
+    "question": "H–E birikmasida E örnida F, Cl, Br, I qatorida (HF → HI) boğ uzunligi va boğ energiyasi qanday özgaradi?",
     "image": null,
     "options": {
       "A": "kamayadi, kamayadi",
@@ -67535,7 +67697,7 @@ window.QUESTIONS_DB = [
       "D": "ortadi, ortadi"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: ortadi, kamayadi",
+    "explanation": "Galogen atomi radiusi ortgani uçun boğ uzayadi va kuçsizlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -67543,17 +67705,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-kim-200741-s9",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Moddalar miqdori va kimyoviy hisoblashlar (mol, stexiometriya)",
-    "question": "Rasmda uchta probirkaga lakmus tomizilgan: 1-probirka qizil, 2-probirka ko'k, 3-probirka binafsha rangga kirgan. Qaysi probirkada ishqor eritmasi bor?",
+    "topic": "Eritmalar muhiti",
+    "question": "Rasmda uçta probirkaga lakmus tomizilgan: 1-probirka qizil, 2-probirka kök, 3-probirka binafşa rangga kirgan. Qaysi probirkada işqor eritmasi bor?",
     "image": "assets/questions/s9_kim_lakmus.svg",
     "options": {
       "A": "1-probirkada",
       "B": "3-probirkada",
       "C": "2-probirkada",
-      "D": "Hech birida"
+      "D": "Heç birida"
     },
     "answer": "C",
-    "explanation": "Lakmus ishqorli muhitda ko'k rangga kiradi, kislotali muhitda qizil, neytral muhitda binafsha.",
+    "explanation": "Lakmus işqorli muhitda kök rangga kiradi, kislotali muhitda qizil, neytral muhitda binafşa.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -67561,8 +67723,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-kim-200742-s9",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Oksidlanish-qaytarilish reaksiyalari",
-    "question": "Rasmdagi diagrammaga ko'ra, 200 l havoda taxminan necha litr kislorod bor?",
+    "topic": "Havo tarkibi",
+    "question": "Rasmdagi diagrammaga köra, 200 l havoda taxminan neça litr kislorod bor?",
     "image": "assets/questions/s9_kim_havo.svg",
     "options": {
       "A": "21 l",
@@ -67579,8 +67741,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-kim-200745-s9",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "Eritmalar va konsentratsiya",
-    "question": "Rasmda yadrosi +11 bo'lgan atomning elektron qavatlari ko'rsatilgan (2, 8, 1 elektron). Bu qaysi element?",
+    "topic": "Atom tuzilişi",
+    "question": "Rasmda yadrosi +11 bölgan atomning elektron qavatlari körsatilgan (2, 8, 1 elektron). Bu qaysi element?",
     "image": "assets/questions/s9_kim_atom.svg",
     "options": {
       "A": "Neon (Ne)",
@@ -67589,7 +67751,7 @@ window.QUESTIONS_DB = [
       "D": "Natriy (Na)"
     },
     "answer": "D",
-    "explanation": "Yadro zaryadi +11 — tartib raqami 11 bo'lgan element natriy.",
+    "explanation": "Yadro zaryadi +11 — tartib raqami 11 bölgan element natriy.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -67597,17 +67759,17 @@ window.QUESTIONS_DB = [
     "id": "auth-bio-m9-1-s9",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
     "question": "TIMSS nima?",
     "image": null,
     "options": {
-      "A": "Xorijiy tillar bo'yicha xalqaro imtihon tizimi",
-      "B": "Matematika va tabiiy fanlar bo'yicha xalqaro baholash tadqiqoti",
-      "C": "O'qituvchilar attestatsiyasining milliy dasturi",
-      "D": "Maktab darsliklarini reytinglash usuli"
+      "A": "Xorijiy tillar böyiça xalqaro imtihon tizimi",
+      "B": "Matematika va tabiiy fanlar böyiça xalqaro baholaş tadqiqoti",
+      "C": "15 yoşli öquvçilarning öqiş savodxonligini baholovçi xalqaro dastur",
+      "D": "4-sinf öquvçilarining matnni öqib tuşunişini baholovçi xalqaro tadqiqot"
     },
     "answer": "B",
-    "explanation": "TIMSS o'quvchilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda solishtiradi.",
+    "explanation": "TIMSS öquvçilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda soliştiradi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -67615,17 +67777,17 @@ window.QUESTIONS_DB = [
     "id": "auth-bio-m9-2-s9",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Mulohaza yuritish ko'nikmasiga qaysi faoliyat xos?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Mulohaza yuritiş könikmasiga qaysi faoliyat xos?",
     "image": null,
     "options": {
-      "A": "Tayyor javobni takrorlab aytish",
-      "B": "Dalillar asosida xulosa chiqarib, fikrni asoslash",
-      "C": "Jadvaldagi sonni daftarga ko'chirish",
-      "D": "Ta'rifni so'zma-so'z yodlab olish"
+      "A": "Taʼrifni sözma-söz yodlab oliş",
+      "B": "Dalillar asosida xulosa çiqarib, fikrni asoslaş",
+      "C": "Jadvaldagi sonni daftarga köçiriş",
+      "D": "Darslikdagi tayyor xulosani topib, uni sinfda öqib beriş"
     },
     "answer": "B",
-    "explanation": "Mulohaza dalilga tayanib fikr yuritishni talab qiladi.",
+    "explanation": "Mulohaza dalilga tayanib fikr yuritişni talab qiladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -67633,17 +67795,17 @@ window.QUESTIONS_DB = [
     "id": "auth-bio-m9-3-s9",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Tadqiqotni loyihalashda dastlabki qadam qaysi?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Tadqiqotni loyihalaşda dastlabki qadam qaysi?",
     "image": null,
     "options": {
-      "A": "Xulosani e'lon qilish",
-      "B": "Natijani oldindan yozib qo'yish",
-      "C": "Ma'lumotni tahlil qilmasdan yakunlash",
-      "D": "Savol yoki gipotezani shakllantirish"
+      "A": "Asboblarni tayyorlaş",
+      "B": "Kuzatuv natijalarini jadvalga yozib, soliştiriş",
+      "C": "Olingan maʼlumotlar asosida diagramma çiziş",
+      "D": "Savol yoki gipotezani şakllantiriş"
     },
     "answer": "D",
-    "explanation": "Tadqiqot aniq savol yoki gipotezadan boshlanadi.",
+    "explanation": "Tadqiqot aniq savol yoki gipotezadan boşlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -67651,17 +67813,17 @@ window.QUESTIONS_DB = [
     "id": "auth-bio-m9-4-s9",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
     "question": "Dalilga asoslangan xulosaning belgisi qaysi?",
     "image": null,
     "options": {
-      "A": "U kuzatilgan ma'lumotlarga tayanadi va qayta tekshirilishi mumkin",
-      "B": "U bitta kuzatuvga qarab shoshilib chiqariladi",
-      "C": "U ma'lumotlarsiz, taxmin bilan chiqariladi",
-      "D": "U o'qituvchining shaxsiy fikriga asoslanadi"
+      "A": "Kuzatilgan maʼlumotga tayanadi, qayta tekşiriladi",
+      "B": "Bitta kuzatuvdan keyinoq hamma hollar uçun umumlaştiriladi",
+      "C": "Darslikda yozilgani uçungina, sinab körmay qabul qilinadi",
+      "D": "Köpçilik öquvçi röza bölgan fikr sifatida qabul qilinadi"
     },
     "answer": "A",
-    "explanation": "Ishonchli xulosa ma'lumotlar bilan tasdiqlanadi.",
+    "explanation": "Işonçli xulosa maʼlumotlar bilan tasdiqlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -67669,17 +67831,17 @@ window.QUESTIONS_DB = [
     "id": "auth-bio-m9-5-s9",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Muqobil tushuntirishlarni baholash nimani anglatadi?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Muqobil tuşuntirişlarni baholaş nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Barcha izohlarni tekshirib ko'rmasdan rad etish",
-      "B": "Bir hodisaning bir necha izohini dalil bilan solishtirish",
-      "C": "Izohlarni sinf ovoziga qo'yib hal qilish",
-      "D": "Birinchi eshitilgan izohni to'g'ri deb qabul qilish"
+      "A": "Barça izohlarni tekşirib körmasdan rad etiş",
+      "B": "Bir hodisaning bir neça izohini dalil bilan soliştiriş",
+      "C": "Izohlarni sinf ovoziga qöyib hal qiliş",
+      "D": "Birinçi eşitilgan izohni töğri deb qabul qiliş"
     },
     "answer": "B",
-    "explanation": "Tanlov dalillarning kuchiga qarab amalga oshiriladi.",
+    "explanation": "Tanlov dalillarning kuçiga qarab amalga oşiriladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -67688,7 +67850,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "AaBb × AaBb chatishtirilganda F₂ da fenotipik nisbat qanday bo'ladi?",
+    "question": "AaBb × AaBb çatiştirilganda F₂ da fenotipik nisbat qanday böladi?",
     "image": null,
     "options": {
       "A": "1:2:1",
@@ -67697,7 +67859,7 @@ window.QUESTIONS_DB = [
       "D": "9:3:3:1"
     },
     "answer": "D",
-    "explanation": "Ikki belgi bo'yicha dihibrid chatishtirishda fenotip nisbati 9:3:3:1.",
+    "explanation": "Ikki belgi böyiça dihibrid çatiştirişda fenotip nisbati 9:3:3:1.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -67706,7 +67868,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "100 ta aminokislotadan iborat oqsilni kodlovchi mRNK qismida nechta nukleotid bo'ladi?",
+    "question": "100 ta aminokislotadan iborat oqsilni kodlovçi mRNK qismida neçta nukleotid böladi?",
     "image": null,
     "options": {
       "A": "200",
@@ -67728,12 +67890,12 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Ribosomada oqsil",
-      "B": "DNKning ikkinchi zanjiri",
+      "B": "DNKning ikkinçi zanjiri",
       "C": "DNK matritsasida mRNK",
       "D": "Hujayra membranasi"
     },
     "answer": "C",
-    "explanation": "Transkripsiya — DNKdagi genetik axborotni mRNKga ko'chirish.",
+    "explanation": "Transkripsiya — DNKdagi genetik axborotni mRNKga köçiriş.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -67760,7 +67922,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Daltonizm X xromosomaga birikkan retsessiv belgi. Daltonik ona va sog' ota farzandlari orasida o'g'illarning necha foizi daltonik bo'ladi?",
+    "question": "Daltonizm X xromosomaga birikkan retsessiv belgi. Daltonik ona va soğ ota farzandlari orasida öğillarning neça foizi daltonik böladi?",
     "image": null,
     "options": {
       "A": "25%",
@@ -67769,7 +67931,7 @@ window.QUESTIONS_DB = [
       "D": "100%"
     },
     "answer": "D",
-    "explanation": "Ona X^dX^d, ota X^DY: o'g'illar onadan X^d oladi.",
+    "explanation": "Ona XᵈXᵈ, ota XᴰY: öğillar X xromosomani onadan, yaʼni Xᵈ holida oladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -67778,7 +67940,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Oqsil sintezi boshlanishini bildiruvchi start kodon qaysi?",
+    "question": "Oqsil sintezi boşlanişini bildiruvçi start kodon qaysi?",
     "image": null,
     "options": {
       "A": "AUG",
@@ -67787,7 +67949,7 @@ window.QUESTIONS_DB = [
       "D": "UAG"
     },
     "answer": "A",
-    "explanation": "AUG metionin aminokislotasini kodlaydi va sintezni boshlaydi.",
+    "explanation": "AUG metionin aminokislotasini kodlaydi va sintezni boşlaydi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -67850,16 +68012,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Gulning urug'chi qaysi qismlardan iborat?",
+    "question": "Gulning uruğçi qaysi qismlardan iborat?",
     "image": null,
     "options": {
-      "A": "Ipcha va chang xaltachasi",
-      "B": "Tumshuqcha, ustuncha va tugunchak",
-      "C": "Gul o'rni va gul bandi",
-      "D": "Kosachabarg va tojbarg"
+      "A": "Ipça va çang xaltaçasi",
+      "B": "Tumşuqça, ustunça va tugunçak",
+      "C": "Gul örni va gul bandi",
+      "D": "Kosaçabarg va tojbarg"
     },
     "answer": "B",
-    "explanation": "Urug'chi gulning urg'ochi organi.",
+    "explanation": "Uruğçi gulning urğoçi organi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -67868,16 +68030,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qo'sh urug'lanish qaysi o'simliklarga xos?",
+    "question": "Qöş uruğlaniş qaysi ösimliklarga xos?",
     "image": null,
     "options": {
-      "A": "Qirqquloqlarga",
-      "B": "Yopiq urug'lilarga",
-      "C": "Ochiq urug'lilarga",
-      "D": "Yo'sinlarga"
+      "A": "Yösinlarga",
+      "B": "Yopiq uruğlilarga",
+      "C": "Oçiq uruğlilarga",
+      "D": "Qirqböğim va qirqquloqlarga"
     },
     "answer": "B",
-    "explanation": "Qo'sh urug'lanishda ikki spermiydan biri tuxum hujayra, ikkinchisi markaziy hujayra bilan qo'shiladi.",
+    "explanation": "Qöş uruğlanişda ikki spermiydan biri tuxum hujayra, ikkinçisi markaziy hujayra bilan qöşiladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -67922,16 +68084,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Kapalakning to'liq o'zgarish (metamorfoz) bosqichlari qaysi tartibda keladi?",
+    "question": "Kapalakning töliq özgariş (metamorfoz) bosqiçlari qaysi tartibda keladi?",
     "image": null,
     "options": {
-      "A": "Tuxum, lichinka, g'umbak, voyaga yetgan zot",
-      "B": "Tuxum, g'umbak, lichinka, voyaga yetgan zot",
-      "C": "Tuxum, lichinka, voyaga yetgan zot, g'umbak",
-      "D": "Lichinka, tuxum, g'umbak, voyaga yetgan zot"
+      "A": "Tuxum, liçinka, ğumbak, voyaga yetgan zot",
+      "B": "Tuxum, ğumbak, liçinka, voyaga yetgan zot",
+      "C": "Tuxum, liçinka, voyaga yetgan zot, ğumbak",
+      "D": "Liçinka, tuxum, ğumbak, voyaga yetgan zot"
     },
     "answer": "A",
-    "explanation": "To'liq o'zgarishda g'umbak bosqichi mavjud.",
+    "explanation": "Töliq özgarişda ğumbak bosqiçi mavjud.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -67940,16 +68102,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Buyrakda birlamchi siydik qaysi qismda hosil bo'ladi?",
+    "question": "Buyrakda birlamçi siydik qaysi qismda hosil böladi?",
     "image": null,
     "options": {
       "A": "Nefron kapsulasida, qon filtrlanganda",
-      "B": "Buyrak jomchasi bo'shlig'ida to'planib",
+      "B": "Buyrak jomçasi böşliğida töplanib",
       "C": "Siydik pufagining devor qismida",
-      "D": "Siydik chiqarish yo'llarining ichida"
+      "D": "Siydik çiqariş yöllarining içida"
     },
     "answer": "A",
-    "explanation": "Qon plazmasi kapillyar koptokchadan filtrlanadi.",
+    "explanation": "Qon plazmasi kapillyar koptokçadan filtrlanadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -67962,12 +68124,12 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Qon tomirlarini hosil qiladi",
-      "B": "Hujayra uchun oziq to'playdi",
-      "C": "Nerv impulsini hujayra tanasidan boshqa hujayraga o'tkazadi",
-      "D": "Impulsni tashqaridan hujayra tanasiga olib keladi"
+      "B": "Hujayra uçun oziq töplaydi",
+      "C": "Nerv impulsini hujayra tanasidan boşqa hujayraga ötkazadi",
+      "D": "Impulsni taşqaridan hujayra tanasiga olib keladi"
     },
     "answer": "C",
-    "explanation": "Akson impulsni hujayra tanasidan uzoqlashtiradi.",
+    "explanation": "Akson impulsni hujayra tanasidan uzoqlaştiradi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -67976,16 +68138,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ko'zning to'r pardasidagi tayoqchalar qanday vazifani bajaradi?",
+    "question": "Közning tör pardasidagi tayoqçalar qanday vazifani bajaradi?",
     "image": null,
     "options": {
-      "A": "Ranglarni bir-biridan ajratib ko'radi",
-      "B": "Ko'z yoshi suyuqligini ishlab chiqaradi",
-      "C": "Ko'z ichidagi bosimni boshqarib turadi",
-      "D": "Kuchsiz yorug'likda ko'rishni ta'minlaydi"
+      "A": "Ranglarni bir-biridan ajratib köradi",
+      "B": "Köz yoşi suyuqligini işlab çiqaradi",
+      "C": "Köz içidagi bosimni boşqarib turadi",
+      "D": "Kuçsiz yoruğlikda körişni taʼminlaydi"
     },
     "answer": "D",
-    "explanation": "Rangni ajratish kolbachalarning vazifasi.",
+    "explanation": "Rangni ajratiş kolbaçalarning vazifasi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -67994,16 +68156,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tiroksin gormoni yetishmasligi bolalik davrida qanday kasallikka olib keladi?",
+    "question": "Tiroksin gormoni yetişmasligi bolalik davrida qanday kasallikka olib keladi?",
     "image": null,
     "options": {
-      "A": "Qandli diabet (qonda qand ko'payishi)",
-      "B": "Akromegaliya (a'zolarning kattalashishi)",
-      "C": "Gigantizm (haddan tashqari bo'y o'sish)",
-      "D": "Kretinizm (jismoniy va aqliy rivojlanishdan ortda qolish)"
+      "A": "Gigantizm",
+      "B": "Akromegaliya",
+      "C": "Qandli diabet",
+      "D": "Kretinizm"
     },
     "answer": "D",
-    "explanation": "Tiroksin yetishmasa, bola rivojlanishdan orqada qoladi.",
+    "explanation": "Tiroksin yetişmasa, bola rivojlanişdan orqada qoladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68012,16 +68174,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Me'dada pepsin fermenti qanday moddalarni parchalaydi?",
+    "question": "Meʼdada pepsin fermenti qanday moddalarni parçalaydi?",
     "image": null,
     "options": {
       "A": "Nuklein kislotalarni",
       "B": "Uglevodlarni",
-      "C": "Yog'larni",
+      "C": "Yoğlarni",
       "D": "Oqsillarni"
     },
     "answer": "D",
-    "explanation": "Pepsin kislotali muhitda oqsillarni parchalaydi.",
+    "explanation": "Pepsin kislotali muhitda oqsillarni parçalaydi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68048,16 +68210,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Gomologik a'zolarga qaysi juftlik misol bo'ladi?",
+    "question": "Gomologik aʼzolarga qaysi juftlik misol böladi?",
     "image": null,
     "options": {
       "A": "Kaktus tikani va rezavor mevasi",
-      "B": "Qush qanoti va odamning qo'li",
-      "C": "Qush qanoti va kapalak qanoti",
-      "D": "Baliq suzgichi va kitning dumi"
+      "B": "Quş qanoti va odamning qöli",
+      "C": "Quş qanoti va kapalak qanoti",
+      "D": "Baliq suzgiçi va kitning dumi"
     },
     "answer": "B",
-    "explanation": "Tuzilishi va kelib chiqishi o'xshash, vazifasi turlicha.",
+    "explanation": "Tuzilişi va kelib çiqişi öxşaş, vazifasi turliça.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68066,16 +68228,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagilardan qaysi biri aromorfozga misol bo'ladi?",
+    "question": "Quyidagilardan qaysi biri aromorfozga misol böladi?",
     "image": null,
     "options": {
-      "A": "Qutb tulkisi junining oq rangga o'tishi",
-      "B": "Hasharotlarning o'simlikka o'xshash rangi",
-      "C": "Qushlarda issiqqonlilikning paydo bo'lishi",
-      "D": "Kaktus bargining tikanga aylanishi"
+      "A": "Qutb tulkisi junining oq rangga ötişi",
+      "B": "Haşarotlarning ösimlikka öxşaş rangi",
+      "C": "Quşlarda issiqqonlilikning paydo bölişi",
+      "D": "Kaktus bargining tikanga aylanişi"
     },
     "answer": "C",
-    "explanation": "Aromorfoz — organizmning umumiy darajasini oshiruvchi katta o'zgarish.",
+    "explanation": "Aromorfoz — organizmning umumiy darajasini oşiruvçi katta özgariş.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68084,7 +68246,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ishlab chiqaruvchilarda 10 000 kJ energiya bo'lsa, 10% qoidasiga ko'ra uchinchi tartibli iste'molchiga qancha energiya o'tadi?",
+    "question": "Işlab çiqaruvçilarda 10 000 kJ energiya bölsa, 10% qoidasiga köra uçinçi tartibli isteʼmolçiga qança energiya ötadi?",
     "image": null,
     "options": {
       "A": "1000 kJ",
@@ -68174,16 +68336,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Fotosintezning qorong'ilik fazasi (Kalvin sikli) hujayraning qaysi qismida kechadi?",
+    "question": "Fotosintezning qoronğilik fazasi (Kalvin sikli) hujayraning qaysi qismida keçadi?",
     "image": null,
     "options": {
       "A": "Mitoxondriya matriksida",
-      "B": "Yadro shirasida",
+      "B": "Yadro şirasida",
       "C": "Xloroplast stromasida",
       "D": "Sitoplazma membranasida"
     },
     "answer": "C",
-    "explanation": "Qorong'ilik fazasida CO₂ dan glyukoza sintezlanadi.",
+    "explanation": "Qoronğilik fazasida CO₂ dan glyukoza sintezlanadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68195,10 +68357,10 @@ window.QUESTIONS_DB = [
     "question": "Osmos hodisasi nima?",
     "image": null,
     "options": {
-      "A": "Gazlarning havoda bir tekis tarqalishi",
-      "B": "Moddalarning ATF sarflab faol tashilishi",
-      "C": "Suvning membrana orqali quyuq eritma tomon o'tishi",
-      "D": "Qattiq zarralarning hujayraga yutilishi"
+      "A": "Gazlarning havoda bir tekis tarqalişi",
+      "B": "Qattiq zarraning hujayraga yutilişi",
+      "C": "Suvning membrana orqali quyuq eritma tomon ötişi",
+      "D": "Moddalarning ATF sarflab, oqsil taşuvçi orqali faol ötişi"
     },
     "answer": "C",
     "explanation": "Osmos suvning membrana orqali harakatidir.",
@@ -68264,7 +68426,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi diagrammaga ko'ra, yugurganda yurak urishi dam olishdagiga qaraganda daqiqasiga necha martaga ko'p?",
+    "question": "Rasmdagi diagrammaga köra, yugurganda yurak urişi dam olişdagiga qaraganda daqiqasiga neça martaga köp?",
     "image": "assets/questions/s9_bio_puls.svg",
     "options": {
       "A": "70",
@@ -68282,7 +68444,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi o'simlik hujayrasida irsiy ma'lumotni saqlovchi organoid (yadro) qaysi raqam bilan belgilangan?",
+    "question": "Rasmdagi ösimlik hujayrasida irsiy maʼlumotni saqlovçi organoid (yadro) qaysi raqam bilan belgilangan?",
     "image": "assets/questions/s9_bio_hujayra.svg",
     "options": {
       "A": "1",
@@ -68291,7 +68453,7 @@ window.QUESTIONS_DB = [
       "D": "4"
     },
     "answer": "C",
-    "explanation": "Yadro — hujayraning markazidagi katta aylana (2); u irsiy ma'lumotni saqlaydi.",
+    "explanation": "Yadro — hujayraning markazidagi katta aylana (2); u irsiy maʼlumotni saqlaydi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68317,17 +68479,17 @@ window.QUESTIONS_DB = [
     "id": "auth-huq-m9-1-s9",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
-    "question": "Bloom taksonomiyasida kognitiv darajalar oddiydan murakkabga qanday joylashadi?",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "Bloom taksonomiyasida kognitiv darajalar oddiydan murakkabga qanday joylaşadi?",
     "image": null,
     "options": {
-      "A": "Yaratish, baholash, tahlil qilish, qo'llash, tushunish, eslab qolish",
-      "B": "Tushunish, eslab qolish, baholash, qo'llash, tahlil qilish, yaratish",
-      "C": "Qo'llash, eslab qolish, tahlil qilish, tushunish, yaratish, baholash",
-      "D": "Eslab qolish, tushunish, qo'llash, tahlil qilish, baholash, yaratish"
+      "A": "Yaratiş, baholaş, tahlil qiliş, qöllaş, tuşuniş, eslab qoliş",
+      "B": "Tuşuniş, eslab qoliş, baholaş, qöllaş, tahlil qiliş, yaratiş",
+      "C": "Qöllaş, eslab qoliş, tahlil qiliş, tuşuniş, yaratiş, baholaş",
+      "D": "Eslab qoliş, tuşuniş, qöllaş, tahlil qiliş, baholaş, yaratiş"
     },
     "answer": "D",
-    "explanation": "Taksonomiya eslab qolishdan boshlanib, yaratish bilan yakunlanadi.",
+    "explanation": "Taksonomiya eslab qolişdan boşlanib, yaratiş bilan yakunlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -68335,17 +68497,17 @@ window.QUESTIONS_DB = [
     "id": "auth-huq-m9-2-s9",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
-    "question": "Dars rejalashtirishda qaysi to'rt element o'zaro uyg'un bo'lishi kerak?",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "Dars rejalaştirişda qaysi tört element özaro uyğun bölişi kerak?",
     "image": null,
     "options": {
-      "A": "Dars vaqti, sinf xonasi, o'quv jadvali va yo'qlama",
-      "B": "O'qituvchi tajribasi, sinf tarkibi, dars soati va o'quv yili",
-      "C": "Ta'lim maqsadi, o'quv mazmuni, bilish faoliyati va baholash",
-      "D": "Darslik hajmi, uyga vazifa, daftar tekshiruvi va jurnal"
+      "A": "Darslik hajmi, uyga vazifa va jurnal",
+      "B": "Dars vaqti, sinf xonasi va dars jadvali",
+      "C": "Taʼlim maqsadi, mazmun, biliş faoliyati va baholaş",
+      "D": "Öqituvçi tajribasi, sinf tarkibi, dars soati va öquv yili"
     },
     "answer": "C",
-    "explanation": "Maqsad, mazmun, faoliyat va baholash konstruktiv uyg'unlikda bo'ladi.",
+    "explanation": "Maqsad, mazmun, faoliyat va baholaş konstruktiv uyğunlikda böladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -68353,17 +68515,17 @@ window.QUESTIONS_DB = [
     "id": "auth-huq-m9-3-s9",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
-    "question": "Quyidagilardan qaysi biri Bloom bo'yicha «tahlil qilish» darajasiga mos topshiriq?",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "Quyidagilardan qaysi biri Bloom böyiça «tahlil qiliş» darajasiga mos topşiriq?",
     "image": null,
     "options": {
-      "A": "Ikki manbani taqqoslab, farqli jihatlarini aniqlash",
-      "B": "Mavzu bo'yicha yangi loyiha ishlab chiqish",
-      "C": "O'rganilgan qoidani yangi mashqda qo'llab ko'rish",
-      "D": "Berilgan ta'rifni yoddan aytib berib o'tish"
+      "A": "Ikki manbani taqqoslab, farqini aniqlaş",
+      "B": "Taʼrifni yoddan aytib beriş",
+      "C": "Örganilgan qoidani yangi maşqda qöllab köriş",
+      "D": "Mavzu böyiça yangi ijtimoiy loyiha işlab çiqiş"
     },
     "answer": "A",
-    "explanation": "Taqqoslash va farqlash tahlil darajasini bildiradi.",
+    "explanation": "Taqqoslaş va farqlaş tahlil darajasini bildiradi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -68371,17 +68533,17 @@ window.QUESTIONS_DB = [
     "id": "auth-huq-m9-4-s9",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
-    "question": "«Yaratish» darajasidagi topshiriq qaysi?",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "«Yaratiş» darajasidagi topşiriq qaysi?",
     "image": null,
     "options": {
-      "A": "Misolni tayyor qoida bo'yicha yechish",
-      "B": "Mavzu bo'yicha o'z loyihasini ishlab chiqish",
-      "C": "Ikki fikrni o'zaro solishtirib chiqish",
-      "D": "Berilgan ta'rifni eslab aytib berish"
+      "A": "Berilgan taʼrifni eslab aytib beriş",
+      "B": "Mavzu böyiça öz loyihasini işlab çiqiş",
+      "C": "Misolni qoida böyiça yeçiş",
+      "D": "Ikki manbadagi fikrlarni özaro soliştirib çiqiş"
     },
     "answer": "B",
-    "explanation": "Yangi g'oya yoki mahsulot ishlab chiqish eng yuqori darajadir.",
+    "explanation": "Yangi ğoya yoki mahsulot işlab çiqiş eng yuqori darajadir.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -68389,17 +68551,17 @@ window.QUESTIONS_DB = [
     "id": "auth-huq-m9-5-s9",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
-    "question": "Formativ va summativ baholash o'rtasidagi asosiy farq nimada?",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "Formativ va summativ baholaş örtasidagi asosiy farq nimada?",
     "image": null,
     "options": {
-      "A": "Formativ baholash ball qo'yib boradi, summativ esa fikr-mulohaza beradi",
-      "B": "Formativ baholash o'rganish jarayonida fikr-mulohaza beradi, summativ esa yakuniy natijani aniqlaydi",
-      "C": "Formativ va summativ baholash o'zaro hech qanday farq qilmaydi",
-      "D": "Formativ baholash bo'lim oxirida o'tkaziladi, summativ esa dars davomida beriladi"
+      "A": "Formativ yakuniy natijani ölçaydi, summativ esa örganiş davomida fikr-mulohaza beradi",
+      "B": "Formativ örganiş davomida fikr-mulohaza beradi, summativ yakuniy natijani ölçaydi",
+      "C": "Formativ faqat oğzaki, summativ esa faqat yozma şaklda ötkaziladi",
+      "D": "Formativni öqituvçi, summativni esa öquvçining özi ötkazadi"
     },
     "answer": "B",
-    "explanation": "Formativ baholash rivojlantiradi, summativ baholash yakunni qayd etadi.",
+    "explanation": "Formativ baholaş rivojlantiradi, summativ baholaş yakunni qayd etadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -68408,16 +68570,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekiston Respublikasida davlat hokimiyati qaysi tarmoqlarga bo'linadi?",
+    "question": "Özbekiston Respublikasida davlat hokimiyati qaysi tarmoqlarga bölinadi?",
     "image": null,
     "options": {
       "A": "Siyosiy, iqtisodiy va ijtimoiy",
       "B": "Moliyaviy, harbiy va diniy",
-      "C": "Qonun chiqaruvchi, ijro etuvchi va sud",
+      "C": "Qonun çiqaruvçi, ijro etuvçi va sud",
       "D": "Mahalliy, hududiy va xalqaro"
     },
     "answer": "C",
-    "explanation": "Hokimiyatning bo'linishi tamoyili Konstitutsiyada mustahkamlangan.",
+    "explanation": "Hokimiyatning bölinişi tamoyili Konstitutsiyada mustahkamlangan.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68444,7 +68606,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Konstitutsiyaga ko'ra Prezident nechta yilga saylanadi?",
+    "question": "Konstitutsiyaga köra Prezident neçta yilga saylanadi?",
     "image": null,
     "options": {
       "A": "4 yilga",
@@ -68462,16 +68624,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Fuqaroning to'liq fuqarolik muomala layoqati odatda necha yoshdan boshlanadi?",
+    "question": "Fuqaroning töliq fuqarolik muomala layoqati odatda neça yoşdan boşlanadi?",
     "image": null,
     "options": {
-      "A": "14 yoshdan",
-      "B": "16 yoshdan",
-      "C": "18 yoshdan",
-      "D": "21 yoshdan"
+      "A": "14 yoşdan",
+      "B": "16 yoşdan",
+      "C": "18 yoşdan",
+      "D": "21 yoşdan"
     },
     "answer": "C",
-    "explanation": "Voyaga yetish yoshi 18 yosh.",
+    "explanation": "Voyaga yetiş yoşi 18 yoş.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68480,16 +68642,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Huquqbuzarliklarning ijtimoiy xavfliligi eng yuqori bo'lgan turi qaysi?",
+    "question": "Huquqbuzarliklarning ijtimoiy xavfliligi eng yuqori bölgan turi qaysi?",
     "image": null,
     "options": {
       "A": "Intizomiy huquqbuzarlik",
       "B": "Fuqarolik huquqbuzarligi",
       "C": "Jinoyat",
-      "D": "Ma'muriy huquqbuzarlik"
+      "D": "Maʼmuriy huquqbuzarlik"
     },
     "answer": "C",
-    "explanation": "Jinoyat jinoyat qonunchiligi bilan taqiqlangan, xavfi katta qilmishdir.",
+    "explanation": "Jinoyat jinoyat qonunçiligi bilan taqiqlangan, xavfi katta qilmişdir.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68534,16 +68696,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Shartnoma nima?",
+    "question": "Şartnoma nima?",
     "image": null,
     "options": {
-      "A": "Tomonlarning huquq va majburiyatlar haqidagi o'zaro kelishuvi",
+      "A": "Tomonlarning huquq va majburiyatlar haqidagi özaro kelişuvi",
       "B": "Bir tomonning bildirgan yakka irodasi",
       "C": "Davlat organining qaror loyihasi matni",
       "D": "Sud hukmining rasmiy nusxasi"
     },
     "answer": "A",
-    "explanation": "Shartnoma tomonlar o'rtasidagi o'zaro kelishuvga asoslanadi.",
+    "explanation": "Şartnoma tomonlar örtasidagi özaro kelişuvga asoslanadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68552,16 +68714,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Fuqarolik huquqiy layoqati qaysi paytdan boshlanadi?",
+    "question": "Fuqarolik huquqiy layoqati qaysi paytdan boşlanadi?",
     "image": null,
     "options": {
-      "A": "7 yoshdan",
-      "B": "18 yoshdan",
-      "C": "14 yoshdan",
-      "D": "Tug'ilgan paytdan"
+      "A": "7 yoşdan",
+      "B": "Pasport olgan paytdan",
+      "C": "Maktabga borgan paytdan",
+      "D": "Tuğilgan paytdan"
     },
     "answer": "D",
-    "explanation": "Huquqiy layoqat insonning tug'ilishi bilan paydo bo'ladi.",
+    "explanation": "Huquqiy layoqat insonning tuğilişi bilan paydo böladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68570,16 +68732,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Jinoyat qonuni qaysi holatda orqaga qaytish kuchiga ega bo'ladi?",
+    "question": "Jinoyat qonuni qaysi holatda orqaga qaytiş kuçiga ega böladi?",
     "image": null,
     "options": {
-      "A": "Hech qachon, hech qanday holatda qo'llanilmasa",
-      "B": "Qilmishning jinoiyligini yo'qotsa yoki jazoni yengillashtirsa",
-      "C": "Jazoni og'irlashtirib, yangi jinoyatni joriy etsa",
-      "D": "Qonun e'lon qilingan kundan keyingi voqealargagina tegishli bo'lsa"
+      "A": "Yangi jinoyat turini joriy etib, uning jazosini belgilasa",
+      "B": "Qilmişning jinoiyligini yöqotsa yoki jazoni yengillaştirsa",
+      "C": "Jazoni oğirlaştirsa yoki sudlanganlik muddatini uzaytirsa",
+      "D": "Jinoyat sodir etilgan paytda amalda bölgan qonun bekor qilinmasa"
     },
     "answer": "B",
-    "explanation": "Faqat shaxsning ahvolini yengillashtiruvchi qonun orqaga kuchga ega.",
+    "explanation": "Faqat şaxsning ahvolini yengillaştiruvçi qonun orqaga kuçga ega.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68591,13 +68753,13 @@ window.QUESTIONS_DB = [
     "question": "Konstitutsiyaviy sudning asosiy vazifasi nima?",
     "image": null,
     "options": {
-      "A": "Jinoyat ishlarini birinchi instansiyada ko'rib chiqish",
-      "B": "Soliq va bojlarni undirish ishini tashkil etish",
-      "C": "Qonunlarning Konstitutsiyaga muvofiqligini tekshirish",
-      "D": "Fuqarolarni yashash joyida ro'yxatga olish"
+      "A": "Jinoyat işlarini birinçi instansiyada körib çiqiş",
+      "B": "Soliq va bojlarni undiriş işini taşkil etiş",
+      "C": "Qonunlarning Konstitutsiyaga muvofiqligini tekşiriş",
+      "D": "Fuqarolarni yaşaş joyida röyxatga oliş"
     },
     "answer": "C",
-    "explanation": "Konstitutsiyaviy sud konstitutsiyaviy nazoratni amalga oshiradi.",
+    "explanation": "Konstitutsiyaviy sud konstitutsiyaviy nazoratni amalga oşiradi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68606,16 +68768,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Mulk huquqi qanday vakolatlarni o'z ichiga oladi?",
+    "question": "Mulk huquqi qanday vakolatlarni öz içiga oladi?",
     "image": null,
     "options": {
-      "A": "Egalik qilish, foydalanish va tasarruf etish",
-      "B": "Meros qoldirish va sovg'a qilish vakolati",
-      "C": "Saqlash va hisobga olishdan iborat vakolat",
-      "D": "Sotib olish va xarid qilish vakolati"
+      "A": "Egalik qiliş, foydalaniş va tasarruf etiş",
+      "B": "Meros qoldiriş va sovğa qiliş vakolati",
+      "C": "Saqlaş va hisobga olişdan iborat vakolat",
+      "D": "Sotib oliş va xarid qiliş vakolati"
     },
     "answer": "A",
-    "explanation": "Mulkdor uchta asosiy vakolatga ega.",
+    "explanation": "Mulkdor uçta asosiy vakolatga ega.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -68678,13 +68840,13 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ombudsman (Inson huquqlari bo'yicha vakil) qanday faoliyat yuritadi?",
+    "question": "Ombudsman (Inson huquqlari böyiça vakil) qanday faoliyat yuritadi?",
     "image": null,
     "options": {
-      "A": "Fuqarolar huquqlarining himoyasi va buzilishlarni tekshirish bo'yicha",
-      "B": "Sud hukmlarini ijro etish bo'yicha",
-      "C": "Soliqlarni undirish bo'yicha",
-      "D": "Qonunlarni qabul qilish bo'yicha"
+      "A": "Fuqarolar huquqlarining himoyasi va buzilişlarni tekşiriş böyiça",
+      "B": "Sud hukmlarini ijro etiş böyiça",
+      "C": "Soliqlarni undiriş böyiça",
+      "D": "Qonunlarni qabul qiliş böyiça"
     },
     "answer": "A",
     "explanation": "Ombudsman fuqarolarning huquq va erkinliklarini himoya qiladi.",
@@ -68695,17 +68857,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-huq-226357-s9",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Davlat ramzlari va tuzilishi",
-    "question": "Xalqaro amaliyotda saylov tizimining qanday modellari mavjud ?",
+    "topic": "Saylov huquqi",
+    "question": "Xalqaro amaliyotda saylov tizimining qaysi ikki asosiy turi mavjud?",
     "image": null,
     "options": {
-      "A": "majoritar va nomutanosiblik",
-      "B": "majoritar va proporsional",
-      "C": "monitoring va proporsional",
-      "D": "majoritar va parlamentar"
+      "A": "Umumiy va xususiy",
+      "B": "Majoritar va proporsional",
+      "C": "Bir bosqiçli va ikki bosqiçli",
+      "D": "Oçiq va yopiq ovoz beriş tizimi"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: majoritar va proporsional",
+    "explanation": "Majoritar tizimda köpçilik ovoz olgan nomzod yutadi, proporsional tizimda örinlar partiyalar olgan ovozga mos taqsimlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -68731,17 +68893,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-huq-226359-s9",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Davlat ramzlari va tuzilishi",
-    "question": "Quyidagilardan qaysi biri quyi sudlar sudlov faoliyati ustidan nazorat olib borish huquqiga ega?",
+    "topic": "Sud hokimiyati",
+    "question": "Quyi sudlarning sudlov faoliyati ustidan nazoratni qaysi organ olib boradi?",
     "image": null,
     "options": {
       "A": "Oliy sud",
       "B": "Konstitutsiyaviy sud",
-      "C": "DXX",
-      "D": "Bosh prokuratura"
+      "C": "Adliya vazirligi",
+      "D": "Boş prokuratura"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: Oliy sud",
+    "explanation": "Oliy sud fuqarolik, jinoiy, iqtisodiy va maʼmuriy sud işlarini yuritiş sohasidagi oliy organdir.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -68749,17 +68911,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-huq-226360-s9",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Davlat ramzlari va tuzilishi",
-    "question": "Xalq deputatlari Kengashlarining vakolat muddati — nechi yil ?",
+    "topic": "Davlat ramzlari va tuzilişi",
+    "question": "Xalq deputatlari kengaşlarining vakolat muddati neça yil?",
     "image": null,
     "options": {
       "A": "7 yil",
       "B": "5 yil",
-      "C": "2.5 yil",
+      "C": "2 yil",
       "D": "10 yil"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: 5 yil",
+    "explanation": "Mahalliy kengaş deputatlari 5 yil muddatga saylanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -68767,17 +68929,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-huq-226363-s9",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Fuqarolik huquqi",
-    "question": "Kim sud ishi bayonnomasini yuritadi ?",
+    "topic": "Sud huquqi",
+    "question": "Sud majlisi bayonnomasini kim yuritadi?",
     "image": null,
     "options": {
-      "A": "Kotib",
-      "B": "Ekspert",
-      "C": "Sudya",
-      "D": "Prokuror"
+      "A": "Sud majlisi kotibi",
+      "B": "Sud eksperti",
+      "C": "Raislik qiluvçi sudya",
+      "D": "Davlat ayblovçisi"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: Kotib",
+    "explanation": "Bayonnomani sud majlisi kotibi yuritadi va raislik qiluvçi bilan birga imzolaydi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -68875,17 +69037,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-huq-226373-s9",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Jinoyat va ma'muriy huquq",
-    "question": "Huquqbuzarni muayyan huquq va erkinliklardan mahrum qilishdan iborat majburlov chorasi ?",
+    "topic": "Jinoyat va maʼmuriy huquq",
+    "question": "Aybdorni qonunda belgilangan huquq va erkinliklardan mahrum qiliş yoki çeklaşdan iborat davlat majburlov çorasi nima deyiladi?",
     "image": null,
     "options": {
-      "A": "jazoga loyiqlik",
-      "B": "ayblilik",
-      "C": "javobgarlik",
-      "D": "jazo"
+      "A": "Ogohlantiriş",
+      "B": "Ayb",
+      "C": "Dalolatnoma",
+      "D": "Jazo"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: jazo",
+    "explanation": "Jazo sud hukmi bilan tayinlanadigan davlat majburlov çorasidir.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -68893,17 +69055,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-huq-226374-s9",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Konstitutsiya asoslari",
-    "question": "Huquq tizimining eng asosiy, dastlabki elementini aniqlang ?",
+    "topic": "Huquq nazariyasi",
+    "question": "Huquq tizimining eng kiçik, dastlabki elementi qaysi?",
     "image": null,
     "options": {
-      "A": "Konstitutsiya",
+      "A": "Huquq sohasi",
       "B": "Huquq normasi",
-      "C": "Axloq",
+      "C": "Huquq instituti",
       "D": "Huquqiy ong"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: Huquq normasi",
+    "explanation": "Huquq tizimi norma — institut — soha tartibida quriladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -68947,8 +69109,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-huq-226377-s9",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Inson huquqlari va erkinliklari",
-    "question": "«Dunyoning madaniy va tabiiy merosini himoya qilish to‘g‘risida»gi Konvensiya qachon qabul qilingan?",
+    "topic": "Xalqaro huquq",
+    "question": "«Dunyoning madaniy va tabiiy merosini himoya qiliş töğrisida»gi Konvensiya qaçon qabul qilingan?",
     "image": null,
     "options": {
       "A": "1976-yilda",
@@ -68957,7 +69119,7 @@ window.QUESTIONS_DB = [
       "D": "1995-yilda"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: 1972-yilda",
+    "explanation": "Konvensiya YUNESKO Boş konferensiyasida 1972-yil 16-noyabrda qabul qilingan.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -69001,8 +69163,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-huq-226381-s9",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Mehnat va oila huquqi",
-    "question": "Jadvalda saylash huquqi qaysi yoshdan boshlanadi (\"?\" o'rniga qanday son qo'yiladi)?",
+    "topic": "Saylov huquqi",
+    "question": "Jadvalda «?» örniga qaysi yoş yoziladi?",
     "image": "assets/questions/s9_huq_yosh.svg",
     "options": {
       "A": "16",
@@ -69011,7 +69173,7 @@ window.QUESTIONS_DB = [
       "D": "25"
     },
     "answer": "C",
-    "explanation": "O'zbekiston fuqarolari 18 yoshdan saylash huquqiga ega.",
+    "explanation": "Özbekiston fuqarolari 18 yoşdan saylaş huquqiga ega.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -69019,13 +69181,13 @@ window.QUESTIONS_DB = [
     "id": "tmk-huq-226383-s9",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "Davlat ramzlari va tuzilishi",
-    "question": "Huquqiy hujjatlar piramidasida «?» o'rniga qaysi hujjat turi qo'yiladi?",
+    "topic": "Huquq nazariyasi",
+    "question": "Huquqiy hujjatlar piramidasida «?» örniga qaysi hujjatlar qöyiladi?",
     "image": "assets/questions/s9_huq_piramida.svg",
     "options": {
-      "A": "Xalq maqollari",
-      "B": "Ota-onalar kelishuvi",
-      "C": "Gazeta maqolalari",
+      "A": "Idoraviy xatlar",
+      "B": "Fuqarolik-huquqiy şartnomalar",
+      "C": "Taşkilotning içki tartib qoidalari",
       "D": "Vazirlar Mahkamasi qarorlari"
     },
     "answer": "D",
@@ -69757,17 +69919,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tar-m9-1-s9",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
-    "question": "Bloom taksonomiyasida kognitiv darajalar oddiydan murakkabga qanday joylashadi?",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "Bloom taksonomiyasida kognitiv darajalar oddiydan murakkabga qanday joylaşadi?",
     "image": null,
     "options": {
-      "A": "Yaratish, baholash, tahlil qilish, qo'llash, tushunish, eslab qolish",
-      "B": "Qo'llash, eslab qolish, tahlil qilish, tushunish, yaratish, baholash",
-      "C": "Tushunish, eslab qolish, baholash, qo'llash, tahlil qilish, yaratish",
-      "D": "Eslab qolish, tushunish, qo'llash, tahlil qilish, baholash, yaratish"
+      "A": "Yaratiş, baholaş, tahlil qiliş, qöllaş, tuşuniş, eslab qoliş",
+      "B": "Qöllaş, eslab qoliş, tahlil qiliş, tuşuniş, yaratiş, baholaş",
+      "C": "Tuşuniş, eslab qoliş, baholaş, qöllaş, tahlil qiliş, yaratiş",
+      "D": "Eslab qoliş, tuşuniş, qöllaş, tahlil qiliş, baholaş, yaratiş"
     },
     "answer": "D",
-    "explanation": "Taksonomiya eslab qolishdan boshlanib, yaratish bilan yakunlanadi.",
+    "explanation": "Taksonomiya eslab qolişdan boşlanib, yaratiş bilan yakunlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -69775,17 +69937,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tar-m9-2-s9",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
-    "question": "Dars rejalashtirishda qaysi to'rt element o'zaro uyg'un bo'lishi kerak?",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "Dars rejalaştirişda qaysi tört element özaro uyğun bölişi kerak?",
     "image": null,
     "options": {
-      "A": "Darslik hajmi, uyga vazifa, daftar tekshiruvi va jurnal",
-      "B": "Dars vaqti, sinf xonasi, o'quv jadvali va yo'qlama",
-      "C": "Ta'lim maqsadi, o'quv mazmuni, bilish faoliyati va baholash",
-      "D": "O'qituvchi tajribasi, sinf tarkibi, dars soati va o'quv yili"
+      "A": "Darslik hajmi, uyga vazifa va jurnal",
+      "B": "Dars vaqti, sinf xonasi va dars jadvali",
+      "C": "Taʼlim maqsadi, mazmun, biliş faoliyati va baholaş",
+      "D": "Öqituvçi tajribasi, sinf tarkibi, dars soati va öquv yili"
     },
     "answer": "C",
-    "explanation": "Maqsad, mazmun, faoliyat va baholash konstruktiv uyg'unlikda bo'ladi.",
+    "explanation": "Maqsad, mazmun, faoliyat va baholaş konstruktiv uyğunlikda böladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -69793,17 +69955,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tar-m9-3-s9",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
-    "question": "Quyidagilardan qaysi biri Bloom bo'yicha «tahlil qilish» darajasiga mos topshiriq?",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "Quyidagilardan qaysi biri Bloom böyiça «tahlil qiliş» darajasiga mos topşiriq?",
     "image": null,
     "options": {
-      "A": "O'rganilgan qoidani yangi mashqda qo'llab ko'rish",
-      "B": "Mavzu bo'yicha yangi loyiha ishlab chiqish",
-      "C": "Ikki manbani taqqoslab, farqli jihatlarini aniqlash",
-      "D": "Berilgan ta'rifni yoddan aytib berib o'tish"
+      "A": "Taʼrifni yoddan aytib beriş",
+      "B": "Örganilgan qoidani yangi maşqda qöllab köriş",
+      "C": "Ikki manbani taqqoslab, farqini aniqlaş",
+      "D": "Mavzu böyiça yangi ijtimoiy loyiha işlab çiqiş"
     },
     "answer": "C",
-    "explanation": "Taqqoslash va farqlash tahlil darajasini bildiradi.",
+    "explanation": "Taqqoslaş va farqlaş tahlil darajasini bildiradi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -69811,17 +69973,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tar-m9-4-s9",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
-    "question": "«Yaratish» darajasidagi topshiriq qaysi?",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "«Yaratiş» darajasidagi topşiriq qaysi?",
     "image": null,
     "options": {
-      "A": "Ikki fikrni o'zaro solishtirib chiqish",
-      "B": "Mavzu bo'yicha o'z loyihasini ishlab chiqish",
-      "C": "Berilgan ta'rifni eslab aytib berish",
-      "D": "Misolni tayyor qoida bo'yicha yechish"
+      "A": "Berilgan taʼrifni eslab aytib beriş",
+      "B": "Mavzu böyiça öz loyihasini işlab çiqiş",
+      "C": "Misolni qoida böyiça yeçiş",
+      "D": "Ikki manbadagi fikrlarni özaro soliştirib çiqiş"
     },
     "answer": "B",
-    "explanation": "Yangi g'oya yoki mahsulot ishlab chiqish eng yuqori darajadir.",
+    "explanation": "Yangi ğoya yoki mahsulot işlab çiqiş eng yuqori darajadir.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -69829,17 +69991,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tar-m9-5-s9",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
-    "question": "Formativ va summativ baholash o'rtasidagi asosiy farq nimada?",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "Formativ va summativ baholaş örtasidagi asosiy farq nimada?",
     "image": null,
     "options": {
-      "A": "Formativ baholash o'rganish jarayonida fikr-mulohaza beradi, summativ esa yakuniy natijani aniqlaydi",
-      "B": "Formativ baholash ball qo'yib boradi, summativ esa fikr-mulohaza beradi",
-      "C": "Formativ va summativ baholash o'zaro hech qanday farq qilmaydi",
-      "D": "Formativ baholash bo'lim oxirida o'tkaziladi, summativ esa dars davomida beriladi"
+      "A": "Formativ örganiş davomida fikr-mulohaza beradi, summativ yakuniy natijani ölçaydi",
+      "B": "Formativ yakuniy natijani ölçaydi, summativ esa örganiş davomida fikr-mulohaza beradi",
+      "C": "Formativ faqat oğzaki, summativ esa faqat yozma şaklda ötkaziladi",
+      "D": "Formativni öqituvçi, summativni esa öquvçining özi ötkazadi"
     },
     "answer": "A",
-    "explanation": "Formativ baholash rivojlantiradi, summativ baholash yakunni qayd etadi.",
+    "explanation": "Formativ baholaş rivojlantiradi, summativ baholaş yakunni qayd etadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -69866,16 +70028,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "«Temur tuzuklari»da keltirilgan mashhur shior qaysi?",
+    "question": "«Temur tuzuklari»da keltirilgan maşhur şior qaysi?",
     "image": null,
     "options": {
-      "A": "Bilim – kuchdadir",
-      "B": "Kuch – birlikdadir",
-      "C": "Kuch – adolatdadir",
-      "D": "Adolat – kuchdadir"
+      "A": "Bilim – kuçdadir",
+      "B": "Kuç – bilimda",
+      "C": "Kuç – adolatdadir",
+      "D": "Adolat – hukmdor kuçida"
     },
     "answer": "C",
-    "explanation": "Bu shior Amir Temurning davlat boshqaruvi tamoyilini ifodalaydi.",
+    "explanation": "Bu şior Amir Temurning davlat boşqaruvi tamoyilini ifodalaydi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -69884,7 +70046,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Registondagi Ulug'bek madrasasi qaysi asrda qurilgan?",
+    "question": "Registondagi Uluğbek madrasasi qaysi asrda qurilgan?",
     "image": null,
     "options": {
       "A": "XII asrda",
@@ -69911,7 +70073,7 @@ window.QUESTIONS_DB = [
       "D": "1526-yil"
     },
     "answer": "D",
-    "explanation": "Panipat jangidan so'ng (1526) Bobur Dehlida hokimiyatni qo'lga oldi.",
+    "explanation": "Panipat jangidan söng (1526) Bobur Dehlida hokimiyatni qölga oldi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -69920,11 +70082,11 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Alisher Navoiyning turkiy tilning boyligini asoslab bergan asari qaysi?",
+    "question": "Alişer Navoiyning turkiy tilning boyligini asoslab bergan asari qaysi?",
     "image": null,
     "options": {
       "A": "Mahbub ul-qulub",
-      "B": "Muhokamat ul-lug'atayn",
+      "B": "Muhokamat ul-luğatayn",
       "C": "Hayrat ul-abror",
       "D": "Lison ut-tayr"
     },
@@ -69941,13 +70103,13 @@ window.QUESTIONS_DB = [
     "question": "Buxoro amirligiga qaysi sulola asos solgan?",
     "image": null,
     "options": {
-      "A": "Shayboniylar",
+      "A": "Şayboniylar",
       "B": "Manguytlar",
-      "C": "Ashtarxoniylar",
-      "D": "Qo'ng'irotlar"
+      "C": "Aştarxoniylar",
+      "D": "Qönğirotlar"
     },
     "answer": "B",
-    "explanation": "Amirlik 1785-yildan Manguytlar sulolasi tomonidan boshqarilgan.",
+    "explanation": "Amirlik 1785-yildan Manguytlar sulolasi tomonidan boşqarilgan.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -69956,7 +70118,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rossiya imperiyasi qo'shinlari Toshkentni qaysi yilda bosib oldi?",
+    "question": "Rossiya imperiyasi qöşinlari Toşkentni qaysi yilda bosib oldi?",
     "image": null,
     "options": {
       "A": "1881-yil",
@@ -69965,7 +70127,7 @@ window.QUESTIONS_DB = [
       "D": "1876-yil"
     },
     "answer": "B",
-    "explanation": "Bosqinga general M. Chernyayev rahbarlik qilgan.",
+    "explanation": "Bosqinga general M. Çernyayev rahbarlik qilgan.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -69974,16 +70136,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "«Padarkush» dramasining muallifi kim?",
+    "question": "«Padarkuş» dramasining muallifi kim?",
     "image": null,
     "options": {
-      "A": "Cho'lpon",
-      "B": "Mahmudxo'ja Behbudiy",
+      "A": "Çölpon",
+      "B": "Mahmudxöja Behbudiy",
       "C": "Fitrat",
       "D": "Abdulla Avloniy"
     },
     "answer": "B",
-    "explanation": "Drama 1911-yilda yozilgan, o'zbek milliy dramaturgiyasining boshlanishi hisoblanadi.",
+    "explanation": "Drama 1911-yilda yozilgan, özbek milliy dramaturgiyasining boşlanişi hisoblanadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -70028,16 +70190,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Buyuk ipak yo'li qaysi mintaqalarni bog'lagan?",
+    "question": "Buyuk ipak yöli qaysi mintaqalarni boğlagan?",
     "image": null,
     "options": {
-      "A": "Avstraliya va Yaponiyani",
-      "B": "Hindiston va Janubiy Amerikani",
-      "C": "Skandinaviya va Afrikani",
-      "D": "Sharqiy Osiyo va O'rta yer dengizi mintaqasini"
+      "A": "Skandinaviya bilan Vizantiyani",
+      "B": "Hindiston bilan Xitoyni dengiz orqali",
+      "C": "Şimoliy Afrika bilan Ispaniyani",
+      "D": "Şarqiy Osiyo bilan Örta yer dengizi böyini"
     },
     "answer": "D",
-    "explanation": "U Xitoydan G'arbga, Markaziy Osiyo orqali o'tgan.",
+    "explanation": "Yöl Xitoydan boşlanib, Markaziy Osiyo orqali Örta yer dengizi böyigaça borgan.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -70046,13 +70208,13 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Somoniylar davlatining poytaxti qaysi shahar bo'lgan?",
+    "question": "Somoniylar davlatining poytaxti qaysi şahar bölgan?",
     "image": null,
     "options": {
       "A": "Buxoro",
       "B": "Marv",
-      "C": "Urganch",
-      "D": "Termiz"
+      "C": "Balx",
+      "D": "Samarqand"
     },
     "answer": "A",
     "explanation": "Ismoil Somoniy davlatni Buxoro markazida mustahkamlagan.",
@@ -70064,7 +70226,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Xorazmshohlar davlatiga qarshi mo'g'ullar yurishi qaysi yillarda bo'lgan?",
+    "question": "Xorazmşohlar davlatiga qarşi möğullar yurişi qaysi yillarda bölgan?",
     "image": null,
     "options": {
       "A": "1700–1720-yillarda",
@@ -70073,7 +70235,7 @@ window.QUESTIONS_DB = [
       "D": "1500–1510-yillarda"
     },
     "answer": "B",
-    "explanation": "Chingizxon qo'shinlari Movarounnahr va Xorazmni bosib oldi.",
+    "explanation": "Çingizxon qöşinlari Movarounnahr va Xorazmni bosib oldi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -70135,8 +70297,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-tar-554-s9",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Mo'g'ullar istilosi va Temuriylar davri",
-    "question": "Mirzo Ulug‘bek qachon vafot etgan?",
+    "topic": "Möğullar istilosi va Temuriylar davri",
+    "question": "Mirzo Uluğbek qaçon vafot etgan?",
     "image": null,
     "options": {
       "A": "1449-yil",
@@ -70145,7 +70307,7 @@ window.QUESTIONS_DB = [
       "D": "1494-yil"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: 1449-yil",
+    "explanation": "Mirzo Uluğbek 1449-yilda Samarqand yaqinida qatl etilgan.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -70153,17 +70315,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-tar-555-s9",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Eng yangi tarix va xalqaro munosabatlar",
-    "question": "Yevropa Ittifoqi (YeI) qachon tashkil topgan (Maastrixt shartnomasi)?",
+    "topic": "Eng yangi tarix",
+    "question": "Yevropa Ittifoqini taʼsis etgan Maastrixt şartnomasi qaysi yilda imzolangan?",
     "image": null,
     "options": {
-      "A": "1992-yil (kuchga kirgan 1993)",
-      "B": "1945-yil",
-      "C": "2000-yil",
-      "D": "1957-yil"
+      "A": "1992-yilda",
+      "B": "1945-yilda",
+      "C": "2000-yilda",
+      "D": "1957-yilda"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: 1992-yil (kuchga kirgan 1993)",
+    "explanation": "Şartnoma 1992-yil 7-fevralda imzolangan, 1993-yil 1-noyabrda kuçga kirgan.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -70171,17 +70333,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-tar-556-s9",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Mustaqillik davri (1991-hozir)",
-    "question": "O‘zbekiston Respublikasi qurolli kuchlari qachon tashkil etilgan?",
+    "topic": "Mustaqillik davri",
+    "question": "Özbekiston Respublikasi qurolli kuçlari qaçon taşkil etilgan?",
     "image": null,
     "options": {
       "A": "1992-yil 8-dekabr",
-      "B": "1991-yil 31-avgust",
-      "C": "1993-yil 1-oktyabr",
+      "B": "1993-yil 4-may",
+      "C": "1991-yil 1-sentabr kuni",
       "D": "1992-yil 14-yanvar"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: 1992-yil 14-yanvar",
+    "explanation": "1992-yil 14-yanvarda qurolli kuçlarni tuziş haqida qaror qabul qilingan; 14-yanvar — Vatan himoyaçilari kuni.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -70226,16 +70388,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Qadimgi Yunoniston va Rim",
-    "question": "Ma’lumki, milodiy 410-yilda gotlar Rimni qurshab olib tor-mor etadilar. Ularning boschisi kim edi?",
+    "question": "410-yilda Rimni egallagan vestgotlarga kim boşçilik qilgan?",
     "image": null,
     "options": {
-      "A": "Odoakr",
+      "A": "Romul",
       "B": "Alarix",
-      "C": "Romul",
-      "D": "Atilla"
+      "C": "Teodorix",
+      "D": "Stilixon"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: Alarix",
+    "explanation": "Vestgotlar qiroli Alarix 410-yil avgustda Rimni egallagan.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -70280,16 +70442,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Qadimgi Yunoniston va Rim",
-    "question": "Qaysi imperator zamonidan keyin Rim imperiyasi G’arbiy va Sharqiy qismlarga taqsimlandi?",
+    "question": "Qaysi imperator vafotidan söng Rim imperiyasi Ğarbiy va Şarqiy qismlarga uzil-kesil bölingan?",
     "image": null,
     "options": {
-      "A": "Konstantin",
-      "B": "Yuliy Sezar",
-      "C": "Oktavian",
-      "D": "Feodesiy"
+      "A": "Trayan",
+      "B": "Diokletian",
+      "C": "Oktavian Avgust",
+      "D": "Feodosiy"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: Feodesiy",
+    "explanation": "395-yilda Feodosiy I vafotidan keyin imperiya uning ikki öğli örtasida bölingan.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -70316,16 +70478,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Qadimgi Yunoniston va Rim",
-    "question": "Milodiy 313-yilda qaysi Rim imperatori xristianlik davlatning boshqa dinlari bilan teng bir din deb e’lon qilingan farmon chiqardi?",
+    "question": "313-yilda xristianlikka erkin eʼtiqod qilişga ruxsat bergan Milan farmonini qaysi imperator çiqargan?",
     "image": null,
     "options": {
       "A": "Konstantin",
-      "B": "Feodesey",
-      "C": "Oktavian",
+      "B": "Feodosiy",
+      "C": "Oktavian Avgust",
       "D": "Valentinian II"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: Konstantin",
+    "explanation": "Milan farmoni (313-yil) Konstantin va Litsiniy nomidan eʼlon qilingan.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -70352,16 +70514,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Qadimgi Yunoniston va Rim",
-    "question": "Yunoncha ‘barcha xudolar ibodatxonasi\" ma`nosini anglatuvchi atamani belgilang.",
+    "question": "Yunonça «barça xudolar ibodatxonasi» maʼnosini anglatadigan Rim inşooti qaysi?",
     "image": null,
     "options": {
       "A": "Kolizey",
       "B": "Panteon",
-      "C": "Apostol",
+      "C": "Forum",
       "D": "Parfenon"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: Panteon",
+    "explanation": "Panteon — yunonça «pan» (barça) va «teos» (xudo) sözlaridan.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -70370,7 +70532,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Qadimgi Yunoniston va Rim",
-    "question": "Rim imperatori Oktavian nechanchi yilda senatdan imperator va Avgust nomini olgan?",
+    "question": "Senat Oktavianga «Avgust» unvonini qaysi yilda bergan?",
     "image": null,
     "options": {
       "A": "mil. avv. 23-yilda",
@@ -70379,7 +70541,7 @@ window.QUESTIONS_DB = [
       "D": "mil. avv. 31-yilda"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: mil. avv. 27-yilda",
+    "explanation": "Unvon miloddan avvalgi 27-yil yanvarda berilgan, şu davrdan imperiya boşlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -70423,17 +70585,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-tar-203365-s9",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Qadimgi Yunoniston va Rim",
-    "question": "Sulolalar ketma-ketligida «?» o'rniga qaysi sulola qo'yiladi?",
+    "topic": "Özbekiston tarixi",
+    "question": "Sulolalar ketma-ketligida «?» örniga qaysi sulola qöyiladi?",
     "image": "assets/questions/s9_tar_sulola.svg",
     "options": {
       "A": "Somoniylar",
       "B": "Qoraxoniylar",
-      "C": "Shayboniylar",
-      "D": "G'aznaviylar"
+      "C": "Şayboniylar",
+      "D": "Ğaznaviylar"
     },
     "answer": "C",
-    "explanation": "Temuriylardan keyin hokimiyatni Shayboniylar egalladi.",
+    "explanation": "Temuriylardan keyin hokimiyatni Şayboniylar egalladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -70441,14 +70603,14 @@ window.QUESTIONS_DB = [
     "id": "tmk-tar-203366-s9",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "Qadimgi Yunoniston va Rim",
-    "question": "Jadvalda «?» o'rniga Abu Rayhon Beruniyning qaysi asari qo'yiladi?",
+    "topic": "Özbekiston tarixi",
+    "question": "Jadvalda «?» örniga Abu Rayhon Beruniyning qaysi asari qöyiladi?",
     "image": "assets/questions/s9_tar_asar.svg",
     "options": {
       "A": "«Zafarnoma»",
       "B": "«Osor ul-boqiya»",
       "C": "«Boburnoma»",
-      "D": "«Shajarai turk»"
+      "D": "«Şajarai turk»"
     },
     "answer": "B",
     "explanation": "«Osor ul-boqiya» (Qadimgi xalqlardan qolgan yodgorliklar) — Beruniy asari.",
@@ -72367,17 +72529,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tarb-m9-1-s9",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
-    "question": "Bloom taksonomiyasida kognitiv darajalar oddiydan murakkabga qanday joylashadi?",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "Bloom taksonomiyasida kognitiv darajalar oddiydan murakkabga qanday joylaşadi?",
     "image": null,
     "options": {
-      "A": "Eslab qolish, tushunish, qo'llash, tahlil qilish, baholash, yaratish",
-      "B": "Qo'llash, eslab qolish, tahlil qilish, tushunish, yaratish, baholash",
-      "C": "Yaratish, baholash, tahlil qilish, qo'llash, tushunish, eslab qolish",
-      "D": "Tushunish, eslab qolish, baholash, qo'llash, tahlil qilish, yaratish"
+      "A": "Eslab qoliş, tuşuniş, qöllaş, tahlil qiliş, baholaş, yaratiş",
+      "B": "Qöllaş, eslab qoliş, tahlil qiliş, tuşuniş, yaratiş, baholaş",
+      "C": "Yaratiş, baholaş, tahlil qiliş, qöllaş, tuşuniş, eslab qoliş",
+      "D": "Tuşuniş, eslab qoliş, baholaş, qöllaş, tahlil qiliş, yaratiş"
     },
     "answer": "A",
-    "explanation": "Taksonomiya eslab qolishdan boshlanib, yaratish bilan yakunlanadi.",
+    "explanation": "Taksonomiya eslab qolişdan boşlanib, yaratiş bilan yakunlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -72385,17 +72547,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tarb-m9-2-s9",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
-    "question": "Dars rejalashtirishda qaysi to'rt element o'zaro uyg'un bo'lishi kerak?",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "Dars rejalaştirişda qaysi tört element özaro uyğun bölişi kerak?",
     "image": null,
     "options": {
-      "A": "Darslik hajmi, uyga vazifa, daftar tekshiruvi va jurnal",
-      "B": "Ta'lim maqsadi, o'quv mazmuni, bilish faoliyati va baholash",
-      "C": "O'qituvchi tajribasi, sinf tarkibi, dars soati va o'quv yili",
-      "D": "Dars vaqti, sinf xonasi, o'quv jadvali va yo'qlama"
+      "A": "Darslik hajmi, uyga vazifa va jurnal",
+      "B": "Taʼlim maqsadi, mazmun, biliş faoliyati va baholaş",
+      "C": "Dars vaqti, sinf xonasi va dars jadvali",
+      "D": "Öqituvçi tajribasi, sinf tarkibi, dars soati va öquv yili"
     },
     "answer": "B",
-    "explanation": "Maqsad, mazmun, faoliyat va baholash konstruktiv uyg'unlikda bo'ladi.",
+    "explanation": "Maqsad, mazmun, faoliyat va baholaş konstruktiv uyğunlikda böladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -72403,17 +72565,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tarb-m9-3-s9",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
-    "question": "Quyidagilardan qaysi biri Bloom bo'yicha «tahlil qilish» darajasiga mos topshiriq?",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "Quyidagilardan qaysi biri Bloom böyiça «tahlil qiliş» darajasiga mos topşiriq?",
     "image": null,
     "options": {
-      "A": "Berilgan ta'rifni yoddan aytib berib o'tish",
-      "B": "Mavzu bo'yicha yangi loyiha ishlab chiqish",
-      "C": "O'rganilgan qoidani yangi mashqda qo'llab ko'rish",
-      "D": "Ikki manbani taqqoslab, farqli jihatlarini aniqlash"
+      "A": "Taʼrifni yoddan aytib beriş",
+      "B": "Örganilgan qoidani yangi maşqda qöllab köriş",
+      "C": "Mavzu böyiça yangi ijtimoiy loyiha işlab çiqiş",
+      "D": "Ikki manbani taqqoslab, farqini aniqlaş"
     },
     "answer": "D",
-    "explanation": "Taqqoslash va farqlash tahlil darajasini bildiradi.",
+    "explanation": "Taqqoslaş va farqlaş tahlil darajasini bildiradi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -72421,17 +72583,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tarb-m9-4-s9",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
-    "question": "«Yaratish» darajasidagi topshiriq qaysi?",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "«Yaratiş» darajasidagi topşiriq qaysi?",
     "image": null,
     "options": {
-      "A": "Berilgan ta'rifni eslab aytib berish",
-      "B": "Mavzu bo'yicha o'z loyihasini ishlab chiqish",
-      "C": "Ikki fikrni o'zaro solishtirib chiqish",
-      "D": "Misolni tayyor qoida bo'yicha yechish"
+      "A": "Berilgan taʼrifni eslab aytib beriş",
+      "B": "Mavzu böyiça öz loyihasini işlab çiqiş",
+      "C": "Misolni qoida böyiça yeçiş",
+      "D": "Ikki manbadagi fikrlarni özaro soliştirib çiqiş"
     },
     "answer": "B",
-    "explanation": "Yangi g'oya yoki mahsulot ishlab chiqish eng yuqori darajadir.",
+    "explanation": "Yangi ğoya yoki mahsulot işlab çiqiş eng yuqori darajadir.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -72439,17 +72601,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tarb-m9-5-s9",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: Darsni rejalashtirishda maqsad, mazmun va faoliyat uyg'unligi",
-    "question": "Formativ va summativ baholash o'rtasidagi asosiy farq nimada?",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "Formativ va summativ baholaş örtasidagi asosiy farq nimada?",
     "image": null,
     "options": {
-      "A": "Formativ va summativ baholash o'zaro hech qanday farq qilmaydi",
-      "B": "Formativ baholash o'rganish jarayonida fikr-mulohaza beradi, summativ esa yakuniy natijani aniqlaydi",
-      "C": "Formativ baholash bo'lim oxirida o'tkaziladi, summativ esa dars davomida beriladi",
-      "D": "Formativ baholash ball qo'yib boradi, summativ esa fikr-mulohaza beradi"
+      "A": "Formativ yakuniy natijani ölçaydi, summativ esa örganiş davomida fikr-mulohaza beradi",
+      "B": "Formativ örganiş davomida fikr-mulohaza beradi, summativ yakuniy natijani ölçaydi",
+      "C": "Formativ faqat oğzaki, summativ esa faqat yozma şaklda ötkaziladi",
+      "D": "Formativni öqituvçi, summativni esa öquvçining özi ötkazadi"
     },
     "answer": "B",
-    "explanation": "Formativ baholash rivojlantiradi, summativ baholash yakunni qayd etadi.",
+    "explanation": "Formativ baholaş rivojlantiradi, summativ baholaş yakunni qayd etadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -72587,13 +72749,13 @@ window.QUESTIONS_DB = [
     "question": "Sinf rahbarining eng muhim vazifasi qaysi?",
     "image": null,
     "options": {
-      "A": "Barcha fanlardan o'quvchilarga dars o'tish",
-      "B": "Sinf jurnalini yuritib, hisobotlarni topshirish",
-      "C": "O'quvchilar shaxsini o'rganib, ularni tarbiyalash",
-      "D": "Uy vazifalarini kunlik tekshirib borish"
+      "A": "Har kuni barça öquvçining uy vazifasini tekşiriş",
+      "B": "Sinf jurnalini yuritib, hisobotlarni topşiriş",
+      "C": "Sinf jamoasini va har bir öquvçini tarbiyalaş",
+      "D": "Sinfdagi fan natijalarini reytingda eʼlon qiliş"
     },
     "answer": "C",
-    "explanation": "Sinf rahbari sinf jamoasi va har bir o'quvchi bilan ishlaydi.",
+    "explanation": "Sinf rahbari sinf jamoasi va har bir öquvçi bilan işlaydi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -72602,13 +72764,13 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Vatanparvarlik tuyg'usini shakllantirishda qaysi usul samarali?",
+    "question": "Vatanparvarlik tuyğusini şakllantirişda qaysi usul samarali?",
     "image": null,
     "options": {
-      "A": "Hech qanday tadbir o'tkazmay kuzatib borish",
-      "B": "Uzun ma'ruzalarni majburan tinglatish",
-      "C": "Tarixiy meros va qahramonlar bilan tanishtirish",
-      "D": "O'quvchilarni qattiq jazolab tartibga solish"
+      "A": "Vatan haqidagi şeʼrlarni yodlatib, tanlov ötkaziş",
+      "B": "Bayram kunlari bir xil tadbir ötkaziş",
+      "C": "Yurt tarixi va qahramonlari hayotini öquvçilar özi örganişi",
+      "D": "Vatanparvarlik taʼrifini yozdirib, söraş"
     },
     "answer": "C",
     "explanation": "Tarixiy xotira Vatanga muhabbatni mustahkamlaydi.",
@@ -72623,13 +72785,13 @@ window.QUESTIONS_DB = [
     "question": "Oilaning tarbiyadagi roli nimadan iborat?",
     "image": null,
     "options": {
-      "A": "Bolani maktabga olib borib, topshirib qaytish",
-      "B": "Tarbiya jarayoniga umuman aralashmaslik",
-      "C": "Bolada dastlabki axloqiy qadriyatlarni shakllantirish",
-      "D": "Bolaning moddiy ehtiyojlarini qondirish bilan cheklanish"
+      "A": "Bolaning baholarini har kuni nazorat qiliş",
+      "B": "Tarbiyani maktab bilan bölib oliş",
+      "C": "Bolada dastlabki axloqiy qadriyatlarni şakllantiriş",
+      "D": "Bolaning moddiy ehtiyojlarini qondiriş"
     },
     "answer": "C",
-    "explanation": "Oila — tarbiyaning birinchi muhiti.",
+    "explanation": "Oila — tarbiyaning birinçi muhiti.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -72641,13 +72803,13 @@ window.QUESTIONS_DB = [
     "question": "Ekologik tarbiyaning mazmuni nima?",
     "image": null,
     "options": {
-      "A": "Tabiat resurslaridan cheksiz miqdorda foydalanish odati",
-      "B": "Tabiatni asrash va undan oqilona foydalanish madaniyati",
-      "C": "Uy hayvonlarini boqish ko'nikmasini shakllantirish",
-      "D": "Atrof-muhit holatiga e'tibor bermaslik ko'nikmasi"
+      "A": "Yiliga bir marta köçat ekiş tadbiri",
+      "B": "Tabiatni asraş va oqilona foydalaniş madaniyati",
+      "C": "Noyob ösimlik va hayvonlar nomini sanab beriş könikmasi",
+      "D": "Ekologik jarimalar va ularning miqdori haqida maʼlumot beriş"
     },
     "answer": "B",
-    "explanation": "Ekologik madaniyat atrof-muhitni saqlashga undaydi.",
+    "explanation": "Ekologik madaniyat atrof-muhitni saqlaşga undaydi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -72674,16 +72836,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Internetda shaxsiy ma'lumotlarni himoya qilishning to'g'ri usuli qaysi?",
+    "question": "Internetda şaxsiy maʼlumotlarni himoya qilişning töğri usuli qaysi?",
     "image": null,
     "options": {
-      "A": "Kuchli parol qo'yish va uni begonalarga bermaslik",
-      "B": "Parolni do'stlarga aytish",
-      "C": "Bir xil oddiy parolni hamma joyda ishlatish",
-      "D": "Barcha ma'lumotni ijtimoiy tarmoqqa joylash"
+      "A": "Har akkauntga kuçli va alohida parol, ikki bosqiçli tasdiq",
+      "B": "Bitta kuçli parolni hamma joyda işlatiş",
+      "C": "Parolni telefon eslatmasiga yozib qöyiş",
+      "D": "Parolni faqat yaqin döstga aytiş"
     },
     "answer": "A",
-    "explanation": "Kuchli parol akkauntni himoya qiladi.",
+    "explanation": "Kuçli parol akkauntni himoya qiladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -72692,16 +72854,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Bolalar huquqlari to'g'risidagi qonunga ko'ra bola kim hisoblanadi?",
+    "question": "Bolalar huquqlari töğrisidagi qonunga köra bola kim hisoblanadi?",
     "image": null,
     "options": {
-      "A": "14 yoshga to'lmagan shaxs",
-      "B": "16 yoshga to'lmagan shaxs",
-      "C": "18 yoshga to'lmagan shaxs",
-      "D": "21 yoshga to'lmagan shaxs"
+      "A": "14 yoşga tölmagan şaxs",
+      "B": "16 yoşga tölmagan şaxs",
+      "C": "18 yoşga tölmagan şaxs",
+      "D": "21 yoşga tölmagan şaxs"
     },
     "answer": "C",
-    "explanation": "Bola — 18 yoshga to'lmagan shaxs.",
+    "explanation": "Bola — 18 yoşga tölmagan şaxs.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -72710,16 +72872,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Bag'rikenglik nimani anglatadi?",
+    "question": "Bağrikenglik nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Kelishmovchilikda o'z fikrini kuch bilan o'tkazish",
-      "B": "Boshqalarning fikri, madaniyati va e'tiqodiga hurmat",
-      "C": "Boshqa fikrdagilarni e'tiborsiz qoldirish",
-      "D": "O'z fikrini yagona to'g'ri deb hisoblash"
+      "A": "Hamma bilan bir xil fikrda böliş",
+      "B": "Özgalarning fikri, madaniyati va eʼtiqodini hurmat qiliş",
+      "C": "Bahsli mavzulardan doim qoçiş",
+      "D": "Kelişmovçilikda jim turib, yon beriş"
     },
     "answer": "B",
-    "explanation": "Bag'rikenglik tinch hamjihatlikning asosidir.",
+    "explanation": "Bağrikenglik tinç hamjihatlikning asosidir.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -72746,16 +72908,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Zo'ravonlik (bulling)ga qarshi kurashishda o'quvchi nima qilishi kerak?",
+    "question": "Sinfdoşi kamsitilayotganini körgan öquvçiga qaysi harakat tavsiya etiladi?",
     "image": null,
     "options": {
-      "A": "Voqea haqida ustoz yoki ota-onaga xabar berish",
-      "B": "O'zi ham zo'ravonlik qilish",
-      "C": "Hech kimga aytmaslik",
-      "D": "Zo'ravonga jim bo'lish"
+      "A": "Jabrlanuvçini qöllab, işonçli kattaga xabar beriş",
+      "B": "Voqeani suratga olib, guruhga tarqatiş",
+      "C": "Taqdirni kutib, aralaşmaslik",
+      "D": "Kamsituvçiga xuddi şunday javob qaytariş"
     },
     "answer": "A",
-    "explanation": "Xabar berish zo'ravonlikni to'xtatishga yordam beradi.",
+    "explanation": "Guvohning qöllovi va kattalarga xabar berişi kamsitişni töxtatişga yordam beradi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -72781,17 +72943,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tarb-d9-19-s9",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "Darslik asosida",
-    "question": "Rasmdagi diagrammaga ko'ra, bola dam olishga va uy vazifasiga jami necha soat sarflaydi?",
+    "topic": "Vaqtni rejalaştiriş",
+    "question": "Diagrammaga köra, maktab va uy vazifasiga ketgan vaqt sutkaning qança qismini taşkil etadi?",
     "image": "assets/questions/s9_tarb_vaqt.svg",
     "options": {
-      "A": "6 soat",
-      "B": "4 soat",
-      "C": "8 soat",
-      "D": "2 soat"
+      "A": "1/3 qismini",
+      "B": "1/4 qismini",
+      "C": "1/2 qismini",
+      "D": "1/6 qismini"
     },
     "answer": "A",
-    "explanation": "Dam olish 4 soat + vazifa 2 soat = 6 soat.",
+    "explanation": "Maktab 6 soat, vazifa 2 soat — jami 8 soat; 8 : 24 = 1/3.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -72812,6 +72974,150 @@ window.QUESTIONS_DB = [
     "explanation": "Qizil chiroq — piyodalar uchun «to'xta»; yo'lni faqat yashil chiroqda kesib o'tiladi.",
     "session": 9,
     "difficulty": "hard"
+  },
+  {
+    "id": "trb9-y1-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "KRS 9-mavzu: Darsni rejalaştirişda maqsad, mazmun va faoliyat uyğunligi",
+    "question": "Maqsad «Mojaroni urişmay hal qiladi» bölsa, qaysi faoliyat unga mos?",
+    "image": null,
+    "options": {
+      "A": "Mojaro turlarini daftarga yoziş",
+      "B": "Mojaro haqidagi maqola öqiş",
+      "C": "Nizoli vaziyatni rollarda yeçiş",
+      "D": "Tinçlik haqida şeʼr yodlaş"
+    },
+    "answer": "C",
+    "explanation": "Maqsaddagi harakat (hal qiliş) faoliyatda ham bajarilişi kerak.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "trb9-y2-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Turkiy Guliston yoxud axloq» asarining muallifi kim?",
+    "image": null,
+    "options": {
+      "A": "Mahmudxöja Behbudiy",
+      "B": "Abdulla Avloniy",
+      "C": "Munavvarqori Abduraşidxonov",
+      "D": "Abdurauf Fitrat"
+    },
+    "answer": "B",
+    "explanation": "Asar 1913-yilda naşr etilgan axloq darsligidir.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "trb9-y3-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Qobusnoma» asarini kim yozgan?",
+    "image": null,
+    "options": {
+      "A": "Kaykovus",
+      "B": "Nizomulmulk",
+      "C": "Saʼdiy Şeroziy",
+      "D": "Abu Nasr Forobiy"
+    },
+    "answer": "A",
+    "explanation": "Kaykovus asarni XI asrda öğli Gilonşohga nasihat sifatida yozgan.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "trb9-y4-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi gap «men-xabar» şaklida aytilgan?",
+    "image": null,
+    "options": {
+      "A": "«Sen doim keçikasan»",
+      "B": "«Keçikkan odamga işonib bölmaydi»",
+      "C": "«Keçikma, bölmasa, kutmayman»",
+      "D": "«Keçikkaningda xavotir olaman»"
+    },
+    "answer": "D",
+    "explanation": "«Men-xabar» ayblamaydi, gapiruvçining hissini va sababini aytadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "trb9-y5-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Yaqin rivojlaniş zonasi» tuşunçasini kim kiritgan?",
+    "image": null,
+    "options": {
+      "A": "Jan Piaje",
+      "B": "Yan Amos Komenskiy",
+      "C": "Lev Vigotskiy",
+      "D": "Benjamin Blum"
+    },
+    "answer": "C",
+    "explanation": "Vigotskiy: bola bugun yordam bilan bajarganini ertaga mustaqil bajaradi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "trb9-y6-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qonunga köra yoşlar deb qaysi yoşdagi şaxslar tuşuniladi?",
+    "image": null,
+    "options": {
+      "A": "16 yoşdan 25 yoşgaça",
+      "B": "14 yoşdan 30 yoşgaça",
+      "C": "18 yoşdan 35 yoşgaça",
+      "D": "12 yoşdan 18 yoşgaça"
+    },
+    "answer": "B",
+    "explanation": "«Yoşlarga oid davlat siyosati töğrisida»gi qonun (2016-yil) 14–30 yoşni belgilaydi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "trb9-y7-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Internetda haqorat olgan öquvçiga birinçi navbatda nima tavsiya etiladi?",
+    "image": null,
+    "options": {
+      "A": "Yozişmani suratga olib, kattaga körsatiş",
+      "B": "Haqoratga öşa zahoti javob yoziş",
+      "C": "Yozişmani darhol öçirib taşlaş",
+      "D": "Akkauntni döstiga vaqtinça beriş"
+    },
+    "answer": "A",
+    "explanation": "Dalil saqlansa, murojaat qilib, haqoratni töxtatiş osonlaşadi.",
+    "session": 9,
+    "difficulty": "medium"
+  },
+  {
+    "id": "trb9-y8-s9",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Empatiya qaysi javobda körinadi?",
+    "image": null,
+    "options": {
+      "A": "«Bunga xafa böliş kerak emas»",
+      "B": "«Menda bundan ham yomoni bölgan»",
+      "C": "«Sabr qil, hammasi ötib ketadi»",
+      "D": "«Senga oğir bölgani bilinyapti»"
+    },
+    "answer": "D",
+    "explanation": "Empatiya — boşqaning hissini tan oliş va tuşunganini bildiriş.",
+    "session": 9,
+    "difficulty": "medium"
   },
   {
     "id": "auth-tex-m9-1-s9",
@@ -73717,17 +74023,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tad-m9-1-s9",
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
     "question": "TIMSS nima?",
     "image": null,
     "options": {
-      "A": "Xorijiy tillar bo'yicha xalqaro imtihon tizimi",
-      "B": "O'qituvchilar attestatsiyasining milliy dasturi",
-      "C": "Matematika va tabiiy fanlar bo'yicha xalqaro baholash tadqiqoti",
-      "D": "Maktab darsliklarini reytinglash usuli"
+      "A": "Xorijiy tillar böyiça xalqaro imtihon tizimi",
+      "B": "15 yoşli öquvçilarning öqiş savodxonligini baholovçi xalqaro dastur",
+      "C": "Matematika va tabiiy fanlar böyiça xalqaro baholaş tadqiqoti",
+      "D": "4-sinf öquvçilarining matnni öqib tuşunişini baholovçi xalqaro tadqiqot"
     },
     "answer": "C",
-    "explanation": "TIMSS o'quvchilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda solishtiradi.",
+    "explanation": "TIMSS öquvçilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda soliştiradi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -73735,17 +74041,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tad-m9-2-s9",
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Mulohaza yuritish ko'nikmasiga qaysi faoliyat xos?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Mulohaza yuritiş könikmasiga qaysi faoliyat xos?",
     "image": null,
     "options": {
-      "A": "Ta'rifni so'zma-so'z yodlab olish",
-      "B": "Jadvaldagi sonni daftarga ko'chirish",
-      "C": "Tayyor javobni takrorlab aytish",
-      "D": "Dalillar asosida xulosa chiqarib, fikrni asoslash"
+      "A": "Taʼrifni sözma-söz yodlab oliş",
+      "B": "Jadvaldagi sonni daftarga köçiriş",
+      "C": "Darslikdagi tayyor xulosani topib, uni sinfda öqib beriş",
+      "D": "Dalillar asosida xulosa çiqarib, fikrni asoslaş"
     },
     "answer": "D",
-    "explanation": "Mulohaza dalilga tayanib fikr yuritishni talab qiladi.",
+    "explanation": "Mulohaza dalilga tayanib fikr yuritişni talab qiladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -73753,17 +74059,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tad-m9-3-s9",
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Tadqiqotni loyihalashda dastlabki qadam qaysi?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Tadqiqotni loyihalaşda dastlabki qadam qaysi?",
     "image": null,
     "options": {
-      "A": "Ma'lumotni tahlil qilmasdan yakunlash",
-      "B": "Savol yoki gipotezani shakllantirish",
-      "C": "Xulosani e'lon qilish",
-      "D": "Natijani oldindan yozib qo'yish"
+      "A": "Asboblarni tayyorlaş",
+      "B": "Savol yoki gipotezani şakllantiriş",
+      "C": "Kuzatuv natijalarini jadvalga yozib, soliştiriş",
+      "D": "Olingan maʼlumotlar asosida diagramma çiziş"
     },
     "answer": "B",
-    "explanation": "Tadqiqot aniq savol yoki gipotezadan boshlanadi.",
+    "explanation": "Tadqiqot aniq savol yoki gipotezadan boşlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -73771,17 +74077,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tad-m9-4-s9",
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
     "question": "Dalilga asoslangan xulosaning belgisi qaysi?",
     "image": null,
     "options": {
-      "A": "U o'qituvchining shaxsiy fikriga asoslanadi",
-      "B": "U kuzatilgan ma'lumotlarga tayanadi va qayta tekshirilishi mumkin",
-      "C": "U ma'lumotlarsiz, taxmin bilan chiqariladi",
-      "D": "U bitta kuzatuvga qarab shoshilib chiqariladi"
+      "A": "Bitta kuzatuvdan keyinoq hamma hollar uçun umumlaştiriladi",
+      "B": "Kuzatilgan maʼlumotga tayanadi, qayta tekşiriladi",
+      "C": "Darslikda yozilgani uçungina, sinab körmay qabul qilinadi",
+      "D": "Köpçilik öquvçi röza bölgan fikr sifatida qabul qilinadi"
     },
     "answer": "B",
-    "explanation": "Ishonchli xulosa ma'lumotlar bilan tasdiqlanadi.",
+    "explanation": "Işonçli xulosa maʼlumotlar bilan tasdiqlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -73789,17 +74095,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tad-m9-5-s9",
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Muqobil tushuntirishlarni baholash nimani anglatadi?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Muqobil tuşuntirişlarni baholaş nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Barcha izohlarni tekshirib ko'rmasdan rad etish",
-      "B": "Birinchi eshitilgan izohni to'g'ri deb qabul qilish",
-      "C": "Bir hodisaning bir necha izohini dalil bilan solishtirish",
-      "D": "Izohlarni sinf ovoziga qo'yib hal qilish"
+      "A": "Barça izohlarni tekşirib körmasdan rad etiş",
+      "B": "Birinçi eşitilgan izohni töğri deb qabul qiliş",
+      "C": "Bir hodisaning bir neça izohini dalil bilan soliştiriş",
+      "D": "Izohlarni sinf ovoziga qöyib hal qiliş"
     },
     "answer": "C",
-    "explanation": "Tanlov dalillarning kuchiga qarab amalga oshiriladi.",
+    "explanation": "Tanlov dalillarning kuçiga qarab amalga oşiriladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -73811,13 +74117,13 @@ window.QUESTIONS_DB = [
     "question": "Lizing nima?",
     "image": null,
     "options": {
-      "A": "Davlat byudjetidan berilgan kredit",
-      "B": "Tovarni bozorda sotish usuli",
-      "C": "Ish haqi to'lashning bir usuli",
-      "D": "Uskunani ijaraga olib, keyin sotib olish"
+      "A": "Tovarni nasiyaga sotiş",
+      "B": "Uskunani garovga qöyib, bankdan qisqa muddatli kredit oliş",
+      "C": "Eski uskunani sotib, pulini aylanma mablağga qöşiş",
+      "D": "Uskunani ijaraga olib, keyin sotib oliş"
     },
     "answer": "D",
-    "explanation": "Lizing mablag' yetishmaganda uskuna olishga yordam beradi.",
+    "explanation": "Lizing mablağ yetişmaganda uskuna olişga yordam beradi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -73826,16 +74132,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Venchur kapital qanday mablag'ni anglatadi?",
+    "question": "Vençur kapital qanday mablağni anglatadi?",
     "image": null,
     "options": {
-      "A": "Davlat tomonidan subsidiya",
-      "B": "Xodimlarga beriladigan bonus",
-      "C": "Xavfli yangi loyihalarga investitsiya",
-      "D": "Banklardan olingan arzon kredit"
+      "A": "Davlat byudjetidan qaytarilmaydigan subsidiya",
+      "B": "Bankdan garov asosida olinadigan kredit",
+      "C": "Xavfli yangi loyihaga investitsiya",
+      "D": "Korxona foydasidan xodimlarga ajratiladigan mukofot"
     },
     "answer": "C",
-    "explanation": "Venchur investor yuqori foyda umidida xavf qiladi.",
+    "explanation": "Vençur investor yuqori foyda umidida xavf qiladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -73844,16 +74150,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Crowdfunding (ommaviy moliyalashtirish) nima?",
+    "question": "Crowdfunding (ommaviy moliyalaştiriş) nima?",
     "image": null,
     "options": {
-      "A": "Xodimlarga aksiya taqsimlash",
-      "B": "Bitta bankdan katta kredit olish",
-      "C": "Ko'pchilikdan mablag' yig'ib loyihani moliyalash",
-      "D": "Davlatning loyihani to'liq to'lashi"
+      "A": "Bitta bankdan katta kredit oliş",
+      "B": "Xodimlarga aksiya taqsimlaş",
+      "C": "Köpçilikdan mablağ yiğib, loyihani moliyalaş",
+      "D": "Davlat grantiga hujjat topşirib, xarajatni töliq qoplaş"
     },
     "answer": "C",
-    "explanation": "Odatda internet platformalari orqali amalga oshiriladi.",
+    "explanation": "Odatda internet platformalari orqali amalga oşiriladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -73866,12 +74172,12 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Biznes-modelning asosiy 9 blokini",
-      "B": "Soliq to'lash tartibi bosqichlarini",
-      "C": "Ish haqi hisobi usullarini",
-      "D": "Mahsulot qadog'ining dizaynini"
+      "B": "Soliq tölaş tartibi bosqiçlarini",
+      "C": "Iş haqi hisobi usullarini",
+      "D": "Mahsulot qadoğining dizaynini"
     },
     "answer": "A",
-    "explanation": "Canvas mijoz, taklif, daromad kabi bloklarni bir sahifada ko'rsatadi.",
+    "explanation": "Canvas mijoz, taklif, daromad kabi bloklarni bir sahifada körsatadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -73883,13 +74189,13 @@ window.QUESTIONS_DB = [
     "question": "Maqsadli auditoriya nima?",
     "image": null,
     "options": {
-      "A": "Raqobatchilarning to'liq ro'yxati",
-      "B": "Mahsulot mo'ljallangan mijozlar guruhi",
-      "C": "Davlat nazorat organlari tizimi",
-      "D": "Kompaniyaning barcha xodimlari soni"
+      "A": "Raqobatçilar röyxati",
+      "B": "Mahsulot möljallangan mijozlar guruhi",
+      "C": "Korxonaning savdo bölimida işlaydigan xodimlar",
+      "D": "Mahsulot haqida eşitgan barça odamlar yiğindisi"
     },
     "answer": "B",
-    "explanation": "Maqsadli auditoriya marketingni aniq yo'naltirishga yordam beradi.",
+    "explanation": "Maqsadli auditoriya marketingni aniq yönaltirişga yordam beradi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -73901,13 +74207,13 @@ window.QUESTIONS_DB = [
     "question": "USP (noyob savdo taklifi) nimani bildiradi?",
     "image": null,
     "options": {
-      "A": "Sotuvchining shaxsiy ismi",
-      "B": "Mahsulot qadog'ining rangi",
+      "A": "Sotuvçining şaxsiy ismi",
+      "B": "Mahsulot qadoğining rangi",
       "C": "Mahsulotning eng past narxi",
-      "D": "Raqobatchidan ajratuvchi xususiyat"
+      "D": "Raqobatçidan ajratuvçi xususiyat"
     },
     "answer": "D",
-    "explanation": "USP mijozga nima uchun aynan shu mahsulotni tanlashini tushuntiradi.",
+    "explanation": "USP mijozga nima uçun aynan şu mahsulotni tanlaşini tuşuntiradi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -73919,13 +74225,13 @@ window.QUESTIONS_DB = [
     "question": "Pul oqimi (cash flow) nima?",
     "image": null,
     "options": {
-      "A": "Xodimlarning umumiy soni",
-      "B": "Korxonaning yillik sof foydasi",
-      "C": "To'langan soliq summasi",
-      "D": "Korxonaga pul kirishi va chiqishi harakati"
+      "A": "Korxonaning yillik sof foydasi",
+      "B": "Tölangan soliq summasi",
+      "C": "Korxonaning bankdagi barça hisobraqamlari röyxati",
+      "D": "Korxonaga pul kirişi va çiqişi harakati"
     },
     "answer": "D",
-    "explanation": "Pul oqimi korxona to'lov qobiliyatini ko'rsatadi.",
+    "explanation": "Pul oqimi korxona tölov qobiliyatini körsatadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -73938,12 +74244,12 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Bankdagi omonat summasi",
-      "B": "Davlat byudjetining ortiqcha qismi",
-      "C": "Korxonaning boshqalar oldidagi qarzi",
-      "D": "Boshqalarning korxona oldidagi qarzi"
+      "B": "Davlat byudjetining ortiqça qismi",
+      "C": "Korxonaning boşqalar oldidagi qarzi",
+      "D": "Boşqalarning korxona oldidagi qarzi"
     },
     "answer": "C",
-    "explanation": "Kreditor — korxona qarzdor bo'lgan tomon.",
+    "explanation": "Kreditor — korxona qarzdor bölgan tomon.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -73961,7 +74267,7 @@ window.QUESTIONS_DB = [
       "D": "Aktivlar = majburiyatlar + kapital"
     },
     "answer": "D",
-    "explanation": "Balans korxona mulki va uning manbalarini ko'rsatadi.",
+    "explanation": "Balans korxona mulki va uning manbalarini körsatadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -73970,16 +74276,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tovar belgisini (brendni) huquqiy himoya qilish usuli qaysi?",
+    "question": "Tovar belgisini (brendni) huquqiy himoya qiliş usuli qaysi?",
     "image": null,
     "options": {
-      "A": "Uni boshqalarga bepul berish",
-      "B": "Uning narxini pasaytirish",
-      "C": "Uni ro'yxatdan o'tkazish",
+      "A": "Uni boşqalarga bepul beriş",
+      "B": "Uning narxini pasaytiriş",
+      "C": "Uni röyxatdan ötkaziş",
       "D": "Uni reklama qilmaslik"
     },
     "answer": "C",
-    "explanation": "Ro'yxatdan o'tgan belgi egasiga mutlaq huquq beradi.",
+    "explanation": "Röyxatdan ötgan belgi egasiga mutlaq huquq beradi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -73988,16 +74294,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "CRM tizimi nima uchun ishlatiladi?",
+    "question": "CRM tizimi nima uçun işlatiladi?",
     "image": null,
     "options": {
-      "A": "Soliq hisoboti topshirish",
-      "B": "Xomashyo xaridini rasmiylashtirish",
-      "C": "Mijozlar bilan aloqani boshqarish",
-      "D": "Xodimlar davomatini yuritish"
+      "A": "Soliq hisoboti topşiriş",
+      "B": "Xomaşyo xaridini rasmiylaştiriş",
+      "C": "Mijozlar bilan aloqani boşqariş",
+      "D": "Xodimlar davomatini yuritiş"
     },
     "answer": "C",
-    "explanation": "CRM mijozlar ma'lumotini bir joyda saqlaydi.",
+    "explanation": "CRM mijozlar maʼlumotini bir joyda saqlaydi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74009,13 +74315,13 @@ window.QUESTIONS_DB = [
     "question": "Pitch (taqdimot) nima?",
     "image": null,
     "options": {
-      "A": "Loyihani investorga qisqa taqdim etish",
-      "B": "Bank kreditini rasmiylashtirish",
-      "C": "Soliq deklaratsiyasini topshirish",
-      "D": "Mahsulotni to'g'ridan-to'g'ri sotish"
+      "A": "Loyihani investorga qisqa taqdim etiş",
+      "B": "Bank kreditini rasmiylaştiriş",
+      "C": "Soliq deklaratsiyasini topşiriş",
+      "D": "Mahsulotni töğridan-töğri sotiş"
     },
     "answer": "A",
-    "explanation": "Pitch odatda bir necha daqiqaga mo'ljallanadi.",
+    "explanation": "Pitch odatda bir neça daqiqaga möljallanadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74024,16 +74330,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "MVP (minimal ishlaydigan mahsulot) nima?",
+    "question": "MVP (minimal işlaydigan mahsulot) nima?",
     "image": null,
     "options": {
       "A": "Reklama kampaniyasining nomi",
-      "B": "Mahsulotning yakuniy to'liq versiyasi",
-      "C": "Bozorda sinash uchun dastlabki versiya",
-      "D": "Mahsulot narxlari ro'yxati nomi"
+      "B": "Mahsulotning yakuniy töliq versiyasi",
+      "C": "Bozorda sinaş uçun dastlabki versiya",
+      "D": "Mahsulot narxlari röyxati nomi"
     },
     "answer": "C",
-    "explanation": "MVP g'oyani kam xarajat bilan sinashga imkon beradi.",
+    "explanation": "MVP ğoyani kam xarajat bilan sinaşga imkon beradi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74045,13 +74351,13 @@ window.QUESTIONS_DB = [
     "question": "Outsorsing nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Mahsulotni chet elga eksport qilish",
-      "B": "Vazifalarni tashqi tashkilotga topshirish",
-      "C": "Yangi ishlab chiqarish binosini qurish",
-      "D": "Barcha xodimlarni ishdan qisqartirish"
+      "A": "Yangi filial oçiş",
+      "B": "Vazifani taşqi taşkilotga topşiriş",
+      "C": "Mahsulotni çet elga vositaçi orqali sotiş",
+      "D": "Xodimlarni boşqa bölimga vaqtinça ötkaziş"
     },
     "answer": "B",
-    "explanation": "Masalan, buxgalteriyani tashqi kompaniyaga berish.",
+    "explanation": "Masalan, buxgalteriyani taşqi kompaniyaga beriş.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74078,16 +74384,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Mahsulot hayot tsiklining to'g'ri tartibi qaysi?",
+    "question": "Mahsulot hayot siklining töğri tartibi qaysi?",
     "image": null,
     "options": {
-      "A": "Kirish, o'sish, yetuklik, tanazzul",
-      "B": "Yetuklik, kirish, o'sish, tanazzul",
-      "C": "O'sish, kirish, tanazzul, yetuklik",
-      "D": "Tanazzul, kirish, o'sish, yetuklik"
+      "A": "Kiriş, ösiş, yetuklik, tanazzul",
+      "B": "Yetuklik, kiriş, ösiş, tanazzul",
+      "C": "Ösiş, kiriş, tanazzul, yetuklik",
+      "D": "Tanazzul, kiriş, ösiş, yetuklik"
     },
     "answer": "A",
-    "explanation": "Mahsulot bozorda turli bosqichlardan o'tadi.",
+    "explanation": "Mahsulot bozorda turli bosqiçlardan ötadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74096,16 +74402,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Lean (tejamkor) yondashuvining asosiy g'oyasi nima?",
+    "question": "Lean (tejamkor) yondaşuvining asosiy ğoyasi nima?",
     "image": null,
     "options": {
-      "A": "Isrofni kamaytirib, qiymat yaratish",
-      "B": "Mahsulot narxini doimo oshirish",
-      "C": "Xodimlar sonini ko'paytirib borish",
-      "D": "Ishlab chiqarishni butunlay to'xtatish"
+      "A": "Isrofni kamaytirib, qiymat yaratiş",
+      "B": "Mahsulot narxini doimo oşiriş",
+      "C": "Xodimlar sonini köpaytirib boriş",
+      "D": "Işlab çiqarişni butunlay töxtatiş"
     },
     "answer": "A",
-    "explanation": "Lean isrofni kamaytirib, samaradorlikni oshiradi.",
+    "explanation": "Lean isrofni kamaytirib, samaradorlikni oşiradi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74114,7 +74420,7 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi diagrammaga ko'ra, xomashyoga oyiga necha so'm sarflanadi?",
+    "question": "Rasmdagi diagrammaga köra, xomaşyoga oyiga neça söm sarflanadi?",
     "image": "assets/questions/s9_tad_xarajat.svg",
     "options": {
       "A": "350 000",
@@ -74123,7 +74429,7 @@ window.QUESTIONS_DB = [
       "D": "500 000"
     },
     "answer": "C",
-    "explanation": "2 000 000 · 0,35 = 700 000 so'm.",
+    "explanation": "2 000 000 · 0,35 = 700 000 söm.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74150,7 +74456,7 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Jadvalda bitta mahsulot uchun xomashyo va ish haqi xarajatlari hamda sotish narxi berilgan. Bitta mahsulotdan foyda necha so'm?",
+    "question": "Jadvalda bitta mahsulot uçun xomaşyo va iş haqi xarajatlari hamda sotiş narxi berilgan. Bitta mahsulotdan foyda neça söm?",
     "image": "assets/questions/s9_tad_foyda.svg",
     "options": {
       "A": "2000",
@@ -74159,7 +74465,7 @@ window.QUESTIONS_DB = [
       "D": "3000"
     },
     "answer": "D",
-    "explanation": "Tannarx 4000 + 2000 = 6000; foyda 9000 − 6000 = 3000 so'm.",
+    "explanation": "Tannarx 4000 + 2000 = 6000; foyda 9000 − 6000 = 3000 söm.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74617,17 +74923,17 @@ window.QUESTIONS_DB = [
     "id": "auth-iqt-m9-1-s9",
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
     "question": "TIMSS nima?",
     "image": null,
     "options": {
-      "A": "Matematika va tabiiy fanlar bo'yicha xalqaro baholash tadqiqoti",
-      "B": "Maktab darsliklarini reytinglash usuli",
-      "C": "O'qituvchilar attestatsiyasining milliy dasturi",
-      "D": "Xorijiy tillar bo'yicha xalqaro imtihon tizimi"
+      "A": "Matematika va tabiiy fanlar böyiça xalqaro baholaş tadqiqoti",
+      "B": "Xorijiy tillar böyiça xalqaro imtihon tizimi",
+      "C": "15 yoşli öquvçilarning öqiş savodxonligini baholovçi xalqaro dastur",
+      "D": "4-sinf öquvçilarining matnni öqib tuşunişini baholovçi xalqaro tadqiqot"
     },
     "answer": "A",
-    "explanation": "TIMSS o'quvchilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda solishtiradi.",
+    "explanation": "TIMSS öquvçilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda soliştiradi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -74635,17 +74941,17 @@ window.QUESTIONS_DB = [
     "id": "auth-iqt-m9-2-s9",
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Mulohaza yuritish ko'nikmasiga qaysi faoliyat xos?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Mulohaza yuritiş könikmasiga qaysi faoliyat xos?",
     "image": null,
     "options": {
-      "A": "Tayyor javobni takrorlab aytish",
-      "B": "Dalillar asosida xulosa chiqarib, fikrni asoslash",
-      "C": "Ta'rifni so'zma-so'z yodlab olish",
-      "D": "Jadvaldagi sonni daftarga ko'chirish"
+      "A": "Taʼrifni sözma-söz yodlab oliş",
+      "B": "Dalillar asosida xulosa çiqarib, fikrni asoslaş",
+      "C": "Jadvaldagi sonni daftarga köçiriş",
+      "D": "Darslikdagi tayyor xulosani topib, uni sinfda öqib beriş"
     },
     "answer": "B",
-    "explanation": "Mulohaza dalilga tayanib fikr yuritishni talab qiladi.",
+    "explanation": "Mulohaza dalilga tayanib fikr yuritişni talab qiladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -74653,17 +74959,17 @@ window.QUESTIONS_DB = [
     "id": "auth-iqt-m9-3-s9",
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Tadqiqotni loyihalashda dastlabki qadam qaysi?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Tadqiqotni loyihalaşda dastlabki qadam qaysi?",
     "image": null,
     "options": {
-      "A": "Savol yoki gipotezani shakllantirish",
-      "B": "Natijani oldindan yozib qo'yish",
-      "C": "Ma'lumotni tahlil qilmasdan yakunlash",
-      "D": "Xulosani e'lon qilish"
+      "A": "Savol yoki gipotezani şakllantiriş",
+      "B": "Asboblarni tayyorlaş",
+      "C": "Kuzatuv natijalarini jadvalga yozib, soliştiriş",
+      "D": "Olingan maʼlumotlar asosida diagramma çiziş"
     },
     "answer": "A",
-    "explanation": "Tadqiqot aniq savol yoki gipotezadan boshlanadi.",
+    "explanation": "Tadqiqot aniq savol yoki gipotezadan boşlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -74671,17 +74977,17 @@ window.QUESTIONS_DB = [
     "id": "auth-iqt-m9-4-s9",
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
     "question": "Dalilga asoslangan xulosaning belgisi qaysi?",
     "image": null,
     "options": {
-      "A": "U o'qituvchining shaxsiy fikriga asoslanadi",
-      "B": "U bitta kuzatuvga qarab shoshilib chiqariladi",
-      "C": "U ma'lumotlarsiz, taxmin bilan chiqariladi",
-      "D": "U kuzatilgan ma'lumotlarga tayanadi va qayta tekshirilishi mumkin"
+      "A": "Bitta kuzatuvdan keyinoq hamma hollar uçun umumlaştiriladi",
+      "B": "Darslikda yozilgani uçungina, sinab körmay qabul qilinadi",
+      "C": "Köpçilik öquvçi röza bölgan fikr sifatida qabul qilinadi",
+      "D": "Kuzatilgan maʼlumotga tayanadi, qayta tekşiriladi"
     },
     "answer": "D",
-    "explanation": "Ishonchli xulosa ma'lumotlar bilan tasdiqlanadi.",
+    "explanation": "Işonçli xulosa maʼlumotlar bilan tasdiqlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -74689,17 +74995,17 @@ window.QUESTIONS_DB = [
     "id": "auth-iqt-m9-5-s9",
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Muqobil tushuntirishlarni baholash nimani anglatadi?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Muqobil tuşuntirişlarni baholaş nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Bir hodisaning bir necha izohini dalil bilan solishtirish",
-      "B": "Birinchi eshitilgan izohni to'g'ri deb qabul qilish",
-      "C": "Izohlarni sinf ovoziga qo'yib hal qilish",
-      "D": "Barcha izohlarni tekshirib ko'rmasdan rad etish"
+      "A": "Bir hodisaning bir neça izohini dalil bilan soliştiriş",
+      "B": "Birinçi eşitilgan izohni töğri deb qabul qiliş",
+      "C": "Izohlarni sinf ovoziga qöyib hal qiliş",
+      "D": "Barça izohlarni tekşirib körmasdan rad etiş"
     },
     "answer": "A",
-    "explanation": "Tanlov dalillarning kuchiga qarab amalga oshiriladi.",
+    "explanation": "Tanlov dalillarning kuçiga qarab amalga oşiriladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -74708,13 +75014,13 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Narx 10% oshganda talab 20% kamaygan bo'lsa, talab qanday hisoblanadi?",
+    "question": "Narx 10% oşganda talab 20% kamaygan bölsa, talab qanday hisoblanadi?",
     "image": null,
     "options": {
       "A": "Elastik talab",
       "B": "Noelastik talab",
       "C": "Birlik elastiklikdagi talab",
-      "D": "To'liq noelastik talab"
+      "D": "Töliq noelastik talab"
     },
     "answer": "A",
     "explanation": "Elastiklik koeffitsienti 20 : 10 = 2 > 1, demak talab elastik.",
@@ -74729,13 +75035,13 @@ window.QUESTIONS_DB = [
     "question": "Oligopoliya bozori qanday xususiyatga ega?",
     "image": null,
     "options": {
-      "A": "Yagona sotuvchi bozorni nazorat qiladi",
-      "B": "Bir necha yirik sotuvchi bozorni nazorat qiladi",
-      "C": "Ko'plab kichik sotuvchilar erkin raqobat qiladi",
-      "D": "Yagona xaridor bozorni nazorat qiladi"
+      "A": "Yagona xaridor narxni belgilaydi",
+      "B": "Bir neça yirik sotuvçi bozorni nazorat qiladi",
+      "C": "Öxşaş tovarni köplab kiçik korxonalar erkin sotadi",
+      "D": "Yagona sotuvçi böladi, uning örnini bosuvçi tovar yöq"
     },
     "answer": "B",
-    "explanation": "Oligopoliyada bozor bir necha yirik kompaniya qo'lida bo'ladi.",
+    "explanation": "Oligopoliyada bozor bir neça yirik kompaniya qölida böladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74747,13 +75053,13 @@ window.QUESTIONS_DB = [
     "question": "Markaziy bankning asosiy vazifasi qaysi?",
     "image": null,
     "options": {
-      "A": "Pul-kredit siyosatini yuritish",
-      "B": "Qonunlarni qabul qilish",
-      "C": "Aholiga tijoriy kredit berish",
-      "D": "Soliqlarni undirish"
+      "A": "Pul-kredit siyosatini yuritiş",
+      "B": "Soliqlarni undiriş",
+      "C": "Qonunlarni qabul qiliş",
+      "D": "Aholi va korxonalarga tijoriy kredit beriş"
     },
     "answer": "A",
-    "explanation": "Markaziy bank pul muomalasi barqarorligini ta'minlaydi.",
+    "explanation": "Markaziy bank pul muomalasi barqarorligini taʼminlaydi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74762,16 +75068,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Progressiv soliq tizimida soliq stavkasi qanday o'zgaradi?",
+    "question": "Progressiv soliq tizimida soliq stavkasi qanday özgaradi?",
     "image": null,
     "options": {
-      "A": "Daromad oshgan sari stavka ham oshadi",
-      "B": "Stavka hamma uchun bir xil qoladi",
-      "C": "Stavka daromadga bog'liq bo'lmaydi",
-      "D": "Daromad oshgan sari stavka kamayadi"
+      "A": "Daromad oşgan sari stavka ham oşadi",
+      "B": "Stavka hamma uçun bir xil qoladi",
+      "C": "Stavka daromadga boğliq bölmaydi",
+      "D": "Daromad oşgan sari stavka kamayadi"
     },
     "answer": "A",
-    "explanation": "Progressiv tizim yuqori daromadlilarga ko'proq yuk soladi.",
+    "explanation": "Progressiv tizim yuqori daromadlilarga köproq yuk soladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74780,16 +75086,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Kamayib boruvchi marjinal naflilik qonuni nimani bildiradi?",
+    "question": "Kamayib boruvçi marjinal naflilik qonuni nimani bildiradi?",
     "image": null,
     "options": {
-      "A": "Har keyingi birlikdan olinadigan qoniqish ortib boradi",
-      "B": "Tovar narxi har safar oshib boradi",
-      "C": "Iste'molchi daromadi har safar kamayib boradi",
-      "D": "Har keyingi birlikdan olinadigan qoniqish kamayib boradi"
+      "A": "Tovar narxi har safar oşib boradi",
+      "B": "Isteʼmolçi daromadi kamayib boradi",
+      "C": "Har keyingi birlikni işlab çiqariş xarajati avvalgisidan kamayib boradi",
+      "D": "Har keyingi birlikdan olinadigan qoniqiş kamayib boradi"
     },
     "answer": "D",
-    "explanation": "Masalan, to'yingan odam uchun navbatdagi ovqat kamroq naf beradi.",
+    "explanation": "Masalan, töyingan odam uçun navbatdagi ovqat kamroq naf beradi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74798,16 +75104,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Friksion ishsizlik nima?",
+    "question": "Friksion işsizlik nima?",
     "image": null,
     "options": {
-      "A": "Iqtisodiy tanazzul sabab yuzaga keluvchi ishsizlik",
-      "B": "Texnologiya tufayli kasbning yo'qolishi",
-      "C": "Mavsumga bog'liq ishsizlik",
-      "D": "Ish almashtirish jarayonidagi vaqtinchalik ishsizlik"
+      "A": "Iqtisodiy tanazzul sabab yuzaga keluvçi işsizlik",
+      "B": "Texnologiya tufayli kasbning yöqolişi",
+      "C": "Mavsumga boğliq işsizlik",
+      "D": "Iş almaştiriş jarayonidagi vaqtinçalik işsizlik"
     },
     "answer": "D",
-    "explanation": "Friksion ishsizlik yangi ish qidirish davrida kuzatiladi.",
+    "explanation": "Friksion işsizlik yangi iş qidiriş davrida kuzatiladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74816,16 +75122,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Iqtisodiyotda kapital deganda nima tushuniladi?",
+    "question": "Iqtisodiyotda kapital deganda nima tuşuniladi?",
     "image": null,
     "options": {
-      "A": "Aholining kundalik iste'mol buyumlari",
-      "B": "Tabiatdagi mavjud suv va yer resurslari",
-      "C": "Ishchilarning ish soatlari soni",
-      "D": "Ishlab chiqarishda ishlatiladigan mashina, uskuna va binolar"
+      "A": "Tabiatdagi yer va suv resurslari",
+      "B": "Aholi kundalik isteʼmol qiladigan oziq-ovqat va kiyim-keçak",
+      "C": "Korxonada işlaydigan xodimlarning bilimi va iş soatlari",
+      "D": "Işlab çiqarişda işlatiladigan maşina, uskuna va binolar"
     },
     "answer": "D",
-    "explanation": "Kapital ishlab chiqarish omillaridan biridir.",
+    "explanation": "Kapital işlab çiqariş omillaridan biridir.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74837,10 +75143,10 @@ window.QUESTIONS_DB = [
     "question": "Diversifikatsiya nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Soliqlarni oshirish",
-      "B": "Ishlab chiqarishni bitta tarmoqqa jamlash",
-      "C": "Eksportni to'xtatish",
-      "D": "Iqtisodiyot yoki ishlab chiqarishni turlantirish"
+      "A": "Eksport bojini bekor qiliş",
+      "B": "Korxonani davlatga ötkaziş",
+      "C": "Işlab çiqarişni bitta foydali tarmoqqa töliq jamlaş",
+      "D": "Iqtisodiyot yoki işlab çiqarişni turlantiriş"
     },
     "answer": "D",
     "explanation": "Turli tarmoqlar iqtisodiyotni xavfdan himoya qiladi.",
@@ -74852,16 +75158,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tashqi savdo balansi nimani ifodalaydi?",
+    "question": "Taşqi savdo balansi nimani ifodalaydi?",
     "image": null,
     "options": {
-      "A": "Davlat byudjeti daromadi va xarajati farqini",
-      "B": "Ish haqi va narx farqini",
-      "C": "Eksport va import qiymatlari o'rtasidagi farqni",
-      "D": "Aholi va ishchi kuchi nisbatini"
+      "A": "Iş haqi va narx farqini",
+      "B": "Davlat byudjeti daromadlari bilan xarajatlari örtasidagi farqni",
+      "C": "Eksport va import qiymatlari örtasidagi farqni",
+      "D": "Mamlakatga kirgan va undan çiqqan sarmoyalar örtasidagi farqni"
     },
     "answer": "C",
-    "explanation": "Eksport import dan ko'p bo'lsa, balans ijobiy bo'ladi.",
+    "explanation": "Eksport importdan köp bölsa, balans ijobiy böladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74870,16 +75176,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Aksiz solig'i nimaga solinadi?",
+    "question": "Aksiz soliği nimaga solinadi?",
     "image": null,
     "options": {
-      "A": "Aholining olgan ish haqiga",
-      "B": "Barcha tovarlarning qo'shilgan qiymatiga",
+      "A": "Aholining olgan iş haqiga",
+      "B": "Barça tovarlarning qöşilgan qiymatiga",
       "C": "Mol-mulk merosiga",
-      "D": "Ayrim tovarlar narxiga qo'shimcha tarzda"
+      "D": "Ayrim tovarlar narxiga qöşimça tarzda"
     },
     "answer": "D",
-    "explanation": "Aksiz ayrim tovarlar iste'molini tartibga soladi.",
+    "explanation": "Aksiz ayrim tovarlar isteʼmolini tartibga soladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74891,13 +75197,13 @@ window.QUESTIONS_DB = [
     "question": "Bojxona boji nima?",
     "image": null,
     "options": {
-      "A": "Bankka to'lanadigan foiz",
-      "B": "Ish beruvchi to'laydigan sug'urta",
-      "C": "Chegaradan o'tuvchi tovarlar uchun olinadigan to'lov",
-      "D": "Yer uchun to'lanadigan soliq"
+      "A": "Mamlakat içida sotilgan tovarning qöşilgan qiymatiga soliq",
+      "B": "Çet eldan olingan kredit uçun bankka tölanadigan foiz",
+      "C": "Çegaradan ötuvçi tovar uçun tölov",
+      "D": "Xorijda işlayotgan fuqaro daromadidan olinadigan soliq"
     },
     "answer": "C",
-    "explanation": "Boj eksport yoki import tovarlariga qo'llanadi.",
+    "explanation": "Boj eksport yoki import tovarlariga qöllanadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74909,13 +75215,13 @@ window.QUESTIONS_DB = [
     "question": "Deflyatsiya nima?",
     "image": null,
     "options": {
-      "A": "Narxlarning umumiy darajasi oshishi",
-      "B": "Pul massasining oshishi",
-      "C": "Narxlarning umumiy darajasi pasayishi",
-      "D": "Ish haqining oshishi"
+      "A": "Narxlarning umumiy darajasi oşişi",
+      "B": "Pul massasining oşişi",
+      "C": "Narxlarning umumiy darajasi pasayişi",
+      "D": "Iş haqining oşişi"
     },
     "answer": "C",
-    "explanation": "Deflyatsiyada pulning xarid qobiliyati oshadi.",
+    "explanation": "Deflyatsiyada pulning xarid qobiliyati oşadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74924,16 +75230,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Jini koeffitsienti nimani o'lchaydi?",
+    "question": "Jini koeffitsienti nimani ölçaydi?",
     "image": null,
     "options": {
       "A": "Mamlakat YaIM hajmini",
-      "B": "Ishsizlik darajasini",
-      "C": "Inflyatsiya sur'atini",
+      "B": "Işsizlik darajasini",
+      "C": "Inflyatsiya surʼatini",
       "D": "Daromadlar tengsizligi darajasini"
     },
     "answer": "D",
-    "explanation": "Koeffitsient 0 dan 1 gacha bo'ladi.",
+    "explanation": "Koeffitsient 0 dan 1 gaça böladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74942,7 +75248,7 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagilardan qaysi biri ishlab chiqarish omillari qatoriga kiradi?",
+    "question": "Quyidagilardan qaysi biri işlab çiqariş omillari qatoriga kiradi?",
     "image": null,
     "options": {
       "A": "Soliq, bojxona, byudjet, kredit",
@@ -74951,7 +75257,7 @@ window.QUESTIONS_DB = [
       "D": "Yer, mehnat, kapital, tadbirkorlik qobiliyati"
     },
     "answer": "D",
-    "explanation": "Ishlab chiqarish omillari mahsulot yaratish uchun zarur.",
+    "explanation": "Işlab çiqariş omillari mahsulot yaratiş uçun zarur.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74963,13 +75269,13 @@ window.QUESTIONS_DB = [
     "question": "Mehnat unumdorligi nimani bildiradi?",
     "image": null,
     "options": {
-      "A": "Ishchilarning umumiy sonini",
-      "B": "Ish kunining davomiyligini",
+      "A": "Işçilarning umumiy sonini",
+      "B": "Iş kunining davomiyligini",
       "C": "Vaqt birligidagi mahsulot miqdorini",
-      "D": "Ish haqining umumiy miqdorini"
+      "D": "Iş haqining umumiy miqdorini"
     },
     "answer": "C",
-    "explanation": "Unumdorlik oshsa, bir xil mehnatda ko'proq mahsulot olinadi.",
+    "explanation": "Unumdorlik oşsa, bir xil mehnatda köproq mahsulot olinadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -74978,13 +75284,13 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Pulning qaysi vazifasi tovar qiymatini o'lchash bilan bog'liq?",
+    "question": "Pulning qaysi vazifasi tovar qiymatini ölçaş bilan boğliq?",
     "image": null,
     "options": {
-      "A": "Qiymat o'lchovi",
+      "A": "Qiymat ölçovi",
       "B": "Xalqaro hisob-kitob vositasi",
-      "C": "Jamg'arish vositasi",
-      "D": "Ayirboshlash vositasi"
+      "C": "Jamğariş vositasi",
+      "D": "Ayirboşlaş vositasi"
     },
     "answer": "A",
     "explanation": "Narxlar pul orqali ifodalanadi.",
@@ -74996,16 +75302,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Iqtisodiy tsiklning to'g'ri tartibi qaysi?",
+    "question": "Iqtisodiy siklning töğri tartibi qaysi?",
     "image": null,
     "options": {
-      "A": "Yuksalish, cho'qqi, tanazzul, pastlik",
-      "B": "Tanazzul, yuksalish, pastlik, cho'qqi",
-      "C": "Cho'qqi, yuksalish, pastlik, tanazzul",
-      "D": "Pastlik, tanazzul, yuksalish, cho'qqi"
+      "A": "Yuksaliş, çöqqi, tanazzul, pastlik",
+      "B": "Tanazzul, yuksaliş, pastlik, çöqqi",
+      "C": "Çöqqi, yuksaliş, pastlik, tanazzul",
+      "D": "Pastlik, tanazzul, yuksaliş, çöqqi"
     },
     "answer": "A",
-    "explanation": "Iqtisodiy tsikl to'lqinsimon harakatdan iborat.",
+    "explanation": "Iqtisodiy sikl tölqinsimon harakatdan iborat.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -75014,7 +75320,7 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmda non narxi 2024-yilda 1000 so'm, 2025-yilda 1100 so'm bo'lgan. Narx necha foizga oshgan?",
+    "question": "Rasmda non narxi 2024-yilda 1000 söm, 2025-yilda 1100 söm bölgan. Narx neça foizga oşgan?",
     "image": "assets/questions/s9_iqt_inflyatsiya.svg",
     "options": {
       "A": "1%",
@@ -75032,7 +75338,7 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi diagrammaga ko'ra, 4 oyda jami necha ming so'm jamg'arilgan?",
+    "question": "Rasmdagi diagrammaga köra, 4 oyda jami neça ming söm jamğarilgan?",
     "image": "assets/questions/s9_iqt_jamgarma.svg",
     "options": {
       "A": "250",
@@ -75041,7 +75347,7 @@ window.QUESTIONS_DB = [
       "D": "600"
     },
     "answer": "B",
-    "explanation": "150 + 200 + 100 + 250 = 700 ming so'm.",
+    "explanation": "150 + 200 + 100 + 250 = 700 ming söm.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -75050,7 +75356,7 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmda talab va taklif chiziqlari kesishgan (qora nuqta — muvozanat nuqtasi). Muvozanat narxi necha birlik?",
+    "question": "Rasmda talab va taklif çiziqlari kesişgan (qora nuqta — muvozanat nuqtasi). Muvozanat narxi neça birlik?",
     "image": "assets/questions/s9_iqt_muvozanat.svg",
     "options": {
       "A": "6",
@@ -75059,7 +75365,7 @@ window.QUESTIONS_DB = [
       "D": "40"
     },
     "answer": "A",
-    "explanation": "Nuqta narx o'qida 6 ga to'g'ri keladi, miqdor 40: muvozanat narxi 6.",
+    "explanation": "Nuqta narx öqida 6 ga töğri keladi, miqdor 40: muvozanat narxi 6.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -76687,17 +76993,17 @@ window.QUESTIONS_DB = [
     "id": "auth-geo-m9-1-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
     "question": "TIMSS nima?",
     "image": null,
     "options": {
-      "A": "Xorijiy tillar bo'yicha xalqaro imtihon tizimi",
-      "B": "Matematika va tabiiy fanlar bo'yicha xalqaro baholash tadqiqoti",
-      "C": "Maktab darsliklarini reytinglash usuli",
-      "D": "O'qituvchilar attestatsiyasining milliy dasturi"
+      "A": "Xorijiy tillar böyiça xalqaro imtihon tizimi",
+      "B": "Matematika va tabiiy fanlar böyiça xalqaro baholaş tadqiqoti",
+      "C": "15 yoşli öquvçilarning öqiş savodxonligini baholovçi xalqaro dastur",
+      "D": "4-sinf öquvçilarining matnni öqib tuşunişini baholovçi xalqaro tadqiqot"
     },
     "answer": "B",
-    "explanation": "TIMSS o'quvchilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda solishtiradi.",
+    "explanation": "TIMSS öquvçilarning matematika va tabiiy fanlardagi natijalarini xalqaro miqyosda soliştiradi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -76705,17 +77011,17 @@ window.QUESTIONS_DB = [
     "id": "auth-geo-m9-2-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Mulohaza yuritish ko'nikmasiga qaysi faoliyat xos?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Mulohaza yuritiş könikmasiga qaysi faoliyat xos?",
     "image": null,
     "options": {
-      "A": "Dalillar asosida xulosa chiqarib, fikrni asoslash",
-      "B": "Tayyor javobni takrorlab aytish",
-      "C": "Jadvaldagi sonni daftarga ko'chirish",
-      "D": "Ta'rifni so'zma-so'z yodlab olish"
+      "A": "Dalillar asosida xulosa çiqarib, fikrni asoslaş",
+      "B": "Taʼrifni sözma-söz yodlab oliş",
+      "C": "Jadvaldagi sonni daftarga köçiriş",
+      "D": "Darslikdagi tayyor xulosani topib, uni sinfda öqib beriş"
     },
     "answer": "A",
-    "explanation": "Mulohaza dalilga tayanib fikr yuritishni talab qiladi.",
+    "explanation": "Mulohaza dalilga tayanib fikr yuritişni talab qiladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -76723,17 +77029,17 @@ window.QUESTIONS_DB = [
     "id": "auth-geo-m9-3-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Tadqiqotni loyihalashda dastlabki qadam qaysi?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Tadqiqotni loyihalaşda dastlabki qadam qaysi?",
     "image": null,
     "options": {
-      "A": "Natijani oldindan yozib qo'yish",
-      "B": "Savol yoki gipotezani shakllantirish",
-      "C": "Xulosani e'lon qilish",
-      "D": "Ma'lumotni tahlil qilmasdan yakunlash"
+      "A": "Asboblarni tayyorlaş",
+      "B": "Savol yoki gipotezani şakllantiriş",
+      "C": "Kuzatuv natijalarini jadvalga yozib, soliştiriş",
+      "D": "Olingan maʼlumotlar asosida diagramma çiziş"
     },
     "answer": "B",
-    "explanation": "Tadqiqot aniq savol yoki gipotezadan boshlanadi.",
+    "explanation": "Tadqiqot aniq savol yoki gipotezadan boşlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -76741,17 +77047,17 @@ window.QUESTIONS_DB = [
     "id": "auth-geo-m9-4-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
     "question": "Dalilga asoslangan xulosaning belgisi qaysi?",
     "image": null,
     "options": {
-      "A": "U kuzatilgan ma'lumotlarga tayanadi va qayta tekshirilishi mumkin",
-      "B": "U ma'lumotlarsiz, taxmin bilan chiqariladi",
-      "C": "U o'qituvchining shaxsiy fikriga asoslanadi",
-      "D": "U bitta kuzatuvga qarab shoshilib chiqariladi"
+      "A": "Kuzatilgan maʼlumotga tayanadi, qayta tekşiriladi",
+      "B": "Bitta kuzatuvdan keyinoq hamma hollar uçun umumlaştiriladi",
+      "C": "Darslikda yozilgani uçungina, sinab körmay qabul qilinadi",
+      "D": "Köpçilik öquvçi röza bölgan fikr sifatida qabul qilinadi"
     },
     "answer": "A",
-    "explanation": "Ishonchli xulosa ma'lumotlar bilan tasdiqlanadi.",
+    "explanation": "Işonçli xulosa maʼlumotlar bilan tasdiqlanadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -76759,17 +77065,17 @@ window.QUESTIONS_DB = [
     "id": "auth-geo-m9-5-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "KRS 9-mavzu: O'quvchilarda mulohaza yuritish ko'nikmalari",
-    "question": "Muqobil tushuntirishlarni baholash nimani anglatadi?",
+    "topic": "KRS 9-mavzu: Öquvçilarda mulohaza yuritiş könikmalari",
+    "question": "Muqobil tuşuntirişlarni baholaş nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Izohlarni sinf ovoziga qo'yib hal qilish",
-      "B": "Birinchi eshitilgan izohni to'g'ri deb qabul qilish",
-      "C": "Bir hodisaning bir necha izohini dalil bilan solishtirish",
-      "D": "Barcha izohlarni tekshirib ko'rmasdan rad etish"
+      "A": "Izohlarni sinf ovoziga qöyib hal qiliş",
+      "B": "Birinçi eşitilgan izohni töğri deb qabul qiliş",
+      "C": "Bir hodisaning bir neça izohini dalil bilan soliştiriş",
+      "D": "Barça izohlarni tekşirib körmasdan rad etiş"
     },
     "answer": "C",
-    "explanation": "Tanlov dalillarning kuchiga qarab amalga oshiriladi.",
+    "explanation": "Tanlov dalillarning kuçiga qarab amalga oşiriladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -76778,12 +77084,12 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Maydoni jihatidan O'zbekistonning eng katta viloyati qaysi?",
+    "question": "Maydoni jihatidan Özbekistonning eng katta viloyati qaysi?",
     "image": null,
     "options": {
       "A": "Buxoro viloyati",
       "B": "Xorazm viloyati",
-      "C": "Qashqadaryo viloyati",
+      "C": "Qaşqadaryo viloyati",
       "D": "Navoiy viloyati"
     },
     "answer": "D",
@@ -76832,16 +77138,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Atmosfera havosida eng ko'p miqdorni qaysi gaz tashkil etadi?",
+    "question": "Atmosfera havosida eng köp miqdorni qaysi gaz taşkil etadi?",
     "image": null,
     "options": {
-      "A": "Azot (taxminan 78%)",
-      "B": "Kislorod (taxminan 21%)",
-      "C": "Argon (0,93%)",
-      "D": "Karbonat angidrid (0,04%)"
+      "A": "Azot",
+      "B": "Kislorod",
+      "C": "Argon",
+      "D": "Karbonat angidrid"
     },
     "answer": "A",
-    "explanation": "Azot hajmi bo'yicha taxminan 78% ni tashkil etadi.",
+    "explanation": "Azot hajmi böyiça taxminan 78% ni taşkil etadi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -76922,7 +77228,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekiston bilan nechta davlat quruqlik chegarasiga ega?",
+    "question": "Özbekiston bilan neçta davlat quruqlik çegarasiga ega?",
     "image": null,
     "options": {
       "A": "3",
@@ -76931,7 +77237,7 @@ window.QUESTIONS_DB = [
       "D": "4"
     },
     "answer": "B",
-    "explanation": "Qozog'iston, Qirg'iziston, Tojikiston, Afg'oniston va Turkmaniston.",
+    "explanation": "Qozoğiston, Qirğiziston, Tojikiston, Afğoniston va Turkmaniston.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -76940,16 +77246,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Eng kichik okean qaysi?",
+    "question": "Eng kiçik okean qaysi?",
     "image": null,
     "options": {
-      "A": "Shimoliy Muz okeani",
+      "A": "Şimoliy Muz okeani",
       "B": "Hind okeani",
       "C": "Atlantika okeani",
-      "D": "Tinch okean"
+      "D": "Tinç okean"
     },
     "answer": "A",
-    "explanation": "Shimoliy Muz okeani maydoni jihatidan eng kichigi.",
+    "explanation": "Şimoliy Muz okeani maydoni jihatidan eng kiçigi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -76958,16 +77264,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Magmatik tog' jinslari qanday hosil bo'ladi?",
+    "question": "Magmatik toğ jinslari qanday hosil böladi?",
     "image": null,
     "options": {
-      "A": "Cho'kindilarning to'planishidan",
-      "B": "Organizmlar qoldig'idan",
-      "C": "Magmaning sovib qotishidan",
-      "D": "Jinslarning yuqori bosimda o'zgarishidan"
+      "A": "Çökindilarning töplanişidan",
+      "B": "Organizmlar qoldiğidan",
+      "C": "Magmaning sovib qotişidan",
+      "D": "Jinslarning yuqori bosimda özgarişidan"
     },
     "answer": "C",
-    "explanation": "Qotgan magmadan granit, bazalt kabi jinslar hosil bo'ladi.",
+    "explanation": "Qotgan magmadan granit, bazalt kabi jinslar hosil böladi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -76976,16 +77282,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Pasttekisliklar dengiz sathidan qancha balandlikkacha bo'lgan yerlarni o'z ichiga oladi?",
+    "question": "Pasttekisliklar dengiz sathidan qança balandlikkaça bölgan yerlarni öz içiga oladi?",
     "image": null,
     "options": {
-      "A": "1000 m gacha",
-      "B": "200 m gacha",
-      "C": "500 m gacha",
-      "D": "2000 m gacha"
+      "A": "1000 m gaça",
+      "B": "200 m gaça",
+      "C": "500 m gaça",
+      "D": "2000 m gaça"
     },
     "answer": "B",
-    "explanation": "Pasttekisliklar 0–200 m balandlikda joylashgan.",
+    "explanation": "Pasttekisliklar 0–200 m balandlikda joylaşgan.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -76994,7 +77300,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tundra zonasi asosan qaysi iqlim mintaqalarida joylashgan?",
+    "question": "Tundra zonasi asosan qaysi iqlim mintaqalarida joylaşgan?",
     "image": null,
     "options": {
       "A": "Arktik va subarktik",
@@ -77003,7 +77309,7 @@ window.QUESTIONS_DB = [
       "D": "Ekvatorial"
     },
     "answer": "A",
-    "explanation": "Tundra sovuq, yer osti muzlagan hududlarda uchraydi.",
+    "explanation": "Tundra sovuq, yer osti muzlagan hududlarda uçraydi.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -77012,7 +77318,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyoshdan Yerga yorug'lik taxminan necha daqiqada yetib keladi?",
+    "question": "Quyoşdan Yerga yoruğlik taxminan neça daqiqada yetib keladi?",
     "image": null,
     "options": {
       "A": "8 soatda",
@@ -77021,7 +77327,7 @@ window.QUESTIONS_DB = [
       "D": "80 daqiqada"
     },
     "answer": "B",
-    "explanation": "Masofa 150 mln km, yorug'lik tezligi bilan taxminan 8 daqiqa.",
+    "explanation": "Masofa 150 mln km, yoruğlik tezligi bilan taxminan 8 daqiqa.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -77065,17 +77371,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-geo-3794-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Gidrosfera (okean, daryo, ko'l, suv resurslari)",
-    "question": "Dunyo bo'yicha eng chuqur okean o'yiqligi qaysi?",
+    "topic": "Gidrosfera (okean, daryo, köl, suv resurslari)",
+    "question": "Dunyo böyiça eng çuqur okean öyiqligi qaysi?",
     "image": null,
     "options": {
-      "A": "Java o'yiqligi",
-      "B": "Mariana o'yiqligi",
-      "C": "Puerto-Riko o'yiqligi",
-      "D": "Tonga o'yiqligi"
+      "A": "Java öyiqligi",
+      "B": "Mariana öyiqligi",
+      "C": "Puerto-Riko öyiqligi",
+      "D": "Tonga öyiqligi"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: Mariana o'yiqligi",
+    "explanation": "Tinç okeandagi Mariana öyiqligining çuqurligi qariyb 11 km.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -77101,17 +77407,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-geo-3796-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
-    "question": "Yirik tog' tizmalarini hosil qiluvchi asosiy ichki (endogen) jarayon qaysi?",
+    "topic": "Litosfera va relyef (toğ jinslari, geomorfologiya)",
+    "question": "Yirik toğ tizmalarini hosil qiluvçi asosiy içki (endogen) jarayon qaysi?",
     "image": null,
     "options": {
-      "A": "Plitalar to'qnashuvi va ko'tarilish",
-      "B": "Shamol eroziyasi",
-      "C": "Muzlik erishi",
+      "A": "Plitalar töqnaşuvi va kötariliş",
+      "B": "Şamol eroziyasi",
+      "C": "Muzlik erişi",
       "D": "Oqar suv eroziyasi"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: Plitalar to'qnashuvi va ko'tarilish",
+    "explanation": "Himolay, And kabi toğlar plitalar töqnaşgan joyda kötarilgan.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -77119,17 +77425,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-geo-3805-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
-    "question": "Ob va Irtish daryolari oqadigan, Ural bilan Yenisey oralig'idagi keng tekislik qaysi?",
+    "topic": "Litosfera va relyef (toğ jinslari, geomorfologiya)",
+    "question": "Ob va Irtiş daryolari oqadigan, Ural bilan Yenisey oraliğidagi keng tekislik qaysi?",
     "image": null,
     "options": {
       "A": "Markaziy Sibir platosi",
-      "B": "Sharqiy Yevropa tekisligi",
+      "B": "Şarqiy Yevropa tekisligi",
       "C": "Turon tekisligi",
-      "D": "G'arbiy Sibir tekisligi"
+      "D": "Ğarbiy Sibir tekisligi"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: G'arbiy Sibir tekisligi",
+    "explanation": "Tekislik Ural toğlaridan Yenisey daryosigaça çöziladi, undan Ob va Irtiş oqadi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -77138,16 +77444,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Tabiiy resurslar va ekologik muammolar",
-    "question": "Foydali qazilmalar xossasi va ishlatilishiga ko'ra qanday guruhlarga bo'linadi?",
+    "question": "Foydali qazilmalar xossasi va işlatilişiga köra qanday guruhlarga bölinadi?",
     "image": null,
     "options": {
       "A": "Dengiz va quruqlik",
-      "B": "Katta va kichik",
-      "C": "Yonuvchan, rudali va norudali",
+      "B": "Katta va kiçik",
+      "C": "Yonuvçan, rudali va norudali",
       "D": "Eski va yangi"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: Yonuvchan, rudali va norudali",
+    "explanation": "Yonuvçan — neft, gaz, kömir; rudali — temir, mis; norudali — tuz, ohaktoş.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -77155,8 +77461,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-geo-3810-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
-    "question": "Litosfera plitalarining harakatlanish o'rtacha tezligi qancha?",
+    "topic": "Litosfera va relyef (toğ jinslari, geomorfologiya)",
+    "question": "Litosfera plitalarining harakatlaniş örtaça tezligi qança?",
     "image": null,
     "options": {
       "A": "Yiliga 1-5 m",
@@ -77165,7 +77471,7 @@ window.QUESTIONS_DB = [
       "D": "Yiliga 1 mm"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: Yiliga 2-10 sm",
+    "explanation": "Plitalar yiliga bir neça santimetr siljiydi, buni sunʼiy yöldoş ölçovlari tasdiqlaydi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -77173,17 +77479,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-geo-3812-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
-    "question": "\"Olovli halqa\" nima?",
+    "topic": "Litosfera va relyef (toğ jinslari, geomorfologiya)",
+    "question": "«Olovli halqa» nima?",
     "image": null,
     "options": {
-      "A": "Tinch okeani atrofidagi vulqon va zilzila zonasi",
+      "A": "Tinç okean atrofidagi vulqon va zilzila zonasi",
       "B": "Afrikadagi vulqon tizmalari",
-      "C": "Atlantikadagi o'rta okean tizmasi",
-      "D": "Hindiston plitasining shimoliy chegarasi"
+      "C": "Atlantikadagi örta okean tizmasi",
+      "D": "Hindiston plitasining şimoliy çegarasi"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: Tinch okeani atrofidagi vulqon va zilzila zonasi",
+    "explanation": "Tinç okean qirğoqlari böylab plitalar çegarasida vulqon va zilzilalar köp bölgani uçun şunday ataladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -77191,17 +77497,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-geo-3813-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
+    "topic": "Litosfera va relyef (toğ jinslari, geomorfologiya)",
     "question": "Graben nima?",
     "image": null,
     "options": {
       "A": "Vulqon krateri",
-      "B": "Dengiz tubidagi tog' tizmasi",
-      "C": "Yoriqlar orasida cho'kkan blok",
-      "D": "Tog' tizmasining eng baland nuqtasi"
+      "B": "Dengiz tubidagi toğ tizmasi",
+      "C": "Yoriqlar orasida çökkan blok",
+      "D": "Toğ tizmasining eng baland nuqtasi"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: Yoriqlar orasida cho'kkan blok",
+    "explanation": "Graben — yoriqlar orasida çökkan, gorst esa kötarilgan yer pöstlöği bölagi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -77209,17 +77515,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-geo-3814-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "O'zbekiston tabiiy geografiyasi",
-    "question": "O'rta Osiyo tog' tizmalari qaysi tektonik plitalar to'qnashuvidan hosil bo'lgan?",
+    "topic": "Özbekiston tabiiy geografiyasi",
+    "question": "Örta Osiyo toğ tizmalari qaysi tektonik plitalar töqnaşuvidan hosil bölgan?",
     "image": null,
     "options": {
       "A": "Hindiston va Yevrosiyo plitalari",
       "B": "Afrika va Yevropa plitalari",
-      "C": "Tinch okeani va Shimoliy Amerika plitalari",
+      "C": "Tinç okean va Şimoliy Amerika plitalari",
       "D": "Arab va Afrika plitalari"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: Hindiston va Yevrosiyo plitalari",
+    "explanation": "Hindiston plitasi Yevrosiyo plitasiga tiralib, Pomir va Tyanşanni yangidan kötargan.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -77228,16 +77534,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Tabiiy resurslar va ekologik muammolar",
-    "question": "Neft va gaz qaysi jins turida ko'proq to'planadi?",
+    "question": "Neft va gaz qaysi jins turida köproq töplanadi?",
     "image": null,
     "options": {
       "A": "Metamorfik jinslarda",
       "B": "Magmatik jinslarda",
-      "C": "G'ovak cho'kindi jinslarda",
+      "C": "Ğovak çökindi jinslarda",
       "D": "Kristall jinslarda"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: G'ovak cho'kindi jinslarda",
+    "explanation": "Neft va gaz qumtoş, ohaktoş kabi ğovak çökindi jinslar içida yiğiladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -77263,17 +77569,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-geo-3817-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
-    "question": "Karst relyefi qanday hosil bo'ladi?",
+    "topic": "Litosfera va relyef (toğ jinslari, geomorfologiya)",
+    "question": "Karst relyefi qanday hosil böladi?",
     "image": null,
     "options": {
       "A": "Muzlik harakatidan",
-      "B": "Vulqon otilishidan",
-      "C": "Shamol eroziyasidan",
-      "D": "Eruvchan jinslarning suvda erishidan"
+      "B": "Vulqon otilişidan",
+      "C": "Şamol eroziyasidan",
+      "D": "Eruvçan jinslarning suvda erişidan"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: Eruvchan jinslarning suvda erishidan",
+    "explanation": "Ohaktoş, gips, tuz suvda erib, ğor va voronkalar hosil böladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -77281,17 +77587,17 @@ window.QUESTIONS_DB = [
     "id": "tmk-geo-3819-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Litosfera va relyef (tog' jinslari, geomorfologiya)",
-    "question": "Metamorfik jinslar qanday hosil bo'ladi?",
+    "topic": "Litosfera va relyef (toğ jinslari, geomorfologiya)",
+    "question": "Metamorfik jinslar qanday hosil böladi?",
     "image": null,
     "options": {
-      "A": "Cho'kindilarning suv ostida qatlanishidan",
-      "B": "Jinslarning bosim va harorat ta'sirida qayta kristallanishidan",
-      "C": "Vulqon kulining qotishidan",
-      "D": "Magmaning yer yuzasida sovishidan"
+      "A": "Çökindilarning suv ostida qatlanişidan",
+      "B": "Jinslarning bosim va harorat taʼsirida qayta kristallanişidan",
+      "C": "Vulqon kulining qotişidan",
+      "D": "Magmaning yer yuzasida sovişidan"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: Jinslarning bosim va harorat ta'sirida qayta kristallanishidan",
+    "explanation": "Masalan, ohaktoşdan marmar, giltoşdan slanes hosil böladi.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -77353,8 +77659,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-geo-3823-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "O'zbekiston iqtisodiy va ijtimoiy geografiyasi",
-    "question": "Rasmdagi soatda Toshkent (UTC+5) vaqti ko'rsatilgan. Shu paytda London (UTC+0) da soat nechchi?",
+    "topic": "Soat mintaqalari",
+    "question": "Rasmdagi soatda Toşkent (UTC+5) vaqti körsatilgan, payt — tuşdan keyin. Şu paytda London (UTC+0) da soat neça?",
     "image": "assets/questions/s9_geo_vaqt.svg",
     "options": {
       "A": "19:00",
@@ -77363,7 +77669,7 @@ window.QUESTIONS_DB = [
       "D": "09:00"
     },
     "answer": "D",
-    "explanation": "Toshkent London'dan 5 soat oldinda: 14:00 − 5 = 09:00.",
+    "explanation": "Toşkentda 14:00. Toşkent Londondan 5 soat oldinda: 14:00 − 5 = 09:00.",
     "session": 9,
     "difficulty": "medium"
   },
@@ -77371,8 +77677,8 @@ window.QUESTIONS_DB = [
     "id": "tmk-geo-3825-s9",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "Tabiiy resurslar va ekologik muammolar",
-    "question": "Xaritada A va B shaharlar orasidagi masofa 4 sm, masshtab 1 sm — 25 km. Haqiqiy masofa necha km?",
+    "topic": "Masştab",
+    "question": "Xaritada A va B şaharlar orasidagi masofa 4 sm, masştab 1 sm — 25 km. Haqiqiy masofa neça km?",
     "image": "assets/questions/s9_geo_masshtab.svg",
     "options": {
       "A": "29 km",
