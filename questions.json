@@ -52414,7 +52414,7 @@
       "D": "11 daqiqa"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: 7 daqiqa",
+    "explanation": "Soat 6 daqiqa oldinda: 08:21 aslida 08:15. Avtobus 08:22 da keldi, kutish 7 daqiqa.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -52522,7 +52522,7 @@
       "D": "hammasi"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: ikkitasi",
+    "explanation": "Rost va yolg'on navbatlashadi: to'rt boladan ikkitasi aldamoqda.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -52558,7 +52558,7 @@
       "D": "6"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: 7",
+    "explanation": "6 kunda 6 m ko'tariladi, 7-kuni kunduzi 6 + 3 = 9 m ga yetadi.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -52612,7 +52612,7 @@
       "D": "21"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: 20",
+    "explanation": "5 · 20 = 100, qolgan 8 dollarga 2 kg: 4 · 2 + 5 · 20 = 108. 21 kg da 3 dollar qolib, 4 ga bo'linmaydi.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -52630,7 +52630,7 @@
       "D": "5"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: 7",
+    "explanation": "27 · 2/3 = 18 o'quvchi sayrga chiqadi; qizlar ko'pi bilan 11 ta, demak o'g'il bolalar kamida 7 ta.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -52721,6 +52721,96 @@
     },
     "answer": "C",
     "explanation": "S = (1/2) · 12 · 5 = 30 sm².",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mat8-y1-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "√50 − √8 ayirma neçaga teng?",
+    "image": null,
+    "options": {
+      "A": "7√2",
+      "B": "3√2",
+      "C": "√42",
+      "D": "6"
+    },
+    "answer": "B",
+    "explanation": "√50 = 5√2, √8 = 2√2; 5√2 − 2√2 = 3√2.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mat8-y2-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "y = x³ − 3x funksiyaning maksimum nuqtasi qaysi?",
+    "image": null,
+    "options": {
+      "A": "x = 1",
+      "B": "x = −1",
+      "C": "x = 0",
+      "D": "x = 3"
+    },
+    "answer": "B",
+    "explanation": "y′ = 3x² − 3; x = −1 da hosila işorasi musbatdan manfiyga özgaradi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mat8-y3-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Arifmetik progressiyada a₁ = 5, d = 4. Dastlabki 10 ta hadining yiğindisi qança?",
+    "image": null,
+    "options": {
+      "A": "460",
+      "B": "45",
+      "C": "230",
+      "D": "41"
+    },
+    "answer": "C",
+    "explanation": "S₁₀ = (2·5 + 9·4) : 2 · 10 = 230.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mat8-y4-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "|x − 3| < 5 tengsizlikning yeçimi qaysi?",
+    "image": null,
+    "options": {
+      "A": "x < 8",
+      "B": "−8 < x < 2",
+      "C": "x < −2 yoki x > 8",
+      "D": "−2 < x < 8"
+    },
+    "answer": "D",
+    "explanation": "−5 < x − 3 < 5, bundan −2 < x < 8.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mat8-y5-s8",
+    "subject": "Matematika",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Doiraning yuzi 36π sm². Uning aylana uzunligi neça sm?",
+    "image": null,
+    "options": {
+      "A": "72π",
+      "B": "18π",
+      "C": "12π",
+      "D": "6π"
+    },
+    "answer": "C",
+    "explanation": "πr² = 36π, r = 6; C = 2πr = 12π.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -57729,6 +57819,240 @@
     "difficulty": "hard"
   },
   {
+    "id": "tex8-y1-s8",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi tola yondirilganda kuygan soç hidini beradi?",
+    "image": null,
+    "options": {
+      "A": "Viskoza",
+      "B": "Jun",
+      "C": "Ziğir",
+      "D": "Paxta"
+    },
+    "answer": "B",
+    "explanation": "Jun — oqsilli tola; paxta, ziğir va viskoza kuygan qoğoz hidini beradi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tex8-y2-s8",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quvvati 2 kVt bölgan isitgiç 3 soatda qança energiya sarflaydi?",
+    "image": null,
+    "options": {
+      "A": "5 kVt·soat",
+      "B": "1,5 kVt·soat",
+      "C": "6 kVt·soat",
+      "D": "0,6 kVt·soat"
+    },
+    "answer": "C",
+    "explanation": "A = P · t = 2 · 3 = 6 kVt·soat.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tex8-y3-s8",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Pölatni qizdirib, söng tez sovitiş nima deb ataladi?",
+    "image": null,
+    "options": {
+      "A": "Payvandlaş",
+      "B": "Lehimlaş",
+      "C": "Böşatiş",
+      "D": "Toblaş"
+    },
+    "answer": "D",
+    "explanation": "Toblaş pölatning qattiqligini oşiradi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tex8-y4-s8",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tasmali uzatmada yetakçi şkiv diametri 100 mm, yetaklanuvçisiniki 200 mm. Yetaklanuvçi valning aylaniş tezligi qanday böladi?",
+    "image": null,
+    "options": {
+      "A": "2 marta kamayadi",
+      "B": "Özgarmaydi",
+      "C": "2 marta oşadi",
+      "D": "4 marta kamayib ketadi"
+    },
+    "answer": "A",
+    "explanation": "Diametr 2 marta katta, demak aylanişlar soni 2 marta kam.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tex8-y5-s8",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tanda ipi matoda qanday joylaşadi?",
+    "image": null,
+    "options": {
+      "A": "Doira böylab",
+      "B": "Mato milki böylab",
+      "C": "45° burçak ostida",
+      "D": "Mato milkiga köndalang"
+    },
+    "answer": "B",
+    "explanation": "Tanda iplari milkka parallel, arqoq iplari köndalang yotadi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tex8-y6-s8",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Faneraning yaxlit taxtadan asosiy afzalligi nimada?",
+    "image": null,
+    "options": {
+      "A": "Bir qavatli",
+      "B": "Umuman yonmaydi",
+      "C": "Kam qiyşayadi",
+      "D": "Suvda erib ketadi"
+    },
+    "answer": "C",
+    "explanation": "Qatlamlar tolasi özaro köndalang yelimlangani uçun fanera kam qiyşayadi va yorilmaydi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tex8-y7-s8",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi birikma ajraladigan birikmaga kiradi?",
+    "image": null,
+    "options": {
+      "A": "Parçin mixli birikma",
+      "B": "Yelimlangan birikma",
+      "C": "Payvand çok",
+      "D": "Boltli birikma"
+    },
+    "answer": "D",
+    "explanation": "Bolt va gaykani buzmasdan yeçib, qayta yiğiş mumkin.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tex8-y8-s8",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Mahsulot tannarxi 40 000 söm, ustama 25 %. Sotuv narxi qança?",
+    "image": null,
+    "options": {
+      "A": "50 000 söm",
+      "B": "65 000 söm",
+      "C": "10 000 söm",
+      "D": "40 025 söm"
+    },
+    "answer": "A",
+    "explanation": "40 000 · 1,25 = 50 000 söm.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tex8-y9-s8",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xamirturuşli xamirni qaysi gaz köpçitadi?",
+    "image": null,
+    "options": {
+      "A": "Uglerod oksidi (is gazi)",
+      "B": "Karbonat angidrid",
+      "C": "Vodorod sulfid",
+      "D": "Kislorod"
+    },
+    "answer": "B",
+    "explanation": "Açitqi şakarni parçalaganda karbonat angidrid ajraladi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tex8-y10-s8",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Elektr zanjiridagi saqlagiçning vazifasi nima?",
+    "image": null,
+    "options": {
+      "A": "Kuçlanişni oşiradi",
+      "B": "Çiroqni yoritadi",
+      "C": "Ortiqça tokda zanjirni uzadi",
+      "D": "Energiyani yiğib, uzoq saqlab turadi"
+    },
+    "answer": "C",
+    "explanation": "Tok meʼyordan oşsa, saqlagiç zanjirni uzib, jihozni himoya qiladi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tex8-y11-s8",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi masştab detalni kattalaştirib tasvirlaydi?",
+    "image": null,
+    "options": {
+      "A": "1:2",
+      "B": "1:1",
+      "C": "1:5",
+      "D": "5:1"
+    },
+    "answer": "D",
+    "explanation": "5:1 da çizma detaldan 5 marta katta.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tex8-y12-s8",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Dizayn jarayoni qaysi bosqiçdan boşlanadi?",
+    "image": null,
+    "options": {
+      "A": "Ehtiyojni örganiş",
+      "B": "Buyumni sotiş",
+      "C": "Namunani yasab, bezaş",
+      "D": "Tayyor mahsulotni sinaş"
+    },
+    "answer": "A",
+    "explanation": "Avval foydalanuvçi va uning ehtiyoji örganiladi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tex8-y13-s8",
+    "subject": "Texnologiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qöl biroz kuyganda birinçi yordam qaysi?",
+    "image": null,
+    "options": {
+      "A": "Pufakni yorib, bint boğlaş",
+      "B": "Salqin suv oqizib turiş",
+      "C": "Darhol paxta yoği surtib qöyiş",
+      "D": "Tiş pastasi surtiş"
+    },
+    "answer": "B",
+    "explanation": "Kuygan joy salqin suvda sovitiladi; yoğ surtilmaydi, pufak yorilmaydi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
     "id": "auth-tas-m8-1-s8",
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
@@ -58179,6 +58503,240 @@
     "difficulty": "hard"
   },
   {
+    "id": "tas8-y1-s8",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Taassurot. Quyoş çiqişi» asarining muallifi kim?",
+    "image": null,
+    "options": {
+      "A": "Klod Mone",
+      "B": "Ogyust Renuar",
+      "C": "Eduard Mane",
+      "D": "Edgar Dega"
+    },
+    "answer": "A",
+    "explanation": "Impressionizm yönalişi nomi Klod Mone asaridan olingan.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tas8-y2-s8",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Öröl Tansiqboyev köproq qaysi janrda taniqli?",
+    "image": null,
+    "options": {
+      "A": "Portret",
+      "B": "Natyurmort",
+      "C": "Manzara",
+      "D": "Maişiy janr"
+    },
+    "answer": "C",
+    "explanation": "Öröl Tansiqboyev — özbek manzara rangtasvirining yirik vakili.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tas8-y3-s8",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Frontal proyeksiya tekisligida buyumning qaysi körinişi hosil böladi?",
+    "image": null,
+    "options": {
+      "A": "Çapdan körinişi",
+      "B": "Old körinişi",
+      "C": "Ustdan körinişi",
+      "D": "Soyasi"
+    },
+    "answer": "B",
+    "explanation": "Frontal tekislik (V) da old köriniş tasvirlanadi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tas8-y4-s8",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "A3 formatning ölçami qaysi?",
+    "image": null,
+    "options": {
+      "A": "210 × 297 mm",
+      "B": "420 × 594 mm",
+      "C": "148 × 210 mm",
+      "D": "297 × 420 mm"
+    },
+    "answer": "D",
+    "explanation": "A4 — 210 × 297, A3 — 297 × 420 mm.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tas8-y5-s8",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Rang doirasida binafşa rangni qaysi rang töldiradi?",
+    "image": null,
+    "options": {
+      "A": "Qizil",
+      "B": "Yaşil",
+      "C": "Sariq",
+      "D": "Kök"
+    },
+    "answer": "C",
+    "explanation": "Töldiruvçi juftlar: binafşa — sariq, qizil — yaşil, kök — zarğaldoq.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tas8-y6-s8",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Katta yoşli odam böyida uning boş balandligi taxminan neça marta joylaşadi?",
+    "image": null,
+    "options": {
+      "A": "7–8",
+      "B": "4–5",
+      "C": "2–3",
+      "D": "10–12"
+    },
+    "answer": "A",
+    "explanation": "Klassik proporsiyada qomat balandligi 7–8 boşga teng.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tas8-y7-s8",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Havo perspektivasida uzoqdagi narsalar qanday tasvirlanadi?",
+    "image": null,
+    "options": {
+      "A": "Rangi töqlaşib, konturi keskinlaşadi",
+      "B": "Ölçami kattalaşadi",
+      "C": "Rangi özgarmaydi",
+      "D": "Rangi oçaradi, konturi yumşaydi"
+    },
+    "answer": "D",
+    "explanation": "Havo qatlami uzoqdagi rang va konturni yumşatadi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tas8-y8-s8",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Töğri burçakli izometriyada öqlar orasidagi burçak neça gradus?",
+    "image": null,
+    "options": {
+      "A": "90°",
+      "B": "120°",
+      "C": "45°",
+      "D": "135°"
+    },
+    "answer": "B",
+    "explanation": "Izometriyada uçala öq orasidagi burçak 120° dan.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tas8-y9-s8",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Litografiyada bosma qolip nimadan tayyorlanadi?",
+    "image": null,
+    "options": {
+      "A": "Silliq toş",
+      "B": "Mis plastina",
+      "C": "Yoğoç taxta",
+      "D": "Linoleum"
+    },
+    "answer": "A",
+    "explanation": "Litografiya — silliq toşdan bosma nusxa oliş usuli.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tas8-y10-s8",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sangina nima?",
+    "image": null,
+    "options": {
+      "A": "Akvarel qoğozi",
+      "B": "Loydan yasalgan haykal",
+      "C": "Qizğiş-jigarrang qalam",
+      "D": "Yoğli böyoq uçun eritma"
+    },
+    "answer": "C",
+    "explanation": "Sangina — qizğiş-jigarrang tusli çizma materiali.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tas8-y11-s8",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Sof akvarelda oq joy qanday hosil qilinadi?",
+    "image": null,
+    "options": {
+      "A": "Oq böyoq qalin surtiladi",
+      "B": "Qoğoz oqi qoldiriladi",
+      "C": "Qora bilan oçartiriladi",
+      "D": "Yoğ tomiziladi"
+    },
+    "answer": "B",
+    "explanation": "Akvarel şaffof, şuning uçun yoruğ joyda qoğoz oqi saqlanadi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tas8-y12-s8",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Statik kompozitsiyani qaysi belgi ifodalaydi?",
+    "image": null,
+    "options": {
+      "A": "Qizil rang",
+      "B": "Tartibsiz çiziqlar",
+      "C": "Diagonal va keskin harakat",
+      "D": "Muvozanat va osoyiştalik"
+    },
+    "answer": "D",
+    "explanation": "Statik kompozitsiyada harakat emas, osoyiştalik ustun.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "tas8-y13-s8",
+    "subject": "Tasviriy san'at",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Islimiy naqş nimadan tuziladi?",
+    "image": null,
+    "options": {
+      "A": "Geometrik şakllardan",
+      "B": "Hayvonlardan",
+      "C": "Ösimlik şakllaridan",
+      "D": "Harflardan"
+    },
+    "answer": "C",
+    "explanation": "Islimiy naqş — novda, barg va gul tasvirlari; geometrik naqş — girih.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
     "id": "auth-mus-m8-1-s8",
     "subject": "Musiqa",
     "grade_span": "5-11",
@@ -58627,6 +59185,240 @@
     "explanation": "Sol kalitida birinchi chiziqdagi nota — «mi».",
     "session": 8,
     "difficulty": "hard"
+  },
+  {
+    "id": "mus8-y1-s8",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Minor uçtovuşlikda pastki ikki tovuş orasida qaysi interval bor?",
+    "image": null,
+    "options": {
+      "A": "Kiçik sekunda",
+      "B": "Katta tersiya",
+      "C": "Sof kvarta",
+      "D": "Kiçik tersiya"
+    },
+    "answer": "D",
+    "explanation": "Minor uçtovuşlik: kiçik tersiya + katta tersiya.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus8-y2-s8",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Do major tonalligining parallel minori qaysi?",
+    "image": null,
+    "options": {
+      "A": "Lya minor",
+      "B": "Do minor",
+      "C": "Mi minor",
+      "D": "Sol diyez minor"
+    },
+    "answer": "A",
+    "explanation": "Parallel minor major tonikasidan kiçik tersiya pastda: lya.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus8-y3-s8",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Fa major tonalligining kalit belgisi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Mi bemol",
+      "B": "Do diyez",
+      "C": "Fa diyez",
+      "D": "Si bemol"
+    },
+    "answer": "D",
+    "explanation": "Fa majorda bitta belgi — si bemol.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus8-y4-s8",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Xorazm maqomlari anʼanaviy tarzda nima deb ataladi?",
+    "image": null,
+    "options": {
+      "A": "On ikki maqom",
+      "B": "Olti yarim maqom",
+      "C": "Tört maqom",
+      "D": "Sakkiz yarim maqom"
+    },
+    "answer": "B",
+    "explanation": "Xorazm maqomlari «olti yarim maqom» nomi bilan maşhur.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus8-y5-s8",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Legato» qanday ijroni bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Boğlab, ulab ijro",
+      "B": "Baland va keskin ijro",
+      "C": "Juda tez ijro",
+      "D": "Uzib-uzib ijro"
+    },
+    "answer": "A",
+    "explanation": "Legato — tovuşlarni ulab ijro etiş; staccato — uzib-uzib.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus8-y6-s8",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "6/8 ölçovli taktda neçta nimçorak nota siğadi?",
+    "image": null,
+    "options": {
+      "A": "3 ta",
+      "B": "8 ta",
+      "C": "6 ta",
+      "D": "12 ta"
+    },
+    "answer": "C",
+    "explanation": "Pastki son nimçorakni, yuqorigi son ularning miqdorini bildiradi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus8-y7-s8",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Dilorom» operasining muallifi kim?",
+    "image": null,
+    "options": {
+      "A": "Sulaymon Yudakov",
+      "B": "Muxtor Aşrafiy",
+      "C": "Mutal Burhonov",
+      "D": "Yunus Rajabiy"
+    },
+    "answer": "B",
+    "explanation": "«Dilorom» — Muxtor Aşrafiy operasi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus8-y8-s8",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«A cappella» nimani bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Yakka çolğu ijrosi",
+      "B": "Raqs bilan kuylaş",
+      "C": "Orkestr jörligida kuylaş",
+      "D": "Jörsiz xor kuylaşi"
+    },
+    "answer": "D",
+    "explanation": "A cappella — çolğu jörligisiz kuylaş.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus8-y9-s8",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Do — mi — sol tovuşlari qaysi uçtovuşlikni hosil qiladi?",
+    "image": null,
+    "options": {
+      "A": "Sol major uçtovuşligi",
+      "B": "Lya minor uçtovuşligi",
+      "C": "Do major uçtovuşligi",
+      "D": "Do minor uçtovuşligi"
+    },
+    "answer": "C",
+    "explanation": "Do — mi katta tersiya, mi — sol kiçik tersiya: major.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus8-y10-s8",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Nuqtali yarim nota neça çorakka teng?",
+    "image": null,
+    "options": {
+      "A": "3 çorak",
+      "B": "2 çorak",
+      "C": "4 çorak",
+      "D": "1,5 çorak"
+    },
+    "answer": "A",
+    "explanation": "Nuqta davomiylikni yarmiga uzaytiradi: 2 + 1 = 3.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus8-y11-s8",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Crescendo» qanday ijroni bildiradi?",
+    "image": null,
+    "options": {
+      "A": "Bir xil balandlikda",
+      "B": "Asta sekinlatib",
+      "C": "Birdan töxtab",
+      "D": "Asta kuçaytirib"
+    },
+    "answer": "D",
+    "explanation": "Crescendo — tovuş kuçini asta-sekin oşiriş.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus8-y12-s8",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Finalida xor qatnaşadigan maşhur 9-simfoniyaning muallifi kim?",
+    "image": null,
+    "options": {
+      "A": "Y. Gaydn",
+      "B": "L. van Bethoven",
+      "C": "V. A. Motsart",
+      "D": "P. I. Çaykovskiy"
+    },
+    "answer": "B",
+    "explanation": "Bethovenning 9-simfoniyasi finalida «Şodlikka» odasi kuylanadi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus8-y13-s8",
+    "subject": "Musiqa",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ovozi mutatsiya davridagi öquvçi qanday kuylagani maʼqul?",
+    "image": null,
+    "options": {
+      "A": "Örta diapazonda, zöriqmasdan",
+      "B": "Kattalar bilan bir xil tonda, baqirib",
+      "C": "Bir yil gapirmay, sukut saqlab",
+      "D": "Faqat eng yuqori tovuşlarda, kuçli"
+    },
+    "answer": "A",
+    "explanation": "Bu davrda ovoz asraladi: qulay diapazonda, yengil kuylanadi.",
+    "session": 8,
+    "difficulty": "medium"
   },
   {
     "id": "auth-iqt-m8-1-s8",
@@ -60033,6 +60825,168 @@
     "difficulty": "hard"
   },
   {
+    "id": "deu8-y1-s8",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Ich bleibe zu Hause, ___ ich krank bin.",
+    "image": null,
+    "options": {
+      "A": "weil",
+      "B": "deshalb",
+      "C": "aber",
+      "D": "denn"
+    },
+    "answer": "A",
+    "explanation": "Das Verb steht am Ende, also ist es ein Nebensatz mit «weil».",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "deu8-y2-s8",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Er interessiert sich ___ Musik.",
+    "image": null,
+    "options": {
+      "A": "an",
+      "B": "auf",
+      "C": "für",
+      "D": "mit"
+    },
+    "answer": "C",
+    "explanation": "sich interessieren für + Akkusativ.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "deu8-y3-s8",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Wenn ich Zeit ___, würde ich mehr lesen.",
+    "image": null,
+    "options": {
+      "A": "werde",
+      "B": "hätte",
+      "C": "habe",
+      "D": "hat"
+    },
+    "answer": "B",
+    "explanation": "Irrealer Bedingungssatz: Konjunktiv II von «haben» ist «hätte».",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "deu8-y4-s8",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Ergänzen Sie: Das Auto ___ jedes Jahr kontrolliert.",
+    "image": null,
+    "options": {
+      "A": "hat",
+      "B": "kann",
+      "C": "werden",
+      "D": "wird"
+    },
+    "answer": "D",
+    "explanation": "Passiv Präsens: werden + Partizip II.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "deu8-y5-s8",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: A1–A2 retseptiv va produktiv ko'nikmalar",
+    "question": "Welche Aufgabe übt globales Lesen?",
+    "image": null,
+    "options": {
+      "A": "Eine passende Überschrift wählen",
+      "B": "Jedes Wort im Text genau übersetzen",
+      "C": "Eine Telefonnummer finden",
+      "D": "Alle Verben zählen"
+    },
+    "answer": "A",
+    "explanation": "Beim globalen Lesen geht es um das Hauptthema des Textes.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "deu8-y6-s8",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: A1–A2 retseptiv va produktiv ko'nikmalar",
+    "question": "Welche Fertigkeit ist produktiv?",
+    "image": null,
+    "options": {
+      "A": "Lesen",
+      "B": "Hören",
+      "C": "Schreiben",
+      "D": "Leseverstehen"
+    },
+    "answer": "C",
+    "explanation": "Sprechen und Schreiben sind produktiv, Lesen und Hören rezeptiv.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "deu8-y7-s8",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Welcher Satz ist eine höfliche Bitte?",
+    "image": null,
+    "options": {
+      "A": "Warum helfen Sie mir nicht?",
+      "B": "Könnten Sie mir helfen?",
+      "C": "Sie helfen mir.",
+      "D": "Hilf mir!"
+    },
+    "answer": "B",
+    "explanation": "Der Konjunktiv II macht die Bitte höflich.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "deu8-y8-s8",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Was bedeutet «Ich verstehe nur Bahnhof»?",
+    "image": null,
+    "options": {
+      "A": "Ich bin am Bahnhof.",
+      "B": "Ich fahre gern Zug.",
+      "C": "Ich warte schon lange auf den Zug.",
+      "D": "Ich verstehe gar nichts."
+    },
+    "answer": "D",
+    "explanation": "Die Redewendung bedeutet: Ich verstehe überhaupt nichts.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "deu8-y9-s8",
+    "subject": "Nemis tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Setzen Sie ins Perfekt: Er steht um 6 Uhr auf.",
+    "image": null,
+    "options": {
+      "A": "Er ist um 6 Uhr aufgestanden.",
+      "B": "Er ist auf um 6 Uhr gestanden.",
+      "C": "Er ist um 6 Uhr aufgesteht.",
+      "D": "Er hat um 6 Uhr aufgestanden."
+    },
+    "answer": "A",
+    "explanation": "«Aufstehen» bildet das Perfekt mit «sein»; Partizip II: aufgestanden.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
     "id": "auth-fra-m8-1-s8",
     "subject": "Fransuz tili",
     "grade_span": "5-11",
@@ -60481,6 +61435,168 @@
     "explanation": "5 + 3 = 8 — huit.",
     "session": 8,
     "difficulty": "hard"
+  },
+  {
+    "id": "fra8-y1-s8",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez : Il fait froid, ___ je mets un manteau.",
+    "image": null,
+    "options": {
+      "A": "parce que",
+      "B": "donc",
+      "C": "mais",
+      "D": "car"
+    },
+    "answer": "B",
+    "explanation": "« Donc » exprime la conséquence.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "fra8-y2-s8",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Complétez : C'est la ville ___ je suis né.",
+    "image": null,
+    "options": {
+      "A": "que",
+      "B": "où",
+      "C": "qui",
+      "D": "dont"
+    },
+    "answer": "B",
+    "explanation": "« Où » remplace un complément de lieu.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "fra8-y3-s8",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Remplacez : Je vais à Paris demain. J'___ vais demain.",
+    "image": null,
+    "options": {
+      "A": "lui",
+      "B": "la",
+      "C": "y",
+      "D": "en"
+    },
+    "answer": "C",
+    "explanation": "« Y » remplace un lieu introduit par « à ».",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "fra8-y4-s8",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quelle phrase est à la voix passive ?",
+    "image": null,
+    "options": {
+      "A": "Les ouvriers construisent le pont.",
+      "B": "Le pont est très beau et solide.",
+      "C": "Les ouvriers sont partis après la construction.",
+      "D": "Le pont est construit par les ouvriers."
+    },
+    "answer": "D",
+    "explanation": "Passif : être + participe passé + complément d'agent (par…).",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "fra8-y5-s8",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quel est le pluriel de « œil » ?",
+    "image": null,
+    "options": {
+      "A": "yeux",
+      "B": "yeuxs",
+      "C": "œils",
+      "D": "œux"
+    },
+    "answer": "A",
+    "explanation": "Pluriel irrégulier : un œil, des yeux.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "fra8-y6-s8",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Comment écrit-on 71 en lettres (en France) ?",
+    "image": null,
+    "options": {
+      "A": "soixante-dix-un",
+      "B": "soixante et dix",
+      "C": "soixante et onze",
+      "D": "quatre-vingt-onze"
+    },
+    "answer": "C",
+    "explanation": "60 + 11 : soixante et onze.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "fra8-y7-s8",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "KRS 8-mavzu: Takomillashtirilgan dasturlar va darsliklar",
+    "question": "Quelle question vérifie la compréhension globale ?",
+    "image": null,
+    "options": {
+      "A": "À quelle heure part le train de Paul ?",
+      "B": "De quoi parle le texte ?",
+      "C": "Combien coûte le billet ?",
+      "D": "Où est la gare ?"
+    },
+    "answer": "B",
+    "explanation": "La compréhension globale porte sur le thème général.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "fra8-y8-s8",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Quelle formule ouvre un courriel formel ?",
+    "image": null,
+    "options": {
+      "A": "Salut, ça va ?",
+      "B": "Coucou tout le monde,",
+      "C": "Mes chers petits amis,",
+      "D": "Madame, Monsieur,"
+    },
+    "answer": "D",
+    "explanation": "C'est la formule d'appel d'un courriel formel.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "fra8-y9-s8",
+    "subject": "Fransuz tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Que signifie « poser un lapin » à quelqu'un ?",
+    "image": null,
+    "options": {
+      "A": "Ne pas venir au rendez-vous",
+      "B": "Préparer un bon repas du dimanche",
+      "C": "Raconter une histoire drôle",
+      "D": "Vendre un animal"
+    },
+    "answer": "A",
+    "explanation": "L'expression signifie ne pas venir à un rendez-vous fixé.",
+    "session": 8,
+    "difficulty": "medium"
   },
   {
     "id": "auth-tar-m8-1-s8",
@@ -61594,7 +62710,7 @@
       "D": "shrink / washes"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: shrinks / wash",
+    "explanation": "Zero conditional: shrinks / wash.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -61666,7 +62782,7 @@
       "D": "do / reach / affects"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: does / reach / affect",
+    "explanation": "Inversion after «Seldom»: does + subject + base verb; «matters» is plural: affect.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -61702,7 +62818,7 @@
       "D": "wish / undermines"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: wish / undermines",
+    "explanation": "With «neither … nor» the verb agrees with the nearer subject (shareholders wish); «what» takes a singular verb.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -61738,7 +62854,7 @@
       "D": "does / applies / operate"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: does / apply / operate",
+    "explanation": "Inversion: does this regulation apply; «entities that operate».",
     "session": 8,
     "difficulty": "hard"
   },
@@ -61756,7 +62872,7 @@
       "D": "corroborate / does / accept"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: corroborate / does / accept",
+    "explanation": "«Only when …» causes inversion in the main clause: does … accept.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -61792,7 +62908,7 @@
       "D": "works / is getting"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: is working / is getting",
+    "explanation": "Temporary situation and a changing process: present continuous.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -61810,7 +62926,7 @@
       "D": "are performing / are improving"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: are performing / are improving",
+    "explanation": "«This semester» and gradual change: present continuous.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -61828,7 +62944,7 @@
       "D": "am seeing / have been having"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: am seeing / have been having",
+    "explanation": "Fixed arrangement: am seeing; duration up to now: have been having.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -61846,7 +62962,7 @@
       "D": "is / widening / is crumbling"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: is / widening / are crumbling",
+    "explanation": "Inversion after «Not only»: is … widening; «institutions» is plural: are crumbling.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -61941,6 +63057,42 @@
     "difficulty": "medium"
   },
   {
+    "id": "eng8-y1-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Hardly had we left the house ___ it began to rain.",
+    "image": null,
+    "options": {
+      "A": "after",
+      "B": "because",
+      "C": "until",
+      "D": "when"
+    },
+    "answer": "D",
+    "explanation": "Hardly + past perfect is followed by when.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "eng8-y2-s8",
+    "subject": "English",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "It's high time you ___ to bed.",
+    "image": null,
+    "options": {
+      "A": "have gone",
+      "B": "will go",
+      "C": "had gone",
+      "D": "went"
+    },
+    "answer": "D",
+    "explanation": "After «It's high time» we use the past simple.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
     "id": "auth-inf-m8-1-s8",
     "subject": "Informatika",
     "grade_span": "5-11",
@@ -61948,9 +63100,9 @@
     "question": "Loyihaga asoslangan ta'lim (PBL) nima?",
     "image": null,
     "options": {
-      "A": "Test savollarini ko'p yechishga qaratilgan ta'lim",
+      "A": "Qoidalarni yodlab, bilimni faqat test orqali tekshirishga asoslangan ta'lim",
       "B": "O'qituvchi ma'ruzasiga asoslangan ta'lim",
-      "C": "Qoidalarni yodlashga asoslangan ta'lim",
+      "C": "Darslikdagi topshiriqlarni tartib bilan bajarish",
       "D": "O'quvchilar real muammoni hal qilib, mahsulot yaratadigan ta'lim"
     },
     "answer": "D",
@@ -61967,8 +63119,8 @@
     "image": null,
     "options": {
       "A": "Loyihani yo'naltirib, izlanishga undovchi asosiy savol bo'lish",
-      "B": "Dars mavzusini almashtirish",
-      "C": "Loyiha bahosini belgilash",
+      "B": "Loyiha tugagach, guruhlarga qo'yiladigan bahoni aniq belgilash",
+      "C": "Dars mavzusini almashtirish",
       "D": "Natijani oldindan aytib berish"
     },
     "answer": "A",
@@ -61984,10 +63136,10 @@
     "question": "Loyihada oraliq nazorat (milestone) nima uchun kerak?",
     "image": null,
     "options": {
-      "A": "Jarayonni kuzatib, kechikish va xatolarni o'z vaqtida aniqlash uchun",
-      "B": "Yakuniy bahoni oldindan chiqarish uchun",
-      "C": "Loyiha muddatini qisqartirish uchun",
-      "D": "Guruh a'zolarini taqqoslash uchun"
+      "A": "Kechikish va xatolarni o'z vaqtida aniqlash uchun",
+      "B": "Guruh a'zolarini bir-biri bilan taqqoslab, eng kuchlisini aniqlash uchun",
+      "C": "Loyiha muddatini ikki barobar qisqartirib, darsni tezroq tugatish uchun",
+      "D": "Yakuniy bahoni oldindan chiqarish uchun"
     },
     "answer": "A",
     "explanation": "Milestone – oraliq nazorat nuqtasi.",
@@ -62002,9 +63154,9 @@
     "question": "Loyihani baholashning eng to'g'ri vositasi qaysi?",
     "image": null,
     "options": {
-      "A": "Guruh a'zolarining ovoz berishi",
-      "B": "Taqdimot davomiyligi",
-      "C": "O'qituvchining umumiy taassuroti",
+      "A": "O'qituvchining loyiha haqidagi umumiy taassuroti",
+      "B": "Guruh a'zolarining ovoz berishi",
+      "C": "Taqdimot davomiyligi",
       "D": "Oldindan ma'lum qilingan mezonli rubrika"
     },
     "answer": "D",
@@ -62182,7 +63334,7 @@
     "question": "Rekursiv funksiyada to'xtash sharti (bazaviy holat) nima uchun kerak?",
     "image": null,
     "options": {
-      "A": "Hech narsa uchun",
+      "A": "Natijani chop etish uchun",
       "B": "Tezlikni oshirish uchun",
       "C": "Cheksiz chaqirilishning oldini olish uchun",
       "D": "Xotirani ko'paytirish uchun"
@@ -62305,7 +63457,7 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Dasturlash asoslari",
-    "question": "Python tilida for i in range(3, 10): tsikl tanasi necha marta bajariladi?",
+    "question": "Python tilida for i in range(3, 10): sikl tanasi necha marta bajariladi?",
     "image": null,
     "options": {
       "A": "6 marta",
@@ -62314,7 +63466,7 @@
       "D": "7 marta"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: 7 marta",
+    "explanation": "range(3, 10): 3, 4, …, 9 — 7 ta qiymat.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -62323,7 +63475,7 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Algoritmlar",
-    "question": "Python kodi: n = 100, c = 0. n > 1 bo'lguncha tsiklda n = n // 2 va c = c + 1 bajariladi. Tsikl tugagach c nimaga teng?",
+    "question": "Python kodi: n = 100, c = 0. n > 1 bo'lguncha siklda n = n // 2 va c = c + 1 bajariladi. Sikl tugagach c nimaga teng?",
     "image": null,
     "options": {
       "A": "7",
@@ -62332,7 +63484,7 @@
       "D": "50"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: 6",
+    "explanation": "100 → 50 → 25 → 12 → 6 → 3 → 1: 6 qadam.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -62341,7 +63493,7 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Algoritmlar",
-    "question": "Psevdokod: k = 0; for i = 1 to 4: for j = 1 to i: k = k + 1. Tsikl tugagach k nimaga teng?",
+    "question": "Psevdokod: k = 0; for i = 1 to 4: for j = 1 to i: k = k + 1. Sikl tugagach k nimaga teng?",
     "image": null,
     "options": {
       "A": "4",
@@ -62350,7 +63502,7 @@
       "D": "16"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: 10",
+    "explanation": "1 + 2 + 3 + 4 = 10.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -62386,7 +63538,7 @@
       "D": "5"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: 5",
+    "explanation": "case 2 dan boshlanadi, break yo'qligi uchun case 3 ham bajariladi: 2 + 3 = 5.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -62395,16 +63547,16 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Algoritmlar",
-    "question": "for i in range(n): for j in range(n): amal() ko'rinishidagi ikki ichma-ich tsikl Big-O notatsiyasida qanday vaqt murakkabligiga ega?",
+    "question": "for i in range(n): for j in range(n): amal() ko'rinishidagi ikki ichma-ich sikl Big-O notatsiyasida qanday vaqt murakkabligiga ega?",
     "image": null,
     "options": {
       "A": "O(log n)",
-      "B": "O(n^2)",
+      "B": "O(n²)",
       "C": "O(n)",
-      "D": "O(2^n)"
+      "D": "O(2ⁿ)"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: O(n^2)",
+    "explanation": "Ikki ichma-ich siklda amal n · n = n² marta bajariladi.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -62458,7 +63610,7 @@
       "D": "15"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: 9",
+    "explanation": "1 + 3 + 5 = 9; i = 7 da break ishlaydi.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -62476,7 +63628,7 @@
       "D": "[1, 5, 4, 2]"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: [1, 4, 2, 5]",
+    "explanation": "Birinchi o'tishda eng katta element (5) oxiriga suriladi: [1, 4, 2, 5].",
     "session": 8,
     "difficulty": "medium"
   },
@@ -62494,7 +63646,7 @@
       "D": "1023"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: 10",
+    "explanation": "2¹⁰ − 1 = 1023, demak ko'pi bilan 10 ta solishtirish.",
     "session": 8,
     "difficulty": "hard"
   },
@@ -62548,7 +63700,7 @@
       "D": "Tanlab saralash (Selection sort)"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: Birlashtirib saralash (Merge sort)",
+    "explanation": "Merge sort massivni ikkiga bo'lib, saralangan qismlarni birlashtiradi.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -62562,11 +63714,11 @@
     "options": {
       "A": "Qadamlar soni juda katta bo'lishi",
       "B": "Bir nechta kirish ma'lumoti bo'lishi",
-      "C": "Hech qachon to'xtamaydigan tsikl",
+      "C": "Hech qachon to'xtamaydigan sikl",
       "D": "Natija ekranga chiqarilishi"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: Hech qachon to'xtamaydigan tsikl",
+    "explanation": "Cheklilik — algoritm chekli qadamda tugashi shart.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -62593,7 +63745,7 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Algoritmlar",
-    "question": "Massiv elementlarini teskari tartibda joylashtirish algoritmida nechta tsikl iteratsiyasi kerak (n ta elementli massiv uchun)?",
+    "question": "Massiv elementlarini teskari tartibda joylashtirish algoritmida nechta sikl iteratsiyasi kerak (n ta elementli massiv uchun)?",
     "image": null,
     "options": {
       "A": "2n ta",
@@ -62602,7 +63754,7 @@
       "D": "n² ta"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: n/2 ta",
+    "explanation": "Har iteratsiyada ikki element almashadi: n/2 ta.",
     "session": 8,
     "difficulty": "medium"
   },
@@ -63379,6 +64531,186 @@
     "explanation": "Tushum kelishigi qo'shimchasi -ni: kitobni.",
     "session": 8,
     "difficulty": "hard"
+  },
+  {
+    "id": "ona8-y1-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi gapda ega bilan kesim orasiga tire qöyiladi?",
+    "image": null,
+    "options": {
+      "A": "Kitob menga yoqdi",
+      "B": "Kitobni ukam öqidi",
+      "C": "Kitob bilim manbayi",
+      "D": "Kitob juda qiziqarli ekan"
+    },
+    "answer": "C",
+    "explanation": "Ega ham, kesim ham boş kelişikdagi ot bilan ifodalansa, oraga tire qöyiladi: Kitob — bilim manbayi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "ona8-y2-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Boburnoma» qaysi janrga mansub?",
+    "image": null,
+    "options": {
+      "A": "Memuar asar",
+      "B": "Qissa",
+      "C": "Tarixiy roman",
+      "D": "Lirik şeʼrlar devoni"
+    },
+    "answer": "A",
+    "explanation": "Zahiriddin Muhammad Bobur körgan-keçirganlarini esdalik (memuar) şaklida yozgan.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "ona8-y3-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Kitobxonlar» sözi maʼnoli qismlarga töğri ajratilgan qatorni toping.",
+    "image": null,
+    "options": {
+      "A": "kitobxon-lar",
+      "B": "kitob-xonlar",
+      "C": "ki-tob-xon-lar",
+      "D": "kitob-xon-lar"
+    },
+    "answer": "D",
+    "explanation": "kitob — asos, -xon — söz yasovçi, -lar — köplik qöşimçasi; ki-tob-xon-lar — böğinga ajratiş.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "ona8-y4-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Ötkan kunlar» romanida Otabekning otasi kim?",
+    "image": null,
+    "options": {
+      "A": "Mirzakarim qutidor",
+      "B": "Yusufbek hoji",
+      "C": "Hasanali",
+      "D": "Homid"
+    },
+    "answer": "B",
+    "explanation": "Yusufbek hoji — Otabekning otasi, Mirzakarim qutidor — Kumuşning otasi.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "ona8-y5-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi sözda qöşimça qöşilganda tovuş almaşişi yuz bergan?",
+    "image": null,
+    "options": {
+      "A": "yuragim",
+      "B": "daftarimiz",
+      "C": "maktabga",
+      "D": "uyda"
+    },
+    "answer": "A",
+    "explanation": "yurak + im → yuragim: k tovuşi g ga almaşgan.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "ona8-y6-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi gap boğlovçisiz qöşma gap?",
+    "image": null,
+    "options": {
+      "A": "Yomğir tingaç, quyoş çiqdi.",
+      "B": "Yomğir va qor yoğdi.",
+      "C": "Yomğir tindi, quyoş çiqdi.",
+      "D": "Yomğir tindi, lekin quyoş çiqmadi."
+    },
+    "answer": "C",
+    "explanation": "Ikki sodda gap faqat ohang yordamida boğlangan.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "ona8-y7-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Tuyuq janrining asosiy belgisi qaysi?",
+    "image": null,
+    "options": {
+      "A": "Nasrda yoziladi",
+      "B": "Qofiyasi omonim sözlardan",
+      "C": "Kamida ön banddan iborat",
+      "D": "Har misrasi savol bilan tugaydi"
+    },
+    "answer": "B",
+    "explanation": "Tuyuq — tört misrali, qofiyalari şakldoş sözlardan tuzilgan şeʼr.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "ona8-y8-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi söz birikmasi bitişuv yöli bilan boğlangan?",
+    "image": null,
+    "options": {
+      "A": "kitobni öqimoq",
+      "B": "maktabning hovlisi",
+      "C": "ukamga bermoq",
+      "D": "baland imorat"
+    },
+    "answer": "D",
+    "explanation": "Sifat otga qöşimçasiz, faqat tartib va ohang bilan boğlanadi; qolganlarida kelişik qöşimçasi bor.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "ona8-y9-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "«Uluğbek xazinasi» romanining muallifi kim?",
+    "image": null,
+    "options": {
+      "A": "Pirimqul Qodirov",
+      "B": "Abdulla Qahhor",
+      "C": "Odil Yoqubov",
+      "D": "Oybek"
+    },
+    "answer": "C",
+    "explanation": "Roman Odil Yoqubov qalamiga mansub.",
+    "session": 8,
+    "difficulty": "medium"
+  },
+  {
+    "id": "ona8-y10-s8",
+    "subject": "Ona tili",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Qaysi qatorda ikkala söz ham töğri yozilgan?",
+    "image": null,
+    "options": {
+      "A": "muhokama, taassurot",
+      "B": "muhokama, tasurot",
+      "C": "muxokama, taassurot",
+      "D": "muhokamma, taasurot"
+    },
+    "answer": "A",
+    "explanation": "Töğri şakllar: muhokama, taassurot.",
+    "session": 8,
+    "difficulty": "medium"
   },
   {
     "id": "auth-bio-m8-1-s8",

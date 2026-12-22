@@ -2255,7 +2255,7 @@ function openFinishModal() {
     if (noParts.length) {
       caseNote += `<br><span style="color: #b45309; font-weight: 700;">🔢 ${noParts.join(', ')}-topshiriq javobida 1), 2), 3), 4) bandlarning hammasi to'ldirilmagan.</span> Bandlarga ajratilmagan javob 0,5 balldan oshmaydi, bo'sh qoldirilgan band esa ball olmaydi. Orqaga qaytib, har bir bandni yangi qatordan o'z raqami bilan boshlab to'ldiring.`;
     }
-    if (state.activeQuestions.some(q => q.isCase && /^(ona|bsh|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6|bsh6|rus6|tar7|huq7|trb7|bio7|kim7|fiz7|geo7|iqt7|tad7|ona7|mat7|inf7|eng7|deu7|fra7|tex7|tas7|mus7|tar8|huq8|trb8|rus7|bio8|kim8|fiz8|geo8|iqt8|tad8|bsh7)-/.test(String(q.caseId || ''))) && CaseEngine.yy) caseNote = CaseEngine.yy(caseNote);
+    if (state.activeQuestions.some(q => q.isCase && /^(ona|bsh|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6|bsh6|rus6|tar7|huq7|trb7|bio7|kim7|fiz7|geo7|iqt7|tad7|ona7|mat7|inf7|eng7|deu7|fra7|tex7|tas7|mus7|tar8|huq8|trb8|rus7|bio8|kim8|fiz8|geo8|iqt8|tad8|bsh7|ona8|mat8|inf8|eng8|deu8|fra8|tex8|tas8|mus8)-/.test(String(q.caseId || ''))) && CaseEngine.yy) caseNote = CaseEngine.yy(caseNote);
   }
 
   const warnEl = document.getElementById('modalWarningText');
@@ -3743,7 +3743,7 @@ function renderTeachersMonitoringTable(rows) {
 // ==========================================================
 let monQMap = null;
 function monQuestionById(id) {
-  if (/^(tex|san|mus|ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6|bsh6|rus6|tar7|huq7|trb7|bio7|kim7|fiz7|geo7|iqt7|tad7|ona7|mat7|inf7|eng7|deu7|fra7|tex7|tas7|mus7|tar8|huq8|trb8|rus7|bio8|kim8|fiz8|geo8|iqt8|tad8|bsh7)-\d-\d-\d$/.test(id || '') && window.CaseEngine) return CaseEngine.byId(id);
+  if (/^(tex|san|mus|ona|bsh|rus|tar|huq|trb|bio|kim|fiz|geo|iqt|tad|mat|inf|eng|deu|fra|tex6|tas6|mus6|ona6|bsh6|rus6|tar7|huq7|trb7|bio7|kim7|fiz7|geo7|iqt7|tad7|ona7|mat7|inf7|eng7|deu7|fra7|tex7|tas7|mus7|tar8|huq8|trb8|rus7|bio8|kim8|fiz8|geo8|iqt8|tad8|bsh7|ona8|mat8|inf8|eng8|deu8|fra8|tex8|tas8|mus8)-\d-\d-\d$/.test(id || '') && window.CaseEngine) return CaseEngine.byId(id);
   if (!monQMap) {
     monQMap = new Map();
     (window.QUESTIONS_DB || []).forEach(q => { if (q && q.id) monQMap.set(q.id, q); });
