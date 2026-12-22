@@ -75770,7 +75770,7 @@ window.QUESTIONS_DB = [
     "subject": "Nemis tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Im Zimmer steht ein Bett (siehe Bild). Was für ein Zimmer ist das?",
+    "question": "Sehen Sie sich das Bild an. Was für ein Zimmer ist das?",
     "image": "assets/questions/s9_nem_zimmer.svg",
     "options": {
       "A": "die Küche",
@@ -75779,7 +75779,7 @@ window.QUESTIONS_DB = [
       "D": "das Schlafzimmer"
     },
     "answer": "D",
-    "explanation": "Ein Zimmer mit Bett ist ein Schlafzimmer.",
+    "explanation": "Auf dem Bild steht ein Bett: Das ist ein Schlafzimmer.",
     "session": 9,
     "difficulty": "hard"
   },
