@@ -82847,7 +82847,7 @@ window.QUESTIONS_DB = [
     "question": "Qanday hollarda er xotinining roziligisiz nikohdan ajratiş töğrisida iş qözğatişga haqli EMAS? (Oila kodeksi, 39-modda)",
     "image": null,
     "options": {
-      "A": "bola tuğilganidan keyin ikki yil mobaynida",
+      "A": "bola uç yoşga tölgandan keyin",
       "B": "xotinining homiladorlik vaqtida",
       "C": "er-xotin ajrimsiz alohida yaşaganda",
       "D": "er-xotindan biri majburiy nikoh asosida nikohlangan bölsa"
