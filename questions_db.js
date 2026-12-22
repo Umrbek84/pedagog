@@ -38478,7 +38478,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Validlik",
-      "B": "Tezkorlik",
+      "B": "Adolatlilik",
       "C": "Şaffoflik",
       "D": "Işonçlilik"
     },
@@ -38694,7 +38694,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Keçqurun otam işdan qaytib keldi va men unga maktabdagi voqeani aytib berdim.",
-      "B": "Bu sohaning ustasi öz sözini aytar, lekin biz öylagan imorat şu şaklda böladi.",
+      "B": "Usta öz sözini aytar, lekin imorat biz öylagan şaklda böladi.",
       "C": "Nuri goh sevinib xayollarga botadi, goh vujudini titroq bosib, jim qoladi.",
       "D": "Na turmuşida halovat bor, na yemişida rohat, na uyqusida orom bor."
     },
@@ -38711,10 +38711,10 @@ window.QUESTIONS_DB = [
     "question": "«Şuni bilingki, kengga keng, torga tor dunyo» ergaşgan qöşma gapining maʼnodoş sodda gap şakli qaysi?",
     "image": null,
     "options": {
-      "A": "Dunyoning kengga keng, torga torligini bilib oling.",
+      "A": "Dunyoning kengga keng, torga torligini biling.",
       "B": "Kengga keng dunyo, torga tor dunyoni bilmang.",
       "C": "Şuni bilgan dunyo kenglikka intiladi.",
-      "D": "Dunyo keng ham tor ham bölsin."
+      "D": "Dunyo kengga ham, torga ham bir xil keng böladi."
     },
     "answer": "A",
     "explanation": "Ergaş gap boş gapdagi körsatiş olmoşi örniga qöyilib, sodda gapga aylantiriladi.",
@@ -38744,7 +38744,7 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida (5-11-sinf Ona tili)",
-    "question": "Şayx Azizuddin Nasafiyning «Komil inson» kitobiga köra, odamiylik alomati bölgan tört sifat qaysi? (5-sinf Ona tili)",
+    "question": "Şayx Aziziddin Nasafiyning «Komil inson» kitobiga köra, odamiylik alomati bölgan tört sifat qaysi? (5-sinf Ona tili)",
     "image": null,
     "options": {
       "A": "Jasorat, sabr-toqat, tejamkorlik va tezkorlik",
@@ -38798,16 +38798,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Grafika va orfografiya (imlo qoidalari)",
-    "question": "Qaysi sözda imlo xatosi bor?",
+    "question": "Qaysi söz imlo jihatdan xato yozilgan?",
     "image": null,
     "options": {
-      "A": "Tadbirkor",
-      "B": "Vatanparvar",
-      "C": "Taassurot",
-      "D": "Tanafus"
+      "A": "mutaxassis",
+      "B": "muhokama",
+      "C": "munosabat",
+      "D": "mutoala"
     },
     "answer": "D",
-    "explanation": "Töğri javob: Tanafus",
+    "explanation": "Töğri yoziliş: mutolaa.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -38995,7 +38995,7 @@ window.QUESTIONS_DB = [
     "id": "tmk-ona-441-s7",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Morfologiya: feʼl va uning şakllari",
+    "topic": "Morfologiya: modal sözlar",
     "question": "Modal sözlar nimani bildiradi?",
     "image": null,
     "options": {
@@ -39005,7 +39005,7 @@ window.QUESTIONS_DB = [
       "D": "Predmetning sanoği, miqdori va tartibini"
     },
     "answer": "C",
-    "explanation": "Töğri javob: Işonç yoki gumonni",
+    "explanation": "Modal sözlar sözlovçining fikrga munosabatini, masalan, işonç yoki gumonni bildiradi.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39013,7 +39013,7 @@ window.QUESTIONS_DB = [
     "id": "tmk-ona-442-s7",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "Sintaksis: qöşma gap",
+    "topic": "Sintaksis: söz birikmasi",
     "question": "Tobe sözning hokim sözga boğlaniş usullari qaysi qatorda töliq berilgan?",
     "image": null,
     "options": {
@@ -39055,11 +39055,11 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Söz örtasida ikki undoşning özaro örin almaşişi",
       "B": "Söz oxiridagi undoşning jarangsizlaşib aytilişi",
-      "C": "Söz boşida bir unli tovuş orttirilişi: ştraf — iştraf",
+      "C": "Söz boşiga unli orttirilişi: stol — istol",
       "D": "Yonma-yon kelgan ikki unlidan birining tuşib qolişi"
     },
     "answer": "C",
-    "explanation": "Proteza — söz boşida tovuş orttirilişi (ştraf — iştraf).",
+    "explanation": "Proteza — söz boşida tovuş orttirilişi (stol — istol).",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39197,7 +39197,7 @@ window.QUESTIONS_DB = [
     "question": "Qaysi gapda kiriş söz bor?",
     "image": null,
     "options": {
-      "A": "Bolalar, darsni boşlaymiz.",
+      "A": "Bolalar, bugun darsni şeʼr bilan boşlaymiz.",
       "B": "Nazarimda, bugun yomğir yoğadi.",
       "C": "Kitob, daftar va qalam oldim.",
       "D": "U keldi, bizni kördi va ketdi."
@@ -39254,7 +39254,7 @@ window.QUESTIONS_DB = [
       "A": "Toşkentlik Yusufbek hoji",
       "B": "Ziyo şohiçi",
       "C": "Mirzakarim qutidor",
-      "D": "Usta Alim"
+      "D": "Usta Olim"
     },
     "answer": "C",
     "explanation": "Kumuş — Mirzakarim qutidorning qizi; Yusufbek hoji — Otabekning otasi.",
@@ -39272,7 +39272,7 @@ window.QUESTIONS_DB = [
       "A": "Metafora",
       "B": "Metonimiya",
       "C": "Sinekdoxa",
-      "D": "Kinoya"
+      "D": "Jonlantiriş"
     },
     "answer": "B",
     "explanation": "Muallif nomi asari örnida işlatilgan: metonimiya.",
@@ -39320,16 +39320,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "«Qurğoqçilik» sözi qaysi asosdan boşlab, qanday tartibda yasalgan?",
+    "question": "«Bilimdonlik» sözining yasaliş bosqiçlari qaysi qatorda töğri?",
     "image": null,
     "options": {
-      "A": "qur — qurğo — qurğoqçi — qurğoqçilik",
-      "B": "quruq — quruqçi — qurğoqçi — qurğoqçilik",
-      "C": "quri — qurğoq — qurğoqçil — qurğoqçilik",
-      "D": "qurğo — qurğoq — qurğoqlik — qurğoqçilik"
+      "A": "bilim — bilimli — bilimdon — bilimdonlik",
+      "B": "bil- — bilgi — bilimdon — bilimdonlik",
+      "C": "bil- — bilim — bilimdon — bilimdonlik",
+      "D": "bil- — bilim — bilimli — bilimdonlik"
     },
     "answer": "C",
-    "explanation": "quri- + -ğoq, + -çil, + -ik.",
+    "explanation": "bil- + -im, + -don, + -lik.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39338,16 +39338,16 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "KRS 7-mavzu: Raqamli vositalar va sunʼiy intellekt",
-    "question": "Matematika öqituvçisi sunʼiy intellektdan sifatli natija olişi uçun sörovda (prompt) nimalarni aniq körsatişi lozim?",
+    "question": "Topşiriq tuzdiriş uçun sunʼiy intellektga sörov yozilyapti. Unga qaysi maʼlumotni kiritmaslik kerak?",
     "image": null,
     "options": {
-      "A": "Faqat mavzu nomi va kerakli misollar soni, qolganini dastur biladi",
-      "B": "Maqsad, sinf, mavzu, qiyinlik darajasi va javob şakli",
-      "C": "Öqituvçining tajribasi, maktab raqami va dars jadvali",
-      "D": "Umumiy söz bilan «yaxşi matematika testi tuzib ber» degan iltimos"
+      "A": "Darslikdagi namunaviy masala va uning yeçimi matni",
+      "B": "Öquvçilarning ismi, bahosi va boşqa şaxsiy maʼlumoti",
+      "C": "Javob jadval yoki röyxat körinişida bölişi haqidagi talab",
+      "D": "Öquvçilar köp yöl qöyadigan tipik xatolarning umumiy tavsifi"
     },
     "answer": "B",
-    "explanation": "Samarali prompt maqsad, sinf, mavzu, murakkablik va formatni aniq körsatadi.",
+    "explanation": "Öquvçining şaxsiy maʼlumoti oçiq xizmatga kiritilmaydi; namuna, format va tipik xatolar esa sörovni aniqlaştiradi.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39365,7 +39365,7 @@ window.QUESTIONS_DB = [
       "D": "Xato ehtimoli bölgani uçun sunʼiy intellektdan butunlay voz keçiş"
     },
     "answer": "C",
-    "explanation": "AI yeçimlarida xato bölişi mumkin, şuning uçun ularni tekşiriş şart.",
+    "explanation": "SI yeçimlarida xato bölişi mumkin, şuning uçun ularni tekşiriş şart.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39396,7 +39396,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Öquvçining xatosi sababini u bilan suhbatda aniqlaş",
-      "B": "Sinfdagi iqlimni kuzatib, dars suratini özgartiriş",
+      "B": "Sinfdagi iqlimni kuzatib, dars surʼatini özgartiriş",
       "C": "Yakuniy bahoni öquvçining öşişiga qarab belgilaş",
       "D": "Bir mavzuda köp variantli maşqlar tuziş"
     },
@@ -39434,7 +39434,7 @@ window.QUESTIONS_DB = [
       "A": "180",
       "B": "90",
       "C": "360",
-      "D": "60"
+      "D": "6480"
     },
     "answer": "A",
     "explanation": "12 = 2²·3, 18 = 2·3², 30 = 2·3·5; EKUK = 2²·3²·5 = 180.",
@@ -39450,7 +39450,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "21",
-      "B": "14",
+      "B": "252",
       "C": "28",
       "D": "42"
     },
@@ -39485,7 +39485,7 @@ window.QUESTIONS_DB = [
     "question": "Mahsulot narxi avval 20% ga oşirildi, keyin yangi narx 20% ga arzonlaştirildi. Oxirgi narx dastlabkisidan qanday farq qiladi?",
     "image": null,
     "options": {
-      "A": "Farq yöq",
+      "A": "Narx özgarmaydi",
       "B": "4% ga kam",
       "C": "4% ga köp",
       "D": "2% ga kam"
@@ -39523,7 +39523,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "13",
       "B": "25",
-      "C": "7",
+      "C": "144",
       "D": "49"
     },
     "answer": "B",
@@ -39557,7 +39557,7 @@ window.QUESTIONS_DB = [
     "question": "Birinçi hadi 2, maxraji 3 bölgan geometrik progressiyaning beşinçi hadi neçaga teng?",
     "image": null,
     "options": {
-      "A": "32",
+      "A": "1458",
       "B": "54",
       "C": "162",
       "D": "486"
@@ -39578,7 +39578,7 @@ window.QUESTIONS_DB = [
       "A": "8",
       "B": "6",
       "C": "7,2",
-      "D": "9"
+      "D": "14,4"
     },
     "answer": "C",
     "explanation": "Gipotenuza 15 sm; h = 9·12 : 15 = 7,2.",
@@ -39631,7 +39631,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "7",
       "B": "6",
-      "C": "8",
+      "C": "19",
       "D": "5"
     },
     "answer": "A",
@@ -39662,12 +39662,12 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ikkita öyin soqqasi taşlanganda tuşgan oçkolar yiğindisi 8 böliş ehtimoli neçaga teng?",
+    "question": "Ikkita öyin soqqasi taşlanganda tuşgan sonlar yiğindisi 8 böliş ehtimoli neçaga teng?",
     "image": null,
     "options": {
       "A": "5/36",
       "B": "1/6",
-      "C": "1/9",
+      "C": "15/36",
       "D": "7/36"
     },
     "answer": "A",
@@ -39707,7 +39707,7 @@ window.QUESTIONS_DB = [
       "D": "9"
     },
     "answer": "D",
-    "explanation": "Töğri javob: 9",
+    "explanation": "Qöriqçilar k ta: oyoqlar 320 + 2k, boşlar 105 + k; farqi 215 + k = 224, k = 9.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39734,16 +39734,16 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Matnli masalalar (foiz, harakat, iş, aralaşma)",
-    "question": "Eski soat har soatda 20 sekund orqada qoladi. Agar uni soat 12:00 ga töğrilab işga tuşirib bir kundan keyin qaralsa u neçani körsatayotgan böladi?",
+    "question": "Eski soat har soatda 20 soniya orqada qoladi. Agar uni soat 12:00 ga töğrilab işga tuşirib bir kundan keyin qaralsa u neçani körsatayotgan böladi?",
     "image": null,
     "options": {
       "A": "11:52",
       "B": "12:10",
-      "C": "11:10",
+      "C": "11:59:40",
       "D": "12:08"
     },
     "answer": "A",
-    "explanation": "Töğri javob: 11:52",
+    "explanation": "24 · 20 soniya = 480 soniya = 8 daqiqa orqada qoladi: 11:52.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39761,7 +39761,7 @@ window.QUESTIONS_DB = [
       "D": "8"
     },
     "answer": "B",
-    "explanation": "Töğri javob: 4",
+    "explanation": "Örtadagi kesma m: (28 − m) : 2 + m = 16, bundan m = 4.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39769,7 +39769,7 @@ window.QUESTIONS_DB = [
     "id": "tmk-mat-200010-s7",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "Kombinatorika, ehtimollar va statistika",
+    "topic": "Mantiqiy masalalar",
     "question": "Vazani uç boladan biri sindirgan. Har biri ikkitadan gap aytdi. Botir: «Men sindirmadim. Buni Salim qildi». Jasur: «Salim aybdor emas. Buni Botir qildi». Salim: «Men sindirmadim. Jasur ham sindirmadi». Birining ikki gapi ham töğri, birining ikki gapi ham yolğon, yana birining bir gapi töğri, bir gapi yolğon ekani maʼlum. Vazani kim sindirgan?",
     "image": null,
     "options": {
@@ -39797,7 +39797,7 @@ window.QUESTIONS_DB = [
       "D": "50 ta odam"
     },
     "answer": "B",
-    "explanation": "Töğri javob: 70 ta odam",
+    "explanation": "85 + 80 + 75 = 240 = 100 + 2x, bundan x = 70.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39833,7 +39833,7 @@ window.QUESTIONS_DB = [
       "D": "2"
     },
     "answer": "C",
-    "explanation": "Töğri javob: 1",
+    "explanation": "1 raqami 31 marta, 0, 2 va 9 raqamlari 21 martadan işlatiladi.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39851,7 +39851,7 @@ window.QUESTIONS_DB = [
       "D": "12"
     },
     "answer": "B",
-    "explanation": "Töğri javob: 11",
+    "explanation": "(700 + n) − (10n + 7) = 351, bundan n = 38; 3 + 8 = 11.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39869,7 +39869,7 @@ window.QUESTIONS_DB = [
       "D": "9"
     },
     "answer": "A",
-    "explanation": "Töğri javob: 5",
+    "explanation": "91 + 92 + … + 99 = 855, oxirgi raqami 5.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39884,10 +39884,10 @@ window.QUESTIONS_DB = [
       "A": "13",
       "B": "10",
       "C": "14",
-      "D": "12"
+      "D": "√231"
     },
     "answer": "A",
-    "explanation": "Töğri javob: 13",
+    "explanation": "Styuart teoremasi: AD² = 20² − 21 · 11 = 169, AD = 13.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -39899,13 +39899,13 @@ window.QUESTIONS_DB = [
     "question": "Agar rombning bir diagonali 32% ga uzaytirilib, ikkinçi diagonali 25% ga qisqartirilsa, romb yuzi qanday özgaradi?",
     "image": null,
     "options": {
-      "A": "1% ortadi",
+      "A": "7% ga ortadi",
       "B": "2% ortadi",
       "C": "2% kamayadi",
       "D": "1% kamayadi"
     },
     "answer": "D",
-    "explanation": "Töğri javob: 1% kamayadi",
+    "explanation": "1,32 · 0,75 = 0,99, yaʼni yuza 1% kamayadi.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -41465,10 +41465,10 @@ window.QUESTIONS_DB = [
     "question": "Quyidagilardan qaysi biri refleksiya vositasi hisoblanadi?",
     "image": null,
     "options": {
-      "A": "Videoga olingan dars tahlili va reflektiv kundalik",
+      "A": "Dars videosi tahlili va reflektiv kundalik",
       "B": "Öquvçilar davomati jadvali va sinf jurnali nusxasi",
       "C": "Kelgusi çorak uçun tayyorlangan taqvim-mavzu reja",
-      "D": "Kompyuter xonasida xavfsizlik qoidalari daftari"
+      "D": "Kompyuter xonasidagi xavfsizlik qoidalari daftari"
     },
     "answer": "A",
     "explanation": "Video-tahlil, reflektiv kundalik va özaro dars kuzatuvi samarali vositalar.",
@@ -41502,7 +41502,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "90",
-      "B": "82",
+      "B": "106",
       "C": "86",
       "D": "94"
     },
@@ -41539,7 +41539,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "4096",
       "B": "1024",
-      "C": "2000",
+      "C": "2 097 152",
       "D": "2048"
     },
     "answer": "D",
@@ -41609,7 +41609,7 @@ window.QUESTIONS_DB = [
     "question": "s = 0 deb olinib, for i in range(1, 5): s += i * i sikli tugagaç print(s) bajarilsa, ekranda nima çiqadi?",
     "image": null,
     "options": {
-      "A": "55",
+      "A": "100",
       "B": "10",
       "C": "30",
       "D": "14"
@@ -41628,7 +41628,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Ommaviylik",
-      "B": "Natijalilik",
+      "B": "Natijaviylik",
       "C": "Aniqlik",
       "D": "Diskretlik"
     },
@@ -41723,7 +41723,7 @@ window.QUESTIONS_DB = [
       "D": "Simple — soddalaştirilgan ulaniş işlatiladi"
     },
     "answer": "C",
-    "explanation": "HTTPS – HTTP ning şifrlangan, xavfsiz varianti.",
+    "explanation": "HTTPS – HTTP ning şifrlangan, xavfsiz turi.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -41735,10 +41735,10 @@ window.QUESTIONS_DB = [
     "question": "HTML tilida <h1> tegi nimani belgilaydi?",
     "image": null,
     "options": {
-      "A": "Jadvalni",
-      "B": "Eng yuqori darajali sarlavhani",
+      "A": "Jadval sarlavha katagini",
+      "B": "1-darajali sarlavhani",
       "C": "Gipermurojaatni",
-      "D": "Paragrafni"
+      "D": "Paragrafni (xatboşini)"
     },
     "answer": "B",
     "explanation": "<h1> – birinçi darajali (eng katta) sarlavha.",
@@ -41773,11 +41773,11 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Internet protokollari",
       "B": "Protsessor modellari",
-      "C": "Fayl tizimi (file system) turlari",
+      "C": "Fayl tizimi turlari",
       "D": "Operatsion tizim turlari"
     },
     "answer": "C",
-    "explanation": "Töğri javob: Fayl tizimi (file system) turlari",
+    "explanation": "FAT32 va NTFS — fayl tizimi (file system) turlari.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -41867,7 +41867,7 @@ window.QUESTIONS_DB = [
       "D": "HDD tokdan uzilgaç, maʼlumotni öçirib yuboradi, SSD saqlaydi"
     },
     "answer": "A",
-    "explanation": "Töğri javob: SSD flaş xotiraga asoslangan va HDD ga qaraganda ança tez işlaydi, harakatlanuvçi qismlarsiz",
+    "explanation": "Töğri javob: SSD fleş-xotiraga asoslangan va HDD ga qaraganda ança tez işlaydi, harakatlanuvçi qismlarsiz",
     "session": 7,
     "difficulty": "medium"
   },
@@ -41988,9 +41988,9 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Maxfiylik, yaxlitlik, mavjudlik",
-      "B": "Tezlik, qulaylik, arzonlik, oçiqlik",
+      "B": "Tezlik, qulaylik, arzonlik",
       "C": "Kiritiş, qayta işlaş, çiqariş",
-      "D": "Saqlaş, nusxalaş, uzatiş, öçiriş"
+      "D": "Saqlaş, nusxalaş, uzatiş"
     },
     "answer": "A",
     "explanation": "Töğri javob: Maxfiylik (Confidentiality), yaxlitlik (Integrity), mavjudlik (Availability) — CIA triad",
@@ -42008,7 +42008,7 @@ window.QUESTIONS_DB = [
       "A": "Gigagers (GHz)",
       "B": "Bit/sekund (bps)",
       "C": "Megabayt (MB)",
-      "D": "Piksel/düym (ppi)"
+      "D": "Piksel/dyuym (ppi)"
     },
     "answer": "B",
     "explanation": "Töğri javob: Bit/sekund (bps)",
@@ -42061,11 +42061,11 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Keraksiz dasturlarni diskdan butunlay öçirib, joy boşatadi",
       "B": "Protsessor çastotasini oşirib, xotira hajmini köpaytiradi",
-      "C": "Diskning bir qismini operativ xotira davomi sifatida işlatadi",
+      "C": "Diskning bir qismini operativ xotira örnida işlatadi",
       "D": "Internetdagi bulutdan qöşimça operativ xotira ijaraga oladi"
     },
     "answer": "C",
-    "explanation": "Töğri javob: Disk maydonining bir qismini RAMning davomi sifatida işlatadi; sörovga köra sahifalarni (pages) diskdan RAMga yoki RAMdan diskka köçiriş orqali — \"page swapping\" — kattaroq dasturlarni işlatiş imkonini beradi",
+    "explanation": "Töğri javob: Disk maydonining bir qismini RAMning davomi sifatida işlatadi; sörovga köra sahifalarni (pages) diskdan RAMga yoki RAMdan diskka köçiriş orqali — «page swapping» — kattaroq dasturlarni işlatiş imkonini beradi",
     "session": 7,
     "difficulty": "hard"
   },
@@ -42079,7 +42079,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "35 GB",
       "B": "70 GB",
-      "C": "80 GB",
+      "C": "150 GB",
       "D": "50 GB"
     },
     "answer": "B",
@@ -42128,7 +42128,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida (geometriya, rasmli)",
-    "question": "Rasmda berilgan töğri burçakli uçburçakning perimetri neça sm?",
+    "question": "Rasmdagi töğri burçakli uçburçakning perimetri neça sm? (c — gipotenuza)",
     "image": "assets/questions/mat7_1.svg",
     "options": {
       "A": "21",
@@ -45209,7 +45209,7 @@ window.QUESTIONS_DB = [
     "question": "Choose the correct sentence.",
     "image": null,
     "options": {
-      "A": "She lives in Tashkent since 2015.",
+      "A": "She lives in Tashkent since the year 2015.",
       "B": "She live in Tashkent since 2015.",
       "C": "She is living in Tashkent since 2015.",
       "D": "She has lived in Tashkent since 2015."
@@ -45422,16 +45422,16 @@ window.QUESTIONS_DB = [
     "subject": "English",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Choose the correct question tag: You have finished the task, ___?",
+    "question": "Choose the correct question tag: You haven't finished the task, ___?",
     "image": null,
     "options": {
-      "A": "aren't you",
-      "B": "don't you",
-      "C": "didn't you",
-      "D": "haven't you"
+      "A": "haven't you",
+      "B": "did you",
+      "C": "aren't you",
+      "D": "have you"
     },
     "answer": "D",
-    "explanation": "Positive statement with 'have' → negative tag 'haven't you?'.",
+    "explanation": "Negative statement with 'have' → positive tag 'have you?'.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -45443,13 +45443,13 @@ window.QUESTIONS_DB = [
     "question": "What does the phrase 'to break the ice' mean?",
     "image": null,
     "options": {
-      "A": "to damage something",
-      "B": "to be very cold",
-      "C": "to start a conversation in a social situation",
-      "D": "to end a friendship"
+      "A": "to damage something by accident",
+      "B": "to be very cold and unfriendly",
+      "C": "to help people relax and start talking",
+      "D": "to end a long friendship after a quarrel"
     },
     "answer": "C",
-    "explanation": "Idiom: to relieve tension at the start of a meeting.",
+    "explanation": "Idiom: to make people feel relaxed at the start of a meeting.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -45467,7 +45467,7 @@ window.QUESTIONS_DB = [
       "D": "decision"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: utterly",
+    "explanation": "'Utterly' is an adverb of degree modifying the adjective 'unprecedented'.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -45551,13 +45551,13 @@ window.QUESTIONS_DB = [
     "question": "What type of noun is 'audience' in 'The audience cheered'?",
     "image": null,
     "options": {
-      "A": "Material Noun",
+      "A": "Uncountable Noun",
       "B": "Abstract Noun",
       "C": "Proper Noun",
       "D": "Collective Noun"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: Collective Noun",
+    "explanation": "'Audience' names a group of people, so it is a collective noun.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -45593,7 +45593,7 @@ window.QUESTIONS_DB = [
       "D": "Preposition"
     },
     "answer": "C",
-    "explanation": "To'g'ri javob: Correlative Conjunction",
+    "explanation": "'Neither … nor' is a correlative conjunction: it joins two equal parts.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -45659,13 +45659,13 @@ window.QUESTIONS_DB = [
     "question": "What part of speech is the word 'since' in 'I haven't seen him since Monday'?",
     "image": null,
     "options": {
-      "A": "Adjective",
+      "A": "Relative Pronoun",
       "B": "Preposition",
       "C": "Adverb",
       "D": "Conjunction"
     },
     "answer": "B",
-    "explanation": "To'g'ri javob: Preposition",
+    "explanation": "'Since' is followed by a noun phrase ('Monday'), so it is a preposition.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -45678,12 +45678,12 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Conjunction",
-      "B": "Noun",
+      "B": "Interrogative Pronoun",
       "C": "Preposition",
       "D": "Adverb"
     },
     "answer": "A",
-    "explanation": "To'g'ri javob: Conjunction",
+    "explanation": "'Since' introduces a clause ('he left'), so it is a conjunction.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -45750,12 +45750,12 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Gerund",
-      "B": "Verb",
+      "B": "Main verb of the sentence",
       "C": "Noun",
       "D": "Participle"
     },
     "answer": "D",
-    "explanation": "To'g'ri javob: Participle",
+    "explanation": "'Dancing on the stage' is a participle phrase describing 'the girl'.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -47478,7 +47478,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Validlik",
-      "B": "Tezkorlik",
+      "B": "Rağbatlantiriş",
       "C": "Şaffoflik",
       "D": "Işonçlilik"
     },
@@ -47549,7 +47549,7 @@ window.QUESTIONS_DB = [
     "question": "Çizmada körinmas çiziqlar qanday çiziladi?",
     "image": null,
     "options": {
-      "A": "Nuqta-ştrix çiziq bilan",
+      "A": "Ingiçka ştrix-punktir çiziq bilan",
       "B": "Yöğon yaxlit çiziq bilan",
       "C": "Tölqinsimon çiziq bilan",
       "D": "Ştrix (uzuq) çiziq bilan"
@@ -47730,7 +47730,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Çizmadagi ölçam haqiqiysidan 2 marta kiçik",
-      "B": "Çizmadagi ölçam haqiqiysidan 2 marta katta",
+      "B": "Çizmadagi ölçam haqiqiysidan 2 marta kattalaştirilgan",
       "C": "Çizmadagi ölçam haqiqiy ölçamga teng",
       "D": "Çizmada faqat ikkita ölçam körsatiladi"
     },
@@ -47910,7 +47910,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Arra yengillaşib, qölni kam çarçatişi uçun",
-      "B": "Kesim kengayib, tiğ siqilib qolmasligi uçun",
+      "B": "Tiğ kesimda qisilib qolmasligi uçun",
       "C": "Tişlar sovib turişi va zanglamasligi uçun",
       "D": "Yoğoç yuzasi böyalgandek silliq çiqişi uçun"
     },
@@ -48020,7 +48020,7 @@ window.QUESTIONS_DB = [
       "A": "Metall yumşab, tezroq kesilişi uçun",
       "B": "Teşik çetlari avtomatik silliqlanişi uçun",
       "C": "Qirindi parmaga yopişib qolmasligi uçun",
-      "D": "Parma uçi markazdan siljib ketmasligi uçun"
+      "D": "Parma markazdan siljimasligi uçun"
     },
     "answer": "D",
     "explanation": "Kern izi parma uçini markazda uşlab turadi.",
@@ -48037,7 +48037,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Un tarkibidagi tuzning suvda erişi",
       "B": "Xamirdagi suvning tezda buğlanib ketişi",
-      "C": "Bijğişda ajralgan karbonat angidrid gazi",
+      "C": "Bijğişda ajralgan CO₂ gazi",
       "D": "Xamirni qoriganda içiga kirgan yoğ"
     },
     "answer": "C",
@@ -48071,7 +48071,7 @@ window.QUESTIONS_DB = [
     "question": "LED çiroq batareyaga rezistor orqali ulanadi. Rezistor nima uçun kerak?",
     "image": null,
     "options": {
-      "A": "LED dan ötadigan tokni çeklaş uçun",
+      "A": "LED tokini çeklaş uçun",
       "B": "LED rangini özgartirib turiş uçun",
       "C": "Batareyani qayta quvvatlaş uçun",
       "D": "LED ni yanada yorqinroq yoqiş uçun"
@@ -48143,7 +48143,7 @@ window.QUESTIONS_DB = [
     "question": "Çizmada simmetriya öqi qaysi çiziq bilan körsatiladi?",
     "image": null,
     "options": {
-      "A": "Ingiçka ştrix-punktir çiziq",
+      "A": "Ingiçka ştrix-punktir",
       "B": "Yöğon yaxlit çiziq",
       "C": "Ingiçka tölqinsimon çiziq",
       "D": "Yöğon uzuq çiziq"
@@ -48164,7 +48164,7 @@ window.QUESTIONS_DB = [
       "A": "Ustiga darhol sovuq suv quyib yuboriş",
       "B": "Nam sölgi bilan asbobni qölga oliş",
       "C": "Oynani oçib, yelpib turib kutiş",
-      "D": "Tarmoqdan uzib, kukunli öt öçirgiç işlatiş"
+      "D": "Tokdan uzib, kukunli öt öçirgiç"
     },
     "answer": "D",
     "explanation": "Avval kuçlaniş uziladi; suv tok ötkazadi.",
@@ -48217,7 +48217,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Işonçlilik",
       "B": "Validlik",
-      "C": "Tezkorlik",
+      "C": "Adolatlilik",
       "D": "Şaffoflik"
     },
     "answer": "A",
@@ -48683,7 +48683,7 @@ window.QUESTIONS_DB = [
     "question": "Jismdan stol yuzasiga tuşgan soya qanday ataladi?",
     "image": null,
     "options": {
-      "A": "Yarim soya",
+      "A": "Jismning xususiy soyasi",
       "B": "Refleks",
       "C": "Blik",
       "D": "Tuşuvçi soya"
@@ -48698,7 +48698,7 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Yaltiroq kuzada yoruğlik manbayi aks etgan eng yorqin joy nima deyiladi?",
+    "question": "Yaltiroq közada yoruğlik manbayi aks etgan eng yorqin joy nima deyiladi?",
     "image": null,
     "options": {
       "A": "Refleks",
@@ -48716,7 +48716,7 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Bölak yuzaga surilgan böyoqdan bitta-yagona bosma nusxa olinadigan texnika qaysi?",
+    "question": "Silliq yuzaga surilgan böyoqdan faqat bitta bosma nusxa olinadigan texnika qaysi?",
     "image": null,
     "options": {
       "A": "Linogravyura",
@@ -48758,7 +48758,7 @@ window.QUESTIONS_DB = [
       "A": "Böyoqni qalin qilib piçoqçada surtiş",
       "B": "Rasmni mayda rangli nuqtalardan tuziş",
       "C": "Konturni qora çiziq bilan kuçaytiriş",
-      "D": "Yoruğdan soyaga yumşoq, sezilmas ötiş"
+      "D": "Yoruğdan soyaga sezilmas ötiş"
     },
     "answer": "D",
     "explanation": "Sfumato — tutunsimon yumşoq ötiş.",
@@ -48842,7 +48842,7 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ganç oymakorligida işlatiladigan aşyoning asosini nima taşkil etadi?",
+    "question": "Ganç oymakorligida işlatiladigan materialning asosini nima taşkil etadi?",
     "image": null,
     "options": {
       "A": "Oq marmar bölagi",
@@ -48918,7 +48918,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Validlik",
-      "B": "Tezkorlik",
+      "B": "Moslaşuvçanlik",
       "C": "Şaffoflik",
       "D": "Işonçlilik"
     },
@@ -48986,11 +48986,11 @@ window.QUESTIONS_DB = [
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Skripka kaliti (sol kaliti) qaysi notani belgilaydi?",
+    "question": "Skripka kaliti qaysi notaning örnini belgilaydi?",
     "image": null,
     "options": {
       "A": "Törtinçi çiziqdagi fa notasini",
-      "B": "Birinçi çiziqdagi do notasini",
+      "B": "Birinçi qöşimça çiziqdagi do notasini",
       "C": "Uçinçi çiziqdagi re notasini",
       "D": "Ikkinçi çiziqdagi sol notasini"
     },
@@ -49166,16 +49166,16 @@ window.QUESTIONS_DB = [
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Do major gammasida neçta bemol yoki diyez bor?",
+    "question": "Re major gammasida qaysi kalit belgilari bor?",
     "image": null,
     "options": {
-      "A": "Bitta diyez",
-      "B": "Bitta bemol",
-      "C": "Ikkita diyez",
-      "D": "Belgisiz"
+      "A": "Si bemol va mi bemol",
+      "B": "Faqat fa diyez",
+      "C": "Belgisiz",
+      "D": "Fa diyez va do diyez"
     },
     "answer": "D",
-    "explanation": "Do major – oq tugmalarda, belgisiz.",
+    "explanation": "Re majorda ikkita diyez bor: fa va do.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -49184,10 +49184,10 @@ window.QUESTIONS_DB = [
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tersiyalar böyiça joylaşgan uç tovuşdan iborat akkord nima deyiladi?",
+    "question": "Tersiyalar böyiça joylaşgan, asosiy tovuş, tersiya va kvintadan iborat akkord nima deyiladi?",
     "image": null,
     "options": {
-      "A": "Septakkord",
+      "A": "Dominantseptakkord",
       "B": "Uçtovuşlik",
       "C": "Tetraxord",
       "D": "Oktava"
@@ -49262,7 +49262,7 @@ window.QUESTIONS_DB = [
       "A": "Leytmotiv",
       "B": "Uvertyura",
       "C": "Kadensiya",
-      "D": "Libretto"
+      "D": "Intermediya"
     },
     "answer": "A",
     "explanation": "Leytmotiv — obraz yoki ğoyaga boğlangan, takrorlanuvçi mavzu.",
@@ -49292,7 +49292,7 @@ window.QUESTIONS_DB = [
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Klaviaturada «do» dan boşlab sanalganda sariq bilan belgilangan 5-oq klaviş qaysi notaga töğri keladi?",
+    "question": "Rasmda sariq bilan belgilangan klaviş qaysi notaga töğri keladi?",
     "image": "assets/questions/s7_mus_klavish.svg",
     "options": {
       "A": "fa",
@@ -49310,11 +49310,11 @@ window.QUESTIONS_DB = [
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Skripka kalitida uçinçi çiziqqa yozilgan nota qaysi?",
+    "question": "Rasmdagi nota (skripka kaliti) qaysi?",
     "image": "assets/questions/s7_mus_si.svg",
     "options": {
       "A": "si",
-      "B": "re",
+      "B": "sol",
       "C": "fa",
       "D": "la"
     },
@@ -49328,12 +49328,12 @@ window.QUESTIONS_DB = [
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "3/4 ölçovli bitta taktga qaysi çözimlar töliq siğadi?",
+    "question": "3/4 ölçovli bitta taktni qaysi çözimlar aynan töldiradi?",
     "image": null,
     "options": {
       "A": "Yarim nota va yarim nota",
       "B": "Yarim nota va çorak nota",
-      "C": "Butun nota",
+      "C": "Nuqtali yarim nota va çorak nota",
       "D": "Çorak nota va çorak nota"
     },
     "answer": "B",
@@ -49346,16 +49346,16 @@ window.QUESTIONS_DB = [
     "subject": "Musiqa",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Diyez belgisi tovuşni qanday özgartiradi?",
+    "question": "Dubl-diyez belgisi tovuşni qanday özgartiradi?",
     "image": null,
     "options": {
-      "A": "Yarim ton kötaradi",
-      "B": "Yarim ton pasaytiradi",
-      "C": "Bir ton kötaradi",
+      "A": "Bir butun ton kötaradi",
+      "B": "Yarim ton kötaradi",
+      "C": "Bir butun ton pasaytiradi",
       "D": "Bir oktava kötaradi"
     },
     "answer": "A",
-    "explanation": "Diyez — yarim ton yuqori.",
+    "explanation": "Dubl-diyez — ikki marta yarim ton, yaʼni bir butun ton yuqori.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -49367,7 +49367,7 @@ window.QUESTIONS_DB = [
     "question": "Sol major gammasining kalit belgisi qaysi?",
     "image": null,
     "options": {
-      "A": "Si bemol",
+      "A": "Si bemol va mi bemol",
       "B": "Do diyez",
       "C": "Mi bemol",
       "D": "Fa diyez"
@@ -49405,7 +49405,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Nasr",
       "B": "Muşkilot",
-      "C": "Tarona",
+      "C": "Soqiynoma",
       "D": "Ufar"
     },
     "answer": "B",
@@ -49423,7 +49423,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Katta tersiya, uning ustiga kiçik tersiya",
       "B": "Kiçik tersiya, uning ustiga katta tersiya",
-      "C": "Ikkita katta tersiya ustma-ust joylaşadi",
+      "C": "Ikkita katta tersiya ustma-ust joylaşib keladi",
       "D": "Ikkita sof kvarta ustma-ust joylaşadi"
     },
     "answer": "A",
@@ -49441,11 +49441,11 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Do minor",
       "B": "Mi minor",
-      "C": "Re minor",
-      "D": "Lya minor"
+      "C": "Fa diyez minor",
+      "D": "La minor"
     },
     "answer": "D",
-    "explanation": "Bir xil kalit belgisiga ega parallel minor — lya minor.",
+    "explanation": "Bir xil kalit belgisiga ega parallel minor — la minor.",
     "session": 7,
     "difficulty": "medium"
   },
@@ -49494,7 +49494,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Çolğu jörisiz kuylaş",
-      "B": "Orkestr jöröligida kuylaş",
+      "B": "Orkestr jörligida kuylaş",
       "C": "Çolğuda yakka ijro",
       "D": "Raqs bilan birga kuylaş"
     },
@@ -49532,7 +49532,7 @@ window.QUESTIONS_DB = [
       "A": "2 ta",
       "B": "4 ta",
       "C": "3 ta",
-      "D": "6 ta"
+      "D": "2,5 ta"
     },
     "answer": "C",
     "explanation": "2 + 1 = 3 çorak.",
@@ -49550,7 +49550,7 @@ window.QUESTIONS_DB = [
       "A": "Mutal Burhonov va Yunus Rajabiy",
       "B": "Muxtor Aşrafiy va Sergey Vasilenko",
       "C": "Tolibjon Sodiqov va Reyngold Glier",
-      "D": "Doni Zokirov va Boris Giyenko"
+      "D": "Aleksey Kozlovskiy va Manas Leviyev"
     },
     "answer": "B",
     "explanation": "«Böron» (1939) — M. Aşrafiy va S. Vasilenko asari.",
@@ -50501,7 +50501,7 @@ window.QUESTIONS_DB = [
     "question": "Darslikdagi bölimda 10 ta topşiriq bor, dars uçun esa 1 soat ajratilgan. Töğri yöl qaysi?",
     "image": null,
     "options": {
-      "A": "10 ta topşiriqni ham boşlab, uyda tugattiriş",
+      "A": "10 ta topşiriqni ham boşlab, qolganini uyda tugattiriş",
       "B": "Maqsadga olib boradigan topşiriqlarni tanlaş",
       "C": "Topşiriqlarni ketma-ket, ulgurganiça bajariş",
       "D": "Darslikni qöyib, grammatikani maʼruza qiliş"
@@ -50522,7 +50522,7 @@ window.QUESTIONS_DB = [
       "A": "Dialogni özgarişsiz yodlab, sinf oldida aytib beriş",
       "B": "Rollar va vaziyatni özgartirib, yangi dialog tuziş",
       "C": "Dialogdagi har bir jumlani daftarga tarjima qiliş",
-      "D": "Dialogni öqituvçi öqib, öquvçilar xor bilan takrorlaşi"
+      "D": "Dialogni öqituvçi öqiydi, öquvçilar xor bilan takrorlaydi"
     },
     "answer": "B",
     "explanation": "Dialog namuna sifatida olinib, öquvçi özi uçun mazmunli yangi vaziyatda qöllaydi.",
@@ -50537,7 +50537,7 @@ window.QUESTIONS_DB = [
     "question": "Tanqidiy fikrlaşni rivojlantiradigan topşiriq qaysi?",
     "image": null,
     "options": {
-      "A": "Matndan barça feʼllarni topib, jadvalga yoziş",
+      "A": "Matndan barça feʼllarni topib, ularni jadvalga yozib çiqiş",
       "B": "Matnni navbat bilan ovoz çiqarib öqib çiqiş",
       "C": "Matndagi yangi sözlarni luğatdan köçiriş",
       "D": "Matndagi fikrga munosabat bildirib, uni asoslaş"
@@ -50561,9 +50561,9 @@ window.QUESTIONS_DB = [
       "D": "der"
     },
     "answer": "B",
-    "explanation": "Mädchen – o'rta jins: das Mädchen.",
+    "explanation": "Mädchen – örta jins: das Mädchen.",
     "session": 7,
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "id": "auth-nem-d7-2-s7",
@@ -50597,7 +50597,7 @@ window.QUESTIONS_DB = [
       "D": "wird"
     },
     "answer": "A",
-    "explanation": "gehen bilan Perfekt «sein» yordamchi fe’li bilan tuziladi: ist gegangen.",
+    "explanation": "gehen bilan Perfekt «sein» yordamçi feʼli bilan tuziladi: ist gegangen.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -50615,7 +50615,7 @@ window.QUESTIONS_DB = [
       "D": "Heute ich gehe ins Kino."
     },
     "answer": "B",
-    "explanation": "Fe'l gapda ikkinchi o'rinda turadi.",
+    "explanation": "Feʼl gapda ikkinçi örinda turadi.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -50635,7 +50635,7 @@ window.QUESTIONS_DB = [
     "answer": "C",
     "explanation": "mit + Dativ.",
     "session": 7,
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "id": "auth-nem-d7-6-s7",
@@ -50666,12 +50666,12 @@ window.QUESTIONS_DB = [
       "A": "die Bücher",
       "B": "die Buchs",
       "C": "die Büche",
-      "D": "die Buchen"
+      "D": "die Büchern"
     },
     "answer": "A",
     "explanation": "Buch – Bücher.",
     "session": 7,
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "id": "auth-nem-d7-8-s7",
@@ -50773,11 +50773,11 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "oder",
       "B": "aber",
-      "C": "und",
+      "C": "sondern",
       "D": "weil"
     },
     "answer": "D",
-    "explanation": "weil – Nebensatz, fe'l oxirga ketadi.",
+    "explanation": "weil – Nebensatz, feʼl oxirga ötadi.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -50797,7 +50797,7 @@ window.QUESTIONS_DB = [
     "answer": "C",
     "explanation": "spielen – haben + Partizip II.",
     "session": 7,
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "id": "auth-nem-d7-15-s7",
@@ -50849,9 +50849,9 @@ window.QUESTIONS_DB = [
       "D": "Komm!"
     },
     "answer": "D",
-    "explanation": "Imperativ du: o'zak – Komm!",
+    "explanation": "Imperativ du: özak – Komm!",
     "session": 7,
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "id": "auth-nem-d7-18-s7",
@@ -50918,7 +50918,7 @@ window.QUESTIONS_DB = [
       "A": "für",
       "B": "auf",
       "C": "an",
-      "D": "um"
+      "D": "über"
     },
     "answer": "B",
     "explanation": "warten auf + Akkusativ",
@@ -50936,12 +50936,12 @@ window.QUESTIONS_DB = [
       "A": "hätte",
       "B": "habe",
       "C": "hatte",
-      "D": "haben"
+      "D": "hätten"
     },
     "answer": "A",
     "explanation": "Konjunktiv II: hätte",
     "session": 7,
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "id": "deu7-y3-s7",
@@ -50953,13 +50953,13 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "der",
       "B": "den",
-      "C": "dem",
+      "C": "dessen",
       "D": "das"
     },
     "answer": "D",
     "explanation": "Relativpronomen, Neutrum, Akkusativ: das",
     "session": 7,
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "id": "deu7-y4-s7",
@@ -50995,7 +50995,7 @@ window.QUESTIONS_DB = [
     "answer": "B",
     "explanation": "Passiv Präteritum: wurde geschrieben",
     "session": 7,
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "id": "deu7-y6-s7",
@@ -51024,7 +51024,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "auf dem",
-      "B": "auf der",
+      "B": "auf einem",
       "C": "auf das",
       "D": "auf den"
     },
@@ -51062,7 +51062,7 @@ window.QUESTIONS_DB = [
       "A": "ihm",
       "B": "sich",
       "C": "ihn",
-      "D": "mich"
+      "D": "ihnen"
     },
     "answer": "B",
     "explanation": "sich interessieren für: er interessiert sich",
@@ -51168,7 +51168,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Validlik",
-      "B": "Tezkorlik",
+      "B": "Adolatlilik",
       "C": "Işonçlilik",
       "D": "Şaffoflik"
     },
@@ -51290,7 +51290,7 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quel est le pluriel de «cheval»?",
+    "question": "Quel est le pluriel de « cheval » ?",
     "image": null,
     "options": {
       "A": "chevales",
@@ -51301,7 +51301,7 @@ window.QUESTIONS_DB = [
     "answer": "C",
     "explanation": "-al → -aux.",
     "session": 7,
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "id": "auth-fra-d7-6-s7",
@@ -51312,14 +51312,14 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Nous allez à l'école.",
-      "B": "Nous vont à l'école.",
+      "B": "Nous allerons à l'école.",
       "C": "Nous aller à l'école.",
       "D": "Nous allons à l'école."
     },
     "answer": "D",
     "explanation": "aller: nous allons.",
     "session": 7,
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "id": "auth-fra-d7-7-s7",
@@ -51344,7 +51344,7 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Complétez au passé composé: Hier, ___ un film.",
+    "question": "Complétez au passé composé : Hier, ___ un film.",
     "image": null,
     "options": {
       "A": "j'ai vu",
@@ -51373,14 +51373,14 @@ window.QUESTIONS_DB = [
     "answer": "D",
     "explanation": "aller – être bilan: je suis allé.",
     "session": 7,
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "id": "auth-fra-d7-10-s7",
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Complétez: Il y a ___ livres sur la table.",
+    "question": "Complétez : Il y a ___ livres sur la table.",
     "image": null,
     "options": {
       "A": "un",
@@ -51389,7 +51389,7 @@ window.QUESTIONS_DB = [
       "D": "le"
     },
     "answer": "B",
-    "explanation": "ko'plik – des.",
+    "explanation": "köplik – des.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -51434,16 +51434,16 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Choisissez le bon pronom: Je parle à Marie. Je ___ parle.",
+    "question": "Choisissez le bon pronom : Je parle à Marie. Je ___ parle.",
     "image": null,
     "options": {
       "A": "la",
-      "B": "les",
+      "B": "leur",
       "C": "le",
       "D": "lui"
     },
     "answer": "D",
-    "explanation": "à + shaxs → lui.",
+    "explanation": "à + şaxs → lui.",
     "session": 7,
     "difficulty": "hard"
   },
@@ -51452,7 +51452,7 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quel est le féminin de «acteur»?",
+    "question": "Quel est le féminin de « acteur » ?",
     "image": null,
     "options": {
       "A": "actrice",
@@ -51463,14 +51463,14 @@ window.QUESTIONS_DB = [
     "answer": "A",
     "explanation": "acteur – actrice.",
     "session": 7,
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "id": "auth-fra-d7-15-s7",
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Complétez: Si j'avais du temps aujourd'hui, je ___ voyager.",
+    "question": "Complétez : Si j'avais du temps aujourd'hui, je ___ voyager.",
     "image": null,
     "options": {
       "A": "peux",
@@ -51506,7 +51506,7 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Le mot «souvent» est:",
+    "question": "Le mot « souvent » est :",
     "image": null,
     "options": {
       "A": "un adjectif",
@@ -51517,7 +51517,7 @@ window.QUESTIONS_DB = [
     "answer": "B",
     "explanation": "souvent – ravish.",
     "session": 7,
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "id": "auth-fra-d7-18-s7",
@@ -51546,7 +51546,7 @@ window.QUESTIONS_DB = [
     "image": "assets/questions/s7_fra_heure.svg",
     "options": {
       "A": "Dix heures moins le quart",
-      "B": "Neuf heures et quart",
+      "B": "Neuf heures moins le quart",
       "C": "Dix heures et quart",
       "D": "Neuf heures et demie"
     },
@@ -51686,16 +51686,16 @@ window.QUESTIONS_DB = [
     "subject": "Fransuz tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Complétez : Les filles sont ___ hier soir.",
+    "question": "Complétez : Les filles ___ hier soir.",
     "image": null,
     "options": {
-      "A": "parti",
-      "B": "parties",
-      "C": "partie",
-      "D": "partis"
+      "A": "ont parti",
+      "B": "sont parties",
+      "C": "sont partis",
+      "D": "avaient parties"
     },
     "answer": "B",
-    "explanation": "Accord avec le sujet féminin pluriel",
+    "explanation": "partir → être ; accord avec le sujet féminin pluriel.",
     "session": 7,
     "difficulty": "medium"
   },
