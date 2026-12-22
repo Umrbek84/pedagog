@@ -68426,7 +68426,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi diagrammaga köra, yugurganda yurak urişi dam olişdagiga qaraganda daqiqasiga neça martaga köp?",
+    "question": "Rasmdagi diagrammaga köra, yugurganda yurak urişi dam olişdagiga qaraganda daqiqasiga neça zarba köp?",
     "image": "assets/questions/s9_bio_puls.svg",
     "options": {
       "A": "70",
@@ -68435,7 +68435,7 @@ window.QUESTIONS_DB = [
       "D": "20"
     },
     "answer": "A",
-    "explanation": "140 − 70 = 70 marta.",
+    "explanation": "140 − 70 = 70 zarba.",
     "session": 9,
     "difficulty": "hard"
   },
@@ -69188,10 +69188,10 @@ window.QUESTIONS_DB = [
       "A": "Idoraviy xatlar",
       "B": "Fuqarolik-huquqiy şartnomalar",
       "C": "Taşkilotning içki tartib qoidalari",
-      "D": "Vazirlar Mahkamasi qarorlari"
+      "D": "Prezident farmonlari va qarorlari"
     },
     "answer": "D",
-    "explanation": "Konstitutsiya va qonunlardan keyin qonun osti hujjatlar (Prezident farmonlari, Vazirlar Mahkamasi qarorlari) turadi.",
+    "explanation": "Konstitutsiya va qonunlardan keyin Prezident farmonlari va qarorlari, ulardan söng Vazirlar Mahkamasi qarorlari turadi.",
     "session": 9,
     "difficulty": "medium"
   },
