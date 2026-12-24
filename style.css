@@ -3428,3 +3428,15 @@ body:has(#setupView.active) .krs-hero { display: flex; }
 @media (max-width: 640px) {
   .krs-hero { min-height: 320px; background-position: 65% 10%; }
 }
+
+/* Telefon tanaffusi: oq ekran */
+.call-break-overlay { position: fixed; inset: 0; background: #ffffff !important; z-index: 2147483647; display: flex; align-items: center; justify-content: center; padding: 1.5rem; overflow-y: auto; }
+.call-break-card { max-width: 480px; width: 100%; text-align: center; color: #0f172a; }
+.call-break-card h3 { font-size: 1.4rem; font-weight: 800; margin-bottom: 0.6rem; color: #0f172a; }
+.call-break-card p { font-size: 1rem; line-height: 1.55; color: #334155; margin-bottom: 1rem; }
+.call-break-card .call-break-small { font-size: 0.88rem; color: #475569; }
+.call-break-icon { font-size: 5rem; line-height: 1; margin-bottom: 1rem; }
+.call-break-time { font-size: 1.8rem; font-weight: 800; margin-bottom: 0.9rem; font-variant-numeric: tabular-nums; }
+.call-break-card .btn { width: 100%; padding: 0.95rem 1rem; font-weight: 800; }
+.call-break-link { display: block; margin: 1rem auto 0; background: none; border: 0; color: #475569; text-decoration: underline; font: inherit; font-size: 0.9rem; cursor: pointer; padding: 0.5rem; }
+.call-break-btn { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; border-radius: 999px; padding: 0.45rem 0.85rem; font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; white-space: nowrap; }

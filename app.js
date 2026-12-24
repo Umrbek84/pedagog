@@ -85,6 +85,10 @@ const state = {
   tabSwitchCount: 0,
   isBlocked: false,
   awayStartTime: 0,
+  awayReturnTime: 0,
+  callBreaks: 0,        // ishlatilgan telefon tanaffuslari soni
+  callBreakSec: 0,      // tanaffuslarning umumiy davomiyligi (soniya)
+  callBreakManual: 0,   // «Telefon keldi» tugmasi bosilgan payt (ms), 0 = yo'q
   isMobileDevice: /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
 };
 
@@ -956,6 +960,11 @@ function applyExamBlurMask(isBlur) {
     if (examLayout) {
       examLayout.classList.add('exam-blurred');
     }
+    if (callBreaksLeft() > 0) {
+      if (overlay) overlay.style.display = 'none';
+      showCallBreakScreen(true);
+      return;
+    }
     if (!overlay) {
       overlay = document.createElement('div');
       overlay.id = 'examSecurityOverlay';
@@ -980,6 +989,7 @@ function applyExamBlurMask(isBlur) {
     }
     overlay.style.display = 'flex';
   } else {
+    showCallBreakScreen(false);
     if (examLayout) {
       examLayout.classList.remove('exam-blurred');
     }
@@ -993,6 +1003,110 @@ function applyExamBlurMask(isBlur) {
   }
 }
 window.applyExamBlurMask = applyExamBlurMask;
+
+// ==========================================
+// TELEFON TANAFFUSI: qo'ng'iroq paytida oq ekran, qoidabuzarlik yozilmaydi.
+// Brauzer qo'ng'iroqni boshqa ilovadan ajrata olmaydi, shuning uchun pedagog o'zi belgilaydi; soni va vaqti cheklangan.
+// ==========================================
+const CALL_BREAK_MAX = 2;
+const CALL_BREAK_LIMIT_SEC = 300;
+
+function callBreaksLeft() { return Math.max(0, CALL_BREAK_MAX - (state.callBreaks || 0)); }
+function fmtCallSec(sec) { sec = Math.max(0, Math.round(sec)); return Math.floor(sec / 60) + ':' + String(sec % 60).padStart(2, '0'); }
+
+function updateCallBreakButton() {
+  const btn = document.getElementById('callBreakBtn');
+  if (!btn) return;
+  const left = callBreaksLeft();
+  btn.style.display = left > 0 ? '' : 'none';
+  btn.textContent = `📞 Telefon keldi (${left})`;
+}
+
+function callBreakTick() {
+  const ov = document.getElementById('callBreakOverlay');
+  if (!ov || ov.style.display === 'none') return;
+  if (!state.isExamActive || state.isBlocked) { ov.style.display = 'none'; return; }
+  const start = state.callBreakManual || state.awayStartTime;
+  const sec = start ? (Date.now() - start) / 1000 : 0;
+  const t = document.getElementById('callBreakTime');
+  if (t) {
+    t.textContent = `${fmtCallSec(sec)} / ${fmtCallSec(CALL_BREAK_LIMIT_SEC)}`;
+    t.style.color = sec > CALL_BREAK_LIMIT_SEC ? '#b91c1c' : '#0f172a';
+  }
+  const over = document.getElementById('callBreakOver');
+  if (over) over.style.display = sec > CALL_BREAK_LIMIT_SEC ? '' : 'none';
+  const rest = document.getElementById('callBreakTestTime');
+  if (rest) rest.textContent = fmtCallSec((state.endTimestamp - Date.now()) / 1000);
+}
+
+function showCallBreakScreen(show) {
+  let ov = document.getElementById('callBreakOverlay');
+  if (!show) { if (ov) ov.style.display = 'none'; return; }
+  if (!ov) {
+    ov = document.createElement('div');
+    ov.id = 'callBreakOverlay';
+    ov.className = 'call-break-overlay um-light';
+    ov.innerHTML = `
+      <div class="call-break-card">
+        <div class="call-break-icon">📞</div>
+        <h3>Siz telefonda suhbatlaşyapsiz</h3>
+        <p>Telefonni qöyganingizdan keyin testga qaytişingiz mumkin. Savollar vaqtinça yaşirildi, javoblaringiz saqlangan.</p>
+        <div class="call-break-time" id="callBreakTime">0:00 / 5:00</div>
+        <p id="callBreakOver" style="display:none; color:#b91c1c; font-weight:700;">Tanaffus 5 daqiqadan oşdi, bu çiqiş hisoblanadi.</p>
+        <p class="call-break-small">Test vaqti töxtamaydi, qolgan vaqt: <b id="callBreakTestTime"></b>. Telefon tanaffusi: <b id="callBreakLeft"></b>, har biri 5 daqiqagaça.</p>
+        <button type="button" class="btn btn-primary" onclick="resolveCallBreak(true)">Telefonda gaplaşdim, testga qaytiş</button>
+        <button type="button" class="call-break-link" id="callBreakOther" onclick="resolveCallBreak(false)">Telefon bölmagan edi (çiqiş hisoblanadi)</button>
+      </div>`;
+    document.body.appendChild(ov);
+    setInterval(callBreakTick, 1000);
+  }
+  document.getElementById('callBreakLeft').textContent = `${callBreaksLeft()} ta qoldi`;
+  document.getElementById('callBreakOther').style.display = state.callBreakManual ? 'none' : '';
+  ov.style.display = 'flex';
+  callBreakTick();
+}
+
+// Pedagog «Telefon keldi» tugmasini o'zi bosganda (kompyuterda ishlayotganlar uchun)
+function startCallBreak() {
+  if (!state.isExamActive || state.isBlocked || state.callBreakManual || callBreaksLeft() <= 0) return;
+  if (document.getElementById('antiCheatModal')?.classList.contains('open')) return;
+  state.awayStartTime = 0;
+  state.awayReturnTime = 0;
+  state.callBreakManual = Date.now();
+  saveActiveSession();
+  applyExamBlurMask(true);
+}
+window.startCallBreak = startCallBreak;
+
+function resolveCallBreak(wasCall) {
+  if (!state.isExamActive || state.isBlocked) { showCallBreakScreen(false); return; }
+  const manual = !!state.callBreakManual;
+  const start = state.callBreakManual || state.awayStartTime;
+  const end = manual ? Date.now() : (state.awayReturnTime || Date.now());
+  const ms = start ? end - start : 0;
+  state.callBreakManual = 0;
+  state.awayStartTime = 0;
+  state.awayReturnTime = 0;
+
+  if (ms >= 3000 && (!wasCall || ms > CALL_BREAK_LIMIT_SEC * 1000)) {
+    // Telefon emas yoki 5 daqiqadan oshgan: odatdagi qoida ishlaydi (tanaffus ham sarflanadi)
+    if (wasCall) { state.callBreaks++; state.callBreakSec += Math.round(ms / 1000); }
+    applyExamBlurMask(false);
+    updateCallBreakButton();
+    if (typeof window._examTriggerViolation === 'function') window._examTriggerViolation(ms);
+    saveActiveSession();
+    return;
+  }
+  if (ms >= 3000 || manual) {
+    state.callBreaks++;
+    state.callBreakSec += Math.round(ms / 1000);
+    showToast(`Telefon tanaffusi: ${fmtCallSec(ms / 1000)}. Yana ${callBreaksLeft()} ta tanaffus qoldi.`, "📞");
+  }
+  saveActiveSession();
+  updateCallBreakButton();
+  applyExamBlurMask(false);
+}
+window.resolveCallBreak = resolveCallBreak;
 
 // Test davomida telefon ekrani o'z-o'zidan o'chib qolmasligi uchun (ekran o'chishi "chiqish" deb hisoblanmasin)
 let _examWakeLock = null;
@@ -1055,8 +1169,12 @@ function setupAntiCheatListeners() {
     }
   };
 
+  window._examTriggerViolation = triggerViolation;
+
   const handleLeave = () => {
     if (!state.isExamActive || state.isBlocked) return;
+    if (state.callBreakManual) return;                       // tanaffus boshlangan, oq ekran turibdi
+    if (state.awayStartTime > 0) state.awayReturnTime = 0;   // javob berilmasdan yana chiqildi: vaqt davom etadi
     // DOM matnini har qanday holatda (hatto modal ochiq bo'lsa ham) darhol tozalaymiz!
     applyExamBlurMask(true);
     if (document.getElementById('antiCheatModal')?.classList.contains('open')) return;
@@ -1067,6 +1185,13 @@ function setupAntiCheatListeners() {
 
   const handleReturn = () => {
     if (!state.isExamActive || state.isBlocked) return;
+    if (state.callBreakManual) return;
+    if (state.awayStartTime > 0 && callBreaksLeft() > 0 && Date.now() - state.awayStartTime >= 3000) {
+      // Oq ekran turaveradi: pedagog telefonda gaplashganini yoki yo'qligini o'zi belgilaydi
+      if (!state.awayReturnTime) state.awayReturnTime = Date.now();
+      showCallBreakScreen(true);
+      return;
+    }
     applyExamBlurMask(false);
 
     if (state.awayStartTime > 0) {
@@ -1365,6 +1490,9 @@ function saveActiveSession() {
     startTimestamp: state.startTimestamp,
     endTimestamp: state.endTimestamp,
     tabSwitchCount: state.tabSwitchCount,
+    callBreaks: state.callBreaks,
+    callBreakSec: state.callBreakSec,
+    callBreakManual: state.callBreakManual,
     savedAt: Date.now()
   };
   localStorage.setItem(SESSION_STORAGE_KEY, JSON.stringify(sessionData));
@@ -1433,6 +1561,11 @@ function resumeSavedSession() {
     state.endTimestamp = session.endTimestamp;
     state.secondsRemaining = remainingSec;
     state.tabSwitchCount = session.tabSwitchCount || 0;
+    state.callBreaks = session.callBreaks || 0;
+    state.callBreakSec = session.callBreakSec || 0;
+    state.callBreakManual = session.callBreakManual || 0;
+    state.awayStartTime = 0;
+    state.awayReturnTime = 0;
 
     state.isExamActive = true;
     state.isBlocked = false;
@@ -1449,6 +1582,8 @@ function resumeSavedSession() {
     startTimer();
 
     switchView('exam');
+    updateCallBreakButton();
+    if (state.callBreakManual) applyExamBlurMask(true);   // tanaffus paytida sahifa yangilangan bo'lsa, oq ekran davom etadi
   } catch (err) {
     console.error("Tiklashda xato:", err);
     clearSavedSession();
@@ -1997,7 +2132,12 @@ async function startExamSession() {
   state.tabSwitchCount = 0;
   state.isBlocked = false;
   state.awayStartTime = 0;
+  state.awayReturnTime = 0;
+  state.callBreaks = 0;
+  state.callBreakSec = 0;
+  state.callBreakManual = 0;
   updateAntiCheatIndicator();
+  updateCallBreakButton();
 
   document.getElementById('examHeaderTeacher').textContent = state.teacherInfo.name;
   document.getElementById('examHeaderDetails').textContent = 
@@ -2375,7 +2515,7 @@ function finishExam(forceSave = false) {
     distanceMeters: state.teacherInfo.distanceMeters !== undefined ? state.teacherInfo.distanceMeters : 0,
     coords: state.teacherInfo.coords || "Desktop PC",
     switches: state.tabSwitchCount,
-    status: 'Muvaffaqiyatli topshirdi',
+    status: 'Muvaffaqiyatli topshirdi' + (state.callBreaks ? ` · 📞 Telefon tanaffusi: ${state.callBreaks} ta (${fmtCallSec(state.callBreakSec)})` : ''),
     timestamp: getTashkentDateTimeString(),
     answers: buildAnswersString()
   });
