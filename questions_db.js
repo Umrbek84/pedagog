@@ -111974,7 +111974,7 @@ window.QUESTIONS_DB = [
       "A": "Loyiha mohiyati va bozor tahlili",
       "B": "Moliyaviy hisobot yakunlari",
       "C": "Mahsulot reklama roligi",
-      "D": "Xodimlar röyxati"
+      "D": "Xodimlar röyxati va ularning lavozimlari"
     },
     "answer": "A",
     "explanation": "Reja ğoya va bozorni tahlil qilişdan boşlanadi.",
@@ -112007,7 +112007,7 @@ window.QUESTIONS_DB = [
     "question": "Loyiha körgazmasida baholaş mezonlari qaçon eʼlon qilinişi lozim?",
     "image": null,
     "options": {
-      "A": "Körgazma tugagandan keyin",
+      "A": "Körgazma tugab, natijalar eʼlon qilingandan keyin",
       "B": "Natijalar çiqarilganda",
       "C": "Tayyorgarlik boşlanişidan oldin",
       "D": "Baholaş jarayonida"
