@@ -104388,17 +104388,17 @@
     "id": "auth-fiz-m12-1-s12",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Ilmiy loyihalar ko'rgazmasini baholash mezonlarini ishlab chiqishda dastlab nima aniqlanishi kerak?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Ilmiy loyihalar körgazmasini baholaş mezonlarini işlab çiqişda dastlab nima aniqlanişi kerak?",
     "image": null,
     "options": {
-      "A": "Ko'rgazma maqsadi va kutiladigan natijalar",
-      "B": "Ishtirokchilar soni hamda zalning hajmi",
-      "C": "Sovrinlar ro'yxati va miqdori",
-      "D": "Ko'rgazma o'tkaziladigan hafta kuni"
+      "A": "Körgazma maqsadi va kutiladigan natijalar",
+      "B": "Iştirokçilar soni hamda zalning hajmi",
+      "C": "Sovrinlar röyxati va miqdori",
+      "D": "Körgazma ötkaziladigan hafta kuni"
     },
     "answer": "A",
-    "explanation": "Mezonlar maqsad va kutilayotgan natijalardan kelib chiqib shakllantiriladi.",
+    "explanation": "Mezonlar maqsad va kutilayotgan natijalardan kelib çiqib şakllantiriladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -104406,17 +104406,17 @@
     "id": "auth-fiz-m12-2-s12",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Fizikadan loyihada eksperiment natijalarining ishonchliligini eng ko'p qaysi belgi ko'rsatadi?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Fizikadan loyihada eksperiment natijalarining işonçliligini eng köp qaysi belgi körsatadi?",
     "image": null,
     "options": {
-      "A": "O'lchashlarning takrorlanishi va xatolikni baholash",
-      "B": "Qurilmaning tashqi ko'rinishi jozibadorligi",
-      "C": "Natijaning kutilgan javobga to'liq mos kelishi",
+      "A": "Ölçaşlarning takrorlanişi va xatolikni baholaş",
+      "B": "Qurilmaning taşqi körinişi jozibadorligi",
+      "C": "Natijaning kutilgan javobga töliq mos kelişi",
       "D": "Taqdimotdagi slaydlar soni va dizayni"
     },
     "answer": "A",
-    "explanation": "Takroriy o'lchash va xatolik tahlili natijaning ishonchliligini tasdiqlaydi.",
+    "explanation": "Takroriy ölçaş va xatolik tahlili natijaning işonçliligini tasdiqlaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -104424,17 +104424,17 @@
     "id": "auth-fiz-m12-3-s12",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Loyihalarni baholashda xolislikni ta'minlashning eng samarali yo'li qaysi?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Loyihalarni baholaşda xolislikni taʼminlaşning eng samarali yöli qaysi?",
     "image": null,
     "options": {
-      "A": "Baholashni faqat bitta tajribali o'qituvchining ixtiyoriga topshirish",
-      "B": "Ishtirokchilar shaxsiga qarab, umumiy taassurot asosida baho qo'yish",
-      "C": "Oldindan e'lon qilingan rubrika bo'yicha bir necha ekspert mustaqil baholashi",
-      "D": "Baholash mezonlarini ko'rgazma tugagandan so'ng e'lon qilish"
+      "A": "Baholaşni faqat bitta tajribali öqituvçining ixtiyoriga topşiriş",
+      "B": "Iştirokçilar şaxsiga qarab, umumiy taassurot asosida baho qöyiş",
+      "C": "Oldindan eʼlon qilingan rubrika böyiça bir neça ekspert mustaqil baholaşi",
+      "D": "Baholaş mezonlarini körgazma tugagandan söng eʼlon qiliş"
     },
     "answer": "C",
-    "explanation": "Shaffof mezon va mustaqil ekspertiza subyektivlikni kamaytiradi.",
+    "explanation": "Şaffof mezon va mustaqil ekspertiza subyektivlikni kamaytiradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -104442,17 +104442,17 @@
     "id": "auth-fiz-m12-4-s12",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Ko'rgazmani tashkil etish bosqichlari qaysi qatorda to'g'ri tartibda berilgan?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Körgazmani taşkil etiş bosqiçlari qaysi qatorda töğri tartibda berilgan?",
     "image": null,
     "options": {
-      "A": "Baholash – rejalashtirish – taqdimot – tayyorgarlik – refleksiya",
-      "B": "Rejalashtirish – tayyorgarlik – taqdimot – baholash – refleksiya",
-      "C": "Taqdimot – rejalashtirish – refleksiya – baholash – tayyorgarlik",
-      "D": "Tayyorgarlik – baholash – rejalashtirish – taqdimot – refleksiya"
+      "A": "Baholaş – rejalaştiriş – taqdimot – tayyorgarlik – refleksiya",
+      "B": "Rejalaştiriş – tayyorgarlik – taqdimot – baholaş – refleksiya",
+      "C": "Taqdimot – rejalaştiriş – refleksiya – baholaş – tayyorgarlik",
+      "D": "Tayyorgarlik – baholaş – rejalaştiriş – taqdimot – refleksiya"
     },
     "answer": "B",
-    "explanation": "Refleksiya yakuniy bosqich bo'lib, keyingi ko'rgazmani takomillashtirishga xizmat qiladi.",
+    "explanation": "Refleksiya yakuniy bosqiç bölib, keyingi körgazmani takomillaştirişga xizmat qiladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -104460,17 +104460,17 @@
     "id": "auth-fiz-m12-5-s12",
     "subject": "Fizika",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Loyiha ekspertizasida ma'lumotni soxtalashtirish xavfini kamaytirish uchun nima talab qilinadi?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Loyiha ekspertizasida maʼlumotni soxtalaştiriş xavfini kamaytiriş uçun nima talab qilinadi?",
     "image": null,
     "options": {
-      "A": "Yakuniy xulosani yozma ravishda topshirish bilan cheklanish",
-      "B": "Loyiha muallifining taqdimot paytidagi ishonchli ohangini inobatga olish",
-      "C": "Natijalarni faqat diagramma shaklida ko'rsatishga ruxsat berish",
-      "D": "Dastlabki o'lchash ma'lumotlari va tajriba jurnalini taqdim etish"
+      "A": "Yakuniy xulosani yozma ravişda topşiriş bilan çeklaniş",
+      "B": "Loyiha muallifining taqdimot paytidagi işonçli ohangini inobatga oliş",
+      "C": "Natijalarni faqat diagramma şaklida körsatişga ruxsat beriş",
+      "D": "Dastlabki ölçaş maʼlumotlari va tajriba jurnalini taqdim etiş"
     },
     "answer": "D",
-    "explanation": "Xom ma'lumotlar va jurnal natijaning haqiqiyligini tekshirish imkonini beradi.",
+    "explanation": "Xom maʼlumotlar va jurnal natijaning haqiqiyligini tekşiriş imkonini beradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -104479,7 +104479,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Isitgich harorati 127 °C, sovitgich harorati 27 °C bo'lgan ideal Karno sikli FIK qancha?",
+    "question": "Isitgiç harorati 127 °C, sovitgiç harorati 27 °C bölgan ideal Karno sikli FIK qança?",
     "image": null,
     "options": {
       "A": "21 %",
@@ -104497,7 +104497,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "L = 1 mH va C = 10 μF bo'lgan tebranish konturining xususiy chastotasi taxminan qancha?",
+    "question": "L = 1 mH va C = 10 μF bölgan tebraniş konturining xususiy çastotasi taxminan qança?",
     "image": null,
     "options": {
       "A": "≈ 1,59 kHz",
@@ -104515,13 +104515,13 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Fokus masofasi 20 sm bo'lgan yig'uvchi linzadan 30 sm masofaga buyum qo'yildi. Tasvir qanday bo'ladi?",
+    "question": "Fokus masofasi 20 sm bölgan yiğuvçi linzadan 30 sm masofaga buyum qöyildi. Tasvir qanday böladi?",
     "image": null,
     "options": {
-      "A": "60 sm masofada, mavhum, 2 marta kattalashgan",
-      "B": "60 sm masofada, haqiqiy, 2 marta kattalashgan",
-      "C": "12 sm masofada, haqiqiy, 0,4 marta kichiklashgan",
-      "D": "30 sm masofada, haqiqiy, buyumga teng o'lchamda"
+      "A": "60 sm masofada, mavhum, 2 marta kattalaşgan",
+      "B": "60 sm masofada, haqiqiy, 2 marta kattalaşgan",
+      "C": "12 sm masofada, haqiqiy, 0,4 marta kiçiklaşgan",
+      "D": "30 sm masofada, haqiqiy, buyumga teng ölçamda"
     },
     "answer": "B",
     "explanation": "1/f′ = 1/20 − 1/30 = 1/60; f′ = 60 sm, Γ = 60/30 = 2.",
@@ -104533,7 +104533,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Chiqish ishi 2 eV bo'lgan metallga energiyasi 5 eV li foton tushganda to'xtatuvchi kuchlanish qancha bo'ladi?",
+    "question": "Çiqiş işi 2 eV bölgan metallga energiyasi 5 eV li foton tuşganda töxtatuvçi kuçlaniş qança böladi?",
     "image": null,
     "options": {
       "A": "5 V",
@@ -104551,7 +104551,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Yarim yemirilish davri 8 kun bo'lgan izotopning boshlang'ich miqdoridan 24 kundan keyin qancha ulushi qoladi?",
+    "question": "Yarim yemiriliş davri 8 kun bölgan izotopning boşlanğiç miqdoridan 24 kundan keyin qança uluşi qoladi?",
     "image": null,
     "options": {
       "A": "1/3",
@@ -104560,7 +104560,7 @@
       "D": "1/8"
     },
     "answer": "D",
-    "explanation": "24 kun = 3 ta yarim yemirilish davri; (1/2)³ = 1/8.",
+    "explanation": "24 kun = 3 ta yarim yemiriliş davri; (1/2)³ = 1/8.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -104569,7 +104569,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Gorizontal yo'nalishda 12 m/s tezlik bilan 45 m balandlikdan otilgan jism qancha gorizontal masofaga uchib boradi? (g = 10 m/s²)",
+    "question": "Gorizontal yönalişda 12 m/s tezlik bilan 45 m balandlikdan otilgan jism qança gorizontal masofaga uçib boradi? (g = 10 m/s²)",
     "image": null,
     "options": {
       "A": "27 m",
@@ -104587,7 +104587,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "2 kg massali jism 6 m/s tezlik bilan harakatlanib, tinch turgan 4 kg massali jismga urilib, birga harakatlanadi. Mexanik energiya yo'qotilishi qancha?",
+    "question": "2 kg massali jism 6 m/s tezlik bilan harakatlanib, tinç turgan 4 kg massali jismga urilib, birga harakatlanadi. Mexanik energiya yöqotilişi qança?",
     "image": null,
     "options": {
       "A": "24 J",
@@ -104605,7 +104605,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tashqi qarshilik 2 Ω va 8 Ω bo'lganda manbaning foydali quvvati bir xil chiqadi. Manbaning ichki qarshiligi qancha?",
+    "question": "Taşqi qarşilik 2 Ω va 8 Ω bölganda manbaning foydali quvvati bir xil çiqadi. Manbaning içki qarşiligi qança?",
     "image": null,
     "options": {
       "A": "5 Ω",
@@ -104614,7 +104614,7 @@
       "D": "3 Ω"
     },
     "answer": "B",
-    "explanation": "Foydali quvvatlar teng bo'lganda r² = R₁R₂ = 16, r = 4 Ω.",
+    "explanation": "Foydali quvvatlar teng bölganda r² = R₁R₂ = 16, r = 4 Ω.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -104623,7 +104623,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Yung tajribasida λ = 600 nm, tirqishlar orasi 0,3 mm, ekran 1,5 m uzoqlikda bo'lsa, interferension yo'llar oralig'i qancha?",
+    "question": "Yung tajribasida λ = 600 nm, tirqişlar orasi 0,3 mm, ekran 1,5 m uzoqlikda bölsa, interferension yöllar oraliği qança?",
     "image": null,
     "options": {
       "A": "0,3 mm",
@@ -104641,7 +104641,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Bir atomli ideal gaz izobarik kengayib, 200 J ish bajargan. Gaz olgan issiqlik miqdori qancha?",
+    "question": "Bir atomli ideal gaz izobarik kengayib, 200 J iş bajargan. Gaz olgan issiqlik miqdori qança?",
     "image": null,
     "options": {
       "A": "300 J",
@@ -104659,7 +104659,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Induksiyasi 0,5 T bo'lgan magnit maydonga 2·10⁶ m/s tezlik bilan perpendikulyar uchib kirgan protonning aylana radiusi taxminan qancha?",
+    "question": "Induksiyasi 0,5 T bölgan magnit maydonga 2·10⁶ m/s tezlik bilan perpendikulyar uçib kirgan protonning aylana radiusi taxminan qança?",
     "image": null,
     "options": {
       "A": "≈ 4,2 sm",
@@ -104677,7 +104677,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Davri 2 s bo'lgan («sekundli») matematik mayatnikning uzunligi taxminan qancha?",
+    "question": "Davri 2 s bölgan («sekundli») matematik mayatnikning uzunligi taxminan qança?",
     "image": null,
     "options": {
       "A": "≈ 1 m",
@@ -104695,7 +104695,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Zichligi 600 kg/m³ bo'lgan yog'och brusok suvda suzganda hajmining necha foizi suv ostida bo'ladi?",
+    "question": "Ziçligi 600 kg/m³ bölgan yoğoç brusok suvda suzganda hajmining neça foizi suv ostida böladi?",
     "image": null,
     "options": {
       "A": "40 %",
@@ -104704,7 +104704,7 @@
       "D": "6 %"
     },
     "answer": "B",
-    "explanation": "Suzish sharti: ρ_jism/ρ_suv = 0,6.",
+    "explanation": "Suziş şarti: ρ_jism/ρ_suv = 0,6.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -104713,7 +104713,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Atmosfera bosimi 100 kPa bo'lsa, ko'lda 20 m chuqurlikdagi to'liq bosim qancha? (ρ = 1000 kg/m³, g = 10 m/s²)",
+    "question": "Atmosfera bosimi 100 kPa bölsa, kölda 20 m çuqurlikdagi töliq bosim qança? (ρ = 1000 kg/m³, g = 10 m/s²)",
     "image": null,
     "options": {
       "A": "200 kPa",
@@ -104722,7 +104722,7 @@
       "D": "300 kPa"
     },
     "answer": "D",
-    "explanation": "Gidrostatik bosim 200 kPa, atmosfera bosimi 100 kPa qo'shiladi.",
+    "explanation": "Gidrostatik bosim 200 kPa, atmosfera bosimi 100 kPa qöşiladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -104731,7 +104731,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Transformatorning birlamchi chulg'ami 1100 o'ramli va 220 V ga ulangan. Ikkilamchi chulg'amdan 11 V olish uchun u necha o'ramli bo'lishi kerak?",
+    "question": "Transformatorning birlamçi çulğami 1100 öramli va 220 V ga ulangan. Ikkilamçi çulğamdan 11 V oliş uçun u neça öramli bölişi kerak?",
     "image": null,
     "options": {
       "A": "22",
@@ -104749,7 +104749,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "220 V, 100 W li cho'g'lanma lampa spiralining qarshiligi qancha?",
+    "question": "220 V, 100 W li çöğlanma lampa spiralining qarşiligi qança?",
     "image": null,
     "options": {
       "A": "2,2 Ω",
@@ -104767,7 +104767,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "80 °C li 200 g suvga 20 °C li 300 g suv aralashtirildi. Aralashmaning muvozanat harorati qancha?",
+    "question": "80 °C li 200 g suvga 20 °C li 300 g suv aralaştirildi. Aralaşmaning muvozanat harorati qança?",
     "image": null,
     "options": {
       "A": "50 °C",
@@ -104785,7 +104785,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Shishada (n = 1,5) yorug'lik tezligi taxminan qancha?",
+    "question": "Şişada (n = 1,5) yoruğlik tezligi taxminan qança?",
     "image": null,
     "options": {
       "A": "4,5·10⁸ m/s",
@@ -104803,7 +104803,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Vodorod atomida elektron n = 3 sathdan n = 2 sathga o'tganda chiqariladigan foton energiyasi taxminan qancha?",
+    "question": "Vodorod atomida elektron n = 3 sathdan n = 2 sathga ötganda çiqariladigan foton energiyasi taxminan qança?",
     "image": null,
     "options": {
       "A": "≈ 10,2 eV",
@@ -104821,7 +104821,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qiyalik burchagi 30° bo'lgan, ishqalanish koeffitsiyenti 0,2 bo'lgan qiya tekislikdan sirpanayotgan jism tezlanishi qancha? (g = 10 m/s²)",
+    "question": "Qiyalik burçagi 30° bölgan, işqalaniş koeffitsiyenti 0,2 bölgan qiya tekislikdan sirpanayotgan jism tezlanişi qança? (g = 10 m/s²)",
     "image": null,
     "options": {
       "A": "5 m/s²",
@@ -104839,7 +104839,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Yerning birinchi kosmik tezligi taxminan qancha? (R = 6400 km, g = 10 m/s²)",
+    "question": "Yerning birinçi kosmik tezligi taxminan qança? (R = 6400 km, g = 10 m/s²)",
     "image": null,
     "options": {
       "A": "11,2 km/s",
@@ -104857,7 +104857,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Bikrligi 200 N/m bo'lgan prujinaga osilgan 0,5 kg yuk muvozanat holatida prujinani qanchaga cho'zadi? (g = 10 m/s²)",
+    "question": "Bikrligi 200 N/m bölgan prujinaga osilgan 0,5 kg yuk muvozanat holatida prujinani qançaga çözadi? (g = 10 m/s²)",
     "image": null,
     "options": {
       "A": "0,25 sm",
@@ -104875,7 +104875,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Sig'imi 2 μF bo'lgan kondensator 100 V gacha zaryadlangan. Uning energiyasi qancha?",
+    "question": "Siğimi 2 μF bölgan kondensator 100 V gaça zaryadlangan. Uning energiyasi qança?",
     "image": null,
     "options": {
       "A": "1 mJ",
@@ -104893,7 +104893,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "5 kg massali jism 4 s davomida tekis 4 m balandlikka ko'tarildi. Ko'taruvchi kuch quvvati qancha? (g = 10 m/s²)",
+    "question": "5 kg massali jism 4 s davomida tekis 4 m balandlikka kötarildi. Kötaruvçi kuç quvvati qança? (g = 10 m/s²)",
     "image": null,
     "options": {
       "A": "50 W",
@@ -104911,7 +104911,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyoshdan chiqqan yorug'lik Yergacha (150 mln km) taxminan qancha vaqtda yetib keladi?",
+    "question": "Quyoşdan çiqqan yoruğlik Yergaça (150 mln km) taxminan qança vaqtda yetib keladi?",
     "image": null,
     "options": {
       "A": "≈ 8,3 daqiqa",
@@ -104929,7 +104929,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyosh atrofida yarim katta o'qi 4 a.b. bo'lgan orbita bo'ylab aylanuvchi planetaning davri qancha?",
+    "question": "Quyoş atrofida yarim katta öqi 4 a.b. bölgan orbita böylab aylanuvçi planetaning davri qança?",
     "image": null,
     "options": {
       "A": "8 yil",
@@ -104947,7 +104947,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "50 o'ramli ramkadan o'tuvchi magnit oqimi 0,1 s ichida 0,2 Wb dan 0,4 Wb gacha o'zgardi. Induksiya EYuK qancha?",
+    "question": "50 öramli ramkadan ötuvçi magnit oqimi 0,1 s içida 0,2 Wb dan 0,4 Wb gaça özgardi. Induksiya EYuK qança?",
     "image": null,
     "options": {
       "A": "2 V",
@@ -104965,7 +104965,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Uzunligi 2 m bo'lgan po'lat sterjen 100 °C ga isitildi (α = 1,2·10⁻⁵ K⁻¹). Uning uzayishi qancha?",
+    "question": "Uzunligi 2 m bölgan pölat sterjen 100 °C ga isitildi (α = 1,2·10⁻⁵ K⁻¹). Uning uzayişi qança?",
     "image": null,
     "options": {
       "A": "2,4 mm",
@@ -104983,7 +104983,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi v–t grafigi bo'yicha jism 10 s da necha metr yo'l bosgan?",
+    "question": "Rasmdagi v–t grafigi böyiça jism 10 s da neça metr yöl bosgan?",
     "image": "assets/questions/s13_fiz_vt.svg",
     "options": {
       "A": "80 m",
@@ -105001,7 +105001,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi ketma-ket zanjirda tok kuchi necha A?",
+    "question": "Rasmdagi ketma-ket zanjirda tok kuçi neça A?",
     "image": "assets/questions/s12_fiz_ketma.svg",
     "options": {
       "A": "3 A",
@@ -105019,7 +105019,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi parallel zanjirning umumiy qarshiligi necha Ω?",
+    "question": "Rasmdagi parallel zanjirning umumiy qarşiligi neça Ω?",
     "image": "assets/questions/s12_fiz_parallel.svg",
     "options": {
       "A": "2 Ω",
@@ -105037,7 +105037,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi x–t grafigi bo'yicha jismning tezligi qancha?",
+    "question": "Rasmdagi x–t grafigi böyiça jismning tezligi qança?",
     "image": "assets/questions/s13_fiz_xt.svg",
     "options": {
       "A": "4 m/s",
@@ -105055,7 +105055,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi richag muvozanatda. Ung tomondagi F kuch necha N?",
+    "question": "Rasmdagi riçag muvozanatda. Ung tomondagi F kuç neça N?",
     "image": "assets/questions/s13_fiz_richag.svg",
     "options": {
       "A": "30 N",
@@ -105073,7 +105073,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tushuvchi nur ko'zgu bilan 35° burchak hosil qiladi. Qaytish burchagi (normalga nisbatan) necha gradus?",
+    "question": "Tuşuvçi nur közgu bilan 35° burçak hosil qiladi. Qaytiş burçagi (normalga nisbatan) neça gradus?",
     "image": "assets/questions/s13_fiz_qaytish.svg",
     "options": {
       "A": "55°",
@@ -105082,7 +105082,7 @@
       "D": "110°"
     },
     "answer": "A",
-    "explanation": "Tushish burchagi normaldan o'lchanadi: 90° − 35° = 55°; qaytish burchagi unga teng.",
+    "explanation": "Tuşiş burçagi normaldan ölçanadi: 90° − 35° = 55°; qaytiş burçagi unga teng.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105091,7 +105091,7 @@
     "subject": "Fizika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi termometr necha °C ni ko'rsatmoqda?",
+    "question": "Rasmdagi termometr neça °C ni körsatmoqda?",
     "image": "assets/questions/s13_fiz_termometr.svg",
     "options": {
       "A": "27 °C",
@@ -105100,7 +105100,7 @@
       "D": "25 °C"
     },
     "answer": "A",
-    "explanation": "Suyuqlik 25 dan keyingi ikkinchi kichik chiziqqa yetgan: 25 + 2 = 27 °C.",
+    "explanation": "Suyuqlik 25 dan keyingi ikkinçi kiçik çiziqqa yetgan: 25 + 2 = 27 °C.",
     "session": 12,
     "difficulty": "hard"
   },
