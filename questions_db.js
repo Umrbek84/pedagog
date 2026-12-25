@@ -91039,7 +91039,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "4% ga kamaydi",
       "B": "4% ga oşdi",
-      "C": "özgarmadi",
+      "C": "Özgarmadi",
       "D": "2% ga oşdi"
     },
     "answer": "A",
@@ -97484,7 +97484,7 @@ window.QUESTIONS_DB = [
       "A": "hasn't she",
       "B": "does she",
       "C": "doesn't she",
-      "D": "is she"
+      "D": "isn't she"
     },
     "answer": "B",
     "explanation": "Hardly ever is negative: positive tag.",
@@ -99390,7 +99390,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Har bir öquvçi alohida smartfon işlatadi",
-      "B": "Kartoçkani öqituvçi telefon bilan skanerlaydi",
+      "B": "Varaqçani öqituvçi telefon bilan skanerlaydi",
       "C": "Faqat oğzaki sörov ötkazilib, natija daftarga yoziladi",
       "D": "Natijani öqituvçi qölda tekşiradi"
     },
@@ -99410,7 +99410,7 @@ window.QUESTIONS_DB = [
       "A": "AI natijasini öz işi deb körsatib, topşirib yuboriş",
       "B": "Internetdagi hamma materialni nusxalab töplab oliş",
       "C": "Topşiriqni boşqa öquvçiga yaşirinça bajartiriş",
-      "D": "Boşqa muallif işini körsatib foydalaniş"
+      "D": "Boşqa muallif işidan manbasini körsatib foydalaniş"
     },
     "answer": "D",
     "explanation": "Mualliflik huquqiga rioya qiliş — halollik talabi.",
@@ -100076,7 +100076,7 @@ window.QUESTIONS_DB = [
       "A": "Impressionizm",
       "B": "Barokko",
       "C": "Kubizm",
-      "D": "Hirot-Buxoro maktabi"
+      "D": "Hirot maktabi"
     },
     "answer": "D",
     "explanation": "Temuriylar davrida Hirotda miniatyura maktabi gullab-yaşnagan, keyin Buxoroda davom etgan.",
