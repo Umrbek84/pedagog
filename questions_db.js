@@ -92136,7 +92136,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "2,5 dptr",
-      "B": "4 dptr",
+      "B": "4 dptr (dioptriya)",
       "C": "25 dptr",
       "D": "0,25 dptr"
     },
@@ -92154,7 +92154,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Özgarmadi",
-      "B": "2 marta kamaydi",
+      "B": "Ikki marta kamaydi",
       "C": "4 marta kamaydi",
       "D": "2 marta ortdi"
     },
@@ -92354,7 +92354,7 @@ window.QUESTIONS_DB = [
       "A": "4 marta ortadi",
       "B": "2 marta kamayadi",
       "C": "Özgarmaydi",
-      "D": "2 marta ortadi"
+      "D": "Davr 2 marta ortadi"
     },
     "answer": "D",
     "explanation": "T ~ √l, √4 = 2.",
@@ -92552,7 +92552,7 @@ window.QUESTIONS_DB = [
       "A": "1000 kg/m3",
       "B": "500 kg/m3",
       "C": "450 kg/m3",
-      "D": "800 kg/m3"
+      "D": "800 kg/m3 (0,8 g/sm3)"
     },
     "answer": "D",
     "explanation": "Töğri javob: 800 kg/m3",
@@ -92624,7 +92624,7 @@ window.QUESTIONS_DB = [
       "A": "600 nm",
       "B": "450 nm",
       "C": "150 nm",
-      "D": "300 nm"
+      "D": "300 nm (0,3 mkm)"
     },
     "answer": "D",
     "explanation": "Töğri javob: 300 nm",
@@ -92750,7 +92750,7 @@ window.QUESTIONS_DB = [
       "A": "Stendning bezagi, rangi va umumiy hajmi",
       "B": "Tayyorlaşga sarflangan mablağ",
       "C": "Loyiha mualliflarining soni",
-      "D": "Savol, dalil va xulosaning mosligi"
+      "D": "Savol, dalil va xulosaning özaro mosligi"
     },
     "answer": "D",
     "explanation": "Baholaş ilmiy mantiq va dalillarga tayanadi.",
@@ -92786,7 +92786,7 @@ window.QUESTIONS_DB = [
       "A": "0,01",
       "B": "12",
       "C": "2",
-      "D": "1"
+      "D": "1,0"
     },
     "answer": "C",
     "explanation": "[H⁺] = 10⁻² mol/l, pH = 2.",
@@ -92873,10 +92873,10 @@ window.QUESTIONS_DB = [
     "question": "Fe²⁺ ioni elektron konfiguratsiyasi qaysi?",
     "image": null,
     "options": {
-      "A": "[Ar] 3d⁶ 4s²",
-      "B": "[Ar] 3d⁴ 4s²",
+      "A": "[Ar] 3d⁶ 4s² (atom)",
+      "B": "[Ar] 3d⁴ 4s² holati",
       "C": "[Ar] 3d⁶",
-      "D": "[Ar] 3d⁵"
+      "D": "[Ar] 3d⁵ 4s⁰"
     },
     "answer": "C",
     "explanation": "Fe: [Ar] 3d⁶ 4s²; 2 ta elektron 4s dan ketadi.",
@@ -92930,7 +92930,7 @@ window.QUESTIONS_DB = [
       "A": "Siljimaydi",
       "B": "Avval çapga, söng öngga",
       "C": "Çap tomonga",
-      "D": "Öng tomonga"
+      "D": "Öng tomonga (NH₃ hosil bölişi tomon)"
     },
     "answer": "D",
     "explanation": "Bosim oşsa, gaz molekulalari kamayadigan tomonga siljiydi.",
@@ -92963,10 +92963,10 @@ window.QUESTIONS_DB = [
     "question": "0,1 mol H₂SO₄ ni töliq neytrallaş uçun neça mol NaOH kerak?",
     "image": null,
     "options": {
-      "A": "0,05",
-      "B": "0,1",
+      "A": "0,050",
+      "B": "0,10",
       "C": "0,2",
-      "D": "0,4"
+      "D": "0,40"
     },
     "answer": "C",
     "explanation": "H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O.",
@@ -93107,10 +93107,10 @@ window.QUESTIONS_DB = [
     "question": "Quyidagi gidroksidlardan qaysi biri amfoter?",
     "image": null,
     "options": {
-      "A": "Ca(OH)₂",
-      "B": "Al(OH)₃",
-      "C": "NaOH",
-      "D": "KOH"
+      "A": "Ca(OH)₂ — kalsiy gidroksidi",
+      "B": "Al(OH)₃ — alyuminiy gidroksidi",
+      "C": "NaOH — natriy gidroksidi",
+      "D": "KOH — kaliy gidroksidi"
     },
     "answer": "B",
     "explanation": "Al(OH)₃ kislota va işqor bilan reaksiyaga kirişadi.",
@@ -93179,7 +93179,7 @@ window.QUESTIONS_DB = [
     "question": "Alyuminiyning HCl bilan reaksiyasida n. ş. da 33,6 l vodorod ajraldi. Neça mol Al reaksiyaga kirişgan?",
     "image": null,
     "options": {
-      "A": "2",
+      "A": "2,0",
       "B": "1",
       "C": "0,5",
       "D": "1,5"
@@ -93200,7 +93200,7 @@ window.QUESTIONS_DB = [
       "A": "200 g/mol",
       "B": "234 g/mol",
       "C": "342 g/mol",
-      "D": "310 g/mol"
+      "D": "310 g/mol (Ca₃(PO₄)₂)"
     },
     "answer": "D",
     "explanation": "Ca₃(PO₄)₂: 120 + 62 + 128 = 310.",
@@ -93270,7 +93270,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "geksadien",
-      "B": "propadien",
+      "B": "propadien (allen)",
       "C": "butadien",
       "D": "pentadien"
     },
@@ -93289,7 +93289,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "1,3-dixlorpropan",
       "B": "1,2-dixlorpropan",
-      "C": "2,2-dixlorpropan",
+      "C": "2,2-dixlorpropan (geminal hosila)",
       "D": "1,1-dixlorpropan"
     },
     "answer": "C",
