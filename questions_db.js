@@ -90529,14 +90529,14 @@ window.QUESTIONS_DB = [
     "id": "auth-mat-m11-1-s11",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Matematik bilimlarni real hayot va bo'lajak kasblar bilan bog'lash",
-    "question": "Bank xodimi 12% yillik oddiy foiz bilan 5 000 000 so'mga bir yilda qancha foyda hisoblaydi?",
+    "topic": "KRS 11-mavzu: Matematik bilimlarni real hayot va bölajak kasblar bilan boğlaş",
+    "question": "Bank xodimi 12% yillik oddiy foiz bilan 5 000 000 sömga bir yilda qança foyda hisoblaydi?",
     "image": null,
     "options": {
-      "A": "6 000 000 so'm",
-      "B": "60 000 so'm",
-      "C": "600 000 so'm",
-      "D": "1 200 000 so'm"
+      "A": "6 000 000 söm",
+      "B": "60 000 söm",
+      "C": "600 000 söm",
+      "D": "1 200 000 söm"
     },
     "answer": "C",
     "explanation": "5 000 000 · 0,12 = 600 000.",
@@ -90547,17 +90547,17 @@ window.QUESTIONS_DB = [
     "id": "auth-mat-m11-2-s11",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Matematik bilimlarni real hayot va bo'lajak kasblar bilan bog'lash",
-    "question": "Kasbga yo'naltirilgan masalaning ta'limiy samaradorligini baholashda eng muhim mezon qaysi?",
+    "topic": "KRS 11-mavzu: Matematik bilimlarni real hayot va bölajak kasblar bilan boğlaş",
+    "question": "Kasbga yönaltirilgan masalaning taʼlimiy samaradorligini baholaşda eng muhim mezon qaysi?",
     "image": null,
     "options": {
-      "A": "Real vaziyatni modelga o'tkazish va natijani izohlash",
-      "B": "Hisoblashda katta sonlar qatnashishi",
-      "C": "Masala shartining juda uzun bo'lishi",
-      "D": "Javobning faqat bitta usulda topilishi"
+      "A": "Real vaziyatni modelga ötkaziş va natijani izohlaş",
+      "B": "Hisoblaşda katta sonlar qatnaşişi",
+      "C": "Masala şartining juda uzun bölişi",
+      "D": "Javobning faqat bitta usulda topilişi"
     },
     "answer": "A",
-    "explanation": "Modellashtirish va talqin kasbiy masalaning asosiy maqsadi.",
+    "explanation": "Modellaştiriş va talqin kasbiy masalaning asosiy maqsadi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -90565,8 +90565,8 @@ window.QUESTIONS_DB = [
     "id": "auth-mat-m11-3-s11",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Matematik bilimlarni real hayot va bo'lajak kasblar bilan bog'lash",
-    "question": "Xaritada 1 : 50 000 masshtabda ikki shahar orasi 7,2 sm bo'lsa, haqiqiy masofa qancha?",
+    "topic": "KRS 11-mavzu: Matematik bilimlarni real hayot va bölajak kasblar bilan boğlaş",
+    "question": "Xaritada 1 : 50 000 masştabda ikki şahar orasi 7,2 sm bölsa, haqiqiy masofa qança?",
     "image": null,
     "options": {
       "A": "36 km",
@@ -90583,17 +90583,17 @@ window.QUESTIONS_DB = [
     "id": "auth-mat-m11-4-s11",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Matematik bilimlarni real hayot va bo'lajak kasblar bilan bog'lash",
-    "question": "Logist yuk mashinasi xarajatini kamaytirmoqchi. Bu qaysi matematik tushunchaga yaqin?",
+    "topic": "KRS 11-mavzu: Matematik bilimlarni real hayot va bölajak kasblar bilan boğlaş",
+    "question": "Logist yuk maşinasi xarajatini kamaytirmoqçi. Bu qaysi matematik tuşunçaga yaqin?",
     "image": null,
     "options": {
-      "A": "Proporsiyani yechishga",
-      "B": "Optimallashtirish masalasiga",
-      "C": "Tenglamalar sistemasiga",
-      "D": "Yuza hisoblashga"
+      "A": "Proporsiyani yeçişga",
+      "B": "Optimallaştiriş masalasiga",
+      "C": "Tenglamalar tizimiga",
+      "D": "Yuza hisoblaşga"
     },
     "answer": "B",
-    "explanation": "Xarajatni kamaytirish — funksiyaning eng kichik qiymatini izlash.",
+    "explanation": "Xarajatni kamaytiriş — funksiyaning eng kiçik qiymatini izlaş.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -90601,17 +90601,17 @@ window.QUESTIONS_DB = [
     "id": "auth-mat-m11-5-s11",
     "subject": "Matematika",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Matematik bilimlarni real hayot va bo'lajak kasblar bilan bog'lash",
-    "question": "Kasbiy masalada faqat o'rtacha qiymatga tayanish nega yetarli emas?",
+    "topic": "KRS 11-mavzu: Matematik bilimlarni real hayot va bölajak kasblar bilan boğlaş",
+    "question": "Kasbiy masalada faqat örtaça qiymatga tayaniş nega yetarli emas?",
     "image": null,
     "options": {
       "A": "Manfiy qiymatlarni hisobga olmaydi",
-      "B": "Tarqoqlik va chetki qiymatlar ko'rinmaydi",
-      "C": "Butun sonlar uchun hisoblanmaydi",
-      "D": "Faqat tartiblangan ma'lumotda bo'ladi"
+      "B": "Tarqoqlik va çetki qiymatlar körinmaydi",
+      "C": "Butun sonlar uçun hisoblanmaydi",
+      "D": "Faqat tartiblangan maʼlumotda böladi"
     },
     "answer": "B",
-    "explanation": "Tarqoqlik va chetki qiymatlar o'rtachada yashirinadi.",
+    "explanation": "Tarqoqlik va çetki qiymatlar örtaçada yaşirinadi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -90638,7 +90638,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Geometrik progressiyada b₁ = 3, q = 2. Dastlabki 6 hadning yig'indisini toping.",
+    "question": "Geometrik progressiyada b₁ = 3, q = 2. Dastlabki 6 hadning yiğindisini toping.",
     "image": null,
     "options": {
       "A": "192",
@@ -90656,7 +90656,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Arifmetik progressiyada a₃ = 7 va a₈ = 22. Dastlabki 10 hadning yig'indisini toping.",
+    "question": "Arifmetik progressiyada a₃ = 7 va a₈ = 22. Dastlabki 10 hadning yiğindisini toping.",
     "image": null,
     "options": {
       "A": "145",
@@ -90710,7 +90710,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ikkita to'g'ri o'yin kubigi tashlanganda tushgan ochkolar yig'indisi 9 bo'lish ehtimolini toping.",
+    "question": "Ikkita töğri öyin kubigi taşlanganda tuşgan oçkolar yiğindisi 9 böliş ehtimolini toping.",
     "image": null,
     "options": {
       "A": "1/12",
@@ -90728,7 +90728,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "8 kishidan 3 kishilik komissiyani necha usul bilan tuzish mumkin?",
+    "question": "8 kişidan 3 kişilik komissiyani neça usul bilan tuziş mumkin?",
     "image": null,
     "options": {
       "A": "112",
@@ -90764,7 +90764,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "|2x − 3| < 5 tengsizlikning butun yechimlari nechta?",
+    "question": "|2x − 3| < 5 tengsizlikning butun yeçimlari neçta?",
     "image": null,
     "options": {
       "A": "4",
@@ -90782,7 +90782,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Katetlari 6 va 8 bo'lgan to'g'ri burchakli uchburchakka tashqi chizilgan doira yuzini toping.",
+    "question": "Katetlari 6 va 8 bölgan töğri burçakli uçburçakka taşqi çizilgan doira yuzini toping.",
     "image": null,
     "options": {
       "A": "100π",
@@ -90818,7 +90818,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tomonlari 13, 14, 15 bo'lgan uchburchakning yuzini toping.",
+    "question": "Tomonlari 13, 14, 15 bölgan uçburçakning yuzini toping.",
     "image": null,
     "options": {
       "A": "105",
@@ -90836,7 +90836,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "x + y = 7, xy = 12 bo'lsa, x² + y² ning qiymatini toping.",
+    "question": "x + y = 7, xy = 12 bölsa, x² + y² ning qiymatini toping.",
     "image": null,
     "options": {
       "A": "37",
@@ -90854,7 +90854,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "log₂(x − 1) + log₂(x + 1) = 3 tenglamaning yechimini toping.",
+    "question": "log₂(x − 1) + log₂(x + 1) = 3 tenglamaning yeçimini toping.",
     "image": null,
     "options": {
       "A": "±3",
@@ -90863,7 +90863,7 @@ window.QUESTIONS_DB = [
       "D": "2"
     },
     "answer": "C",
-    "explanation": "x² − 1 = 8, x = ±3; aniqlanish sohasi x > 1 bo'lgani uchun x = 3.",
+    "explanation": "x² − 1 = 8, x = ±3; aniqlaniş sohasi x > 1 bölgani uçun x = 3.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -90890,7 +90890,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "x > 0 bo'lganda x + 4/x ifodaning eng kichik qiymati nechaga teng?",
+    "question": "x > 0 bölganda x + 4/x ifodaning eng kiçik qiymati neçaga teng?",
     "image": null,
     "options": {
       "A": "2",
@@ -90899,7 +90899,7 @@ window.QUESTIONS_DB = [
       "D": "4"
     },
     "answer": "D",
-    "explanation": "O'rta arifmetik va o'rta geometrik tengsizlik: x + 4/x ≥ 2√4 = 4.",
+    "explanation": "Örta arifmetik va örta geometrik tengsizlik: x + 4/x ≥ 2√4 = 4.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -90944,7 +90944,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "y = x² − 6x + 5 parabola uchining koordinatalarini toping.",
+    "question": "y = x² − 6x + 5 parabola uçining koordinatalarini toping.",
     "image": null,
     "options": {
       "A": "(6; 5)",
@@ -90980,7 +90980,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "2¹⁰ ni 7 ga bo'lganda qoldiq nechaga teng?",
+    "question": "2¹⁰ ni 7 ga bölganda qoldiq neçaga teng?",
     "image": null,
     "options": {
       "A": "3",
@@ -91016,7 +91016,7 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Sharning radiusi 2 marta orttirilsa, uning hajmi necha marta ortadi?",
+    "question": "Şarning radiusi 2 marta orttirilsa, uning hajmi neça marta ortadi?",
     "image": null,
     "options": {
       "A": "8",
@@ -91034,13 +91034,13 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tovar narxi avval 20% ga oshirildi, so'ng yangi narx 20% ga pasaytirildi. Dastlabki narxga nisbatan narx qanday o'zgardi?",
+    "question": "Tovar narxi avval 20% ga oşirildi, söng yangi narx 20% ga pasaytirildi. Dastlabki narxga nisbatan narx qanday özgardi?",
     "image": null,
     "options": {
       "A": "4% ga kamaydi",
-      "B": "4% ga oshdi",
-      "C": "o'zgarmadi",
-      "D": "2% ga kamaydi"
+      "B": "4% ga oşdi",
+      "C": "özgarmadi",
+      "D": "2% ga oşdi"
     },
     "answer": "A",
     "explanation": "1,2 · 0,8 = 0,96.",
@@ -91052,11 +91052,11 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Birinchi ishchi ishni 6 soatda, ikkinchisi 3 soatda bajaradi. Birgalikda ishni necha soatda bajaradilar?",
+    "question": "Birinçi işçi işni 6 soatda, ikkinçisi 3 soatda bajaradi. Birgalikda işni neça soatda bajaradilar?",
     "image": null,
     "options": {
-      "A": "1,5",
-      "B": "3",
+      "A": "2,5",
+      "B": "3,5",
       "C": "4,5",
       "D": "2"
     },
@@ -91142,10 +91142,10 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tanga 3 marta tashlanganda gerbli tomon tushishlari sonining matematik kutilmasini toping.",
+    "question": "Tanga 3 marta taşlanganda gerbli tomon tuşişlari sonining matematik kutilmasini toping.",
     "image": null,
     "options": {
-      "A": "0,75",
+      "A": "0,5",
       "B": "1,5",
       "C": "1",
       "D": "2"
@@ -91232,12 +91232,12 @@ window.QUESTIONS_DB = [
     "subject": "Matematika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi L shaklidagi figuraning yuzi necha kvadrat sm? (Barcha burchaklar to'g'ri.)",
+    "question": "Rasmdagi L şaklidagi figuraning yuzi neça kvadrat sm? (Barça burçaklar töğri.)",
     "image": "assets/questions/s11_mat_lshakl.svg",
     "options": {
       "A": "50",
-      "B": "80",
-      "C": "60",
+      "B": "140",
+      "C": "120",
       "D": "110"
     },
     "answer": "A",
@@ -91249,17 +91249,17 @@ window.QUESTIONS_DB = [
     "id": "auth-inf-m11-1-s11",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Robototexnika va IoT texnologiyalarini informatika faniga integratsiya qilish",
-    "question": "Mikrokontrollerda datchikdan olingan analog signal raqamli qiymatga qaysi blok orqali aylanadi?",
+    "topic": "KRS 11-mavzu: Robototexnika va IoT texnologiyalarini informatika faniga integratsiya qiliş",
+    "question": "Mikrokontrollerda datçikdan olingan analog signal raqamli qiymatga qaysi blok orqali aylanadi?",
     "image": null,
     "options": {
-      "A": "Tezlatgich bloki",
-      "B": "Analog-raqamli o'zgartirgich",
-      "C": "Shifrlash bloki",
-      "D": "Chastota bo'lgich bloki"
+      "A": "Tezlatgiç bloki",
+      "B": "Analog-raqamli özgartirgiç",
+      "C": "Şifrlaş bloki",
+      "D": "Çastota bölgiç bloki"
     },
     "answer": "B",
-    "explanation": "ADC kuchlanishni diskret raqamga aylantiradi.",
+    "explanation": "ADC kuçlanişni diskret raqamga aylantiradi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -91267,8 +91267,8 @@ window.QUESTIONS_DB = [
     "id": "auth-inf-m11-2-s11",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Robototexnika va IoT texnologiyalarini informatika faniga integratsiya qilish",
-    "question": "IoT qurilmalari orasida kam quvvat sarflab, ko'p xabar almashish uchun odatda qaysi protokol tanlanadi?",
+    "topic": "KRS 11-mavzu: Robototexnika va IoT texnologiyalarini informatika faniga integratsiya qiliş",
+    "question": "IoT qurilmalari orasida kam quvvat sarflab, köp xabar almaşiş uçun odatda qaysi protokol tanlanadi?",
     "image": null,
     "options": {
       "A": "RDP",
@@ -91277,7 +91277,7 @@ window.QUESTIONS_DB = [
       "D": "MQTT"
     },
     "answer": "D",
-    "explanation": "MQTT yengil xabar almashish protokoli.",
+    "explanation": "MQTT yengil xabar almaşiş protokoli.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -91285,17 +91285,17 @@ window.QUESTIONS_DB = [
     "id": "auth-inf-m11-3-s11",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Robototexnika va IoT texnologiyalarini informatika faniga integratsiya qilish",
-    "question": "Texnik baza cheklangan sharoitda o'quvchilarga IoT ko'nikmasini berishning eng samarali yo'li qaysi?",
+    "topic": "KRS 11-mavzu: Robototexnika va IoT texnologiyalarini informatika faniga integratsiya qiliş",
+    "question": "Texnik baza çeklangan şaroitda öquvçilarga IoT könikmasini berişning eng samarali yöli qaysi?",
     "image": null,
     "options": {
-      "A": "Nazariy test o'tkazib qo'yish",
-      "B": "Virtual simulyatorda loyihani sinash",
-      "C": "Loyihani keyingi yilga qoldirish",
-      "D": "Mavzuni og'zaki bayon qilib berish"
+      "A": "Nazariy test ötkazib qöyiş",
+      "B": "Virtual simulyatorda loyihani sinaş",
+      "C": "Loyihani keyingi yilga qoldiriş",
+      "D": "Mavzuni oğzaki bayon qilib beriş"
     },
     "answer": "B",
-    "explanation": "Simulyator qurilma bo'lmaganda ham amaliyotni ta'minlaydi.",
+    "explanation": "Simulyator qurilma bölmaganda ham amaliyotni taʼminlaydi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -91303,17 +91303,17 @@ window.QUESTIONS_DB = [
     "id": "auth-inf-m11-4-s11",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Robototexnika va IoT texnologiyalarini informatika faniga integratsiya qilish",
-    "question": "Datchik ma'lumotlarini tarmoqqa yuborishda quyidagi ketma-ketliklardan qaysi biri to'g'ri?",
+    "topic": "KRS 11-mavzu: Robototexnika va IoT texnologiyalarini informatika faniga integratsiya qiliş",
+    "question": "Datçik maʼlumotlarini tarmoqqa yuborişda quyidagi ketma-ketliklardan qaysi biri töğri?",
     "image": null,
     "options": {
-      "A": "Uzatish, saqlash, o'lchash, qayta ishlash",
-      "B": "Qayta ishlash, saqlash, o'lchash, uzatish",
-      "C": "Saqlash, o'lchash, uzatish, qayta ishlash",
-      "D": "O'lchash, qayta ishlash, uzatish, saqlash"
+      "A": "Uzatiş, saqlaş, ölçaş, qayta işlaş",
+      "B": "Qayta işlaş, saqlaş, ölçaş, uzatiş",
+      "C": "Saqlaş, ölçaş, uzatiş, qayta işlaş",
+      "D": "Ölçaş, qayta işlaş, uzatiş, saqlaş"
     },
     "answer": "D",
-    "explanation": "Avval kattalik o'lchanadi, so'ng uzatilib saqlanadi.",
+    "explanation": "Avval kattalik ölçanadi, söng uzatilib saqlanadi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -91321,17 +91321,17 @@ window.QUESTIONS_DB = [
     "id": "auth-inf-m11-5-s11",
     "subject": "Informatika",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Robototexnika va IoT texnologiyalarini informatika faniga integratsiya qilish",
-    "question": "Robotning «agar to'siq yaqin bo'lsa, burilish» qoidasi qaysi dasturlash konstruksiyasiga mos?",
+    "topic": "KRS 11-mavzu: Robototexnika va IoT texnologiyalarini informatika faniga integratsiya qiliş",
+    "question": "Robotning «agar tösiq yaqin bölsa, buriliş» qoidasi qaysi dasturlaş konstruksiyasiga mos?",
     "image": null,
     "options": {
-      "A": "Shart operatori",
-      "B": "Takrorlash sikli",
-      "C": "Funksiya qaytarishi",
-      "D": "Massiv e'loni"
+      "A": "Şart operatori",
+      "B": "Takrorlaş sikli",
+      "C": "Funksiya qaytarişi",
+      "D": "Massiv eʼloni"
     },
     "answer": "A",
-    "explanation": "Shartli tarmoqlanish qaror qabul qiladi.",
+    "explanation": "Şartli tarmoqlaniş qaror qabul qiladi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -91340,7 +91340,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagi Python kodi nima chiqaradi?\na = [1, 2, 3]\nb = a\nb.append(4)\nprint(len(a), len(b))",
+    "question": "Quyidagi Python kodi nima çiqaradi?\na = [1, 2, 3]\nb = a\nb.append(4)\nprint(len(a), len(b))",
     "image": null,
     "options": {
       "A": "4 4",
@@ -91349,7 +91349,7 @@ window.QUESTIONS_DB = [
       "D": "3 4"
     },
     "answer": "A",
-    "explanation": "b va a bitta ro'yxatga ishora qiladi.",
+    "explanation": "b va a bitta röyxatga işora qiladi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91358,7 +91358,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagi kod nima chiqaradi?\nx = 5\ndef f():\n    x = 10\n    return x\nf()\nprint(x)",
+    "question": "Quyidagi kod nima çiqaradi?\nx = 5\ndef f():\n    x = 10\n    return x\nf()\nprint(x)",
     "image": null,
     "options": {
       "A": "10",
@@ -91367,7 +91367,7 @@ window.QUESTIONS_DB = [
       "D": "5"
     },
     "answer": "D",
-    "explanation": "Funksiya ichidagi x lokal o'zgaruvchi, global x o'zgarmaydi.",
+    "explanation": "Funksiya içidagi x lokal özgaruvçi, global x özgarmaydi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91376,7 +91376,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagi kod nima chiqaradi?\ns = 0\nfor i in range(1, 6):\n    if i % 2 == 0:\n        continue\n    s += i\nprint(s)",
+    "question": "Quyidagi kod nima çiqaradi?\ns = 0\nfor i in range(1, 6):\n    if i % 2 == 0:\n        continue\n    s += i\nprint(s)",
     "image": null,
     "options": {
       "A": "6",
@@ -91448,7 +91448,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ikkilik 101101₂ sonining o'nlik ko'rinishi qaysi?",
+    "question": "Ikkilik 101101₂ sonining önlik körinişi qaysi?",
     "image": null,
     "options": {
       "A": "47",
@@ -91466,7 +91466,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'n oltilik 2F₁₆ sonini o'nlikka o'tkazing.",
+    "question": "Ön oltilik 2F₁₆ sonini önlikka ötkazing.",
     "image": null,
     "options": {
       "A": "32",
@@ -91484,7 +91484,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "N ta elementli tartiblanmagan ro'yxatda chiziqli qidiruvning eng yomon holatdagi murakkabligi qaysi?",
+    "question": "N ta elementli tartiblanmagan röyxatda çiziqli qidiruvning eng yomon holatdagi murakkabligi qaysi?",
     "image": null,
     "options": {
       "A": "O(n²)",
@@ -91493,7 +91493,7 @@ window.QUESTIONS_DB = [
       "D": "O(1)"
     },
     "answer": "C",
-    "explanation": "Eng yomon holatda barcha elementlar ko'rib chiqiladi.",
+    "explanation": "Eng yomon holatda barça elementlar körib çiqiladi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91502,7 +91502,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tartiblangan ro'yxatda ikkilik qidiruvning murakkabligi qaysi?",
+    "question": "Tartiblangan röyxatda ikkilik qidiruvning murakkabligi qaysi?",
     "image": null,
     "options": {
       "A": "O(n)",
@@ -91520,16 +91520,16 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "SELECT COUNT(*) FROM students WHERE grade > 4; so'rovi nimani qaytaradi?",
+    "question": "SELECT COUNT(*) FROM students WHERE grade > 4; sörovi nimani qaytaradi?",
     "image": null,
     "options": {
-      "A": "Baholar yig'indisini",
-      "B": "Barcha o'quvchilar ro'yxatini",
-      "C": "Bahosi 4 dan katta o'quvchilar sonini",
+      "A": "Baholar yiğindisini",
+      "B": "Barça öquvçilar röyxatini",
+      "C": "Bahosi 4 dan katta öquvçilar sonini",
       "D": "Eng yuqori bahoni"
     },
     "answer": "C",
-    "explanation": "COUNT(*) shartga mos qatorlar sonini qaytaradi.",
+    "explanation": "COUNT(*) şartga mos qatorlar sonini qaytaradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91592,13 +91592,13 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Kompyuter tarmog'ida DNS serverining vazifasi qaysi?",
+    "question": "Kompyuter tarmoğida DNS serverining vazifasi qaysi?",
     "image": null,
     "options": {
-      "A": "Fayllarni siqish",
-      "B": "Domen nomini IP-manzilga aylantirish",
-      "C": "Elektron xatlarni shifrlash",
-      "D": "Tarmoq tezligini oshirish"
+      "A": "Fayllarni siqiş",
+      "B": "Domen nomini IP-manzilga aylantiriş",
+      "C": "Elektron xatlarni şifrlaş",
+      "D": "Tarmoq tezligini oşiriş"
     },
     "answer": "B",
     "explanation": "DNS nomlarni IP-manzillarga moslaydi.",
@@ -91610,16 +91610,16 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagilardan qaysi biri nosimmetrik shifrlashga xos?",
+    "question": "Quyidagilardan qaysi biri nosimmetrik şifrlaşga xos?",
     "image": null,
     "options": {
-      "A": "Hech qanday kalit ishlatilmaydi",
-      "B": "Ochiq va yopiq kalit juftligi ishlatiladi",
-      "C": "Ikkala amal uchun bitta kalit ishlatiladi",
-      "D": "Xesh funksiya yagona vosita bo'ladi"
+      "A": "Heç qanday kalit işlatilmaydi",
+      "B": "Oçiq va yopiq kalit juftligi işlatiladi",
+      "C": "Ikkala amal uçun bitta kalit işlatiladi",
+      "D": "Xeş funksiya yagona vosita böladi"
     },
     "answer": "B",
-    "explanation": "Nosimmetrik (asimmetrik) shifrlashda ochiq va yopiq kalit juftligi ishlatiladi.",
+    "explanation": "Nosimmetrik (asimmetrik) şifrlaşda oçiq va yopiq kalit juftligi işlatiladi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91628,7 +91628,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagi kod nima chiqaradi?\nprint([x * x for x in range(6) if x % 3 == 0])",
+    "question": "Quyidagi kod nima çiqaradi?\nprint([x * x for x in range(6) if x % 3 == 0])",
     "image": null,
     "options": {
       "A": "[0, 3]",
@@ -91637,7 +91637,7 @@ window.QUESTIONS_DB = [
       "D": "[0, 9]"
     },
     "answer": "D",
-    "explanation": "x = 0 va 3 uchun kvadratlar: 0 va 9.",
+    "explanation": "x = 0 va 3 uçun kvadratlar: 0 va 9.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91664,16 +91664,16 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Obyektga yo'naltirilgan dasturlashda «inkapsulyatsiya» nimani bildiradi?",
+    "question": "Obyektga yönaltirilgan dasturlaşda «inkapsulyatsiya» nimani bildiradi?",
     "image": null,
     "options": {
-      "A": "Bitta sinfdan bir nechta sinf hosil qilish",
-      "B": "Sinfdan avtomatik nusxa olish",
-      "C": "Ma'lumot va metodlarni birlashtirib ichki tuzilmani yashirish",
-      "D": "Bitta metodning turli shakllarda ishlashi"
+      "A": "Bitta sinfdan bir neçta sinf hosil qiliş",
+      "B": "Sinfdan avtomatik nusxa oliş",
+      "C": "Maʼlumot va metodlarni birlaştirib içki tuzilmani yaşiriş",
+      "D": "Bitta metodning turli şakllarda işlaşi"
     },
     "answer": "C",
-    "explanation": "Inkapsulyatsiya ma'lumotni himoyalaydi va interfeysni ochadi.",
+    "explanation": "Inkapsulyatsiya maʼlumotni himoyalaydi va interfeysni oçadi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91682,16 +91682,16 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Xesh-funksiya xossalaridan qaysi biri noto'g'ri?",
+    "question": "Xeş-funksiya xossalaridan qaysi biri notöğri?",
     "image": null,
     "options": {
-      "A": "Natijadan dastlabki ma'lumotni osonlik bilan tiklash mumkin",
-      "B": "Kirishdagi kichik o'zgarish natijani butunlay o'zgartiradi",
-      "C": "Bir xil kirishdan doim bir xil natija chiqadi",
-      "D": "Natija uzunligi odatda qat'iy bo'ladi"
+      "A": "Natijadan dastlabki maʼlumotni osonlik bilan tiklaş mumkin",
+      "B": "Kirişdagi kiçik özgariş natijani butunlay özgartiradi",
+      "C": "Bir xil kirişdan doim bir xil natija çiqadi",
+      "D": "Natija uzunligi odatda qatʼiy böladi"
     },
     "answer": "A",
-    "explanation": "Kriptografik xesh bir tomonlama funksiya.",
+    "explanation": "Kriptografik xeş bir tomonlama funksiya.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91700,7 +91700,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagi kod nima chiqaradi?\nx = [3, 1, 2]\ny = x.sort()\nprint(y)",
+    "question": "Quyidagi kod nima çiqaradi?\nx = [3, 1, 2]\ny = x.sort()\nprint(y)",
     "image": null,
     "options": {
       "A": "[1, 2, 3]",
@@ -91709,7 +91709,7 @@ window.QUESTIONS_DB = [
       "D": "None"
     },
     "answer": "D",
-    "explanation": "sort() ro'yxatni joyida tartiblaydi va None qaytaradi.",
+    "explanation": "sort() röyxatni joyida tartiblaydi va None qaytaradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91718,7 +91718,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagi kod nima chiqaradi?\nfor i in range(3):\n    for j in range(i):\n        print(j, end='')",
+    "question": "Quyidagi kod nima çiqaradi?\nfor i in range(3):\n    for j in range(i):\n        print(j, end='')",
     "image": null,
     "options": {
       "A": "001",
@@ -91754,7 +91754,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagi kod nima chiqaradi?\ndef g(a, L=[]):\n    L.append(a)\n    return L\ng(1)\nprint(g(2))",
+    "question": "Quyidagi kod nima çiqaradi?\ndef g(a, L=[]):\n    L.append(a)\n    return L\ng(1)\nprint(g(2))",
     "image": null,
     "options": {
       "A": "[1, 2]",
@@ -91763,7 +91763,7 @@ window.QUESTIONS_DB = [
       "D": "Xato"
     },
     "answer": "A",
-    "explanation": "Standart argument ro'yxati funksiya e'lonida bir marta yaratiladi va chaqiruvlar orasida saqlanadi.",
+    "explanation": "Standart argument röyxati funksiya eʼlonida bir marta yaratiladi va çaqiruvlar orasida saqlanadi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91808,7 +91808,7 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagi kod nima chiqaradi?\nprint({1, 2, 3} & {2, 3, 4} | {7})",
+    "question": "Quyidagi kod nima çiqaradi?\nprint({1, 2, 3} & {2, 3, 4} | {7})",
     "image": null,
     "options": {
       "A": "{2, 3, 7}",
@@ -91817,7 +91817,7 @@ window.QUESTIONS_DB = [
       "D": "{1, 2, 3, 4, 7}"
     },
     "answer": "A",
-    "explanation": "Kesishma {2, 3} va birlashma {7} bilan: {2, 3, 7}.",
+    "explanation": "Kesişma {2, 3} va birlaşma {7} bilan: {2, 3, 7}.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -91880,16 +91880,16 @@ window.QUESTIONS_DB = [
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagi kod nima chiqaradi?\ntry:\n    print(1 / 0)\nexcept ZeroDivisionError:\n    print('x')\nfinally:\n    print('y')",
+    "question": "Quyidagi kod nima çiqaradi?\ntry:\n    print(1 / 0)\nexcept ZeroDivisionError:\n    print('x')\nfinally:\n    print('y')",
     "image": null,
     "options": {
       "A": "x\ny",
       "B": "x",
-      "C": "Xato chiqadi",
+      "C": "Xato çiqadi",
       "D": "y"
     },
     "answer": "A",
-    "explanation": "Avval except, so'ng finally bloki ishlaydi.",
+    "explanation": "Avval except, söng finally bloki işlaydi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96289,17 +96289,17 @@ window.QUESTIONS_DB = [
     "id": "auth-ona-m11-1-s11",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Funksional savodxonlik va matn bilan ishlashning zamonaviy strategiyalari",
-    "question": "PISA uslubidagi infografik matn bilan ishlashda o'quvchidan eng avval nima talab qilinadi?",
+    "topic": "KRS 11-mavzu: Funksional savodxonlik va matn bilan işlaşning zamonaviy strategiyalari",
+    "question": "PISA uslubidagi infografik matn bilan işlaşda öquvçidan eng avval nima talab qilinadi?",
     "image": null,
     "options": {
-      "A": "Infografikadagi rasmlar sonini sanash",
-      "B": "Elementlar bog'lanishini aniqlab talqin qilish",
-      "C": "Matnni so'zma-so'z daftarga ko'chirish",
-      "D": "Infografikani to'liq yoddan aytib berish"
+      "A": "Infografikadagi rasmlar sonini sanaş",
+      "B": "Elementlar boğlanişini aniqlab talqin qiliş",
+      "C": "Matnni sözma-söz daftarga köçiriş",
+      "D": "Infografikani töliq yoddan aytib beriş"
     },
     "answer": "B",
-    "explanation": "Funksional savodxonlik ma'lumotni talqin qilishni o'z ichiga oladi.",
+    "explanation": "Funksional savodxonlik maʼlumotni talqin qilişni öz içiga oladi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -96307,14 +96307,14 @@ window.QUESTIONS_DB = [
     "id": "auth-ona-m11-2-s11",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Funksional savodxonlik va matn bilan ishlashning zamonaviy strategiyalari",
-    "question": "Close Reading (yaqin o'qish) ning asosiy maqsadi qaysi?",
+    "topic": "KRS 11-mavzu: Funksional savodxonlik va matn bilan işlaşning zamonaviy strategiyalari",
+    "question": "Close Reading (yaqin öqiş) ning asosiy maqsadi qaysi?",
     "image": null,
     "options": {
-      "A": "Matnni qisqartirib qayta aytish",
-      "B": "Matn vositalari va dalillarini chuqur tahlil qilish",
-      "C": "Matnning o'zini to'liq yodlash",
-      "D": "Matnga tez ko'z yugurtirib chiqish"
+      "A": "Matnni qisqartirib qayta aytiş",
+      "B": "Matn vositalari va dalillarini çuqur tahlil qiliş",
+      "C": "Matnning özini töliq yodlaş",
+      "D": "Matnga tez köz yugurtirib çiqiş"
     },
     "answer": "B",
     "explanation": "Close Reading matn tafsilotlarini diqqat bilan tahlil qiladi.",
@@ -96325,17 +96325,17 @@ window.QUESTIONS_DB = [
     "id": "auth-ona-m11-3-s11",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Funksional savodxonlik va matn bilan ishlashning zamonaviy strategiyalari",
-    "question": "Deep Reading (chuqur o'qish) strategiyasida matn nimaga bog'lanadi?",
+    "topic": "KRS 11-mavzu: Funksional savodxonlik va matn bilan işlaşning zamonaviy strategiyalari",
+    "question": "Deep Reading (çuqur öqiş) strategiyasida matn nimaga boğlanadi?",
     "image": null,
     "options": {
-      "A": "Matn hajmi va bet soniga",
-      "B": "Imlo qoidalarini tekshirishga",
+      "A": "Matnning hajmi, bet va satrlar soniga",
+      "B": "Imlo qoidalarini tekşirişga",
       "C": "Hayotiy tajriba va tarixiy kontekstga",
-      "D": "Lug'atdagi so'z ma'nolariga"
+      "D": "Luğatdagi söz maʼnolariga"
     },
     "answer": "C",
-    "explanation": "Deep Reading kengroq kontekstda anglashni nazarda tutadi.",
+    "explanation": "Deep Reading kengroq kontekstda anglaşni nazarda tutadi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -96343,17 +96343,17 @@ window.QUESTIONS_DB = [
     "id": "auth-ona-m11-4-s11",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Funksional savodxonlik va matn bilan ishlashning zamonaviy strategiyalari",
-    "question": "Publitsistik matnni uslub jihatidan tahlil qilishda qaysi belgi muhim?",
+    "topic": "KRS 11-mavzu: Funksional savodxonlik va matn bilan işlaşning zamonaviy strategiyalari",
+    "question": "Publitsistik matnni uslub jihatidan tahlil qilişda qaysi belgi muhim?",
     "image": null,
     "options": {
-      "A": "Dolzarb muammoga ta'sirchan munosabat",
-      "B": "Gaplarning juda qisqa bo'lishi",
-      "C": "Badiiy tasvir vositalarining ko'pligi",
-      "D": "Mavzuning tarixiy bo'lishi"
+      "A": "Dolzarb muammoga taʼsirçan munosabat",
+      "B": "Gaplarning juda qisqa bölişi",
+      "C": "Badiiy tasvir vositalarining köpligi",
+      "D": "Mavzuning tarixiy bölişi"
     },
     "answer": "A",
-    "explanation": "Publitsistika ijtimoiy muammoga ta'sirchan munosabat bildiradi.",
+    "explanation": "Publitsistika ijtimoiy muammoga taʼsirçan munosabat bildiradi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -96361,17 +96361,17 @@ window.QUESTIONS_DB = [
     "id": "auth-ona-m11-5-s11",
     "subject": "Ona tili",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Funksional savodxonlik va matn bilan ishlashning zamonaviy strategiyalari",
-    "question": "Gazeta maqolasidagi fakt va fikrni ajratishga o'rgatish o'quvchida nimani rivojlantiradi?",
+    "topic": "KRS 11-mavzu: Funksional savodxonlik va matn bilan işlaşning zamonaviy strategiyalari",
+    "question": "Gazeta maqolasidagi fakt va fikrni ajratişga örgatiş öquvçida nimani rivojlantiradi?",
     "image": null,
     "options": {
-      "A": "Tanqidiy fikrlashni",
-      "B": "Tez yozish ko'nikmasini",
-      "C": "Imlo savodxonligini yagona",
-      "D": "Chiroyli yozuv madaniyatini"
+      "A": "Tanqidiy fikrlaşni",
+      "B": "Tez yoziş könikmasini",
+      "C": "Imlo savodxonligining barqarorligini",
+      "D": "Çiroyli yozuv madaniyatini"
     },
     "answer": "A",
-    "explanation": "Fakt va fikrni farqlash tanqidiy fikrlashning asosi.",
+    "explanation": "Fakt va fikrni farqlaş tanqidiy fikrlaşning asosi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -96380,16 +96380,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi gapda ega otlashgan sifat bilan ifodalangan?",
+    "question": "Qaysi gapda ega otlaşgan sifat bilan ifodalangan?",
     "image": null,
     "options": {
-      "A": "Yaxshilar yaxshi, yomonlar yomon bo'lib qoladi.",
-      "B": "Daryo bo'yida qushlar sayradi.",
-      "C": "Kitob o'qish – eng foydali mashg'ulot.",
+      "A": "Yaxşilar yaxşi, yomonlar yomon bölib qoladi.",
+      "B": "Daryo böyida quşlar sayradi.",
+      "C": "Kitob öqiş – eng foydali maşğulot.",
       "D": "Biz bugun maktabga erta keldik."
     },
     "answer": "A",
-    "explanation": "Birinchi gapda «yaxshilar», «yomonlar» sifatlar otlashib ega vazifasida kelgan.",
+    "explanation": "Birinçi gapda «yaxşilar», «yomonlar» sifatlar otlaşib ega vazifasida kelgan.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96398,16 +96398,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "«Ko'z» so'zi qaysi gapda ko'chma ma'noda qo'llangan?",
+    "question": "«Köz» sözi qaysi gapda köçma maʼnoda qöllangan?",
     "image": null,
     "options": {
-      "A": "Ko'zingni yum, tush ko'rasan.",
-      "B": "Ustozning so'zlari uning ko'zini ochdi.",
-      "C": "Ko'zimga chang kirdi.",
-      "D": "Bolaning ko'zi og'riyapti."
+      "A": "Közingni yum, tuş körasan.",
+      "B": "Ustozning sözlari uning közini oçdi.",
+      "C": "Közimga çang kirib, uzoq vaqt açişdi.",
+      "D": "Bolaning közi oğriyapti."
     },
     "answer": "B",
-    "explanation": "Ko'zini ochmoq – haqiqatni anglatmoq ma'nosidagi frazeologizm.",
+    "explanation": "Közini oçmoq – haqiqatni anglatmoq maʼnosidagi frazeologizm.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96416,16 +96416,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi qatorda barcha so'zlar tub emas, yasama?",
+    "question": "Qaysi qatorda barça sözlar tub emas, yasama?",
     "image": null,
     "options": {
-      "A": "Maktab, daftar, qo'ng'iroq",
-      "B": "Ishchi, bilimdon, kitobxon",
-      "C": "Ko'z, tosh, qalam",
-      "D": "Tuz, non, osh"
+      "A": "Maktab, daftar, qönğiroq",
+      "B": "Işçi, bilimdon, kitobxon",
+      "C": "Köz, toş, qalam",
+      "D": "Tuz, non, oş"
     },
     "answer": "B",
-    "explanation": "-chi, -dor/-don, -xon qo'shimchalari bilan yasalgan.",
+    "explanation": "-çi, -dor/-don, -xon qöşimçalari bilan yasalgan.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96434,16 +96434,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi so'zda tovush tushishi hodisasi kuzatiladi?",
+    "question": "Qaysi sözda tovuş tuşişi hodisasi kuzatiladi?",
     "image": null,
     "options": {
       "A": "Qalam → qalamlar",
       "B": "Kitob → kitobim",
-      "C": "Og'iz → og'zi",
+      "C": "Oğiz → oğzi",
       "D": "Bola → bolalar"
     },
     "answer": "C",
-    "explanation": "Og'iz → og'zi: unli tovush tushgan.",
+    "explanation": "Oğiz → oğzi: unli tovuş tuşgan.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96470,16 +96470,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "«Bahor keldi, daraxtlar gullay boshladi» gapi qaysi turga kiradi?",
+    "question": "«Bahor keldi, daraxtlar gullay boşladi» gapi qaysi turga kiradi?",
     "image": null,
     "options": {
-      "A": "Sodda yoyiq gap",
-      "B": "Ergash gapli qo'shma gap",
-      "C": "Sodda yig'iq gap",
-      "D": "Bog'lovchisiz qo'shma gap"
+      "A": "Uyuşiq kesimli sodda yoyiq gap",
+      "B": "Ergaş gapli qöşma gap",
+      "C": "Sodda yiğiq gap",
+      "D": "Boğlovçisiz qöşma gap"
     },
     "answer": "D",
-    "explanation": "Ikki sodda gap bog'lovchisiz birikkan.",
+    "explanation": "Ikki sodda gap boğlovçisiz birikkan.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96488,16 +96488,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi qatorda ravish otdan yasalgan?",
+    "question": "Qaysi qatorda raviş otdan yasalgan?",
     "image": null,
     "options": {
       "A": "Juda, nihoyatda",
-      "B": "Chiroyli, yaxshi",
+      "B": "Çiroyli, yaxşi",
       "C": "Tez, sekin",
-      "D": "Kechasi, kunduzi"
+      "D": "Keçasi, kunduzi"
     },
     "answer": "D",
-    "explanation": "Kecha+si, kunduz+i: otdan yasalgan ravishlar.",
+    "explanation": "Keça+si, kunduz+i: otdan yasalgan ravişlar.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96506,16 +96506,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi gapda -gan qo'shimchasi sifatdosh yasagan?",
+    "question": "Qaysi gapda -gan qöşimçasi sifatdoş yasagan?",
     "image": null,
     "options": {
-      "A": "Biz o'qigan edik.",
+      "A": "Biz bu kitobni öqigan edik.",
       "B": "Kelgan mehmonni kutib oldik.",
-      "C": "U kecha kelgan.",
+      "C": "U keça kelgan.",
       "D": "Ular ketgan ekan."
     },
     "answer": "B",
-    "explanation": "«Kelgan mehmon»da sifatdosh aniqlovchi vazifasida.",
+    "explanation": "«Kelgan mehmon»da sifatdoş aniqlovçi vazifasida.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96524,16 +96524,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi so'zning imlosi to'g'ri?",
+    "question": "Qaysi sözning imlosi töğri?",
     "image": null,
     "options": {
-      "A": "Mano'",
-      "B": "Ma'no",
+      "A": "Manö",
+      "B": "Maʼno",
       "C": "Mano",
-      "D": "Man'o"
+      "D": "Manʼo"
     },
     "answer": "B",
-    "explanation": "Ma'no – tutuq belgisi a dan keyin yoziladi.",
+    "explanation": "Maʼno – tutuq belgisi a dan keyin yoziladi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96542,16 +96542,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "«Qo'l» so'zi qaysi birikmada o'z ma'nosida qo'llangan?",
+    "question": "«Qöl» sözi qaysi birikmada öz maʼnosida qöllangan?",
     "image": null,
     "options": {
-      "A": "Qo'li uzun odam",
-      "B": "Qo'li ochiq inson",
-      "C": "Qo'li gul usta",
-      "D": "Qo'l soat"
+      "A": "Qöli uzun odam",
+      "B": "Qöli oçiq inson",
+      "C": "Qöli gul usta",
+      "D": "Qöl soat"
     },
     "answer": "D",
-    "explanation": "Qo'l soat – to'g'ri ma'no; qolganlari frazeologik ma'noda.",
+    "explanation": "Qöl soat – töğri maʼno; qolganlari frazeologik maʼnoda.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96578,16 +96578,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "PISA o'qish savodxonligi doirasida matndan axborot topish ko'nikmasi qaysi savolda sinaladi?",
+    "question": "PISA öqiş savodxonligi doirasida matndan axborot topiş könikmasi qaysi savolda sinaladi?",
     "image": null,
     "options": {
-      "A": "Matnda berilgan aniq ma'lumotni toping",
-      "B": "Matn asosida o'z fikringizni yozing",
-      "C": "Muallifning pozitsiyasini baholang",
+      "A": "Matnda berilgan aniq maʼlumotni toping",
+      "B": "Matn asosida öz fikringizni yozing",
+      "C": "Matn muallifining pozitsiyasini asoslab baholang",
       "D": "Matnga sarlavha toping"
     },
     "answer": "A",
-    "explanation": "Axborotni topish – eng pastki, lekin asosiy daraja.",
+    "explanation": "Axborotni topiş – eng pastki, lekin asosiy daraja.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96632,7 +96632,7 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi qatorda so'z tarkibi to'g'ri ajratilgan?",
+    "question": "Qaysi qatorda söz tarkibi töğri ajratilgan?",
     "image": null,
     "options": {
       "A": "Kitob-lar-imiz-ga",
@@ -96641,7 +96641,7 @@ window.QUESTIONS_DB = [
       "D": "Kitoblar-imizga"
     },
     "answer": "A",
-    "explanation": "Kitob (o'zak) + lar + imiz + ga.",
+    "explanation": "Kitob (özak) + lar + imiz + ga.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96650,16 +96650,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "«Yer yuzida tinchlik bo'lsin» gapi mazmuniga ko'ra qaysi turga kiradi?",
+    "question": "«Yer yuzida tinçlik bölsin» gapi mazmuniga köra qaysi turga kiradi?",
     "image": null,
     "options": {
-      "A": "So'roq gap",
-      "B": "Istak-xohish gap",
+      "A": "Ritorik söroq gap",
+      "B": "Istak-xohiş gap",
       "C": "Darak gap",
       "D": "Buyruq gap"
     },
     "answer": "B",
-    "explanation": "Tilak ifodalanadi – istak-xohish.",
+    "explanation": "Tilak ifodalanadi – istak-xohiş.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96668,16 +96668,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi so'z ko'p ma'noli emas, bir ma'noli (termin)?",
+    "question": "Qaysi söz köp maʼnoli emas, bir maʼnoli (termin)?",
     "image": null,
     "options": {
-      "A": "Tosh",
+      "A": "Toş",
       "B": "Yuz",
-      "C": "Ko'z",
+      "C": "Köz",
       "D": "Gipotenuza"
     },
     "answer": "D",
-    "explanation": "Termin bir ma'noli bo'ladi.",
+    "explanation": "Termin bir maʼnoli böladi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96758,16 +96758,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi gapda ma'lumot faktga emas, fikrga asoslangan?",
+    "question": "Qaysi gapda maʼlumot faktga emas, fikrga asoslangan?",
     "image": null,
     "options": {
-      "A": "Kitob 2024-yilda chiqqan.",
-      "B": "Kitobni Alisher yozgan.",
+      "A": "Kitob 2024-yilda çiqqan.",
+      "B": "Kitobni Alişer yozgan.",
       "C": "Bu kitob juda zerikarli.",
       "D": "Kitob 200 bet."
     },
     "answer": "C",
-    "explanation": "Baholovchi fikr sub'yektiv.",
+    "explanation": "Baholovçi fikr subʼyektiv.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96830,7 +96830,7 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi so'z leksik jihatdan eskirgan (tarixiy) so'z hisoblanadi?",
+    "question": "Qaysi söz leksik jihatdan eskirgan (tarixiy) söz hisoblanadi?",
     "image": null,
     "options": {
       "A": "Amir",
@@ -96839,7 +96839,7 @@ window.QUESTIONS_DB = [
       "D": "Daftar"
     },
     "answer": "A",
-    "explanation": "Amir – tarixiy so'z (hukmdor unvoni).",
+    "explanation": "Amir – tarixiy söz (hukmdor unvoni).",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96884,16 +96884,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi gapda ko'makchi vositali to'ldiruvchi bor?",
+    "question": "Qaysi gapda kömakçi vositali töldiruvçi bor?",
     "image": null,
     "options": {
-      "A": "U do'stida qoldi.",
-      "B": "U do'stini ko'rdi.",
-      "C": "U do'sti bilan keldi.",
-      "D": "U do'stiga bordi."
+      "A": "U döstida qoldi.",
+      "B": "U döstini kördi.",
+      "C": "U dösti bilan keldi.",
+      "D": "U döstiga bordi."
     },
     "answer": "C",
-    "explanation": "«bilan» ko'makchisi bilan birga kelgan vositali to'ldiruvchi.",
+    "explanation": "«bilan» kömakçisi bilan birga kelgan vositali töldiruvçi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96920,16 +96920,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi gapda kesim nisbat shakliga ega?",
+    "question": "Qaysi gapda kesim özlik nisbatida qöllangan?",
     "image": null,
     "options": {
       "A": "Bola keldi.",
       "B": "Bola yuvindi.",
-      "C": "Bola o'qidi.",
+      "C": "Bola öqidi.",
       "D": "Bola yozdi."
     },
     "answer": "B",
-    "explanation": "Yuvin – o'zlik nisbati.",
+    "explanation": "«Yuvindi» feʼli -n qöşimçasi bilan özlik nisbatida: harakat bajaruvçining öziga qaytadi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -96956,16 +96956,16 @@ window.QUESTIONS_DB = [
     "subject": "Ona tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi gapda qizil to'lqinli chiziq bilan ajratilgan «yangi» so'zi qaysi gap bo'lagi?",
+    "question": "Rasmdagi gapda qizil tölqinli çiziq bilan ajratilgan «yangi» sözi qaysi gap bölagi?",
     "image": "assets/questions/s11_ona_aniqlovchi.svg",
     "options": {
-      "A": "Aniqlovchi",
+      "A": "Aniqlovçi",
       "B": "Ega",
-      "C": "To'ldiruvchi",
+      "C": "Töldiruvçi",
       "D": "Hol"
     },
     "answer": "A",
-    "explanation": "«Yangi» — «qanday kitob?» so'rog'iga javob beradi va «kitob»ni aniqlaydi: aniqlovchi.",
+    "explanation": "«Yangi» — «qanday kitob?» söroğiga javob beradi va «kitob»ni aniqlaydi: aniqlovçi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -97009,17 +97009,17 @@ window.QUESTIONS_DB = [
     "id": "auth-eng-m11-1-s11",
     "subject": "English",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: O'quvchilarning til ko'nikmalari va mediatsiya kompetensiyalarini rivojlantirish texnologiyasi",
+    "topic": "KRS 11-mavzu: Öquvçilarning til könikmalari va mediatsiya kompetensiyalarini rivojlantiriş texnologiyasi",
     "question": "CEFR da mediatsiya kompetensiyasi nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Faqat og'zaki nutqni baholab borish",
-      "B": "Grammatik qoidalarni yodlab olish",
-      "C": "Matnni so'zma-so'z tarjima qilib berish",
-      "D": "Ma'lumotni qayta ifodalab, tushunishga ko'maklashish"
+      "A": "Faqat oğzaki nutqni baholab boriş",
+      "B": "Grammatik qoidalarni yodlab oliş",
+      "C": "Matnni sözma-söz, tartibi bilan töliq tarjima qilib beriş",
+      "D": "Maʼlumotni qayta ifodalab, tuşunişga kömaklaşiş"
     },
     "answer": "D",
-    "explanation": "Mediatsiya — tushunish va tushuntirishga ko'maklashish.",
+    "explanation": "Mediatsiya — tuşuniş va tuşuntirişga kömaklaşiş.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -97027,17 +97027,17 @@ window.QUESTIONS_DB = [
     "id": "auth-eng-m11-2-s11",
     "subject": "English",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: O'quvchilarning til ko'nikmalari va mediatsiya kompetensiyalarini rivojlantirish texnologiyasi",
-    "question": "Mediatsiya mashqiga qaysi topshiriq eng yaxshi misol bo'ladi?",
+    "topic": "KRS 11-mavzu: Öquvçilarning til könikmalari va mediatsiya kompetensiyalarini rivojlantiriş texnologiyasi",
+    "question": "Mediatsiya maşqiga qaysi topşiriq eng yaxşi misol böladi?",
     "image": null,
     "options": {
-      "A": "So'zlarni alifbo tartibida yozib chiqish",
-      "B": "Matnni yoddan aytib berish uchun tayyorlash",
-      "C": "Diktant yozish va xatolarni sanash",
-      "D": "Matn mazmunini sinfdoshga o'z so'zlari bilan tushuntirish"
+      "A": "Sözlarni alifbo tartibida yozib, har biriga izohli gap tuzib çiqiş",
+      "B": "Matnni yoddan aytib beriş uçun tayyorlaş",
+      "C": "Diktant yoziş va xatolarni sanaş",
+      "D": "Matn mazmunini sinfdoşga öz sözlari bilan tuşuntiriş"
     },
     "answer": "D",
-    "explanation": "Matn mazmunini qayta ifodalash mediatsiyaning asosiy ko'rinishi.",
+    "explanation": "Matn mazmunini qayta ifodalaş mediatsiyaning asosiy körinişi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -97045,17 +97045,17 @@ window.QUESTIONS_DB = [
     "id": "auth-eng-m11-3-s11",
     "subject": "English",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: O'quvchilarning til ko'nikmalari va mediatsiya kompetensiyalarini rivojlantirish texnologiyasi",
-    "question": "Integratsiyalashgan ko'nikma topshirig'ining belgisi qaysi?",
+    "topic": "KRS 11-mavzu: Öquvçilarning til könikmalari va mediatsiya kompetensiyalarini rivojlantiriş texnologiyasi",
+    "question": "Integratsiyalaşgan könikma topşiriğining belgisi qaysi?",
     "image": null,
     "options": {
-      "A": "Tinglab, o'qib, so'ng mahsulot yaratish",
-      "B": "Bitta ko'nikmani alohida mashq qilish",
-      "C": "Faqat grammatik qoidani yodlash",
-      "D": "Faqat lug'at tarjimasini bajarish"
+      "A": "Tinglab, öqib, söng mahsulot yaratiş",
+      "B": "Bitta könikmani alohida maşq qiliş",
+      "C": "Faqat grammatik qoidani yodlaş",
+      "D": "Faqat luğat tarjimasini bajariş"
     },
     "answer": "A",
-    "explanation": "Integratsiyada bir necha ko'nikma birga ishlatiladi.",
+    "explanation": "Integratsiyada bir neça könikma birga işlatiladi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -97063,17 +97063,17 @@ window.QUESTIONS_DB = [
     "id": "auth-eng-m11-4-s11",
     "subject": "English",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: O'quvchilarning til ko'nikmalari va mediatsiya kompetensiyalarini rivojlantirish texnologiyasi",
-    "question": "Kommunikativ topshiriqni real hayotiy vaziyatga bog'lashdan maqsad nima?",
+    "topic": "KRS 11-mavzu: Öquvçilarning til könikmalari va mediatsiya kompetensiyalarini rivojlantiriş texnologiyasi",
+    "question": "Kommunikativ topşiriqni real hayotiy vaziyatga boğlaşdan maqsad nima?",
     "image": null,
     "options": {
-      "A": "Tilni haqiqiy maqsadda ishlatishni o'rgatish",
-      "B": "Dars vaqtini uzaytirib qo'yish",
-      "C": "Grammatikani chetga surib qo'yish",
-      "D": "Matn hajmini ko'paytirib berish"
+      "A": "Tilni haqiqiy maqsadda işlatişni örgatiş",
+      "B": "Dars vaqtini turli maşqlar hisobiga uzaytirib qöyiş",
+      "C": "Grammatikani çetga surib qöyiş",
+      "D": "Matn hajmini köpaytirib beriş"
     },
     "answer": "A",
-    "explanation": "Real vaziyat motivatsiya va amaliy ko'nikmani oshiradi.",
+    "explanation": "Real vaziyat motivatsiya va amaliy könikmani oşiradi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -97081,17 +97081,17 @@ window.QUESTIONS_DB = [
     "id": "auth-eng-m11-5-s11",
     "subject": "English",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: O'quvchilarning til ko'nikmalari va mediatsiya kompetensiyalarini rivojlantirish texnologiyasi",
-    "question": "Raqamli vositani til darsiga kiritishda pedagogik maqsadga muvofiqlik nimani bildiradi?",
+    "topic": "KRS 11-mavzu: Öquvçilarning til könikmalari va mediatsiya kompetensiyalarini rivojlantiriş texnologiyasi",
+    "question": "Raqamli vositani til darsiga kiritişda pedagogik maqsadga muvofiqlik nimani bildiradi?",
     "image": null,
     "options": {
-      "A": "Vosita eng yangi bo'lishini",
-      "B": "Vosita aniq natijaga xizmat qilishini",
-      "C": "Vosita ko'p funksiyali ekanini",
-      "D": "Vosita bepul tarqatilishini"
+      "A": "Vosita eng yangi bölişini",
+      "B": "Vosita aniq natijaga xizmat qilişini",
+      "C": "Vosita köp funksiyali ekanini",
+      "D": "Vosita bepul tarqatilişini"
     },
     "answer": "B",
-    "explanation": "Texnologiya o'quv maqsadiga bo'ysunadi.",
+    "explanation": "Texnologiya öquv maqsadiga böysunadi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -97248,7 +97248,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Content, Cognition, Communication, Culture",
-      "B": "Content, Context, Class, Control",
+      "B": "Content, Context, Classroom management, Control",
       "C": "Cognition, Control, Culture, Content",
       "D": "Culture, Class, Code, Communication"
     },
@@ -97304,7 +97304,7 @@ window.QUESTIONS_DB = [
       "A": "Relaying meaning between people or texts",
       "B": "Correcting students' grammar mistakes",
       "C": "Summarising poems in one language",
-      "D": "Only formal interpreting in courts"
+      "D": "Only formal interpreting in courts and offices"
     },
     "answer": "A",
     "explanation": "Mediation: relaying information, concepts, and collaboration.",
@@ -97427,7 +97427,7 @@ window.QUESTIONS_DB = [
     "question": "In a speaking assessment, «fluency» mainly refers to:",
     "image": null,
     "options": {
-      "A": "Use of only complex vocabulary",
+      "A": "Use of rare and very complex vocabulary only",
       "B": "Perfect pronunciation of every sound",
       "C": "Smooth flow of speech without hesitation",
       "D": "Speaking at the highest speed"
@@ -97466,7 +97466,7 @@ window.QUESTIONS_DB = [
       "A": "Unless I knew, I helped.",
       "B": "If I know, I will help.",
       "C": "If I had known, I would have helped.",
-      "D": "If I knew, I would help."
+      "D": "If I knew, I would help them."
     },
     "answer": "C",
     "explanation": "Inverted third conditional.",
@@ -97500,7 +97500,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Abbreviations like «gonna»",
-      "B": "Contractions and slang",
+      "B": "Contractions, slang and informal vocabulary",
       "C": "Direct questions to the reader",
       "D": "Passive constructions and nominalisation"
     },
@@ -99349,17 +99349,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tex-m11-1-s11",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Texnologiya fanida raqamli ta'lim texnologiyalaridan foydalanish",
-    "question": "Tinkercad dasturidan texnologiya darsida foydalanishning asosiy afzalligi nima?",
+    "topic": "KRS 11-mavzu: Texnologiya fanida raqamli taʼlim texnologiyalaridan foydalaniş",
+    "question": "Tinkercad dasturidan texnologiya darsida foydalanişning asosiy afzalligi nima?",
     "image": null,
     "options": {
-      "A": "Audio yozuvni tahrirlash",
-      "B": "Hujjatlarni arxivga joylash",
-      "C": "Material sarflamay 3D model loyihalash",
-      "D": "Matnli hujjatlarni tezda yozish"
+      "A": "Audio yozuvni tahrirlaş",
+      "B": "Hujjatlarni arxivga joylaş",
+      "C": "Material sarflamay 3D model loyihalaş",
+      "D": "Matnli hujjatlarni tezda yoziş"
     },
     "answer": "C",
-    "explanation": "Tinkercad virtual loyihalash muhiti.",
+    "explanation": "Tinkercad virtual loyihalaş muhiti.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -99367,14 +99367,14 @@ window.QUESTIONS_DB = [
     "id": "auth-tex-m11-2-s11",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Texnologiya fanida raqamli ta'lim texnologiyalaridan foydalanish",
-    "question": "Wokwi simulyatori qaysi maqsadda qo'llanadi?",
+    "topic": "KRS 11-mavzu: Texnologiya fanida raqamli taʼlim texnologiyalaridan foydalaniş",
+    "question": "Wokwi simulyatori qaysi maqsadda qöllanadi?",
     "image": null,
     "options": {
-      "A": "Rasmni siqish va o'zgartirish",
-      "B": "Elektron jadval yuritish",
-      "C": "Matnni tahrirlash va saqlash",
-      "D": "Arduino sxemasini virtual sinash"
+      "A": "Rasmni siqiş va özgartiriş",
+      "B": "Elektron jadval yuritiş",
+      "C": "Matnni tahrirlaş va saqlaş",
+      "D": "Arduino sxemasini virtual sinaş"
     },
     "answer": "D",
     "explanation": "Wokwi mikrokontroller loyihalarini simulyatsiya qiladi.",
@@ -99385,17 +99385,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tex-m11-3-s11",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Texnologiya fanida raqamli ta'lim texnologiyalaridan foydalanish",
-    "question": "Plickers vositasi darsda qanday ishlaydi?",
+    "topic": "KRS 11-mavzu: Texnologiya fanida raqamli taʼlim texnologiyalaridan foydalaniş",
+    "question": "Plickers vositasi darsda qanday işlaydi?",
     "image": null,
     "options": {
-      "A": "Har bir o'quvchi alohida smartfon ishlatadi",
-      "B": "Kartochkani o'qituvchi telefon bilan skanerlaydi",
-      "C": "Faqat og'zaki so'rov o'tkaziladi",
-      "D": "Natijani o'qituvchi qo'lda tekshiradi"
+      "A": "Har bir öquvçi alohida smartfon işlatadi",
+      "B": "Kartoçkani öqituvçi telefon bilan skanerlaydi",
+      "C": "Faqat oğzaki sörov ötkazilib, natija daftarga yoziladi",
+      "D": "Natijani öqituvçi qölda tekşiradi"
     },
     "answer": "B",
-    "explanation": "Plickers qurilmasiz o'quvchilarga ham qulay formativ vosita.",
+    "explanation": "Plickers qurilmasiz öquvçilarga ham qulay formativ vosita.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -99403,17 +99403,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tex-m11-4-s11",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Texnologiya fanida raqamli ta'lim texnologiyalaridan foydalanish",
-    "question": "Raqamli vositalardan foydalanishda akademik halollik qaysi talabni bildiradi?",
+    "topic": "KRS 11-mavzu: Texnologiya fanida raqamli taʼlim texnologiyalaridan foydalaniş",
+    "question": "Raqamli vositalardan foydalanişda akademik halollik qaysi talabni bildiradi?",
     "image": null,
     "options": {
-      "A": "AI natijasini o'z ishi deb ko'rsatish",
-      "B": "Hamma materialni nusxalab olish",
-      "C": "Topshiriqni boshqaga bajartirish",
-      "D": "Boshqa muallif ishini ko'rsatib foydalanish"
+      "A": "AI natijasini öz işi deb körsatib, topşirib yuboriş",
+      "B": "Internetdagi hamma materialni nusxalab töplab oliş",
+      "C": "Topşiriqni boşqa öquvçiga yaşirinça bajartiriş",
+      "D": "Boşqa muallif işini körsatib foydalaniş"
     },
     "answer": "D",
-    "explanation": "Mualliflik huquqiga rioya qilish — halollik talabi.",
+    "explanation": "Mualliflik huquqiga rioya qiliş — halollik talabi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -99421,17 +99421,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tex-m11-5-s11",
     "subject": "Texnologiya",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Texnologiya fanida raqamli ta'lim texnologiyalaridan foydalanish",
-    "question": "Mentimeter darsda eng yaxshi qaysi maqsadda ishlatiladi?",
+    "topic": "KRS 11-mavzu: Texnologiya fanida raqamli taʼlim texnologiyalaridan foydalaniş",
+    "question": "Mentimeter darsda eng yaxşi qaysi maqsadda işlatiladi?",
     "image": null,
     "options": {
-      "A": "Real vaqtda fikr yig'ish va ko'rsatish",
-      "B": "Katta hajmli fayllarni saqlash",
-      "C": "Uch o'lchamli modellarni chizish",
-      "D": "Videolarni tahrirlash va qirqish"
+      "A": "Real vaqtda fikr yiğiş va körsatiş",
+      "B": "Katta hajmli fayllarni saqlaş",
+      "C": "Uç ölçamli modellarni çiziş",
+      "D": "Videolarni tahrirlaş va qirqiş"
     },
     "answer": "A",
-    "explanation": "Mentimeter so'rov va fikr yig'ish vositasi.",
+    "explanation": "Mentimeter sörov va fikr yiğiş vositasi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -99461,13 +99461,13 @@ window.QUESTIONS_DB = [
     "question": "Padlet platformasining asosiy imkoniyati qaysi?",
     "image": null,
     "options": {
-      "A": "Virtual doskada fikr to'plash",
-      "B": "Audio yozib olish",
-      "C": "Kodni kompilyatsiya qilish",
-      "D": "Matematik formula yechish"
+      "A": "Virtual taxtada fikr töplaş",
+      "B": "Audio yozib oliş",
+      "C": "Kodni kompilyatsiya qiliş",
+      "D": "Matematik formula yeçiş"
     },
     "answer": "A",
-    "explanation": "Padlet – hamkorlikdagi virtual doska.",
+    "explanation": "Padlet – hamkorlikdagi virtual taxta.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99494,16 +99494,16 @@ window.QUESTIONS_DB = [
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Kahoot va Quizizz o'rtasidagi umumiy xususiyat qaysi?",
+    "question": "Kahoot va Quizizz örtasidagi umumiy xususiyat qaysi?",
     "image": null,
     "options": {
-      "A": "O'yin shaklidagi viktorina",
-      "B": "Kod yozish muhiti",
-      "C": "Video konferensiya vositasi",
-      "D": "3D bosma qurilma"
+      "A": "Öyin şaklidagi viktorina",
+      "B": "Dastur kodini yoziş va sinaş muhiti",
+      "C": "Video konferensiya ötkaziş vositasi",
+      "D": "Uç ölçamli bosma qurilma turi"
     },
     "answer": "A",
-    "explanation": "Ikkalasi ham gamifikatsiyalashgan test platformalari.",
+    "explanation": "Ikkalasi ham gamifikatsiyalaşgan test platformalari.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99551,7 +99551,7 @@ window.QUESTIONS_DB = [
     "question": "Canva dasturida asosan nima yaratiladi?",
     "image": null,
     "options": {
-      "A": "Ma'lumotlar bazasi",
+      "A": "Maʼlumotlar bazasi va uning sörovlari",
       "B": "Kompyuter dasturi",
       "C": "Poster, taqdimot, infografika",
       "D": "Operatsion tizim"
@@ -99566,16 +99566,16 @@ window.QUESTIONS_DB = [
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Sun'iy intellekt (AI) vositalaridan ta'limda foydalanishda asosiy qoida qaysi?",
+    "question": "Sunʼiy intellekt (AI) vositalaridan taʼlimda foydalanişda asosiy qoida qaysi?",
     "image": null,
     "options": {
-      "A": "Natijani tekshirish, manbani ko'rsatish",
-      "B": "Shaxsiy ma'lumotni kiritish",
-      "C": "Nusxa ko'chirib topshirish",
-      "D": "Javobni so'zsiz qabul qilish"
+      "A": "Natijani tekşiriş, manbani körsatiş",
+      "B": "Şaxsiy maʼlumotni kiritiş",
+      "C": "Nusxa köçirib topşiriş",
+      "D": "Javobni tekşirmasdan töğri deb qabul qiliş"
     },
     "answer": "A",
-    "explanation": "AI natijalarini tekshirish shart.",
+    "explanation": "AI natijalarini tekşiriş şart.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99584,16 +99584,16 @@ window.QUESTIONS_DB = [
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Raqamli ta'lim texnologiyasida «formativ baholash» nima?",
+    "question": "Raqamli taʼlim texnologiyasida «formativ baholaş» nima?",
     "image": null,
     "options": {
-      "A": "Yozma ish natijasi",
+      "A": "Çorak yakunidagi yozma iş natijasi",
       "B": "Yil oxiridagi imtihon",
-      "C": "Baho qo'ymaslik tizimi",
-      "D": "O'rganish davridagi baholash"
+      "C": "Baho qöymaslik tizimi",
+      "D": "Örganiş davridagi baholaş"
     },
     "answer": "D",
-    "explanation": "Formativ baholash o'rganishni yo'naltiradi.",
+    "explanation": "Formativ baholaş örganişni yönaltiradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99602,7 +99602,7 @@ window.QUESTIONS_DB = [
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi vosita real vaqtda hamkorlikda hujjat tahrirlash imkonini beradi?",
+    "question": "Qaysi vosita real vaqtda hamkorlikda hujjat tahrirlaş imkonini beradi?",
     "image": null,
     "options": {
       "A": "Paint dasturi",
@@ -99611,7 +99611,7 @@ window.QUESTIONS_DB = [
       "D": "Oddiy matn muharriri"
     },
     "answer": "B",
-    "explanation": "Google Docs bir vaqtda tahrirlash imkonini beradi.",
+    "explanation": "Google Docs bir vaqtda tahrirlaş imkonini beradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99620,7 +99620,7 @@ window.QUESTIONS_DB = [
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Arduino platformasida qaysi tarkibiy qism dastur ko'rsatmalarini bajaradi?",
+    "question": "Arduino platformasida qaysi tarkibiy qism dastur körsatmalarini bajaradi?",
     "image": null,
     "options": {
       "A": "Mikrokontroller",
@@ -99641,13 +99641,13 @@ window.QUESTIONS_DB = [
     "question": "Gamifikatsiya nima?",
     "image": null,
     "options": {
-      "A": "O'yin elementlarini kiritish",
-      "B": "Sport mashg'uloti",
-      "C": "O'yinni taqiqlash",
-      "D": "Video ko'rish"
+      "A": "Öyin elementlarini kiritiş",
+      "B": "Sport maşğuloti",
+      "C": "Öyinni taqiqlaş",
+      "D": "Darsda video körib, savollarga javob yoziş"
     },
     "answer": "A",
-    "explanation": "Gamifikatsiya motivatsiyani oshiradi.",
+    "explanation": "Gamifikatsiya motivatsiyani oşiradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99656,16 +99656,16 @@ window.QUESTIONS_DB = [
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Onlayn vositalarda shaxsiy ma'lumot xavfsizligi uchun nima qilish kerak?",
+    "question": "Onlayn vositalarda şaxsiy maʼlumot xavfsizligi uçun nima qiliş kerak?",
     "image": null,
     "options": {
-      "A": "Parolni do'stlarga aytib qo'yish",
-      "B": "Kuchli parol va 2 bosqichli tasdiq",
-      "C": "Parolsiz kirishni yoqish",
-      "D": "Bir parolni hamma joyda ishlatish"
+      "A": "Parolni döstlarga aytib qöyiş",
+      "B": "Kuçli parol va 2 bosqiçli tasdiq",
+      "C": "Parolsiz kirişni yoqiş",
+      "D": "Bir parolni hamma joyda işlatiş"
     },
     "answer": "B",
-    "explanation": "Kuchli parol va 2FA muhim.",
+    "explanation": "Kuçli parol va 2FA muhim.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99677,13 +99677,13 @@ window.QUESTIONS_DB = [
     "question": "QR-kodning asosiy vazifasi nima?",
     "image": null,
     "options": {
-      "A": "Tarmoq tezligini oshirish",
-      "B": "Havola yoki matnni tez skanerlab o'qish",
-      "C": "Hujjatni avtomatik tarjima qilish",
-      "D": "Qurilma xotirasini tozalash"
+      "A": "Tarmoq tezligini oşiriş",
+      "B": "Havola yoki matnni tez skanerlab öqiş",
+      "C": "Hujjatni avtomatik ravişda boşqa tilga tarjima qiliş",
+      "D": "Qurilma xotirasini tozalaş"
     },
     "answer": "B",
-    "explanation": "QR-kod axborot yoki havolani kamera orqali tez o'qishga imkon beradi.",
+    "explanation": "QR-kod axborot yoki havolani kamera orqali tez öqişga imkon beradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99695,10 +99695,10 @@ window.QUESTIONS_DB = [
     "question": "«Flipped classroom» (teskari sinf) modelida uyda nima qilinadi?",
     "image": null,
     "options": {
-      "A": "Yangi mavzuni videodan o'rganish",
-      "B": "Sinfni tozalash",
-      "C": "Nazorat ishi yozish",
-      "D": "Hech narsa qilmaslik"
+      "A": "Yangi mavzuni videodan örganiş",
+      "B": "Sinfda ötilgan maşqlarni qayta köçirib yoziş",
+      "C": "Nazorat işi yoziş",
+      "D": "Heç narsa qilmaslik"
     },
     "answer": "A",
     "explanation": "Nazariya uyda, amaliyot sinfda.",
@@ -99713,13 +99713,13 @@ window.QUESTIONS_DB = [
     "question": "Infografikaning asosiy afzalligi nima?",
     "image": null,
     "options": {
-      "A": "Rasmni chiqarib tashlash",
-      "B": "Matnni uzaytirish",
-      "C": "Murakkab ma'lumotni ko'rgazmali berish",
-      "D": "Bezakni ko'paytirish"
+      "A": "Rasmlarni çiqarib, faqat matnni qoldiriş",
+      "B": "Matnni batafsilroq qilib, ança uzaytiriş",
+      "C": "Murakkab maʼlumotni körgazmali beriş",
+      "D": "Sahifadagi bezak elementlarini köpaytiriş"
     },
     "answer": "C",
-    "explanation": "Infografika axborotni vizual soddalashtiradi.",
+    "explanation": "Infografika axborotni vizual soddalaştiradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99728,16 +99728,16 @@ window.QUESTIONS_DB = [
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ta'limda LMS (o'quv boshqaruv tizimi) vazifasi qaysi?",
+    "question": "Taʼlimda LMS (öquv boşqaruv tizimi) vazifasi qaysi?",
     "image": null,
     "options": {
-      "A": "Fayllarni o'chirish",
-      "B": "Ovoz yozish dasturi",
-      "C": "Kurs va baholarni boshqarish",
-      "D": "Video ko'rish xizmati"
+      "A": "Kompyuterdagi keraksiz fayllarni öçiriş",
+      "B": "Dars davomida ovoz yozib oliş dasturi",
+      "C": "Kurs va baholarni boşqariş",
+      "D": "Köngiloçar videolarni köriş xizmati"
     },
     "answer": "C",
-    "explanation": "LMS ta'lim jarayonini markazlashtiradi.",
+    "explanation": "LMS taʼlim jarayonini markazlaştiradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99746,7 +99746,7 @@ window.QUESTIONS_DB = [
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi tarozi (shkala 0 dan 5 kg gacha, har bir bo'linma 0,25 kg) mil qaysi massani ko'rsatmoqda?",
+    "question": "Rasmdagi tarozi (şkala 0 dan 5 kg gaça, har bir bölinma 0,25 kg) mil qaysi massani körsatmoqda?",
     "image": "assets/questions/s11_tex_tarozi.svg",
     "options": {
       "A": "1 kg",
@@ -99755,7 +99755,7 @@ window.QUESTIONS_DB = [
       "D": "1,5 kg"
     },
     "answer": "D",
-    "explanation": "Mil 6-bo'linmada turibdi: 6 · 0,25 = 1,5 kg.",
+    "explanation": "Mil 6-bölinmada turibdi: 6 · 0,25 = 1,5 kg.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99764,16 +99764,16 @@ window.QUESTIONS_DB = [
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi elektr zanjirida kalit ochiq turibdi. Lampochka yonadimi?",
+    "question": "Rasmdagi elektr zanjirida kalit oçiq turibdi. Lampoçka yonadimi?",
     "image": "assets/questions/s11_tex_zanjir.svg",
     "options": {
-      "A": "Yonmaydi, chunki zanjir uzilgan",
-      "B": "Yonadi, chunki batareya ulangan",
-      "C": "Yonadi, lekin xira",
-      "D": "Faqat kalit yopilgandan keyin sovuydi"
+      "A": "Yonmaydi, çunki zanjir uzilgan",
+      "B": "Yonadi, çunki batareya zanjirga ulab qöyilgan",
+      "C": "Yonadi, lekin kalit oçiqligi sabab juda xira",
+      "D": "Yonadi, çunki kalit faqat tok kuçini kamaytiradi"
     },
     "answer": "A",
-    "explanation": "Kalit ochiq bo'lsa, zanjir uzilgan va tok o'tmaydi — lampochka yonmaydi.",
+    "explanation": "Kalit oçiq bölsa, zanjir uzilgan va tok ötmaydi — lampoçka yonmaydi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99782,7 +99782,7 @@ window.QUESTIONS_DB = [
     "subject": "Texnologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi kvadrat shaklidagi mato bo'lagining yuzi necha kvadrat sm?",
+    "question": "Rasmdagi kvadrat şaklidagi mato bölagining yuzi neça kvadrat sm?",
     "image": "assets/questions/s11_tex_kvadrat.svg",
     "options": {
       "A": "60",
@@ -99799,12 +99799,12 @@ window.QUESTIONS_DB = [
     "id": "auth-tas-m11-1-s11",
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Ergonomik va bionik yondashuvlar asosida zamonaviy dizayn ta'limi",
-    "question": "Ergonomik dizayn tamoyiliga ko'ra o'quv xonasidagi parta balandligi qanday tanlanadi?",
+    "topic": "KRS 11-mavzu: Ergonomik va bionik yondaşuvlar asosida zamonaviy dizayn taʼlimi",
+    "question": "Ergonomik dizayn tamoyiliga köra öquv xonasidagi parta balandligi qanday tanlanadi?",
     "image": null,
     "options": {
-      "A": "O'quvchi bo'yiga mos qilib",
-      "B": "Eng og'ir variantni tanlab",
+      "A": "Öquvçi böyiga mos qilib",
+      "B": "Eng oğir variantni tanlab",
       "C": "Eng arzon narxdagisini tanlab",
       "D": "Eng rangli variantni tanlab"
     },
@@ -99817,17 +99817,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tas-m11-2-s11",
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Ergonomik va bionik yondashuvlar asosida zamonaviy dizayn ta'limi",
-    "question": "Bionik yondashuvda dizayner ilhomni qayerdan oladi?",
+    "topic": "KRS 11-mavzu: Ergonomik va bionik yondaşuvlar asosida zamonaviy dizayn taʼlimi",
+    "question": "Bionik yondaşuvda dizayner ilhomni qayerdan oladi?",
     "image": null,
     "options": {
       "A": "Reklama bannerlari namunalaridan",
-      "B": "Tabiat shakllari va tuzilmalaridan",
+      "B": "Tabiat şakllari va tuzilmalaridan",
       "C": "Eski dizayn uslublaridan faqat",
-      "D": "Texnik chizmalar to'plamidan"
+      "D": "Texnik çizmalar va andozalar töplamidan"
     },
     "answer": "B",
-    "explanation": "Bionika tabiat yechimlariga tayanadi.",
+    "explanation": "Bionika tabiat yeçimlariga tayanadi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -99835,17 +99835,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tas-m11-3-s11",
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Ergonomik va bionik yondashuvlar asosida zamonaviy dizayn ta'limi",
-    "question": "Logotip yaratishda eng muhim talab qaysi?",
+    "topic": "KRS 11-mavzu: Ergonomik va bionik yondaşuvlar asosida zamonaviy dizayn taʼlimi",
+    "question": "Logotip yaratişda eng muhim talab qaysi?",
     "image": null,
     "options": {
-      "A": "Sodda, esda qolarli va funksional bo'lishi",
-      "B": "Murakkab tafsilotlar ko'p bo'lishi",
-      "C": "Faqat harflardan tuzilgan bo'lishi",
-      "D": "Imkon qadar ko'p rang ishlatilishi"
+      "A": "Sodda, esda qolarli va funksional bölişi",
+      "B": "Murakkab tafsilot va bezaklar köp bölişi",
+      "C": "Faqat harflardan tuzilgan bölişi",
+      "D": "Imkon qadar köp rang işlatilişi"
     },
     "answer": "A",
-    "explanation": "Samarali logotip sodda va tanib olinadigan bo'ladi.",
+    "explanation": "Samarali logotip sodda va tanib olinadigan böladi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -99853,17 +99853,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tas-m11-4-s11",
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Ergonomik va bionik yondashuvlar asosida zamonaviy dizayn ta'limi",
-    "question": "Rang uyg'unligini tanlashda dizayner nimani birinchi hisobga oladi?",
+    "topic": "KRS 11-mavzu: Ergonomik va bionik yondaşuvlar asosida zamonaviy dizayn taʼlimi",
+    "question": "Rang uyğunligini tanlaşda dizayner nimani birinçi hisobga oladi?",
     "image": null,
     "options": {
       "A": "Rangning bozordagi narxini",
-      "B": "Mo'yqalam turini va o'lchamini",
-      "C": "Bo'yoq ishlab chiqaruvchisini",
+      "B": "Möyqalam turini va ölçamini",
+      "C": "Böyoq işlab çiqaruvçisini",
       "D": "Auditoriya va asar vazifasini"
     },
     "answer": "D",
-    "explanation": "Rang vazifaga mos bo'lishi kerak.",
+    "explanation": "Rang vazifaga mos bölişi kerak.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -99871,17 +99871,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tas-m11-5-s11",
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Ergonomik va bionik yondashuvlar asosida zamonaviy dizayn ta'limi",
-    "question": "Sun'iy intellekt vositasidan dizayn ta'limida foydalanishda o'quvchiga nima tavsiya etiladi?",
+    "topic": "KRS 11-mavzu: Ergonomik va bionik yondaşuvlar asosida zamonaviy dizayn taʼlimi",
+    "question": "Sunʼiy intellekt vositasidan dizayn taʼlimida foydalanişda öquvçiga nima tavsiya etiladi?",
     "image": null,
     "options": {
-      "A": "Natijani tahlil qilib o'z g'oyasi bilan boyitish",
-      "B": "Barcha topshiriqni shu vositada bajarish",
-      "C": "Tayyor natijani o'z ishi deb topshirish",
-      "D": "Eskiz ishlashdan butunlay voz kechish"
+      "A": "Natijani tahlil qilib öz ğoyasi bilan boyitiş",
+      "B": "Barça topşiriqni şu vositada bajariş",
+      "C": "Tayyor natijani öz işi deb topşiriş",
+      "D": "Eskiz işlaşdan butunlay voz keçiş"
     },
     "answer": "A",
-    "explanation": "AI yordamchi vosita; mualliflik va tahlil o'quvchida.",
+    "explanation": "AI yordamçi vosita; mualliflik va tahlil öquvçida.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -99926,16 +99926,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagilardan qaysi biri bionik yechimga misol?",
+    "question": "Quyidagilardan qaysi biri bionik yeçimga misol?",
     "image": null,
     "options": {
-      "A": "Oddiy yog'och stul",
-      "B": "Metall tayoqcha",
-      "C": "Gekkon oyog'idan ilhomlangan lenta",
-      "D": "Rangli qog'oz varag'i"
+      "A": "Randalab silliqlangan oddiy stul",
+      "B": "Metall tayoqça",
+      "C": "Gekkon oyoğidan ilhomlangan lenta",
+      "D": "Rangli qoğoz varaği"
     },
     "answer": "C",
-    "explanation": "Gekkon oyog'i asosidagi yopishqoq material.",
+    "explanation": "Gekkon oyoği asosidagi yopişqoq material.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99947,13 +99947,13 @@ window.QUESTIONS_DB = [
     "question": "Kompozitsiyada «muvozanat» nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Bitta rangni qo'llash",
+      "A": "Butun işda faqat bitta rangni qöllaş",
       "B": "Elementlar vizual tengligi",
-      "C": "Chiziq ishlatish",
-      "D": "Tasvirni kichraytirish"
+      "C": "Çiziq işlatiş",
+      "D": "Tasvirni kiçraytiriş"
     },
     "answer": "B",
-    "explanation": "Muvozanat – vizual og'irlik taqsimoti.",
+    "explanation": "Muvozanat – vizual oğirlik taqsimoti.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99962,16 +99962,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi ranglar to'ldiruvchi (komplementar) juftlik hisoblanadi?",
+    "question": "Qaysi ranglar töldiruvçi (komplementar) juftlik hisoblanadi?",
     "image": null,
     "options": {
-      "A": "Sariq va to'q sariq",
-      "B": "Ko'k va binafsha",
-      "C": "Qizil va to'q sariq",
-      "D": "Qizil va yashil"
+      "A": "Sariq va töq sariq",
+      "B": "Kök va binafşa",
+      "C": "Qizil va töq sariq",
+      "D": "Qizil va yaşil"
     },
     "answer": "D",
-    "explanation": "Rang doirasida qarama-qarshi turadi.",
+    "explanation": "Rang doirasida qarama-qarşi turadi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99980,16 +99980,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tasviriy san'atda «perspektiva» nima?",
+    "question": "Tasviriy sanʼatda «perspektiva» nima?",
     "image": null,
     "options": {
-      "A": "Bo'yoq turi nomi",
-      "B": "Rasm o'lchami belgisi",
-      "C": "Fazoni tekislikda ko'rsatish",
-      "D": "Chizish asbobi nomi"
+      "A": "Suv böyoğining maxsus turi nomi",
+      "B": "Rasm ölçami belgisi",
+      "C": "Fazoni tekislikda körsatiş",
+      "D": "Çiziş asbobi nomi"
     },
     "answer": "C",
-    "explanation": "Perspektiva chuqurlik illyuziyasini beradi.",
+    "explanation": "Perspektiva çuqurlik illyuziyasini beradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -99998,16 +99998,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi texnika suv bo'yoqlari bilan ho'l qog'ozga ishlashni nazarda tutadi?",
+    "question": "Qaysi texnika suv böyoqlari bilan höl qoğozga işlaşni nazarda tutadi?",
     "image": null,
     "options": {
-      "A": "Linogravyura",
+      "A": "Linogravyura bosma usuli",
       "B": "Pastel quruq usul",
-      "C": "Akvarel «ho'lga ho'l»",
-      "D": "Ko'mir chizmasi"
+      "C": "Akvarel «hölga höl»",
+      "D": "Kömir çizmasi"
     },
     "answer": "C",
-    "explanation": "Ho'lga ho'l – akvarel texnikasi.",
+    "explanation": "Hölga höl – akvarel texnikasi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -100019,13 +100019,13 @@ window.QUESTIONS_DB = [
     "question": "Dizaynda «minimalizm» tamoyili nimani ifodalaydi?",
     "image": null,
     "options": {
-      "A": "Soddalik va ortiqchasiz shakl",
-      "B": "Murakkab shaklli buyum",
-      "C": "Ko'p bezakli shakl",
-      "D": "Yorqin ranglar ko'pligi"
+      "A": "Soddalik va ortiqçasiz şakl",
+      "B": "Murakkab şakl va köp qatlamli bezak",
+      "C": "Köp bezakli şakl",
+      "D": "Yorqin ranglar köpligi"
     },
     "answer": "A",
-    "explanation": "Kam – ko'p tamoyili.",
+    "explanation": "Kam – köp tamoyili.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -100034,16 +100034,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tipografikada «shrift» tanlashda nimaga e'tibor beriladi?",
+    "question": "Tipografikada «şrift» tanlaşda nimaga eʼtibor beriladi?",
     "image": null,
     "options": {
-      "A": "Shrift narxi",
-      "B": "O'qilish qulayligi",
+      "A": "Şrift narxi",
+      "B": "Öqiliş qulayligi",
       "C": "Harf qalinligi",
       "D": "Rang jozibasi"
     },
     "answer": "B",
-    "explanation": "Matn o'qilishi muhim.",
+    "explanation": "Matn öqilişi muhim.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -100052,16 +100052,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi haykaltaroshlik materiali eritib quyiladi?",
+    "question": "Qaysi haykaltaroşlik materiali eritib quyiladi?",
     "image": null,
     "options": {
       "A": "Bronza",
       "B": "Qum (quruq)",
-      "C": "Qog'oz",
+      "C": "Qoğoz",
       "D": "Tuz"
     },
     "answer": "A",
-    "explanation": "Bronza quyma haykal uchun ishlatiladi.",
+    "explanation": "Bronza quyma haykal uçun işlatiladi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -100070,7 +100070,7 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Miniatyura san'atida qaysi yo'nalish O'rta Osiyoda keng rivojlangan?",
+    "question": "Temuriylar davrida rivojlangan miniatyura maktabi qaysi?",
     "image": null,
     "options": {
       "A": "Impressionizm",
@@ -100079,7 +100079,7 @@ window.QUESTIONS_DB = [
       "D": "Hirot-Buxoro maktabi"
     },
     "answer": "D",
-    "explanation": "Temuriylar davri miniatyura maktabi.",
+    "explanation": "Temuriylar davrida Hirotda miniatyura maktabi gullab-yaşnagan, keyin Buxoroda davom etgan.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -100091,13 +100091,13 @@ window.QUESTIONS_DB = [
     "question": "«Rang tonlari» nima?",
     "image": null,
     "options": {
-      "A": "Rasmning o'lchami",
-      "B": "Qog'ozning sifati",
-      "C": "Mo'yqalam qalinligi",
-      "D": "Rangning och va to'qlik darajasi"
+      "A": "Rasm qoğozining ölçami va ziçligi",
+      "B": "Qoğozning sifati",
+      "C": "Möyqalam qalinligi",
+      "D": "Rangning oç va töqlik darajasi"
     },
     "answer": "D",
-    "explanation": "Ton – rangning yorug'lik darajasi.",
+    "explanation": "Ton – rangning yoruğlik darajasi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -100127,8 +100127,8 @@ window.QUESTIONS_DB = [
     "question": "Dizaynda UX nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Foydalanuvchi tajribasi",
-      "B": "Shrift turi nomi",
+      "A": "Foydalanuvçi tajribasi",
+      "B": "Şrift turi nomi",
       "C": "Rasm formati turi",
       "D": "Rang sxemasi nomi"
     },
@@ -100145,10 +100145,10 @@ window.QUESTIONS_DB = [
     "question": "Qaysi ranglar «iliq» hisoblanadi?",
     "image": null,
     "options": {
-      "A": "Qizil, sariq, to'q sariq",
+      "A": "Qizil, sariq, töq sariq",
       "B": "Oq, qora, kulrang",
-      "C": "Havorang, feruza, kumush",
-      "D": "Ko'k, yashil, binafsha"
+      "C": "Havorang, feruza, kumuş",
+      "D": "Kök, yaşil, binafşa"
     },
     "answer": "A",
     "explanation": "Iliq ranglar – qizil-sariq gammasi.",
@@ -100163,13 +100163,13 @@ window.QUESTIONS_DB = [
     "question": "Mahsulot dizaynida «prototip» nima?",
     "image": null,
     "options": {
-      "A": "Reklama plakati",
-      "B": "Sinov uchun dastlabki namuna",
-      "C": "Ishlab chiqarish qoidasi",
+      "A": "Mahsulot uçun tayyorlangan reklama plakati",
+      "B": "Sinov uçun dastlabki namuna",
+      "C": "Işlab çiqariş qoidasi",
       "D": "Yakuniy mahsulot"
     },
     "answer": "B",
-    "explanation": "Prototip g'oyani sinash uchun.",
+    "explanation": "Prototip ğoyani sinaş uçun.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -100181,13 +100181,13 @@ window.QUESTIONS_DB = [
     "question": "Grafikada «kontrast» nimaga xizmat qiladi?",
     "image": null,
     "options": {
-      "A": "Elementlarni ajratib ko'rsatish",
-      "B": "Hajmni kamaytirib ko'rsatish",
-      "C": "Tasvirni xiralashtirish",
-      "D": "Tasvirni bezab qo'yish"
+      "A": "Elementlarni ajratib körsatiş",
+      "B": "Hajmni kamaytirib körsatiş",
+      "C": "Tasvirni xiralaştiriş",
+      "D": "Tasvirni bezab qöyiş"
     },
     "answer": "A",
-    "explanation": "Kontrast e'tiborni jalb qiladi.",
+    "explanation": "Kontrast eʼtiborni jalb qiladi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -100196,7 +100196,7 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmda osmon va yer tutashgan chiziq (gorizont) qaysi raqam bilan ko'rsatilgan?",
+    "question": "Rasmda osmon va yer tutaşgan çiziq (gorizont) qaysi raqam bilan körsatilgan?",
     "image": "assets/questions/s11_tas_gorizont.svg",
     "options": {
       "A": "1",
@@ -100205,7 +100205,7 @@ window.QUESTIONS_DB = [
       "D": "4"
     },
     "answer": "B",
-    "explanation": "Gorizont — osmon va yerni ajratib turuvchi chiziq; rasmda u 2-raqam bilan belgilangan.",
+    "explanation": "Gorizont — osmon va yerni ajratib turuvçi çiziq; rasmda u 2-raqam bilan belgilangan.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -100214,16 +100214,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi rasmda faqat vertikal (tik) chiziqlardan foydalanilgan?",
+    "question": "Qaysi rasmda faqat vertikal (tik) çiziqlardan foydalanilgan?",
     "image": "assets/questions/s11_tas_chiziq.svg",
     "options": {
       "A": "A",
       "B": "C",
-      "C": "Hech birida",
+      "C": "Heç birida",
       "D": "B"
     },
     "answer": "D",
-    "explanation": "A — gorizontal, B — vertikal, C — diagonal (qiya) chiziqlar.",
+    "explanation": "A — gorizontal, B — vertikal, C — diagonal (qiya) çiziqlar.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -100232,16 +100232,16 @@ window.QUESTIONS_DB = [
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rang g'ildiragida to'q sariq rang joylashgan sektor qarshisidagi (to'ldiruvchi) «?» sektor qaysi rangda?",
+    "question": "Rang ğildiragida töq sariq rang joylaşgan sektor qarşisidagi (töldiruvçi) «?» sektor qaysi rangda?",
     "image": "assets/questions/s11_tas_gildirak.svg",
     "options": {
-      "A": "Yashil",
+      "A": "Yaşil",
       "B": "Qizil",
       "C": "Sariq",
-      "D": "Ko'k"
+      "D": "Kök"
     },
     "answer": "D",
-    "explanation": "To'q sariqning to'ldiruvchi (qarama-qarshi) rangi — ko'k.",
+    "explanation": "Töq sariqning töldiruvçi (qarama-qarşi) rangi — kök.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -101599,17 +101599,17 @@ window.QUESTIONS_DB = [
     "id": "auth-fra-m11-1-s11",
     "subject": "Fransuz tili",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Reseptiv til ko'nikmalarini rivojlantirishning zamonaviy yondashuvlari (DELF scolaire)",
-    "question": "DELF scolaire da «compréhension orale» bo'limiga tayyorlashda eng samarali strategiya qaysi?",
+    "topic": "KRS 11-mavzu: Reseptiv til könikmalarini rivojlantirişning zamonaviy yondaşuvlari (DELF scolaire)",
+    "question": "DELF scolaire da «compréhension orale» bölimiga tayyorlaşda eng samarali strategiya qaysi?",
     "image": null,
     "options": {
-      "A": "Audioni so'zma-so'z tarjima qilish",
-      "B": "Faqat grammatika qoidalarini o'qish",
-      "C": "Barcha so'zlarni ketma-ket yodlash",
-      "D": "Autentik audio bilan format topshiriqlari"
+      "A": "Audioni sözma-söz tarjima qilib yozib çiqiş",
+      "B": "Faqat grammatika qoidalarini öqiş",
+      "C": "Barça sözlarni ketma-ket yodlaş",
+      "D": "Autentik audio bilan format topşiriqlari"
     },
     "answer": "D",
-    "explanation": "Imtihon formatidagi autentik materiallar tayyorgarlikni oshiradi.",
+    "explanation": "Imtihon formatidagi autentik materiallar tayyorgarlikni oşiradi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -101617,17 +101617,17 @@ window.QUESTIONS_DB = [
     "id": "auth-fra-m11-2-s11",
     "subject": "Fransuz tili",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Reseptiv til ko'nikmalarini rivojlantirishning zamonaviy yondashuvlari (DELF scolaire)",
-    "question": "O'qib tushunishda asosiy va ikkinchi darajali g'oyalarni ajratish nimaga yordam beradi?",
+    "topic": "KRS 11-mavzu: Reseptiv til könikmalarini rivojlantirişning zamonaviy yondaşuvlari (DELF scolaire)",
+    "question": "Öqib tuşunişda asosiy va ikkinçi darajali ğoyalarni ajratiş nimaga yordam beradi?",
     "image": null,
     "options": {
-      "A": "Imlo xatolarini kamaytirishga",
-      "B": "Lug'atni to'liq yodlashga",
-      "C": "Matn mazmunini tez anglashga",
-      "D": "Talaffuzni yaxshilashga"
+      "A": "Imlo va tiniş xatolarini kamaytirişga",
+      "B": "Matndagi luğatni töliq yodlab olişga",
+      "C": "Matn mazmunini tez anglaşga",
+      "D": "Talaffuz va ohangni yaxşilab borişga"
     },
     "answer": "C",
-    "explanation": "Asosiy g'oya matnning mohiyatini ochadi.",
+    "explanation": "Asosiy ğoya matnning mohiyatini oçadi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -101635,17 +101635,17 @@ window.QUESTIONS_DB = [
     "id": "auth-fra-m11-3-s11",
     "subject": "Fransuz tili",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Reseptiv til ko'nikmalarini rivojlantirishning zamonaviy yondashuvlari (DELF scolaire)",
-    "question": "Kontekst asosida noma'lum so'z ma'nosini topish strategiyasi nimani rivojlantiradi?",
+    "topic": "KRS 11-mavzu: Reseptiv til könikmalarini rivojlantirişning zamonaviy yondaşuvlari (DELF scolaire)",
+    "question": "Kontekst asosida nomaʼlum söz maʼnosini topiş strategiyasi nimani rivojlantiradi?",
     "image": null,
     "options": {
-      "A": "Faqat lug'at bilan ishlashni",
-      "B": "Qofiya topish ko'nikmasini",
-      "C": "Mustaqil tushunish va tezkor o'qishni",
-      "D": "Diktant yozish ko'nikmasini"
+      "A": "Faqat luğat bilan işlaşni",
+      "B": "Qofiya topiş könikmasini",
+      "C": "Mustaqil tuşuniş va tezkor öqişni",
+      "D": "Diktant yoziş va husnixat könikmasini"
     },
     "answer": "C",
-    "explanation": "Kontekstdan taxmin qilish o'qish tezligini oshiradi.",
+    "explanation": "Kontekstdan taxmin qiliş öqiş tezligini oşiradi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -101653,17 +101653,17 @@ window.QUESTIONS_DB = [
     "id": "auth-fra-m11-4-s11",
     "subject": "Fransuz tili",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Reseptiv til ko'nikmalarini rivojlantirishning zamonaviy yondashuvlari (DELF scolaire)",
-    "question": "Tinglab tushunish natijalarini CEFR mezonlari bo'yicha baholashda nima hisobga olinadi?",
+    "topic": "KRS 11-mavzu: Reseptiv til könikmalarini rivojlantirişning zamonaviy yondaşuvlari (DELF scolaire)",
+    "question": "Tinglab tuşuniş natijalarini CEFR mezonlari böyiça baholaşda nima hisobga olinadi?",
     "image": null,
     "options": {
-      "A": "Javobdagi so'zlar umumiy soni",
-      "B": "Javob berish ovozining balandligi",
-      "C": "Mazmunni va ma'lumotni anglash darajasi",
-      "D": "Javob yozuvining chiroyli bo'lishi"
+      "A": "Javobdagi sözlar va gaplarning umumiy soni",
+      "B": "Javob beriş ovozining balandligi",
+      "C": "Mazmunni va maʼlumotni anglaş darajasi",
+      "D": "Javob yozuvining çiroyli bölişi"
     },
     "answer": "C",
-    "explanation": "Baholash tushunish darajasiga qaratiladi.",
+    "explanation": "Baholaş tuşuniş darajasiga qaratiladi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -101671,17 +101671,17 @@ window.QUESTIONS_DB = [
     "id": "auth-fra-m11-5-s11",
     "subject": "Fransuz tili",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: Reseptiv til ko'nikmalarini rivojlantirishning zamonaviy yondashuvlari (DELF scolaire)",
-    "question": "Dialog va monologdan iborat audio topshiriqni ishlatish nimani ta'minlaydi?",
+    "topic": "KRS 11-mavzu: Reseptiv til könikmalarini rivojlantirişning zamonaviy yondaşuvlari (DELF scolaire)",
+    "question": "Dialog va monologdan iborat audio topşiriqni işlatiş nimani taʼminlaydi?",
     "image": null,
     "options": {
-      "A": "Faqat talaffuzni yaxshilashni",
-      "B": "Turli nutq vaziyatlarini tushunishni",
-      "C": "Faqat grammatikani mustahkamlashni",
-      "D": "Faqat yozish ko'nikmasini mashq qilishni"
+      "A": "Faqat talaffuz va ohangni yaxşilaşni",
+      "B": "Turli nutq vaziyatlarini tuşunişni",
+      "C": "Faqat grammatik qoidalarni mustahkamlaşni",
+      "D": "Faqat yoziş könikmasini maşq qilişni"
     },
     "answer": "B",
-    "explanation": "Har xil audio turlari tinglash ko'nikmasini kengaytiradi.",
+    "explanation": "Har xil audio turlari tinglaş könikmasini kengaytiradi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -101711,10 +101711,10 @@ window.QUESTIONS_DB = [
     "question": "Quel mot est le synonyme de «content»?",
     "image": null,
     "options": {
-      "A": "Fatigué",
+      "A": "Malheureux",
       "B": "Heureux",
-      "C": "Triste",
-      "D": "Fâché"
+      "C": "Mécontent",
+      "D": "Fatigué et triste"
     },
     "answer": "B",
     "explanation": "Content = heureux.",
@@ -101730,7 +101730,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "pouvais",
-      "B": "pourrai",
+      "B": "pourrions",
       "C": "peux",
       "D": "pourrais"
     },
@@ -101747,10 +101747,10 @@ window.QUESTIONS_DB = [
     "question": "Lequel est un article partitif?",
     "image": null,
     "options": {
-      "A": "le pain",
+      "A": "notre pain",
       "B": "du pain",
-      "C": "ce pain",
-      "D": "un pain"
+      "C": "ce pain-là",
+      "D": "un seul pain"
     },
     "answer": "B",
     "explanation": "Du = de + le (partitif).",
@@ -101802,7 +101802,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Un entretien pour un emploi",
-      "B": "Un voyage d'affaires",
+      "B": "Un voyage d'affaires à l'étranger",
       "C": "Un contrat de location",
       "D": "Un cours de français"
     },
@@ -101840,7 +101840,7 @@ window.QUESTIONS_DB = [
       "A": "Actuellement",
       "B": "Hôpital",
       "C": "Station",
-      "D": "Restaurant"
+      "D": "Un restaurant"
     },
     "answer": "A",
     "explanation": "Actuellement = currently, not actually.",
@@ -101894,7 +101894,7 @@ window.QUESTIONS_DB = [
       "A": "Le passé simple",
       "B": "L'imparfait",
       "C": "Le conditionnel passé",
-      "D": "Le futur"
+      "D": "Le futur simple"
     },
     "answer": "B",
     "explanation": "Imparfait = description / action durative.",
@@ -101927,10 +101927,10 @@ window.QUESTIONS_DB = [
     "question": "Choisissez le mot de liaison d'opposition.",
     "image": null,
     "options": {
-      "A": "Ensuite",
-      "B": "Parce que",
+      "A": "Tout d'abord",
+      "B": "Par conséquent",
       "C": "Cependant",
-      "D": "Donc"
+      "D": "C'est pourquoi"
     },
     "answer": "C",
     "explanation": "Cependant = opposition.",
@@ -101965,7 +101965,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "La capacité à comprendre des documents sonores",
       "B": "La maîtrise de la grammaire seule",
-      "C": "La capacité à rédiger un texte long",
+      "C": "La capacité à rédiger un texte long et argumenté",
       "D": "La capacité à lire un texte long"
     },
     "answer": "A",
@@ -102000,7 +102000,7 @@ window.QUESTIONS_DB = [
     "image": "assets/questions/s11_fra_plan.svg",
     "options": {
       "A": "La boulangerie",
-      "B": "La banque",
+      "B": "La banque centrale",
       "C": "L'école",
       "D": "Le cinéma"
     },
@@ -102018,7 +102018,7 @@ window.QUESTIONS_DB = [
     "image": "assets/questions/s11_fra_matiere.svg",
     "options": {
       "A": "Les maths",
-      "B": "L'art",
+      "B": "Les arts plastiques",
       "C": "Le sport",
       "D": "La musique"
     },
@@ -102036,7 +102036,7 @@ window.QUESTIONS_DB = [
     "image": "assets/questions/s14_fra_heure.svg",
     "options": {
       "A": "Il est trois heures moins le quart.",
-      "B": "Il est deux heures et quart.",
+      "B": "Il est deux heures et quart passées.",
       "C": "Il est trois heures et quart.",
       "D": "Il est deux heures et demie."
     },
@@ -102049,14 +102049,14 @@ window.QUESTIONS_DB = [
     "id": "auth-nem-m11-1-s11",
     "subject": "Nemis tili",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: B1 darajadagi gapirish ko'nikmasini rivojlantirishning interfaol usullari",
-    "question": "B1 darajada «Präsentation» ko'nikmasini baholashda qaysi mezon eng muhim?",
+    "topic": "KRS 11-mavzu: B1 darajadagi gapiriş könikmasini rivojlantirişning interfaol usullari",
+    "question": "B1 darajada «Präsentation» könikmasini baholaşda qaysi mezon eng muhim?",
     "image": null,
     "options": {
       "A": "Mantiqiy tuzilma va ravonlik",
-      "B": "Faqat gaplardagi so'zlar soni",
-      "C": "Taqdimotchining qo'l harakatlari",
-      "D": "Slaydlar sonining ko'pligi"
+      "B": "Faqat gaplardagi sözlar soni",
+      "C": "Taqdimotçining qöl harakatlari",
+      "D": "Slaydlar sonining köpligi"
     },
     "answer": "A",
     "explanation": "Taqdimotda mazmun, tuzilma va ravonlik baholanadi.",
@@ -102067,17 +102067,17 @@ window.QUESTIONS_DB = [
     "id": "auth-nem-m11-2-s11",
     "subject": "Nemis tili",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: B1 darajadagi gapirish ko'nikmasini rivojlantirishning interfaol usullari",
+    "topic": "KRS 11-mavzu: B1 darajadagi gapiriş könikmasini rivojlantirişning interfaol usullari",
     "question": "«Rollenspiel» metodining asosiy afzalligi nima?",
     "image": null,
     "options": {
-      "A": "Lug'atni ketma-ket yodlatish",
-      "B": "Real vaziyatda erkin muloqotni mashq qilish",
-      "C": "Grammatikani butunlay chetga surish",
-      "D": "Faqat yozma nutqni rivojlantirish"
+      "A": "Luğatni ketma-ket yodlatiş",
+      "B": "Real vaziyatda erkin muloqotni maşq qiliş",
+      "C": "Grammatikani butunlay çetga suriş",
+      "D": "Faqat yozma nutqni rivojlantiriş"
     },
     "answer": "B",
-    "explanation": "Rolli o'yin erkin gapirishni rivojlantiradi.",
+    "explanation": "Rolli öyin erkin gapirişni rivojlantiradi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -102085,14 +102085,14 @@ window.QUESTIONS_DB = [
     "id": "auth-nem-m11-3-s11",
     "subject": "Nemis tili",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: B1 darajadagi gapirish ko'nikmasini rivojlantirishning interfaol usullari",
+    "topic": "KRS 11-mavzu: B1 darajadagi gapiriş könikmasini rivojlantirişning interfaol usullari",
     "question": "«Diskussion» da qaysi Feedback usuli samaraliroq?",
     "image": null,
     "options": {
-      "A": "Faqat umumiy baho qo'yib qo'yish",
-      "B": "Mazmun va til xatolarini qo'llab-quvvatlab izohlash",
-      "C": "Har xatoda darrov nutqni to'xtatish",
-      "D": "Xatolarni umuman baholamay o'tkazish"
+      "A": "Faqat umumiy baho qöyib qöyiş",
+      "B": "Mazmun va til xatolarini qöllab-quvvatlab izohlaş",
+      "C": "Har xatoda darrov nutqni töxtatiş",
+      "D": "Xatolarni umuman baholamay ötkaziş"
     },
     "answer": "B",
     "explanation": "Konstruktiv feedback ravonlikni buzmaydi.",
@@ -102103,17 +102103,17 @@ window.QUESTIONS_DB = [
     "id": "auth-nem-m11-4-s11",
     "subject": "Nemis tili",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: B1 darajadagi gapirish ko'nikmasini rivojlantirishning interfaol usullari",
-    "question": "Juftlik bilan ishlash gapirish ko'nikmasini nega oshiradi?",
+    "topic": "KRS 11-mavzu: B1 darajadagi gapiriş könikmasini rivojlantirişning interfaol usullari",
+    "question": "Juftlik bilan işlaş gapiriş könikmasini nega oşiradi?",
     "image": null,
     "options": {
-      "A": "Barcha xatolarni to'liq bartaraf etadi",
-      "B": "Faqat talaffuzga e'tiborni qaratadi",
-      "C": "Har kimga ko'proq gapirish vaqti beradi",
-      "D": "O'qituvchi izohlarini kamaytirib yuboradi"
+      "A": "Barça xatolarni töliq bartaraf etadi",
+      "B": "Faqat talaffuzga eʼtiborni qaratadi",
+      "C": "Har kimga köproq gapiriş vaqti beradi",
+      "D": "Öqituvçi izohlarini kamaytirib yuboradi"
     },
     "answer": "C",
-    "explanation": "Juftlikda gapirish vaqti ko'payadi.",
+    "explanation": "Juftlikda gapiriş vaqti köpayadi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -102121,17 +102121,17 @@ window.QUESTIONS_DB = [
     "id": "auth-nem-m11-5-s11",
     "subject": "Nemis tili",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: B1 darajadagi gapirish ko'nikmasini rivojlantirishning interfaol usullari",
+    "topic": "KRS 11-mavzu: B1 darajadagi gapiriş könikmasini rivojlantirişning interfaol usullari",
     "question": "4K modelining qaysi elementi hamkorlikni anglatadi?",
     "image": null,
     "options": {
-      "A": "Kritik fikrlash",
+      "A": "Kritik fikrlaş",
       "B": "Kreativlik",
       "C": "Kollaboratsiya",
       "D": "Kommunikatsiya"
     },
     "answer": "C",
-    "explanation": "4K: kreativlik, kritik fikrlash, kommunikatsiya, kollaboratsiya.",
+    "explanation": "4K: kreativlik, kritik fikrlaş, kommunikatsiya, kollaboratsiya.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -102218,7 +102218,7 @@ window.QUESTIONS_DB = [
       "A": "Das Buch wird gelesen.",
       "B": "Ich lese gern.",
       "C": "Er liest das Buch.",
-      "D": "Sie hat das Buch gelesen."
+      "D": "Sie las das Buch."
     },
     "answer": "A",
     "explanation": "werden + Partizip II = Passiv.",
@@ -102284,7 +102284,7 @@ window.QUESTIONS_DB = [
     "subject": "Nemis tili",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Bei einer Präsentation gehört die Einleitung zu den Phasen. Was gehört dazu?",
+    "question": "Was gehört in die Einleitung einer Präsentation?",
     "image": null,
     "options": {
       "A": "Thema und Gliederung nennen",
@@ -102378,7 +102378,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Karten, Kopie, Klasse, Kurs",
-      "B": "Kreativität, Kommunikation, Kollaboration, Kritik",
+      "B": "Kreativität, Kommunikation, Kollaboration, kritisches Denken",
       "C": "Kunst, Kultur, Kino, Kreis",
       "D": "Kochen, Kaufen, Kommen, Kennen"
     },
