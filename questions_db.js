@@ -87204,7 +87204,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Mutaxassislar uçun texnik maʼruza",
-      "B": "Deutsçe Welle va Goethe-Institut materiallari",
+      "B": "Deutsche Welle va Goethe-Institut materiallari",
       "C": "Ilmiy dissertatsiya matnlari",
       "D": "Qonunçilik hujjatlarining ovozli yozuvi"
     },
