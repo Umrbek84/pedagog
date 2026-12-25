@@ -108168,17 +108168,17 @@
     "id": "auth-kim-m12-1-s12",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Kimyodan loyiha ko'rgazmasida ishtirok etishga qaysi tajriba loyihasi xavfsizlik nuqtai nazaridan mos keladi?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Kimyodan loyiha körgazmasida iştirok etişga qaysi tajriba loyihasi xavfsizlik nuqtai nazaridan mos keladi?",
     "image": null,
     "options": {
-      "A": "Tarkibi aniq bo'lmagan moddalar bilan mustaqil bajarilgan tajriba",
-      "B": "Xavfsiz reagentlar bilan, o'qituvchi nazoratida bajarilgan tajriba",
-      "C": "Namoyish paytida portlovchi reaksiya o'tkaziladigan jonli tajriba",
-      "D": "Zaharli bug' ajratuvchi moddalar ishlatiladigan namoyish tajribasi"
+      "A": "Tarkibi aniq bölmagan moddalar bilan mustaqil bajarilgan tajriba",
+      "B": "Xavfsiz reagentlar bilan, öqituvçi nazoratida bajarilgan tajriba",
+      "C": "Namoyiş paytida portlovçi reaksiya ötkaziladigan jonli tajriba",
+      "D": "Zaharli buğ ajratuvçi moddalar işlatiladigan namoyiş tajribasi"
     },
     "answer": "B",
-    "explanation": "Maktab ko'rgazmasida xavfsiz reagentlar va nazorat asosiy talabdir.",
+    "explanation": "Maktab körgazmasida xavfsiz reagentlar va nazorat asosiy talabdir.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108186,17 +108186,17 @@
     "id": "auth-kim-m12-2-s12",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Loyiha baholash mezonlarida «ilmiy yangilik» nimani anglatadi?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Loyiha baholaş mezonlarida «ilmiy yangilik» nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Mavjud ma'lumotlarga yangi nuqtai nazar yoki yangi natija qo'shilishini",
-      "B": "Loyihada ko'p sonli jadval va diagramma qo'llanilgan bo'lishini",
-      "C": "Loyiha mavzusi hech bir darslikda uchramasligini",
-      "D": "Mavzu mashhur olim nomi bilan bog'langan bo'lishini"
+      "A": "Mavjud maʼlumotlarga yangi nuqtai nazar yoki yangi natija qöşilişini",
+      "B": "Loyihada köp sonli jadval va diagramma qöllanilgan bölişini",
+      "C": "Loyiha mavzusi heç bir darslikda uçramasligini",
+      "D": "Mavzu maşhur olim nomi bilan boğlangan bölişini"
     },
     "answer": "A",
-    "explanation": "Yangilik — mavjud bilimga yangi natija yoki yondashuv qo'shish.",
+    "explanation": "Yangilik — mavjud bilimga yangi natija yoki yondaşuv qöşiş.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108204,17 +108204,17 @@
     "id": "auth-kim-m12-3-s12",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Taqdimot paytida ekspert savoliga berilgan javobni baholashda nima muhimroq?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Taqdimot paytida ekspert savoliga berilgan javobni baholaşda nima muhimroq?",
     "image": null,
     "options": {
-      "A": "Javobning oldindan yodlangan matn shaklida bayon etilishi",
-      "B": "Natijani dalillar bilan asoslay olishi va jarayonni tushunishi",
-      "C": "Savolga javob berish tezligi va ovozining baland ohangi",
-      "D": "Savolga javob bermay, boshqa mavzuga o'tib ketishi va davom etishi"
+      "A": "Javobning oldindan yodlangan matn şaklida bayon etilişi",
+      "B": "Natijani dalillar bilan asoslay olişi va jarayonni tuşunişi",
+      "C": "Savolga javob beriş tezligi va ovozining baland ohangi",
+      "D": "Savolga javob bermay, boşqa mavzuga ötib ketişi va davom etişi"
     },
     "answer": "B",
-    "explanation": "Asoslay olish loyihani muallif o'zi bajarganini ko'rsatadi.",
+    "explanation": "Asoslay oliş loyihani muallif özi bajarganini körsatadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108222,17 +108222,17 @@
     "id": "auth-kim-m12-4-s12",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Ko'rgazma stendini tayyorlashda qaysi talab eng muhim?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Körgazma stendini tayyorlaşda qaysi talab eng muhim?",
     "image": null,
     "options": {
       "A": "Muammo, gipoteza, usul, natija va xulosa ketma-ketligi",
-      "B": "Stendga iloji boricha ko'proq matn joylashtirilishi va to'ldirilishi",
-      "C": "Rangli rasmlar va bezaklardan ko'proq foydalanilishi",
-      "D": "Mualliflar va rahbarlar ro'yxatining birinchi o'rinda turishi"
+      "B": "Stendga iloji boriça köproq matn joylaştirilişi va töldirilişi",
+      "C": "Rangli rasmlar va bezaklardan köproq foydalanilişi",
+      "D": "Mualliflar va rahbarlar röyxatining birinçi örinda turişi"
     },
     "answer": "A",
-    "explanation": "Mantiqiy tuzilma ekspertga loyiha mazmunini tez tushunishga yordam beradi.",
+    "explanation": "Mantiqiy tuzilma ekspertga loyiha mazmunini tez tuşunişga yordam beradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108240,17 +108240,17 @@
     "id": "auth-kim-m12-5-s12",
     "subject": "Kimyo",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Raqamli vositalar ko'rgazma tashkil etishda qaysi vazifani eng samarali bajaradi?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Raqamli vositalar körgazma taşkil etişda qaysi vazifani eng samarali bajaradi?",
     "image": null,
     "options": {
-      "A": "Ekspertlar fikrisiz, natijani tasodifiy tarzda avtomatik belgilash",
-      "B": "Ishtirokchilar o'rtasidagi bevosita muloqotni bekor qilib yuborish",
-      "C": "Loyihalarni qabul qilish va rubrika bo'yicha baholarni yig'ish",
-      "D": "Loyiha mualliflarining shaxsiy ma'lumotlarini hammaga e'lon qilish"
+      "A": "Ekspertlar fikrisiz, natijani tasodifiy tarzda avtomatik belgilaş",
+      "B": "Iştirokçilar örtasidagi bevosita muloqotni bekor qilib yuboriş",
+      "C": "Loyihalarni qabul qiliş va rubrika böyiça baholarni yiğiş",
+      "D": "Loyiha mualliflarining şaxsiy maʼlumotlarini hammaga eʼlon qiliş"
     },
     "answer": "C",
-    "explanation": "Raqamli platforma jarayonni shaffof va tez qiladi.",
+    "explanation": "Raqamli platforma jarayonni şaffof va tez qiladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108259,7 +108259,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "0,001 M Ba(OH)₂ eritmasining pH qiymati taxminan qancha? (to'liq dissotsilanadi)",
+    "question": "0,001 M Ba(OH)₂ eritmasining pH qiymati taxminan qança? (töliq dissotsilanadi)",
     "image": null,
     "options": {
       "A": "≈ 11,0",
@@ -108277,7 +108277,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "5,6 g temir xlorid kislota bilan reaksiyaga kirishganda (n.sh.) qancha hajm vodorod ajraladi?",
+    "question": "5,6 g temir xlorid kislota bilan reaksiyaga kirişganda (n.ş.) qança hajm vodorod ajraladi?",
     "image": null,
     "options": {
       "A": "2,24 L",
@@ -108295,7 +108295,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "50 g CaCO₃ termik parchalanganda n.sh. da qancha hajm CO₂ ajraladi?",
+    "question": "50 g CaCO₃ termik parçalanganda n.ş. da qança hajm CO₂ ajraladi?",
     "image": null,
     "options": {
       "A": "22,4 L",
@@ -108313,7 +108313,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "10 % li 400 g eritmani 25 % li qilish uchun necha gramm erigan modda qo'shish kerak?",
+    "question": "10 % li 400 g eritmani 25 % li qiliş uçun neça gramm erigan modda qöşiş kerak?",
     "image": null,
     "options": {
       "A": "60 g",
@@ -108331,7 +108331,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Harorat 30 °C dan 60 °C gacha ko'tarilganda reaksiya tezligi necha marta ortadi? (γ = 2)",
+    "question": "Harorat 30 °C dan 60 °C gaça kötarilganda reaksiya tezligi neça marta ortadi? (γ = 2)",
     "image": null,
     "options": {
       "A": "6 marta",
@@ -108340,7 +108340,7 @@
       "D": "9 marta"
     },
     "answer": "B",
-    "explanation": "Tezlik 2^((60−30)/10) = 2³ = 8 marta oshadi.",
+    "explanation": "Tezlik 2^((60−30)/10) = 2³ = 8 marta oşadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108349,16 +108349,16 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ammiak sintezi (N₂ + 3H₂ ⇌ 2NH₃ + Q) unumini oshirish uchun qaysi shart to'g'ri?",
+    "question": "Ammiak sintezi (N₂ + 3H₂ ⇌ 2NH₃ + Q) unumini oşiriş uçun qaysi şart töğri?",
     "image": null,
     "options": {
-      "A": "Bosimni oshirish va haroratni pasaytirish",
-      "B": "Bosimni pasaytirish va haroratni oshirish",
-      "C": "Bosim va haroratni birgalikda oshirish",
-      "D": "Bosim va haroratni birgalikda pasaytirish"
+      "A": "Bosimni oşiriş va haroratni pasaytiriş",
+      "B": "Bosimni pasaytiriş va haroratni oşiriş",
+      "C": "Bosim va haroratni birgalikda oşiriş",
+      "D": "Bosim va haroratni birgalikda pasaytiriş"
     },
     "answer": "A",
-    "explanation": "Hajm kamayuvchi ekzotermik reaksiya bosim oshganda va harorat pasayganda o'ngga siljiydi.",
+    "explanation": "Hajm kamayuvçi ekzotermik reaksiya bosim oşganda va harorat pasayganda öngga siljiydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108367,7 +108367,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Na₂S₂O₃ tarkibidagi oltingugurtning o'rtacha oksidlanish darajasi qancha?",
+    "question": "Na₂S₂O₃ tarkibidagi oltingugurtning örtaça oksidlaniş darajasi qança?",
     "image": null,
     "options": {
       "A": "+4",
@@ -108385,7 +108385,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "C₆H₁₄ tarkibli to'yingan uglevodorodlarning izomerlari soni nechta?",
+    "question": "C₆H₁₄ tarkibli töyingan uglevodorodlarning izomerlari soni neçta?",
     "image": null,
     "options": {
       "A": "5",
@@ -108403,7 +108403,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Etanol 170 °C da konsentrlangan H₂SO₄ ishtirokida qizdirilsa, asosiy mahsulot nima bo'ladi?",
+    "question": "Etanol 170 °C da konsentrlangan H₂SO₄ iştirokida qizdirilsa, asosiy mahsulot nima böladi?",
     "image": null,
     "options": {
       "A": "Etilen",
@@ -108412,7 +108412,7 @@
       "D": "Etan"
     },
     "answer": "A",
-    "explanation": "Molekula ichi degidratatsiyasi 170 °C da etilen beradi (140 °C da efir).",
+    "explanation": "Molekula içi degidratatsiyasi 170 °C da etilen beradi (140 °C da efir).",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108430,7 +108430,7 @@
       "D": "CH₃COONa"
     },
     "answer": "A",
-    "explanation": "Kuchsiz asos va kuchli kislota tuzi kation bo'yicha gidrolizlanadi.",
+    "explanation": "Kuçsiz asos va kuçli kislota tuzi kation böyiça gidrolizlanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108439,7 +108439,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "CuSO₄ eritmasi inert elektrodlarda 2 A tok bilan 965 s elektroliz qilinganda katodda necha gramm mis ajraladi? (Cu = 64)",
+    "question": "CuSO₄ eritmasi inert elektrodlarda 2 A tok bilan 965 s elektroliz qilinganda katodda neça gramm mis ajraladi? (Cu = 64)",
     "image": null,
     "options": {
       "A": "1,28 g",
@@ -108457,7 +108457,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "2H₂ + O₂ → 2H₂O + 572 kJ. 8 g vodorod yonganda qancha issiqlik ajraladi?",
+    "question": "2H₂ + O₂ → 2H₂O + 572 kJ. 8 g vodorod yonganda qança issiqlik ajraladi?",
     "image": null,
     "options": {
       "A": "572 kJ",
@@ -108475,7 +108475,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Normal sharoitda zichligi 1,25 g/L bo'lgan gazning molyar massasi qancha?",
+    "question": "Normal şaroitda ziçligi 1,25 g/L bölgan gazning molyar massasi qança?",
     "image": null,
     "options": {
       "A": "14 g/mol",
@@ -108493,7 +108493,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Fe³⁺ ionining elektron konfiguratsiyasi qaysi javobda to'g'ri?",
+    "question": "Fe³⁺ ionining elektron konfiguratsiyasi qaysi javobda töğri?",
     "image": null,
     "options": {
       "A": "[Ar]3d⁵",
@@ -108502,7 +108502,7 @@
       "D": "[Ar]3d⁴4s¹"
     },
     "answer": "A",
-    "explanation": "Fe: [Ar]3d⁶4s²; avval 4s, so'ng bitta 3d elektron ketadi.",
+    "explanation": "Fe: [Ar]3d⁶4s²; avval 4s, söng bitta 3d elektron ketadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108520,7 +108520,7 @@
       "D": "SO₂"
     },
     "answer": "C",
-    "explanation": "CO₂ chiziqli, bog' dipollari bir-birini yo'qotadi.",
+    "explanation": "CO₂ çiziqli, boğ dipollari bir-birini yöqotadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108529,7 +108529,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "4 g NaOH 500 mL eritmada eritilgan. Eritmaning molyar konsentratsiyasi qancha?",
+    "question": "4 g NaOH 500 mL eritmada eritilgan. Eritmaning molyar konsentratsiyasi qança?",
     "image": null,
     "options": {
       "A": "0,2 M",
@@ -108547,7 +108547,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "20 mL 0,1 M H₂SO₄ ni to'liq neytrallash uchun 0,1 M NaOH eritmasidan necha mL kerak?",
+    "question": "20 mL 0,1 M H₂SO₄ ni töliq neytrallaş uçun 0,1 M NaOH eritmasidan neça mL kerak?",
     "image": null,
     "options": {
       "A": "20 mL",
@@ -108601,7 +108601,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "180 g glukozaning spirtli bijg'ishidan hosil bo'ladigan etanol massasi qancha?",
+    "question": "180 g glukozaning spirtli bijğişidan hosil böladigan etanol massasi qança?",
     "image": null,
     "options": {
       "A": "46 g",
@@ -108619,7 +108619,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Teflon qaysi monomerning polimerlanishidan olinadi?",
+    "question": "Teflon qaysi monomerning polimerlanişidan olinadi?",
     "image": null,
     "options": {
       "A": "Vinilxlorid",
@@ -108637,7 +108637,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "n ta aminokislotadan chiziqli polipeptid hosil bo'lganda nechta peptid bog' vujudga keladi?",
+    "question": "n ta aminokislotadan çiziqli polipeptid hosil bölganda neçta peptid boğ vujudga keladi?",
     "image": null,
     "options": {
       "A": "n",
@@ -108646,7 +108646,7 @@
       "D": "2n"
     },
     "answer": "B",
-    "explanation": "Har bir qo'shilishda bitta bog' hosil bo'ladi, jami n − 1.",
+    "explanation": "Har bir qöşilişda bitta boğ hosil böladi, jami n − 1.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108655,7 +108655,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi juft eritmalar aralashtirilganda cho'kma hosil bo'lmaydi?",
+    "question": "Qaysi juft eritmalar aralaştirilganda çökma hosil bölmaydi?",
     "image": null,
     "options": {
       "A": "AgNO₃ va NaCl",
@@ -108664,7 +108664,7 @@
       "D": "CuSO₄ va NaOH"
     },
     "answer": "B",
-    "explanation": "Barcha ionlar bir-biri bilan eruvchan birikma hosil qiladi.",
+    "explanation": "Barça ionlar bir-biri bilan eruvçan birikma hosil qiladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108682,7 +108682,7 @@
       "D": "NaOH"
     },
     "answer": "C",
-    "explanation": "Zn(OH)₂ ham kislota, ham ishqor bilan reaksiyaga kirishadi.",
+    "explanation": "Zn(OH)₂ ham kislota, ham işqor bilan reaksiyaga kirişadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108691,7 +108691,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "0,1 M sirka kislota eritmasida dissotsilanish darajasi 1 % bo'lsa, eritma pH qiymati nechaga teng?",
+    "question": "0,1 M sirka kislota eritmasida dissotsilaniş darajasi 1 % bölsa, eritma pH qiymati neçaga teng?",
     "image": null,
     "options": {
       "A": "1",
@@ -108709,7 +108709,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Zn|Zn²⁺ ‖ Cu²⁺|Cu galvanik elementning standart EYuK qancha? (E°(Zn) = −0,76 V, E°(Cu) = +0,34 V)",
+    "question": "Zn|Zn²⁺ ‖ Cu²⁺|Cu galvanik elementning standart EYuK qança? (E°(Zn) = −0,76 V, E°(Cu) = +0,34 V)",
     "image": null,
     "options": {
       "A": "0,42 V",
@@ -108727,7 +108727,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "CH₄ va C₂H₆ ning teng mol miqdordagi aralashmasining o'rtacha molyar massasi qancha?",
+    "question": "CH₄ va C₂H₆ ning teng mol miqdordagi aralaşmasining örtaça molyar massasi qança?",
     "image": null,
     "options": {
       "A": "46 g/mol",
@@ -108745,7 +108745,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Gazning havoga nisbatan zichligi 1,52 bo'lsa, uning molyar massasi taxminan qancha?",
+    "question": "Gazning havoga nisbatan ziçligi 1,52 bölsa, uning molyar massasi taxminan qança?",
     "image": null,
     "options": {
       "A": "≈ 19 g/mol",
@@ -108763,7 +108763,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "20 °C da 100 g suvda 36 g NaCl eriydi. To'yingan eritmadagi tuzning massa ulushi qancha?",
+    "question": "20 °C da 100 g suvda 36 g NaCl eriydi. Töyingan eritmadagi tuzning massa uluşi qança?",
     "image": null,
     "options": {
       "A": "≈ 26,5 %",
@@ -108781,16 +108781,16 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "NH₄Cl kristallida qanday kimyoviy bog'lar mavjud?",
+    "question": "NH₄Cl kristallida qanday kimyoviy boğlar mavjud?",
     "image": null,
     "options": {
-      "A": "Ionli va qutbsiz kovalent bog'lar hamda metall bog'lar",
-      "B": "Metall va ionli bog'lar",
-      "C": "Vodorod va metall bog'lar",
-      "D": "Ionli, qutbli kovalent va donor-akseptor bog'lar"
+      "A": "Ionli va qutbsiz kovalent boğlar hamda metall boğlar",
+      "B": "Metall va ionli boğlar",
+      "C": "Vodorod va metall boğlar",
+      "D": "Ionli, qutbli kovalent va donor-akseptor boğlar"
     },
     "answer": "D",
-    "explanation": "NH₄⁺ da donor-akseptor, N–H qutbli, NH₄⁺ va Cl⁻ orasida ionli bog'.",
+    "explanation": "NH₄⁺ da donor-akseptor, N–H qutbli, NH₄⁺ va Cl⁻ orasida ionli boğ.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108799,7 +108799,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmda atomning elektron qavatlari ko'rsatilgan (nuqta — elektron). Bu qaysi element atomi?",
+    "question": "Rasmda atomning elektron qavatlari körsatilgan (nuqta — elektron). Bu qaysi element atomi?",
     "image": "assets/questions/s13_kim_atom1.svg",
     "options": {
       "A": "Litiy",
@@ -108826,7 +108826,7 @@
       "D": "zaryadi 7+"
     },
     "answer": "A",
-    "explanation": "Elektronlar 2, 8, 7 — xlor; tashqi qavatda 7 ta, barqarorlik uchun 1 ta elektron biriktiradi: Cl−.",
+    "explanation": "Elektronlar 2, 8, 7 — xlor; taşqi qavatda 7 ta, barqarorlik uçun 1 ta elektron biriktiradi: Cl−.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108835,16 +108835,16 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi pH shkalasi bo'yicha A, B va C eritmalarning muhiti qaysi javobda to'g'ri berilgan?",
+    "question": "Rasmdagi pH şkalasi böyiça A, B va C eritmalarning muhiti qaysi javobda töğri berilgan?",
     "image": "assets/questions/s13_kim_ph.svg",
     "options": {
-      "A": "A — kislotali, B — neytral, C — ishqoriy",
-      "B": "A — ishqoriy, B — neytral, C — kislotali",
-      "C": "A — neytral, B — kislotali, C — ishqoriy",
-      "D": "A — kislotali, B — ishqoriy, C — neytral"
+      "A": "A — kislotali, B — neytral, C — işqoriy",
+      "B": "A — işqoriy, B — neytral, C — kislotali",
+      "C": "A — neytral, B — kislotali, C — işqoriy",
+      "D": "A — kislotali, B — işqoriy, C — neytral"
     },
     "answer": "A",
-    "explanation": "pH < 7 — kislotali (A = 3), pH = 7 — neytral (B), pH > 7 — ishqoriy (C = 11).",
+    "explanation": "pH < 7 — kislotali (A = 3), pH = 7 — neytral (B), pH > 7 — işqoriy (C = 11).",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108871,7 +108871,7 @@
     "subject": "Kimyo",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi grafik X moddaning 100 g suvdagi eruvchanligini ko'rsatadi. 60 °C da 200 g suvda eng ko'pi bilan necha gramm X modda eriydi?",
+    "question": "Rasmdagi grafik X moddaning 100 g suvdagi eruvçanligini körsatadi. 60 °C da 200 g suvda eng köpi bilan neça gramm X modda eriydi?",
     "image": "assets/questions/s13_kim_eruvchanlik.svg",
     "options": {
       "A": "200 g",
@@ -108880,7 +108880,7 @@
       "D": "120 g"
     },
     "answer": "A",
-    "explanation": "60 °C da 100 g suvda 100 g eriydi; 200 g suvda ikki baravar ko'p — 200 g.",
+    "explanation": "60 °C da 100 g suvda 100 g eriydi; 200 g suvda ikki baravar köp — 200 g.",
     "session": 12,
     "difficulty": "hard"
   },
