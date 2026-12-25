@@ -105559,17 +105559,17 @@ window.QUESTIONS_DB = [
     "id": "auth-geo-m12-1-s12",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Geografiyadan dala kuzatuvlariga asoslangan loyiha qaysi holatda to'liq baholanadi?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Geografiyadan dala kuzatuvlariga asoslangan loyiha qaysi holatda töliq baholanadi?",
     "image": null,
     "options": {
-      "A": "Sayohat paytida olingan chiroyli fotosuratlar taqdim etilganda",
-      "B": "Kuzatuv usuli, joyi, sanasi va jadvali hujjatlashtirilganda",
-      "C": "Kuzatuv natijalari og'zaki hikoya shaklida aytib berilganda",
-      "D": "Ma'lumotlar internetdagi tayyor maqoladan ko'chirib olinganda"
+      "A": "Sayohat paytida olingan çiroyli fotosuratlar taqdim etilganda",
+      "B": "Kuzatuv usuli, joyi, sanasi va jadvali hujjatlaştirilganda",
+      "C": "Kuzatuv natijalari oğzaki hikoya şaklida aytib berilganda",
+      "D": "Maʼlumotlar internetdagi tayyor maqoladan köçirib olinganda"
     },
     "answer": "B",
-    "explanation": "Dala loyihasining ishonchliligi usul va ma'lumotlarning hujjatlashtirilishiga bog'liq.",
+    "explanation": "Dala loyihasining işonçliligi usul va maʼlumotlarning hujjatlaştirilişiga boğliq.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105577,17 +105577,17 @@ window.QUESTIONS_DB = [
     "id": "auth-geo-m12-2-s12",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Loyihadagi xarita va diagrammalarning to'g'riligi qaysi mezon bilan tekshiriladi?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Loyihadagi xarita va diagrammalarning töğriligi qaysi mezon bilan tekşiriladi?",
     "image": null,
     "options": {
-      "A": "Xarita rangining jozibadorligi va o'lchamining kattaligi bilan",
-      "B": "Diagrammada ishlatilgan ranglar soni va bezaklarning ko'pligi bilan",
-      "C": "Masshtab, shartli belgilar va ma'lumot manbasi ko'rsatilganligi bilan",
-      "D": "Xarita muallifining sinfdagi boshqa o'quvchilardan yoshi kattaligi bilan"
+      "A": "Xarita rangining jozibadorligi va ölçamining kattaligi bilan",
+      "B": "Diagrammada işlatilgan ranglar soni va bezaklarning köpligi bilan",
+      "C": "Masştab, şartli belgilar va maʼlumot manbasi körsatilganligi bilan",
+      "D": "Xarita muallifining sinfdagi boşqa öquvçilardan yoşi kattaligi bilan"
     },
     "answer": "C",
-    "explanation": "Masshtab, belgilar va manba xaritaning ilmiy qiymatini belgilaydi.",
+    "explanation": "Masştab, belgilar va manba xaritaning ilmiy qiymatini belgilaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105595,14 +105595,14 @@ window.QUESTIONS_DB = [
     "id": "auth-geo-m12-3-s12",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Ilmiy loyiha ko'rgazmasida «ekspertiza» nimani bildiradi?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Ilmiy loyiha körgazmasida «ekspertiza» nimani bildiradi?",
     "image": null,
     "options": {
-      "A": "Loyiha mazmuni va natijalarining ilmiy asosliligini mezonlar bo'yicha o'rganishni",
-      "B": "Loyiha stendining tashqi bezagi va jozibadorligini baholab chiqishni",
-      "C": "Ko'rgazma ishtirokchilarini ro'yxatdan o'tkazish tartibini yuritib borishni",
-      "D": "Loyihalarni amalga oshirish uchun mablag' ajratish masalasini hal qilishni"
+      "A": "Loyiha mazmuni va natijalarining ilmiy asosliligini mezonlar böyiça örganişni",
+      "B": "Loyiha stendining taşqi bezagi va jozibadorligini baholab çiqişni",
+      "C": "Körgazma iştirokçilarini röyxatdan ötkaziş tartibini yuritib borişni",
+      "D": "Loyihalarni amalga oşiriş uçun mablağ ajratiş masalasini hal qilişni"
     },
     "answer": "A",
     "explanation": "Ekspertiza — mezonlarga asoslangan ilmiy-metodik tahlil.",
@@ -105613,17 +105613,17 @@ window.QUESTIONS_DB = [
     "id": "auth-geo-m12-4-s12",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Baholash shaffof bo'lishi uchun mezonlar ishtirokchilarga qachon taqdim etilishi kerak?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Baholaş şaffof bölişi uçun mezonlar iştirokçilarga qaçon taqdim etilişi kerak?",
     "image": null,
     "options": {
-      "A": "Taqdimot o'tkazilganidan bir kun keyin",
-      "B": "Loyiha tayyorlash boshlanishidan oldin",
-      "C": "Natijalar umumiy e'lon qilinganidan so'ng",
-      "D": "Ishtirokchi e'tiroz bildirgan paytda ko'rsatilishi"
+      "A": "Taqdimot ötkazilganidan bir kun keyin",
+      "B": "Loyiha tayyorlaş boşlanişidan oldin",
+      "C": "Natijalar umumiy eʼlon qilinganidan söng",
+      "D": "Iştirokçi eʼtiroz bildirgan paytda körsatilişi"
     },
     "answer": "B",
-    "explanation": "Mezonni oldindan bilish ishtirokchiga ishni maqsadli rejalashtirishga yordam beradi.",
+    "explanation": "Mezonni oldindan biliş iştirokçiga işni maqsadli rejalaştirişga yordam beradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105631,17 +105631,17 @@ window.QUESTIONS_DB = [
     "id": "auth-geo-m12-5-s12",
     "subject": "Geografiya",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Ko'rgazmadan keyingi refleksiya bosqichi nima uchun zarur?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Körgazmadan keyingi refleksiya bosqiçi nima uçun zarur?",
     "image": null,
     "options": {
-      "A": "Ishtirokchilar olgan baholarni keyinchalik o'zgartirib chiqish uchun",
-      "B": "Sovrinlarni ishtirokchilar o'rtasida qayta taqsimlab chiqish uchun",
-      "C": "Tajribani tahlil qilib, keyingi ko'rgazmani takomillashtirish uchun",
-      "D": "Ko'rgazmani hujjatlashtirmasdan va tahlilsiz yakunlash uchun"
+      "A": "Iştirokçilar olgan baholarni keyinçalik özgartirib çiqiş uçun",
+      "B": "Sovrinlarni iştirokçilar örtasida qayta taqsimlab çiqiş uçun",
+      "C": "Tajribani tahlil qilib, keyingi körgazmani takomillaştiriş uçun",
+      "D": "Körgazmani hujjatlaştirmasdan va tahlilsiz yakunlaş uçun"
     },
     "answer": "C",
-    "explanation": "Refleksiya kuchli va zaif tomonlarni aniqlab, keyingi ishni yaxshilaydi.",
+    "explanation": "Refleksiya kuçli va zaif tomonlarni aniqlab, keyingi işni yaxşilaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105650,7 +105650,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Xaritada 1:50 000 masshtabda 4 sm² yuza haqiqatda necha km² bo'ladi?",
+    "question": "Xaritada 1:50 000 masştabda 4 sm² yuza haqiqatda neça km² böladi?",
     "image": null,
     "options": {
       "A": "1 km²",
@@ -105668,7 +105668,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Uzunligi 69° sharqiy bo'lgan punktda mahalliy vaqt Grinvich vaqtidan qancha farq qiladi?",
+    "question": "Uzunligi 69° şarqiy bölgan punktda mahalliy vaqt Grinviç vaqtidan qança farq qiladi?",
     "image": null,
     "options": {
       "A": "4 soat 6 daqiqa oldinda",
@@ -105686,7 +105686,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Dengiz sathida havo harorati +24 °C bo'lsa, balandligi 3500 m bo'lgan cho'qqida harorat taxminan qancha bo'ladi? (har 1000 m da 6 °C pasayadi)",
+    "question": "Dengiz sathida havo harorati +24 °C bölsa, balandligi 3500 m bölgan çöqqida harorat taxminan qança böladi? (har 1000 m da 6 °C pasayadi)",
     "image": null,
     "options": {
       "A": "−3 °C",
@@ -105704,7 +105704,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "20 °C da 1 m³ havo ko'pi bilan 17 g suv bug'i saqlaydi. Havoda 8,5 g bug' bo'lsa, nisbiy namlik qancha?",
+    "question": "20 °C da 1 m³ havo köpi bilan 17 g suv buği saqlaydi. Havoda 8,5 g buğ bölsa, nisbiy namlik qança?",
     "image": null,
     "options": {
       "A": "25 %",
@@ -105722,7 +105722,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tug'ilish koeffitsiyenti 25 ‰, o'lim koeffitsiyenti 7 ‰ bo'lsa, aholining tabiiy o'sishi qancha?",
+    "question": "Tuğiliş koeffitsiyenti 25 ‰, ölim koeffitsiyenti 7 ‰ bölsa, aholining tabiiy ösişi qança?",
     "image": null,
     "options": {
       "A": "3,2 %",
@@ -105740,16 +105740,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Orol dengizining qurishiga asosiy sabab qaysi?",
+    "question": "Orol dengizining qurişiga asosiy sabab qaysi?",
     "image": null,
     "options": {
-      "A": "Mintaqa iqlimining keskin sovib ketishi va muzlashi",
-      "B": "Daryolar suvining sug'orishga haddan ortiq olinishi",
-      "C": "Dengiz tubining tektonik ko'tarilishi va siljishi",
-      "D": "Yog'in miqdorining keskin ortib ketishi"
+      "A": "Mintaqa iqlimining keskin sovib ketişi va muzlaşi",
+      "B": "Daryolar suvining suğorişga haddan ortiq olinişi",
+      "C": "Dengiz tubining tektonik kötarilişi va siljişi",
+      "D": "Yoğin miqdorining keskin ortib ketişi"
     },
     "answer": "B",
-    "explanation": "Daryolar oqimi kamayib, bug'lanish quyilishdan oshib ketdi.",
+    "explanation": "Daryolar oqimi kamayib, buğlaniş quyilişdan oşib ketdi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105758,16 +105758,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Passat shamollari qaysi bosim kamarlaridan qaysi biriga esadi?",
+    "question": "Passat şamollari qaysi bosim kamarlaridan qaysi biriga esadi?",
     "image": null,
     "options": {
       "A": "Tropik yuqori bosim kamarlaridan ekvatorial past bosim kamariga",
       "B": "Ekvatorial past bosim kamaridan tropik yuqori bosim kamarlariga",
-      "C": "Qutbiy yuqori bosim kamarlaridan mo'tadil kengliklarga",
-      "D": "Mo'tadil past bosim kamaridan qutbiy kamarlarga"
+      "C": "Qutbiy yuqori bosim kamarlaridan mötadil kengliklarga",
+      "D": "Mötadil past bosim kamaridan qutbiy kamarlarga"
     },
     "answer": "A",
-    "explanation": "Shamol yuqori bosimdan past bosim tomon esadi, Koriolis kuchi og'diradi.",
+    "explanation": "Şamol yuqori bosimdan past bosim tomon esadi, Koriolis kuçi oğdiradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105776,16 +105776,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Himolay tog'larining hosil bo'lishiga qaysi plita chegarasi turi sabab bo'lgan?",
+    "question": "Himolay toğlarining hosil bölişiga qaysi plita çegarasi turi sabab bölgan?",
     "image": null,
     "options": {
-      "A": "Atlantika tizmasidagi plitalarning uzoqlashuvi (divergent)",
-      "B": "San-Andreas yoriq bo'ylab plitalarning yonma-yon siljishi (transform)",
-      "C": "Hindiston va Yevroosiyo plitalari to'qnashuvi (konvergent)",
-      "D": "Okean plitasining qit'a ostiga sho'ng'ishi (And tizmasi kabi)"
+      "A": "Atlantika tizmasidagi plitalarning uzoqlaşuvi (divergent)",
+      "B": "San-Andreas yoriq böylab plitalarning yonma-yon siljişi (transform)",
+      "C": "Hindiston va Yevroosiyo plitalari töqnaşuvi (konvergent)",
+      "D": "Okean plitasining qitʼa ostiga şönğişi (And tizmasi kabi)"
     },
     "answer": "C",
-    "explanation": "Ikki qit'a plitasining to'qnashuvi eng baland tog'larni hosil qiladi.",
+    "explanation": "Ikki qitʼa plitasining töqnaşuvi eng baland toğlarni hosil qiladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105794,16 +105794,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Merkator proyeksiyasining xususiyati qaysi javobda to'g'ri ko'rsatilgan?",
+    "question": "Merkator proyeksiyasining xususiyati qaysi javobda töğri körsatilgan?",
     "image": null,
     "options": {
-      "A": "Burchaklarni saqlaydi, qutblarda yuzalarni kattalashtiradi",
-      "B": "Yuzalarni saqlaydi, lekin burchaklarni qutblarda buzadi",
-      "C": "Barcha masofalarni xaritaning har qismida masshtabga mos saqlaydi",
-      "D": "Qutblarni xaritaning markazida kichraytirib ko'rsatadi"
+      "A": "Burçaklarni saqlaydi, qutblarda yuzalarni kattalaştiradi",
+      "B": "Yuzalarni saqlaydi, lekin burçaklarni qutblarda buzadi",
+      "C": "Barça masofalarni xaritaning har qismida masştabga mos saqlaydi",
+      "D": "Qutblarni xaritaning markazida kiçraytirib körsatadi"
     },
     "answer": "A",
-    "explanation": "Merkator konform proyeksiya; yuzalar kengligi oshgani sari buziladi.",
+    "explanation": "Merkator konform proyeksiya; yuzalar kengligi oşgani sari buziladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105812,7 +105812,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Mamlakatda YaIM 600 mlrd dollar, aholisi 30 mln kishi bo'lsa, aholi jon boshiga YaIM qancha?",
+    "question": "Mamlakatda YaIM 600 mlrd dollar, aholisi 30 mln kişi bölsa, aholi jon boşiga YaIM qança?",
     "image": null,
     "options": {
       "A": "2 000 dollar",
@@ -105830,16 +105830,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Aglomeratsiya tushunchasi nimani bildiradi?",
+    "question": "Aglomeratsiya tuşunçasi nimani bildiradi?",
     "image": null,
     "options": {
-      "A": "Shahar aholisining ommaviy ravishda qishloqqa ko'chib ketishi",
-      "B": "Qishloq xo'jaligi yerlarining shahar hisobiga qisqarib ketishi",
-      "C": "Shahar chegarasining sun'iy ravishda qisqartirib borilishi",
-      "D": "Yirik shahar atrofidagi aholi punktlarining o'zaro bog'langan tizimi"
+      "A": "Şahar aholisining ommaviy ravişda qişloqqa köçib ketişi",
+      "B": "Qişloq xöjaligi yerlarining şahar hisobiga qisqarib ketişi",
+      "C": "Şahar çegarasining sunʼiy ravişda qisqartirib borilişi",
+      "D": "Yirik şahar atrofidagi aholi punktlarining özaro boğlangan tizimi"
     },
     "answer": "D",
-    "explanation": "Aglomeratsiya — shahar markazi atrofida bir-biriga bog'langan aholi punktlari guruhi.",
+    "explanation": "Aglomeratsiya — şahar markazi atrofida bir-biriga boğlangan aholi punktlari guruhi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105848,7 +105848,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Nyu-York (UTC−5) da vaqt 12:00 bo'lsa, Toshkent (UTC+5) da vaqt qancha?",
+    "question": "Nyu-York (UTC−5) da vaqt 12:00 bölsa, Toşkent (UTC+5) da vaqt qança?",
     "image": null,
     "options": {
       "A": "17:00",
@@ -105857,7 +105857,7 @@ window.QUESTIONS_DB = [
       "D": "22:00"
     },
     "answer": "D",
-    "explanation": "Farq 10 soat; sharqda vaqt oldinda.",
+    "explanation": "Farq 10 soat; şarqda vaqt oldinda.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105866,16 +105866,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "22-iyun kuni tush payti Quyosh qaysi kenglikda zenitda bo'ladi?",
+    "question": "22-iyun kuni tuş payti Quyoş qaysi kenglikda zenitda böladi?",
     "image": null,
     "options": {
-      "A": "23°27′ shimoliy kenglikda (Saraton tropigi)",
+      "A": "23°27′ şimoliy kenglikda (Saraton tropigi)",
       "B": "Ekvatorda",
       "C": "23°27′ janubiy kenglikda (Uloq tropigi)",
-      "D": "66°33′ shimoliy kenglikda"
+      "D": "66°33′ şimoliy kenglikda"
     },
     "answer": "A",
-    "explanation": "Yozgi kunning to'xtash kuni Quyosh Saraton tropigida zenitda.",
+    "explanation": "Yozgi kunning töxtaş kuni Quyoş Saraton tropigida zenitda.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105884,7 +105884,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Toshkent (41° sh.k.) da bahorgi tengkunlik kuni tush payti Quyoshning gorizontdan balandligi qancha?",
+    "question": "Toşkent (41° ş.k.) da bahorgi tengkunlik kuni tuş payti Quyoşning gorizontdan balandligi qança?",
     "image": null,
     "options": {
       "A": "41°",
@@ -105902,16 +105902,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Atakama cho'lining hosil bo'lishida qaysi omil muhim ahamiyatga ega?",
+    "question": "Atakama çölining hosil bölişida qaysi omil muhim ahamiyatga ega?",
     "image": null,
     "options": {
-      "A": "Issiq Braziliya oqimining ta'siri va nam shamollar",
-      "B": "Sovuq Peru oqimi va tog' to'sig'i tufayli yog'inning kamligi",
-      "C": "Yozgi musson shamollari keltirgan mo'l namlik va yog'in",
-      "D": "Ekvatorial kamarning doimiy kuchli yog'inlari va issiqligi"
+      "A": "Issiq Braziliya oqimining taʼsiri va nam şamollar",
+      "B": "Sovuq Peru oqimi va toğ tösiği tufayli yoğinning kamligi",
+      "C": "Yozgi musson şamollari keltirgan möl namlik va yoğin",
+      "D": "Ekvatorial kamarning doimiy kuçli yoğinlari va issiqligi"
     },
     "answer": "B",
-    "explanation": "Sovuq oqim ustidagi havo turg'un, yog'in juda kam.",
+    "explanation": "Sovuq oqim ustidagi havo turğun, yoğin juda kam.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105920,16 +105920,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Karst hodisasi qaysi tog' jinslarida rivojlanadi?",
+    "question": "Karst hodisasi qaysi toğ jinslarida rivojlanadi?",
     "image": null,
     "options": {
-      "A": "Ohaktosh, dolomit va gips",
+      "A": "Ohaktoş, dolomit va gips",
       "B": "Granit, bazalt va gneys",
-      "C": "Qum va shag'al",
+      "C": "Qum va şağal",
       "D": "Gil va lyoss"
     },
     "answer": "A",
-    "explanation": "Bu jinslar suvda va kislotali yomg'irda eriydi.",
+    "explanation": "Bu jinslar suvda va kislotali yomğirda eriydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105938,16 +105938,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Chernozem tuprog'i qaysi tabiiy zonaga xos?",
+    "question": "Çernozem tuproği qaysi tabiiy zonaga xos?",
     "image": null,
     "options": {
       "A": "Tayga zonasiga",
       "B": "Tundra zonasiga",
-      "C": "Dasht (step) zonasiga",
-      "D": "Cho'l zonasiga"
+      "C": "Daşt (step) zonasiga",
+      "D": "Çöl zonasiga"
     },
     "answer": "C",
-    "explanation": "Chernozem dasht zonasida mo'l chirindi bilan hosil bo'ladi.",
+    "explanation": "Çernozem daşt zonasida möl çirindi bilan hosil böladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105956,16 +105956,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Inson taraqqiyoti indeksi (HDI) qaysi uch ko'rsatkich asosida hisoblanadi?",
+    "question": "Inson taraqqiyoti indeksi (HDI) qaysi uç körsatkiç asosida hisoblanadi?",
     "image": null,
     "options": {
-      "A": "YaIM, aholi soni va mamlakat maydoni ko'rsatkichlari",
-      "B": "Umr davomiyligi, ta'lim va daromad",
-      "C": "Sanoat, qishloq xo'jaligi va xizmatlar ulushlari",
-      "D": "Tug'ilish, o'lim va migratsiya ko'rsatkichlari"
+      "A": "YaIM, aholi soni va mamlakat maydoni körsatkiçlari",
+      "B": "Umr davomiyligi, taʼlim va daromad",
+      "C": "Sanoat, qişloq xöjaligi va xizmatlar uluşlari",
+      "D": "Tuğiliş, ölim va migratsiya körsatkiçlari"
     },
     "answer": "B",
-    "explanation": "HDI salomatlik, bilim va turmush darajasini birlashtiradi.",
+    "explanation": "HDI salomatlik, bilim va turmuş darajasini birlaştiradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105974,16 +105974,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Keng asosli, qirrasi tor yosh-jins piramidasi qanday aholini ko'rsatadi?",
+    "question": "Keng asosli, qirrasi tor yoş-jins piramidasi qanday aholini körsatadi?",
     "image": null,
     "options": {
-      "A": "Qarigan va juda sekin o'sayotgan aholini",
-      "B": "Yosh bolalari ko'p, tez o'sayotgan aholini",
-      "C": "O'sishdan to'xtagan va barqaror aholini",
+      "A": "Qarigan va juda sekin ösayotgan aholini",
+      "B": "Yoş bolalari köp, tez ösayotgan aholini",
+      "C": "Ösişdan töxtagan va barqaror aholini",
       "D": "Aholisi kamayib borayotgan aholini"
     },
     "answer": "B",
-    "explanation": "Keng asos yuqori tug'ilishni bildiradi.",
+    "explanation": "Keng asos yuqori tuğilişni bildiradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -105992,13 +105992,13 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Muruntau koni asosan qaysi qazilma boyligi bilan mashhur?",
+    "question": "Muruntau koni asosan qaysi qazilma boyligi bilan maşhur?",
     "image": null,
     "options": {
       "A": "Mis",
       "B": "Uran",
       "C": "Oltin",
-      "D": "Toshko'mir"
+      "D": "Toşkömir"
     },
     "answer": "C",
     "explanation": "Muruntau — dunyodagi yirik oltin konlaridan biri.",
@@ -106010,13 +106010,13 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "GIS (geoaxborot tizimlari)da vektor va raster ma'lumotlar farqi qaysi javobda to'g'ri?",
+    "question": "GIS (geoaxborot tizimlari)da vektor va raster maʼlumotlar farqi qaysi javobda töğri?",
     "image": null,
     "options": {
-      "A": "Vektor — piksellar to'ri; raster — nuqta, chiziq, ko'pburchak",
-      "B": "Vektor matnli, raster raqamli ma'lumotlardan tashkil topadi",
-      "C": "Vektor — nuqta, chiziq, ko'pburchak; raster — piksellar to'ri",
-      "D": "Ikkalasi bir xil bo'lib, faqat fayl kengaytmasi farq qiladi"
+      "A": "Vektor — piksellar töri; raster — nuqta, çiziq, köpburçak",
+      "B": "Vektor matnli, raster raqamli maʼlumotlardan taşkil topadi",
+      "C": "Vektor — nuqta, çiziq, köpburçak; raster — piksellar töri",
+      "D": "Ikkalasi bir xil bölib, faqat fayl kengaytmasi farq qiladi"
     },
     "answer": "C",
     "explanation": "Vektor obyektlarni geometriya bilan, raster esa piksellar bilan ifodalaydi.",
@@ -106028,7 +106028,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "GPS orqali joylashuvning uch o'lchamli (balandlik bilan) koordinatasini aniqlash uchun kamida nechta sun'iy yo'ldoshdan signal kerak?",
+    "question": "GPS orqali joylaşuvning uç ölçamli (balandlik bilan) koordinatasini aniqlaş uçun kamida neçta sunʼiy yöldoşdan signal kerak?",
     "image": null,
     "options": {
       "A": "2 ta",
@@ -106037,7 +106037,7 @@ window.QUESTIONS_DB = [
       "D": "4 ta"
     },
     "answer": "D",
-    "explanation": "Uchta koordinata va qabul qilgich soati xatosi uchun 4 ta.",
+    "explanation": "Uçta koordinata va qabul qilgiç soati xatosi uçun 4 ta.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106046,16 +106046,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Suvaysh kanali qaysi dengizlarni bog'laydi?",
+    "question": "Suvayş kanali qaysi dengizlarni boğlaydi?",
     "image": null,
     "options": {
-      "A": "Qora dengiz va O'rta dengizni",
+      "A": "Qora dengiz va Örta dengizni",
       "B": "Qizil dengiz va Arab dengizini",
-      "C": "O'rta dengiz va Qizil dengizni",
-      "D": "Boltiq va Shimoliy dengizlarni"
+      "C": "Örta dengiz va Qizil dengizni",
+      "D": "Boltiq va Şimoliy dengizlarni"
     },
     "answer": "C",
-    "explanation": "Kanal Afrika va Osiyo orasida joylashgan.",
+    "explanation": "Kanal Afrika va Osiyo orasida joylaşgan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106064,16 +106064,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi davlat «ikki karra quruqlik bilan o'ralgan» davlatlar qatoriga kiradi?",
+    "question": "Qaysi davlat «ikki karra quruqlik bilan öralgan» davlatlar qatoriga kiradi?",
     "image": null,
     "options": {
-      "A": "Qozog'iston",
+      "A": "Qozoğiston",
       "B": "Turkmaniston",
-      "C": "Afg'oniston",
-      "D": "O'zbekiston"
+      "C": "Afğoniston",
+      "D": "Özbekiston"
     },
     "answer": "D",
-    "explanation": "O'zbekiston va uning barcha qo'shnilari ham dengizga chiqishga ega bo'lmagan davlatlardir.",
+    "explanation": "Özbekiston va uning barça qöşnilari ham dengizga çiqişga ega bölmagan davlatlardir.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106082,13 +106082,13 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Hindistonda yozgi musson qanday yo'nalishda esadi va qanday ob-havo keltiradi?",
+    "question": "Hindistonda yozgi musson qanday yönalişda esadi va qanday ob-havo keltiradi?",
     "image": null,
     "options": {
-      "A": "Shimoli-sharqdan, quruqlikdan okeanga, quruq havo olib keladi",
-      "B": "Janubi-sharqdan, cho'ldan, issiq quruq havo olib keladi",
-      "C": "Shimoli-g'arbdan, tog'lardan, qor yog'ishini olib keladi",
-      "D": "Janubi-g'arbdan, okeandan quruqlikka, yog'in keltiradi"
+      "A": "Şimoli-şarqdan, quruqlikdan okeanga, quruq havo olib keladi",
+      "B": "Janubi-şarqdan, çöldan, issiq quruq havo olib keladi",
+      "C": "Şimoli-ğarbdan, toğlardan, qor yoğişini olib keladi",
+      "D": "Janubi-ğarbdan, okeandan quruqlikka, yoğin keltiradi"
     },
     "answer": "D",
     "explanation": "Yozda quruqlik qiziydi, okeandan nam havo oqib keladi.",
@@ -106100,7 +106100,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Dunyo okeani suvining o'rtacha sho'rligi taxminan qancha?",
+    "question": "Dunyo okeani suvining örtaça şörligi taxminan qança?",
     "image": null,
     "options": {
       "A": "3,5 ‰",
@@ -106109,7 +106109,7 @@ window.QUESTIONS_DB = [
       "D": "35 ‰"
     },
     "answer": "D",
-    "explanation": "1 litr suvda o'rtacha 35 g tuz erigan.",
+    "explanation": "1 litr suvda örtaça 35 g tuz erigan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106118,7 +106118,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qutb kunlari va qutb kechalari boshlanadigan kenglik qaysi?",
+    "question": "Qutb kunlari va qutb keçalari boşlanadigan kenglik qaysi?",
     "image": null,
     "options": {
       "A": "23°27′",
@@ -106127,7 +106127,7 @@ window.QUESTIONS_DB = [
       "D": "90°"
     },
     "answer": "B",
-    "explanation": "Qutb doiralaridan boshlab Quyosh uzluksiz ko'rinadi yoki ko'rinmaydi.",
+    "explanation": "Qutb doiralaridan boşlab Quyoş uzluksiz körinadi yoki körinmaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106136,16 +106136,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tayga zonasi uchun xos bo'lgan tuproq turi qaysi?",
+    "question": "Tayga zonasi uçun xos bölgan tuproq turi qaysi?",
     "image": null,
     "options": {
-      "A": "Chernozem",
+      "A": "Çernozem",
       "B": "Burozem",
       "C": "Sur tuproq (serozem)",
       "D": "Podzol"
     },
     "answer": "D",
-    "explanation": "Podzol ignabargli o'rmonlar ostida, nordon muhitda shakllanadi.",
+    "explanation": "Podzol ignabargli örmonlar ostida, nordon muhitda şakllanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106154,13 +106154,13 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Hisor tizmasidagi qaysi cho'qqi O'zbekiston hududining eng baland nuqtasi hisoblanadi?",
+    "question": "Hisor tizmasidagi qaysi çöqqi Özbekiston hududining eng baland nuqtasi hisoblanadi?",
     "image": null,
     "options": {
-      "A": "Beshtor cho'qqisi",
-      "B": "Chimyon cho'qqisi",
-      "C": "Boysuntog' cho'qqisi",
-      "D": "Hazrati Sulton cho'qqisi"
+      "A": "Beştor çöqqisi",
+      "B": "Çimyon çöqqisi",
+      "C": "Boysuntoğ çöqqisi",
+      "D": "Hazrati Sulton çöqqisi"
     },
     "answer": "D",
     "explanation": "Hazrati Sulton (Hisor tizmasi) — 4643 m.",
@@ -106172,16 +106172,16 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Koordinata to'ridagi P nuqtaning geografik koordinatalari qanday?",
+    "question": "Koordinata töridagi P nuqtaning geografik koordinatalari qanday?",
     "image": "assets/questions/s12_geo_koordinata.svg",
     "options": {
-      "A": "75° sh.k., 25° sh.u.",
-      "B": "25° sh.k., 75° sh.u.",
-      "C": "25° j.k., 75° g'.u.",
-      "D": "30° sh.k., 70° sh.u."
+      "A": "75° ş.k., 25° ş.u.",
+      "B": "25° ş.k., 75° ş.u.",
+      "C": "25° j.k., 75° ğ.u.",
+      "D": "30° ş.k., 70° ş.u."
     },
     "answer": "B",
-    "explanation": "P nuqta 20° va 30° sh.k. orasida (25°), 70° va 80° sh.u. orasida (75°).",
+    "explanation": "P nuqta 20° va 30° ş.k. orasida (25°), 70° va 80° ş.u. orasida (75°).",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106190,7 +106190,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi diagrammaga ko'ra, quruqlik ulushi okean ulushidan necha foiz bandi (punkt) ga kam?",
+    "question": "Rasmdagi diagrammaga köra, quruqlik uluşi okean uluşidan neça foiz bandi (punkt) ga kam?",
     "image": "assets/questions/s14_geo_quruqlik.svg",
     "options": {
       "A": "29",
@@ -106208,7 +106208,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Xaritada A va B shaharlar orasidagi masofa chizg'ich bilan o'lchanadi (masshtab 1 sm — 20 km). Yerdagi haqiqiy masofa qancha?",
+    "question": "Xaritada A va B şaharlar orasidagi masofa çizğiç bilan ölçanadi (masştab 1 sm — 20 km). Yerdagi haqiqiy masofa qança?",
     "image": "assets/questions/s13_geo_masshtab.svg",
     "options": {
       "A": "40 km",
@@ -106226,7 +106226,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmda tepalik gorizontallar bilan tasvirlangan. B nuqta A nuqtadan necha metr baland?",
+    "question": "Rasmda tepalik gorizontallar bilan tasvirlangan. B nuqta A nuqtadan neça metr baland?",
     "image": "assets/questions/s13_geo_gorizontal.svg",
     "options": {
       "A": "100 m",
@@ -106244,7 +106244,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi iqlim diagrammasida (oylar I–XII) yog'in umuman tushmagan oy qaysi?",
+    "question": "Rasmdagi iqlim diagrammasida (oylar I–XII) yoğin umuman tuşmagan oy qaysi?",
     "image": "assets/questions/s13_geo_iqlim.svg",
     "options": {
       "A": "Iyul",
@@ -106253,7 +106253,7 @@ window.QUESTIONS_DB = [
       "D": "Avgust"
     },
     "answer": "D",
-    "explanation": "VIII oy (avgust) ustuni yo'q — yog'in 0 mm; iyul (VII) da 4 mm bor.",
+    "explanation": "VIII oy (avgust) ustuni yöq — yoğin 0 mm; iyul (VII) da 4 mm bor.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106262,7 +106262,7 @@ window.QUESTIONS_DB = [
     "subject": "Geografiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Toshkentda soat 15:00 bo'lsa, rasmdagi jadvalga ko'ra Tokioda soat nechchi?",
+    "question": "Toşkentda soat 15:00 bölsa, rasmdagi jadvalga köra Tokioda soat neççi?",
     "image": "assets/questions/s13_geo_vaqt.svg",
     "options": {
       "A": "19:00",
@@ -106271,7 +106271,7 @@ window.QUESTIONS_DB = [
       "D": "15:00"
     },
     "answer": "A",
-    "explanation": "Tokio Toshkentdan 9 − 5 = 4 soat oldinda: 15:00 + 4 = 19:00.",
+    "explanation": "Tokio Toşkentdan 9 − 5 = 4 soat oldinda: 15:00 + 4 = 19:00.",
     "session": 12,
     "difficulty": "hard"
   },
