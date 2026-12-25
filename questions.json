@@ -98448,17 +98448,17 @@
     "id": "auth-bosh-m11-1-s11",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: O'quvchilarda raqamli matnlarni o'qib tushunish ko'nikmalarini rivojlantirish usullari",
-    "question": "Gipermatnning chiziqli matndan asosiy farqi nima?",
+    "topic": "KRS 11-mavzu: Öquvçilarda raqamli matnlarni öqib tuşuniş könikmalarini rivojlantiriş usullari",
+    "question": "Gipermatnning çiziqli matndan asosiy farqi nima?",
     "image": null,
     "options": {
-      "A": "Havolalar orqali turli yo'nalishda o'qiladi",
-      "B": "Doimo bitta ketma-ketlikda o'qiladi",
-      "C": "Faqat rasmdan iborat bo'ladi",
+      "A": "Havolalar orqali turli yönalişda öqiladi",
+      "B": "Doimo boşidan oxirigaça bitta ketma-ketlikda öqiladi",
+      "C": "Faqat rasmdan iborat böladi",
       "D": "Faqat uzun hajmda yoziladi"
     },
     "answer": "A",
-    "explanation": "Gipermatn havolalar bilan bog'langan.",
+    "explanation": "Gipermatn havolalar bilan boğlangan.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -98466,17 +98466,17 @@
     "id": "auth-bosh-m11-2-s11",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: O'quvchilarda raqamli matnlarni o'qib tushunish ko'nikmalarini rivojlantirish usullari",
-    "question": "Multimediali raqamli matnni tushunishda o'quvchi nimani tahlil qilishi kerak?",
+    "topic": "KRS 11-mavzu: Öquvçilarda raqamli matnlarni öqib tuşuniş könikmalarini rivojlantiriş usullari",
+    "question": "Multimediali raqamli matnni tuşunişda öquvçi nimani tahlil qilişi kerak?",
     "image": null,
     "options": {
-      "A": "Faqat audio uzunligini o'lchashni",
+      "A": "Faqat audio va video qismlarning uzunligini ölçaşni",
       "B": "Faqat matnning umumiy hajmini",
-      "C": "Faqat rasmlar sonini sanashni",
-      "D": "Matn, rasm, audio va grafik bog'liqligini"
+      "C": "Faqat rasmlar sonini sanaşni",
+      "D": "Matn, rasm, audio va grafik boğliqligini"
     },
     "answer": "D",
-    "explanation": "Barcha elementlar birgalikda mazmunni beradi.",
+    "explanation": "Barça elementlar birgalikda mazmunni beradi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -98484,17 +98484,17 @@
     "id": "auth-bosh-m11-3-s11",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: O'quvchilarda raqamli matnlarni o'qib tushunish ko'nikmalarini rivojlantirish usullari",
-    "question": "Raqamli matndan kerakli axborotni topish ko'nikmasi nimani o'z ichiga oladi?",
+    "topic": "KRS 11-mavzu: Öquvçilarda raqamli matnlarni öqib tuşuniş könikmalarini rivojlantiriş usullari",
+    "question": "Raqamli matndan kerakli axborotni topiş könikmasi nimani öz içiga oladi?",
     "image": null,
     "options": {
-      "A": "Havolalarni baholab mos manbani tanlashni",
-      "B": "Hamma sahifani yoddan o'qib chiqishni",
-      "C": "Birinchi topilganini qabul qilishni",
-      "D": "Faqat rasmlarga qarab xulosa qilishni"
+      "A": "Havolalarni baholab mos manbani tanlaşni",
+      "B": "Hamma sahifani yoddan öqib çiqişni",
+      "C": "Birinçi topilganini qabul qilişni",
+      "D": "Faqat rasmlarga qarab xulosa qilişni"
     },
     "answer": "A",
-    "explanation": "Axborotni izlash va tanlash raqamli savodxonlikning bir qismi.",
+    "explanation": "Axborotni izlaş va tanlaş raqamli savodxonlikning bir qismi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -98502,17 +98502,17 @@
     "id": "auth-bosh-m11-4-s11",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: O'quvchilarda raqamli matnlarni o'qib tushunish ko'nikmalarini rivojlantirish usullari",
-    "question": "PIRLS tadqiqoti o'quvchining qaysi ko'nikmasini baholaydi?",
+    "topic": "KRS 11-mavzu: Öquvçilarda raqamli matnlarni öqib tuşuniş könikmalarini rivojlantiriş usullari",
+    "question": "PIRLS tadqiqoti öquvçining qaysi könikmasini baholaydi?",
     "image": null,
     "options": {
-      "A": "Tez hisoblash ko'nikmasini",
+      "A": "Tez hisoblaş könikmasini",
       "B": "Jismoniy tayyorgarlikni",
-      "C": "O'qib tushunish ko'nikmasini",
-      "D": "Chizish mahoratini"
+      "C": "Öqib tuşuniş könikmasini",
+      "D": "Çiziş mahoratini"
     },
     "answer": "C",
-    "explanation": "PIRLS — o'qib tushunish bo'yicha xalqaro tadqiqot.",
+    "explanation": "PIRLS — öqib tuşuniş böyiça xalqaro tadqiqot.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -98520,17 +98520,17 @@
     "id": "auth-bosh-m11-5-s11",
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
-    "topic": "KRS 11-mavzu: O'quvchilarda raqamli matnlarni o'qib tushunish ko'nikmalarini rivojlantirish usullari",
-    "question": "Raqamli matndagi ma'lumot ishonchliligini tekshirish uchun kichik o'quvchiga qaysi savol mos?",
+    "topic": "KRS 11-mavzu: Öquvçilarda raqamli matnlarni öqib tuşuniş könikmalarini rivojlantiriş usullari",
+    "question": "Raqamli matndagi maʼlumot işonçliligini tekşiriş uçun kiçik öquvçiga qaysi savol mos?",
     "image": null,
     "options": {
-      "A": "Bu ma'lumotni kim yozgan, qayerdan olingan?",
-      "B": "Bu sahifada nechta rasm bor?",
+      "A": "Bu maʼlumotni kim yozgan, qayerdan olingan?",
+      "B": "Bu sahifada neçta rasm bor?",
       "C": "Matn qaysi rangda yozilgan?",
-      "D": "Sahifa qancha vaqtda yuklandi?"
+      "D": "Sahifa qança vaqtda yuklandi?"
     },
     "answer": "A",
-    "explanation": "Manba va muallifni so'rash ishonchlilikni baholashga o'rgatadi.",
+    "explanation": "Manba va muallifni söraş işonçlilikni baholaşga örgatadi.",
     "session": 11,
     "difficulty": "medium"
   },
@@ -98539,16 +98539,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "«Bashorat qilish» o'qish strategiyasi o'quvchiga nima beradi?",
+    "question": "«Başorat qiliş» öqiş strategiyasi öquvçiga nima beradi?",
     "image": null,
     "options": {
-      "A": "Matn mazmunini oldindan taxmin qilish ko'nikmasi",
-      "B": "Imlo xatosini tuzatish",
-      "C": "Matnni yodlash qobiliyati",
-      "D": "Baho qo'yish imkoni"
+      "A": "Matn mazmunini oldindan taxmin qiliş könikmasi",
+      "B": "Imlo xatosini tuzatiş",
+      "C": "Matnni boşidan oxirigaça sözma-söz yodlaş qobiliyati",
+      "D": "Baho qöyiş imkoni"
     },
     "answer": "A",
-    "explanation": "Bashorat o'qishga qiziqish va mazmunga yo'naltirish beradi.",
+    "explanation": "Başorat öqişga qiziqiş va mazmunga yönaltiriş beradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98557,16 +98557,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Raqamli matnni o'qishda «skanerlash» (scanning) nimani anglatadi?",
+    "question": "Raqamli matnni öqişda «skanerlaş» (scanning) nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Kerakli ma'lumotni tez qidirib topish",
-      "B": "Matnni ovoz chiqarib o'qish",
-      "C": "Matnni yodlash",
-      "D": "Matnni so'zma-so'z ko'chirish"
+      "A": "Kerakli maʼlumotni tez qidirib topiş",
+      "B": "Matnni ovoz çiqarib öqiş",
+      "C": "Matnni yodlaş",
+      "D": "Matnni sözma-söz köçiriş"
     },
     "answer": "A",
-    "explanation": "Scanning – aniq ma'lumotni qidirish.",
+    "explanation": "Scanning – aniq maʼlumotni qidiriş.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98575,16 +98575,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Multimedia matn bilan ishlashda o'qituvchi birinchi navbatda nimani rejalashtiradi?",
+    "question": "Multimedia matn bilan işlaşda öqituvçi birinçi navbatda nimani rejalaştiradi?",
     "image": null,
     "options": {
-      "A": "Matnni qisqartirishni",
-      "B": "Baholashdan voz kechishni",
-      "C": "Faqat video tanlashni",
-      "D": "Maqsadga mos o'qish topshirig'ini"
+      "A": "Matnni qisqartirişni",
+      "B": "Baholaşdan voz keçişni",
+      "C": "Faqat video tanlaşni",
+      "D": "Maqsadga mos öqiş topşiriğini"
     },
     "answer": "D",
-    "explanation": "Topshiriq o'qish maqsadiga moslashtiriladi.",
+    "explanation": "Topşiriq öqiş maqsadiga moslaştiriladi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98593,16 +98593,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Matn turlarini farqlash ko'nikmasi o'qib tushunishda qanday rol o'ynaydi?",
+    "question": "Matn turlarini farqlaş könikmasi öqib tuşunişda qanday rol öynaydi?",
     "image": null,
     "options": {
-      "A": "Rasm tanlashni osonlashtiradi",
-      "B": "Matn tuzilishini oldindan anglashga yordam beradi",
+      "A": "Rasm tanlaşni osonlaştiradi",
+      "B": "Matn tuzilişini oldindan anglaşga yordam beradi",
       "C": "Matn hajmini kamaytiradi",
-      "D": "Faqat imloni yaxshilaydi"
+      "D": "Faqat imlo va tinish belgilarini töğri yozişni yaxşilaydi"
     },
     "answer": "B",
-    "explanation": "Matn turi tuzilishni belgilaydi.",
+    "explanation": "Matn turi tuzilişni belgilaydi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98611,16 +98611,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Boshlang'ich sinfda tanqidiy o'qishni shakllantirishning dastlabki qadami qaysi?",
+    "question": "Boşlanğiç sinfda tanqidiy öqişni şakllantirişning dastlabki qadami qaysi?",
     "image": null,
     "options": {
-      "A": "Jim o'tirib o'qish",
-      "B": "Faqat o'qish tezligiga e'tibor berish",
-      "C": "«Muallif nima demoqchi?» savolini berish",
-      "D": "Matnni qayta ko'chirish"
+      "A": "Jim ötirib öqiş",
+      "B": "Faqat öqiş tezligiga va ifodali öqişga eʼtibor beriş",
+      "C": "«Muallif nima demoqçi?» savolini beriş",
+      "D": "Matnni qayta köçiriş"
     },
     "answer": "C",
-    "explanation": "Muallif maqsadini so'rash tanqidiy o'qishning boshlanishi.",
+    "explanation": "Muallif maqsadini söraş tanqidiy öqişning boşlanişi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98629,16 +98629,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'qib tushunishning «xulosa chiqarish» darajasi qaysi savolda sinaladi?",
+    "question": "Öqib tuşunişning «xulosa çiqariş» darajasi qaysi savolda sinaladi?",
     "image": null,
     "options": {
-      "A": "Nima uchun qahramon shunday qildi?",
-      "B": "Voqea qayerda bo'ldi?",
+      "A": "Nima uçun qahramon şunday qildi?",
+      "B": "Voqea qayerda böldi?",
       "C": "Qahramon kim?",
-      "D": "Matn necha xatboshidan iborat?"
+      "D": "Matn neça xatboşidan iborat?"
     },
     "answer": "A",
-    "explanation": "Sababni aniqlash – xulosa chiqarish.",
+    "explanation": "Sababni aniqlaş – xulosa çiqariş.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98650,10 +98650,10 @@
     "question": "Quyidagilardan qaysi biri bosma va raqamli matn farqiga kiradi?",
     "image": null,
     "options": {
-      "A": "Bosma matnni o'qib bo'lmaydi",
-      "B": "Raqamli matn faqat rasmdan iborat",
-      "C": "Bosma matnda harflar bo'lmaydi",
-      "D": "Raqamli matnda havola va multimedia bo'ladi"
+      "A": "Bosma matnni öqib bölmaydi",
+      "B": "Raqamli matn har doim faqat rasm va videolardan iborat",
+      "C": "Bosma matnda harflar bölmaydi",
+      "D": "Raqamli matnda havola va multimedia böladi"
     },
     "answer": "D",
     "explanation": "Raqamli matn interaktiv elementlarga ega.",
@@ -98665,16 +98665,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Matndagi asosiy fikrni aniqlash uchun qaysi savol mos?",
+    "question": "Matndagi asosiy fikrni aniqlaş uçun qaysi savol mos?",
     "image": null,
     "options": {
-      "A": "Matn qachon yozilgan?",
-      "B": "Qaysi harf ko'p uchraydi?",
-      "C": "Nechta gap bor?",
-      "D": "Muallif asosan nimani aytmoqchi?"
+      "A": "Matn qaçon yozilgan?",
+      "B": "Qaysi harf köp uçraydi?",
+      "C": "Neçta gap bor?",
+      "D": "Muallif asosan nimani aytmoqçi?"
     },
     "answer": "D",
-    "explanation": "Asosiy g'oya matnning umumiy mazmunidan olinadi.",
+    "explanation": "Asosiy ğoya matnning umumiy mazmunidan olinadi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98686,13 +98686,13 @@
     "question": "Faktga asoslangan gapni toping.",
     "image": null,
     "options": {
-      "A": "Toshkent eng go'zal shahar.",
+      "A": "Toşkent eng gözal şahar.",
       "B": "Bu kitob zerikarli.",
-      "C": "Qish eng yoqimsiz fasl.",
-      "D": "Toshkent O'zbekiston poytaxti."
+      "C": "Qiş eng yoqimsiz fasl.",
+      "D": "Toşkent Özbekiston poytaxti."
     },
     "answer": "D",
-    "explanation": "Fakt tekshirilishi mumkin.",
+    "explanation": "Fakt tekşirilişi mumkin.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98704,13 +98704,13 @@
     "question": "Raqamli matndagi reklama banneri nimaga xizmat qiladi?",
     "image": null,
     "options": {
-      "A": "Matn mazmunini isbotlashga",
-      "B": "Muallifni aniqlashga",
-      "C": "Imloni tekshirishga",
-      "D": "Mahsulot yoki xizmatni targ'ib qilishga"
+      "A": "Matn mazmunini isbotlaşga",
+      "B": "Muallifni aniqlaşga",
+      "C": "Imloni tekşirişga",
+      "D": "Mahsulot yoki xizmatni tarğib qilişga"
     },
     "answer": "D",
-    "explanation": "Reklama tijorat maqsadida joylashtiriladi.",
+    "explanation": "Reklama tijorat maqsadida joylaştiriladi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98722,13 +98722,13 @@
     "question": "«Sarlavha» matnda qanday vazifani bajaradi?",
     "image": null,
     "options": {
-      "A": "Rasmni almashtiradi",
+      "A": "Rasmni almaştiradi",
       "B": "Matnni tugatadi",
-      "C": "Mavzuni oldindan ko'rsatadi",
+      "C": "Mavzuni oldindan körsatadi",
       "D": "Imloni tuzatadi"
     },
     "answer": "C",
-    "explanation": "Sarlavha mavzuga yo'naltiradi.",
+    "explanation": "Sarlavha mavzuga yönaltiradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98737,16 +98737,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Matnni o'qishdan oldingi bosqichda nima qilinadi?",
+    "question": "Matnni öqişdan oldingi bosqiçda nima qilinadi?",
     "image": null,
     "options": {
-      "A": "Sarlavha va rasm bo'yicha taxmin",
-      "B": "Matnni to'liq yodlash",
-      "C": "Javoblarni yozib chiqish",
-      "D": "Matnni qayta ko'chirish"
+      "A": "Sarlavha va rasm böyiça taxmin",
+      "B": "Matnni töliq yodlaş",
+      "C": "Savollarga javoblarni oldindan yozib çiqiş",
+      "D": "Matnni qayta köçiriş"
     },
     "answer": "A",
-    "explanation": "Bashorat – o'qishdan oldingi strategiya.",
+    "explanation": "Başorat – öqişdan oldingi strategiya.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98755,16 +98755,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi manba axborot uchun eng ishonchli hisoblanadi?",
+    "question": "Qaysi manba axborot uçun eng işonçli hisoblanadi?",
     "image": null,
     "options": {
       "A": "Tasdiqsiz ijtimoiy post",
-      "B": "Anonim sharh matni",
-      "C": "Noma'lum blog yozuvi",
+      "B": "Anonim şarh matni",
+      "C": "Nomaʼlum blog yozuvi",
       "D": "Rasmiy davlat veb-sayti"
     },
     "answer": "D",
-    "explanation": "Rasmiy manba tasdiqlangan ma'lumot beradi.",
+    "explanation": "Rasmiy manba tasdiqlangan maʼlumot beradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98773,16 +98773,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Matndan olingan ma'lumotni o'z so'zlari bilan bayon qilish nima deyiladi?",
+    "question": "Matndan olingan maʼlumotni öz sözlari bilan bayon qiliş nima deyiladi?",
     "image": null,
     "options": {
-      "A": "Sitata",
-      "B": "Rejalash",
+      "A": "Sitata (iqtibos)",
+      "B": "Reja tuziş",
       "C": "Parafraz",
-      "D": "Nusxa ko'chirish"
+      "D": "Nusxa köçiriş"
     },
     "answer": "C",
-    "explanation": "Parafraz – fikrni boshqa so'zlar bilan ifodalash.",
+    "explanation": "Parafraz – fikrni boşqa sözlar bilan ifodalaş.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98791,16 +98791,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasm va matn mos kelmasa, nima qilish kerak?",
+    "question": "Rasm va matn mos kelmasa, nima qiliş kerak?",
     "image": null,
     "options": {
-      "A": "Manbani tekshirib, solishtirish",
-      "B": "Rasmni e'tiborsiz qoldirish",
-      "C": "Har qanday variantni qabul qilish",
-      "D": "Matnni o'chirish"
+      "A": "Manbani tekşirib, soliştiriş",
+      "B": "Rasmni eʼtiborsiz qoldirib, faqat matnga işoniş",
+      "C": "Har qanday variantni qabul qiliş",
+      "D": "Matnni butunlay öçirib, qaytadan yoziş"
     },
     "answer": "A",
-    "explanation": "Tanqidiy yondashuv zarur.",
+    "explanation": "Tanqidiy yondaşuv zarur.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98813,12 +98813,12 @@
     "image": null,
     "options": {
       "A": "Muqova rangidan bilinadi",
-      "B": "Sahifa raqamiga qarab",
-      "C": "Xatti-harakati va so'zlaridan",
+      "B": "Kitobdagi sahifa raqamlariga qarab",
+      "C": "Xatti-harakati va sözlaridan",
       "D": "Matn hajmiga qarab"
     },
     "answer": "C",
-    "explanation": "Xarakter xatti-harakatda ochiladi.",
+    "explanation": "Xarakter xatti-harakatda oçiladi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98827,16 +98827,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Elektron kitobda «qidiruv» funksiyasi nima uchun kerak?",
+    "question": "Elektron kitobda «qidiruv» funksiyasi nima uçun kerak?",
     "image": null,
     "options": {
-      "A": "Rasmni kattalashtirish uchun",
-      "B": "So'z yoki iborani tez topish uchun",
-      "C": "Sahifani bosib chiqarish uchun",
-      "D": "Ovozni o'chirish uchun"
+      "A": "Rasmni kattalaştiriş uçun",
+      "B": "Söz yoki iborani tez topiş uçun",
+      "C": "Sahifani printerda qoğozga bosib çiqariş uçun",
+      "D": "Ovozni öçiriş uçun"
     },
     "answer": "B",
-    "explanation": "Qidiruv ma'lumotni tez topishga yordam beradi.",
+    "explanation": "Qidiruv maʼlumotni tez topişga yordam beradi.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98845,16 +98845,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi bog'da qaysi mevadan eng ko'p bor va ular nechta?",
+    "question": "Rasmdagi boğda qaysi mevadan eng köp bor va ular neçta?",
     "image": "assets/questions/s11_bosh_piktogramma.svg",
     "options": {
       "A": "Olma, 5 ta",
-      "B": "Shaftoli, 7 ta",
+      "B": "Şaftoli, 7 ta",
       "C": "Nok, 3 ta",
-      "D": "Shaftoli, 5 ta"
+      "D": "Şaftoli, 5 ta"
     },
     "answer": "B",
-    "explanation": "Qatorlarni sanasak: olma — 5, nok — 3, shaftoli — 7; eng ko'pi shaftoli (7 ta).",
+    "explanation": "Qatorlarni sanasak: olma — 5, nok — 3, şaftoli — 7; eng köpi şaftoli (7 ta).",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98863,16 +98863,16 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi tangalar jami necha so'm bo'ladi?",
+    "question": "Rasmdagi tangalar jami neça söm böladi?",
     "image": "assets/questions/s11_bosh_tanga.svg",
     "options": {
-      "A": "800 so'm",
-      "B": "1000 so'm",
-      "C": "1200 so'm",
-      "D": "500 so'm"
+      "A": "800 söm",
+      "B": "1000 söm",
+      "C": "1200 söm",
+      "D": "500 söm"
     },
     "answer": "B",
-    "explanation": "100 + 200 + 500 + 200 = 1000 so'm.",
+    "explanation": "100 + 200 + 500 + 200 = 1000 söm.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -98881,7 +98881,7 @@
     "subject": "Boshlang'ich ta'lim",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmda 3 ta o'nlik tayoqcha va 4 ta birlik kub bor. Ular qaysi sonni hosil qiladi?",
+    "question": "Rasmda 3 ta önlik tayoqça va 4 ta birlik kub bor. Ular qaysi sonni hosil qiladi?",
     "image": "assets/questions/s11_bosh_xonalar.svg",
     "options": {
       "A": "43",
@@ -98890,9 +98890,27 @@
       "D": "304"
     },
     "answer": "C",
-    "explanation": "3 ta o'nlik = 30, 4 ta birlik = 4; jami 30 + 4 = 34.",
+    "explanation": "3 ta önlik = 30, 4 ta birlik = 4; jami 30 + 4 = 34.",
     "session": 11,
     "difficulty": "hard"
+  },
+  {
+    "id": "auth-bosh-d11-21-s11",
+    "subject": "Boshlang'ich ta'lim",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Planşetdagi raqamli kitobda karnay (🔊) belgisi bosilsa, odatda nima böladi?",
+    "image": null,
+    "options": {
+      "A": "Kitob yopilib, boşqa ilova oçiladi",
+      "B": "Matn ovoz bilan öqiladi",
+      "C": "Sahifadagi rasm kattalaşadi",
+      "D": "Kitobning keyingi bobi öçib ketadi"
+    },
+    "answer": "B",
+    "explanation": "Karnay belgisi matnni ovoz bilan öqiş funksiyasini yoqadi.",
+    "session": 11,
+    "difficulty": "medium"
   },
   {
     "id": "auth-tarb-m11-1-s11",
