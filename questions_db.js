@@ -106297,17 +106297,17 @@ window.QUESTIONS_DB = [
     "id": "auth-huq-m12-1-s12",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
-    "question": "Huquq darsida muammoli vaziyat (keys) tanlashda qaysi mezon eng muhim hisoblanadi?",
+    "topic": "KRS 12-mavzu: Öquvçilarda muammoga asoslangan taʼlim yondaşuvi asosida hayotiy könikmalarni şakllantirişning samarali usullari",
+    "question": "Huquq darsida muammoli vaziyat (keys) tanlaşda qaysi mezon eng muhim hisoblanadi?",
     "image": null,
     "options": {
-      "A": "Hayotga yaqin va bir nechta huquqiy yechimga imkon beruvchi vaziyat",
-      "B": "Bitta tayyor javobga ega bo'lgan juda sodda vaziyat",
+      "A": "Hayotga yaqin va bir neçta huquqiy yeçimga imkon beruvçi vaziyat",
+      "B": "Bitta tayyor javobga ega bölgan juda sodda vaziyat",
       "C": "Darslikdagi moddalar matnini aynan takrorlaydigan vaziyat",
-      "D": "O'quvchilar uchun mutlaqo notanish va xayoliy vaziyat"
+      "D": "Öquvçilar uçun mutlaqo notaniş va xayoliy vaziyat"
     },
     "answer": "A",
-    "explanation": "Real, ko'p yechimli keys tanqidiy fikrlashni rivojlantiradi.",
+    "explanation": "Real, köp yeçimli keys tanqidiy fikrlaşni rivojlantiradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106315,17 +106315,17 @@ window.QUESTIONS_DB = [
     "id": "auth-huq-m12-2-s12",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
-    "question": "Huquqiy keysni tahlil qilishda harakatlar ketma-ketligi qaysi qatorda to'g'ri berilgan?",
+    "topic": "KRS 12-mavzu: Öquvçilarda muammoga asoslangan taʼlim yondaşuvi asosida hayotiy könikmalarni şakllantirişning samarali usullari",
+    "question": "Huquqiy keysni tahlil qilişda harakatlar ketma-ketligi qaysi qatorda töğri berilgan?",
     "image": null,
     "options": {
-      "A": "Xulosa chiqarish – faktlarni aniqlash – normani topish – qo'llash",
-      "B": "Normani yodlash – xulosa chiqarish – faktlarni aniqlash – qo'llash",
-      "C": "Faktlarni aniqlash – tegishli normani topish – qo'llash – xulosa chiqarish",
-      "D": "Qo'llash – xulosa chiqarish – faktlarni aniqlash – normani topish"
+      "A": "Xulosa çiqariş – faktlarni aniqlaş – normani topiş – qöllaş",
+      "B": "Normani yodlaş – xulosa çiqariş – faktlarni aniqlaş – qöllaş",
+      "C": "Faktlarni aniqlaş – tegişli normani topiş – qöllaş – xulosa çiqariş",
+      "D": "Qöllaş – xulosa çiqariş – faktlarni aniqlaş – normani topiş"
     },
     "answer": "C",
-    "explanation": "Huquqiy tahlil faktlardan boshlanib, xulosa bilan yakunlanadi.",
+    "explanation": "Huquqiy tahlil faktlardan boşlanib, xulosa bilan yakunlanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106333,17 +106333,17 @@ window.QUESTIONS_DB = [
     "id": "auth-huq-m12-3-s12",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
-    "question": "Sokratik muloqot yordamida huquqiy tushunchani o'rganishda o'qituvchi qanday ish tutadi?",
+    "topic": "KRS 12-mavzu: Öquvçilarda muammoga asoslangan taʼlim yondaşuvi asosida hayotiy könikmalarni şakllantirişning samarali usullari",
+    "question": "Sokratik muloqot yordamida huquqiy tuşunçani örganişda öqituvçi qanday iş tutadi?",
     "image": null,
     "options": {
-      "A": "Tayyor ta'rifni aytib, uni yodlashni talab qiladi",
-      "B": "Munozaradagi noto'g'ri fikrlarni darhol rad etib, to'g'risini aytadi",
-      "C": "Savollar berib, o'quvchini ziddiyatni ko'rishga va xulosaga o'zi yetaklaydi",
-      "D": "Mavzuga oid savollarni yozma test shaklida berib chiqadi"
+      "A": "Tayyor taʼrifni aytib, uni yodlaşni talab qiladi",
+      "B": "Munozaradagi notöğri fikrlarni darhol rad etib, töğrisini aytadi",
+      "C": "Savollar berib, öquvçini ziddiyatni körişga va xulosaga özi yetaklaydi",
+      "D": "Mavzuga oid savollarni yozma test şaklida berib çiqadi"
     },
     "answer": "C",
-    "explanation": "Savol-javob o'quvchining mustaqil huquqiy fikrini shakllantiradi.",
+    "explanation": "Savol-javob öquvçining mustaqil huquqiy fikrini şakllantiradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106351,17 +106351,17 @@ window.QUESTIONS_DB = [
     "id": "auth-huq-m12-4-s12",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
-    "question": "«Kvest» metodi huquqiy ta'limda qanday imkoniyat yaratadi?",
+    "topic": "KRS 12-mavzu: Öquvçilarda muammoga asoslangan taʼlim yondaşuvi asosida hayotiy könikmalarni şakllantirişning samarali usullari",
+    "question": "«Kvest» metodi huquqiy taʼlimda qanday imkoniyat yaratadi?",
     "image": null,
     "options": {
-      "A": "O'quvchilar faqat darslik matnidan javob topishga o'rgatiladi",
-      "B": "Barcha vazifalar yakka tartibda va jim holatda bajariladi",
-      "C": "O'quvchilar bosqichli vazifalarni hamkorlikda bajarib, huquqiy bilimni amalda qo'llaydi",
-      "D": "Natija o'qituvchi tomonidan oldindan e'lon qilingan javoblar bilan solishtiriladi"
+      "A": "Öquvçilar faqat darslik matnidan javob topişga örgatiladi",
+      "B": "Barça vazifalar yakka tartibda va jim holatda bajariladi",
+      "C": "Öquvçilar bosqiçli vazifalarni hamkorlikda bajarib, huquqiy bilimni amalda qöllaydi",
+      "D": "Natija öqituvçi tomonidan oldindan eʼlon qilingan javoblar bilan soliştiriladi"
     },
     "answer": "C",
-    "explanation": "Kvest vazifalari hamkorlik va faol ishtirokni talab qiladi.",
+    "explanation": "Kvest vazifalari hamkorlik va faol iştirokni talab qiladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106369,17 +106369,17 @@ window.QUESTIONS_DB = [
     "id": "auth-huq-m12-5-s12",
     "subject": "Huquq",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
-    "question": "Fuqarolik faolligini rivojlantirishda muammoli vaziyatdan foydalanishning eng samarali yo'li qaysi?",
+    "topic": "KRS 12-mavzu: Öquvçilarda muammoga asoslangan taʼlim yondaşuvi asosida hayotiy könikmalarni şakllantirişning samarali usullari",
+    "question": "Fuqarolik faolligini rivojlantirişda muammoli vaziyatdan foydalanişning eng samarali yöli qaysi?",
     "image": null,
     "options": {
-      "A": "O'quvchilar tayyor namunadagi murojaatni ko'chirib yozib topshirishi",
-      "B": "O'qituvchi muammoni tanlab, uning yechimini ham o'zi belgilab berishi",
-      "C": "O'quvchilar muammo haqida faqat axborot tinglab, fikr bildirmasligi",
-      "D": "O'quvchilar tanlagan jamoat muammosi bo'yicha loyiha va takliflar tayyorlashi"
+      "A": "Öquvçilar tayyor namunadagi murojaatni köçirib yozib topşirişi",
+      "B": "Öqituvçi muammoni tanlab, uning yeçimini ham özi belgilab berişi",
+      "C": "Öquvçilar muammo haqida faqat axborot tinglab, fikr bildirmasligi",
+      "D": "Öquvçilar tanlagan jamoat muammosi böyiça loyiha va takliflar tayyorlaşi"
     },
     "answer": "D",
-    "explanation": "Real muammo ustida ishlash mas'uliyat va faollikni oshiradi.",
+    "explanation": "Real muammo ustida işlaş masʼuliyat va faollikni oşiradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106388,16 +106388,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekiston Respublikasi Jinoyat kodeksiga ko'ra jinoiy javobgarlik umumiy qaysi yoshdan boshlanadi?",
+    "question": "Özbekiston Respublikasi Jinoyat kodeksiga köra jinoiy javobgarlik umumiy qaysi yoşdan boşlanadi?",
     "image": null,
     "options": {
-      "A": "16 yoshdan",
-      "B": "14 yoshdan",
-      "C": "18 yoshdan",
-      "D": "15 yoshdan"
+      "A": "16 yoşdan",
+      "B": "14 yoşdan",
+      "C": "18 yoşdan",
+      "D": "15 yoşdan"
     },
     "answer": "A",
-    "explanation": "Ayrim og'ir jinoyatlar uchun 14 yoshdan javobgarlik belgilangan.",
+    "explanation": "Ayrim oğir jinoyatlar uçun 14 yoşdan javobgarlik belgilangan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106406,16 +106406,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "14 yoshdan 18 yoshgacha bo'lgan shaxsning bitim tuzish layoqati qanday?",
+    "question": "14 yoşdan 18 yoşgaça bölgan şaxsning bitim tuziş layoqati qanday?",
     "image": null,
     "options": {
-      "A": "Barcha bitimlarni hech qanday ruxsatsiz, o'z xohishiga ko'ra mustaqil tuza oladi",
-      "B": "Hech qanday bitim tuza olmaydi, faqat vakili nomidan ish yuritiladi",
-      "C": "Bitimlarni vakillar roziligi bilan, mayda maishiy bitimlarni mustaqil tuzadi",
-      "D": "Ko'chmas mulk bitimlarini mustaqil tuza oladi, boshqalarini tuza olmaydi"
+      "A": "Barça bitimlarni heç qanday ruxsatsiz, öz xohişiga köra mustaqil tuza oladi",
+      "B": "Heç qanday bitim tuza olmaydi, faqat vakili nomidan iş yuritiladi",
+      "C": "Bitimlarni vakillar roziligi bilan, mayda maişiy bitimlarni mustaqil tuzadi",
+      "D": "Köçmas mulk bitimlarini mustaqil tuza oladi, boşqalarini tuza olmaydi"
     },
     "answer": "C",
-    "explanation": "14–18 yoshda muomala layoqati qisman bo'ladi.",
+    "explanation": "14–18 yoşda muomala layoqati qisman böladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106424,7 +106424,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Huquqiy normaning an'anaviy uch qismli tuzilishi qaysi javobda to'g'ri ko'rsatilgan?",
+    "question": "Huquqiy normaning anʼanaviy uç qismli tuzilişi qaysi javobda töğri körsatilgan?",
     "image": null,
     "options": {
       "A": "Sabab, oqibat, javobgarlik",
@@ -106433,7 +106433,7 @@ window.QUESTIONS_DB = [
       "D": "Gipoteza, dispozitsiya, sanksiya"
     },
     "answer": "D",
-    "explanation": "Gipoteza — shart, dispozitsiya — qoida, sanksiya — oqibat.",
+    "explanation": "Gipoteza — şart, dispozitsiya — qoida, sanksiya — oqibat.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106451,7 +106451,7 @@ window.QUESTIONS_DB = [
       "D": "Qasd, ehtiyotsizlik, tasodif va zarurat holati"
     },
     "answer": "C",
-    "explanation": "Tarkib elementlari to'liq bo'lsa, huquqbuzarlik mavjud hisoblanadi.",
+    "explanation": "Tarkib elementlari töliq bölsa, huquqbuzarlik mavjud hisoblanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106463,13 +106463,13 @@ window.QUESTIONS_DB = [
     "question": "Mulkdorning mulk huquqi tarkibiga qaysi vakolatlar kiradi?",
     "image": null,
     "options": {
-      "A": "Sotib olish, ijaraga berish va garovga qo'yish",
-      "B": "Soliq to'lash, ro'yxatdan o'tkazish va sug'urtalash",
-      "C": "Meros qoldirish, ayirboshlash va hadya qilish",
-      "D": "Egalik qilish, foydalanish va tasarruf etish"
+      "A": "Sotib oliş, ijaraga beriş va garovga qöyiş",
+      "B": "Soliq tölaş, röyxatdan ötkaziş va suğurtalaş",
+      "C": "Meros qoldiriş, ayirboşlaş va hadya qiliş",
+      "D": "Egalik qiliş, foydalaniş va tasarruf etiş"
     },
     "answer": "D",
-    "explanation": "Bu uch vakolat mulk huquqining mazmunini tashkil etadi.",
+    "explanation": "Bu uç vakolat mulk huquqining mazmunini taşkil etadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106478,13 +106478,13 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Hujum qilgan shaxsga qarshi zaruriy mudofaa chegarasidan chiqmasdan javob harakatlari qilinsa, bu qanday baholanadi?",
+    "question": "Hujum qilgan şaxsga qarşi zaruriy mudofaa çegarasidan çiqmasdan javob harakatlari qilinsa, bu qanday baholanadi?",
     "image": null,
     "options": {
-      "A": "Yengillashtiruvchi holat bo'lib, javobgarlik saqlanadi",
+      "A": "Yengillaştiruvçi holat bölib, javobgarlik saqlanadi",
       "B": "Jinoyat hisoblanmaydi, javobgarlikni istisno etadi",
-      "C": "Ma'muriy javobgarlikka olib keladi",
-      "D": "Fuqarolik javobgarligini keltirib chiqaradi"
+      "C": "Maʼmuriy javobgarlikka olib keladi",
+      "D": "Fuqarolik javobgarligini keltirib çiqaradi"
     },
     "answer": "B",
     "explanation": "Zaruriy mudofaa harakatning huquqiy ekanini bildiradi.",
@@ -106496,16 +106496,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Shaxs o'z harakati oqibatini oldindan ko'rmagan, lekin ko'ra bilishi va ko'rishi lozim edi. Bu aybning qaysi shakli?",
+    "question": "Şaxs öz harakati oqibatini oldindan körmagan, lekin köra bilişi va körişi lozim edi. Bu aybning qaysi şakli?",
     "image": null,
     "options": {
-      "A": "To'g'ri qasd",
+      "A": "Töğri qasd",
       "B": "Egri qasd",
-      "C": "Tasodif (aybsiz zarar yetkazish)",
+      "C": "Tasodif (aybsiz zarar yetkaziş)",
       "D": "Ehtiyotsizlik (beparvolik)"
     },
     "answer": "D",
-    "explanation": "Oqibatni ko'ra bilishi lozim bo'lganda — beparvolik.",
+    "explanation": "Oqibatni köra bilişi lozim bölganda — beparvolik.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106514,7 +106514,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Yangi tahrirdagi Konstitutsiyaga ko'ra O'zbekiston Respublikasi Prezidenti necha yil muddatga saylanadi?",
+    "question": "Yangi tahrirdagi Konstitutsiyaga köra Özbekiston Respublikasi Prezidenti neça yil muddatga saylanadi?",
     "image": null,
     "options": {
       "A": "5 yil",
@@ -106532,7 +106532,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Oliy Majlis Qonunchilik palatasi nechta deputatdan iborat?",
+    "question": "Oliy Majlis Qonunçilik palatasi neçta deputatdan iborat?",
     "image": null,
     "options": {
       "A": "150 ta",
@@ -106541,7 +106541,7 @@ window.QUESTIONS_DB = [
       "D": "75 ta"
     },
     "answer": "A",
-    "explanation": "Qonunchilik palatasi 150 deputatdan tashkil topadi.",
+    "explanation": "Qonunçilik palatasi 150 deputatdan taşkil topadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106550,16 +106550,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Senat a'zolari tarkibi qanday shakllanadi?",
+    "question": "Senat aʼzolari tarkibi qanday şakllanadi?",
     "image": null,
     "options": {
       "A": "56 nafari hududlardan saylanadi, 9 nafari Prezident tomonidan tayinlanadi",
       "B": "45 nafari hududlardan, 20 nafari Prezident tomonidan tayinlanadi",
-      "C": "Barcha 65 nafari hududlardan saylanadi",
+      "C": "Barça 65 nafari hududlardan saylanadi",
       "D": "84 nafari hududlardan saylanadi, 16 nafari Prezident tomonidan tayinlanadi"
     },
     "answer": "A",
-    "explanation": "Konstitutsiyaga ko'ra Senat 65 a'zodan iborat: 56 + 9.",
+    "explanation": "Konstitutsiyaga köra Senat 65 aʼzodan iborat: 56 + 9.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106577,7 +106577,7 @@ window.QUESTIONS_DB = [
       "D": "1989-yil 20-noyabr"
     },
     "answer": "C",
-    "explanation": "BMT Bosh Assambleyasi uni 1948-yil 10-dekabrda qabul qilgan.",
+    "explanation": "BMT Boş Assambleyasi uni 1948-yil 10-dekabrda qabul qilgan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106586,7 +106586,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Bola huquqlari to'g'risidagi BMT Konvensiyasi qaysi yilda qabul qilingan?",
+    "question": "Bola huquqlari töğrisidagi BMT Konvensiyasi qaysi yilda qabul qilingan?",
     "image": null,
     "options": {
       "A": "1948-yil",
@@ -106604,7 +106604,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekistonda Konstitutsiyaning yangi tahriri umumxalq referendumida qaysi sanada qabul qilindi?",
+    "question": "Özbekistonda Konstitutsiyaning yangi tahriri umumxalq referendumida qaysi sanada qabul qilindi?",
     "image": null,
     "options": {
       "A": "2021-yil 24-oktabr",
@@ -106613,7 +106613,7 @@ window.QUESTIONS_DB = [
       "D": "1992-yil 8-dekabr"
     },
     "answer": "C",
-    "explanation": "Referendum 2023-yil 30-aprelda o'tkazildi.",
+    "explanation": "Referendum 2023-yil 30-aprelda ötkazildi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106622,7 +106622,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Fuqarolik huquqida umumiy da'vo muddati qancha?",
+    "question": "Fuqarolik huquqida umumiy daʼvo muddati qança?",
     "image": null,
     "options": {
       "A": "1 yil",
@@ -106631,7 +106631,7 @@ window.QUESTIONS_DB = [
       "D": "3 yil"
     },
     "answer": "D",
-    "explanation": "Fuqarolik kodeksiga ko'ra umumiy da'vo muddati uch yil.",
+    "explanation": "Fuqarolik kodeksiga köra umumiy daʼvo muddati uç yil.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106640,7 +106640,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "14 yoshga to'lmagan bolalar uchun qonunda qanday himoya instituti belgilangan?",
+    "question": "14 yoşga tölmagan bolalar uçun qonunda qanday himoya instituti belgilangan?",
     "image": null,
     "options": {
       "A": "Vasiylik",
@@ -106649,7 +106649,7 @@ window.QUESTIONS_DB = [
       "D": "Reabilitatsiya"
     },
     "answer": "A",
-    "explanation": "14 yoshgacha vasiylik, 14–18 yoshda homiylik o'rnatiladi.",
+    "explanation": "14 yoşgaça vasiylik, 14–18 yoşda homiylik örnatiladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106658,7 +106658,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "16 yoshga to'lgan, mehnat shartnomasi bilan ishlayotgan voyaga yetmagan shaxsning to'liq muomala layoqatli deb e'lon qilinishi nima deb ataladi?",
+    "question": "16 yoşga tölgan, mehnat şartnomasi bilan işlayotgan voyaga yetmagan şaxsning töliq muomala layoqatli deb eʼlon qilinişi nima deb ataladi?",
     "image": null,
     "options": {
       "A": "Emansipatsiya",
@@ -106667,7 +106667,7 @@ window.QUESTIONS_DB = [
       "D": "Deportatsiya"
     },
     "answer": "A",
-    "explanation": "Emansipatsiya sud yoki vasiylik organi qarori bilan amalga oshiriladi.",
+    "explanation": "Emansipatsiya sud yoki vasiylik organi qarori bilan amalga oşiriladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106676,16 +106676,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Mehnat kodeksiga ko'ra ishga qabul qilishning umumiy yoshi nechada?",
+    "question": "Mehnat kodeksiga köra işga qabul qilişning umumiy yoşi neçada?",
     "image": null,
     "options": {
-      "A": "14 yosh",
-      "B": "16 yosh",
-      "C": "15 yosh",
-      "D": "18 yosh"
+      "A": "14 yoş",
+      "B": "16 yoş",
+      "C": "15 yoş",
+      "D": "18 yoş"
     },
     "answer": "B",
-    "explanation": "Ayrim hollarda 15 yoshdan ota-ona roziligi bilan ruxsat etiladi.",
+    "explanation": "Ayrim hollarda 15 yoşdan ota-ona roziligi bilan ruxsat etiladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106694,16 +106694,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekistonda nikoh yoshi nechadan belgilangan?",
+    "question": "Özbekistonda nikoh yoşi neçadan belgilangan?",
     "image": null,
     "options": {
-      "A": "16 yosh",
-      "B": "17 yosh",
-      "C": "21 yosh",
-      "D": "18 yosh"
+      "A": "16 yoş",
+      "B": "17 yoş",
+      "C": "21 yoş",
+      "D": "18 yoş"
     },
     "answer": "D",
-    "explanation": "Erkaklar va ayollar uchun nikoh yoshi 18.",
+    "explanation": "Erkaklar va ayollar uçun nikoh yoşi 18.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106712,7 +106712,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qonun bo'yicha merosxo'rlarning birinchi navbatiga kimlar kiradi?",
+    "question": "Qonun böyiça merosxörlarning birinçi navbatiga kimlar kiradi?",
     "image": null,
     "options": {
       "A": "Farzandlar, ota-ona va er (xotin)",
@@ -106721,7 +106721,7 @@ window.QUESTIONS_DB = [
       "D": "Amakilar va xolalar"
     },
     "answer": "A",
-    "explanation": "Birinchi navbat — eng yaqin qarindoshlar.",
+    "explanation": "Birinçi navbat — eng yaqin qarindoşlar.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106730,16 +106730,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Hokimiyatlar bo'linishi tamoyiliga ko'ra sud hokimiyatining vazifasi nima?",
+    "question": "Hokimiyatlar bölinişi tamoyiliga köra sud hokimiyatining vazifasi nima?",
     "image": null,
     "options": {
-      "A": "Qonunlarni qabul qilish va ularga o'zgartirish kiritish",
-      "B": "Adolat sudlovini mustaqil ravishda amalga oshirish",
-      "C": "Davlat byudjetini ijro etish va tartibni ta'minlash",
-      "D": "Vazirliklar va idoralar faoliyatini boshqarish"
+      "A": "Qonunlarni qabul qiliş va ularga özgartiriş kiritiş",
+      "B": "Adolat sudlovini mustaqil ravişda amalga oşiriş",
+      "C": "Davlat byudjetini ijro etiş va tartibni taʼminlaş",
+      "D": "Vazirliklar va idoralar faoliyatini boşqariş"
     },
     "answer": "B",
-    "explanation": "Sud hokimiyati mustaqil ishlaydi.",
+    "explanation": "Sud hokimiyati mustaqil işlaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106748,16 +106748,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ma'muriy javobgarlikka tortish umumiy qaysi yoshdan mumkin?",
+    "question": "Maʼmuriy javobgarlikka tortiş umumiy qaysi yoşdan mumkin?",
     "image": null,
     "options": {
-      "A": "14 yoshdan",
-      "B": "16 yoshdan",
-      "C": "18 yoshdan",
-      "D": "15 yoshdan"
+      "A": "14 yoşdan",
+      "B": "16 yoşdan",
+      "C": "18 yoşdan",
+      "D": "15 yoşdan"
     },
     "answer": "B",
-    "explanation": "Ma'muriy huquqbuzarlik uchun javobgarlik 16 yoshdan boshlanadi.",
+    "explanation": "Maʼmuriy huquqbuzarlik uçun javobgarlik 16 yoşdan boşlanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106766,7 +106766,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Normativ-huquqiy hujjatlar yuridik kuchi kamayib borish tartibida qaysi qatorda to'g'ri joylashtirilgan?",
+    "question": "Normativ-huquqiy hujjatlar yuridik kuçi kamayib boriş tartibida qaysi qatorda töğri joylaştirilgan?",
     "image": null,
     "options": {
       "A": "Qonun – Konstitutsiya – Prezident farmoni – Vazirlar Mahkamasi qarori",
@@ -106775,7 +106775,7 @@ window.QUESTIONS_DB = [
       "D": "Konstitutsiya – qonun – Prezident farmoni – Vazirlar Mahkamasi qarori"
     },
     "answer": "D",
-    "explanation": "Konstitutsiya eng yuqori yuridik kuchga ega.",
+    "explanation": "Konstitutsiya eng yuqori yuridik kuçga ega.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106784,16 +106784,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qonunning orqaga qaytish kuchi to'g'risida jinoyat huquqidagi qoida qaysi?",
+    "question": "Qonunning orqaga qaytiş kuçi töğrisida jinoyat huquqidagi qoida qaysi?",
     "image": null,
     "options": {
-      "A": "Javobgarlikni og'irlashtiruvchi qonun orqaga qaytish kuchiga ega",
-      "B": "Javobgarlikni yengillashtiruvchi qonun orqaga qaytish kuchiga ega",
-      "C": "Hech bir qonun hech qachon orqaga qaytish kuchiga ega emas",
-      "D": "Prezident farmonlari barcha jinoyatlarga orqaga qaytadi"
+      "A": "Javobgarlikni oğirlaştiruvçi qonun orqaga qaytiş kuçiga ega",
+      "B": "Javobgarlikni yengillaştiruvçi qonun orqaga qaytiş kuçiga ega",
+      "C": "Heç bir qonun heç qaçon orqaga qaytiş kuçiga ega emas",
+      "D": "Prezident farmonlari barça jinoyatlarga orqaga qaytadi"
     },
     "answer": "B",
-    "explanation": "Yengillashtiruvchi qonun shaxs ahvolini yaxshilaydi.",
+    "explanation": "Yengillaştiruvçi qonun şaxs ahvolini yaxşilaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106802,16 +106802,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Jinoyat protsessida aybsizlik prezumpsiyasining mazmuni qaysi javobda to'g'ri ko'rsatilgan?",
+    "question": "Jinoyat protsessida aybsizlik prezumpsiyasining mazmuni qaysi javobda töğri körsatilgan?",
     "image": null,
     "options": {
-      "A": "Gumon qilinuvchi o'zining aybsizligini isbotlashi shartligini",
-      "B": "Tergovchining xulosasi sud hukmi o'rnini bosishini",
-      "C": "Shubha bo'lgan taqdirda shaxs albatta aybdor hisoblanishini",
-      "D": "Sud hukmi kuchga kirguncha shaxs aybsiz deb hisoblanishini"
+      "A": "Gumon qilinuvçi özining aybsizligini isbotlaşi şartligini",
+      "B": "Tergovçining xulosasi sud hukmi örnini bosişini",
+      "C": "Şubha bölgan taqdirda şaxs albatta aybdor hisoblanişini",
+      "D": "Sud hukmi kuçga kirgunça şaxs aybsiz deb hisoblanişini"
     },
     "answer": "D",
-    "explanation": "Aybni isbotlash yuki ayblovchi zimmasida.",
+    "explanation": "Aybni isbotlaş yuki ayblovçi zimmasida.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106820,16 +106820,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Aldash ta'sirida tuzilgan bitim qanday bitim hisoblanadi?",
+    "question": "Aldaş taʼsirida tuzilgan bitim qanday bitim hisoblanadi?",
     "image": null,
     "options": {
-      "A": "O'zidan o'zi haqiqiy emas (ahamiyatsiz) deb hisoblanadigan bitim",
-      "B": "Hech qachon bekor qilib bo'lmaydigan doimiy haqiqiy bitim",
-      "C": "Sud haqiqiy emas deb topishi mumkin bo'lgan (nizoli) bitim",
-      "D": "Og'zaki shaklda berilgan bo'lsa, bekor bo'ladigan bitim"
+      "A": "Özidan özi haqiqiy emas (ahamiyatsiz) deb hisoblanadigan bitim",
+      "B": "Heç qaçon bekor qilib bölmaydigan doimiy haqiqiy bitim",
+      "C": "Sud haqiqiy emas deb topişi mumkin bölgan (nizoli) bitim",
+      "D": "Oğzaki şaklda berilgan bölsa, bekor böladigan bitim"
     },
     "answer": "C",
-    "explanation": "Aldanish bitimni da'vo orqali nizolashga asos bo'ladi.",
+    "explanation": "Aldaniş bitimni daʼvo orqali nizolaşga asos böladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106838,16 +106838,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qonunlarning Konstitutsiyaga muvofiqligini tekshirish qaysi organning vakolatiga kiradi?",
+    "question": "Qonunlarning Konstitutsiyaga muvofiqligini tekşiriş qaysi organning vakolatiga kiradi?",
     "image": null,
     "options": {
       "A": "Oliy sud",
-      "B": "Bosh prokuratura",
+      "B": "Boş prokuratura",
       "C": "Konstitutsiyaviy sud",
       "D": "Adliya vazirligi"
     },
     "answer": "C",
-    "explanation": "Konstitutsiyaviy sud konstitutsiyaviy nazoratni amalga oshiradi.",
+    "explanation": "Konstitutsiyaviy sud konstitutsiyaviy nazoratni amalga oşiradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106856,16 +106856,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Oliy Majlisning Inson huquqlari bo'yicha vakili (Ombudsman) qaysi vazifani bajaradi?",
+    "question": "Oliy Majlisning Inson huquqlari böyiça vakili (Ombudsman) qaysi vazifani bajaradi?",
     "image": null,
     "options": {
       "A": "Davlat byudjetini tasdiqlaydi va uni ijro etadi",
-      "B": "Fuqarolar huquqlariga rioya etilishini kuzatadi",
-      "C": "Sud hukmlarini bekor qiladi va qayta ko'radi",
-      "D": "Vazirliklarga topshiriq berib, ularni boshqaradi"
+      "B": "Fuqarolar huquqlariga rioya etilişini kuzatadi",
+      "C": "Sud hukmlarini bekor qiladi va qayta köradi",
+      "D": "Vazirliklarga topşiriq berib, ularni boşqaradi"
     },
     "answer": "B",
-    "explanation": "Ombudsman shikoyatlarni ko'rib chiqadi.",
+    "explanation": "Ombudsman şikoyatlarni körib çiqadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106874,7 +106874,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Huquqiy munosabatning asosiy elementlari qaysi javobda to'g'ri keltirilgan?",
+    "question": "Huquqiy munosabatning asosiy elementlari qaysi javobda töğri keltirilgan?",
     "image": null,
     "options": {
       "A": "Gipoteza, dispozitsiya va sanksiya",
@@ -106883,7 +106883,7 @@ window.QUESTIONS_DB = [
       "D": "Qonun, qaror va buyruq"
     },
     "answer": "B",
-    "explanation": "Munosabat ishtirokchilari, ularning nimaga yo'nalgani va huquq-burchlaridan iborat.",
+    "explanation": "Munosabat iştirokçilari, ularning nimaga yönalgani va huquq-burçlaridan iborat.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106896,12 +106896,12 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Jarima",
-      "B": "Ogohlantirish",
-      "C": "Axloq tuzatish ishlari",
-      "D": "Ozodlikdan mahrum qilish"
+      "B": "Ogohlantiriş",
+      "C": "Axloq tuzatiş işlari",
+      "D": "Ozodlikdan mahrum qiliş"
     },
     "answer": "B",
-    "explanation": "Ogohlantirish ma'muriy javobgarlik choralaridan biri.",
+    "explanation": "Ogohlantiriş maʼmuriy javobgarlik çoralaridan biri.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106910,16 +106910,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Shartnoma erkinligi tamoyiliga ko'ra taraflar nima qilishga haqli?",
+    "question": "Şartnoma erkinligi tamoyiliga köra taraflar nima qilişga haqli?",
     "image": null,
     "options": {
-      "A": "Shartnomani faqat davlat organi ruxsati bilan tuzish",
-      "B": "Shartnoma shartlarini bir tomonlama istagan vaqtda o'zgartirish",
-      "C": "Qonunga zid shartlarni ham majburiy deb belgilash",
-      "D": "Shartnoma tuzish, shartlarini qonun doirasida belgilash"
+      "A": "Şartnomani faqat davlat organi ruxsati bilan tuziş",
+      "B": "Şartnoma şartlarini bir tomonlama istagan vaqtda özgartiriş",
+      "C": "Qonunga zid şartlarni ham majburiy deb belgilaş",
+      "D": "Şartnoma tuziş, şartlarini qonun doirasida belgilaş"
     },
     "answer": "D",
-    "explanation": "Erkinlik qonun chegarasida amalga oshiriladi.",
+    "explanation": "Erkinlik qonun çegarasida amalga oşiriladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106928,7 +106928,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmda hokimiyat tarmoqlari ko'rsatilgan. «?» o'rniga qaysi tarmoq nomi yoziladi?",
+    "question": "Rasmda hokimiyat tarmoqlari körsatilgan. «?» örniga qaysi tarmoq nomi yoziladi?",
     "image": "assets/questions/s13_huq_hokimiyat.svg",
     "options": {
       "A": "Prezident hokimiyati",
@@ -106937,7 +106937,7 @@ window.QUESTIONS_DB = [
       "D": "Sud hokimiyati"
     },
     "answer": "D",
-    "explanation": "Davlat hokimiyati qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo'linadi.",
+    "explanation": "Davlat hokimiyati qonun çiqaruvçi, ijro etuvçi va sud hokimiyatiga bölinadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106951,11 +106951,11 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Qarorlar",
       "B": "Qonunlar",
-      "C": "Farmoyishlar",
+      "C": "Farmoyişlar",
       "D": "Nizomlar"
     },
     "answer": "B",
-    "explanation": "Konstitutsiyadan keyin yuridik kuchi bo'yicha qonunlar turadi, undan pastda qonunosti hujjatlari.",
+    "explanation": "Konstitutsiyadan keyin yuridik kuçi böyiça qonunlar turadi, undan pastda qonunosti hujjatlari.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -106964,7 +106964,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmda tasvirlangan O'zbekiston Respublikasi davlat bayrog'ida nechta yulduz bor?",
+    "question": "Rasmda tasvirlangan Özbekiston Respublikasi davlat bayroğida neçta yulduz bor?",
     "image": "assets/questions/s13_huq_bayroq.svg",
     "options": {
       "A": "10",
@@ -106982,16 +106982,16 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Jadvalda fuqarolik sudi ko'radigan ishlar o'rniga «?» qo'yilgan. Qaysi javob to'g'ri?",
+    "question": "Jadvalda fuqarolik sudi köradigan işlar örniga «?» qöyilgan. Qaysi javob töğri?",
     "image": "assets/questions/s14_huq_sud.svg",
     "options": {
-      "A": "Jinoyat ishlari",
-      "B": "Soliq undirish",
+      "A": "Jinoyat işlari",
+      "B": "Soliq undiriş",
       "C": "Mulk, oila kabi fuqarolik nizolari",
-      "D": "Saylov o'tkazish"
+      "D": "Saylov ötkaziş"
     },
     "answer": "C",
-    "explanation": "Fuqarolik sudi mulk, oila, shartnoma kabi fuqarolik nizolarini hal qiladi.",
+    "explanation": "Fuqarolik sudi mulk, oila, şartnoma kabi fuqarolik nizolarini hal qiladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -107000,7 +107000,7 @@ window.QUESTIONS_DB = [
     "subject": "Huquq",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi sxemaga ko'ra, Oliy Majlis ikkala palatasi a'zolari jami nechta?",
+    "question": "Rasmdagi sxemaga köra, Oliy Majlis ikkala palatasi aʼzolari jami neçta?",
     "image": "assets/questions/s13_huq_majlis.svg",
     "options": {
       "A": "150",
@@ -112417,17 +112417,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tar-m12-1-s12",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
-    "question": "Muammoga asoslangan ta'lim (PBL) asosidagi tarix darsida eng avval nima amalga oshiriladi?",
+    "topic": "KRS 12-mavzu: Öquvçilarda muammoga asoslangan taʼlim yondaşuvi asosida hayotiy könikmalarni şakllantirişning samarali usullari",
+    "question": "Muammoga asoslangan taʼlim (PBL) asosidagi tarix darsida eng avval nima amalga oşiriladi?",
     "image": null,
     "options": {
-      "A": "Mavzuning tayyor ta'rifi o'quvchilarga yodlatiladi va darhol so'raladi",
-      "B": "Yangi mavzu yuzasidan yakuniy test o'tkazilib, baho qo'yib chiqiladi",
-      "C": "O'qituvchi muammoning tayyor yechimini birinchi bo'lib bayon etadi",
-      "D": "Muammoli vaziyat yaratilib, o'quvchilar uning mohiyatini aniqlaydi"
+      "A": "Mavzuning tayyor taʼrifi öquvçilarga yodlatiladi va darhol söraladi",
+      "B": "Yangi mavzu yuzasidan yakuniy test ötkazilib, baho qöyib çiqiladi",
+      "C": "Öqituvçi muammoning tayyor yeçimini birinçi bölib bayon etadi",
+      "D": "Muammoli vaziyat yaratilib, öquvçilar uning mohiyatini aniqlaydi"
     },
     "answer": "D",
-    "explanation": "PBL o'quvchi duch keladigan muammodan boshlanadi.",
+    "explanation": "PBL öquvçi duç keladigan muammodan boşlanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112435,17 +112435,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tar-m12-2-s12",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
-    "question": "Tarixiy keys-stadi metodida o'qituvchining asosiy vazifasi nima?",
+    "topic": "KRS 12-mavzu: Öquvçilarda muammoga asoslangan taʼlim yondaşuvi asosida hayotiy könikmalarni şakllantirişning samarali usullari",
+    "question": "Tarixiy keys-stadi metodida öqituvçining asosiy vazifasi nima?",
     "image": null,
     "options": {
-      "A": "Keysning tayyor yechimini birinchi bo'lib o'zi aytib berib qo'yish",
-      "B": "Voqealar sanalarini diktant shaklida yozdirib, yodlatib chiqish",
-      "C": "O'quvchilarni dalillar tahliliga va xulosani asoslashga yo'naltirish",
-      "D": "Keys yuzasidan o'quvchilar fikrini baholamasdan o'tkazib yuborish"
+      "A": "Keysning tayyor yeçimini birinçi bölib özi aytib berib qöyiş",
+      "B": "Voqealar sanalarini diktant şaklida yozdirib, yodlatib çiqiş",
+      "C": "Öquvçilarni dalillar tahliliga va xulosani asoslaşga yönaltiriş",
+      "D": "Keys yuzasidan öquvçilar fikrini baholamasdan ötkazib yuboriş"
     },
     "answer": "C",
-    "explanation": "Keysda o'qituvchi yo'naltiruvchi, tahlilni esa o'quvchi bajaradi.",
+    "explanation": "Keysda öqituvçi yönaltiruvçi, tahlilni esa öquvçi bajaradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112453,17 +112453,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tar-m12-3-s12",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "topic": "KRS 12-mavzu: Öquvçilarda muammoga asoslangan taʼlim yondaşuvi asosida hayotiy könikmalarni şakllantirişning samarali usullari",
     "question": "Sokratik usulning mohiyati nimadan iborat?",
     "image": null,
     "options": {
-      "A": "Tayyor xulosani uzluksiz ma'ruza shaklida tushuntirib berish",
-      "B": "Mavzu bo'yicha tezkor test savollarini ketma-ket berib borish",
-      "C": "Yo'naltiruvchi savollar orqali o'quvchini xulosaga o'zi yetaklash",
-      "D": "Mavzuni takrorlash maqsadida uzoq yozma ish topshirib borish"
+      "A": "Tayyor xulosani uzluksiz maʼruza şaklida tuşuntirib beriş",
+      "B": "Mavzu böyiça tezkor test savollarini ketma-ket berib boriş",
+      "C": "Yönaltiruvçi savollar orqali öquvçini xulosaga özi yetaklaş",
+      "D": "Mavzuni takrorlaş maqsadida uzoq yozma iş topşirib boriş"
     },
     "answer": "C",
-    "explanation": "Savollar o'quvchining mustaqil fikrlashini uyg'otadi.",
+    "explanation": "Savollar öquvçining mustaqil fikrlaşini uyğotadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112471,17 +112471,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tar-m12-4-s12",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
-    "question": "Narrativ hikoya usuli tarix darsida qanday ta'limiy imkoniyat beradi?",
+    "topic": "KRS 12-mavzu: Öquvçilarda muammoga asoslangan taʼlim yondaşuvi asosida hayotiy könikmalarni şakllantirişning samarali usullari",
+    "question": "Narrativ hikoya usuli tarix darsida qanday taʼlimiy imkoniyat beradi?",
     "image": null,
     "options": {
-      "A": "Sanalarni tez yodlatish orqali xotirani mashq qildirib boradi",
-      "B": "Voqeani shaxs nuqtai nazaridan bayon etib, empatiyani rivojlantiradi",
-      "C": "Darslik matnini so'zma-so'z qayta hikoya qildirishga yordam beradi",
-      "D": "Sinfdagi a'lochi o'quvchilargagina mustaqil ish topshiradi"
+      "A": "Sanalarni tez yodlatiş orqali xotirani maşq qildirib boradi",
+      "B": "Voqeani şaxs nuqtai nazaridan bayon etib, empatiyani rivojlantiradi",
+      "C": "Darslik matnini sözma-söz qayta hikoya qildirişga yordam beradi",
+      "D": "Sinfdagi aʼloçi öquvçilargagina mustaqil iş topşiradi"
     },
     "answer": "B",
-    "explanation": "Hikoya orqali o'quvchi voqea ishtirokchisining holatini his qiladi.",
+    "explanation": "Hikoya orqali öquvçi voqea iştirokçisining holatini his qiladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112489,17 +112489,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tar-m12-5-s12",
     "subject": "Tarix",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
-    "question": "Muammoli vaziyatni loyihalashda o'quvchilarni izlanishga yo'naltiruvchi savol qanday bo'lishi kerak?",
+    "topic": "KRS 12-mavzu: Öquvçilarda muammoga asoslangan taʼlim yondaşuvi asosida hayotiy könikmalarni şakllantirişning samarali usullari",
+    "question": "Muammoli vaziyatni loyihalaşda öquvçilarni izlanişga yönaltiruvçi savol qanday bölişi kerak?",
     "image": null,
     "options": {
-      "A": "Dalil va fikr yuritishni talab qiladigan ochiq savol",
-      "B": "Yagona sanani so'raydigan oddiy yopiq savol",
+      "A": "Dalil va fikr yuritişni talab qiladigan oçiq savol",
+      "B": "Yagona sanani söraydigan oddiy yopiq savol",
       "C": "Javobi darslikda aynan yozilgan, yodlanadigan savol",
-      "D": "«Ha» yoki «yo'q» deb javob beriladigan savol"
+      "D": "«Ha» yoki «yöq» deb javob beriladigan savol"
     },
     "answer": "A",
-    "explanation": "Ochiq savol bir nechta yechim va asoslash imkonini beradi.",
+    "explanation": "Oçiq savol bir neçta yeçim va asoslaş imkonini beradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112511,10 +112511,10 @@ window.QUESTIONS_DB = [
     "question": "Quyidagi voqealar qaysi javobda xronologik tartibda berilgan?",
     "image": null,
     "options": {
-      "A": "Xiva xonligi protektorati – Toshkentning bosib olinishi – Qo'qon xonligining tugatilishi",
-      "B": "Qo'qon xonligining tugatilishi – Toshkentning bosib olinishi – Xiva xonligi protektorati",
-      "C": "Toshkentning bosib olinishi – Xiva xonligi protektorati – Qo'qon xonligining tugatilishi",
-      "D": "Toshkentning bosib olinishi – Qo'qon xonligining tugatilishi – Xiva xonligi protektorati"
+      "A": "Xiva xonligi protektorati – Toşkentning bosib olinişi – Qöqon xonligining tugatilişi",
+      "B": "Qöqon xonligining tugatilişi – Toşkentning bosib olinişi – Xiva xonligi protektorati",
+      "C": "Toşkentning bosib olinişi – Xiva xonligi protektorati – Qöqon xonligining tugatilişi",
+      "D": "Toşkentning bosib olinişi – Qöqon xonligining tugatilişi – Xiva xonligi protektorati"
     },
     "answer": "C",
     "explanation": "1865, 1873 va 1876-yillar.",
@@ -112526,16 +112526,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Xiva xonligining Rossiyaga vassal qaramligini rasmiylashtirgan shartnoma qaysi?",
+    "question": "Xiva xonligining Rossiyaga vassal qaramligini rasmiylaştirgan şartnoma qaysi?",
     "image": null,
     "options": {
-      "A": "Nerchinsk shartnomasi",
+      "A": "Nerçinsk şartnomasi",
       "B": "Brest sulhi",
-      "C": "Gandimiyon shartnomasi (1873)",
-      "D": "Turkmanchoy shartnomasi"
+      "C": "Gandimiyon şartnomasi (1873)",
+      "D": "Turkmançoy şartnomasi"
     },
     "answer": "C",
-    "explanation": "Gandimiyon shartnomasi 1873-yilda imzolangan.",
+    "explanation": "Gandimiyon şartnomasi 1873-yilda imzolangan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112544,16 +112544,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "1865-yilda Toshkentga hujum qilib, uni egallagan rus generali kim?",
+    "question": "1865-yilda Toşkentga hujum qilib, uni egallagan rus generali kim?",
     "image": null,
     "options": {
       "A": "K.P. fon Kaufman",
-      "B": "M.G. Chernyayev",
+      "B": "M.G. Çernyayev",
       "C": "M.D. Skobelev",
       "D": "V.A. Perovskiy"
     },
     "answer": "B",
-    "explanation": "Toshkent 1865-yil iyunda Chernyayev tomonidan bosib olindi.",
+    "explanation": "Toşkent 1865-yil iyunda Çernyayev tomonidan bosib olindi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112562,7 +112562,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekiston SSR qachon tashkil etilgan (milliy-hududiy chegaralanish natijasida)?",
+    "question": "Özbekiston SSR qaçon taşkil etilgan (milliy-hududiy çegaralaniş natijasida)?",
     "image": null,
     "options": {
       "A": "1920-yil 2-sentabr",
@@ -112571,7 +112571,7 @@ window.QUESTIONS_DB = [
       "D": "1936-yil 5-dekabr"
     },
     "answer": "B",
-    "explanation": "Milliy-hududiy chegaralanish natijasida 1924-yil oktabrda tuzildi.",
+    "explanation": "Milliy-hududiy çegaralaniş natijasida 1924-yil oktabrda tuzildi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112580,7 +112580,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Mahmudxo'ja Behbudiy 1913-yilda Samarqandda qaysi nashrni chiqara boshlagan?",
+    "question": "Mahmudxöja Behbudiy 1913-yilda Samarqandda qaysi naşrni çiqara boşlagan?",
     "image": null,
     "options": {
       "A": "«Sadoi Turkiston» gazetasini",
@@ -112589,7 +112589,7 @@ window.QUESTIONS_DB = [
       "D": "«Hurriyat» gazetasini"
     },
     "answer": "B",
-    "explanation": "«Oyna» jurnali 1913–1915-yillarda Samarqandda chiqqan.",
+    "explanation": "«Oyna» jurnali 1913–1915-yillarda Samarqandda çiqqan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112601,10 +112601,10 @@ window.QUESTIONS_DB = [
     "question": "751-yildagi Talas jangi qaysi oqibatlarga olib keldi?",
     "image": null,
     "options": {
-      "A": "Xitoy g'alaba qozonib, Movarounnahr Tan imperiyasi tarkibiga kirdi",
-      "B": "Arablar g'alaba qozondi, Xitoy ta'siri Movarounnahrdan chiqdi",
-      "C": "Arablar Xitoyga qarshi yurishlarni davom ettirib, Pekinni egalladi",
-      "D": "Ikki tomon sulh tuzib, savdo yo'llarini yopib qo'ydi"
+      "A": "Xitoy ğalaba qozonib, Movarounnahr Tan imperiyasi tarkibiga kirdi",
+      "B": "Arablar ğalaba qozondi, Xitoy taʼsiri Movarounnahrdan çiqdi",
+      "C": "Arablar Xitoyga qarşi yurişlarni davom ettirib, Pekinni egalladi",
+      "D": "Ikki tomon sulh tuzib, savdo yöllarini yopib qöydi"
     },
     "answer": "B",
     "explanation": "Jang Markaziy Osiyoda arablar mavqeini mustahkamladi.",
@@ -112616,7 +112616,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "1402-yildagi Ankara jangida Amir Temur qaysi sultonni mag'lub etdi?",
+    "question": "1402-yildagi Ankara jangida Amir Temur qaysi sultonni mağlub etdi?",
     "image": null,
     "options": {
       "A": "Mehmed II ni",
@@ -112634,16 +112634,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "1526-yilgi Panipat jangi qanday tarixiy voqea bilan bog'liq?",
+    "question": "1526-yilgi Panipat jangi qanday tarixiy voqea bilan boğliq?",
     "image": null,
     "options": {
-      "A": "Delhi sultonligining tashkil topishi bilan",
-      "B": "Qo'qon xonligining tugatilishi bilan",
-      "C": "Nodirshohning Hindistonga yurishi bilan",
-      "D": "Boburiylar saltanatining asos solinishi bilan"
+      "A": "Delhi sultonligining taşkil topişi bilan",
+      "B": "Qöqon xonligining tugatilişi bilan",
+      "C": "Nodirşohning Hindistonga yurişi bilan",
+      "D": "Boburiylar saltanatining asos solinişi bilan"
     },
     "answer": "D",
-    "explanation": "Bobur Ibrohim Lodiyni mag'lub qilib, Hindistonda hokimiyatni egalladi.",
+    "explanation": "Bobur Ibrohim Lodiyni mağlub qilib, Hindistonda hokimiyatni egalladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112652,7 +112652,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Nodirshohning Hindistonga yurishi va Dehlini egallashi qaysi yilga to'g'ri keladi?",
+    "question": "Nodirşohning Hindistonga yurişi va Dehlini egallaşi qaysi yilga töğri keladi?",
     "image": null,
     "options": {
       "A": "1722-yil",
@@ -112661,7 +112661,7 @@ window.QUESTIONS_DB = [
       "D": "1757-yil"
     },
     "answer": "C",
-    "explanation": "Nodirshoh 1739-yilda Dehlini egallagan.",
+    "explanation": "Nodirşoh 1739-yilda Dehlini egallagan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112670,16 +112670,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "1868-yilgi shartnomaga ko'ra Buxoro amirligi qanday maqomga ega bo'ldi?",
+    "question": "1868-yilgi şartnomaga köra Buxoro amirligi qanday maqomga ega böldi?",
     "image": null,
     "options": {
       "A": "Rossiyaga vassal qaram davlat",
-      "B": "To'liq mustaqil davlat",
-      "C": "Xiva xonligi bilan birlashgan davlat",
-      "D": "Qo'qon xonligi tarkibidagi viloyat"
+      "B": "Töliq mustaqil davlat",
+      "C": "Xiva xonligi bilan birlaşgan davlat",
+      "D": "Qöqon xonligi tarkibidagi viloyat"
     },
     "answer": "A",
-    "explanation": "Amirlik tashqi siyosatda mustaqilligini yo'qotdi.",
+    "explanation": "Amirlik taşqi siyosatda mustaqilligini yöqotdi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112688,16 +112688,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "1916-yilgi Turkiston qo'zg'olonining bevosita sababi nima bo'lgan?",
+    "question": "1916-yilgi Turkiston qözğolonining bevosita sababi nima bölgan?",
     "image": null,
     "options": {
-      "A": "Paxta xomashyosi narxining keskin va birdan tushib ketishi",
-      "B": "Diniy maktablarning yopib qo'yilishi to'g'risidagi qaror",
-      "C": "Yangi yer solig'ining mahalliy aholiga joriy etilishi",
-      "D": "Aholini mardikorlikka majburan safarbar etish haqidagi farmon"
+      "A": "Paxta xomaşyosi narxining keskin va birdan tuşib ketişi",
+      "B": "Diniy maktablarning yopib qöyilişi töğrisidagi qaror",
+      "C": "Yangi yer soliğining mahalliy aholiga joriy etilişi",
+      "D": "Aholini mardikorlikka majburan safarbar etiş haqidagi farmon"
     },
     "answer": "D",
-    "explanation": "Farmon 1916-yil iyunda e'lon qilindi.",
+    "explanation": "Farmon 1916-yil iyunda eʼlon qilindi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112706,7 +112706,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ikkinchi jahon urushi qaysi sanada boshlangan hisoblanadi?",
+    "question": "Ikkinçi jahon uruşi qaysi sanada boşlangan hisoblanadi?",
     "image": null,
     "options": {
       "A": "1939-yil 1-sentabr",
@@ -112715,7 +112715,7 @@ window.QUESTIONS_DB = [
       "D": "1941-yil 22-iyun"
     },
     "answer": "A",
-    "explanation": "Germaniyaning Polshaga hujumi urushning boshlanishi sanaladi.",
+    "explanation": "Germaniyaning Polşaga hujumi uruşning boşlanişi sanaladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112724,7 +112724,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Birlashgan Millatlar Tashkiloti Ustavi qaysi shaharda imzolangan?",
+    "question": "Birlaşgan Millatlar Taşkiloti Ustavi qaysi şaharda imzolangan?",
     "image": null,
     "options": {
       "A": "San-Frantsiskoda",
@@ -112742,16 +112742,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "1945-yil fevralidagi Yalta konferensiyasida qaysi davlat rahbarlari ishtirok etgan?",
+    "question": "1945-yil fevralidagi Yalta konferensiyasida qaysi davlat rahbarlari iştirok etgan?",
     "image": null,
     "options": {
       "A": "Trumen, Attli va Stalin",
       "B": "Ruzvelt, de Goll va Stalin",
-      "C": "Trumen, Cherchill va de Goll",
-      "D": "Ruzvelt, Cherchill va Stalin"
+      "C": "Trumen, Çerçill va de Goll",
+      "D": "Ruzvelt, Çerçill va Stalin"
     },
     "answer": "D",
-    "explanation": "Truman va Attli esa Potsdam konferensiyasida ishtirok etgan.",
+    "explanation": "Truman va Attli esa Potsdam konferensiyasida iştirok etgan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112760,16 +112760,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Marshall rejasining maqsadi nima edi?",
+    "question": "Marşall rejasining maqsadi nima edi?",
     "image": null,
     "options": {
-      "A": "Yevropada AQSh boshchiligida yangi harbiy blok tuzishni tashkil etish",
-      "B": "Urushdan zarar ko'rgan Yevropa iqtisodiyotini AQSh yordamida tiklash",
-      "C": "Mustamlaka xalqlarga mustaqillik berishni tezlashtirib borish",
-      "D": "Germaniyani bir nechta mustaqil davlatga bo'lib tashlab qo'yish"
+      "A": "Yevropada AQSh boşçiligida yangi harbiy blok tuzişni taşkil etiş",
+      "B": "Uruşdan zarar körgan Yevropa iqtisodiyotini AQSh yordamida tiklaş",
+      "C": "Mustamlaka xalqlarga mustaqillik berişni tezlaştirib boriş",
+      "D": "Germaniyani bir neçta mustaqil davlatga bölib taşlab qöyiş"
     },
     "answer": "B",
-    "explanation": "Reja 1947-yil e'lon qilingan.",
+    "explanation": "Reja 1947-yil eʼlon qilingan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112778,7 +112778,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Berlin devori qaysi sanada ochilib, qulash jarayoni boshlangan?",
+    "question": "Berlin devori qaysi sanada oçilib, qulaş jarayoni boşlangan?",
     "image": null,
     "options": {
       "A": "1990-yil 3-oktabr",
@@ -112787,7 +112787,7 @@ window.QUESTIONS_DB = [
       "D": "1987-yil 12-iyun"
     },
     "answer": "C",
-    "explanation": "Devor 1961-yilda qurilgan, 1989-yil noyabrda chegara ochilgan.",
+    "explanation": "Devor 1961-yilda qurilgan, 1989-yil noyabrda çegara oçilgan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112796,16 +112796,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Yevropa Ittifoqi nomini rasmiy ravishda joriy qilgan shartnoma qaysi?",
+    "question": "Yevropa Ittifoqi nomini rasmiy ravişda joriy qilgan şartnoma qaysi?",
     "image": null,
     "options": {
-      "A": "Rim shartnomasi",
-      "B": "Parij shartnomasi",
-      "C": "Maastrixt shartnomasi",
-      "D": "Varshava shartnomasi"
+      "A": "Rim şartnomasi",
+      "B": "Parij şartnomasi",
+      "C": "Maastrixt şartnomasi",
+      "D": "Varşava şartnomasi"
     },
     "answer": "C",
-    "explanation": "Maastrixt shartnomasi 1992-yilda imzolanib, 1993-yilda kuchga kirgan.",
+    "explanation": "Maastrixt şartnomasi 1992-yilda imzolanib, 1993-yilda kuçga kirgan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112814,7 +112814,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekiston Respublikasi BMTga qaysi sanada a'zo bo'lgan?",
+    "question": "Özbekiston Respublikasi BMTga qaysi sanada aʼzo bölgan?",
     "image": null,
     "options": {
       "A": "1991-yil 1-sentabr",
@@ -112823,7 +112823,7 @@ window.QUESTIONS_DB = [
       "D": "1993-yil 2-iyul"
     },
     "answer": "B",
-    "explanation": "O'zbekiston 1992-yil 2-martda BMT a'zosi bo'lgan.",
+    "explanation": "Özbekiston 1992-yil 2-martda BMT aʼzosi bölgan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112832,7 +112832,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekistonning milliy valyutasi — so'm qaysi sanadan to'liq muomalaga kiritilgan?",
+    "question": "Özbekistonning milliy valyutasi — söm qaysi sanadan töliq muomalaga kiritilgan?",
     "image": null,
     "options": {
       "A": "1993-yil 1-sentabr",
@@ -112850,7 +112850,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekiston Respublikasi Davlat bayrog'i qaysi sanada qabul qilingan?",
+    "question": "Özbekiston Respublikasi Davlat bayroği qaysi sanada qabul qilingan?",
     "image": null,
     "options": {
       "A": "1992-yil 2-iyul",
@@ -112859,7 +112859,7 @@ window.QUESTIONS_DB = [
       "D": "1991-yil 18-noyabr"
     },
     "answer": "D",
-    "explanation": "Bayroq Oliy Kengash sessiyasida 1991-yil 18-noyabrda tasdiqlangan.",
+    "explanation": "Bayroq Oliy Kengaş sessiyasida 1991-yil 18-noyabrda tasdiqlangan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112868,7 +112868,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekiston Oliy Kengashi mustaqillik to'g'risidagi qarorni qaysi sanada qabul qilgan?",
+    "question": "Özbekiston Oliy Kengaşi mustaqillik töğrisidagi qarorni qaysi sanada qabul qilgan?",
     "image": null,
     "options": {
       "A": "1991-yil 1-sentabr",
@@ -112886,7 +112886,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekistonda birinchi Prezident saylovi qaysi sanada o'tkazilgan?",
+    "question": "Özbekistonda birinçi Prezident saylovi qaysi sanada ötkazilgan?",
     "image": null,
     "options": {
       "A": "1991-yil 29-dekabr",
@@ -112895,7 +112895,7 @@ window.QUESTIONS_DB = [
       "D": "1990-yil 24-mart"
     },
     "answer": "A",
-    "explanation": "29-dekabrda saylov va mustaqillik referendumi o'tkazilgan.",
+    "explanation": "29-dekabrda saylov va mustaqillik referendumi ötkazilgan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112904,16 +112904,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Chingizxonning Markaziy Osiyoga bosqiniga qaysi voqea bahona bo'lgan?",
+    "question": "Çingizxonning Markaziy Osiyoga bosqiniga qaysi voqea bahona bölgan?",
     "image": null,
     "options": {
-      "A": "Xorazmshohlarning Mo'g'ulistonga bostirib kirishi",
-      "B": "Buxoroda mo'g'ullarga qarshi qo'zg'olon ko'tarilishi",
-      "C": "Jaloliddinning Hindistonga yurishi",
-      "D": "Otrorda mo'g'ul savdogarlari karvonining qirib tashlanishi"
+      "A": "Xorazmşohlarning Möğulistonga bostirib kirişi",
+      "B": "Buxoroda möğullarga qarşi qözğolon kötarilişi",
+      "C": "Jaloliddinning Hindistonga yurişi",
+      "D": "Otrorda möğul savdogarlari karvonining qirib taşlanişi"
     },
     "answer": "D",
-    "explanation": "1218-yildagi Otror voqeasi urush sababi bo'ldi.",
+    "explanation": "1218-yildagi Otror voqeasi uruş sababi böldi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112922,16 +112922,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Jaloliddin Manguberdi Chingizxon qo'shini bilan 1221-yilda qaysi daryo bo'yida jang qildi?",
+    "question": "Jaloliddin Manguberdi Çingizxon qöşini bilan 1221-yilda qaysi daryo böyida jang qildi?",
     "image": null,
     "options": {
       "A": "Sind daryosi",
       "B": "Amudaryo",
       "C": "Sirdaryo",
-      "D": "Zarafshon daryosi"
+      "D": "Zarafşon daryosi"
     },
     "answer": "A",
-    "explanation": "Jaloliddin Sind bo'yida mo'g'ullarga qarshi so'nggi jangni olib bordi.",
+    "explanation": "Jaloliddin Sind böyida möğullarga qarşi sönggi jangni olib bordi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112940,7 +112940,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Samarqanddagi Ulug'bek madrasasi qaysi yillarda qurilgan?",
+    "question": "Samarqanddagi Uluğbek madrasasi qaysi yillarda qurilgan?",
     "image": null,
     "options": {
       "A": "1370–1380-yillar",
@@ -112949,7 +112949,7 @@ window.QUESTIONS_DB = [
       "D": "1417–1420-yillar"
     },
     "answer": "D",
-    "explanation": "Madrasa Registon maydonida Ulug'bek davrida barpo etilgan.",
+    "explanation": "Madrasa Registon maydonida Uluğbek davrida barpo etilgan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112961,13 +112961,13 @@ window.QUESTIONS_DB = [
     "question": "«Boburnoma» asari qaysi tilda yozilgan?",
     "image": null,
     "options": {
-      "A": "Chig'atoy turkiysida",
+      "A": "Çiğatoy turkiysida",
       "B": "Qadimgi fors tilida",
       "C": "Arab tilining sodda uslubida",
       "D": "Hind (urdu) tilida"
     },
     "answer": "A",
-    "explanation": "Bobur asarni o'z ona tili — turkiyda yozgan.",
+    "explanation": "Bobur asarni öz ona tili — turkiyda yozgan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112976,13 +112976,13 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Alisher Navoiyning «Muhokamat ul-lug'atayn» asarida qanday g'oya ilgari surilgan?",
+    "question": "Alişer Navoiyning «Muhokamat ul-luğatayn» asarida qanday ğoya ilgari surilgan?",
     "image": null,
     "options": {
-      "A": "Turkiy til fors tilidan boyligi va ifoda imkoniyati bilan qolishmasligi",
+      "A": "Turkiy til fors tilidan boyligi va ifoda imkoniyati bilan qolişmasligi",
       "B": "Fors tili ifoda boyligi jihatidan turkiy tildan ustun ekani",
-      "C": "Arab tili barcha tillarning asosi va ustuni ekanligi",
-      "D": "Tillarni bir-biridan ajratmasdan aralashtirib qo'llash zarurligi"
+      "C": "Arab tili barça tillarning asosi va ustuni ekanligi",
+      "D": "Tillarni bir-biridan ajratmasdan aralaştirib qöllaş zarurligi"
     },
     "answer": "A",
     "explanation": "Asar 1499-yilda yozilgan.",
@@ -112997,13 +112997,13 @@ window.QUESTIONS_DB = [
     "question": "«Usuli jadid» maktablarining asosiy yangiligi nima edi?",
     "image": null,
     "options": {
-      "A": "Tovush usulida savod chiqarish, dunyoviy fanlar va sinf-dars tizimi",
-      "B": "Arab alifbosini butunlay o'qitmaslik va diniy ta'limni bekor qilish",
-      "C": "Barcha fanlarni faqat rus tilida o'qitishga majbur qilish",
-      "D": "O'qitishda faqat ko'chirma va yodlash usulini qo'llash"
+      "A": "Tovuş usulida savod çiqariş, dunyoviy fanlar va sinf-dars tizimi",
+      "B": "Arab alifbosini butunlay öqitmaslik va diniy taʼlimni bekor qiliş",
+      "C": "Barça fanlarni faqat rus tilida öqitişga majbur qiliş",
+      "D": "Öqitişda faqat köçirma va yodlaş usulini qöllaş"
     },
     "answer": "A",
-    "explanation": "Jadid maktablari yangi ta'lim mazmuni va usulini joriy etdi.",
+    "explanation": "Jadid maktablari yangi taʼlim mazmuni va usulini joriy etdi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113012,16 +113012,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Fayzulla Xo'jayev tarixda qaysi lavozimlar bilan tanilgan?",
+    "question": "Fayzulla Xöjayev tarixda qaysi lavozimlar bilan tanilgan?",
     "image": null,
     "options": {
-      "A": "Qo'qon muxtoriyati hukumati boshlig'i va Turkiston Kengashi raisi",
-      "B": "Turkiston ASSRning birinchi Prezidenti va harbiy komissari",
-      "C": "Buxoro respublikasi hukumati rahbari, keyin O'zSSR hukumati raisi",
+      "A": "Qöqon muxtoriyati hukumati boşliği va Turkiston Kengaşi raisi",
+      "B": "Turkiston ASSRning birinçi Prezidenti va harbiy komissari",
+      "C": "Buxoro respublikasi hukumati rahbari, keyin ÖzSSR hukumati raisi",
       "D": "Xorazm Xalq Respublikasining rahbari va Prezidenti"
     },
     "answer": "C",
-    "explanation": "U 1938-yilda qatag'on qilingan.",
+    "explanation": "U 1938-yilda qatağon qilingan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113030,7 +113030,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zbekistonda Qatag'on qurbonlari xotirasi kuni har yili qaysi sanada nishonlanadi?",
+    "question": "Özbekistonda Qatağon qurbonlari xotirasi kuni har yili qaysi sanada nişonlanadi?",
     "image": null,
     "options": {
       "A": "9-may",
@@ -113039,7 +113039,7 @@ window.QUESTIONS_DB = [
       "D": "8-dekabr"
     },
     "answer": "B",
-    "explanation": "Bu sana Qatag'on qurbonlari xotirasi kuni sifatida belgilangan.",
+    "explanation": "Bu sana Qatağon qurbonlari xotirasi kuni sifatida belgilangan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113048,7 +113048,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi vaqt chizig'iga ko'ra, Amir Temur taxtda necha yil bo'lgan?",
+    "question": "Rasmdagi vaqt çiziğiga köra, Amir Temur taxtda neça yil bölgan?",
     "image": "assets/questions/s13_tar_temur.svg",
     "options": {
       "A": "35 yil",
@@ -113066,16 +113066,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi vaqt chizig'iga ko'ra, Bobur Panipat jangida necha yoshda bo'lgan?",
+    "question": "Rasmdagi vaqt çiziğiga köra, Bobur Panipat jangida neça yoşda bölgan?",
     "image": "assets/questions/s13_tar_bobur.svg",
     "options": {
-      "A": "47 yosh",
-      "B": "43 yosh",
-      "C": "41 yosh",
-      "D": "53 yosh"
+      "A": "47 yoş",
+      "B": "43 yoş",
+      "C": "41 yoş",
+      "D": "53 yoş"
     },
     "answer": "B",
-    "explanation": "1526 − 1483 = 43 yosh.",
+    "explanation": "1526 − 1483 = 43 yoş.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113084,7 +113084,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi voqealarni qadimdan hozirgiga qarab to'g'ri tartibda joylashtiring.",
+    "question": "Rasmdagi voqealarni qadimdan hozirgiga qarab töğri tartibda joylaştiring.",
     "image": "assets/questions/s13_tar_tartib.svg",
     "options": {
       "A": "C – B – D – A",
@@ -113102,16 +113102,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi shajaraga ko'ra, Ulug'bekning bobosi kim?",
+    "question": "Rasmdagi şajaraga köra, Uluğbekning bobosi kim?",
     "image": "assets/questions/s13_tar_shajara.svg",
     "options": {
       "A": "Amir Temur",
-      "B": "Shohruh",
-      "C": "Mironshoh",
+      "B": "Şohruh",
+      "C": "Mironşoh",
       "D": "Jahongir"
     },
     "answer": "A",
-    "explanation": "Ulug'bek — Shohruhning o'g'li, Shohruh esa Amir Temurning o'g'li; demak, bobosi Amir Temur.",
+    "explanation": "Uluğbek — Şohruhning öğli, Şohruh esa Amir Temurning öğli; demak, bobosi Amir Temur.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113120,16 +113120,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarix",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi Buyuk Ipak yo'li yo'nalishida qizil nuqta bilan belgilangan Samarqanddan keyin qaysi shahar keladi?",
+    "question": "Rasmdagi Buyuk Ipak yöli yönalişida qizil nuqta bilan belgilangan Samarqanddan keyin qaysi şahar keladi?",
     "image": "assets/questions/s13_tar_ipak.svg",
     "options": {
-      "A": "Qashqar",
+      "A": "Qaşqar",
       "B": "Marv",
       "C": "Buxoro",
       "D": "Antioxiya"
     },
     "answer": "C",
-    "explanation": "Yo'nalish: Chang'an → Qashqar → Samarqand → Buxoro → Marv → Antioxiya.",
+    "explanation": "Yönaliş: Çanğan → Qaşqar → Samarqand → Buxoro → Marv → Antioxiya.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113137,17 +113137,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tarb-m12-1-s12",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
-    "question": "Tarbiyaviy soatda muammoga asoslangan yondashuvning dastlabki bosqichi qaysi?",
+    "topic": "KRS 12-mavzu: Öquvçilarda muammoga asoslangan taʼlim yondaşuvi asosida hayotiy könikmalarni şakllantirişning samarali usullari",
+    "question": "Tarbiyaviy soatda muammoga asoslangan yondaşuvning dastlabki bosqiçi qaysi?",
     "image": null,
     "options": {
-      "A": "Axloq qoidalarini daftarga ko'chirib yozdirish",
-      "B": "Tayyor xulosani o'quvchilarga yodlatish",
-      "C": "Hayotiy muammoli vaziyatni birgalikda aniqlash",
-      "D": "Sinfni intizomi bo'yicha guruhlarga ajratish"
+      "A": "Axloq qoidalarini daftarga köçirib yozdiriş",
+      "B": "Tayyor xulosani öquvçilarga yodlatiş",
+      "C": "Hayotiy muammoli vaziyatni birgalikda aniqlaş",
+      "D": "Sinfni intizomi böyiça guruhlarga ajratiş"
     },
     "answer": "C",
-    "explanation": "Muammoning aniqlanishi izlanishni boshlab beradi.",
+    "explanation": "Muammoning aniqlanişi izlanişni boşlab beradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113155,17 +113155,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tarb-m12-2-s12",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
-    "question": "«Konfliktni hal qilish» ko'nikmasi qaysi usulda eng yaxshi rivojlanadi?",
+    "topic": "KRS 12-mavzu: Öquvçilarda muammoga asoslangan taʼlim yondaşuvi asosida hayotiy könikmalarni şakllantirişning samarali usullari",
+    "question": "«Konfliktni hal qiliş» könikmasi qaysi usulda eng yaxşi rivojlanadi?",
     "image": null,
     "options": {
-      "A": "Yakka tartibdagi ma'ruzani tinglashda",
-      "B": "Rolli o'yin va vaziyatli tahlilda",
-      "C": "Qoidalarni jamoa bilan o'qib chiqishda",
-      "D": "Mavzu matnini daftarga ko'chirishda"
+      "A": "Yakka tartibdagi maʼruzani tinglaşda",
+      "B": "Rolli öyin va vaziyatli tahlilda",
+      "C": "Qoidalarni jamoa bilan öqib çiqişda",
+      "D": "Mavzu matnini daftarga köçirişda"
     },
     "answer": "B",
-    "explanation": "Rolli o'yin real vaziyatni sinab ko'rishga imkon beradi.",
+    "explanation": "Rolli öyin real vaziyatni sinab körişga imkon beradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113173,17 +113173,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tarb-m12-3-s12",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
-    "question": "O'quvchilar o'rtasida bosim holati yuz berganda tarbiyachi nimaga e'tibor qaratadi?",
+    "topic": "KRS 12-mavzu: Öquvçilarda muammoga asoslangan taʼlim yondaşuvi asosida hayotiy könikmalarni şakllantirişning samarali usullari",
+    "question": "Öquvçilar örtasida bosim holati yuz berganda tarbiyaçi nimaga eʼtibor qaratadi?",
     "image": null,
     "options": {
-      "A": "Aybdorni darhol topib, jazolashga",
-      "B": "Voqeani e'tiborsiz qoldirishga",
-      "C": "Sababni aniqlab, jamoa bilan yechim izlashga",
-      "D": "Voqeani ota-onaga bildirmay yopib qo'yishga"
+      "A": "Aybdorni darhol topib, jazolaşga",
+      "B": "Voqeani eʼtiborsiz qoldirişga",
+      "C": "Sababni aniqlab, jamoa bilan yeçim izlaşga",
+      "D": "Voqeani ota-onaga bildirmay yopib qöyişga"
     },
     "answer": "C",
-    "explanation": "Muammo ildizini topish to'g'ri yechimni belgilaydi.",
+    "explanation": "Muammo ildizini topiş töğri yeçimni belgilaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113191,17 +113191,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tarb-m12-4-s12",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
+    "topic": "KRS 12-mavzu: Öquvçilarda muammoga asoslangan taʼlim yondaşuvi asosida hayotiy könikmalarni şakllantirişning samarali usullari",
     "question": "Tarbiyaviy loyiha natijasi qanday baholanadi?",
     "image": null,
     "options": {
-      "A": "Yozma ish ballarining umumiy yig'indisi orqali",
-      "B": "Xulq o'zgarishini kuzatish va refleksiya orqali",
-      "C": "Tadbir davomiyligining qanchalik uzoqligi orqali",
-      "D": "Ishtirokchilar sonining ko'pligi orqali"
+      "A": "Yozma iş ballarining umumiy yiğindisi orqali",
+      "B": "Xulq özgarişini kuzatiş va refleksiya orqali",
+      "C": "Tadbir davomiyligining qançalik uzoqligi orqali",
+      "D": "Iştirokçilar sonining köpligi orqali"
     },
     "answer": "B",
-    "explanation": "Tarbiya natijasi xulqdagi o'zgarishda ko'rinadi.",
+    "explanation": "Tarbiya natijasi xulqdagi özgarişda körinadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113209,17 +113209,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tarb-m12-5-s12",
     "subject": "Tarbiya",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: O'quvchilarda muammoga asoslangan ta'lim yondashuvi asosida hayotiy ko'nikmalarni shakllantirishning samarali usullari",
-    "question": "Muammoga asoslangan ta'limda o'qituvchining roli qanday?",
+    "topic": "KRS 12-mavzu: Öquvçilarda muammoga asoslangan taʼlim yondaşuvi asosida hayotiy könikmalarni şakllantirişning samarali usullari",
+    "question": "Muammoga asoslangan taʼlimda öqituvçining roli qanday?",
     "image": null,
     "options": {
-      "A": "Tayyor javoblarni yetkazuvchi",
-      "B": "Qat'iy nazoratchi inspektor",
-      "C": "Jarayondan chetda turuvchi kuzatuvchi",
-      "D": "Maslahatchi va yo'naltiruvchi"
+      "A": "Tayyor javoblarni yetkazuvçi",
+      "B": "Qatʼiy nazoratçi inspektor",
+      "C": "Jarayondan çetda turuvçi kuzatuvçi",
+      "D": "Maslahatçi va yönaltiruvçi"
     },
     "answer": "D",
-    "explanation": "O'qituvchi izlanishni yo'naltiradi, javobni tayyor bermaydi.",
+    "explanation": "Öqituvçi izlanişni yönaltiradi, javobni tayyor bermaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113228,16 +113228,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Quyidagilardan qaysi biri hayotiy ko'nikmaga kiradi?",
+    "question": "Quyidagilardan qaysi biri hayotiy könikmaga kiradi?",
     "image": null,
     "options": {
-      "A": "Tanqidiy fikrlash va qaror qabul qilish",
-      "B": "Matnni tez yodlab olish qobiliyati",
-      "C": "Chiroyli xat yozish mahorati",
-      "D": "Chizmachilik texnikasini egallash"
+      "A": "Tanqidiy fikrlaş va qaror qabul qiliş",
+      "B": "Matnni tez yodlab oliş qobiliyati",
+      "C": "Çiroyli xat yoziş mahorati",
+      "D": "Çizmaçilik texnikasini egallaş"
     },
     "answer": "A",
-    "explanation": "Tanqidiy fikrlash va qaror qabul qilish asosiy hayotiy ko'nikmalardandir.",
+    "explanation": "Tanqidiy fikrlaş va qaror qabul qiliş asosiy hayotiy könikmalardandir.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113246,16 +113246,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tengdoshlar bosimiga qarshi tura olish ko'nikmasini rivojlantirishning eng mos usuli qaysi?",
+    "question": "Tengdoşlar bosimiga qarşi tura oliş könikmasini rivojlantirişning eng mos usuli qaysi?",
     "image": null,
     "options": {
-      "A": "Rad etish yo'llarini sinab ko'rish bo'yicha rolli mashq",
-      "B": "Ogohlantiruvchi hikoyani bir marta o'qib berish",
-      "C": "Barcha o'quvchilarga bir xil qoidani yodlatish",
-      "D": "Mavzuni o'quvchilarga mustaqil o'qib kelishni buyurish"
+      "A": "Rad etiş yöllarini sinab köriş böyiça rolli maşq",
+      "B": "Ogohlantiruvçi hikoyani bir marta öqib beriş",
+      "C": "Barça öquvçilarga bir xil qoidani yodlatiş",
+      "D": "Mavzuni öquvçilarga mustaqil öqib kelişni buyuriş"
     },
     "answer": "A",
-    "explanation": "Rad etish ko'nikmasi amaliy mashq orqali shakllanadi.",
+    "explanation": "Rad etiş könikmasi amaliy maşq orqali şakllanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113264,16 +113264,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "«Empatiya» tushunchasi nimani bildiradi?",
+    "question": "«Empatiya» tuşunçasi nimani bildiradi?",
     "image": null,
     "options": {
-      "A": "Boshqaning his-tuyg'ularini tushunib, hamdard bo'lish",
-      "B": "O'z manfaatini har doim birinchi o'ringa qo'yish",
-      "C": "Boshqalarning xatolarini ochiq tanqid qilish",
-      "D": "Qarshi tomonni o'z fikriga bo'ysundirish"
+      "A": "Boşqaning his-tuyğularini tuşunib, hamdard böliş",
+      "B": "Öz manfaatini har doim birinçi öringa qöyiş",
+      "C": "Boşqalarning xatolarini oçiq tanqid qiliş",
+      "D": "Qarşi tomonni öz fikriga böysundiriş"
     },
     "answer": "A",
-    "explanation": "Empatiya — o'zini boshqaning o'rniga qo'ya olish qobiliyati.",
+    "explanation": "Empatiya — özini boşqaning örniga qöya oliş qobiliyati.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113282,16 +113282,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tarbiyaviy soatda muhokamani qaysi savollar yaxshi rag'batlantiradi?",
+    "question": "Tarbiyaviy soatda muhokamani qaysi savollar yaxşi rağbatlantiradi?",
     "image": null,
     "options": {
-      "A": "«Nima uchun?» kabi ochiq savollar",
-      "B": "«Ha» yoki «yo'q» deb javob beriladigan yopiq savollar",
-      "C": "Matndan so'zma-so'z yodlab aytiladigan savollar",
-      "D": "Mavzudan uzoq bo'lgan umumiy savollar"
+      "A": "«Nima uçun?» kabi oçiq savollar",
+      "B": "«Ha» yoki «yöq» deb javob beriladigan yopiq savollar",
+      "C": "Matndan sözma-söz yodlab aytiladigan savollar",
+      "D": "Mavzudan uzoq bölgan umumiy savollar"
     },
     "answer": "A",
-    "explanation": "Ochiq savollar fikrlashni va muhokamani kengaytiradi.",
+    "explanation": "Oçiq savollar fikrlaşni va muhokamani kengaytiradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113300,13 +113300,13 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Maktabdagi zo'ravonlikning oldini olishda qaysi yondashuv uzoq muddatli natija beradi?",
+    "question": "Maktabdagi zöravonlikning oldini olişda qaysi yondaşuv uzoq muddatli natija beradi?",
     "image": null,
     "options": {
-      "A": "Hurmat madaniyatini shakllantirish va erta aralashuv",
-      "B": "Jazo choralarini bosqichma-bosqich kuchaytirib borish",
-      "C": "Muammo haqida ochiq gapirishdan qochish",
-      "D": "Nazoratni faqat tashqi kuzatuvga ishonib topshirish"
+      "A": "Hurmat madaniyatini şakllantiriş va erta aralaşuv",
+      "B": "Jazo çoralarini bosqiçma-bosqiç kuçaytirib boriş",
+      "C": "Muammo haqida oçiq gapirişdan qoçiş",
+      "D": "Nazoratni faqat taşqi kuzatuvga işonib topşiriş"
     },
     "answer": "A",
     "explanation": "Profilaktika va madaniyat barqaror samara beradi.",
@@ -113318,16 +113318,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi biri samarali muloqot ko'nikmasi hisoblanadi?",
+    "question": "Qaysi biri samarali muloqot könikmasi hisoblanadi?",
     "image": null,
     "options": {
-      "A": "Suhbatdoshning gapini bo'lib, o'z fikrini aytish",
-      "B": "Faol tinglash va fikrni aniq bayon etish",
-      "C": "Qarshi tomonni imkon qadar jim qoldirish",
-      "D": "Suhbatda ko'proq o'zi gapirib, tinglamaslik"
+      "A": "Suhbatdoşning gapini bölib, öz fikrini aytiş",
+      "B": "Faol tinglaş va fikrni aniq bayon etiş",
+      "C": "Qarşi tomonni imkon qadar jim qoldiriş",
+      "D": "Suhbatda köproq özi gapirib, tinglamaslik"
     },
     "answer": "B",
-    "explanation": "Faol tinglash o'zaro tushunishni ta'minlaydi.",
+    "explanation": "Faol tinglaş özaro tuşunişni taʼminlaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113336,16 +113336,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Mas'uliyat hissini tarbiyalash uchun qaysi usul eng mos?",
+    "question": "Masʼuliyat hissini tarbiyalaş uçun qaysi usul eng mos?",
     "image": null,
     "options": {
-      "A": "Uy vazifalari hajmini muntazam oshirib borish",
-      "B": "Barcha qarorlarni faqat kattalar qabul qilishi",
-      "C": "Vazifani bajarmagan o'quvchini jamoadan ajratish",
-      "D": "Loyihada aniq vazifa va javobgarlik berish"
+      "A": "Uy vazifalari hajmini muntazam oşirib boriş",
+      "B": "Barça qarorlarni faqat kattalar qabul qilişi",
+      "C": "Vazifani bajarmagan öquvçini jamoadan ajratiş",
+      "D": "Loyihada aniq vazifa va javobgarlik beriş"
     },
     "answer": "D",
-    "explanation": "Real vazifa mas'uliyat hissini shakllantiradi.",
+    "explanation": "Real vazifa masʼuliyat hissini şakllantiradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113354,16 +113354,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Refleksiya tarbiya jarayonida nima uchun kerak?",
+    "question": "Refleksiya tarbiya jarayonida nima uçun kerak?",
     "image": null,
     "options": {
-      "A": "Dars soatini to'ldirib, vaqtni sarflash uchun",
-      "B": "O'z xatti-harakatini tahlil qilish uchun",
-      "C": "Har bir o'quvchiga baho qo'yish uchun",
-      "D": "O'qituvchi tayyorgarligini yengillatish uchun"
+      "A": "Dars soatini töldirib, vaqtni sarflaş uçun",
+      "B": "Öz xatti-harakatini tahlil qiliş uçun",
+      "C": "Har bir öquvçiga baho qöyiş uçun",
+      "D": "Öqituvçi tayyorgarligini yengillatiş uçun"
     },
     "answer": "B",
-    "explanation": "Refleksiya o'z-o'zini anglashni rivojlantiradi.",
+    "explanation": "Refleksiya öz-özini anglaşni rivojlantiradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113372,16 +113372,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Guruhda kelishmovchilik yuz berganda tarbiyachi qanday harakat qiladi?",
+    "question": "Guruhda kelişmovçilik yuz berganda tarbiyaçi qanday harakat qiladi?",
     "image": null,
     "options": {
       "A": "Guruhni darhol tarqatib yuboradi",
       "B": "Ikkala tomonni birdek jazolaydi",
-      "C": "Taraflarni tinglab, kelishtirishga yordam beradi",
-      "D": "Kelishmovchilikni e'tiborsiz qoldiradi"
+      "C": "Taraflarni tinglab, keliştirişga yordam beradi",
+      "D": "Kelişmovçilikni eʼtiborsiz qoldiradi"
     },
     "answer": "C",
-    "explanation": "Mediatsiya konstruktiv yechim yo'li hisoblanadi.",
+    "explanation": "Mediatsiya konstruktiv yeçim yöli hisoblanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113390,16 +113390,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Mehnat tarbiyasida muammoga asoslangan yondashuv qanday namoyon bo'ladi?",
+    "question": "Mehnat tarbiyasida muammoga asoslangan yondaşuv qanday namoyon böladi?",
     "image": null,
     "options": {
-      "A": "Mehnat haqidagi she'rni yodlab aytish",
-      "B": "Mehnat haqidagi qonunlarni daftarga ko'chirish",
-      "C": "Maktab hovlisini obodonlashtirish loyihasi",
-      "D": "Mehnat haqidagi hikoyani tinglab chiqish"
+      "A": "Mehnat haqidagi şeʼrni yodlab aytiş",
+      "B": "Mehnat haqidagi qonunlarni daftarga köçiriş",
+      "C": "Maktab hovlisini obodonlaştiriş loyihasi",
+      "D": "Mehnat haqidagi hikoyani tinglab çiqiş"
     },
     "answer": "C",
-    "explanation": "Real loyiha mehnat ko'nikmalarini rivojlantiradi.",
+    "explanation": "Real loyiha mehnat könikmalarini rivojlantiradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113411,13 +113411,13 @@ window.QUESTIONS_DB = [
     "question": "Ota-onalar bilan hamkorlik tarbiyada nimaga xizmat qiladi?",
     "image": null,
     "options": {
-      "A": "Shikoyatlarni oilaga yetkazib turishga",
-      "B": "O'quvchini doimiy nazoratda ushlashga",
-      "C": "Maktab va oila yondashuvi uyg'unligiga",
-      "D": "Tarbiya mas'uliyatini to'liq oilaga yuklashga"
+      "A": "Şikoyatlarni oilaga yetkazib turişga",
+      "B": "Öquvçini doimiy nazoratda uşlaşga",
+      "C": "Maktab va oila yondaşuvi uyğunligiga",
+      "D": "Tarbiya masʼuliyatini töliq oilaga yuklaşga"
     },
     "answer": "C",
-    "explanation": "Hamkorlik tarbiya izchilligini ta'minlaydi.",
+    "explanation": "Hamkorlik tarbiya izçilligini taʼminlaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113426,16 +113426,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi holat o'quvchining emotsional intellektini ko'rsatadi?",
+    "question": "Qaysi holat öquvçining emotsional intellektini körsatadi?",
     "image": null,
     "options": {
-      "A": "Imtihonlarda doimo yuqori baho olish",
-      "B": "Sport musobaqalarida tez yugurish",
-      "C": "Sinfda qo'shiq aytish qobiliyati",
-      "D": "His-tuyg'ularini tanib, boshqara olish"
+      "A": "Imtihonlarda doimo yuqori baho oliş",
+      "B": "Sport musobaqalarida tez yuguriş",
+      "C": "Sinfda qöşiq aytiş qobiliyati",
+      "D": "His-tuyğularini tanib, boşqara oliş"
     },
     "answer": "D",
-    "explanation": "Emotsional intellekt — his-tuyg'ularni anglash va boshqarish.",
+    "explanation": "Emotsional intellekt — his-tuyğularni anglaş va boşqariş.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113444,16 +113444,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tarbiyada ijobiy rag'batlantirish nimani anglatadi?",
+    "question": "Tarbiyada ijobiy rağbatlantiriş nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Har qanday xatti-harakat uchun mukofot berish",
-      "B": "Yaxshi xulqni e'tirof etib, uni mustahkamlash",
-      "C": "Moddiy sovg'a berish orqali o'quvchini bog'lab qo'yish",
-      "D": "Boshqa o'quvchilar oldida kamsitib, namuna qilish"
+      "A": "Har qanday xatti-harakat uçun mukofot beriş",
+      "B": "Yaxşi xulqni eʼtirof etib, uni mustahkamlaş",
+      "C": "Moddiy sovğa beriş orqali öquvçini boğlab qöyiş",
+      "D": "Boşqa öquvçilar oldida kamsitib, namuna qiliş"
     },
     "answer": "B",
-    "explanation": "Ijobiy rag'bat xulqni mustahkamlaydi.",
+    "explanation": "Ijobiy rağbat xulqni mustahkamlaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113462,16 +113462,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'quvchi xato qilganda uni tarbiyalashning eng to'g'ri yo'li qaysi?",
+    "question": "Öquvçi xato qilganda uni tarbiyalaşning eng töğri yöli qaysi?",
     "image": null,
     "options": {
-      "A": "Sababini birga tahlil qilib, tuzatish yo'lini topish",
-      "B": "Xatoni umumiy yig'ilishda ommaviy tanbeh qilish",
-      "C": "Xatoni muhokama qilmay, oddiygina o'tkazib yuborish",
-      "D": "Xatoni qayta-qayta eslatib, ayblab turish"
+      "A": "Sababini birga tahlil qilib, tuzatiş yölini topiş",
+      "B": "Xatoni umumiy yiğilişda ommaviy tanbeh qiliş",
+      "C": "Xatoni muhokama qilmay, oddiygina ötkazib yuboriş",
+      "D": "Xatoni qayta-qayta eslatib, ayblab turiş"
     },
     "answer": "A",
-    "explanation": "Tahlil o'quvchining o'rganishiga yo'l ochadi.",
+    "explanation": "Tahlil öquvçining örganişiga yöl oçadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113480,16 +113480,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Loyihaning yakuniy bosqichida nima amalga oshiriladi?",
+    "question": "Loyihaning yakuniy bosqiçida nima amalga oşiriladi?",
     "image": null,
     "options": {
-      "A": "Loyiha mavzusini tanlash",
-      "B": "Guruhlarni shakllantirish va rollarni taqsimlash",
-      "C": "Zarur resurslarni yig'ish",
-      "D": "Natijani taqdim etish va refleksiya"
+      "A": "Loyiha mavzusini tanlaş",
+      "B": "Guruhlarni şakllantiriş va rollarni taqsimlaş",
+      "C": "Zarur resurslarni yiğiş",
+      "D": "Natijani taqdim etiş va refleksiya"
     },
     "answer": "D",
-    "explanation": "Taqdimot va refleksiya yakunlovchi bosqich hisoblanadi.",
+    "explanation": "Taqdimot va refleksiya yakunlovçi bosqiç hisoblanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113498,16 +113498,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Piyodalar svetoforining qizil chirog'i yonib turibdi (rasmga qarang). Piyoda nima qilishi kerak?",
+    "question": "Piyodalar svetoforining qizil çiroği yonib turibdi (rasmga qarang). Piyoda nima qilişi kerak?",
     "image": "assets/questions/s13_tarb_svetofor.svg",
     "options": {
-      "A": "Mashinalar yo'q bo'lsa, yugurib o'tishi",
-      "B": "Yashil chiroq yonguncha kutishi",
-      "C": "Yo'lning o'rtasida to'xtab turishi",
-      "D": "Yo'l chetida to'p o'ynashi"
+      "A": "Maşinalar yöq bölsa, yugurib ötişi",
+      "B": "Yaşil çiroq yongunça kutişi",
+      "C": "Yölning örtasida töxtab turişi",
+      "D": "Yöl çetida töp öynaşi"
     },
     "answer": "B",
-    "explanation": "Qizil chiroq — «to'xta»: piyoda yashil chiroq yonishini kutishi shart.",
+    "explanation": "Qizil çiroq — «töxta»: piyoda yaşil çiroq yonişini kutişi şart.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113516,7 +113516,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi B bola o'zini qanday his qilmoqda?",
+    "question": "Rasmdagi B bola özini qanday his qilmoqda?",
     "image": "assets/questions/s13_tarb_hissiyot.svg",
     "options": {
       "A": "Xursand",
@@ -113525,7 +113525,7 @@ window.QUESTIONS_DB = [
       "D": "Hayron"
     },
     "answer": "B",
-    "explanation": "Og'zi pastga egilgan, ko'zidan yosh oqmoqda — bola xafa.",
+    "explanation": "Oğzi pastga egilgan, közidan yoş oqmoqda — bola xafa.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113534,7 +113534,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmda shoshilinch xizmatlar raqamlari berilgan. Tez yordam chaqirish uchun qaysi raqamga qo'ng'iroq qilinadi (qizil xoch tasviri)?",
+    "question": "Rasmda şoşilinç xizmatlar raqamlari berilgan. Tez yordam çaqiriş uçun qaysi raqamga qönğiroq qilinadi (qizil xoç tasviri)?",
     "image": "assets/questions/s13_tarb_raqamlar.svg",
     "options": {
       "A": "101",
@@ -113543,7 +113543,7 @@ window.QUESTIONS_DB = [
       "D": "104"
     },
     "answer": "B",
-    "explanation": "103 — tez tibbiy yordam; 101 — yong'in xizmati, 102 — ichki ishlar, 104 — gaz xizmati.",
+    "explanation": "103 — tez tibbiy yordam; 101 — yonğin xizmati, 102 — içki işlar, 104 — gaz xizmati.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -113552,7 +113552,7 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi diagrammaga ko'ra, bola maktabda va dars tayyorlashda jami necha soat o'tkazadi?",
+    "question": "Rasmdagi diagrammaga köra, bola maktabda va dars tayyorlaşda jami neça soat ötkazadi?",
     "image": "assets/questions/s13_tarb_kun.svg",
     "options": {
       "A": "6 soat",
@@ -113570,16 +113570,16 @@ window.QUESTIONS_DB = [
     "subject": "Tarbiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi yo'lni piyodalar xavfsiz kesib o'tishi mumkin bo'lgan joy qaysi harf bilan belgilangan?",
+    "question": "Rasmdagi yölni piyodalar xavfsiz kesib ötişi mumkin bölgan joy qaysi harf bilan belgilangan?",
     "image": "assets/questions/s13_tarb_zebra.svg",
     "options": {
       "A": "B",
       "B": "C",
       "C": "A",
-      "D": "Hech qaysi"
+      "D": "Heç qaysi"
     },
     "answer": "C",
-    "explanation": "Oq yo'l-yo'l chiziqlar «zebra» — piyodalar o'tish joyi; u A harfi bilan ko'rsatilgan.",
+    "explanation": "Oq yöl-yöl çiziqlar «zebra» — piyodalar ötiş joyi; u A harfi bilan körsatilgan.",
     "session": 12,
     "difficulty": "hard"
   },
