@@ -85116,7 +85116,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Фрагмент волшебной сказки",
-      "B": "Лирическое стихотворение о природе",
+      "B": "Лирическое стихотворение о красоте родной природы",
       "C": "Инструкция, объявление, таблица расписания",
       "D": "Отрывок из исторического романа"
     },
@@ -85134,7 +85134,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Переписать текст в тетрадь",
-      "B": "Подчеркнуть все глаголы в тексте",
+      "B": "Подчеркнуть в тексте объявления все глаголы и прилагательные",
       "C": "Выучить текст наизусть",
       "D": "Найти в объявлении время, место и условия участия"
     },
@@ -85170,7 +85170,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Сравнение разных источников и оценка достоверности сведений",
-      "B": "Чтение текста вслух по цепочке",
+      "B": "Выразительное чтение всего текста вслух по цепочке всем классом",
       "C": "Копирование ответа из учебника",
       "D": "Пересказ текста без анализа"
     },
@@ -85476,7 +85476,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Списать текст в тетрадь",
-      "B": "Выписать из текста все глаголы",
+      "B": "Выписать из меню все названия блюд и подчеркнуть в них гласные",
       "C": "Выучить правило наизусть",
       "D": "Составить меню по таблице цен и рассчитать стоимость"
     },
@@ -85655,7 +85655,7 @@ window.QUESTIONS_DB = [
     "question": "Что такое эпитет?",
     "image": null,
     "options": {
-      "A": "Перенос свойств человека на предмет",
+      "A": "Перенос свойств человека на неживой предмет",
       "B": "Намеренное преувеличение",
       "C": "Образное определение предмета или явления",
       "D": "Сравнение с помощью союза"
@@ -85817,7 +85817,7 @@ window.QUESTIONS_DB = [
     "question": "Funksional matnga qaysi misol mos?",
     "image": null,
     "options": {
-      "A": "Xalq ertagi matni",
+      "A": "Özbek xalq ertagining matni",
       "B": "Lirik şeʼr matni",
       "C": "Dori qöllaş yöriqnomasi",
       "D": "Fantastik hikoya"
@@ -85837,7 +85837,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Reklamadan kerakli maʼlumotni topib, xulosa çiqariş",
       "B": "Matnni tez ovoz çiqarib öqiş",
-      "C": "Matndagi harflar sonini sanaş",
+      "C": "Reklama matnidagi harflar va sözlar sonini bittalab sanaş",
       "D": "Matnni sözma-söz yodlaş"
     },
     "answer": "A",
@@ -86266,7 +86266,7 @@ window.QUESTIONS_DB = [
     "topic": "KRS 10-mavzu: Real hayotga oid matnlar va amaliy vazifalar orqali öqib tuşuniş",
     "question": "Öquvçi matnni ravon öqiydi, lekin «nega qahramon şunday qildi?» savoliga javob berolmaydi. Avvalo qaysi könikma ustida işlaş kerak?",
     "options": {
-      "A": "Matnni daqiqaga neça söz öqişini ölçab, tezlikni muntazam oşirib boriş",
+      "A": "Daqiqasiga öqiladigan sözlar sonini oşiriş",
       "B": "Matndan sabab-oqibat xulosasi çiqariş",
       "C": "Harflar va boğinlarni aniq talaffuz qilişni takrorlaş",
       "D": "Matnni boşidan oxirigaça yoddan aytib beriş"
@@ -86283,7 +86283,7 @@ window.QUESTIONS_DB = [
     "topic": "KRS 10-mavzu: Real hayotga oid matnlar va amaliy vazifalar orqali öqib tuşuniş",
     "question": "Tovuş çiqarib öqişda öquvçi sözlarni boğinlab öqib, gap oxirida maʼnoni yöqotadi. Qaysi maşq maqsadga mos?",
     "options": {
-      "A": "Nomaʼlum va uzun matnni sekundomer bilan bir marta imkon qadar tez öqitiş",
+      "A": "Notaniş uzun matnni sekundomer bilan juda tez öqitiş",
       "B": "Harflarni alifbo tartibida takror aytdiriş",
       "C": "Matnni daftarga boşidan oxirigaça töliq köçirtiriş",
       "D": "Qisqa matnni takroriy öqib, maʼnoli bölaklarga böliş"
@@ -86301,9 +86301,9 @@ window.QUESTIONS_DB = [
     "question": "2-sinfda «Ahmadda 8 ta olma bor edi, 3 tasini beradi» masalasida bolalar har doim sonlarni qöşib yuboryapti. Eng foydali qadam qaysi?",
     "options": {
       "A": "Vaziyatni narsa yoki sxema bilan modellaştiriş",
-      "B": "Qöşiş va ayiriş jadvalini har darsda boşidan oxirigaça takroran yod oldiriş",
+      "B": "Qöşiş jadvalini takroran yod oldiriş",
       "C": "Masalani qizil qalamda köçirtiriş",
-      "D": "Töğri javobni öqituvçi aytib, daftarga yozdiriş"
+      "D": "Töğri javobni aytib, daftarga yozdiriş"
     },
     "answer": "A",
     "explanation": "Model masaladagi munosabatni körsatadi va amalni ongli tanlaşga yordam beradi.",
@@ -86317,7 +86317,7 @@ window.QUESTIONS_DB = [
     "topic": "KRS 10-mavzu: Real hayotga oid matnlar va amaliy vazifalar orqali öqib tuşuniş",
     "question": "«1/2 katta yoki 1/4?» savoliga öquvçi «1/4, çunki 4 katta» dedi. Qaysi yöl töğri?",
     "options": {
-      "A": "Kasrning surat va maxraji haqidagi taʼrifni daftarga uç marta köçirtirib yozdiriş",
+      "A": "Surat va maxraj taʼrifini daftarga uç marta köçirtirib yozdiriş",
       "B": "Qoidani eslatib, javobni töğrilaş",
       "C": "Bir xil ikki qoğoz tasmasini teng bölaklarga bölib soliştiriş",
       "D": "Kasrlar mavzusini hozirça qoldirib, keyinroq qaytiş"
@@ -86351,7 +86351,7 @@ window.QUESTIONS_DB = [
     "topic": "KRS 10-mavzu: Real hayotga oid matnlar va amaliy vazifalar orqali öqib tuşuniş",
     "question": "Qaysi izoh öquvçi işiga samarali fikr-mulohaza?",
     "options": {
-      "A": "«Barakalla, hammasi juda zör bölibdi, şunday davom etaver, heç narsa özgartirma»",
+      "A": "«Barakalla, hammasi zör, heç narsani özgartirma»",
       "B": "«Yana xato qilding, diqqatsizsan»",
       "C": "«Sinfdoşingnikiga qarab, hammasini qaytadan yozib kel»",
       "D": "«Gaplaring aniq, endi har biriga tiniş belgisi qöy»"
@@ -86385,7 +86385,7 @@ window.QUESTIONS_DB = [
     "topic": "KRS 10-mavzu: Real hayotga oid matnlar va amaliy vazifalar orqali öqib tuşuniş",
     "question": "1-sinfda «Kuz» mavzusida öquvçilar kuzatuv asosida xulosa çiqarişi uçun qaysi topşiriq mos?",
     "options": {
-      "A": "Darslikdagi kuz haqidagi şeʼrni ifodali öqib, keyingi darsgaça yod olib keliş",
+      "A": "Kuz haqidagi şeʼrni keyingi darsgaça yod oldirib keliş",
       "B": "«Kuz» sözini ön marta yoziş",
       "C": "Hovlidagi barglarni kuzatib, özgarişni rasmda belgilaş",
       "D": "Öqituvçi aytgan taʼrifni sinf bilan birga takrorlaş"
@@ -86402,7 +86402,7 @@ window.QUESTIONS_DB = [
     "topic": "KRS 10-mavzu: Real hayotga oid matnlar va amaliy vazifalar orqali öqib tuşuniş",
     "question": "Guruh işida bir öquvçi hamma işni özi qilib, qolganlar kuzatib öturibdi. Qaysi özgartiriş mos?",
     "options": {
-      "A": "Faol öquvçiga guruhdan taşqari qöşimça va murakkabroq topşiriq berib qöyiş",
+      "A": "Faol öquvçiga qöşimça topşiriq beriş",
       "B": "Guruhdagi öquvçilar sonini köpaytiriş",
       "C": "Kuzatib öturganlarning bahosini pasaytiriş",
       "D": "Har kimga alohida vazifali rol beriş"
@@ -86437,7 +86437,7 @@ window.QUESTIONS_DB = [
     "question": "Öquvçi ustunli qöşişda 47 + 35 = 712 deb yozdi. Xatoning eng ehtimolli sababi nima?",
     "options": {
       "A": "Birliklar xonasidagi önlikni kötarmagan",
-      "B": "Qöşiluvçilarni bir-biridan ayirib, natijani qöşiş amali örniga yozib yuborgan",
+      "B": "Qöşiluvçilarni ayirib, natijani yozib yuborgan",
       "C": "Köpaytiriş amalini qöllagan",
       "D": "Berilgan sonlarni notöğri öqigan"
     },
@@ -86470,7 +86470,7 @@ window.QUESTIONS_DB = [
     "topic": "KRS 10-mavzu: Real hayotga oid matnlar va amaliy vazifalar orqali öqib tuşuniş",
     "question": "Darsda «çiqiş varaqasi» asosan nima uçun işlatiladi?",
     "options": {
-      "A": "Darsga keç qolgan va uy vazifasini bajarmagan öquvçilarni alohida röyxatga oliş",
+      "A": "Keç qolgan va vazifasizlarni röyxat qiliş",
       "B": "Kim nimani özlaştirganini tez bilib oliş",
       "C": "Çorak bahosini avtomatik qöyiş",
       "D": "Keyingi darsga uy vazifasini köçirtiriş"
@@ -86488,7 +86488,7 @@ window.QUESTIONS_DB = [
     "question": "Luğat ustida işlaşda yangi «sahiy» sözi maʼnosini mustahkamlaydigan topşiriq qaysi?",
     "options": {
       "A": "Sözni vaziyatga mos gapda qöllab, sababini aytiş",
-      "B": "«Sahiy» sözini daftarga beş marta çiroyli köçirib, tagiga çiziq tortib beriş",
+      "B": "«Sahiy» sözini beş marta köçirib yoziş",
       "C": "Sözdagi unli harflarni sanaş",
       "D": "Sözni alifbo tartibidagi röyxatga joylaştiriş"
     },
@@ -86504,7 +86504,7 @@ window.QUESTIONS_DB = [
     "topic": "KRS 10-mavzu: Real hayotga oid matnlar va amaliy vazifalar orqali öqib tuşuniş",
     "question": "Tabiiy fanlar darsida «magnit nimalarni tortadi?» savoli qöyildi. Tadqiqot yondaşuviga mos birinçi qadam qaysi?",
     "options": {
-      "A": "Öqituvçi töğri javobni darhol aytib, öquvçilarga daftarga yozdirib qöyişi",
+      "A": "Töğri javobni öqituvçi darhol aytib, daftarga yozdirib qöyişi",
       "B": "Darslikdagi taʼrifni ovoz çiqarib öqitiş",
       "C": "Test tarqatib, natijaga ball qöyiş",
       "D": "Öquvçilardan taxmin olib, keyin sinab körişni rejalaştiriş"
@@ -86521,7 +86521,7 @@ window.QUESTIONS_DB = [
     "topic": "KRS 10-mavzu: Real hayotga oid matnlar va amaliy vazifalar orqali öqib tuşuniş",
     "question": "Multisinf yoki turli tayyorgarlikdagi sinfda öqiş topşiriğini qanday tabaqalaştiriş maqsadga mos?",
     "options": {
-      "A": "Sust öquvçiga savol bermasdan, matnni daftarga töliq köçirtirib öturtiriş",
+      "A": "Sust öquvçiga savol bermay, matnni köçirtirib öturtiriş",
       "B": "Kuçli öquvçiga darsda boş vaqt beriş",
       "C": "Bir matnga uç darajali savol va tayanç beriş",
       "D": "Hammaga eng qiyin savolni birdek beriş"
@@ -86538,7 +86538,7 @@ window.QUESTIONS_DB = [
     "topic": "KRS 10-mavzu: Real hayotga oid matnlar va amaliy vazifalar orqali öqib tuşuniş",
     "question": "Öquvçi «bir xil» degan sözni hamma tasvirda işlatadi. Nutqni boyitişga qaysi topşiriq yaxşiroq?",
     "options": {
-      "A": "Rasm haqida tayyor berilgan namunaviy matnni daftarga aynan köçirib yozdiriş",
+      "A": "Tayyor namunaviy matnni daftarga köçirtiriş",
       "B": "Rasmni rangli qalamda bezaş",
       "C": "Sözni daftarga ön marta yoziş",
       "D": "Bir rasm uçun 3 xil sifat tanlab, gap tuziş"
@@ -86556,7 +86556,7 @@ window.QUESTIONS_DB = [
     "question": "Masala yeçişda «taxmin qiliş» qadami nega foydali?",
     "options": {
       "A": "Javobning mantiqqa mosligini tekşirişga yordam beradi",
-      "B": "Hisoblaş amallarini umuman bajarmasdan, javobni faqat taxmin bilan yozib qöyişga imkon beradi",
+      "B": "Hisoblamasdan, javobni taxmin bilan yozişga imkon beradi",
       "C": "Öqituvçiga ball qöyişni osonlaştiradi",
       "D": "Darsni jadvaldan oldinroq tugatişga xizmat qiladi"
     },
@@ -91975,7 +91975,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Real hodisa böyiça muammoli savol qöyiş",
       "B": "Testni darrov ötkazib köriş",
-      "C": "Mavzu taʼrifini daftarga köçiriş",
+      "C": "Mavzu taʼrifini darslikdan daftarga köçiriş",
       "D": "Formulani yoddan aytib beriş"
     },
     "answer": "A",
@@ -91993,7 +91993,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Öqituvçi uçun qulayligi",
       "B": "Darslikda uçrab turgani",
-      "C": "Mazmuni hajmi kattaligi",
+      "C": "Darslikdagi mazmunining hajmi kattaligi",
       "D": "Hayotga yaqin va fanlararo boğlangani"
     },
     "answer": "D",
@@ -92011,7 +92011,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Taʼrifdan xulosa çiqarişga",
       "B": "Fenomendan savol, farazdan tekşiruvga",
-      "C": "Qoidadan misolga ötib boriş",
+      "C": "Tayyor qoidadan misol yeçişga ötib boriş",
       "D": "Yodlaşdan takrorlaşga"
     },
     "answer": "B",
@@ -92029,7 +92029,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Loyiha mualliflarining soni",
       "B": "Tayyorlaşga sarflangan mablağ",
-      "C": "Stendning bezak rangi va hajmi",
+      "C": "Stendning bezagi, rangi va umumiy hajmi",
       "D": "Savol, dalil va xulosaning mosligi"
     },
     "answer": "D",
@@ -92045,7 +92045,7 @@ window.QUESTIONS_DB = [
     "question": "Fenomenga asoslangan taʼlimda baholaş qanday bölişi kerak?",
     "image": null,
     "options": {
-      "A": "Ota-onalar fikriga asoslanişi",
+      "A": "Ota-onalarning yakuniy fikriga asoslanişi",
       "B": "Jarayon va natijani qamrab olişi",
       "C": "Yakuniy test bilan çeklanişi",
       "D": "Özaro tanqidga tayanişi"
@@ -92153,7 +92153,7 @@ window.QUESTIONS_DB = [
     "question": "Ideal gaz izotermik siqildi: bosim 2 atm dan 4 atm gaça oşdi. Hajm qanday özgardi?",
     "image": null,
     "options": {
-      "A": "özgarmadi",
+      "A": "Özgarmadi",
       "B": "2 marta kamaydi",
       "C": "4 marta kamaydi",
       "D": "2 marta ortdi"
@@ -92353,7 +92353,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "4 marta ortadi",
       "B": "2 marta kamayadi",
-      "C": "özgarmaydi",
+      "C": "Özgarmaydi",
       "D": "2 marta ortadi"
     },
     "answer": "D",
@@ -92551,7 +92551,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "1000 kg/m3",
       "B": "500 kg/m3",
-      "C": "450kg/m3",
+      "C": "450 kg/m3",
       "D": "800 kg/m3"
     },
     "answer": "D",
@@ -92696,7 +92696,7 @@ window.QUESTIONS_DB = [
       "A": "Formulani yoddan aytib beriş",
       "B": "Testni darrov ötkazib köriş",
       "C": "Real hodisa böyiça muammoli savol qöyiş",
-      "D": "Mavzu taʼrifini daftarga köçiriş"
+      "D": "Mavzu taʼrifini darslikdan daftarga köçiriş"
     },
     "answer": "C",
     "explanation": "Fenomen öquvçida tadqiqot savolini uyğotadi.",
@@ -92712,7 +92712,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Öqituvçi uçun qulayligi",
-      "B": "Mazmuni hajmi kattaligi",
+      "B": "Darslikdagi mazmunining hajmi kattaligi",
       "C": "Hayotga yaqin va fanlararo boğlangani",
       "D": "Darslikda uçrab turgani"
     },
@@ -92729,7 +92729,7 @@ window.QUESTIONS_DB = [
     "question": "Fenomen asosida dars rejalaştirişda öqituvçi qaysi yönalişda işlaydi?",
     "image": null,
     "options": {
-      "A": "Qoidadan misolga ötib boriş",
+      "A": "Tayyor qoidadan misol yeçişga ötib boriş",
       "B": "Fenomendan savol, farazdan tekşiruvga",
       "C": "Yodlaşdan takrorlaşga",
       "D": "Taʼrifdan xulosa çiqarişga"
@@ -92747,7 +92747,7 @@ window.QUESTIONS_DB = [
     "question": "Ilmiy loyiha körgazmasini baholaşda qaysi mezon ahamiyatliroq?",
     "image": null,
     "options": {
-      "A": "Stendning bezak rangi va hajmi",
+      "A": "Stendning bezagi, rangi va umumiy hajmi",
       "B": "Tayyorlaşga sarflangan mablağ",
       "C": "Loyiha mualliflarining soni",
       "D": "Savol, dalil va xulosaning mosligi"
@@ -92765,7 +92765,7 @@ window.QUESTIONS_DB = [
     "question": "Fenomenga asoslangan taʼlimda baholaş qanday bölişi kerak?",
     "image": null,
     "options": {
-      "A": "Ota-onalar fikriga asoslanişi",
+      "A": "Ota-onalarning yakuniy fikriga asoslanişi",
       "B": "Jarayon va natijani qamrab olişi",
       "C": "Yakuniy test bilan çeklanişi",
       "D": "Özaro tanqidga tayanişi"
@@ -93414,7 +93414,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Real hodisa böyiça muammoli savol qöyiş",
-      "B": "Mavzu taʼrifini daftarga köçiriş",
+      "B": "Mavzu taʼrifini darslikdan daftarga köçiriş",
       "C": "Testni darrov ötkazib köriş",
       "D": "Formulani yoddan aytib beriş"
     },
@@ -93431,7 +93431,7 @@ window.QUESTIONS_DB = [
     "question": "Fenomenni tanlaşda qaysi mezon eng muhim?",
     "image": null,
     "options": {
-      "A": "Mazmuni hajmi kattaligi",
+      "A": "Darslikdagi mazmunining hajmi kattaligi",
       "B": "Öqituvçi uçun qulayligi",
       "C": "Darslikda uçrab turgani",
       "D": "Hayotga yaqin va fanlararo boğlangani"
@@ -93450,7 +93450,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Taʼrifdan xulosa çiqarişga",
-      "B": "Qoidadan misolga ötib boriş",
+      "B": "Tayyor qoidadan misol yeçişga ötib boriş",
       "C": "Yodlaşdan takrorlaşga",
       "D": "Fenomendan savol, farazdan tekşiruvga"
     },
@@ -93470,7 +93470,7 @@ window.QUESTIONS_DB = [
       "A": "Savol, dalil va xulosaning mosligi",
       "B": "Tayyorlaşga sarflangan mablağ",
       "C": "Loyiha mualliflarining soni",
-      "D": "Stendning bezak rangi va hajmi"
+      "D": "Stendning bezagi, rangi va umumiy hajmi"
     },
     "answer": "A",
     "explanation": "Baholaş ilmiy mantiq va dalillarga tayanadi.",
@@ -93487,7 +93487,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Jarayon va natijani qamrab olişi",
       "B": "Yakuniy test bilan çeklanişi",
-      "C": "Ota-onalar fikriga asoslanişi",
+      "C": "Ota-onalarning yakuniy fikriga asoslanişi",
       "D": "Özaro tanqidga tayanişi"
     },
     "answer": "A",
@@ -93541,11 +93541,11 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Subtropik örta dengiz iqlimi",
       "B": "Ekvatorial iqlim",
-      "C": "Mötadil kontinental iqlim",
+      "C": "Mötadil kengliklar kontinental iqlimi",
       "D": "Subarktik iqlim"
     },
     "answer": "A",
-    "explanation": "Yozda anticiklon, qişda siklonlar taʼsiri.",
+    "explanation": "Yozda antitsiklon, qişda siklonlar taʼsiri.",
     "session": 11,
     "difficulty": "hard"
   },
@@ -93812,7 +93812,7 @@ window.QUESTIONS_DB = [
       "A": "Rossiya",
       "B": "Tropik Afrika",
       "C": "Yaponiya",
-      "D": "Yevropa"
+      "D": "Ğarbiy Yevropa"
     },
     "answer": "B",
     "explanation": "Tropik Afrikada tuğiliş yuqori bölib qolmoqda.",
@@ -94154,7 +94154,7 @@ window.QUESTIONS_DB = [
       "A": "Ijtimoiy tarmoqdagi qisqa şarh",
       "B": "Lex.uz dagi rasmiy eʼlon qilingan matn",
       "C": "Blogdagi qonun haqidagi fikr",
-      "D": "Darslikdagi qisqartirilgan bayon"
+      "D": "Darslikdagi qisqartirib berilgan qonun bayoni"
     },
     "answer": "B",
     "explanation": "Rasmiy eʼlon qilingan matn birlamçi manba hisoblanadi.",
@@ -94171,7 +94171,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Voqea sanasi töğri yozilganini",
       "B": "Hujjatdagi sözlar soni neçtaligini",
-      "C": "Hujjat hajmi va varaqlar soni qança ekanini",
+      "C": "Hujjatning umumiy hajmi va varaqlar soni qança ekanini",
       "D": "Muallifning maqsadi maʼlumotni qanday böyaganini"
     },
     "answer": "D",
@@ -94871,7 +94871,7 @@ window.QUESTIONS_DB = [
     "question": "Qaysi manba huquqiy norma matnini eng işonçli şaklda beradi?",
     "image": null,
     "options": {
-      "A": "Darslikdagi qisqartirilgan bayon",
+      "A": "Darslikdagi qisqartirib berilgan qonun bayoni",
       "B": "Blogdagi qonun haqidagi fikr",
       "C": "Ijtimoiy tarmoqdagi qisqa şarh",
       "D": "Lex.uz dagi rasmiy eʼlon qilingan matn"
@@ -94891,7 +94891,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Voqea sanasi töğri yozilganini",
       "B": "Hujjatdagi sözlar soni neçtaligini",
-      "C": "Hujjat hajmi va varaqlar soni qança ekanini",
+      "C": "Hujjatning umumiy hajmi va varaqlar soni qança ekanini",
       "D": "Muallifning maqsadi maʼlumotni qanday böyaganini"
     },
     "answer": "D",
@@ -95339,7 +95339,7 @@ window.QUESTIONS_DB = [
     "question": "Qonunçilik palatasi qabul qilgan qonunni Oliy Majlisning qaysi palatasi maʼqullaydi?",
     "image": null,
     "options": {
-      "A": "Senat palatasi",
+      "A": "Senat",
       "B": "Konstitutsiyaviy sud",
       "C": "Hisob palatasi",
       "D": "Vazirlar Mahkamasi"
@@ -95575,7 +95575,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Real hodisa böyiça muammoli savol qöyiş",
       "B": "Formulani yoddan aytib beriş",
-      "C": "Mavzu taʼrifini daftarga köçiriş",
+      "C": "Mavzu taʼrifini darslikdan daftarga köçiriş",
       "D": "Testni darrov ötkazib köriş"
     },
     "answer": "A",
@@ -95594,7 +95594,7 @@ window.QUESTIONS_DB = [
       "A": "Hayotga yaqin va fanlararo boğlangani",
       "B": "Öqituvçi uçun qulayligi",
       "C": "Darslikda uçrab turgani",
-      "D": "Mazmuni hajmi kattaligi"
+      "D": "Darslikdagi mazmunining hajmi kattaligi"
     },
     "answer": "A",
     "explanation": "Fenomen fanlararo boğlanişni taʼminlaşi kerak.",
@@ -95609,7 +95609,7 @@ window.QUESTIONS_DB = [
     "question": "Fenomen asosida dars rejalaştirişda öqituvçi qaysi yönalişda işlaydi?",
     "image": null,
     "options": {
-      "A": "Qoidadan misolga ötib boriş",
+      "A": "Tayyor qoidadan misol yeçişga ötib boriş",
       "B": "Taʼrifdan xulosa çiqarişga",
       "C": "Yodlaşdan takrorlaşga",
       "D": "Fenomendan savol, farazdan tekşiruvga"
@@ -95630,7 +95630,7 @@ window.QUESTIONS_DB = [
       "A": "Loyiha mualliflarining soni",
       "B": "Savol, dalil va xulosaning mosligi",
       "C": "Tayyorlaşga sarflangan mablağ",
-      "D": "Stendning bezak rangi va hajmi"
+      "D": "Stendning bezagi, rangi va umumiy hajmi"
     },
     "answer": "B",
     "explanation": "Baholaş ilmiy mantiq va dalillarga tayanadi.",
@@ -95646,7 +95646,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Özaro tanqidga tayanişi",
-      "B": "Ota-onalar fikriga asoslanişi",
+      "B": "Ota-onalarning yakuniy fikriga asoslanişi",
       "C": "Yakuniy test bilan çeklanişi",
       "D": "Jarayon va natijani qamrab olişi"
     },
@@ -95696,7 +95696,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Gemofiliya X-xromosomaga birikkan retsessiv belgi. Soğlom ota va taşuvçi ona (X^H X^h) farzandlarida kasal öğil ehtimoli neça foiz?",
+    "question": "Gemofiliya X-xromosomaga birikkan retsessiv belgi. Soğlom ota va taşuvçi ona (X^H X^h) oilasida barça farzandlari orasida kasal öğil tuğiliş ehtimoli neça foiz?",
     "image": null,
     "options": {
       "A": "50%",
@@ -98906,7 +98906,7 @@ window.QUESTIONS_DB = [
       "A": "Manba muallifi va maqsadini aniqlaşni örgatiş",
       "B": "Faqat rasmiy manba nomini yodlatiş",
       "C": "Internetdan foydalanişni çeklab qöyiş",
-      "D": "Xabarni köp ulaşilganiga qarab baholaş"
+      "D": "Xabarning ostidagi köp ulaşiş soniga qarab baholaş"
     },
     "answer": "A",
     "explanation": "Manbani tahlil qiliş axborot madaniyatining asosi.",
@@ -98924,7 +98924,7 @@ window.QUESTIONS_DB = [
       "A": "Manbani aniq körsatiş",
       "B": "Hissiyotga taʼsir qilib, dalilsiz xulosa beriş",
       "C": "Turli fikrlarni beriş",
-      "D": "Statistik maʼlumot keltiriş"
+      "D": "Tekşirilgan statistik maʼlumot va manba keltiriş"
     },
     "answer": "B",
     "explanation": "Manipulyatsiya hissiyotga tayanadi.",
@@ -98957,7 +98957,7 @@ window.QUESTIONS_DB = [
     "question": "Faktlarni tekşiriş könikmasini şakllantirişning samarali usuli qaysi?",
     "image": null,
     "options": {
-      "A": "Matnni savolsiz köçiriş",
+      "A": "Maqola matnini savol bermasdan daftarga köçiriş",
       "B": "Jazo bilan qörqitiş",
       "C": "Maruzani eşitib ötiriş",
       "D": "Bir xabarni turli manbalar bilan soliştiriş"
@@ -98975,7 +98975,7 @@ window.QUESTIONS_DB = [
     "question": "Axborot xavfsizligi tarbiyasida şaxsiy maʼlumotga munosabat qanday bölişi kerak?",
     "image": null,
     "options": {
-      "A": "Nomaʼlum havolalarga kiriş",
+      "A": "Nomaʼlum manbadan kelgan havolalarga kiriş",
       "B": "Hammaga oçiq ulaşiş",
       "C": "Ehtiyotkor bölib, ruxsatsiz ulaşmaslik",
       "D": "Parolni döstlarga beriş"
@@ -98993,7 +98993,7 @@ window.QUESTIONS_DB = [
     "question": "Tarbiyada «şaxsiy namuna» tamoyili nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Qoidani har kuni takror tuşuntirişi",
+      "A": "Qoidani eslatişi",
       "B": "Özi qoidaga amal qilişi",
       "C": "Qoidaga amalni fanlar böyiça nazorat qilişi",
       "D": "Amal qilganlarni muntazam rağbatlantirişi"
@@ -99086,7 +99086,7 @@ window.QUESTIONS_DB = [
       "A": "Xatosini sinf oldida ayta turib tuzatiş",
       "B": "Muloqotni faqat dars mavzusi bilan çeklaş",
       "C": "Hurmat bilan fikrini söraş",
-      "D": "Tayyor maslahatni takror-takror beriş"
+      "D": "Tayyor maslahat beriş"
     },
     "answer": "C",
     "explanation": "Hurmat işonç yaratadi.",
@@ -99140,7 +99140,7 @@ window.QUESTIONS_DB = [
       "A": "Çorak yakunida umumiy majlis ötkaziş",
       "B": "Muammo çiqqanda ota-onani çaqiriş",
       "C": "Muntazam ikki tomonlama aloqa",
-      "D": "Baholarni guruh çatiga yuboriş"
+      "D": "Faqat baholarni yuboriş"
     },
     "answer": "C",
     "explanation": "Doimiy aloqa tarbiya natijasini oşiradi.",
@@ -99191,7 +99191,7 @@ window.QUESTIONS_DB = [
     "question": "Mustaqil fikrlaşni rivojlantiriş uçun tarbiyaçi nima qilişi kerak?",
     "image": null,
     "options": {
-      "A": "Töğri javobni muhokamadan oldin aytiş",
+      "A": "Javobni aytib qöyiş",
       "B": "Faqat tayyor savol-javobni takrorlaş",
       "C": "Oçiq savollar beriş",
       "D": "Fikr bildirgan öquvçini darhol baholaş"
@@ -99210,7 +99210,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Qoidani öqituvçi tuzib, eʼlon qilişi",
-      "B": "Qoida buzilganda ball kamaytiriş",
+      "B": "Buzganga ball kamaytiriş",
       "C": "Namunali öquvçilarni nazoratçi qiliş",
       "D": "Qoidalarni birgalikda tuziş"
     },
@@ -99266,7 +99266,7 @@ window.QUESTIONS_DB = [
       "A": "Tanişlarning barça sörovini qabul qiliş",
       "B": "Havolani avval oçib, keyin tekşiriş",
       "C": "Şaxsiy maʼlumotni himoya qiliş",
-      "D": "Parolni yaqin döstga işonib beriş"
+      "D": "Parolni döstga aytiş"
     },
     "answer": "C",
     "explanation": "Şaxsiy maʼlumot xavfsizligi muhim.",
@@ -100724,7 +100724,7 @@ window.QUESTIONS_DB = [
       "A": "Mahsulot uçun logotip va nom tanlaydi",
       "B": "Mahalladagi talabni kuzatib muammoni aniqlaydi",
       "C": "Moliyaviy rejadagi jadvalni töldiradi",
-      "D": "Tayyor biznes-rejani namunadan köçiradi"
+      "D": "Tayyor biznes-rejani internetdagi namunadan köçiradi"
     },
     "answer": "B",
     "explanation": "Avval real ehtiyoj aniqlanadi.",
@@ -100739,7 +100739,7 @@ window.QUESTIONS_DB = [
     "question": "Öquv startap loyihasini baholaşda qaysi mezon pedagogik jihatdan eng muhim?",
     "image": null,
     "options": {
-      "A": "Iştirokçilar soni",
+      "A": "Taqdimotda qatnaşgan iştirokçilarning soni",
       "B": "Slaydlar dizayni",
       "C": "Logotip ranglari",
       "D": "Ğoyaning asoslanganligi va mijoz sinovi"
@@ -100778,7 +100778,7 @@ window.QUESTIONS_DB = [
       "A": "Hamkorlikdagi yeçim va masʼuliyat taqsimoti",
       "B": "Tayyor yeçimni nusxalaş",
       "C": "Iş taqsimotisiz bajariş",
-      "D": "Bitta öquvçining yakka işi"
+      "D": "Bitta faol öquvçining hamma işni yakka bajarişi"
     },
     "answer": "A",
     "explanation": "Jamoada vazifalar taqsimlanadi.",
@@ -100794,7 +100794,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Korxonaning soliq hisobotini yuritiş",
-      "B": "Xodimlarning iş vaqtini nazorat qiliş",
+      "B": "Xodimlarning iş vaqtini muntazam nazorat qiliş",
       "C": "Reklama matnlarini saqlab boriş",
       "D": "Loyihani rejalaş va investor jalb etiş"
     },
@@ -100934,7 +100934,7 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Nuqta «Break-even» (zararsizlik nuqtasi) nima?",
+    "question": "Zararsizlik nuqtasi (break-even) nima?",
     "image": null,
     "options": {
       "A": "Daromad xarajatga teng holat",
@@ -101156,7 +101156,7 @@ window.QUESTIONS_DB = [
       "A": "Öquvçilar tuşunçani real hodisa orqali kaşf etadi",
       "B": "Darsda maşq uçun vaqt tejaladi",
       "C": "Nazariy taʼrif tezroq yodlanadi",
-      "D": "Öqituvçi savol beriş zaruratidan xoli böladi"
+      "D": "Öqituvçi dars davomida savol beriş zaruratidan xoli böladi"
     },
     "answer": "A",
     "explanation": "Real hodisa tuşunçani ongli özlaştirişga yordam beradi.",
@@ -101171,7 +101171,7 @@ window.QUESTIONS_DB = [
     "question": "Fenomenga asoslangan iqtisod darsida öqituvçining asosiy roli qaysi?",
     "image": null,
     "options": {
-      "A": "Tayyor taʼrifni yetkaziş",
+      "A": "Tayyor taʼrifni öquvçiga yetkazib beriş",
       "B": "Savol qöyib, tadqiqotni yönaltiriş",
       "C": "Mavzuni toraytirib çeklaş",
       "D": "Natijani tezkor baholaş"
@@ -101191,7 +101191,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Markaziy bank balans hisoboti",
       "B": "Davlat qarzining boşqaruvi",
-      "C": "Xalqaro tölov balansi tuzilmasi",
+      "C": "Mamlakatning xalqaro tölov balansi tuzilmasi",
       "D": "Maktab oşxonasida narxlarning özgarişi"
     },
     "answer": "D",
@@ -101226,7 +101226,7 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Maʼlumotga asoslangan dalil va xulosa",
-      "B": "Jamoadagi iştirokçilar soni",
+      "B": "Jamoada qatnaşgan iştirokçilarning soni",
       "C": "Taqdimot davomiyligi",
       "D": "Taqdimotdagi slaydlar soni"
     },
@@ -101567,7 +101567,7 @@ window.QUESTIONS_DB = [
     "question": "Talab va taklif grafigida narx muvozanat narxidan (40) yuqori — 60 qilib belgilangan. Bozorda qanday holat yuzaga keladi?",
     "image": "assets/questions/s11_iqt_ortiqcha.svg",
     "options": {
-      "A": "Talab taklifdan köp (tanqislik)",
+      "A": "Talab taklifdan köp (tovar yetişmay qoladi)",
       "B": "Talab va taklif tenglaşadi",
       "C": "Tovar umuman sotilmaydi",
       "D": "Taklif talabdan köp (tovar ortib qoladi)"
