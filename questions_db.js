@@ -102499,17 +102499,17 @@ window.QUESTIONS_DB = [
     "id": "auth-bio-m12-1-s12",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Biologiyadan tajribali loyiha nazorat guruhisiz o'tkazilsa, qanday asosiy kamchilik yuzaga keladi?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Biologiyadan tajribali loyiha nazorat guruhisiz ötkazilsa, qanday asosiy kamçilik yuzaga keladi?",
     "image": null,
     "options": {
       "A": "Loyiha mavzusi ilmiy mavzu sifatida qabul qilinmaydi",
-      "B": "Tajriba ma'lumotlarini jadvalga kiritishning imkoni qolmaydi",
-      "C": "Tajribani boshqa o'quvchi tomonidan takrorlab bo'lmay qoladi",
-      "D": "Natija aynan o'rganilayotgan omil ta'sirida ekani isbotlanmaydi"
+      "B": "Tajriba maʼlumotlarini jadvalga kiritişning imkoni qolmaydi",
+      "C": "Tajribani boşqa öquvçi tomonidan takrorlab bölmay qoladi",
+      "D": "Natija aynan örganilayotgan omil taʼsirida ekani isbotlanmaydi"
     },
     "answer": "D",
-    "explanation": "Nazorat guruhi taqqoslash uchun asos bo'lib, omilning ta'sirini ajratib ko'rsatadi.",
+    "explanation": "Nazorat guruhi taqqoslaş uçun asos bölib, omilning taʼsirini ajratib körsatadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102517,17 +102517,17 @@ window.QUESTIONS_DB = [
     "id": "auth-bio-m12-2-s12",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
     "question": "Tirik obyektlar bilan bajariladigan loyihada qaysi etik talab majburiy hisoblanadi?",
     "image": null,
     "options": {
-      "A": "Natijani tezroq olish uchun jonzotlar sonini ko'paytirib borish",
-      "B": "Qo'riqlanadigan turlarni yig'ib, ko'rgazmada namoyish qilish",
-      "C": "Tirik organizmga zarar yetkazmaslik va qonuniy muhofazaga rioya qilish",
-      "D": "Tajribani ota-onadan va maktabdan yashirin ravishda o'tkazish"
+      "A": "Natijani tezroq oliş uçun jonzotlar sonini köpaytirib boriş",
+      "B": "Qöriqlanadigan turlarni yiğib, körgazmada namoyiş qiliş",
+      "C": "Tirik organizmga zarar yetkazmaslik va qonuniy muhofazaga rioya qiliş",
+      "D": "Tajribani ota-onadan va maktabdan yaşirin ravişda ötkaziş"
     },
     "answer": "C",
-    "explanation": "Etik talablar tirik tabiatni va ishtirokchilar xavfsizligini himoya qiladi.",
+    "explanation": "Etik talablar tirik tabiatni va iştirokçilar xavfsizligini himoya qiladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102535,17 +102535,17 @@ window.QUESTIONS_DB = [
     "id": "auth-bio-m12-3-s12",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Hakam ishtirokchining gipotezasi tasdiqlanmagan natijaga qanday munosabatda bo'lishi kerak?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Hakam iştirokçining gipotezasi tasdiqlanmagan natijaga qanday munosabatda bölişi kerak?",
     "image": null,
     "options": {
-      "A": "Bunday loyihani avtomatik ravishda past baholashi lozim",
-      "B": "Ishtirokchidan natijani o'zgartirib taqdim etishni talab qilishi",
-      "C": "Loyihani ko'rgazma ishtirokchilari ro'yxatidan chiqarib tashlashi",
-      "D": "To'g'ri hujjatlangan bo'lsa, uni ham ilmiy natija deb qadrlashi"
+      "A": "Bunday loyihani avtomatik ravişda past baholaşi lozim",
+      "B": "Iştirokçidan natijani özgartirib taqdim etişni talab qilişi",
+      "C": "Loyihani körgazma iştirokçilari röyxatidan çiqarib taşlaşi",
+      "D": "Töğri hujjatlangan bölsa, uni ham ilmiy natija deb qadrlaşi"
     },
     "answer": "D",
-    "explanation": "Salbiy natija ham ilmiy bilimga hissa qo'shadi.",
+    "explanation": "Salbiy natija ham ilmiy bilimga hissa qöşadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102553,8 +102553,8 @@ window.QUESTIONS_DB = [
     "id": "auth-bio-m12-4-s12",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Loyiha taqdimotining ilmiy mantiqiy tuzilishi qaysi qatorda to'g'ri ko'rsatilgan?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Loyiha taqdimotining ilmiy mantiqiy tuzilişi qaysi qatorda töğri körsatilgan?",
     "image": null,
     "options": {
       "A": "Xulosa – usul – muammo – natija – gipoteza",
@@ -102563,7 +102563,7 @@ window.QUESTIONS_DB = [
       "D": "Usul – xulosa – gipoteza – natija – muammo"
     },
     "answer": "B",
-    "explanation": "Ilmiy ish muammodan boshlanib, xulosa bilan yakunlanadi.",
+    "explanation": "Ilmiy iş muammodan boşlanib, xulosa bilan yakunlanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102571,17 +102571,17 @@ window.QUESTIONS_DB = [
     "id": "auth-bio-m12-5-s12",
     "subject": "Biologiya",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Raqamli arxiv va onlayn jadvallar loyihani baholashda qaysi jihatdan foydali?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Raqamli arxiv va onlayn jadvallar loyihani baholaşda qaysi jihatdan foydali?",
     "image": null,
     "options": {
-      "A": "Dastlabki ma'lumotlarni saqlab, ekspertga tekshirish uchun ochiq taqdim etadi",
-      "B": "Ekspertning mustaqil fikrini bildirish zaruratini bekor qiladi",
-      "C": "Ma'lumotlarni muallifdan boshqa hech kimga ko'rsatmaslikni ta'minlaydi",
-      "D": "Natijalarni ko'rgazmagacha o'zgartirib chiqish imkonini beradi"
+      "A": "Dastlabki maʼlumotlarni saqlab, ekspertga tekşiriş uçun oçiq taqdim etadi",
+      "B": "Ekspertning mustaqil fikrini bildiriş zaruratini bekor qiladi",
+      "C": "Maʼlumotlarni muallifdan boşqa heç kimga körsatmaslikni taʼminlaydi",
+      "D": "Natijalarni körgazmagaça özgartirib çiqiş imkonini beradi"
     },
     "answer": "A",
-    "explanation": "Raqamli yozuvlar shaffoflik va qayta tekshiruvni ta'minlaydi.",
+    "explanation": "Raqamli yozuvlar şaffoflik va qayta tekşiruvni taʼminlaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102590,7 +102590,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "AaBb × AaBb chatishtirishda ikkala dominant belgi ham namoyon bo'lgan avlod ulushi qancha?",
+    "question": "AaBb × AaBb çatiştirişda ikkala dominant belgi ham namoyon bölgan avlod uluşi qança?",
     "image": null,
     "options": {
       "A": "3/16",
@@ -102608,7 +102608,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ona geterozigota A (IᴬI⁰), ota geterozigota B (Iᴮi). I guruhli bola tug'ilish ehtimoli qancha?",
+    "question": "Ona geterozigota A (IᴬI⁰), ota geterozigota B (Iᴮi). I guruhli bola tuğiliş ehtimoli qança?",
     "image": null,
     "options": {
       "A": "25 %",
@@ -102626,7 +102626,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Gemofiliya geni X xromosomada retsessiv. Tashuvchi ona va sog'lom otadan tug'ilgan o'g'il bolaning kasal bo'lish ehtimoli qancha?",
+    "question": "Gemofiliya geni X xromosomada retsessiv. Taşuvçi ona va soğlom otadan tuğilgan öğil bolaning kasal böliş ehtimoli qança?",
     "image": null,
     "options": {
       "A": "25 %",
@@ -102635,7 +102635,7 @@ window.QUESTIONS_DB = [
       "D": "0 %"
     },
     "answer": "C",
-    "explanation": "O'g'il onadan X xromosomani 1/2 ehtimol bilan kasal genli oladi.",
+    "explanation": "Öğil onadan X xromosomani 1/2 ehtimol bilan kasal genli oladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102644,7 +102644,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Populyatsiyada retsessiv gomozigotalar 4 % ni tashkil etsa (Hardi–Vaynberg), geterozigotalar ulushi qancha?",
+    "question": "Populyatsiyada retsessiv gomozigotalar 4 % ni taşkil etsa (Hardi–Vaynberg), geterozigotalar uluşi qança?",
     "image": null,
     "options": {
       "A": "16 %",
@@ -102662,7 +102662,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "DNK molekulasida adeninning ulushi 30 % bo'lsa, sitozinning ulushi qancha bo'ladi?",
+    "question": "DNK molekulasida adeninning uluşi 30 % bölsa, sitozinning uluşi qança böladi?",
     "image": null,
     "options": {
       "A": "30 %",
@@ -102680,7 +102680,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tarkibida 900 juft nukleotid bo'lgan strukturali gen kodlaydigan polipeptiddagi aminokislotalar soni qancha? (stop-kodon hisobga olinmaydi)",
+    "question": "Tarkibida 900 juft nukleotid bölgan strukturali gen kodlaydigan polipeptiddagi aminokislotalar soni qança? (stop-kodon hisobga olinmaydi)",
     "image": null,
     "options": {
       "A": "300",
@@ -102698,7 +102698,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "3 mol glukoza hosil bo'lishi uchun fotosintezda necha mol CO₂ o'zlashtiriladi?",
+    "question": "3 mol glukoza hosil bölişi uçun fotosintezda neça mol CO₂ özlaştiriladi?",
     "image": null,
     "options": {
       "A": "3 mol",
@@ -102716,7 +102716,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Anaerob glikolizda bitta glukoza molekulasidan sof necha ATF hosil bo'ladi?",
+    "question": "Anaerob glikolizda bitta glukoza molekulasidan sof neça ATF hosil böladi?",
     "image": null,
     "options": {
       "A": "4",
@@ -102725,7 +102725,7 @@ window.QUESTIONS_DB = [
       "D": "2"
     },
     "answer": "D",
-    "explanation": "Glikoliz natijasida 4 ATF hosil bo'ladi, 2 tasi sarflanadi.",
+    "explanation": "Glikoliz natijasida 4 ATF hosil böladi, 2 tasi sarflanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102734,7 +102734,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tana hujayrasida 2n = 46 bo'lsa, mitoz anafazasida hujayradagi xromosomalar soni qancha bo'ladi?",
+    "question": "Tana hujayrasida 2n = 46 bölsa, mitoz anafazasida hujayradagi xromosomalar soni qança böladi?",
     "image": null,
     "options": {
       "A": "46",
@@ -102752,7 +102752,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ishlab chiqaruvchilarda 10 000 kJ energiya bo'lsa, ozuqa zanjirining uchinchi tartibli iste'molchisiga taxminan qancha energiya o'tadi? (10 % qoidasi)",
+    "question": "Işlab çiqaruvçilarda 10 000 kJ energiya bölsa, ozuqa zanjirining uçinçi tartibli isteʼmolçisiga taxminan qança energiya ötadi? (10 % qoidasi)",
     "image": null,
     "options": {
       "A": "10 kJ",
@@ -102770,16 +102770,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi misol konvergent evolyutsiyaga to'g'ri keladi?",
+    "question": "Qaysi misol konvergent evolyutsiyaga töğri keladi?",
     "image": null,
     "options": {
-      "A": "Delfin va akula tana shaklining o'xshashligi",
-      "B": "Odam qo'li va kit suzgichi skeleti tuzilishining o'xshashligi",
-      "C": "Ot oldingi oyog'i va ko'rshapalak qanoti suyaklarining o'xshashligi",
-      "D": "Odam dum suyagi va maymun dumi qoldig'ining o'xshashligi"
+      "A": "Delfin va akula tana şaklining öxşaşligi",
+      "B": "Odam qöli va kit suzgiçi skeleti tuzilişining öxşaşligi",
+      "C": "Ot oldingi oyoği va körşapalak qanoti suyaklarining öxşaşligi",
+      "D": "Odam dum suyagi va maymun dumi qoldiğining öxşaşligi"
     },
     "answer": "A",
-    "explanation": "Turli kelib chiqishli organlar bir xil muhitda o'xshash shakl oladi.",
+    "explanation": "Turli kelib çiqişli organlar bir xil muhitda öxşaş şakl oladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102788,7 +102788,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Chala dominantlikda monogibrid chatishtirishda F₂ avlodining fenotip bo'yicha ajralishi qanday?",
+    "question": "Çala dominantlikda monogibrid çatiştirişda F₂ avlodining fenotip böyiça ajralişi qanday?",
     "image": null,
     "options": {
       "A": "1 : 2 : 1",
@@ -102806,16 +102806,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qoqshol zardobi yuborilganda qanday immunitet hosil bo'ladi?",
+    "question": "Qoqşol zardobi yuborilganda qanday immunitet hosil böladi?",
     "image": null,
     "options": {
-      "A": "Faol sun'iy immunitet",
-      "B": "Passiv sun'iy immunitet",
+      "A": "Faol sunʼiy immunitet",
+      "B": "Passiv sunʼiy immunitet",
       "C": "Faol tabiiy immunitet",
       "D": "Passiv tabiiy immunitet"
     },
     "answer": "B",
-    "explanation": "Tayyor antitanalar kiritilgani uchun passiv sun'iy.",
+    "explanation": "Tayyor antitanalar kiritilgani uçun passiv sunʼiy.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102824,16 +102824,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Insulin qaysi hujayralar tomonidan ishlab chiqariladi?",
+    "question": "Insulin qaysi hujayralar tomonidan işlab çiqariladi?",
     "image": null,
     "options": {
-      "A": "Oshqozon osti bezi orolchalarining α-hujayralari",
+      "A": "Oşqozon osti bezi orolçalarining α-hujayralari",
       "B": "Jigar parenximasi hujayralari",
-      "C": "Oshqozon osti bezi orolchalarining β-hujayralari",
-      "D": "Buyrak usti bezi po'stloq hujayralari"
+      "C": "Oşqozon osti bezi orolçalarining β-hujayralari",
+      "D": "Buyrak usti bezi pöstloq hujayralari"
     },
     "answer": "C",
-    "explanation": "α-hujayralar glyukagon, β-hujayralar insulin ishlab chiqaradi.",
+    "explanation": "α-hujayralar glyukagon, β-hujayralar insulin işlab çiqaradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102842,16 +102842,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Neyronda harakat potensialining boshlanishida (depolarizatsiya) qaysi jarayon yuz beradi?",
+    "question": "Neyronda harakat potensialining boşlanişida (depolarizatsiya) qaysi jarayon yuz beradi?",
     "image": null,
     "options": {
-      "A": "K⁺ ionlarining hujayra ichiga kirishi",
-      "B": "Cl⁻ ionlarining hujayradan chiqishi",
-      "C": "Na⁺ ionlarining hujayra ichiga kirishi",
-      "D": "Na⁺ ionlarining hujayradan chiqishi"
+      "A": "K⁺ ionlarining hujayra içiga kirişi",
+      "B": "Cl⁻ ionlarining hujayradan çiqişi",
+      "C": "Na⁺ ionlarining hujayra içiga kirişi",
+      "D": "Na⁺ ionlarining hujayradan çiqişi"
     },
     "answer": "C",
-    "explanation": "Na⁺ kanallari ochilib, ichki zaryad musbatlashadi.",
+    "explanation": "Na⁺ kanallari oçilib, içki zaryad musbatlaşadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102863,13 +102863,13 @@ window.QUESTIONS_DB = [
     "question": "Odam organizmida kislorodga boy qon qaysi tomirda oqadi?",
     "image": null,
     "options": {
-      "A": "O'pka venasida",
-      "B": "O'pka arteriyasida",
+      "A": "Öpka venasida",
+      "B": "Öpka arteriyasida",
       "C": "Yuqori kovak venada",
       "D": "Pastki kovak venada"
     },
     "answer": "A",
-    "explanation": "O'pkadan chap bo'lmachaga qaytuvchi tomir — o'pka venasi.",
+    "explanation": "Öpkadan çap bölmaçaga qaytuvçi tomir — öpka venasi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102878,7 +102878,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Pepsin fermenti uchun optimal pH qiymati taxminan qancha?",
+    "question": "Pepsin fermenti uçun optimal pH qiymati taxminan qança?",
     "image": null,
     "options": {
       "A": "≈ 7",
@@ -102887,7 +102887,7 @@ window.QUESTIONS_DB = [
       "D": "≈ 11"
     },
     "answer": "C",
-    "explanation": "Pepsin oshqozonning kislotali muhitida faol.",
+    "explanation": "Pepsin oşqozonning kislotali muhitida faol.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102896,16 +102896,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ksilema orqali suvning yuqoriga ko'tarilishini asosan qaysi omillar ta'minlaydi?",
+    "question": "Ksilema orqali suvning yuqoriga kötarilişini asosan qaysi omillar taʼminlaydi?",
     "image": null,
     "options": {
       "A": "Floema orqali pastga qarab oqayotgan suyuqlik bosimi",
-      "B": "Transpiratsiyaning so'rish kuchi va suv molekulalari kogeziyasi",
+      "B": "Transpiratsiyaning söriş kuçi va suv molekulalari kogeziyasi",
       "C": "Sitoplazmaning faqat ildiz hujayralaridagi aylanma harakati",
-      "D": "Ildiz bosimi yagona va yetarli kuch hisoblanadi"
+      "D": "Ildiz bosimi yagona va yetarli kuç hisoblanadi"
     },
     "answer": "B",
-    "explanation": "Barg bug'lanishi suv ustunini tortadi, kogeziya uni uzilmaydigan qiladi.",
+    "explanation": "Barg buğlanişi suv ustunini tortadi, kogeziya uni uzilmaydigan qiladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102914,7 +102914,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Gulli o'simliklarda qo'sh urug'lanishdan so'ng hosil bo'luvchi endosperm hujayralarining xromosomalar to'plami qanday?",
+    "question": "Gulli ösimliklarda qöş uruğlanişdan söng hosil böluvçi endosperm hujayralarining xromosomalar töplami qanday?",
     "image": null,
     "options": {
       "A": "Diploid (2n)",
@@ -102923,7 +102923,7 @@ window.QUESTIONS_DB = [
       "D": "Tetraploid (4n)"
     },
     "answer": "B",
-    "explanation": "Spermiy ikki qutb yadrosi bilan qo'shiladi: n + n + n = 3n.",
+    "explanation": "Spermiy ikki qutb yadrosi bilan qöşiladi: n + n + n = 3n.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102932,16 +102932,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi hayvonlar guruhida to'rt kamerali yurak va doimiy tana harorati mustaqil rivojlangan?",
+    "question": "Qaysi hayvonlar guruhida tört kamerali yurak va doimiy tana harorati mustaqil rivojlangan?",
     "image": null,
     "options": {
-      "A": "Sudralib yuruvchilar va qushlar",
-      "B": "Ikki yashar va sut emizuvchilar",
-      "C": "Baliqlar va qushlar",
-      "D": "Qushlar va sut emizuvchilar"
+      "A": "Sudralib yuruvçilar va quşlar",
+      "B": "Ikki yaşar va sut emizuvçilar",
+      "C": "Baliqlar va quşlar",
+      "D": "Quşlar va sut emizuvçilar"
     },
     "answer": "D",
-    "explanation": "Bu belgilar ikki guruhda bir-biridan mustaqil paydo bo'lgan.",
+    "explanation": "Bu belgilar ikki guruhda bir-biridan mustaqil paydo bölgan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102953,13 +102953,13 @@ window.QUESTIONS_DB = [
     "question": "Odam gemoglobinining oqsil strukturasi qanday?",
     "image": null,
     "options": {
-      "A": "Bitta uzun α-spiral zanjirdan iborat ikkilamchi struktura",
-      "B": "Uchta zanjir o'ralgan kollagen kabi spiral tuzilma",
-      "C": "Ikki zanjirli DNK kabi qo'sh spiral tuzilma",
-      "D": "Ikki α va ikki β zanjirdan iborat to'rtlamchi struktura"
+      "A": "Bitta uzun α-spiral zanjirdan iborat ikkilamçi struktura",
+      "B": "Uçta zanjir öralgan kollagen kabi spiral tuzilma",
+      "C": "Ikki zanjirli DNK kabi qöş spiral tuzilma",
+      "D": "Ikki α va ikki β zanjirdan iborat törtlamçi struktura"
     },
     "answer": "D",
-    "explanation": "Gemoglobin to'rt subbirlikdan tashkil topgan.",
+    "explanation": "Gemoglobin tört subbirlikdan taşkil topgan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102968,16 +102968,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "ATF-sintaza fermenti mitoxondriyaning qaysi qismida joylashgan?",
+    "question": "ATF-sintaza fermenti mitoxondriyaning qaysi qismida joylaşgan?",
     "image": null,
     "options": {
-      "A": "Tashqi membranasida",
+      "A": "Taşqi membranasida",
       "B": "Matriks suyuqligida",
-      "C": "Ichki membranasida",
-      "D": "Membranalararo bo'shliqda"
+      "C": "Içki membranasida",
+      "D": "Membranalararo böşliqda"
     },
     "answer": "C",
-    "explanation": "Ichki membranadagi proton gradiyenti ATF sintezini harakatlantiradi.",
+    "explanation": "Içki membranadagi proton gradiyenti ATF sintezini harakatlantiradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -102986,16 +102986,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Bakteriofagning lizogen siklida nima sodir bo'ladi?",
+    "question": "Bakteriofagning lizogen siklida nima sodir böladi?",
     "image": null,
     "options": {
-      "A": "Faj hujayrani darhol parchalab, yangi fajlarni chiqaradi",
-      "B": "Faj oqsil qobig'i hujayra ichida yangi ribosomalar hosil qiladi",
-      "C": "Faj bakteriyaning DNKsini to'liq yo'q qilib, o'zi o'rniga o'tadi",
-      "D": "Faj DNKsi bakteriya xromosomasiga qo'shilib, profaj sifatida ko'payadi"
+      "A": "Faj hujayrani darhol parçalab, yangi fajlarni çiqaradi",
+      "B": "Faj oqsil qobiği hujayra içida yangi ribosomalar hosil qiladi",
+      "C": "Faj bakteriyaning DNKsini töliq yöq qilib, özi örniga ötadi",
+      "D": "Faj DNKsi bakteriya xromosomasiga qöşilib, profaj sifatida köpayadi"
     },
     "answer": "D",
-    "explanation": "Lizogenda faj genomi xo'jayin genomi bilan birga bo'linadi.",
+    "explanation": "Lizogenda faj genomi xöjayin genomi bilan birga bölinadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -103004,16 +103004,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Atrof-muhit sig'imi (K) nimani ifodalaydi?",
+    "question": "Atrof-muhit siğimi (K) nimani ifodalaydi?",
     "image": null,
     "options": {
-      "A": "Populyatsiyada bir yil ichida tug'ilgan shaxslarning umumiy soni",
-      "B": "Populyatsiya a'zolarining o'rtacha yashash davomiyligi",
-      "C": "Muhit haroratining yuqori va quyi chegaralari",
-      "D": "Muhit uzoq ta'minlay oladigan populyatsiyaning eng ko'p soni"
+      "A": "Populyatsiyada bir yil içida tuğilgan şaxslarning umumiy soni",
+      "B": "Populyatsiya aʼzolarining örtaça yaşaş davomiyligi",
+      "C": "Muhit haroratining yuqori va quyi çegaralari",
+      "D": "Muhit uzoq taʼminlay oladigan populyatsiyaning eng köp soni"
     },
     "answer": "D",
-    "explanation": "K logistik o'sishdagi to'yinish darajasi.",
+    "explanation": "K logistik ösişdagi töyiniş darajasi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -103022,13 +103022,13 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Yangi tur hosil bo'lishida geografik izolyatsiyaning roli nimadan iborat?",
+    "question": "Yangi tur hosil bölişida geografik izolyatsiyaning roli nimadan iborat?",
     "image": null,
     "options": {
-      "A": "Mutatsiyalar tezligini keskin oshirib yuboradi",
-      "B": "Populyatsiyalar orasida gen almashinuvini to'xtatadi",
-      "C": "Tabiiy tanlanishni butunlay to'xtatadi",
-      "D": "Barcha shaxslarni bir xil genotipga keltirib qo'yadi"
+      "A": "Mutatsiyalar tezligini keskin oşirib yuboradi",
+      "B": "Populyatsiyalar orasida gen almaşinuvini töxtatadi",
+      "C": "Tabiiy tanlanişni butunlay töxtatadi",
+      "D": "Barça şaxslarni bir xil genotipga keltirib qöyadi"
     },
     "answer": "B",
     "explanation": "Izolyatsiya natijasida populyatsiyalar mustaqil evolyutsiyalanadi.",
@@ -103044,12 +103044,12 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "DNK zanjirini nukleotidlardan sintez qiladi",
-      "B": "DNK bo'laklarini bir-biriga ulaydi",
+      "B": "DNK bölaklarini bir-biriga ulaydi",
       "C": "DNKni muayyan nukleotid ketma-ketlikda kesadi",
       "D": "RNK matritsasida DNK sintez qiladi"
     },
     "answer": "C",
-    "explanation": "Restriktazalar — «molekulyar qaychi».",
+    "explanation": "Restriktazalar — «molekulyar qayçi».",
     "session": 12,
     "difficulty": "hard"
   },
@@ -103058,16 +103058,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "PZR (polimeraza zanjirli reaksiya) da DNK zanjirlari qaysi bosqichda ajratiladi?",
+    "question": "PZR (polimeraza zanjirli reaksiya) da DNK zanjirlari qaysi bosqiçda ajratiladi?",
     "image": null,
     "options": {
-      "A": "Cho'zilish bosqichida (≈ 72 °C)",
-      "B": "Praymerlar birikish bosqichida (≈ 55 °C)",
-      "C": "Ligaza bilan ulash bosqichida",
-      "D": "Denaturatsiya bosqichida (≈ 95 °C)"
+      "A": "Çöziliş bosqiçida (≈ 72 °C)",
+      "B": "Praymerlar birikiş bosqiçida (≈ 55 °C)",
+      "C": "Ligaza bilan ulaş bosqiçida",
+      "D": "Denaturatsiya bosqiçida (≈ 95 °C)"
     },
     "answer": "D",
-    "explanation": "Yuqori haroratda vodorod bog'lar uziladi.",
+    "explanation": "Yuqori haroratda vodorod boğlar uziladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -103076,7 +103076,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Hujayra siklida DNK reduplikatsiyasi qaysi davrda amalga oshadi?",
+    "question": "Hujayra siklida DNK reduplikatsiyasi qaysi davrda amalga oşadi?",
     "image": null,
     "options": {
       "A": "Interfazaning S-davrida",
@@ -103094,7 +103094,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi Pennet katakchasi (Aa × Aa) bo'yicha avlodlarning genotiplar nisbati qanday?",
+    "question": "Rasmdagi Pennet katakçasi (Aa × Aa) böyiça avlodlarning genotiplar nisbati qanday?",
     "image": "assets/questions/s13_bio_penet.svg",
     "options": {
       "A": "3 : 1",
@@ -103103,7 +103103,7 @@ window.QUESTIONS_DB = [
       "D": "9 : 3 : 3 : 1"
     },
     "answer": "B",
-    "explanation": "Katakchalarda AA, Aa, Aa, aa bor: genotip bo'yicha 1 : 2 : 1 (fenotip bo'yicha 3 : 1).",
+    "explanation": "Katakçalarda AA, Aa, Aa, aa bor: genotip böyiça 1 : 2 : 1 (fenotip böyiça 3 : 1).",
     "session": 12,
     "difficulty": "hard"
   },
@@ -103112,16 +103112,16 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmda 2-raqam bilan ko'rsatilgan organoidda qaysi jarayon kechadi?",
+    "question": "Rasmda 2-raqam bilan körsatilgan organoidda qaysi jarayon keçadi?",
     "image": "assets/questions/s12_bio_hujayra.svg",
     "options": {
       "A": "ATF sintezi",
       "B": "Oqsil sintezi",
       "C": "Fotosintez",
-      "D": "Suv va tuzlarni to'plash"
+      "D": "Suv va tuzlarni töplaş"
     },
     "answer": "C",
-    "explanation": "2 — xloroplast: yorug'lik energiyasi hisobiga fotosintez kechadi.",
+    "explanation": "2 — xloroplast: yoruğlik energiyasi hisobiga fotosintez keçadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -103130,13 +103130,13 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Jadvalda ribosomaning vazifasi o'rniga «?» qo'yilgan. Ribosoma hujayrada nima bilan shug'ullanadi?",
+    "question": "Jadvalda ribosomaning vazifasi örniga «?» qöyilgan. Ribosoma hujayrada nima bilan şuğullanadi?",
     "image": "assets/questions/s14_bio_organoid.svg",
     "options": {
       "A": "Fotosintez",
       "B": "Oqsil sintezi",
-      "C": "Suv saqlash",
-      "D": "Hujayra qobig'ini hosil qilish"
+      "C": "Suv saqlaş",
+      "D": "Hujayra qobiğini hosil qiliş"
     },
     "answer": "B",
     "explanation": "Ribosomalarda aminokislotalardan oqsil sintezlanadi.",
@@ -103148,7 +103148,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi oziq zanjirida Ilon qaysi tartibli iste'molchi hisoblanadi?",
+    "question": "Rasmdagi oziq zanjirida Ilon qaysi tartibli isteʼmolçi hisoblanadi?",
     "image": "assets/questions/s13_bio_zanjir.svg",
     "options": {
       "A": "1-tartibli",
@@ -103157,7 +103157,7 @@ window.QUESTIONS_DB = [
       "D": "2-tartibli"
     },
     "answer": "D",
-    "explanation": "Boshoq — produsent; Sichqon — 1-tartibli; Ilon — 2-tartibli; Burgut — 3-tartibli iste'molchi.",
+    "explanation": "Boşoq — produsent; Siçqon — 1-tartibli; Ilon — 2-tartibli; Burgut — 3-tartibli isteʼmolçi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -103166,7 +103166,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi DNK bo'lagining 1-zanjiri berilgan. 2-zanjirdagi komplementar ketma-ketlik qaysi?",
+    "question": "Rasmdagi DNK bölagining 1-zanjiri berilgan. 2-zanjirdagi komplementar ketma-ketlik qaysi?",
     "image": "assets/questions/s13_bio_dnk.svg",
     "options": {
       "A": "U A C G G",
@@ -103184,7 +103184,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Energiya piramidasida har bir keyingi bosqichga energiyaning taxminan 10% i o'tadi. «?» o'rniga qanday qiymat qo'yiladi?",
+    "question": "Energiya piramidasida har bir keyingi bosqiçga energiyaning taxminan 10% i ötadi. «?» örniga qanday qiymat qöyiladi?",
     "image": "assets/questions/s13_bio_piramida.svg",
     "options": {
       "A": "500 kJ",
@@ -103202,7 +103202,7 @@ window.QUESTIONS_DB = [
     "subject": "Biologiya",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi grafik bo'yicha ferment qaysi haroratda eng faol?",
+    "question": "Rasmdagi grafik böyiça ferment qaysi haroratda eng faol?",
     "image": "assets/questions/s13_bio_ferment.svg",
     "options": {
       "A": "30 °C",
@@ -103211,7 +103211,7 @@ window.QUESTIONS_DB = [
       "D": "60 °C"
     },
     "answer": "B",
-    "explanation": "Grafikning cho'qqisi 40 °C ga to'g'ri keladi; undan keyin faollik tez kamayadi.",
+    "explanation": "Grafikning çöqqisi 40 °C ga töğri keladi; undan keyin faollik tez kamayadi.",
     "session": 12,
     "difficulty": "hard"
   },
