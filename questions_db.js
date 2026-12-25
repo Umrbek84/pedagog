@@ -106465,7 +106465,7 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Sotib oliş, ijaraga beriş va garovga qöyiş",
       "B": "Soliq tölaş, röyxatdan ötkaziş va suğurtalaş",
-      "C": "Meros qoldiriş, ayirboşlaş va hadya qiliş",
+      "C": "Meros qoldiriş, ayirboşlaş va hadya qiliş huquqi",
       "D": "Egalik qiliş, foydalaniş va tasarruf etiş"
     },
     "answer": "D",
