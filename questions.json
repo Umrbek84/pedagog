@@ -103315,7 +103315,7 @@
       "A": "Mazmunni tuşunişga kalit bölgan 3–4 tasini",
       "B": "Hammasini birma-bir, luğatdagi töliq taʼrifi bilan",
       "C": "Faqat eng uzun va aytilişi qiyinlarini",
-      "D": "Heç birini, izohni uyda özi topadi"
+      "D": "Heç birini, öquvçi izohini uyda özi topadi"
     },
     "answer": "A",
     "explanation": "Öqişdan oldin mazmunni oçadigan tayanç sözlar izohlanadi, qolganlarining maʼnosi matn içida topiladi.",
@@ -107593,7 +107593,7 @@
     "subject": "Informatika",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Python: class A: def f(self): return 'A'; class B(A): def f(self): return super().f() + 'B'. print(B().f()) natijasi?",
+    "question": "Python kodi nima çiqaradi?\nclass A:\n    def f(self):\n        return 'A'\nclass B(A):\n    def f(self):\n        return super().f() + 'B'\nprint(B().f())",
     "image": null,
     "options": {
       "A": "BA",
@@ -111898,10 +111898,10 @@
     "question": "Рассмотрите схему. Кем Нодира приходится Анвару?",
     "image": "assets/questions/s13_rus_semya.svg",
     "options": {
-      "A": "Тётя",
-      "B": "Сестра",
-      "C": "Мама",
-      "D": "Бабушка"
+      "A": "Тётей",
+      "B": "Сестрой",
+      "C": "Мамой",
+      "D": "Бабушкой"
     },
     "answer": "A",
     "explanation": "Нодира — сестра отца Анвара (Алишера), значит, она его тётя.",
@@ -113947,7 +113947,7 @@
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasm ramkaga solingan: ramka bilan birga ölçam 34 × 24 sm, ramkaning qalinligi har tomondan 2 sm. Rasmning özi (ramkasiz) eni neça sm?",
+    "question": "Rasm ramkaga solingan: ramka bilan birga ölçam 34 × 24 sm, ramkaning qalinligi har tomondan 2 sm. Rasmning özi (ramkasiz) gorizontal tomoni neça sm?",
     "image": "assets/questions/s14_tas_ramka.svg",
     "options": {
       "A": "34",
@@ -113956,7 +113956,7 @@
       "D": "30"
     },
     "answer": "D",
-    "explanation": "Eni: 34 − 2 − 2 = 30 sm.",
+    "explanation": "Gorizontal tomoni: 34 − 2 − 2 = 30 sm.",
     "session": 12,
     "difficulty": "hard"
   },
