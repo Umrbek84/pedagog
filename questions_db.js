@@ -98600,7 +98600,7 @@ window.QUESTIONS_DB = [
       "A": "Rasm tanlaşni osonlaştiradi",
       "B": "Matn tuzilişini oldindan anglaşga yordam beradi",
       "C": "Matn hajmini kamaytiradi",
-      "D": "Faqat imlo va tinish belgilarini töğri yozişni yaxşilaydi"
+      "D": "Faqat imlo va tiniş belgilarini töğri yozişni yaxşilaydi"
     },
     "answer": "B",
     "explanation": "Matn turi tuzilişni belgilaydi.",
