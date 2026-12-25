@@ -113584,6 +113584,24 @@ window.QUESTIONS_DB = [
     "difficulty": "hard"
   },
   {
+    "id": "auth-tarb-d12-21-s12",
+    "subject": "Tarbiya",
+    "grade_span": "5-11",
+    "topic": "Darslik asosida",
+    "question": "Jahon soğliqni saqlaş taşkiloti (JSST) tasnifida asosiy hayotiy könikmalar neçta deb körsatilgan?",
+    "image": null,
+    "options": {
+      "A": "5 ta",
+      "B": "7 ta",
+      "C": "10 ta",
+      "D": "12 ta"
+    },
+    "answer": "C",
+    "explanation": "JSST 10 ta asosiy hayotiy könikmani ajratgan: qaror qabul qiliş, muammo yeçiş, ijodiy va tanqidiy fikrlaş, muloqot, empatiya va boşqalar.",
+    "session": 12,
+    "difficulty": "medium"
+  },
+  {
     "id": "auth-tas-m12-1-s12",
     "subject": "Tasviriy san'at",
     "grade_span": "5-11",
