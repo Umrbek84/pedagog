@@ -107719,17 +107719,17 @@ window.QUESTIONS_DB = [
     "id": "auth-iqt-m12-1-s12",
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Iqtisodiy mavzudagi loyiha ko'rgazmasida tadqiqot sifatini eng yaxshi ko'rsatadigan element qaysi?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Iqtisodiy mavzudagi loyiha körgazmasida tadqiqot sifatini eng yaxşi körsatadigan element qaysi?",
     "image": null,
     "options": {
-      "A": "Stenddagi bezaklarning ko'pligi",
-      "B": "Dalillarga tayangan ma'lumot va tahlil",
-      "C": "Taqdimotchining ovoz balandligi",
+      "A": "Stenddagi bezaklarning köpligi",
+      "B": "Dalillarga tayangan maʼlumot va tahlil",
+      "C": "Taqdimotçining ovoz balandligi",
       "D": "Loyiha sarlavhasining uzunligi"
     },
     "answer": "B",
-    "explanation": "Tahlil dalillarga tayanganda loyiha ishonchli bo'ladi.",
+    "explanation": "Tahlil dalillarga tayanganda loyiha işonçli böladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -107737,14 +107737,14 @@ window.QUESTIONS_DB = [
     "id": "auth-iqt-m12-2-s12",
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Ko'rgazmada baholash rubrikasining asosiy afzalligi nima?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Körgazmada baholaş rubrikasining asosiy afzalligi nima?",
     "image": null,
     "options": {
-      "A": "Baholashni shaffof va bir xil qiladi",
-      "B": "Baholash vaqtini ancha uzaytiradi",
-      "C": "Ishtirokchilar sonini cheklab beradi",
-      "D": "Hakamlar fikrini butunlay chetlab o'tadi"
+      "A": "Baholaşni şaffof va bir xil qiladi",
+      "B": "Baholaş vaqtini ança uzaytiradi",
+      "C": "Iştirokçilar sonini çeklab beradi",
+      "D": "Hakamlar fikrini butunlay çetlab ötadi"
     },
     "answer": "A",
     "explanation": "Rubrika mezonlarni oldindan aniq belgilaydi.",
@@ -107755,17 +107755,17 @@ window.QUESTIONS_DB = [
     "id": "auth-iqt-m12-3-s12",
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
     "question": "Iqtisodiy loyihada gipoteza nima?",
     "image": null,
     "options": {
       "A": "Tadqiqot yakunidagi isbotlangan xulosa",
-      "B": "Tekshiriladigan taxminiy tasdiq",
-      "C": "Yig'ilgan ma'lumotlar jadvali",
+      "B": "Tekşiriladigan taxminiy tasdiq",
+      "C": "Yiğilgan maʼlumotlar jadvali",
       "D": "Loyihaning reklama matni"
     },
     "answer": "B",
-    "explanation": "Gipoteza tadqiqotda tekshirib ko'riladigan taxmindir.",
+    "explanation": "Gipoteza tadqiqotda tekşirib köriladigan taxmindir.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -107773,17 +107773,17 @@ window.QUESTIONS_DB = [
     "id": "auth-iqt-m12-4-s12",
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "So'rovnomaga asoslangan loyihada tanlanma qanday bo'lishi kerak?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Sörovnomaga asoslangan loyihada tanlanma qanday bölişi kerak?",
     "image": null,
     "options": {
       "A": "Umumiy guruhni yetarli ifodalaydigan",
-      "B": "Yaqin do'stlardan iborat bo'lgan",
-      "C": "Bitta sinfning bir necha o'quvchisidan iborat",
-      "D": "Eng faol o'quvchilardan tuzilgan"
+      "B": "Yaqin döstlardan iborat bölgan",
+      "C": "Bitta sinfning bir neça öquvçisidan iborat",
+      "D": "Eng faol öquvçilardan tuzilgan"
     },
     "answer": "A",
-    "explanation": "Tanlanma umumiy guruhni ifodalasa, xulosa ishonchli bo'ladi.",
+    "explanation": "Tanlanma umumiy guruhni ifodalasa, xulosa işonçli böladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -107791,17 +107791,17 @@ window.QUESTIONS_DB = [
     "id": "auth-iqt-m12-5-s12",
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Ko'rgazma yakunidagi refleksiya nimaga xizmat qiladi?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Körgazma yakunidagi refleksiya nimaga xizmat qiladi?",
     "image": null,
     "options": {
-      "A": "Natijalarni ommadan yashirishga",
-      "B": "Ishtirokchilarni jazolashga",
-      "C": "Baholashni qayta ko'rib chiqmaslikka",
-      "D": "Keyingi loyihalarni takomillashtirishga"
+      "A": "Natijalarni ommadan yaşirişga",
+      "B": "Iştirokçilarni jazolaşga",
+      "C": "Baholaşni qayta körib çiqmaslikka",
+      "D": "Keyingi loyihalarni takomillaştirişga"
     },
     "answer": "D",
-    "explanation": "Refleksiya xulosa va yaxshilash yo'nalishini aniqlaydi.",
+    "explanation": "Refleksiya xulosa va yaxşilaş yönalişini aniqlaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -107810,13 +107810,13 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Oylik daromad 800 000 so'm, xarajat 650 000 so'm. Jamg'arma qancha bo'ladi?",
+    "question": "Oylik daromad 800 000 söm, xarajat 650 000 söm. Jamğarma qança böladi?",
     "image": null,
     "options": {
-      "A": "1 450 000 so'm",
-      "B": "50 000 so'm",
-      "C": "250 000 so'm",
-      "D": "150 000 so'm"
+      "A": "1 450 000 söm",
+      "B": "50 000 söm",
+      "C": "250 000 söm",
+      "D": "150 000 söm"
     },
     "answer": "D",
     "explanation": "800 000 − 650 000 = 150 000.",
@@ -107828,13 +107828,13 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Yillik 10% oddiy foiz bilan 1 000 000 so'm omonatga bir yilda qancha foiz qo'shiladi?",
+    "question": "Yillik 10% oddiy foiz bilan 1 000 000 söm omonatga bir yilda qança foiz qöşiladi?",
     "image": null,
     "options": {
-      "A": "100 000 so'm",
-      "B": "10 000 so'm",
-      "C": "1 100 000 so'm",
-      "D": "1 000 000 so'm"
+      "A": "100 000 söm",
+      "B": "10 000 söm",
+      "C": "1 100 000 söm",
+      "D": "1 000 000 söm"
     },
     "answer": "A",
     "explanation": "1 000 000 × 10% = 100 000.",
@@ -107846,13 +107846,13 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Ish haqi 2 000 000 so'm, soliq 12% bo'lsa, soliq miqdori qancha?",
+    "question": "Iş haqi 2 000 000 söm, soliq 12% bölsa, soliq miqdori qança?",
     "image": null,
     "options": {
-      "A": "240 000 so'm",
-      "B": "120 000 so'm",
-      "C": "24 000 so'm",
-      "D": "2 400 000 so'm"
+      "A": "240 000 söm",
+      "B": "120 000 söm",
+      "C": "24 000 söm",
+      "D": "2 400 000 söm"
     },
     "answer": "A",
     "explanation": "2 000 000 × 12% = 240 000.",
@@ -107864,13 +107864,13 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "2 000 000 so'm 2 yilga yiliga 10% murakkab foiz bilan qo'yilsa, oxirida qancha bo'ladi?",
+    "question": "2 000 000 söm 2 yilga yiliga 10% murakkab foiz bilan qöyilsa, oxirida qança böladi?",
     "image": null,
     "options": {
-      "A": "2 400 000 so'm",
-      "B": "2 420 000 so'm",
-      "C": "2 200 000 so'm",
-      "D": "2 040 000 so'm"
+      "A": "2 400 000 söm",
+      "B": "2 420 000 söm",
+      "C": "2 200 000 söm",
+      "D": "2 040 000 söm"
     },
     "answer": "B",
     "explanation": "2 000 000 × 1,1² = 2 420 000.",
@@ -107882,7 +107882,7 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Narx 20% ga oshganda talab 10% ga kamaygan. Talabning narxga elastikligi taxminan qancha?",
+    "question": "Narx 20% ga oşganda talab 10% ga kamaygan. Talabning narxga elastikligi taxminan qança?",
     "image": null,
     "options": {
       "A": "2",
@@ -107900,7 +107900,7 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Narxlar yil boshida 100 birlik, yil oxirida 108 birlik bo'lsa, inflyatsiya darajasi qancha?",
+    "question": "Narxlar yil boşida 100 birlik, yil oxirida 108 birlik bölsa, inflyatsiya darajasi qança?",
     "image": null,
     "options": {
       "A": "108%",
@@ -107918,13 +107918,13 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Tovar 50 000 so'mga olinib, 60 000 so'mga sotildi. Qo'shimcha xarajat 4 000 so'm bo'lsa, sof foyda qancha?",
+    "question": "Tovar 50 000 sömga olinib, 60 000 sömga sotildi. Qöşimça xarajat 4 000 söm bölsa, sof foyda qança?",
     "image": null,
     "options": {
-      "A": "6 000 so'm",
-      "B": "10 000 so'm",
-      "C": "4 000 so'm",
-      "D": "14 000 so'm"
+      "A": "6 000 söm",
+      "B": "10 000 söm",
+      "C": "4 000 söm",
+      "D": "14 000 söm"
     },
     "answer": "A",
     "explanation": "60 000 − 50 000 − 4 000 = 6 000.",
@@ -107936,7 +107936,7 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Oila byudjetida daromad 3 mln, majburiy xarajat 2,1 mln. Xarajatning daromadga nisbati necha foiz?",
+    "question": "Oila byudjetida daromad 3 mln, majburiy xarajat 2,1 mln. Xarajatning daromadga nisbati neça foiz?",
     "image": null,
     "options": {
       "A": "30%",
@@ -107957,13 +107957,13 @@ window.QUESTIONS_DB = [
     "question": "Qaysi soliq bilvosita (egri) soliq hisoblanadi?",
     "image": null,
     "options": {
-      "A": "Jismoniy shaxslar daromad solig'i",
-      "B": "Mol-mulk solig'i",
-      "C": "Qo'shilgan qiymat solig'i",
-      "D": "Yer solig'i"
+      "A": "Jismoniy şaxslar daromad soliği",
+      "B": "Mol-mulk soliği",
+      "C": "Qöşilgan qiymat soliği",
+      "D": "Yer soliği"
     },
     "answer": "C",
-    "explanation": "QQS narx tarkibida to'lanadigan bilvosita soliqdir.",
+    "explanation": "QQS narx tarkibida tölanadigan bilvosita soliqdir.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -107972,13 +107972,13 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Bank 12% yillik stavkada 5 mln so'm kredit berdi. Yillik foiz to'lovi qancha?",
+    "question": "Bank 12% yillik stavkada 5 mln söm kredit berdi. Yillik foiz tölovi qança?",
     "image": null,
     "options": {
-      "A": "600 000 so'm",
-      "B": "60 000 so'm",
-      "C": "6 000 000 so'm",
-      "D": "1 200 000 so'm"
+      "A": "600 000 söm",
+      "B": "60 000 söm",
+      "C": "6 000 000 söm",
+      "D": "1 200 000 söm"
     },
     "answer": "A",
     "explanation": "5 000 000 × 12% = 600 000.",
@@ -107990,16 +107990,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Bozorda narx muvozanat narxidan past bo'lsa, qanday holat yuzaga keladi?",
+    "question": "Bozorda narx muvozanat narxidan past bölsa, qanday holat yuzaga keladi?",
     "image": null,
     "options": {
-      "A": "Ortiqcha taklif",
+      "A": "Ortiqça taklif",
       "B": "Tanqislik yuzaga keladi",
       "C": "Muvozanat",
-      "D": "Narxning nolga tushishi"
+      "D": "Narxning nolga tuşişi"
     },
     "answer": "B",
-    "explanation": "Past narxda talab taklifdan oshadi — tanqislik.",
+    "explanation": "Past narxda talab taklifdan oşadi — tanqislik.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108008,16 +108008,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Mutlaq ustunlik nazariyasiga ko'ra davlat qaysi tovarni ishlab chiqarishga ixtisoslashadi?",
+    "question": "Mutlaq ustunlik nazariyasiga köra davlat qaysi tovarni işlab çiqarişga ixtisoslaşadi?",
     "image": null,
     "options": {
-      "A": "Narxi eng yuqori bo'lgan tovarni",
-      "B": "Barcha tovarlarni bir xilda",
-      "C": "Ishlab chiqarishni to'xtatadigan tovarni",
-      "D": "Kam xarajat bilan ishlab chiqaradigan tovarni"
+      "A": "Narxi eng yuqori bölgan tovarni",
+      "B": "Barça tovarlarni bir xilda",
+      "C": "Işlab çiqarişni töxtatadigan tovarni",
+      "D": "Kam xarajat bilan işlab çiqaradigan tovarni"
     },
     "answer": "D",
-    "explanation": "Ixtisoslashuv samaradorlikni oshiradi.",
+    "explanation": "Ixtisoslaşuv samaradorlikni oşiradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108026,16 +108026,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Qaysi holatda oila byudjeti taqchil hisoblanadi?",
+    "question": "Qaysi holatda oila byudjeti taqçil hisoblanadi?",
     "image": null,
     "options": {
-      "A": "Daromad xarajatdan oshganda",
-      "B": "Daromad va xarajat tenglashganda",
-      "C": "Jamg'arma yo'qligida",
-      "D": "Xarajat daromaddan oshganda"
+      "A": "Daromad xarajatdan oşganda",
+      "B": "Daromad va xarajat tenglaşganda",
+      "C": "Jamğarma yöqligida",
+      "D": "Xarajat daromaddan oşganda"
     },
     "answer": "D",
-    "explanation": "Taqchillik xarajat daromaddan ko'p bo'lganda yuzaga keladi.",
+    "explanation": "Taqçillik xarajat daromaddan köp bölganda yuzaga keladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108044,16 +108044,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Kredit olishdan oldin eng muhim hisobga olinadigan omil qaysi?",
+    "question": "Taklif qonuniga köra, boşqa şaroitlar özgarmasa, tovar narxi oşganda taklif qanday özgaradi?",
     "image": null,
     "options": {
-      "A": "Bank binosining rangi",
-      "B": "Foiz va to'lov imkoniyati",
-      "C": "Bankdagi xodimlar soni",
-      "D": "Bank nomining uzunligi"
+      "A": "Kamayadi",
+      "B": "Oşadi",
+      "C": "Özgarmaydi",
+      "D": "Nolga tuşadi"
     },
     "answer": "B",
-    "explanation": "Foiz va to'lov qobiliyati qarz yukini belgilaydi.",
+    "explanation": "Narx oşganda işlab çiqaruvçilar bozorga köproq tovar taklif qiladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108080,16 +108080,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi grafikda talab va taklif chiziqlari kesishgan nuqtadagi muvozanat narxi qancha?",
+    "question": "Rasmdagi grafikda talab va taklif çiziqlari kesişgan nuqtadagi muvozanat narxi qança?",
     "image": "assets/questions/s13_iqt_muvozanat.svg",
     "options": {
-      "A": "20 ming so'm",
-      "B": "40 ming so'm",
-      "C": "60 ming so'm",
-      "D": "50 ming so'm"
+      "A": "20 ming söm",
+      "B": "40 ming söm",
+      "C": "60 ming söm",
+      "D": "50 ming söm"
     },
     "answer": "B",
-    "explanation": "Chiziqlar (60; 40) nuqtada kesishadi: muvozanat narxi — 40 ming so'm.",
+    "explanation": "Çiziqlar (60; 40) nuqtada kesişadi: muvozanat narxi — 40 ming söm.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108098,16 +108098,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi diagrammaga ko'ra, oila oyiga qancha pulni jamg'aradi?",
+    "question": "Rasmdagi diagrammaga köra, oila oyiga qança pulni jamğaradi?",
     "image": "assets/questions/s13_iqt_byudjet.svg",
     "options": {
-      "A": "400 000 so'm",
-      "B": "200 000 so'm",
-      "C": "800 000 so'm",
-      "D": "300 000 so'm"
+      "A": "400 000 söm",
+      "B": "200 000 söm",
+      "C": "800 000 söm",
+      "D": "300 000 söm"
     },
     "answer": "A",
-    "explanation": "20% dan: 2 000 000 · 0,2 = 400 000 so'm.",
+    "explanation": "20% dan: 2 000 000 · 0,2 = 400 000 söm.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108116,7 +108116,7 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi diagrammaga ko'ra, firmaning foydasi necha million so'm?",
+    "question": "Rasmdagi diagrammaga köra, firmaning foydasi neça million söm?",
     "image": "assets/questions/s13_iqt_foyda.svg",
     "options": {
       "A": "85",
@@ -108125,7 +108125,7 @@ window.QUESTIONS_DB = [
       "D": "25"
     },
     "answer": "C",
-    "explanation": "Foyda = daromad − xarajat = 50 − 35 = 15 mln so'm.",
+    "explanation": "Foyda = daromad − xarajat = 50 − 35 = 15 mln söm.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108134,16 +108134,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi aylanma harakat sxemasida firmalardan uy xo'jaliklariga yo'nalgan «?» oqim nimani bildiradi?",
+    "question": "Rasmdagi aylanma harakat sxemasida firmalardan uy xöjaliklariga yönalgan «?» oqim nimani bildiradi?",
     "image": "assets/questions/s13_iqt_aylanma.svg",
     "options": {
       "A": "Mehnat resurslari",
       "B": "Soliqlar",
-      "C": "Ish haqi",
+      "C": "Iş haqi",
       "D": "Tovar va xizmatlar"
     },
     "answer": "D",
-    "explanation": "Firmalar uy xo'jaliklariga ishlab chiqarilgan tovar va xizmatlarni yetkazib beradi; xo'jaliklar esa mehnat bilan ta'minlaydi.",
+    "explanation": "Firmalar uy xöjaliklariga işlab çiqarilgan tovar va xizmatlarni yetkazib beradi; xöjaliklar esa mehnat bilan taʼminlaydi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -108152,16 +108152,16 @@ window.QUESTIONS_DB = [
     "subject": "Iqtisodiy bilim asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Talab grafigida narx A nuqtadan B nuqtaga o'tganda talab etiladigan miqdor necha dona o'zgaradi?",
+    "question": "Talab grafigida narx A nuqtadan B nuqtaga ötganda talab etiladigan miqdor neça dona özgaradi?",
     "image": "assets/questions/s13_iqt_talab.svg",
     "options": {
       "A": "20 donaga kamayadi",
-      "B": "10 donaga ko'payadi",
-      "C": "30 donaga ko'payadi",
-      "D": "20 donaga ko'payadi"
+      "B": "10 donaga köpayadi",
+      "C": "30 donaga köpayadi",
+      "D": "20 donaga köpayadi"
     },
     "answer": "D",
-    "explanation": "A: miqdor 10 dona, B: 30 dona; narx pasayganda talab 30 − 10 = 20 donaga ko'payadi.",
+    "explanation": "A: miqdor 10 dona, B: 30 dona; narx pasayganda talab 30 − 10 = 20 donaga köpayadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -111949,17 +111949,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tad-m12-1-s12",
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Tadbirkorlik loyihasi ko'rgazmasida o'quvchi loyihasining asosiy baholash mezoni qaysi?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Tadbirkorlik loyihasi körgazmasida öquvçi loyihasining asosiy baholaş mezoni qaysi?",
     "image": null,
     "options": {
-      "A": "G'oya yangiligi va amalga oshuvchanligi",
+      "A": "Ğoya yangiligi va amalga oşuvçanligi",
       "B": "Stend rangining jozibadorligi",
       "C": "Taqdimot davomiyligining uzunligi",
-      "D": "Loyiha muallifining sinfdagi o'rni"
+      "D": "Loyiha muallifining sinfdagi örni"
     },
     "answer": "A",
-    "explanation": "Loyiha g'oya va uning real amalga oshishi bilan baholanadi.",
+    "explanation": "Loyiha ğoya va uning real amalga oşişi bilan baholanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -111967,17 +111967,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tad-m12-2-s12",
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Biznes-rejaning dastlabki bo'limi odatda qaysi?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Biznes-rejaning dastlabki bölimi odatda qaysi?",
     "image": null,
     "options": {
       "A": "Loyiha mohiyati va bozor tahlili",
       "B": "Moliyaviy hisobot yakunlari",
       "C": "Mahsulot reklama roligi",
-      "D": "Xodimlar ro'yxati"
+      "D": "Xodimlar röyxati"
     },
     "answer": "A",
-    "explanation": "Reja g'oya va bozorni tahlil qilishdan boshlanadi.",
+    "explanation": "Reja ğoya va bozorni tahlil qilişdan boşlanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -111985,17 +111985,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tad-m12-3-s12",
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Ko'rgazmada loyihaning iqtisodiy samaradorligini ko'rsatuvchi eng muhim ko'rsatkich qaysi?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Körgazmada loyihaning iqtisodiy samaradorligini körsatuvçi eng muhim körsatkiç qaysi?",
     "image": null,
     "options": {
       "A": "Stenddagi plakat soni",
       "B": "Xarajat va daromad nisbati",
-      "C": "Mehmonlarning kelish vaqti",
-      "D": "Taqdimotchi kiyimi"
+      "C": "Mehmonlarning keliş vaqti",
+      "D": "Taqdimotçi kiyimi"
     },
     "answer": "B",
-    "explanation": "Samaradorlik xarajat va foyda solishtirilganda aniqlanadi.",
+    "explanation": "Samaradorlik xarajat va foyda soliştirilganda aniqlanadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112003,17 +112003,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tad-m12-4-s12",
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Loyiha ko'rgazmasida baholash mezonlari qachon e'lon qilinishi lozim?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Loyiha körgazmasida baholaş mezonlari qaçon eʼlon qilinişi lozim?",
     "image": null,
     "options": {
-      "A": "Ko'rgazma tugagandan keyin",
-      "B": "Natijalar chiqarilganda",
-      "C": "Tayyorgarlik boshlanishidan oldin",
-      "D": "Baholash jarayonida"
+      "A": "Körgazma tugagandan keyin",
+      "B": "Natijalar çiqarilganda",
+      "C": "Tayyorgarlik boşlanişidan oldin",
+      "D": "Baholaş jarayonida"
     },
     "answer": "C",
-    "explanation": "Mezonlar oldindan ma'lum bo'lsa, baholash shaffof bo'ladi.",
+    "explanation": "Mezonlar oldindan maʼlum bölsa, baholaş şaffof böladi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112021,17 +112021,17 @@ window.QUESTIONS_DB = [
     "id": "auth-tad-m12-5-s12",
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
-    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar ko'rgazmalari»ni tashkil etish va baholash",
-    "question": "Tadbirkorlik loyihasida xavflarni tahlil qilish nima uchun kerak?",
+    "topic": "KRS 12-mavzu: Maktablarda «Ilmiy loyihalar körgazmalari»ni taşkil etiş va baholaş",
+    "question": "Tadbirkorlik loyihasida xavflarni tahlil qiliş nima uçun kerak?",
     "image": null,
     "options": {
-      "A": "Loyiha hajmini kattalashtirish uchun",
-      "B": "Taqdimotni uzaytirish uchun",
-      "C": "Reklama xarajatini oshirish uchun",
-      "D": "Kutilmagan muammolarga tayyorlanish uchun"
+      "A": "Loyiha hajmini kattalaştiriş uçun",
+      "B": "Taqdimotni uzaytiriş uçun",
+      "C": "Reklama xarajatini oşiriş uçun",
+      "D": "Kutilmagan muammolarga tayyorlaniş uçun"
     },
     "answer": "D",
-    "explanation": "Xavflar oldindan aniqlansa, ularni kamaytirish mumkin.",
+    "explanation": "Xavflar oldindan aniqlansa, ularni kamaytiriş mumkin.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112040,16 +112040,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "«Qo'shilgan qiymat» tushunchasi nimani bildiradi?",
+    "question": "«Qöşilgan qiymat» tuşunçasi nimani bildiradi?",
     "image": null,
     "options": {
-      "A": "Mahsulot ishlab chiqarish hajmining oshishini",
-      "B": "Davlatga to'lanadigan soliqning umumiy miqdorini",
-      "C": "Sotuv narxi bilan xomashyo xarajati farqini",
-      "D": "Kreditga to'lanadigan foiz miqdorini"
+      "A": "Mahsulot işlab çiqariş hajmining oşişini",
+      "B": "Davlatga tölanadigan soliqning umumiy miqdorini",
+      "C": "Sotuv narxi bilan xomaşyo xarajati farqini",
+      "D": "Kreditga tölanadigan foiz miqdorini"
     },
     "answer": "C",
-    "explanation": "Qo'shilgan qiymat ishlab chiqarish natijasida yaratilgan yangi qiymatdir.",
+    "explanation": "Qöşilgan qiymat işlab çiqariş natijasida yaratilgan yangi qiymatdir.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112058,16 +112058,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Mahsulot tannarxi 6000 so'm, sotish narxi 8000 so'm. 100 dona sotilsa foyda necha so'm bo'ladi?",
+    "question": "Mahsulot tannarxi 6000 söm, sotiş narxi 8000 söm. 100 dona sotilsa foyda neça söm böladi?",
     "image": null,
     "options": {
-      "A": "20 000 so'm",
-      "B": "200 000 so'm",
-      "C": "800 000 so'm",
-      "D": "600 000 so'm"
+      "A": "20 000 söm",
+      "B": "200 000 söm",
+      "C": "800 000 söm",
+      "D": "600 000 söm"
     },
     "answer": "B",
-    "explanation": "Bir dona foyda 2000 so'm, 100 dona uchun 200 000 so'm.",
+    "explanation": "Bir dona foyda 2000 söm, 100 dona uçun 200 000 söm.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112079,10 +112079,10 @@ window.QUESTIONS_DB = [
     "question": "Rentabellik (foydalilik) darajasi qanday topiladi?",
     "image": null,
     "options": {
-      "A": "Xarajatni foydaga bo'lib topiladi",
-      "B": "Narxdan xarajat ayirib, narxga bo'linadi",
-      "C": "Foyda va xarajat qo'shiladi",
-      "D": "Foyda xarajatga bo'linib, 100 ga ko'paytiriladi"
+      "A": "Xarajatni foydaga bölib topiladi",
+      "B": "Narxdan xarajat ayirib, narxga bölinadi",
+      "C": "Foyda va xarajat qöşiladi",
+      "D": "Foyda xarajatga bölinib, 100 ga köpaytiriladi"
     },
     "answer": "D",
     "explanation": "Rentabellik = foyda / xarajat × 100%.",
@@ -112094,7 +112094,7 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Xarajat 4000 so'm, foyda 1000 so'm. Rentabellik necha foiz?",
+    "question": "Xarajat 4000 söm, foyda 1000 söm. Rentabellik neça foiz?",
     "image": null,
     "options": {
       "A": "20%",
@@ -112116,12 +112116,12 @@ window.QUESTIONS_DB = [
     "image": null,
     "options": {
       "A": "Ijara haqi",
-      "B": "Xomashyo narxi",
-      "C": "Sotuvchiga sotuvga qarab to'lanadigan mukofot",
-      "D": "Qadoqlash materiali narxi"
+      "B": "Xomaşyo narxi",
+      "C": "Sotuvçiga sotuvga qarab tölanadigan mukofot",
+      "D": "Qadoqlaş materiali narxi"
     },
     "answer": "A",
-    "explanation": "Ijara haqi ishlab chiqarish hajmiga bog'liq emas.",
+    "explanation": "Ijara haqi işlab çiqariş hajmiga boğliq emas.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112130,16 +112130,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "O'zgaruvchan xarajatga qaysi misol kiradi?",
+    "question": "Özgaruvçan xarajatga qaysi misol kiradi?",
     "image": null,
     "options": {
-      "A": "Xomashyo xarajati",
+      "A": "Xomaşyo xarajati",
       "B": "Binoning ijara haqi",
-      "C": "Ma'muriy xodim oyligi",
-      "D": "Reklama shartnomasi"
+      "C": "Maʼmuriy xodim oyligi",
+      "D": "Reklama şartnomasi"
     },
     "answer": "A",
-    "explanation": "Xomashyo ishlab chiqarish hajmiga qarab o'zgaradi.",
+    "explanation": "Xomaşyo işlab çiqariş hajmiga qarab özgaradi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112153,11 +112153,11 @@ window.QUESTIONS_DB = [
     "options": {
       "A": "Korxona mol-mulkining umumiy hajmini",
       "B": "Mahsulot sifatining yuqori darajasini",
-      "C": "Aktivni tez pulga aylantirish qobiliyatini",
+      "C": "Aktivni tez pulga aylantiriş qobiliyatini",
       "D": "Xodimlar sonining yetarliligini"
     },
     "answer": "C",
-    "explanation": "Likvidlik aktivlarning pulga tez aylanishini ko'rsatadi.",
+    "explanation": "Likvidlik aktivlarning pulga tez aylanişini körsatadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112166,7 +112166,7 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Doimiy xarajat 12 000 so'm, bir dona foyda marjasi 3000 so'm. Zararsizlik nuqtasi necha dona?",
+    "question": "Doimiy xarajat 12 000 söm, bir dona foyda marjasi 3000 söm. Zararsizlik nuqtasi neça dona?",
     "image": null,
     "options": {
       "A": "3 dona",
@@ -112193,7 +112193,7 @@ window.QUESTIONS_DB = [
       "D": "Mijoz"
     },
     "answer": "D",
-    "explanation": "4P: mahsulot, narx, joy, ilgari surish.",
+    "explanation": "4P: mahsulot, narx, joy, ilgari suriş.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112202,16 +112202,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Kichik biznes subyektini ro'yxatdan o'tkazish qaysi organda amalga oshiriladi?",
+    "question": "Kiçik biznes subyektini röyxatdan ötkaziş qaysi organda amalga oşiriladi?",
     "image": null,
     "options": {
       "A": "Davlat xizmatlari markazida",
-      "B": "Maktab pedagogik kengashida",
-      "C": "Mahalla fuqarolar yig'inida",
-      "D": "Ota-onalar qo'mitasi yig'ilishida"
+      "B": "Maktab pedagogik kengaşida",
+      "C": "Mahalla fuqarolar yiğinida",
+      "D": "Ota-onalar qömitasi yiğilişida"
     },
     "answer": "A",
-    "explanation": "Tadbirkorlik subyektlari davlat xizmatlari orqali ro'yxatdan o'tadi.",
+    "explanation": "Tadbirkorlik subyektlari davlat xizmatlari orqali röyxatdan ötadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112223,13 +112223,13 @@ window.QUESTIONS_DB = [
     "question": "Tadbirkorlikda «innovatsiya» nimani anglatadi?",
     "image": null,
     "options": {
-      "A": "Eski mahsulotni arzonlashtirishni",
-      "B": "Mahsulotni o'zgartirmay sotishni",
-      "C": "Yangi mahsulot yoki usulni joriy etishni",
-      "D": "Raqobatchini taqlid qilishni"
+      "A": "Eski mahsulotni arzonlaştirişni",
+      "B": "Mahsulotni özgartirmay sotişni",
+      "C": "Yangi mahsulot yoki usulni joriy etişni",
+      "D": "Raqobatçini taqlid qilişni"
     },
     "answer": "C",
-    "explanation": "Innovatsiya yangilikni joriy qilishdir.",
+    "explanation": "Innovatsiya yangilikni joriy qilişdir.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112244,10 +112244,10 @@ window.QUESTIONS_DB = [
       "A": "Imkoniyatlar",
       "B": "Xavflar",
       "C": "Zaif tomonlar",
-      "D": "Kuchli tomonlar"
+      "D": "Kuçli tomonlar"
     },
     "answer": "C",
-    "explanation": "W — weaknesses, ya'ni zaif tomonlar.",
+    "explanation": "W — weaknesses, yaʼni zaif tomonlar.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112274,16 +112274,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Mahsulot narxi oshganda, boshqa sharoitlar o'zgarmasa, talab qanday o'zgaradi?",
+    "question": "Mahsulot narxi oşganda, boşqa şaroitlar özgarmasa, talab qanday özgaradi?",
     "image": null,
     "options": {
       "A": "Kamayadi",
-      "B": "Oshadi",
-      "C": "O'zgarmaydi",
-      "D": "Ikki baravar oshadi"
+      "B": "Oşadi",
+      "C": "Özgarmaydi",
+      "D": "Ikki baravar oşadi"
     },
     "answer": "A",
-    "explanation": "Talab qonuniga ko'ra narx oshsa, talab kamayadi.",
+    "explanation": "Talab qonuniga köra narx oşsa, talab kamayadi.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112292,16 +112292,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Loyihaga zarur boshlang'ich kapital 5 mln so'm. Shundan 2 mln o'z mablag'i bo'lsa, qarz kerak bo'lgan miqdor qancha?",
+    "question": "Loyihaga zarur boşlanğiç kapital 5 mln söm. Şundan 2 mln öz mablaği bölsa, qarz kerak bölgan miqdor qança?",
     "image": null,
     "options": {
-      "A": "2 mln so'm",
-      "B": "7 mln so'm",
-      "C": "5 mln so'm",
-      "D": "3 mln so'm"
+      "A": "2 mln söm",
+      "B": "7 mln söm",
+      "C": "5 mln söm",
+      "D": "3 mln söm"
     },
     "answer": "D",
-    "explanation": "5 − 2 = 3 mln so'm.",
+    "explanation": "5 − 2 = 3 mln söm.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112310,7 +112310,7 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi grafikda daromad va umumiy xarajat chiziqlari kesishgan (qora nuqta) zararsizlik nuqtasida nechta mahsulot sotilgan?",
+    "question": "Rasmdagi grafikda daromad va umumiy xarajat çiziqlari kesişgan (qora nuqta) zararsizlik nuqtasida neçta mahsulot sotilgan?",
     "image": "assets/questions/s13_tad_zararsiz.svg",
     "options": {
       "A": "120 dona",
@@ -112319,7 +112319,7 @@ window.QUESTIONS_DB = [
       "D": "160 dona"
     },
     "answer": "A",
-    "explanation": "Chiziqlar 120 dona sotilganda kesishadi (daromad = xarajat = 120 mln so'm).",
+    "explanation": "Çiziqlar 120 dona sotilganda kesişadi (daromad = xarajat = 120 mln söm).",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112328,16 +112328,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "SWOT tahlili matritsasida qizil chiziq bilan belgilangan katak qanday nomlanadi?",
+    "question": "SWOT tahlili matritsasida qizil çiziq bilan belgilangan katak qanday nomlanadi?",
     "image": "assets/questions/s13_tad_swot.svg",
     "options": {
-      "A": "Kuchli tomonlar",
+      "A": "Kuçli tomonlar",
       "B": "Tahdidlar",
       "C": "Zaif tomonlar",
       "D": "Imkoniyatlar"
     },
     "answer": "D",
-    "explanation": "Tashqi muhitning ijobiy omillari (yangi bozor ochilishi) — Imkoniyatlar (Opportunities).",
+    "explanation": "Taşqi muhitning ijobiy omillari (yangi bozor oçilişi) — Imkoniyatlar (Opportunities).",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112346,16 +112346,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi tashkiliy tuzilmaga ko'ra, Sotuv menejeri bevosita kimga bo'ysunadi?",
+    "question": "Rasmdagi taşkiliy tuzilmaga köra, Sotuv menejeri bevosita kimga böysunadi?",
     "image": "assets/questions/s13_tad_tuzilma.svg",
     "options": {
       "A": "Direktorga",
-      "B": "Bosh buxgalterga",
-      "C": "Ishlab chiqarish boshlig'iga",
+      "B": "Boş buxgalterga",
+      "C": "Işlab çiqariş boşliğiga",
       "D": "Marketing mudiriga"
     },
     "answer": "D",
-    "explanation": "Sxemada Sotuv menejeri Marketing mudiri ostida joylashgan.",
+    "explanation": "Sxemada Sotuv menejeri Marketing mudiri ostida joylaşgan.",
     "session": 12,
     "difficulty": "hard"
   },
@@ -112364,7 +112364,7 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Rasmdagi diagrammaga ko'ra, qaysi oyda foyda (daromad − xarajat) eng katta bo'lgan?",
+    "question": "Rasmdagi diagrammaga köra, qaysi oyda foyda (daromad − xarajat) eng katta bölgan?",
     "image": "assets/questions/s13_tad_oylik.svg",
     "options": {
       "A": "Yanvar",
@@ -112382,16 +112382,16 @@ window.QUESTIONS_DB = [
     "subject": "Tadbirkorlik asoslari",
     "grade_span": "5-11",
     "topic": "Darslik asosida",
-    "question": "Mahsulot tannarxi 200 000 so'm. Rasmdagi diagrammaga ko'ra, ish haqiga qancha xarajat qilingan?",
+    "question": "Mahsulot tannarxi 200 000 söm. Rasmdagi diagrammaga köra, iş haqiga qança xarajat qilingan?",
     "image": "assets/questions/s13_tad_tannarx.svg",
     "options": {
-      "A": "30 000 so'm",
-      "B": "100 000 so'm",
-      "C": "40 000 so'm",
-      "D": "60 000 so'm"
+      "A": "30 000 söm",
+      "B": "100 000 söm",
+      "C": "40 000 söm",
+      "D": "60 000 söm"
     },
     "answer": "D",
-    "explanation": "30% dan: 200 000 · 0,3 = 60 000 so'm.",
+    "explanation": "30% dan: 200 000 · 0,3 = 60 000 söm.",
     "session": 12,
     "difficulty": "hard"
   },
