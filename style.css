@@ -1011,6 +1011,11 @@ body.exam-active-mode .exam-live-indicator {
   pointer-events: auto;
 }
 
+/* Xabar oynasi doim PIN va boşqa oynalar ustida turadi (aks holda xato xabari körinmaydi) */
+#appDialogModal {
+  z-index: 1000000;
+}
+
 .modal-content {
   background: #ffffff;
   border-radius: var(--radius-lg);
