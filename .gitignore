@@ -33,3 +33,4 @@ zavuch_krs_session*
 *.session
 *.log
 bot_secrets.json
+pin_kod_krs_jadvali.csv

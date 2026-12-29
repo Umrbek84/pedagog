@@ -33,6 +33,7 @@ miss.length ? bad('fan ro\'yxati mos emas: ' + miss) : ok('saytdagi fanlar ro\'y
 console.log('2) KRS jadvali va PIN-kodlar');
 global.document = { addEventListener() { } };
 const KRS = new Function(fs.readFileSync('krs_data.js', 'utf8').replace(/const KRS_SCHEDULE/, 'var KRS_SCHEDULE') + ';return KRS_SCHEDULE')();
+if (fs.existsSync('pin_kod_krs_jadvali.csv')) { // PIN jadvali repoda saqlanmaydi; fayl qölda bölsagina tekşiriladi
 const rows = fs.readFileSync('pin_kod_krs_jadvali.csv', 'utf8').replace(/^﻿/, '').split(/\r?\n/).slice(1).filter(Boolean).map(l => l.match(/^([^,]+),([^,]*),([^,]*),(.*),([^,]*),([^,]*)$/)).filter(Boolean).map(m => ({ date: m[1], pin: m[3], ev: m[4].replace(/^"|"$/g, '') }));
 const by = Object.fromEntries(rows.map(r => [r.date, r]));
 let mm = 0; for (const g of KRS) for (const d of g.dates) { const r = by[d.date]; if (!r || !r.ev.includes(d.num + '-mashg')) { mm++; console.log('   mos emas:', g.id, d.num, d.date); } }
@@ -41,4 +42,5 @@ const salt = fs.readFileSync('app.js', 'utf8').match(/salt:\s*["']([^"']+)["']/)
 let pm = 0; for (const r of rows) { const p = String(c.createHash('sha256').update(salt + '_' + r.date).digest().readUInt32BE(0) % 9000 + 1000); if (p !== r.pin) pm++; }
 pm ? bad(pm + ' ta PIN sayt algoritmiga mos emas') : ok('CSV dagi ' + rows.length + ' ta PIN sayt algoritmi bilan bir xil');
 const last = rows[rows.length - 1].date; ok('PIN jadvali oxirgi sana: ' + last);
+} else ok('PIN jadvali repoda yöq: PIN tekşiruvi ötkazib yuborildi');
 console.log(fail ? '\nNATIJA: ' + fail + ' ta muammo' : '\nNATIJA: hammasi joyida'); process.exit(fail ? 1 : 0);
