@@ -23,7 +23,7 @@ window.generateTelegramBotLink = generateTelegramBotLink;
 /**
  * Pedagog.umamatov.uz — Pedagoglar Test Tizimi
  * JavaScript Application Logic with:
- * 1. Live Google Sheets Dual PIN & Ochiq/Yopiq Status Control (BOSHQARUV varag'i)
+ * 1. PIN va Ochiq/Yopiq holati serverda tekshiriladi (bot/pin_server.gs)
  * 2. Cascading Selector: 1. Maktab -> 2. Fan -> 3. F.I.Sh. (O'sha fanga mos o'qituvchilar)
  * 3. Smart Phone Call Immunity (7 soniyagacha qo'ng'iroq/xabarlarga immunitet)
  * 4. Live Leaderboard from Google Sheet (To'qima ma'lumotlarsiz)
@@ -31,24 +31,16 @@ window.generateTelegramBotLink = generateTelegramBotLink;
  * 6. Active Session Resumption (Elektr o'chishi / sahifa yangilanishiga qarshi)
  */
 
-const GOOGLE_SHEET_CONTROL_URL = "https://docs.google.com/spreadsheets/d/13ig6ubfR4ogSCtBrDVOtXRUIG2gWj2sAT__uMIFIJZM/gviz/tq?tqx=out:csv&sheet=BOSHQARUV";
-const PIN_SCHEDULE_SHEET_URL = "https://docs.google.com/spreadsheets/d/13ig6ubfR4ogSCtBrDVOtXRUIG2gWj2sAT__uMIFIJZM/gviz/tq?tqx=out:csv&sheet=PIN_KODLAR_JADVALI";
+// PIN va tizim holati bot serveridan olinadi: kodda ham, ochiq jadvalda ham PIN yo'q
+const PIN_SERVER_URL = "https://script.google.com/macros/s/AKfycbx2nCva-ydRsxzXDgL1phU_h7qY_wasGquKEbTZPuWxkjyELYy1eO7uZmdgcIf85Z0iQQ/exec";
 const RESULTS_SHEET_URL = "https://docs.google.com/spreadsheets/d/1xYF0P9ZqumezUrH20qoyANjS0Hw6G-yr6hOwwwYOzAU/export?format=csv&gid=0";
 const BLOCKED_SHEET_URL = "https://docs.google.com/spreadsheets/d/1xYF0P9ZqumezUrH20qoyANjS0Hw6G-yr6hOwwwYOzAU/export?format=csv&gid=176295550";
 const GOOGLE_SHEET_SUBMIT_URL = window.GOOGLE_SHEET_SUBMIT_URL || "https://script.google.com/macros/s/AKfycbzzuJhhvcM3JdOLBshP4lSmZavHzRXax9jnX72Hm6jOH1cwCYaHSTKsCjGFtneYyDZg/exec";
 
-const PIN_CONFIG = {
-  salt: "umamatov_pedagog_2026",
-  masterPin: "1984"
-};
-
-// Remote Live Control Config (Google Sheet orqali boshqariladi)
+// Tizim holati (serverdan yangilanadi)
 let remoteControl = {
-  pin: "9981",
   status: "Ochiq",
-  notice: "Test tizimi ochiq va faol. Muvaffaqiyat tilaymiz!",
-  masterPin: "1984",
-  schedulePins: {}
+  notice: "Test tizimi ochiq va faol. Muvaffaqiyat tilaymiz!"
 };
 
 const SESSION_STORAGE_KEY = 'pedagog_active_session_v3';
@@ -256,47 +248,34 @@ function showToast(message, icon = "ℹ️") {
 // ==========================================
 // LIVE GOOGLE SHEET CONTROL (OCHIQ / YOPIQ & PIN)
 // ==========================================
+async function pinServer(data) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 20000);
+  try {
+    const res = await fetch(PIN_SERVER_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(data),
+      signal: ctrl.signal
+    });
+    if (!res.ok) throw new Error('Server javobi: ' + res.status);
+    return await res.json();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 async function fetchLiveControlConfig() {
   try {
-    const res = await fetch(GOOGLE_SHEET_CONTROL_URL);
-    if (!res.ok) throw new Error("Google Sheet request failed");
-    const csvText = await res.text();
-    const rows = parseCsv(csvText);
-
-    if (rows.length >= 2) {
-      const dataRow = rows[1];
-      if (dataRow[0]) remoteControl.pin = dataRow[0].trim();
-      if (dataRow[1]) remoteControl.status = dataRow[1].trim();
-      if (dataRow[2]) remoteControl.notice = dataRow[2].trim();
-      if (dataRow[3]) remoteControl.masterPin = dataRow[3].trim();
+    const r = await pinServer({ tur: 'holat' });
+    if (r && r.ok) {
+      if (r.status) remoteControl.status = String(r.status).trim();
+      if (r.notice) remoteControl.notice = String(r.notice).trim();
     }
   } catch (err) {
-    console.warn("Live Google Sheet sozlamalari yuklanmadi, zaxira parametrlardan foydalaniladi:", err);
+    console.warn("Tizim holati yuklanmadi:", err);
   } finally {
     updateSystemStatusBanner();
-  }
-
-  // Kunlik KRS PIN-kodlar jadvalini ham yuklab olamiz (o'tgan mashg'ulot PIN-kodlari ham ishlashi uchun)
-  try {
-    const resPins = await fetch(PIN_SCHEDULE_SHEET_URL);
-    if (resPins.ok) {
-      const pinCsv = await resPins.text();
-      const pinRows = parseCsv(pinCsv);
-      const map = {};
-      for (let i = 1; i < pinRows.length; i++) {
-        const r = pinRows[i];
-        if (r && r.length >= 3) {
-          const dt = (r[0] || '').trim().slice(0, 10);
-          const pin = (r[2] || '').trim();
-          if (/^\d{4}-\d{2}-\d{2}$/.test(dt) && /^\d{4}$/.test(pin)) {
-            map[dt] = pin;
-          }
-        }
-      }
-      remoteControl.schedulePins = map;
-    }
-  } catch (e) {
-    console.warn("PIN_KODLAR_JADVALI yuklanmadi:", e);
   }
 }
 
@@ -315,7 +294,7 @@ function updateSystemStatusBanner() {
   }
 }
 
-// Calculate Today's 4-digit PIN based on Tashkent Date
+// Bugungi sana (Toshkent)
 function getTodayTashkentDate() {
   const now = new Date();
   const formatter = new Intl.DateTimeFormat('en-CA', {
@@ -325,17 +304,6 @@ function getTodayTashkentDate() {
     day: '2-digit'
   });
   return formatter.format(now);
-}
-
-async function calculateDailyPin(dateStr) {
-  const text = `${PIN_CONFIG.salt}_${dateStr}`;
-  const enc = new TextEncoder();
-  const data = enc.encode(text);
-  const hashBuffer = await crypto.subtle.digest('SHA-256', data);
-  const hashArray = Array.from(new Uint8Array(hashBuffer));
-  const hex = hashArray.slice(0, 4).map(b => b.toString(16).padStart(2, '0')).join('');
-  const num = parseInt(hex, 16);
-  return String((num % 9000) + 1000);
 }
 
 // ==========================================
@@ -1963,97 +1931,85 @@ function getSubjectKrsSessionSchedule(subjectName, sessionNum) {
 }
 window.getSubjectKrsSessionSchedule = getSubjectKrsSessionSchedule;
 
+let pinChecking = false;
+
 async function handlePinSubmit() {
-  try {
-    const pinInput = document.getElementById('pinInput');
-    const pinVal = pinInput ? pinInput.value.trim() : '';
-    if (!pinVal || pinVal.length !== 4) {
-      alert("4 xonali PIN-kodni to'liq kiriting!");
-      pinInput?.focus();
-      return;
-    }
-
-    const sessionSelect = document.getElementById('sessionSelect');
-    const selectedSession = parseInt(sessionSelect ? sessionSelect.value : (state.teacherInfo?.session || 4)) || 4;
-    const selectedSubject = state.teacherInfo?.subject || document.getElementById('subjectSelect')?.value || '';
-
-    // 1. UNIVERSAL MASTER PIN (Bosh mutaxassis Umrbek Mamatov uchun)
-    // Google Jadval D2 katagidagi qiymat (yoki 1984). Jadvalda xohlagan payt qo'lda o'zgartirish mumkin!
-    const activeMasterPin = (remoteControl && remoteControl.masterPin) ? remoteControl.masterPin.trim() : "1984";
-    const isMasterPin = (pinVal === activeMasterPin || pinVal === "1984");
-
-    if (isMasterPin) {
-      state.isMasterMode = true;
-      closePinModal();
-      console.log("👑 Universal Master PIN qabul qilindi. Barcha cheklovlar bekor qilindi (Bosh mutaxassis nazorat rejimi).");
-      startExamSession();
-      return;
-    }
-
-    state.isMasterMode = false;
-
-    // 2. KUNLIK GRAFIK PIN KOD (O'qituvchilar uchun tekshiruv - faqat jadvaldagi grafik kodlari!)
-    const todayStr = getTodayTashkentDate();
-    const sched = getSubjectKrsSessionSchedule(selectedSubject, selectedSession);
-    let calculatedTodayPin = "";
-    try {
-      calculatedTodayPin = await calculateDailyPin(todayStr);
-    } catch (e) {}
-
-    const remotePin = remoteControl && remoteControl.pin ? String(remoteControl.pin).trim() : "";
-    const schedPin = (sched && remoteControl && remoteControl.schedulePins) ? (remoteControl.schedulePins[sched.date] || "") : "";
-    const isDailyPin = (
-      (remotePin && pinVal === remotePin) ||
-      (calculatedTodayPin && pinVal === calculatedTodayPin) ||
-      (schedPin && pinVal === schedPin && sched && sched.date <= todayStr)
-    );
-
-    if (isDailyPin) {
-      // A) Agar tizim bosh mutaxassis tomonidan vaqtincha to'xtatilgan bo'lsa:
-      if (remoteControl && remoteControl.status && remoteControl.status.toLowerCase() === 'yopiq') {
-        alert("Bosh mutaxassis tomonidan test tizimi vaqtincha to'xtatilgan:\n" + (remoteControl.notice || "Hozirda test topshirish yopiq."));
-        return;
-      }
-
-      // B) O'tib ketgan mashg'ulotlar (1-, 2-, 3-mashg'ulot):
-      if (selectedSession <= 3) {
-        closePinModal();
-        startExamSession();
-        return;
-      }
-
-      // C) Hali kuni kelmagan fan yoki mashg'ulot bo'lsa (KRS sanasi hali yetib kelmagan):
-      if (sched && sched.date > todayStr) {
-        alert(
-          `🔒 DIQQAT: ${selectedSubject} fani bo'yicha ${selectedSession}-mashg'ulot KRS kuni hali kelmagan!\n\n` +
-          `Ushbu fan bo'yicha test tasdiqlangan 15-ilova reja-grafigi bo'yicha ${sched.label} (${sched.weekday}) kuni o'tkaziladi.\n\n` +
-          `O'qituvchilar faqat o'z fanining KRS kuni yetib kelgan yoki oldingi ochiq mashg'ulotlar testlarini topshirishlari mumkin.\n\n` +
-          `(Kelgusi fan va mashg'ulotlarni oldindan tekshirish faqat Bosh mutaxassis Universal PIN-kodi orqali amalga oshiriladi).`
-        );
-        if (pinInput) {
-          pinInput.value = '';
-          pinInput.focus();
-        }
-        return;
-      }
-
-      // Hammasi to'g'ri (bugungi yoki sanasi kelgan ochiq mashg'ulot)
-      closePinModal();
-      startExamSession();
-      return;
-    }
-
-    // Noto'g'ri PIN
-    alert("Kiritilgan PIN-kod noto'g'ri!\nAmaldagi PIN-kodni olish uchun Qo'shko'pir tumani ta'lim bo'limi bosh mutaxassisi Umrbek Mamatovga murojaat qiling (+998 99 660 14 15).");
+  if (pinChecking) return;
+  const pinInput = document.getElementById('pinInput');
+  const pinBtn = document.getElementById('pinSubmitBtn');
+  const clearPin = () => {
     if (pinInput) {
       pinInput.value = '';
       pinInput.focus();
     }
+  };
+  const pinVal = pinInput ? pinInput.value.trim() : '';
+  if (!pinVal || pinVal.length !== 4) {
+    alert("4 xonali PIN-kodni to'liq kiriting!");
+    pinInput?.focus();
+    return;
+  }
+
+  const sessionSelect = document.getElementById('sessionSelect');
+  const selectedSession = parseInt(sessionSelect ? sessionSelect.value : (state.teacherInfo?.session || 4)) || 4;
+  const selectedSubject = state.teacherInfo?.subject || document.getElementById('subjectSelect')?.value || '';
+  const sched = getSubjectKrsSessionSchedule(selectedSubject, selectedSession);
+
+  let r = null;
+  pinChecking = true;
+  const btnText = pinBtn ? pinBtn.innerHTML : '';
+  if (pinBtn) {
+    pinBtn.disabled = true;
+    pinBtn.innerHTML = 'Tekşirilmoqda…';
+  }
+  try {
+    r = await pinServer({ tur: 'pinTekshir', pin: pinVal, seans: selectedSession, sana: sched ? sched.date : '' });
   } catch (err) {
-    console.error("handlePinSubmit xatosi:", err);
+    console.warn("PIN tekshiruvi:", err);
+  } finally {
+    pinChecking = false;
+    if (pinBtn) {
+      pinBtn.disabled = false;
+      pinBtn.innerHTML = btnText;
+    }
+  }
+
+  // Tekshiruv davomida oyna yopilgan bo'lsa, testni boshlamaymiz
+  if (!document.getElementById('pinModal')?.classList.contains('open') || pinInput.value.trim() !== pinVal) return;
+
+  if (r && r.ok === true) {
+    state.isMasterMode = !!r.universal;
     closePinModal();
     startExamSession();
+    return;
   }
+  state.isMasterMode = false;
+
+  const sabab = r && r.sabab;
+  if (sabab === 'yopiq') {
+    alert("Bosh mutaxassis tomonidan test tizimi vaqtincha to'xtatilgan:\n" + (r.notice || "Hozirda test topshirish yopiq."));
+    return;
+  }
+  if (sabab === 'erta' && sched) {
+    alert(
+      `🔒 DIQQAT: ${selectedSubject} fani bo'yicha ${selectedSession}-mashg'ulot KRS kuni hali kelmagan!\n\n` +
+      `Ushbu fan bo'yicha test tasdiqlangan 15-ilova reja-grafigi bo'yicha ${sched.label} (${sched.weekday}) kuni o'tkaziladi.\n\n` +
+      `O'qituvchilar faqat o'z fanining KRS kuni yetib kelgan yoki oldingi ochiq mashg'ulotlar testlarini topshirishlari mumkin.`
+    );
+    clearPin();
+    return;
+  }
+  if (sabab === 'xato') {
+    alert("Kiritilgan PIN-kod noto'g'ri!\nAmaldagi PIN-kodni olish uchun Qo'shko'pir tumani ta'lim bo'limi bosh mutaxassisi Umrbek Mamatovga murojaat qiling (+998 99 660 14 15).");
+    clearPin();
+    return;
+  }
+  if (sabab === 'kuting') {
+    alert("Juda köp notöğri uriniş böldi. 10 daqiqadan keyin qayta urining.");
+    clearPin();
+    return;
+  }
+  alert("PIN-kodni tekşirib bölmadi. Internetni tekşirib, qayta urining.");
 }
 window.handlePinSubmit = handlePinSubmit;
 
