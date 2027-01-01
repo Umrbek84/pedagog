@@ -1,8 +1,9 @@
 /* Qiş bezagi (pedagog.umamatov.uz): yoğayotgan qor va bezatilgan arça.
    Bahorda olib taşlaş: şu fayl, qish-archa.webp va index.html dagi qish-bezak.js qatorini öçiriş kifoya. */
 (function () {
-  // 2027-yil 10-yanvardan boshlab bezak (qor, arça, qalpoq) o'zi öçadi
-  if (new Date() >= new Date(2027, 0, 10)) return;
+  // 2027-yil 4-yanvar soat 09:00 dan (Toşkent vaqti) bezak (qor, arça, qalpoq) o'zi öçadi
+  var CUTOFF = new Date('2027-01-04T09:00:00+05:00').getTime();
+  if (Date.now() >= CUTOFF) return;
   if (document.getElementById('qb-snow')) return;
   var d = document;
   var IMG = '<img src="qish-archa.webp" width="480" height="579" alt="" decoding="async">';
@@ -67,4 +68,14 @@
     var side = d.createElement('div'); side.id = 'qb-side'; side.setAttribute('aria-hidden', 'true'); side.innerHTML = SCENE;
     setup.appendChild(side);
   }
+  // Sahifa oçiq turgan bölsa ham belgilangan vaqtda bezak olib taşlanadi
+  function stop() {
+    if (Date.now() < CUTOFF) return;
+    ['qb-snow', 'qb-mini', 'qb-scene', 'qb-side', 'qb-drift'].forEach(function (id) {
+      var el = d.getElementById(id); if (el) el.remove();
+    });
+    st.remove();
+  }
+  setTimeout(stop, CUTOFF - Date.now());
+  d.addEventListener('visibilitychange', stop);
 })();
